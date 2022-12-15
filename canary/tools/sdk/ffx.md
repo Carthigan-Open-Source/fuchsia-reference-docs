@@ -48,19 +48,30 @@ Built-in Commands:
   net               View and manage target network configuration
   net-test-realm    Manage a running Network Test Realm
   agis              Agis Service
+  coverage          Show coverage from test outputs
+  cts               Build and run CTS tests.
+  doctor            Run common checks for the ffx tool and host environment
+  driver            Support driver development workflows
+  fuzz              Start and manage fuzzers.
+  input             Config input feature
+  log               Display logs from a target device
+  overnet           Interact with the Overnet mesh
+  process_explorer  Query processes related information
+  product-bundle    Discover and access product bundle metadata and image data.
+  sdk               Modify or query the installed SDKs
+  self-test         Execute the ffx self-test (e2e) suite
+  test              Run test suite
+  trace             Interact with the tracing subsystem.
+  triage            Analyze Logs and Inspect in snapshots to find problems.
+  storage           Manage Fuchsia Filesystems
+  guest             Manage guest operating systems
   assembly          Assemble images
   audio             Interact with the audio subsystem.
   component         Discover and manage components
-  coverage          Show coverage from test outputs
-  cts               Build and run CTS tests.
   debug             Start a debugging session.
-  doctor            Run common checks for the ffx tool and host environment
-  driver            Support driver development workflows
   efi               Manipulate efi partition
   emu               Start and manage Fuchsia emulators.
   flutter           Interact with Flutter components on the target.
-  fuzz              Start and manage fuzzers.
-  input             Config input feature
   inspect           Query component nodes exposed via the Inspect API. 
 
 If you
@@ -73,30 +84,19 @@ For example to see
 ```
 ffx --machine json inspect show
 ```
-  log               Display logs from a target device
-  overnet           Interact with the Overnet mesh
   package           Create and publish Fuchsia packages
   platform          Manage platform build prerequisites
   power             Control system power features
-  process_explorer  Query processes related information
   product           Discover and access product bundle metadata and image data.
-  product-bundle    Discover and access product bundle metadata and image data.
   profile           Profile run-time information from various subsystems
   repository        Inspect and manage package repositories
   scrutiny          Audit the security of Fuchsia
-  sdk               Modify or query the installed SDKs
-  self-test         Execute the ffx self-test (e2e) suite
   session           Control the session component. See
                     https://fuchsia.dev/glossary#session-component.
   setui             Modify and query settings.
   sl4f              Manage the sl4f server
   starnix           Control starnix processes
-  test              Run test suite
-  trace             Interact with the tracing subsystem.
-  triage            Analyze Logs and Inspect in snapshots to find problems.
   wlan              Developer tool for manipulating WLAN state.
-  storage           Manage Fuchsia Filesystems
-  guest             Manage guest operating systems
 
 Note: There may be more commands available, use `ffx commands` for a complete list.
 See 'ffx <command> help' for more information on a specific command.
