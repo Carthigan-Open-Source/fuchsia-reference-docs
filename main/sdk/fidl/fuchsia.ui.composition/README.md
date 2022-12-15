@@ -778,7 +778,8 @@ type. When there are multiple hit regions that intersect with a hit test, the pr
 rules given below dictate which hit region has interacted with the hit test. Only Transforms
 that transitively connect to the root Transform have their hit regions interact with a hit
 test.</p>
-<p>To reset a Transform to &quot;no hit testing&quot;: send an empty vector.</p>
+<p>Calling this function replaces any previous values set on this Transform. To reset a
+Transform to &quot;no hit testing&quot;: send an empty vector with <a class='link' href='#SetHitRegions'>SetHitRegions</a>.</p>
 <p>Note that root transforms get a default hit region installed by Flatland. For more details,
 see the <a class='link' href='#SetRootTransform'>SetRootTransform</a> documentation.</p>
 <p>Precedence rules
@@ -964,6 +965,38 @@ image_height) or if any of the values are negative, this will result in an error
             <td><code>rect</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#RectF'>RectF</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### SetInfiniteHitRegion {#Flatland.SetInfiniteHitRegion}
+
+<p>Identical to <a class='link' href='#SetHitRegions'>SetHitRegions</a>, except the hit region associated with <a class='link' href='#transform_id'>transform_id</a>
+covers an infinite region. The hit region is invariant against translation, scaling, and
+orientation of the Transform.</p>
+<p>An infinite hit region is still limited in extent by the View's clip boundary, just like a
+finite hit region.</p>
+<p>Calling this function replaces any previous values set on this Transform. To reset a
+Transform to &quot;no hit testing&quot;: send an empty vector with <a class='link' href='#SetHitRegions'>SetHitRegions</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
+
+
+
+#### Request {#Flatland.SetInfiniteHitRegion_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>transform_id</code></td>
+            <td>
+                <code><a class='link' href='#TransformId'>TransformId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>hit_test</code></td>
+            <td>
+                <code><a class='link' href='#HitTestInteraction'>HitTestInteraction</a></code>
             </td>
         </tr>
 </table>
@@ -1213,7 +1246,7 @@ be set using this function.</p>
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1007)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1026)*
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
