@@ -31,8 +31,6 @@ toc:
   path: /reference/tools/fx/cmd/setup-ufw.md
 - title: "status"
   path: /reference/tools/fx/cmd/status.md
-- title: "vdl"
-  path: /reference/tools/fx/cmd/vdl.md
 - title: "vendor"
   path: /reference/tools/fx/cmd/vendor.md
 - title: "arm-esr"
