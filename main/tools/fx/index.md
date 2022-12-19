@@ -91,8 +91,6 @@ Command | Category | Description
 [run-host-tests](cmd/run-host-tests.md) | [Test](test.md) | DEPRECATED! build and run tests on host
 [run-in-build-dir](cmd/run-in-build-dir.md) | [Build](build.md) | Run the given command at the root of the current build directory
 [run-netboot](cmd/run-netboot.md) | [Run, inspect and debug](run_inspect_and_debug.md) | start fuchsia in qemu via netboot
-[run-test](cmd/run-test.md) | [Test](test.md) | DEPRECATED! build a test package and run on target.
-[run-test-component](cmd/run-test-component.md) | [Test](test.md) | DEPRECATED! build a test package and run on target.
 [scp](cmd/scp.md) | [Device management](device_management.md) | invoke scp with the build ssh config
 [self-build](cmd/self-build.md) | [Build](build.md) | build the minimal host dependencies to run fx main workflows
 [self-test](cmd/self-test.md) | [Test](test.md) | run tests of fx and subcommands
