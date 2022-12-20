@@ -9,8 +9,33 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=42)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=46)*
 
+
+### GetName {#Device.GetName}
+
+<p>Get the name of this I2C Device. Returns ZX_ERR_NOT_SUPPORTED if the
+name is unspecified or the empty string.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+
+
+
+#### Request {#Device.GetName_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Device.GetName_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetName_Result'>Device_GetName_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ### Transfer {#Device.Transfer}
 
@@ -57,8 +82,23 @@ ZX_ERR_IO_REFUSED: The device issued a NACK before the end of a write transfer.<
 
 ## **STRUCTS**
 
+### Device_GetName_Response  {#Device_GetName_Response data-text="Device_GetName_Response"}
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=70)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Device_GetName_Response.name">
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Device_Transfer_Response  {#Device_Transfer_Response data-text="Device_Transfer_Response"}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=59)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=63)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -79,7 +119,7 @@ ZX_ERR_IO_REFUSED: The device issued a NACK before the end of a write transfer.<
 ### Transaction  {#Transaction data-text="Transaction"}
 
 
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=33)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=37)*
 <p><code>data_transfer</code> is mandatory, and specifies whether this transaction has a read or a write
 transfer (see above).
 <code>stop</code> is optional, and specifies whether this transaction is terminated by a stop condition (if
@@ -110,7 +150,7 @@ list then a stop condition is generated regardless of the value of <code>stop</c
 ## **UNIONS**
 
 ### DataTransfer [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DataTransfer data-text="DataTransfer"}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=23)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=27)*
 <p>If <code>read_size</code> is set: This is a read transfer, and <code>read_size</code> bytes will be read from the
 target.
 If <code>write_data</code> is set: This is a write transfer, and <code>write_data</code> will be written to the
@@ -135,8 +175,30 @@ target.</p>
         </tr>
 </table>
 
+### Device_GetName_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetName_Result data-text="Device_GetName_Result"}
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=70)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_GetName_Result.response">
+<td><h3 id="Device_GetName_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetName_Response'>Device_GetName_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_GetName_Result.err">
+<td><h3 id="Device_GetName_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Device_Transfer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_Transfer_Result data-text="Device_Transfer_Result"}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=59)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=63)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_Transfer_Result.response">
@@ -172,6 +234,16 @@ target.</p>
             <td><p>The maximum number of transactions that can be specified in a call to <code>Transfer</code>.</p>
 </td>
         </tr>
+        <tr id="MAX_I2C_NAME_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=21">MAX_I2C_NAME_LEN</a></td>
+                <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Maximum length of the I2C Channel name.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+</td>
+        </tr>
         <tr id="MAX_TRANSFER_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=14">MAX_TRANSFER_SIZE</a></td>
                 <td>
@@ -191,7 +263,7 @@ but is still too big for the channel.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="ReadData">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=39">ReadData</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=43">ReadData</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_TRANSFER_SIZE'>MAX_TRANSFER_SIZE</a></code>]</td>
             <td><p>Used to return data from read transfers.</p>
