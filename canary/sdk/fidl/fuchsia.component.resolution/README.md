@@ -228,6 +228,20 @@ Type: <code>uint32</code>
             <td><p>The component specifies configuration fields but the values were not found.</p>
 </td>
         </tr>
+        <tr id="ResolverError.ABI_REVISION_NOT_FOUND">
+<td><h3 id="ResolverError.ABI_REVISION_NOT_FOUND" class="add-link hide-from-toc">ABI_REVISION_NOT_FOUND</h3></td>
+            <td><code>11</code></td>
+            <td><p>The ABI revision file could not be found.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+</td>
+        </tr>
+        <tr id="ResolverError.INVALID_ABI_REVISION">
+<td><h3 id="ResolverError.INVALID_ABI_REVISION" class="add-link hide-from-toc">INVALID_ABI_REVISION</h3></td>
+            <td><code>12</code></td>
+            <td><p>The ABI revision value could not be parsed.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+</td>
+        </tr>
 </table>
 
 
