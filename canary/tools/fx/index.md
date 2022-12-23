@@ -135,6 +135,7 @@ Command | Category | Description
 [bt-snoop-from-snapshot](cmd/bt-snoop-from-snapshot.md) | [Run, inspect and debug](run_inspect_and_debug.md) | extract a snoop log from a snapshot as pcap formatted data
 [check-deps](cmd/check-deps.md) | [Build](build.md) | checks dependency graph in areas
 [check-licenses](cmd/check-licenses.md) | [Documentation](documentation.md) | analyze the license state of a given package or directory
+[cl](cmd/cl.md) | [Code submission and review](code_submission_and_review.md) | Open in a new browser window the gerrit review URL.
 [clang-tidy](cmd/clang-tidy.md) | [Source tree](source_tree.md) | runs clang-tidy on specified files
 [clippy](cmd/clippy.md) | [Other](other.md) | Runs a Rust helper script inside the fx environment under the lock
 [clippy](cmd/clippy.md) | [Diagnostic](diagnostic.md) | 

@@ -3,6 +3,8 @@ toc:
   path: /reference/tools/fx/cmd/doc-checker.md
 - title: "mdlint"
   path: /reference/tools/fx/cmd/mdlint.md
+- title: "cl"
+  path: /reference/tools/fx/cmd/cl.md
 - title: "gerrit-split-cl"
   path: /reference/tools/fx/cmd/gerrit-split-cl.md
 - title: "gerrit-submit"
