@@ -3839,6 +3839,7 @@ drivers_documentation:
   - T931
   - S905D3
   - A5
+  - A1
   name: aml-g12-pdm
   path: //src/media/audio/drivers/aml-g12-pdm
   short_description: AMLogic g12 audio subsystem PDM driver
@@ -3854,6 +3855,7 @@ drivers_documentation:
   - T931
   - S905D3
   - A5
+  - A1
   name: aml-g12-tdm
   path: //src/media/audio/drivers/aml-g12-tdm
   short_description: AMLogic g12 audio subsystem TDM driver
