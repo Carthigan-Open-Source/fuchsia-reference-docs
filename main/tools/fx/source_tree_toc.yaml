@@ -1,6 +1,4 @@
 toc:
-- title: "check-goldens"
-  path: /reference/tools/fx/cmd/check-goldens.md
 - title: "cipd"
   path: /reference/tools/fx/cmd/cipd.md
 - title: "create"
@@ -11,6 +9,8 @@ toc:
   path: /reference/tools/fx/cmd/rfc.md
 - title: "sync-to"
   path: /reference/tools/fx/cmd/sync-to.md
+- title: "check-goldens"
+  path: /reference/tools/fx/cmd/check-goldens.md
 - title: "clang-tidy"
   path: /reference/tools/fx/cmd/clang-tidy.md
 - title: "format-code"
