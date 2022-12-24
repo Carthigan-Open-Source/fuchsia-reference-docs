@@ -23,7 +23,6 @@ Command | Category | Description
 [build](cmd/build.md) | [Build](build.md) | Run Ninja to build Fuchsia
 [build-metrics](cmd/build-metrics.md) | [Other](other.md) | manage build metrics configuration
 [build-push](cmd/build-push.md) | [Software delivery](software_delivery.md) | DEPRECATED! build Fuchsia and push to device
-[check-goldens](cmd/check-goldens.md) | [Source tree](source_tree.md) | Checks all golden file comparisons in the GN build graph.
 [cipd](cmd/cipd.md) | [Source tree](source_tree.md) | run the cipd command line tool
 [clean](cmd/clean.md) | [Build](build.md) | clean the current Fuchsia build artifacts
 [clean-build](cmd/clean-build.md) | [Build](build.md) | Clean the build directory and then perform a full build
@@ -134,6 +133,7 @@ Command | Category | Description
 [blobstats](cmd/blobstats.md) | [Run, inspect and debug](run_inspect_and_debug.md) | compute some blobfs statistics from the build
 [bt-snoop-from-snapshot](cmd/bt-snoop-from-snapshot.md) | [Run, inspect and debug](run_inspect_and_debug.md) | extract a snoop log from a snapshot as pcap formatted data
 [check-deps](cmd/check-deps.md) | [Build](build.md) | checks dependency graph in areas
+[check-goldens](cmd/check-goldens.md) | [Source tree](source_tree.md) | Checks all golden file comparisons in the GN build graph.
 [check-licenses](cmd/check-licenses.md) | [Documentation](documentation.md) | analyze the license state of a given package or directory
 [cl](cmd/cl.md) | [Code submission and review](code_submission_and_review.md) | Open in a new browser window the gerrit review URL.
 [clang-tidy](cmd/clang-tidy.md) | [Source tree](source_tree.md) | runs clang-tidy on specified files

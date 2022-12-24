@@ -2,12 +2,12 @@
 
 Command | Description
 ------- | -----------
-[check-goldens](cmd/check-goldens.md) | Checks all golden file comparisons in the GN build graph.
 [cipd](cmd/cipd.md) | run the cipd command line tool
 [create](cmd/create.md) | Scaffold new projects
 [jiri](cmd/jiri.md) | multi-purpose tool for multi-repo development.
 [rfc](cmd/rfc.md) | Scaffold new RFCs
 [sync-to](cmd/sync-to.md) | Sync the local Fuchsia source tree to a given state
+[check-goldens](cmd/check-goldens.md) | Checks all golden file comparisons in the GN build graph.
 [clang-tidy](cmd/clang-tidy.md) | runs clang-tidy on specified files
 [format-code](cmd/format-code.md) | runs source formatters on modified files
 [gen-cargo](cmd/gen-cargo.md) | generate symlinks to Rust Cargo.toml output files
