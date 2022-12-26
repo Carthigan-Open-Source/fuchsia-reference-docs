@@ -25,6 +25,8 @@ toc:
   path: /reference/tools/fx/cmd/get-build-dir.md
 - title: "get-src-dir"
   path: /reference/tools/fx/cmd/get-src-dir.md
+- title: "get-workspace-dir"
+  path: /reference/tools/fx/cmd/get-workspace-dir.md
 - title: "gn"
   path: /reference/tools/fx/cmd/gn.md
 - title: "go"

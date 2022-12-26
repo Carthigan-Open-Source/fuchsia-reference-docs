@@ -15,6 +15,7 @@ Command | Description
 [gen](cmd/gen.md) | run `gn gen` against the Fuchsia build directories.
 [get-build-dir](cmd/get-build-dir.md) | print the current fuchsia build directory
 [get-src-dir](cmd/get-src-dir.md) | print the Fuchsia source directory (checkout root, aka "//")
+[get-workspace-dir](cmd/get-workspace-dir.md) | print the Bazel workspace directory
 [gn](cmd/gn.md) | meta-build system that generates build files for Ninja
 [go](cmd/go.md) | Manage Go source code
 [goma_auth](cmd/goma_auth.md) | set up authentication for the Goma distributed compilation client

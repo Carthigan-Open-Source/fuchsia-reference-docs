@@ -44,6 +44,7 @@ Command | Category | Description
 [get-device](cmd/get-device.md) | [Device discovery](device_discovery.md) | print the current selected device name
 [get-device-addr](cmd/get-device-addr.md) | [Device discovery](device_discovery.md) | print the Fuchsia address of the current selected device
 [get-src-dir](cmd/get-src-dir.md) | [Build](build.md) | print the Fuchsia source directory (checkout root, aka "//")
+[get-workspace-dir](cmd/get-workspace-dir.md) | [Build](build.md) | print the Bazel workspace directory
 [gn](cmd/gn.md) | [Build](build.md) | meta-build system that generates build files for Ninja
 [go](cmd/go.md) | [Build](build.md) | Manage Go source code
 [goma_auth](cmd/goma_auth.md) | [Build](build.md) | set up authentication for the Goma distributed compilation client
