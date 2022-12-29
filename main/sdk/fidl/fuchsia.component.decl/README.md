@@ -366,7 +366,7 @@ Inherited properties include any fields defined in <code>EnvironmentDecl</code>.
 ### OnTerminate [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OnTerminate data-text="OnTerminate"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=53)*
+*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=52)*
 <p>Describes the action to take if this component instance terminates
 unexpectedly.</p>
 
@@ -391,7 +391,7 @@ security policy.</p>
 ### StartupMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StartupMode data-text="StartupMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=42)*
+*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=41)*
 <p>Describes under what conditions the component may be started.</p>
 
 <table>
@@ -477,6 +477,7 @@ following characters: [a-z0-9-_.].</p>
                 <code><a class='link' href='#StartupMode'>StartupMode</a></code>
             </td>
             <td><p>The startup mode for the component instance.</p>
+<p>May be unset, in which case defaults to 'LAZY'.</p>
 </td>
         </tr>
         <tr id="Child.environment">
@@ -486,8 +487,10 @@ following characters: [a-z0-9-_.].</p>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
             <td><p>The environment assigned to this child.</p>
-<p>Must reference an environment defined in the <code>ComponentDecl</code>.
-Contains only the following characters: [a-z0-9-_.].</p>
+<p>May be unset, in which case the child will inherit the parent component's
+environment. If set, the name must reference an environment defined in
+the <code>ComponentDecl</code> and it must contain only the following characters:
+[a-z0-9-_.].</p>
 </td>
         </tr>
         <tr id="Child.on_terminate">
