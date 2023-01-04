@@ -1518,7 +1518,7 @@ the VMO index of the buffer so that the server can reuse it in the future.</p>
 sRGB color space. Note that the sRGB color space is non-linear, meaning that unit tests
 doing pixel equality checks making use of non-fully saturated colors should convert to a
 linear color space.</p>
-<p>TODO(fxbug.dev/114595): Link to fuchsia.dev documentation when it's up.</p>
+<p>See https://fuchsia.dev/fuchsia-src/concepts/ui/scenic/color_spaces for more information.</p>
 <p>Screenshot is taken immediately, populated with the display's content from the most recent
 VSYNC.</p>
 <p>If the client calls <a class='link' href='#Take'>Take</a> a second time before a first <a class='link' href='#Take'>Take</a> call returns, the server
