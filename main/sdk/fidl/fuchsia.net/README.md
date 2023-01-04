@@ -322,4 +322,11 @@ by a period (e.g. abc.com has two labels, 'abc' and 'com').</p>
             <td><p>A unique non-zero interface identifier.</p>
 </td>
         </tr>
+        <tr id="RouteMetric">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=85">RouteMetric</a></td>
+            <td>
+                <code>uint32</code></td>
+            <td><p>The metric of a route. Lower metrics indicate higher priority.</p>
+</td>
+        </tr>
 </table>
