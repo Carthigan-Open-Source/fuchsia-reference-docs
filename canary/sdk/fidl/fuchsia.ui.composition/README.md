@@ -1507,7 +1507,7 @@ the VMO index of the buffer so that the server can reuse it in the future.</p>
 </table>
 
 ## Screenshot {#Screenshot}
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=20)*
+*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=21)*
 <p>Collects the current graphical content of a display.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1518,7 +1518,7 @@ the VMO index of the buffer so that the server can reuse it in the future.</p>
 sRGB color space. Note that the sRGB color space is non-linear, meaning that unit tests
 doing pixel equality checks making use of non-fully saturated colors should convert to a
 linear color space.</p>
-<p>TODO(fxbug.dev/114595): Link to fuchsia.dev documentation when it's up.</p>
+<p>See https://fuchsia.dev/fuchsia-src/concepts/ui/scenic/color_spaces for more information.</p>
 <p>Screenshot is taken immediately, populated with the display's content from the most recent
 VSYNC.</p>
 <p>If the client calls <a class='link' href='#Take'>Take</a> a second time before a first <a class='link' href='#Take'>Take</a> call returns, the server
@@ -1549,6 +1549,49 @@ with a ZX_ERR_INTERNAL epitaph.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ScreenshotTakeResponse'>ScreenshotTakeResponse</a></code>
+            </td>
+        </tr>
+</table>
+
+### TakeFile {#Screenshot.TakeFile}
+
+<p>Collects the current graphical content of a display in a specified buffer <code>format</code> in the
+sRGB color space. Note that the sRGB color space is non-linear, meaning that unit tests
+doing pixel equality checks making use of non-fully saturated colors should convert to a
+linear color space.</p>
+<p>TODO(fxbug.dev/114595): Link to fuchsia.dev documentation when it's up.</p>
+<p>Screenshot is taken immediately, populated with the display's content from the most recent
+VSYNC.</p>
+<p>If the client calls <a class='link' href='#TakeFile'>TakeFile</a> a second time before a first <a class='link' href='#TakeFile'>TakeFile</a> call returns,
+the server will close the Screenshot connection with a ZX_ERR_SHOULD_WAIT epitaph.</p>
+<p>If capture fails due to an internal error, the server will close the Screenshot connection
+with a ZX_ERR_INTERNAL epitaph.</p>
+<p>This call should be used if the client is on the host and does not support VMOs,
+as is the case for ffx tools.</p>
+
+
+
+#### Request {#Screenshot.TakeFile_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ScreenshotTakeFileRequest'>ScreenshotTakeFileRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Screenshot.TakeFile_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ScreenshotTakeFileResponse'>ScreenshotTakeFileResponse</a></code>
             </td>
         </tr>
 </table>
@@ -2017,7 +2060,7 @@ successful call to GetNextFrame can be made.</p>
 ### ScreenshotFormat [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ScreenshotFormat data-text="ScreenshotFormat"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=11)*
+*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=12)*
 <p>The different formats of Screenshot that can be requested.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -2414,10 +2457,62 @@ applied.</p>
         </tr>
 </table>
 
+### ScreenshotTakeFileRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ScreenshotTakeFileRequest data-text="ScreenshotTakeFileRequest"}
+
+
+*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=74)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ScreenshotTakeFileRequest.format">
+<td><h3 id="ScreenshotTakeFileRequest.format" class="add-link hide-from-toc">1</h3></td>
+            <td><code>format</code></td>
+            <td>
+                <code><a class='link' href='#ScreenshotFormat'>ScreenshotFormat</a></code>
+            </td>
+            <td><p>Format of the requested screenshot.</p>
+</td>
+        </tr>
+</table>
+
+### ScreenshotTakeFileResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ScreenshotTakeFileResponse data-text="ScreenshotTakeFileResponse"}
+
+
+*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=77)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ScreenshotTakeFileResponse.file">
+<td><h3 id="ScreenshotTakeFileResponse.file" class="add-link hide-from-toc">1</h3></td>
+            <td><code>file</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a></code>
+            </td>
+            <td><p>|fuchsia.io.File| channel used to read the generated screenshot file data.
+The server side of the channel is stored on the device until ZX_CHANNEL_PEER_CLOSED
+is detected.</p>
+<p>Basic usage: After the client recieves the client end of the file channel,
+to avoid memory pile-ups, it should finish reading the data
+before calling <a class='link' href='#TakeFile'>TakeFile</a> again. When finished reading,
+the client should call <a class='link' href='#Close'>Close</a> on the |fuchsia.io.File| channel, this will release
+the memory allocated on the server side.</p>
+</td>
+        </tr>
+        <tr id="ScreenshotTakeFileResponse.size">
+<td><h3 id="ScreenshotTakeFileResponse.size" class="add-link hide-from-toc">2</h3></td>
+            <td><code>size</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
+            </td>
+            <td><p>Size of the screenshot in pixels.</p>
+</td>
+        </tr>
+</table>
+
 ### ScreenshotTakeRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ScreenshotTakeRequest data-text="ScreenshotTakeRequest"}
 
 
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=36)*
+*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=37)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2435,7 +2530,7 @@ applied.</p>
 ### ScreenshotTakeResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ScreenshotTakeResponse data-text="ScreenshotTakeResponse"}
 
 
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=39)*
+*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=40)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
