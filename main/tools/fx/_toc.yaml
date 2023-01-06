@@ -4,50 +4,50 @@ toc:
 - title: fx command
   path: /reference/tools/fx/fx.md
 - title: "Build commands"
-  path: /reference/tools/fx/build.md
+  path: /reference/tools/fx/build/README.md
   section:
-  - include: /reference/tools/fx/build_toc.yaml
+  - include: /reference/tools/fx/build/_toc.yaml
 - title: "Code submission and review commands"
-  path: /reference/tools/fx/code_submission_and_review.md
+  path: /reference/tools/fx/code_submission_and_review/README.md
   section:
-  - include: /reference/tools/fx/code_submission_and_review_toc.yaml
+  - include: /reference/tools/fx/code_submission_and_review/_toc.yaml
 - title: "Device discovery commands"
-  path: /reference/tools/fx/device_discovery.md
+  path: /reference/tools/fx/device_discovery/README.md
   section:
-  - include: /reference/tools/fx/device_discovery_toc.yaml
+  - include: /reference/tools/fx/device_discovery/_toc.yaml
 - title: "Device management commands"
-  path: /reference/tools/fx/device_management.md
+  path: /reference/tools/fx/device_management/README.md
   section:
-  - include: /reference/tools/fx/device_management_toc.yaml
+  - include: /reference/tools/fx/device_management/_toc.yaml
 - title: "Diagnostic commands"
-  path: /reference/tools/fx/diagnostic.md
+  path: /reference/tools/fx/diagnostic/README.md
   section:
-  - include: /reference/tools/fx/diagnostic_toc.yaml
+  - include: /reference/tools/fx/diagnostic/_toc.yaml
 - title: "Documentation commands"
-  path: /reference/tools/fx/documentation.md
+  path: /reference/tools/fx/documentation/README.md
   section:
-  - include: /reference/tools/fx/documentation_toc.yaml
+  - include: /reference/tools/fx/documentation/_toc.yaml
 - title: "Internal api commands"
-  path: /reference/tools/fx/internal_api.md
+  path: /reference/tools/fx/internal_api/README.md
   section:
-  - include: /reference/tools/fx/internal_api_toc.yaml
+  - include: /reference/tools/fx/internal_api/_toc.yaml
 - title: "Other commands"
-  path: /reference/tools/fx/other.md
+  path: /reference/tools/fx/other/README.md
   section:
-  - include: /reference/tools/fx/other_toc.yaml
+  - include: /reference/tools/fx/other/_toc.yaml
 - title: "Run, inspect and debug commands"
-  path: /reference/tools/fx/run_inspect_and_debug.md
+  path: /reference/tools/fx/run_inspect_and_debug/README.md
   section:
-  - include: /reference/tools/fx/run_inspect_and_debug_toc.yaml
+  - include: /reference/tools/fx/run_inspect_and_debug/_toc.yaml
 - title: "Software delivery commands"
-  path: /reference/tools/fx/software_delivery.md
+  path: /reference/tools/fx/software_delivery/README.md
   section:
-  - include: /reference/tools/fx/software_delivery_toc.yaml
+  - include: /reference/tools/fx/software_delivery/_toc.yaml
 - title: "Source tree commands"
-  path: /reference/tools/fx/source_tree.md
+  path: /reference/tools/fx/source_tree/README.md
   section:
-  - include: /reference/tools/fx/source_tree_toc.yaml
+  - include: /reference/tools/fx/source_tree/_toc.yaml
 - title: "Test commands"
-  path: /reference/tools/fx/test.md
+  path: /reference/tools/fx/test/README.md
   section:
-  - include: /reference/tools/fx/test_toc.yaml
+  - include: /reference/tools/fx/test/_toc.yaml
