@@ -1,3 +1,7 @@
+# Test fx subcommands
+
+Command | Description
+------- | -----------
 [run-host-tests](../cmd/run-host-tests.md) | DEPRECATED! build and run tests on host
 [self-test](../cmd/self-test.md) | run tests of fx and subcommands
 [test](../cmd/test.md) | Entry point for all Fuchsia tests (host, target and end-to-end)

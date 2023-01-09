@@ -1,3 +1,7 @@
+# Other fx subcommands
+
+Command | Description
+------- | -----------
 [build-metrics](../cmd/build-metrics.md) | manage build metrics configuration
 [emu-remote](../cmd/emu-remote.md) | Remotely run emulator
 [exec](../cmd/exec.md) | read the current build config, then exec

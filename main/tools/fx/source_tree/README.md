@@ -1,3 +1,7 @@
+# Source tree fx subcommands
+
+Command | Description
+------- | -----------
 [cipd](../cmd/cipd.md) | run the cipd command line tool
 [create](../cmd/create.md) | Scaffold new projects
 [jiri](../cmd/jiri.md) | multi-purpose tool for multi-repo development.

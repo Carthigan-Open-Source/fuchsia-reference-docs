@@ -1,3 +1,7 @@
+# Device discovery fx subcommands
+
+Command | Description
+------- | -----------
 [get-device](../cmd/get-device.md) | print the current selected device name
 [get-device-addr](../cmd/get-device-addr.md) | print the Fuchsia address of the current selected device
 [list-devices](../cmd/list-devices.md) | list all nearby devices (excluding those on zedboot)
