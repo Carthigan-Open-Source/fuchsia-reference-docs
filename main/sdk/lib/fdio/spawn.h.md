@@ -166,9 +166,9 @@ Clones all of the above into the spawned process.
 [Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/spawn.h#189)
 
 <pre class="devsite-disable-click-to-copy">
-<span class="kwd">struct</span> <span class="typ">fdio_spawn_action</span> {
+<span class="kwd">struct</span> fdio_spawn_action {
     <span class="typ">uint32_t</span> action;
-    <span class="typ">GlobalNamespace::fdio_spawn_action::</span> ;
+    <span class="typ">union (anonymous union at ../../sdk/lib/fdio/include/lib/fdio/spawn.h:195:3)</span> ;
 };
 </pre>
 
