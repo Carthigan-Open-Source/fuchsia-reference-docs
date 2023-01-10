@@ -7,7 +7,7 @@
 [Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#130)
 
 <pre class="devsite-disable-click-to-copy">
-<span class="kwd">struct</span> <span class="typ">fdio_flat_namespace</span> {
+<span class="kwd">struct</span> fdio_flat_namespace {
     <span class="typ">size_t</span> count;
     <span class="typ">zx_handle_t *</span> handle;
     <span class="typ">uint32_t *</span> type;

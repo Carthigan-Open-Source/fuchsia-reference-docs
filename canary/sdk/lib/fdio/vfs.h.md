@@ -292,7 +292,7 @@ bits compatible with POSIX stat
 [Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/vfs.h#77)
 
 <pre class="devsite-disable-click-to-copy">
-<span class="kwd">struct</span> <span class="typ">vdirent</span> {
+<span class="kwd">struct</span> vdirent {
     <span class="typ">uint64_t</span> ino;
     <span class="typ">uint8_t</span> size;
     <span class="typ">uint8_t</span> type;
@@ -305,7 +305,7 @@ bits compatible with POSIX stat
 [Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/vfs.h#31)
 
 <pre class="devsite-disable-click-to-copy">
-<span class="kwd">struct</span> <span class="typ">vnattr</span> {
+<span class="kwd">struct</span> vnattr {
     <span class="typ">uint32_t</span> valid;
     <span class="typ">uint32_t</span> mode;
     <span class="typ">uint64_t</span> inode;
