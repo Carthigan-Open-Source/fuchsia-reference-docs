@@ -1,3 +1,7 @@
+# Software delivery fx subcommands
+
+Command | Description
+------- | -----------
 [add-update-source](../cmd/add-update-source.md) | register dev host as target's update source
 [build-push](../cmd/build-push.md) | DEPRECATED! build Fuchsia and push to device
 [is-package-server-running](../cmd/is-package-server-running.md) | check if the package server is running

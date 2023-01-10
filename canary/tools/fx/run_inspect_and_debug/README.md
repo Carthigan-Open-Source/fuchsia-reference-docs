@@ -1,3 +1,7 @@
+# Run, inspect and debug fx subcommands
+
+Command | Description
+------- | -----------
 [bootfs-size-report](../cmd/bootfs-size-report.md) | produce an uncompressed size report from a ZBI
 [host-tool](../cmd/host-tool.md) | run a host tool produced by the build
 [klog](../cmd/klog.md) | listen for kernel logs
