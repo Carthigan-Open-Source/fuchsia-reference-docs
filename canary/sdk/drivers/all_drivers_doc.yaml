@@ -623,19 +623,6 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: ethernet
-  path: //src/connectivity/ethernet/drivers/ethernet
-  short_description: Ethernet implementation core driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Ethernet
-  - Networking
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
   name: netdevice-migration
   path: //src/connectivity/ethernet/drivers/ethernet/netdevice-migration
   short_description: Shim driver for migration from core ethernet to core network
@@ -1391,20 +1378,6 @@ drivers_documentation:
   name: dwmac
   path: //src/connectivity/ethernet/drivers/dwmac
   short_description: Designware ethernet MAC driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Ethernet
-  - Networking
-  - Test
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: ethertap
-  path: //src/connectivity/ethernet/drivers/ethertap
-  short_description: Ethernet TAP test driver
   supported_system_configurations: []
 - areas:
   - Connectivity
