@@ -32,7 +32,6 @@ Command | Category | Description
 [cp](cmd/cp.md) | [Device management](device_management/README.md) | copy a file to/from a target device
 [create](cmd/create.md) | [Source tree](source_tree/README.md) | Scaffold new projects
 [doc-checker](cmd/doc-checker.md) | [Code submission and review](code_submission_and_review/README.md) | Check the markdown documentation using a variety of checks.
-[emu-remote](cmd/emu-remote.md) | [Other](other/README.md) | Remotely run emulator
 [exec](cmd/exec.md) | [Other](other/README.md) | read the current build config, then exec
 [fargo](cmd/fargo.md) | [Build](build/README.md) | Fargo is a prototype Fuchsia-specific wrapper around Cargo
 [fetch-build-artifacts](cmd/fetch-build-artifacts.md) | [Build](build/README.md) | TODO(fxbug.dev/60881): under construction.
