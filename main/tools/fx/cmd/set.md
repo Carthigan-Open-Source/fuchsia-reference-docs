@@ -115,11 +115,11 @@ optional arguments:
 
 Example:
 
-  $ fx set core.x64 --with //bundles:tests
+  $ fx set core.x64 --with //bundles/tests
   -> build directory: out/default
      board: //boards/x64.gni
      product: //products/core.gni
-     universe: //bundles:tests (all test packages)
+     universe: //bundles/tests (all test packages)
 ```
 
 [set source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/set)
