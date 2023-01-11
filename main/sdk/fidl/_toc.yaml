@@ -1,9 +1,9 @@
 toc:
 - versioning:
     library_name: fidl
-    versions: ["HEAD", "7", "8", "9", "10"]
+    versions: ["HEAD", "7", "8", "9", "10", "11"]
     selector_label: API Level
-    default_version: "10"
+    default_version: "11"
 - title: Overview
   path: /reference/fidl/README.md
 - title: API
@@ -335,6 +335,9 @@ toc:
   - title: fuchsia.thermal
     path: /reference/fidl/fuchsia.thermal
     version_added: "7"
+  - title: fuchsia.tracing
+    path: /reference/fidl/fuchsia.tracing
+    version_added: "11"
   - title: fuchsia.tracing.perfetto
     path: /reference/fidl/fuchsia.tracing.perfetto
     version_added: "8"

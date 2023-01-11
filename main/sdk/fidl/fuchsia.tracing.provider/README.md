@@ -9,12 +9,36 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=23)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=30)*
 <p>The provider interface which applications must implement and register
 with the <code>TraceRegistry</code> to participate in tracing.</p>
 <p>See //zircon/system/ulib/trace-provider/ for a C++ implementation of
 this interface which can easily be configured by an application.</p>
 
+
+### GetKnownCategories {#Provider.GetKnownCategories}
+
+<p>Gets the trace categories that might be produced by this provider.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+
+
+
+#### Request {#Provider.GetKnownCategories_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Provider.GetKnownCategories_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>categories</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.tracing/'>fuchsia.tracing</a>/<a class='link' href='../fuchsia.tracing/#KnownCategory'>KnownCategory</a>&gt;[5000]</code>
+            </td>
+        </tr>
+</table>
 
 ### Initialize {#Provider.Initialize}
 
@@ -93,7 +117,7 @@ finished.</p>
 
 
 ## Registry {#Registry}
-*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=70)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=83)*
 <p>The service which trace providers use to register themselves with
 the tracing system.
 Note that one property of this interface is that once registration is made
@@ -197,7 +221,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
 ## **STRUCTS**
 
 ### ProviderConfig [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProviderConfig data-text="ProviderConfig"}
-*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=129)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=149)*
 <p>Trace provider configuration.</p>
 
 <table>
@@ -205,9 +229,9 @@ provider. Both of these are used in logging and diagnostic messages.</p>
         <tr id="ProviderConfig.buffering_mode">
             <td><code>buffering_mode</code></td>
             <td>
-                <code><a class='link' href='#BufferingMode'>BufferingMode</a></code>
+                <code><a class='link' href='../fuchsia.tracing/'>fuchsia.tracing</a>/<a class='link' href='../fuchsia.tracing/#BufferingMode'>BufferingMode</a></code>
             </td>
-            <td><p><code>buffering_mode</code> specifies what happens when the buffer fills.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
             <td>No default</td>
         </tr>
@@ -235,16 +259,16 @@ any in-flight trace data.</p>
         <tr id="ProviderConfig.categories">
             <td><code>categories</code></td>
             <td>
-                <code>vector&lt;string&gt;[100]</code>
+                <code>vector&lt;string&gt;[5000]</code>
             </td>
-            <td><p>What trace categories to collect data for.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
             <td>No default</td>
         </tr>
 </table>
 
 ### StartOptions  {#StartOptions data-text="StartOptions"}
-*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=180)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=208)*
 <p>Additional options to control tracing at start.</p>
 
 <table>
@@ -252,146 +276,25 @@ any in-flight trace data.</p>
         <tr id="StartOptions.buffer_disposition">
             <td><code>buffer_disposition</code></td>
             <td>
-                <code><a class='link' href='#BufferDisposition'>BufferDisposition</a></code>
+                <code><a class='link' href='../fuchsia.tracing/'>fuchsia.tracing</a>/<a class='link' href='../fuchsia.tracing/#BufferDisposition'>BufferDisposition</a></code>
             </td>
-            <td><p>Whether and how to clear the buffer when starting data collection.
-This allows, for example, multiple Start/Stop trace runs to be
-collected in the same buffer.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
             <td>No default</td>
         </tr>
         <tr id="StartOptions.additional_categories">
             <td><code>additional_categories</code></td>
             <td>
-                <code>vector&lt;string&gt;[100]</code>
+                <code>vector&lt;string&gt;[5000]</code>
             </td>
-            <td><p>The trace categories to add to the initial set provided in
-<code>ProviderConfig</code>.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
             <td>No default</td>
         </tr>
 </table>
 
 
-## **ENUMS**
-
-### BufferDisposition [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BufferDisposition data-text="BufferDisposition"}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=154)*
-<p>Choices for clearing/retaining trace buffer contents at Start.
-A brief summary of buffer contents:
-The trace buffer is divided into two main pieces: durable and non-durable.
-The durable portion contains things like the string and thread data for
-their respective references (trace_encoded_string_ref_t and
-trace_encoded_thread_ref_t). The non-durable portion contains the rest of
-the trace data like events); this is the portion that, for example, is
-discarded in circular buffering mode when the (non-durable) buffer fills.</p>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="BufferDisposition.CLEAR_ENTIRE">
-<td><h3 id="BufferDisposition.CLEAR_ENTIRE" class="add-link hide-from-toc">CLEAR_ENTIRE</h3></td>
-            <td><code>1</code></td>
-            <td><p>Clear the entire buffer, including durable buffer contents.
-N.B. If this is done mid-session, then string and thread references
-from prior to this point will become invalid - the underlying data
-will be gone. To prevent this save buffer contents before clearing.</p>
-<p>This is typically used when buffer contents were saved after the
-preceding Stop.</p>
-</td>
-        </tr>
-        <tr id="BufferDisposition.CLEAR_NONDURABLE">
-<td><h3 id="BufferDisposition.CLEAR_NONDURABLE" class="add-link hide-from-toc">CLEAR_NONDURABLE</h3></td>
-            <td><code>2</code></td>
-            <td><p>Clear the non-durable portion of the buffer, retaining the durable
-portion.</p>
-<p>This is typically used when buffer contents were not saved after the
-preceding Stop and the current contents are to be discarded.</p>
-</td>
-        </tr>
-        <tr id="BufferDisposition.RETAIN">
-<td><h3 id="BufferDisposition.RETAIN" class="add-link hide-from-toc">RETAIN</h3></td>
-            <td><code>3</code></td>
-            <td><p>Retain buffer contents. New trace data is added where the previous
-trace run left off.</p>
-<p>This is typically used when buffer contents were not saved after the
-preceding Stop and the current contents are to be retained.</p>
-</td>
-        </tr>
-</table>
-
-### BufferingMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BufferingMode data-text="BufferingMode"}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=103)*
-<p>The trace buffering mode.</p>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="BufferingMode.ONESHOT">
-<td><h3 id="BufferingMode.ONESHOT" class="add-link hide-from-toc">ONESHOT</h3></td>
-            <td><code>1</code></td>
-            <td><p>In oneshot mode there is only one buffer that is not reused. When the
-buffer fills the provider just keeps dropping records, keeping a count,
-and then when tracing stops the header is updated to record final
-state.</p>
-</td>
-        </tr>
-        <tr id="BufferingMode.CIRCULAR">
-<td><h3 id="BufferingMode.CIRCULAR" class="add-link hide-from-toc">CIRCULAR</h3></td>
-            <td><code>2</code></td>
-            <td><p>In circular mode, the buffer is continually written to until tracing
-stops. When the buffer fills older records are discarded as needed.</p>
-</td>
-        </tr>
-        <tr id="BufferingMode.STREAMING">
-<td><h3 id="BufferingMode.STREAMING" class="add-link hide-from-toc">STREAMING</h3></td>
-            <td><code>3</code></td>
-            <td><p>In streaming mode, the buffer is effectively split into two pieces.
-When one half of the buffer fills the provider notifies the trace
-manager via the provided fifo, and then starts filling the other half
-of the buffer. When the buffer is saved, the manager responds via the
-provided fifo. If trace manager hasn't saved the buffer in time, and
-the other buffer fills, then the provider is required to drop records
-until space becomes available.</p>
-</td>
-        </tr>
-</table>
 
 
 
 
-
-## **CONSTANTS**
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
-        <tr id="MAX_CATEGORY_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=16">MAX_CATEGORY_NAME_LENGTH</a></td>
-                <td>
-                    <code>100</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The maximum length of a category name.</p>
-</td>
-        </tr>
-        <tr id="MAX_NUM_CATEGORIES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=13">MAX_NUM_CATEGORIES</a></td>
-                <td>
-                    <code>100</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The maximum number of categories supported.</p>
-</td>
-        </tr>
-        <tr id="MAX_PROVIDER_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=10">MAX_PROVIDER_NAME_LENGTH</a></td>
-                <td>
-                    <code>100</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The maximum length of a provider's name.</p>
-</td>
-        </tr>
-</table>
