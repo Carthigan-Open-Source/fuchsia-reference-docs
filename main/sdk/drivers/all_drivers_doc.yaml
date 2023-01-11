@@ -2270,13 +2270,14 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Misc
-  families: []
+  families:
+  - Meson
   manufacturer: AMLogic
   models:
   - A5
-  name: aml-mailbox
-  path: //src/devices/mailbox/drivers/aml-mailbox
-  short_description: AMLogic MailBox driver
+  name: aml-fifo-mailbox
+  path: //src/devices/mailbox/drivers/aml-fifo-mailbox
+  short_description: AMLogic MailBox driver(Fifo)
   supported_system_configurations: []
 - areas:
   - Misc
