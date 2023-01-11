@@ -2,6 +2,45 @@
 
 [Header source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/fdio.h)
 
+## fdio_t typedef {:#fdio_t}
+
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/fdio.h#18)
+
+<pre class="devsite-disable-click-to-copy">
+<span class="kwd">typedef</span> <span class="typ">struct fdio</span> <span class="typ">fdio_t</span>;
+</pre>
+
+An opaque structure that represents the object to which a file descriptor
+refers.
+
+WARNING: These interfaces exist to allow integration of fdio file descriptors with handle-centric
+message loops.  If used incorrectly they can seriously mess up the state of fdio, fds, etc.
+
+
+## zxio_t typedef {:#zxio_t}
+
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/fdio.h#46)
+
+<pre class="devsite-disable-click-to-copy">
+<span class="kwd">typedef</span> <span class="typ">struct zxio_tag</span> <span class="typ">zxio_t</span>;
+</pre>
+
+Access the `zxio_t` field within an `fdio_t`.
+
+
+## zxio_storage_t typedef {:#zxio_storage_t}
+
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/fdio.h#101)
+
+<pre class="devsite-disable-click-to-copy">
+<span class="kwd">typedef</span> <span class="typ">struct zxio_storage</span> <span class="typ">zxio_storage_t</span>;
+</pre>
+
+Storage for a ZXIO object.
+
+See `lib/zxio/ops.h` for more information.
+
+
 ## fdio_bind_to_fd(…) {:#fdio_bind_to_fd}
 
 [Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/fdio.h#65)

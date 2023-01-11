@@ -287,6 +287,24 @@ bits compatible with POSIX stat
 </pre>
 
 
+## vnattr_t typedef {:#vnattr_t}
+
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/vfs.h#31)
+
+<pre class="devsite-disable-click-to-copy">
+<span class="kwd">typedef</span> <span class="typ">struct vnattr</span> <span class="typ">vnattr_t</span>;
+</pre>
+
+
+## vdirent_t typedef {:#vdirent_t}
+
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/vfs.h#77)
+
+<pre class="devsite-disable-click-to-copy">
+<span class="kwd">typedef</span> <span class="typ">struct vdirent</span> <span class="typ">vdirent_t</span>;
+</pre>
+
+
 ## vdirent struct {:#vdirent}
 
 [Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/vfs.h#77)

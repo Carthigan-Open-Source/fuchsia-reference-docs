@@ -161,6 +161,17 @@ Clones the process-global UTC clock into the spawned process.
 
 Clones all of the above into the spawned process.
 
+## fdio_spawn_action_t typedef {:#fdio_spawn_action_t}
+
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/spawn.h#188)
+
+<pre class="devsite-disable-click-to-copy">
+<span class="kwd">typedef</span> <span class="typ">struct fdio_spawn_action</span> <span class="typ">fdio_spawn_action_t</span>;
+</pre>
+
+Instructs `fdio_spawn_etc` which actions to take.
+
+
 ## fdio_spawn_action struct {:#fdio_spawn_action}
 
 [Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/spawn.h#189)
