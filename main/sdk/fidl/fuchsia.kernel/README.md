@@ -194,6 +194,37 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
         </tr>
 </table>
 
+## EnergyInfoResource {#EnergyInfoResource}
+*Defined in [fuchsia.kernel/energy-info-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/energy-info-resource.fidl;l=12)*
+<p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
+<code>ZX_RSRC_SYSTEM_ENERGY_INFO_BASE</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### Get {#EnergyInfoResource.Get}
+
+<p>Get an EnergyInfo resource handle.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#EnergyInfoResource.Get_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#EnergyInfoResource.Get_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr>
+</table>
+
 ## HypervisorResource {#HypervisorResource}
 *Defined in [fuchsia.kernel/hypervisor-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/hypervisor-resource.fidl;l=10)*
 <p>Protocol for providing the hypervisor resource.</p>
