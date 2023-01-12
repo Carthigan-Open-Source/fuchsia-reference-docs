@@ -2281,6 +2281,17 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Misc
+  families:
+  - Meson
+  manufacturer: AMLogic
+  models:
+  - A1
+  name: aml-pl-mailbox
+  path: //src/devices/mailbox/drivers/aml-pl-mailbox
+  short_description: AMLogic MailBox driver(Progarmmable Logic)
+  supported_system_configurations: []
+- areas:
+  - Misc
   families: []
   manufacturer: ''
   models: []
