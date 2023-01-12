@@ -2,6 +2,46 @@
 
 [Header source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h)
 
+## fdio_ns_t typedef {:#fdio_ns_t}
+
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#15)
+
+<pre class="devsite-disable-click-to-copy">
+<span class="kwd">typedef</span> <span class="typ">struct fdio_namespace</span> <span class="typ">fdio_ns_t</span>;
+</pre>
+
+
+## zxio_ops_t typedef {:#zxio_ops_t}
+
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#16)
+
+<pre class="devsite-disable-click-to-copy">
+<span class="kwd">typedef</span> <span class="typ">struct zxio_ops</span> <span class="typ">zxio_ops_t</span>;
+</pre>
+
+
+## fdio_open_local_func_t typedef {:#fdio_open_local_func_t}
+
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#30)
+
+<pre class="devsite-disable-click-to-copy">
+<span class="kwd">typedef</span> <span class="typ">zx_status_t (*)(zxio_storage_t *, void *, const zxio_ops_t **)</span> <span class="typ">fdio_open_local_func_t</span>;
+</pre>
+
+Callback function for the `fdio_ns_bind_local` function.
+
+
+## fdio_flat_namespace_t typedef {:#fdio_flat_namespace_t}
+
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#130)
+
+<pre class="devsite-disable-click-to-copy">
+<span class="kwd">typedef</span> <span class="typ">struct fdio_flat_namespace</span> <span class="typ">fdio_flat_namespace_t</span>;
+</pre>
+
+Contains parallel arrays of handles, path names, and types.
+
+
 ## fdio_flat_namespace struct {:#fdio_flat_namespace}
 
 [Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#130)

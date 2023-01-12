@@ -33,6 +33,15 @@ that already exist.
 This event occurs, once, when `fdio_watch_directory()` runs out of existing files and has to
 start waiting for new files to be added.
 
+## watchdir_func_t typedef {:#watchdir_func_t}
+
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/watcher.h#14)
+
+<pre class="devsite-disable-click-to-copy">
+<span class="kwd">typedef</span> <span class="typ">zx_status_t (*)(int, int, const char *, void *)</span> <span class="typ">watchdir_func_t</span>;
+</pre>
+
+
 ## fdio_watch_directory(…) {:#fdio_watch_directory}
 
 [Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/watcher.h#38)

@@ -241,6 +241,20 @@ other processes:
   - [fdio_watch_directory(…)](watcher.h.md#fdio_watch_directory)
   - [fdio_zxio_create(…)](fdio.h.md#fdio_zxio_create)
 
+## Typedefs and aliases
+
+  - [fdio_flat_namespace_t](namespace.h.md#fdio_flat_namespace_t)
+  - [fdio_ns_t](namespace.h.md#fdio_ns_t)
+  - [fdio_open_local_func_t](namespace.h.md#fdio_open_local_func_t)
+  - [fdio_spawn_action_t](spawn.h.md#fdio_spawn_action_t)
+  - [fdio_t](fdio.h.md#fdio_t)
+  - [vdirent_t](vfs.h.md#vdirent_t)
+  - [vnattr_t](vfs.h.md#vnattr_t)
+  - [watchdir_func_t](watcher.h.md#watchdir_func_t)
+  - [zxio_ops_t](namespace.h.md#zxio_ops_t)
+  - [zxio_storage_t](fdio.h.md#zxio_storage_t)
+  - [zxio_t](fdio.h.md#zxio_t)
+
 ## Macros
 
   - [ATTR_ATIME](vfs.h.md#ATTR_ATIME)
