@@ -461,6 +461,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.tracing/index">fuchsia.tracing</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.tracing.perfetto/index">fuchsia.tracing.perfetto</a></td>
     <td> Library providing methods for connecting Perfetto clients to a system
  tracing service.
