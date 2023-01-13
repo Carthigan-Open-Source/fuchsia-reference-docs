@@ -3785,6 +3785,7 @@ drivers_documentation:
   manufacturer: AMLogic
   models:
   - A5
+  - A1
   name: aml-dsp
   path: //src/media/audio/drivers/aml-dsp
   short_description: AMLogic Dsp driver
