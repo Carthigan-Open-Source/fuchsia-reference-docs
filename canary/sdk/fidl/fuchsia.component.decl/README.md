@@ -477,7 +477,7 @@ following characters: [a-z0-9-_.].</p>
                 <code><a class='link' href='#StartupMode'>StartupMode</a></code>
             </td>
             <td><p>The startup mode for the component instance.</p>
-<p>May be unset, in which case defaults to 'LAZY'.</p>
+<p>Must be set.</p>
 </td>
         </tr>
         <tr id="Child.environment">
