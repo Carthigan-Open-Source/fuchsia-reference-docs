@@ -100,8 +100,8 @@ in more than <code>MAX_ANNOTATIONS_PER_ELEMENT</code> annotations existing.</li>
 
 ### WatchAnnotations {#AnnotationController.WatchAnnotations}
 
-<p>Returns annotations when they have changed, or when this method is
-called by the client for the first time.</p>
+<p>Returns the full set of <code>Annotations</code> when one or more of them have changed, or
+when this method is called by the client for the first time.</p>
 <p>This operation does not block other requests from the client, but only one
 <code>WatchAnnotations</code> request at a time can be made on a connection. If the
 client makes a second <code>WatchAnnotations</code> request before waiting for the
@@ -226,8 +226,8 @@ in more than <code>MAX_ANNOTATIONS_PER_ELEMENT</code> annotations existing.</li>
 
 ### WatchAnnotations {#Controller.WatchAnnotations}
 
-<p>Returns annotations when they have changed, or when this method is
-called by the client for the first time.</p>
+<p>Returns the full set of <code>Annotations</code> when one or more of them have changed, or
+when this method is called by the client for the first time.</p>
 <p>This operation does not block other requests from the client, but only one
 <code>WatchAnnotations</code> request at a time can be made on a connection. If the
 client makes a second <code>WatchAnnotations</code> request before waiting for the
