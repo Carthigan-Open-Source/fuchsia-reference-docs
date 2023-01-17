@@ -29,7 +29,7 @@ toc:
   path: /reference/tools/fx/cmd/extract-pprof.md
 - title: "fidlcat"
   path: /reference/tools/fx/cmd/fidlcat.md
-- title: "fuzz"
+- title: "DEPRECATED! fuzz"
   path: /reference/tools/fx/cmd/fuzz.md
 - title: "gdb"
   path: /reference/tools/fx/cmd/gdb.md
