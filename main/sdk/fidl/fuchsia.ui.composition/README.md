@@ -822,11 +822,11 @@ the parent View, the user expects to interact with the child's Content.</p>
 
 ### SetImageBlendingFunction {#Flatland.SetImageBlendingFunction}
 
-<p>Determines the blend function to use when rendering the image specified by
-|image_id|. The image must be a valid image that was previously created with
-a call to |CreateImage|. For details on the different blend functions that are
-available, please refer to the BlendMode enum. If this function is not called,
-then the default blendmode is BlendMode::SRC.</p>
+<p>Determines the blend function to use when rendering the content specified by
+|image_id|. |image_id| must be a valid ContentId associated to a transform through
+a call to |CreateImage| or |CreateFilledRect|. For details on the different blend functions
+that are available, please refer to the BlendMode enum. If this function is not called, then
+the default blendmode is BlendMode::SRC.</p>
 
 
 
