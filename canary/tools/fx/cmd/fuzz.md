@@ -1,9 +1,11 @@
-# fx fuzz
+# DEPRECATED! fx fuzz
 
-run a fuzz test on target a device
+DEPRECATED! run a fuzz test on target a device
 
 ```none
 usage: fx fuzz [subcommand] [...]
+
+Deprecated: This command is deprecated as it only works with v1 fuzzers.
 
 For specific subcommand info, run "fx fuzz help".
 ```
