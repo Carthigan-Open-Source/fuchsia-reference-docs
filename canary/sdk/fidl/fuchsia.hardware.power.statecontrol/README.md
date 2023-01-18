@@ -421,7 +421,7 @@ Type: <code>uint32</code>
 ### SystemPowerState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SystemPowerState data-text="SystemPowerState"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=11)*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=9)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -640,13 +640,5 @@ Type: <code>uint8</code>
             <td><p>The maxium number of seconds the server will wait for responses from all RebootMethodsWatchers
 before changing the system power state.</p>
 </td>
-        </tr>
-        <tr id="MAX_SYSTEM_POWER_STATES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=21">MAX_SYSTEM_POWER_STATES</a></td>
-                <td>
-                    <code>8</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
         </tr>
 </table>
