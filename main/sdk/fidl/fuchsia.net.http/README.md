@@ -10,15 +10,15 @@
 
 ## Loader {#Loader}
 *Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=122)*
-<p>An HTTP loader.</p>
-<p>The loader can service many HTTP requests concurrently. The loader tracks
+<p>An HTTP and HTTPS loader.</p>
+<p>The loader can service many HTTP or HTTPS requests concurrently. The loader tracks
 all the outstanding requests and will cancel them all if the client closes
 the loader interface.</p>
 
 
 ### Fetch {#Loader.Fetch}
 
-<p>Initiate the given HTTP request, follow redirects, and return the final
+<p>Initiate the given HTTP or HTTPS request, follow redirects, and return the final
 response.</p>
 <p>The loader will follow redirects (up to an implementation-defined limit)
 and return the final response as a reply to this message. To cancel the
@@ -54,7 +54,7 @@ request, either close the loader interface or close the peer to the
 
 ### Start {#Loader.Start}
 
-<p>Initiate the given HTTP request and return all intermediate responses to
+<p>Initiate the given HTTP or HTTPS request and return all intermediate responses to
 the given client.</p>
 <p>Unlike <code>Fetch</code>, <code>Start</code> does not automatically follow all redirects.
 Instead, each individual response along the redirect chain is delivered
