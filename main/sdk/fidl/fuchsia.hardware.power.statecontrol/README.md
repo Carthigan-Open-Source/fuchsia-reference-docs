@@ -418,55 +418,6 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### SystemPowerState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SystemPowerState data-text="SystemPowerState"}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=9)*
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="SystemPowerState.FULLY_ON">
-<td><h3 id="SystemPowerState.FULLY_ON" class="add-link hide-from-toc">FULLY_ON</h3></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr>
-        <tr id="SystemPowerState.REBOOT">
-<td><h3 id="SystemPowerState.REBOOT" class="add-link hide-from-toc">REBOOT</h3></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr>
-        <tr id="SystemPowerState.REBOOT_BOOTLOADER">
-<td><h3 id="SystemPowerState.REBOOT_BOOTLOADER" class="add-link hide-from-toc">REBOOT_BOOTLOADER</h3></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr>
-        <tr id="SystemPowerState.REBOOT_RECOVERY">
-<td><h3 id="SystemPowerState.REBOOT_RECOVERY" class="add-link hide-from-toc">REBOOT_RECOVERY</h3></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr>
-        <tr id="SystemPowerState.POWEROFF">
-<td><h3 id="SystemPowerState.POWEROFF" class="add-link hide-from-toc">POWEROFF</h3></td>
-            <td><code>5</code></td>
-            <td></td>
-        </tr>
-        <tr id="SystemPowerState.MEXEC">
-<td><h3 id="SystemPowerState.MEXEC" class="add-link hide-from-toc">MEXEC</h3></td>
-            <td><code>6</code></td>
-            <td></td>
-        </tr>
-        <tr id="SystemPowerState.SUSPEND_RAM">
-<td><h3 id="SystemPowerState.SUSPEND_RAM" class="add-link hide-from-toc">SUSPEND_RAM</h3></td>
-            <td><code>7</code></td>
-            <td></td>
-        </tr>
-        <tr id="SystemPowerState.REBOOT_KERNEL_INITIATED">
-<td><h3 id="SystemPowerState.REBOOT_KERNEL_INITIATED" class="add-link hide-from-toc">REBOOT_KERNEL_INITIATED</h3></td>
-            <td><code>8</code></td>
-            <td></td>
-        </tr>
-</table>
-
 
 
 ## **UNIONS**
