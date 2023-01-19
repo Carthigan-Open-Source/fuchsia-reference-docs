@@ -113,7 +113,7 @@ details.</p>
 <p>Adds an image resource to image pipe.</p>
 <p><code>buffer_collection_id</code> refers to the BufferCollectionToken instance that is
 registered via <code>AddBufferCollection()</code>. The underlying memory objects allocated
-are used to address to the image data. <code>buffer_collection_id</code> refers to the
+are used to address to the image data. <code>buffer_collection_index</code> refers to the
 index of the memory object allocated in BufferCollection.</p>
 <p><code>image_format</code> specifiies image properties. <code>coded_width</code> and <code>coded_height</code> are
 used to set image dimensions.</p>
