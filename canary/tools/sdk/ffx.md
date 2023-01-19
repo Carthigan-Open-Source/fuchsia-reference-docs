@@ -40,6 +40,7 @@ __Options:__
   --help            display usage information
 
 Built-in Commands:
+
   config            View and switch default and user configurations
   daemon            Interact with/control the ffx daemon
   schema            Print out ffx schema
@@ -100,5 +101,6 @@ ffx --machine json inspect show
 
 Note: There may be more commands available, use `ffx commands` for a complete list.
 See 'ffx <command> help' for more information on a specific command.
+
 ```
 
