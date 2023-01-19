@@ -6513,12 +6513,12 @@ specific cases where the client is talking to a known server.</p>
         <tr id="VmoFlags.SHARED_BUFFER">
 <td><h3 id="VmoFlags.SHARED_BUFFER" class="add-link hide-from-toc">SHARED_BUFFER</h3></td>
             <td>131072</td>
-            <td><p>Require an exact (non-cloned) handle to the underlying VMO. All
-clients using this flag would get a VMO with the same koid, and
-this VMO will reflect content and size changes as they are made
-to the underlying file.</p>
-<p>The request should fail if a handle to the exact VMO cannot be
-returned. May not be supplied with <code>PRIVATE_CLONE</code>.</p>
+            <td><p>Require a VMO that provides direct access to the contents of the
+file's underlying VMO. The request should fail if such a VMO
+cannot be provided. May not be supplied with <code>PRIVATE_CLONE</code>.</p>
+<p>The returned VMO may not be resizable even when <code>WRITE</code> access is
+requested. In this case, <a class='link' href='#File.Resize'>File.Resize</a> should be used to resize
+the file.</p>
 </td>
         </tr>
 </table>
