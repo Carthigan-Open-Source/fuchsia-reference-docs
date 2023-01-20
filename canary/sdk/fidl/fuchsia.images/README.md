@@ -164,11 +164,19 @@ BufferCollection bounds</li>
 ### PresentImage {#ImagePipe2.PresentImage}
 
 <p>Enqueues the specified image for presentation by the consumer.</p>
-<p>The <code>acquire_fences</code> are a set of fences which must all be signaled by the
-producer before the consumer presents the image.
-The <code>release_fences</code> are set of fences which must all be signaled by the
-consumer before it is safe for the producer to free or modify the image or re-use the
-acquire fences. The acquire fences are not unsignaled by the consumer.</p>
+<p>The <code>acquire_fences</code> are a set of fences which must all be signaled by
+the producer before the consumer presents the image.
+The <code>release_fences</code> are a set of fences which inform the producer that
+it's safe to free or modify the <code>image_id</code> image, and it's safe to
+re-use the fences in <code>acquire_fences</code>. The consumer must signal all the
+fences in <code>release_fences</code> after <code>image_id</code> is no longer being
+presented. The producer may reuse resources after any of the
+<code>release_fences</code> is signaled.</p>
+<p>This design allows a producer to distribute image processing across
+multiple threads / processes without unnecessary coordination delay.
+Each thread / process signals its own fence in <code>acquire_fences</code> when
+it's done rendering its piece of <code>image_id</code>, and waits on its own fence
+in <code>release_fences</code> to render new content in <code>image_id</code>.</p>
 <p><code>presentation_time</code> specifies the time on or after which the
 client would like the enqueued operations should take visible effect
 (light up pixels on the screen), expressed in nanoseconds in the

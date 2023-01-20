@@ -1720,18 +1720,13 @@ care to assign an IRK that consistent with the local bt-host identity.</p>
 <p>This field is always present.</p>
 </td>
         </tr>
-        <tr id="HostInfo.address">
-<td><h3 id="HostInfo.address" class="add-link hide-from-toc">3</h3></td>
-            <td><code>address</code></td>
+        <tr id="HostInfo.">
+<td><h3 id="HostInfo." class="add-link hide-from-toc">3</h3></td>
+            <td><code>RESERVED</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
+                <code></code>
             </td>
-            <td><p>The identity address - this is always the Public address of the host.</p>
-<h1>Deprecation</h1>
-<p>The <code>addresses</code> field provides more information about the host.</p>
-<p>This field is always present.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div>
-</td>
+            <td></td>
         </tr>
         <tr id="HostInfo.active">
 <td><h3 id="HostInfo.active" class="add-link hide-from-toc">4</h3></td>
@@ -1781,7 +1776,7 @@ LE physical channels.</p>
             <td><p>The addresses (LE and/or BR/EDR) associated with the host.</p>
 <p>The Public address is always reported first.</p>
 <p>This field is always present.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
         </tr>
 </table>
