@@ -845,7 +845,7 @@ corresponding client end right away.</li>
         <tr>
             <td><code>object_request</code></td>
             <td>
-                <code>handle&lt;channel&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -2044,7 +2044,7 @@ corresponding client end right away.</li>
         <tr>
             <td><code>object_request</code></td>
             <td>
-                <code>handle&lt;channel&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -2790,7 +2790,7 @@ corresponding client end right away.</li>
         <tr>
             <td><code>object_request</code></td>
             <td>
-                <code>handle&lt;channel&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -3476,7 +3476,7 @@ corresponding client end right away.</li>
         <tr>
             <td><code>object_request</code></td>
             <td>
-                <code>handle&lt;channel&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -4039,7 +4039,7 @@ corresponding client end right away.</li>
         <tr>
             <td><code>object_request</code></td>
             <td>
-                <code>handle&lt;channel&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
             </td>
         </tr>
 </table>
