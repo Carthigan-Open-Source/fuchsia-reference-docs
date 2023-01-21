@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Codec {#Codec}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=94)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=115)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_codec">[Audio Codec Interface]</a>.</p>
 
@@ -67,6 +67,7 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 ### GetInfo {#Codec.GetInfo}
 
 <p>Retrieves textual information about the codec.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 11</span></div>
 
 
 
@@ -90,6 +91,7 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 ### GetPlugDetectCapabilities {#Codec.GetPlugDetectCapabilities}
 
 <p>Retrieves Plug Detect Capabilities.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 11</span></div>
 
 
 
@@ -106,6 +108,30 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
             <td><code>plug_detect_capabilities</code></td>
             <td>
                 <code><a class='link' href='#PlugDetectCapabilities'>PlugDetectCapabilities</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetProperties {#Codec.GetProperties}
+
+<p>Retrieves top level static properties.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Codec.GetProperties_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Codec.GetProperties_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#CodecProperties'>CodecProperties</a></code>
             </td>
         </tr>
 </table>
@@ -1060,8 +1086,9 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 ## **STRUCTS**
 
 ### CodecInfo  {#CodecInfo data-text="CodecInfo"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=10)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=11)*
 <p>Textual information about the codec.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 11</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1095,7 +1122,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### Codec_GetDaiFormats_Response  {#Codec_GetDaiFormats_Response data-text="Codec_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=151)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=179)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1110,7 +1137,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### Codec_SetDaiFormat_Response  {#Codec_SetDaiFormat_Response data-text="Codec_SetDaiFormat_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=159)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=187)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1699,7 +1726,7 @@ Each element of the vector defines attributes of a single channel.</p>
 ### CodecFormatInfo  {#CodecFormatInfo data-text="CodecFormatInfo"}
 
 
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=68)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=89)*
 <p>Codec format information.</p>
 
 <table>
@@ -1742,6 +1769,63 @@ It may take some time for the hardware to get into fully stopped mode, for examp
 a power state change. This delay must be taken into account if playback/capture of samples
 after a 'Stop' command is not acceptable. Optional.
 If not included, the turn off delay is unknown.</p>
+</td>
+        </tr>
+</table>
+
+### CodecProperties  {#CodecProperties data-text="CodecProperties"}
+
+
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=23)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="CodecProperties.is_input">
+<td><h3 id="CodecProperties.is_input" class="add-link hide-from-toc">1</h3></td>
+            <td><code>is_input</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Codec type is input or output.
+If not included, then the codec may be used for both input and output.</p>
+</td>
+        </tr>
+        <tr id="CodecProperties.manufacturer">
+<td><h3 id="CodecProperties.manufacturer" class="add-link hide-from-toc">2</h3></td>
+            <td><code>manufacturer</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+            <td><p>UI string for the manufacturer name. If not included, the manufacturer is unspecified.</p>
+</td>
+        </tr>
+        <tr id="CodecProperties.product">
+<td><h3 id="CodecProperties.product" class="add-link hide-from-toc">3</h3></td>
+            <td><code>product</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+            <td><p>UI string for the product name. If not included, the product name is unspecified.</p>
+</td>
+        </tr>
+        <tr id="CodecProperties.unique_id">
+<td><h3 id="CodecProperties.unique_id" class="add-link hide-from-toc">4</h3></td>
+            <td><code>unique_id</code></td>
+            <td>
+                <code>string[16]</code>
+            </td>
+            <td><p>Unique identifier for the codec.
+If not included, there is no unique id for the Codec.</p>
+</td>
+        </tr>
+        <tr id="CodecProperties.plug_detect_capabilities">
+<td><h3 id="CodecProperties.plug_detect_capabilities" class="add-link hide-from-toc">5</h3></td>
+            <td><code>plug_detect_capabilities</code></td>
+            <td>
+                <code><a class='link' href='#PlugDetectCapabilities'>PlugDetectCapabilities</a></code>
+            </td>
+            <td><p>Plug Detect Capabilities. Required.</p>
 </td>
         </tr>
 </table>
@@ -2263,7 +2347,7 @@ notification updates to recover the hardware's clock.</p>
 ## **UNIONS**
 
 ### Codec_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Codec_GetDaiFormats_Result data-text="Codec_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=151)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=179)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Codec_GetDaiFormats_Result.response">
@@ -2285,7 +2369,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Codec_SetDaiFormat_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Codec_SetDaiFormat_Result data-text="Codec_SetDaiFormat_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=159)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=187)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Codec_SetDaiFormat_Result.response">

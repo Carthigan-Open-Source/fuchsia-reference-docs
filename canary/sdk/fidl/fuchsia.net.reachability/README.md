@@ -106,6 +106,28 @@ of external networks.</p>
             <td><p>Signifies whether internet reachability is available.</p>
 </td>
         </tr>
+        <tr id="Snapshot.gateway_reachable">
+<td><h3 id="Snapshot.gateway_reachable" class="add-link hide-from-toc">2</h3></td>
+            <td><code>gateway_reachable</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Indicates whether any default gateway is reachable at least via
+link layer.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+</td>
+        </tr>
+        <tr id="Snapshot.dns_active">
+<td><h3 id="Snapshot.dns_active" class="add-link hide-from-toc">3</h3></td>
+            <td><code>dns_active</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Indicates whether DNS services are functional via any configured
+network.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+</td>
+        </tr>
 </table>
 
 
