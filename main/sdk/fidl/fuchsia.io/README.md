@@ -6670,15 +6670,15 @@ definitions.</p>
 </td>
         </tr>
         <tr id="MODE_TYPE_BLOCK_DEVICE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=108">MODE_TYPE_BLOCK_DEVICE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=107">MODE_TYPE_BLOCK_DEVICE</a></td>
                 <td>
-                    <code>24576</code>
+                    <code>8192</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
         <tr id="MODE_TYPE_DIRECTORY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=107">MODE_TYPE_DIRECTORY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=108">MODE_TYPE_DIRECTORY</a></td>
                 <td>
                     <code>16384</code>
                 </td>
