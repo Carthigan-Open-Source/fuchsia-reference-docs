@@ -20,6 +20,9 @@ toc:
   - title: fuchsia.audio.effects
     path: /reference/fidl/fuchsia.audio.effects
     version_added: "7"
+  - title: fuchsia.auth
+    path: /reference/fidl/fuchsia.auth
+    version_added: "7"
   - title: fuchsia.auth.oldtokens
     path: /reference/fidl/fuchsia.auth.oldtokens
     version_added: "7"
@@ -268,6 +271,9 @@ toc:
     version_added: "7"
   - title: fuchsia.migration
     path: /reference/fidl/fuchsia.migration
+    version_added: "7"
+  - title: fuchsia.modular
+    path: /reference/fidl/fuchsia.modular
     version_added: "7"
   - title: fuchsia.net
     path: /reference/fidl/fuchsia.net
