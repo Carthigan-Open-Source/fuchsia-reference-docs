@@ -110,6 +110,9 @@ toc:
   - title: fuchsia.data
     path: /reference/fidl/fuchsia.data
     version_added: "7"
+  - title: fuchsia.debugdata
+    path: /reference/fidl/fuchsia.debugdata
+    version_added: "11"
   - title: fuchsia.developer.tiles
     path: /reference/fidl/fuchsia.developer.tiles
     version_added: "7"
@@ -137,6 +140,9 @@ toc:
   - title: fuchsia.fonts
     path: /reference/fidl/fuchsia.fonts
     version_added: "7"
+  - title: fuchsia.fs
+    path: /reference/fidl/fuchsia.fs
+    version_added: "11"
   - title: fuchsia.gpu.agis
     path: /reference/fidl/fuchsia.gpu.agis
     version_added: "9"
@@ -164,6 +170,9 @@ toc:
   - title: fuchsia.hardware.power.statecontrol
     path: /reference/fidl/fuchsia.hardware.power.statecontrol
     version_added: "7"
+  - title: fuchsia.hardware.pty
+    path: /reference/fidl/fuchsia.hardware.pty
+    version_added: "11"
   - title: fuchsia.hardware.radar
     path: /reference/fidl/fuchsia.hardware.radar
     version_added: "7"
@@ -287,12 +296,27 @@ toc:
   - title: fuchsia.net.mdns
     path: /reference/fidl/fuchsia.net.mdns
     version_added: "7"
+  - title: fuchsia.net.name
+    path: /reference/fidl/fuchsia.net.name
+    version_added: "11"
   - title: fuchsia.net.reachability
     path: /reference/fidl/fuchsia.net.reachability
     version_added: "8"
   - title: fuchsia.net.routes
     path: /reference/fidl/fuchsia.net.routes
     version_added: "7"
+  - title: fuchsia.posix
+    path: /reference/fidl/fuchsia.posix
+    version_added: "11"
+  - title: fuchsia.posix.socket
+    path: /reference/fidl/fuchsia.posix.socket
+    version_added: "11"
+  - title: fuchsia.posix.socket.packet
+    path: /reference/fidl/fuchsia.posix.socket.packet
+    version_added: "11"
+  - title: fuchsia.posix.socket.raw
+    path: /reference/fidl/fuchsia.posix.socket.raw
+    version_added: "11"
   - title: fuchsia.power.clientlevel
     path: /reference/fidl/fuchsia.power.clientlevel
     version_added: "7"
@@ -428,6 +452,9 @@ toc:
   - title: fuchsia.version
     path: /reference/fidl/fuchsia.version
     version_added: "9"
+  - title: fuchsia.vulkan.loader
+    path: /reference/fidl/fuchsia.vulkan.loader
+    version_added: "11"
   - title: fuchsia.weave
     path: /reference/fidl/fuchsia.weave
     version_added: "7"
