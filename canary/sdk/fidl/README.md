@@ -25,6 +25,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.auth/index">fuchsia.auth</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.auth.oldtokens/index">fuchsia.auth.oldtokens</a></td>
     <td></td>
 </tr>
@@ -369,6 +373,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.migration/index">fuchsia.migration</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.modular/index">fuchsia.modular</a></td>
     <td></td>
 </tr>
 <tr>
