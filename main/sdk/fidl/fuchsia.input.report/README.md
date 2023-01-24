@@ -246,7 +246,7 @@ again will return ZX_ERR_ALREADY_BOUND.</p>
 </table>
 
 ### DeviceInfo  {#DeviceInfo data-text="DeviceInfo"}
-*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=12)*
+*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=14)*
 <p>DeviceInfo provides more information about the device and lets a client
 distinguish between devices (e.g between two touchscreens that come from
 different vendors). If the device is a HID device, then the id information
@@ -278,6 +278,16 @@ assign sensible ids.</p>
                 <code>uint32</code>
             </td>
             <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="DeviceInfo.polling_rate">
+            <td><code>polling_rate</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>polling rate if applicable in usec</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1081,7 +1091,7 @@ intended and valid (e.g. a pointing touch)</p>
 ### DeviceDescriptor  {#DeviceDescriptor data-text="DeviceDescriptor"}
 
 
-*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=21)*
+*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=27)*
 <p><code>DeviceDescriptor</code> describes a physical input device. Some physical devices may
 send multiple types of reports (E.g: a physical touchscreen can send touch and
 stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).</p>
@@ -1554,7 +1564,7 @@ The main use of position is from virtual mice like over VNC.</p>
 ### OutputDescriptor  {#OutputDescriptor data-text="OutputDescriptor"}
 
 
-*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=46)*
+*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=52)*
 <p>Describes the output reports that a physical input device will accept.
 Output information typically represents device output to the user
 (E.g: LEDs, tactile feedback, etc).</p>
