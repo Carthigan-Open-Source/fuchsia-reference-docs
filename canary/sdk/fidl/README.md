@@ -147,6 +147,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.debugdata/index">fuchsia.debugdata</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.developer.tiles/index">fuchsia.developer.tiles</a></td>
     <td></td>
 </tr>
@@ -180,6 +184,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.fonts/index">fuchsia.fonts</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.fs/index">fuchsia.fs</a></td>
     <td></td>
 </tr>
 <tr>
@@ -218,6 +226,13 @@
 <tr>
     <td><a href="fuchsia.hardware.power.statecontrol/index">fuchsia.hardware.power.statecontrol</a></td>
     <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.pty/index">fuchsia.hardware.pty</a></td>
+    <td> A PTY (pseudoterminal) emulates terminal devices, with a "server" side
+ (which represents the keyboard+monitor side of the terminal and is obtained
+ by opening /dev/misc/ptmx) and a number of "client" sides which are obtained
+ by calling `OpenClient`.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.radar/index">fuchsia.hardware.radar</a></td>
@@ -396,11 +411,31 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.net.name/index">fuchsia.net.name</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.net.reachability/index">fuchsia.net.reachability</a></td>
     <td></td>
 </tr>
 <tr>
     <td><a href="fuchsia.net.routes/index">fuchsia.net.routes</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.posix/index">fuchsia.posix</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.posix.socket/index">fuchsia.posix.socket</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.posix.socket.packet/index">fuchsia.posix.socket.packet</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.posix.socket.raw/index">fuchsia.posix.socket.raw</a></td>
     <td></td>
 </tr>
 <tr>
@@ -618,6 +653,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.version/index">fuchsia.version</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.vulkan.loader/index">fuchsia.vulkan.loader</a></td>
     <td></td>
 </tr>
 <tr>
