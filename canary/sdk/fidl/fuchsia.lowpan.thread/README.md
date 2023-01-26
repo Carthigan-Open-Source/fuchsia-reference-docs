@@ -159,6 +159,109 @@ does not support this protocol.</li>
 </table>
 
 
+## Feature {#Feature}
+*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=53)*
+<p>Protocol for fetching and updating the OpenThread feature configuration
+for a specific LoWPAN interface.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+
+
+### GetFeatureConfig {#Feature.GetFeatureConfig}
+
+<p>Returns the current OpenThread feature configuration for this
+interface.</p>
+<p>A unset field in the returned value means that feature is not
+supported.</p>
+
+
+
+#### Request {#Feature.GetFeatureConfig_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Feature.GetFeatureConfig_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#FeatureConfig'>FeatureConfig</a></code>
+            </td>
+        </tr>
+</table>
+
+### UpdateFeatureConfig {#Feature.UpdateFeatureConfig}
+
+<p>Updates the current OpenThread feature configuration for this
+interface.</p>
+<p>Any unset field in <code>config</code> will leave that field unchanged.</p>
+
+
+
+#### Request {#Feature.UpdateFeatureConfig_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#FeatureConfig'>FeatureConfig</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Feature.UpdateFeatureConfig_Response}
+
+&lt;EMPTY&gt;
+
+## FeatureConnector {#FeatureConnector}
+*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=27)*
+<p>Protocol for connecting to <a class='link' href='#Feature'>Feature</a> on a LoWPAN device.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+
+
+### Connect {#FeatureConnector.Connect}
+
+<p>Connects to the <a class='link' href='#Feature'>Feature</a> protocol on the
+named LoWPAN device.</p>
+<p>The name of the interface can be learned by calling
+<a class='link' href='../fuchsia.lowpan/'>fuchsia.lowpan</a>/<a class='link' href='../fuchsia.lowpan/#Lookup.GetDevices'>Lookup.GetDevices</a>.</p>
+<p>If there is an error in processing this request
+the given channel is closed and an epitaph code used
+to describe the reason for the failure:</p>
+<ul>
+<li><code>ZX_ERR_INVALID_ARGUMENT</code>: The given interface name
+was not formatted correctly or otherwise invalid.</li>
+<li><code>ZX_ERR_NOT_FOUND</code>: No interface was found with the
+given name.</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code>: The interface exists but
+does not support this protocol.</li>
+</ul>
+
+
+
+#### Request {#FeatureConnector.Connect_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.lowpan/'>fuchsia.lowpan</a>/<a class='link' href='../fuchsia.lowpan/#InterfaceName'>InterfaceName</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>server_end</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Feature'>Feature</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
 ## Meshcop {#Meshcop}
 *Defined in [fuchsia.lowpan.thread/meshcop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/meshcop.fidl;l=34)*
 <p>Methods associated with the Mesh Commissioning Protocol (Meshcop).</p>
@@ -282,6 +385,48 @@ key and key/value separator byte.</p>
 </table>
 
 
+
+## **TABLES**
+
+### FeatureConfig  {#FeatureConfig data-text="FeatureConfig"}
+
+
+*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=13)*
+<p>OpenThread feature configuration.</p>
+<p>This table describes what OpenThread features are enabled or disabled
+for a given interface. See the <a class='link' href='#Feature'>Feature</a> protocol for more information.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="FeatureConfig.trel_enabled">
+<td><h3 id="FeatureConfig.trel_enabled" class="add-link hide-from-toc">1</h3></td>
+            <td><code>trel_enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Determines if TREL is enabled or disabled.</p>
+</td>
+        </tr>
+        <tr id="FeatureConfig.nat64_enabled">
+<td><h3 id="FeatureConfig.nat64_enabled" class="add-link hide-from-toc">2</h3></td>
+            <td><code>nat64_enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Determines if NAT64 is enabled or disabled.</p>
+</td>
+        </tr>
+        <tr id="FeatureConfig.srp_replication_enabled">
+<td><h3 id="FeatureConfig.srp_replication_enabled" class="add-link hide-from-toc">3</h3></td>
+            <td><code>srp_replication_enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Determines if SRP replication is enabled or disabled.</p>
+</td>
+        </tr>
+</table>
 
 
 
