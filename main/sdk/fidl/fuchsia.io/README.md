@@ -712,7 +712,8 @@ The number of dirents in a directory may be very large: akin to
 calling read multiple times on a file, directories have a seek
 offset which is updated on subsequent calls to ReadDirents.
 Each call to ReadDirents will only return whole dirent structures,
-they will not get split across ReadDirent calls.</p>
+they will not get split across ReadDirent calls. When the seek
+offset reaches the end, <code>dirents</code> will be empty.</p>
 <p>These dirents are of the form:</p>
 <pre><code>struct dirent {
   // Describes the inode of the entry.
@@ -1428,7 +1429,8 @@ The number of dirents in a directory may be very large: akin to
 calling read multiple times on a file, directories have a seek
 offset which is updated on subsequent calls to ReadDirents.
 Each call to ReadDirents will only return whole dirent structures,
-they will not get split across ReadDirent calls.</p>
+they will not get split across ReadDirent calls. When the seek
+offset reaches the end, <code>dirents</code> will be empty.</p>
 <p>These dirents are of the form:</p>
 <pre><code>struct dirent {
   // Describes the inode of the entry.
