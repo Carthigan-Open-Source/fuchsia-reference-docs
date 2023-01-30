@@ -676,6 +676,16 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.wlan.phyimpl/index">fuchsia.wlan.phyimpl</a></td>
+    <td> Acronyms \
+ Iface:  Interface \
+ Phy:    Physical \
+ Mac:    Medium Access Control \
+ Sta:    Station \
+ Addr:   Address
+</td>
+</tr>
+<tr>
     <td><a href="fuchsia.wlan.policy/index">fuchsia.wlan.policy</a></td>
     <td></td>
 </tr>
