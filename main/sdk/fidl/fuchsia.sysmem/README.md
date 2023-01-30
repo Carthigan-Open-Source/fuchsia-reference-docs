@@ -4358,7 +4358,7 @@ contained within (in contrast with Vulkan).</p>
             <td><code>1</code></td>
             <td><p>RGB only, 8 bits per each of R/G/B/A sample
 Compatible with VK_FORMAT_R8G8B8A8_UNORM.
-Compatible with ZX_PIXEL_FORMAT_ABGR_8888 and ZX_PIXEL_FORMAT_BGR_x8888.</p>
+Compatible with ZX_PIXEL_FORMAT_ABGR_8888 and ZX_PIXEL_FORMAT_BGR_888x.</p>
 </td>
         </tr>
         <tr id="PixelFormatType.BGRA32">
