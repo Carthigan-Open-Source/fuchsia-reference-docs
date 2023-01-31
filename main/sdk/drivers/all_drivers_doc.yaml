@@ -745,6 +745,16 @@ drivers_documentation:
 - areas:
   - Block
   - Storage
+  families: []
+  manufacturer: ''
+  models: []
+  name: abr-shim
+  path: //src/devices/block/drivers/abr-shim
+  short_description: ABR shim driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
   families:
   - generic
   manufacturer: ''
