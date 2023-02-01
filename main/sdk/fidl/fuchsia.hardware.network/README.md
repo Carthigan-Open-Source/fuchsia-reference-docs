@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=100)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=107)*
 <p>A Network Device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -594,7 +594,7 @@ occur, the oldest samples will be dropped to make room for new ones.</li>
 
 
 ## PortWatcher {#PortWatcher}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=155)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=162)*
 <p>Provides iteration over and updates for ports attached to a device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -809,7 +809,7 @@ status changed happened since the last call to <code>WatchStatus</code>.</p>
 ## **STRUCTS**
 
 ### Device_OpenSession_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_OpenSession_Response data-text="Device_OpenSession_Response"}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=124)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=131)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -832,7 +832,7 @@ status changed happened since the last call to <code>WatchStatus</code>.</p>
 </table>
 
 ### Empty  {#Empty data-text="Empty"}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=177)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=184)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 &lt;EMPTY&gt;
@@ -1154,10 +1154,142 @@ place.</p>
 
 ## **TABLES**
 
-### DeviceInfo  {#DeviceInfo data-text="DeviceInfo"}
+### DeviceBaseInfo  {#DeviceBaseInfo data-text="DeviceBaseInfo"}
 
 
 *Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=32)*
+<p>Network device base info.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DeviceBaseInfo.rx_depth">
+<td><h3 id="DeviceBaseInfo.rx_depth" class="add-link hide-from-toc">1</h3></td>
+            <td><code>rx_depth</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Maximum number of items in rx FIFO (per session). Required.</p>
+<p><code>rx_depth</code> is calculated based on the size of the actual backing
+hardware rx queue.</p>
+</td>
+        </tr>
+        <tr id="DeviceBaseInfo.tx_depth">
+<td><h3 id="DeviceBaseInfo.tx_depth" class="add-link hide-from-toc">2</h3></td>
+            <td><code>tx_depth</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Maximum number of items in tx FIFO (per session). Required.</p>
+<p><code>tx_depth</code> is calculated based on the size of the actual backing
+hardware tx queue.</p>
+</td>
+        </tr>
+        <tr id="DeviceBaseInfo.buffer_alignment">
+<td><h3 id="DeviceBaseInfo.buffer_alignment" class="add-link hide-from-toc">3</h3></td>
+            <td><code>buffer_alignment</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Alignment requirement for buffers in the data VMO.</p>
+<p>All buffers in the data VMO <em>must</em> be aligned to <code>buffer_alignment</code>
+relative to the start of the VMO. <code>buffer_alignment == 0</code> is never
+reported. Required.</p>
+</td>
+        </tr>
+        <tr id="DeviceBaseInfo.max_buffer_length">
+<td><h3 id="DeviceBaseInfo.max_buffer_length" class="add-link hide-from-toc">4</h3></td>
+            <td><code>max_buffer_length</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Maximum supported length of buffers in the data VMO, in bytes.</p>
+<p>Absent if no maximum buffer length is defined. Must be nonzero.</p>
+</td>
+        </tr>
+        <tr id="DeviceBaseInfo.min_rx_buffer_length">
+<td><h3 id="DeviceBaseInfo.min_rx_buffer_length" class="add-link hide-from-toc">5</h3></td>
+            <td><code>min_rx_buffer_length</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The minimum rx buffer length required for device. Required.</p>
+</td>
+        </tr>
+        <tr id="DeviceBaseInfo.min_tx_buffer_length">
+<td><h3 id="DeviceBaseInfo.min_tx_buffer_length" class="add-link hide-from-toc">6</h3></td>
+            <td><code>min_tx_buffer_length</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The minimum tx buffer length required for the device. Required.</p>
+<p>This value accounts only for tx payload length, <code>min_tx_buffer_head</code> and
+<code>min_tx_buffer_tail</code> are not part of this value.</p>
+<p>Clients must zero pad outgoing frames to meet the required minimum
+length.</p>
+</td>
+        </tr>
+        <tr id="DeviceBaseInfo.min_tx_buffer_head">
+<td><h3 id="DeviceBaseInfo.min_tx_buffer_head" class="add-link hide-from-toc">7</h3></td>
+            <td><code>min_tx_buffer_head</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>The number of bytes the device requests be free as <code>head</code> space in a tx
+buffer. Required.</p>
+</td>
+        </tr>
+        <tr id="DeviceBaseInfo.min_tx_buffer_tail">
+<td><h3 id="DeviceBaseInfo.min_tx_buffer_tail" class="add-link hide-from-toc">8</h3></td>
+            <td><code>min_tx_buffer_tail</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>The amount of bytes the device requests be free as <code>tail</code> space in a tx
+buffer. Required.</p>
+</td>
+        </tr>
+        <tr id="DeviceBaseInfo.max_buffer_parts">
+<td><h3 id="DeviceBaseInfo.max_buffer_parts" class="add-link hide-from-toc">9</h3></td>
+            <td><code>max_buffer_parts</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Maximum descriptor chain length accepted by the device. Required.</p>
+</td>
+        </tr>
+        <tr id="DeviceBaseInfo.rx_accel">
+<td><h3 id="DeviceBaseInfo.rx_accel" class="add-link hide-from-toc">10</h3></td>
+            <td><code>rx_accel</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#RxAcceleration'>RxAcceleration</a>&gt;[16]</code>
+            </td>
+            <td><p>Available rx acceleration flags for this device.</p>
+<p><code>rx_accel</code> maps the <code>RX_ACCEL_*</code> flags in the frame descriptors with
+semantic acceleration features described by <a class='link' href='#RxAcceleration'>RxAcceleration</a>. Position
+<code>n</code> of <code>rx_accel</code> conveys the meaning of the <code>RX_ACCEL_n</code> flag.</p>
+<p>Interpreted as empty if not provided.</p>
+</td>
+        </tr>
+        <tr id="DeviceBaseInfo.tx_accel">
+<td><h3 id="DeviceBaseInfo.tx_accel" class="add-link hide-from-toc">11</h3></td>
+            <td><code>tx_accel</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#TxAcceleration'>TxAcceleration</a>&gt;[16]</code>
+            </td>
+            <td><p>Available tx acceleration flags for this device.</p>
+<p><code>tx_accel</code> maps the <code>TX_ACCEL_*</code> flags in the frame descriptors with
+semantic acceleration features described by <a class='link' href='#TxAcceleration'>TxAcceleration</a>. Position
+<code>n</code> of <code>tx_accel</code> conveys the meaning of the <code>TX_ACCEL_n</code> flag.</p>
+<p>Interpreted as empty if not provided.</p>
+</td>
+        </tr>
+</table>
+
+### DeviceInfo  {#DeviceInfo data-text="DeviceInfo"}
+
+
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=91)*
 <p>Network device information.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1185,125 +1317,13 @@ needed to be able to store frame metadata.</p>
             <td><p>Accepted descriptor version. Required.</p>
 </td>
         </tr>
-        <tr id="DeviceInfo.rx_depth">
-<td><h3 id="DeviceInfo.rx_depth" class="add-link hide-from-toc">3</h3></td>
-            <td><code>rx_depth</code></td>
+        <tr id="DeviceInfo.base_info">
+<td><h3 id="DeviceInfo.base_info" class="add-link hide-from-toc">3</h3></td>
+            <td><code>base_info</code></td>
             <td>
-                <code>uint16</code>
+                <code><a class='link' href='#DeviceBaseInfo'>DeviceBaseInfo</a></code>
             </td>
-            <td><p>Maximum number of items in rx FIFO (per session). Required.</p>
-<p><code>rx_depth</code> is calculated based on the size of the actual backing
-hardware rx queue.</p>
-</td>
-        </tr>
-        <tr id="DeviceInfo.tx_depth">
-<td><h3 id="DeviceInfo.tx_depth" class="add-link hide-from-toc">4</h3></td>
-            <td><code>tx_depth</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td><p>Maximum number of items in tx FIFO (per session). Required.</p>
-<p><code>tx_depth</code> is calculated based on the size of the actual backing
-hardware tx queue.</p>
-</td>
-        </tr>
-        <tr id="DeviceInfo.buffer_alignment">
-<td><h3 id="DeviceInfo.buffer_alignment" class="add-link hide-from-toc">5</h3></td>
-            <td><code>buffer_alignment</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Alignment requirement for buffers in the data VMO.</p>
-<p>All buffers in the data VMO <em>must</em> be aligned to <code>buffer_alignment</code>
-relative to the start of the VMO. <code>buffer_alignment == 0</code> is never
-reported. Required.</p>
-</td>
-        </tr>
-        <tr id="DeviceInfo.max_buffer_length">
-<td><h3 id="DeviceInfo.max_buffer_length" class="add-link hide-from-toc">6</h3></td>
-            <td><code>max_buffer_length</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Maximum supported length of buffers in the data VMO, in bytes.</p>
-<p>Absent if no maximum buffer length is defined. Must be nonzero.</p>
-</td>
-        </tr>
-        <tr id="DeviceInfo.min_rx_buffer_length">
-<td><h3 id="DeviceInfo.min_rx_buffer_length" class="add-link hide-from-toc">7</h3></td>
-            <td><code>min_rx_buffer_length</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The minimum rx buffer length required for device. Required.</p>
-</td>
-        </tr>
-        <tr id="DeviceInfo.min_tx_buffer_length">
-<td><h3 id="DeviceInfo.min_tx_buffer_length" class="add-link hide-from-toc">8</h3></td>
-            <td><code>min_tx_buffer_length</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The minimum tx buffer length required for the device. Required.</p>
-<p>This value accounts only for tx payload length, <code>min_tx_buffer_head</code> and
-<code>min_tx_buffer_tail</code> are not part of this value.</p>
-<p>Clients must zero pad outgoing frames to meet the required minimum
-length.</p>
-</td>
-        </tr>
-        <tr id="DeviceInfo.min_tx_buffer_head">
-<td><h3 id="DeviceInfo.min_tx_buffer_head" class="add-link hide-from-toc">9</h3></td>
-            <td><code>min_tx_buffer_head</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td><p>The number of bytes the device requests be free as <code>head</code> space in a tx
-buffer. Required.</p>
-</td>
-        </tr>
-        <tr id="DeviceInfo.min_tx_buffer_tail">
-<td><h3 id="DeviceInfo.min_tx_buffer_tail" class="add-link hide-from-toc">10</h3></td>
-            <td><code>min_tx_buffer_tail</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td><p>The amount of bytes the device requests be free as <code>tail</code> space in a tx
-buffer. Required.</p>
-</td>
-        </tr>
-        <tr id="DeviceInfo.max_buffer_parts">
-<td><h3 id="DeviceInfo.max_buffer_parts" class="add-link hide-from-toc">11</h3></td>
-            <td><code>max_buffer_parts</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td><p>Maximum descriptor chain length accepted by the device. Required.</p>
-</td>
-        </tr>
-        <tr id="DeviceInfo.rx_accel">
-<td><h3 id="DeviceInfo.rx_accel" class="add-link hide-from-toc">12</h3></td>
-            <td><code>rx_accel</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#RxAcceleration'>RxAcceleration</a>&gt;[16]</code>
-            </td>
-            <td><p>Available rx acceleration flags for this device.</p>
-<p><code>rx_accel</code> maps the <code>RX_ACCEL_*</code> flags in the frame descriptors with
-semantic acceleration features described by <a class='link' href='#RxAcceleration'>RxAcceleration</a>. Position
-<code>n</code> of <code>rx_accel</code> conveys the meaning of the <code>RX_ACCEL_n</code> flag.</p>
-<p>Interpreted as empty if not provided.</p>
-</td>
-        </tr>
-        <tr id="DeviceInfo.tx_accel">
-<td><h3 id="DeviceInfo.tx_accel" class="add-link hide-from-toc">13</h3></td>
-            <td><code>tx_accel</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#TxAcceleration'>TxAcceleration</a>&gt;[16]</code>
-            </td>
-            <td><p>Available tx acceleration flags for this device.</p>
-<p><code>tx_accel</code> maps the <code>TX_ACCEL_*</code> flags in the frame descriptors with
-semantic acceleration features described by <a class='link' href='#TxAcceleration'>TxAcceleration</a>. Position
-<code>n</code> of <code>tx_accel</code> conveys the meaning of the <code>TX_ACCEL_n</code> flag.</p>
-<p>Interpreted as empty if not provided.</p>
+            <td><p>Device base info. Required.</p>
 </td>
         </tr>
 </table>
@@ -1521,7 +1541,7 @@ in the range [0, <code>descriptor_count</code>).</p>
 ## **UNIONS**
 
 ### DevicePortEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DevicePortEvent data-text="DevicePortEvent"}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=183)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=190)*
 <p>Port creation and destruction events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 <table>
@@ -1565,7 +1585,7 @@ in the range [0, <code>descriptor_count</code>).</p>
 </table>
 
 ### Device_OpenSession_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_OpenSession_Result data-text="Device_OpenSession_Result"}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=124)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=131)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_OpenSession_Result.response">
