@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Context {#Context}
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=225)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=226)*
 <p>Manages browsing state (e.g. LocalStorage, cookies, etc) associated with a set of <a class='link' href='#Frame'>Frame</a>.</p>
 
 
@@ -1138,7 +1138,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
 &lt;EMPTY&gt;
 
 ## FrameHost {#FrameHost}
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=300)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=301)*
 <p>Used by <a class='link' href='#Context'>Context</a> clients to delegate <a class='link' href='#Frame'>Frame</a> hosting capabilities to selected peers.</p>
 
 
@@ -1453,7 +1453,7 @@ the acknowledgement callback is invoked.</p>
 ## **STRUCTS**
 
 ### Context_GetRemoteDebuggingPort_Response  {#Context_GetRemoteDebuggingPort_Response data-text="Context_GetRemoteDebuggingPort_Response"}
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=258)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=259)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1540,7 +1540,7 @@ specified <a class='link' href='#InputTypes'>InputTypes</a>.</p>
 ### AutoplayPolicy [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AutoplayPolicy data-text="AutoplayPolicy"}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=309)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=310)*
 <p>Specifies the policy for automatic (non user-initiated) playback of video and audio content.</p>
 
 <table>
@@ -1993,7 +1993,7 @@ e.g. &quot;/&quot; allows access from all paths.</p>
 ### CreateContextParams [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateContextParams data-text="CreateContextParams"}
 
 
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=123)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=124)*
 <p>Parameters specifying the configuration for a new <a class='link' href='#Context'>Context</a>.</p>
 
 <table>
@@ -2176,7 +2176,7 @@ not exceed the specified size.</p>
 ### CreateFrameParams [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateFrameParams data-text="CreateFrameParams"}
 
 
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=264)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=265)*
 <p>Parameters specifying the configuration for a new <a class='link' href='#Frame'>Frame</a>.</p>
 
 <table>
@@ -2850,7 +2850,7 @@ Requests are allowed by default.</p>
 ## **UNIONS**
 
 ### Context_GetRemoteDebuggingPort_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Context_GetRemoteDebuggingPort_Result data-text="Context_GetRemoteDebuggingPort_Result"}
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=258)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=259)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Context_GetRemoteDebuggingPort_Result.response">
@@ -3128,7 +3128,8 @@ in the service directory provided during context initialization. See
 <ul>
 <li><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#State'>State</a></li>
 <li><a class='link' href='../fuchsia.net.name/'>fuchsia.net.name</a>/<a class='link' href='../fuchsia.net.name/#Lookup'>Lookup</a></li>
-<li><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#Provider'>Provider</a></li>
+<li><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#Provider'>Provider</a>
+And a <code>root-ssl-certificates</code> directory containing <code>cert.pem</code>.</li>
 </ul>
 </td>
         </tr>
