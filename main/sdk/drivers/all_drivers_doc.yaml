@@ -1087,24 +1087,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: luis
-  path: //src/devices/board/drivers/sherlock
-  short_description: Luis board driver
-  supported_system_configurations: []
-- areas:
-  - Board
-  families: []
-  manufacturer: ''
-  models: []
-  name: luis-factory
-  path: //src/devices/board/drivers/sherlock
-  short_description: Luis factory board driver
-  supported_system_configurations: []
-- areas:
-  - Board
-  families: []
-  manufacturer: ''
-  models: []
   name: sherlock
   path: //src/devices/board/drivers/sherlock
   short_description: Sherlock board driver
