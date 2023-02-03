@@ -358,7 +358,7 @@ their intended use by the new process as namespace entries.</p>
         <tr id="NameInfo.path">
             <td><code>path</code></td>
             <td>
-                <code>string[4096]</code>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Path'>Path</a></code>
             </td>
             <td><p>Path at which to install the associated directory.</p>
 <p>Must be an absolute path (i.e., start with '/').</p>

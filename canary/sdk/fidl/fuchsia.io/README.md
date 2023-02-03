@@ -73,7 +73,7 @@ to acquire the given type of lock.</li>
 </table>
 
 ## Directory {#Directory}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=177)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=176)*
 
 
 ### AddInotifyFilter {#Directory.AddInotifyFilter}
@@ -572,6 +572,7 @@ request the same rights as what the directory connection already has, or a subse
 Exceeding those rights causes an access denied error to be transmitted in the
 <code>OnOpen</code> event if applicable, and the <code>object</code> connection closed.</p>
 <p><code>mode</code> is ignored.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
 
 
@@ -594,7 +595,7 @@ Exceeding those rights causes an access denied error to be transmitted in the
         <tr>
             <td><code>path</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string[4095]</code>
             </td>
         </tr>
         <tr>
@@ -1116,7 +1117,7 @@ watcher request channel.</p>
 </table>
 
 ## Directory1 {#Directory1}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=213)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=241)*
 <p>Directory defines a node which is capable of containing other Objects.</p>
 
 
@@ -1347,6 +1348,7 @@ request the same rights as what the directory connection already has, or a subse
 Exceeding those rights causes an access denied error to be transmitted in the
 <code>OnOpen</code> event if applicable, and the <code>object</code> connection closed.</p>
 <p><code>mode</code> is ignored.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
 
 
@@ -1369,7 +1371,7 @@ Exceeding those rights causes an access denied error to be transmitted in the
         <tr>
             <td><code>path</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string[4095]</code>
             </td>
         </tr>
         <tr>
@@ -2201,7 +2203,7 @@ in the <a class='link' href='#Directory.Enumerate'>Directory.Enumerate</a> call.
 </table>
 
 ## DirectoryWatcher {#DirectoryWatcher}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=147)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=146)*
 <p>DirectoryWatcher transmits messages from a filesystem server
 about events happening in the filesystem. Clients can register
 new watchers using the <code>Directory.Watch</code> method, where they can
@@ -4101,7 +4103,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ## Openable {#Openable}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=183)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=182)*
 
 
 ### Open {#Openable.Open}
@@ -4120,6 +4122,7 @@ request the same rights as what the directory connection already has, or a subse
 Exceeding those rights causes an access denied error to be transmitted in the
 <code>OnOpen</code> event if applicable, and the <code>object</code> connection closed.</p>
 <p><code>mode</code> is ignored.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
 
 
@@ -4142,7 +4145,7 @@ Exceeding those rights causes an access denied error to be transmitted in the
         <tr>
             <td><code>path</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string[4095]</code>
             </td>
         </tr>
         <tr>
@@ -4883,7 +4886,7 @@ on that file.</p>
 ### DirentType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DirentType data-text="DirentType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=113)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=112)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5023,7 +5026,7 @@ The seek offset will be the file size plus <code>offset</code> bytes.</p>
 ### WatchEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchEvent data-text="WatchEvent"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=149)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=148)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6529,7 +6532,7 @@ the file.</p>
 ### WatchMask [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchMask}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=164)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=163)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6587,7 +6590,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="INO_UNKNOWN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=128">INO_UNKNOWN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=127">INO_UNKNOWN</a></td>
                 <td>
                     <code>18446744073709551615</code>
                 </td>
@@ -6607,7 +6610,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
         <tr id="MAX_FILENAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=109">MAX_FILENAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=108">MAX_FILENAME</a></td>
                 <td>
                     <code>255</code>
                 </td>
@@ -6630,15 +6633,6 @@ This capacity is currently set somewhat arbitrarily.</p>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>The maximum length, in bytes, of a single filesystem component.</p>
-</td>
-        </tr>
-        <tr id="MAX_PATH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=107">MAX_PATH</a></td>
-                <td>
-                    <code>4096</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td><p>The maximum length, in bytes, of a filesystem string.</p>
 </td>
         </tr>
         <tr id="MAX_PATH_LENGTH">
