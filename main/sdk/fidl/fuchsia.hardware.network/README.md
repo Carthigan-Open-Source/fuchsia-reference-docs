@@ -388,7 +388,7 @@ mode more restrictive than the one requested.</li>
 </table>
 
 ## Port {#Port}
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=125)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=132)*
 <p>A logical port belonging to a <a class='link' href='#Device'>Device</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1328,10 +1328,58 @@ needed to be able to store frame metadata.</p>
         </tr>
 </table>
 
+### PortBaseInfo  {#PortBaseInfo data-text="PortBaseInfo"}
+
+
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=99)*
+<p>Port base info.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="PortBaseInfo.port_class">
+<td><h3 id="PortBaseInfo.port_class" class="add-link hide-from-toc">1</h3></td>
+            <td><code>port_class</code></td>
+            <td>
+                <code><a class='link' href='#PortClass'>PortClass</a></code>
+            </td>
+            <td><p>Port's class. Required.</p>
+</td>
+        </tr>
+        <tr id="PortBaseInfo.rx_types">
+<td><h3 id="PortBaseInfo.rx_types" class="add-link hide-from-toc">2</h3></td>
+            <td><code>rx_types</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#FrameType'>FrameType</a>&gt;[4]</code>
+            </td>
+            <td><p>Supported rx frame types on this port. Required.</p>
+<p>Clients may open sessions subscribing to a subset of <code>rx_types</code> frame
+types on this port.</p>
+</td>
+        </tr>
+        <tr id="PortBaseInfo.tx_types">
+<td><h3 id="PortBaseInfo.tx_types" class="add-link hide-from-toc">3</h3></td>
+            <td><code>tx_types</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#FrameTypeSupport'>FrameTypeSupport</a>&gt;[4]</code>
+            </td>
+            <td><p>Supported tx frame types on this port. Required.</p>
+<p>Frames destined to this port whose frame type is not in <code>tx_types</code> are
+returned with an error.</p>
+<p>Some network devices may need to perform partial frame parsing and
+serialization and, for that reason, <code>tx_types</code> is a vector of
+<a class='link' href='#FrameTypeSupport'>FrameTypeSupport</a> which includes specific features per frame type.
+For example, a device that supports Ethernet frames but needs to convert
+the Ethernet header may only support standard Ethernet II frames, and
+not any &quot;raw&quot; Ethernet frame.</p>
+</td>
+        </tr>
+</table>
+
 ### PortGetCountersResponse  {#PortGetCountersResponse data-text="PortGetCountersResponse"}
 
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=173)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=180)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1376,7 +1424,7 @@ needed to be able to store frame metadata.</p>
 ### PortInfo  {#PortInfo data-text="PortInfo"}
 
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=99)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=123)*
 <p>Logical port information.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1391,42 +1439,13 @@ needed to be able to store frame metadata.</p>
             <td><p>Port's identifier. Required.</p>
 </td>
         </tr>
-        <tr id="PortInfo.class">
-<td><h3 id="PortInfo.class" class="add-link hide-from-toc">2</h3></td>
-            <td><code>class</code></td>
+        <tr id="PortInfo.base_info">
+<td><h3 id="PortInfo.base_info" class="add-link hide-from-toc">2</h3></td>
+            <td><code>base_info</code></td>
             <td>
-                <code><a class='link' href='#PortClass'>PortClass</a></code>
+                <code><a class='link' href='#PortBaseInfo'>PortBaseInfo</a></code>
             </td>
-            <td><p>Port's class. Required.</p>
-</td>
-        </tr>
-        <tr id="PortInfo.rx_types">
-<td><h3 id="PortInfo.rx_types" class="add-link hide-from-toc">3</h3></td>
-            <td><code>rx_types</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#FrameType'>FrameType</a>&gt;[4]</code>
-            </td>
-            <td><p>Supported rx frame types on this port. Required.</p>
-<p>Clients may open sessions subscribing to a subset of <code>rx_types</code> frame
-types on this port.</p>
-</td>
-        </tr>
-        <tr id="PortInfo.tx_types">
-<td><h3 id="PortInfo.tx_types" class="add-link hide-from-toc">4</h3></td>
-            <td><code>tx_types</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#FrameTypeSupport'>FrameTypeSupport</a>&gt;[4]</code>
-            </td>
-            <td><p>Supported tx frame types on this port. Required.</p>
-<p>Frames destined to this port whose frame type is not in <code>tx_types</code> are
-returned with an error.</p>
-<p>Some network devices may need to perform partial frame parsing and
-serialization and, for that reason, <code>tx_types</code> is a vector of
-<a class='link' href='#FrameTypeSupport'>FrameTypeSupport</a> which includes specific features per frame type.
-For example, a device that supports Ethernet frames but needs to convert
-the Ethernet header may only support standard Ethernet II frames, and
-not any &quot;raw&quot; Ethernet frame.</p>
-</td>
+            <td></td>
         </tr>
 </table>
 
