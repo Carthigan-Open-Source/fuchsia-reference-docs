@@ -3318,17 +3318,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Display
-  families:
-  - Kaby Lake
-  - Sky Lake
-  manufacturer: Intel
-  models: []
-  name: intel-i915-tgl
-  path: //src/graphics/display/drivers/intel-i915-tgl
-  short_description: PCI Intel display and GPU core driver (stub pending deletion)
-  supported_system_configurations: []
-- areas:
-  - Display
   families: []
   manufacturer: AMD
   models:
