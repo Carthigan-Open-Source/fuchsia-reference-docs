@@ -163,7 +163,7 @@ does not support this protocol.</li>
 *Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=53)*
 <p>Protocol for fetching and updating the OpenThread feature configuration
 for a specific LoWPAN interface.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
 
 ### GetFeatureConfig {#Feature.GetFeatureConfig}
@@ -220,7 +220,7 @@ interface.</p>
 ## FeatureConnector {#FeatureConnector}
 *Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=27)*
 <p>Protocol for connecting to <a class='link' href='#Feature'>Feature</a> on a LoWPAN device.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
 
 ### Connect {#FeatureConnector.Connect}
@@ -395,7 +395,7 @@ key and key/value separator byte.</p>
 <p>OpenThread feature configuration.</p>
 <p>This table describes what OpenThread features are enabled or disabled
 for a given interface. See the <a class='link' href='#Feature'>Feature</a> protocol for more information.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
