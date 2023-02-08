@@ -77,6 +77,8 @@ toc:
   path: /reference/tools/fx/cmd/smoke-test.md
 - title: "sniff.py"
   path: /reference/tools/fx/cmd/sniff.py.md
+- title: "update-rust-3p-outdated.py"
+  path: /reference/tools/fx/cmd/update-rust-3p-outdated.py.md
 - title: "wipe-partition-tables"
   path: /reference/tools/fx/cmd/wipe-partition-tables.md
 - title: "zbi_json_to_d3js.py"
