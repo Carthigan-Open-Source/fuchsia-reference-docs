@@ -3128,17 +3128,6 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: usb-dfu
-  path: //src/devices/usb/drivers/usb-dfu
-  short_description: USB Device Firmware Upgrade standard driver
-  supported_system_configurations: []
-- areas:
-  - USB
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
   name: usb-hub
   path: //src/devices/usb/drivers/usb-hub
   short_description: USB hub driver
