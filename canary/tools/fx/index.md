@@ -210,6 +210,7 @@ Command | Category | Description
 [unarchive-package](cmd/unarchive-package.md) | [Software delivery](software_delivery/README.md) | unarchive a Fuchsia package archive in FAR format
 [update-3p-owners](cmd/update-3p-owners.md) | [Source tree](source_tree/README.md) | updates OWNERS files for third\_party dependencies
 [update-rust-3p-outdated](cmd/update-rust-3p-outdated.md) | [Source tree](source_tree/README.md) | updates external Rust dependencies with latest from crates.io
+[update-rust-3p-outdated.py](cmd/update-rust-3p-outdated.py.md) | [Other](other/README.md) | 
 [update-rustc-third-party](cmd/update-rustc-third-party.md) | [Source tree](source_tree/README.md) | updates rustc\_library and rustc\_binary third\_party dependencies
 [validate-sdk](cmd/validate-sdk.md) | [Build](build/README.md) | Attempt to build a few known SDK-based OOT repos based on a core SDK
 [wipe-partition-tables](cmd/wipe-partition-tables.md) | [Other](other/README.md) | run bootserver for wiping partition tables
