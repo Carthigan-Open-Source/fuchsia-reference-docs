@@ -1558,6 +1558,15 @@ drivers_documentation:
 - areas:
   - I2C
   families: []
+  manufacturer: NXP
+  models: []
+  name: imx8m-i2c
+  path: //src/devices/i2c/drivers/imx8m-i2c
+  short_description: NXP imx8m I2C driver
+  supported_system_configurations: []
+- areas:
+  - I2C
+  families: []
   manufacturer: Intel
   models: []
   name: intel-i2c
