@@ -7,11 +7,6 @@ usage: fx log [-h | --help] [--raw] [-r | --remote-symbols] LOG_LISTENER_FLAGS
 
    --raw                   do not attempt to symbolize the log
 
-   --remote-symbols|-r     attempt to resolve symbols using predefined remote
-                           symbol servers for symbols that cannot be resolved
-                           locally. See `fx help symbolize` for more
-                           information on remote symbol servers.
-
    --help|-h               show this help and attempt to also show the
                            on-device log_listener help
 

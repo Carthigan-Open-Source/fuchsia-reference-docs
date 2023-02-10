@@ -106,7 +106,7 @@ Command | Category | Description
 [shell](cmd/shell.md) | [Device management](device_management/README.md) | start a remote interactive shell in the target device
 [ssh](cmd/ssh.md) | [Device management](device_management/README.md) | invoke ssh with the keys from $FUCHSIA\_BUILD\_DIR/ssh-keys
 [status](cmd/status.md) | [Other](other/README.md) | print relevant information about the developer setup
-[symbolize](cmd/symbolize.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | symbolize backtraces and program locations provided as input on stdin
+[symbolize](cmd/symbolize.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Deprecated, please use "ffx debug symbolize"
 [sync-to](cmd/sync-to.md) | [Source tree](source_tree/README.md) | Sync the local Fuchsia source tree to a given state
 [syslog](cmd/syslog.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | DEPRECATED! [deprecated] alias for fx log
 [test](cmd/test.md) | [Test](test/README.md) | Entry point for all Fuchsia tests (host, target and end-to-end)
