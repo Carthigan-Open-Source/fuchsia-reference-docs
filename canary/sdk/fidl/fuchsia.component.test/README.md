@@ -607,48 +607,6 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
         </tr>
 </table>
 
-### ReplaceConfigValue {#Realm.ReplaceConfigValue}
-
-
-
-
-#### Request {#Realm.ReplaceConfigValue_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>key</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#ConfigKey'>ConfigKey</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component.config/'>fuchsia.component.config</a>/<a class='link' href='../fuchsia.component.config/#ValueSpec'>ValueSpec</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Realm.ReplaceConfigValue_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Realm_ReplaceConfigValue_Result'>Realm_ReplaceConfigValue_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### ReplaceRealmDecl {#Realm.ReplaceRealmDecl}
 
 <p>Replaces the component decl for this realm.</p>
@@ -993,11 +951,6 @@ server.</p>
 
 ### Realm_ReplaceComponentDecl_Response  {#Realm_ReplaceComponentDecl_Response data-text="Realm_ReplaceComponentDecl_Response"}
 *Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=557)*
-
-&lt;EMPTY&gt;
-
-### Realm_ReplaceConfigValue_Response  {#Realm_ReplaceConfigValue_Response data-text="Realm_ReplaceConfigValue_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=646)*
 
 &lt;EMPTY&gt;
 
@@ -1943,28 +1896,6 @@ earlier in this file is removed.</p>
         </tr>
         <tr id="Realm_ReplaceComponentDecl_Result.err">
 <td><h3 id="Realm_ReplaceComponentDecl_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#RealmBuilderError'>RealmBuilderError</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### Realm_ReplaceConfigValue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_ReplaceConfigValue_Result data-text="Realm_ReplaceConfigValue_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=646)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Realm_ReplaceConfigValue_Result.response">
-<td><h3 id="Realm_ReplaceConfigValue_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Realm_ReplaceConfigValue_Response'>Realm_ReplaceConfigValue_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Realm_ReplaceConfigValue_Result.err">
-<td><h3 id="Realm_ReplaceConfigValue_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError'>RealmBuilderError</a></code>

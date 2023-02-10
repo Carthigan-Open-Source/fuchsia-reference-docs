@@ -302,10 +302,10 @@ partially filled payload will have a valid timestamp, but a payload size
 smaller than originally requested.  The final discarded payload (if there
 were any to discard) will be followed by an OnEndOfStream event.</p>
 <p>Two StreamPackets delivered by an AudioCapturer instance are 'continuous' if
-the first frame of audio contained in the second packet was capture exactly
+the first frame of audio contained in the second packet was captured exactly
 one nominal frame time after the final frame of audio in the first packet.
 If this relationship does not hold, the second StreamPacket will have the
-'kFlagDiscontinuous' flag set in it's flags field.</p>
+<code>STREAM_PACKET_FLAG_DISCONTINUITY</code> bit set in its <code>flags</code> field.</p>
 <p>Even though explicit timestamps are provided on every StreamPacket produced,
 users who have very precise timing requirements are encouraged to always
 reason about time by counting frames delivered since the last discontinuity,
