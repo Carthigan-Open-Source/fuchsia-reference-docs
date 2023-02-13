@@ -847,6 +847,16 @@ drivers_documentation:
 - areas:
   - Block
   - Storage
+  families: []
+  manufacturer: NXP
+  models: []
+  name: imx8m-sdmmc
+  path: //src/devices/block/drivers/imx8m-sdmmc
+  short_description: NXP imx8m SDMMC block driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
   families:
   - generic
   manufacturer: ''
