@@ -10,7 +10,7 @@
 ## **STRUCTS**
 
 ### Inset  {#Inset data-text="Inset"}
-*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=290)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=317)*
 <p>An integer offset to apply to each edge of a rectangle.</p>
 <p>This type does not specify units. Protocols that use this type should
 specify the characteristics of the vector space, including orientation and
@@ -61,7 +61,7 @@ the rectangle.</p>
 </table>
 
 ### InsetF  {#InsetF data-text="InsetF"}
-*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=313)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=340)*
 <p>A floating point offset to apply to each edge of a rectangle.</p>
 <p>This type does not specify units. Protocols that use this type should
 specify the characteristics of the vector space, including orientation and
@@ -208,7 +208,7 @@ units.</p>
 </table>
 
 ### RRectF  {#RRectF data-text="RRectF"}
-*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=192)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=219)*
 <p>A floating point rounded rectangle with the custom radii for all four
 corners.</p>
 <p>A region in a 2D cartesian space consisting of linear, axis-aligned sides
@@ -354,7 +354,7 @@ y-axis.</p>
 </table>
 
 ### RatioU32  {#RatioU32 data-text="RatioU32"}
-*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=333)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=360)*
 <p>A ratio of unsigned 32-bit numbers.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
 
@@ -381,7 +381,7 @@ y-axis.</p>
 </table>
 
 ### RatioU64  {#RatioU64 data-text="RatioU64"}
-*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=343)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=370)*
 <p>A ratio of unsigned 64-bit numbers.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
 
@@ -515,6 +515,59 @@ includes y values starting at <code>y</code> and decreasing along the y-axis.</p
         </tr>
 </table>
 
+### RectU  {#RectU data-text="RectU"}
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=187)*
+<p>An integral, rectangular, axis-aligned region in a 2D cartesian
+space, with unsigned location and distance fields.</p>
+<p>This type does not specify units. Protocols that use this type should
+specify the characteristics of the vector space, including orientation and
+units.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="RectU.x">
+            <td><code>x</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The location of the origin of the rectangle in the x-axis.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="RectU.y">
+            <td><code>y</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The location of the origin of the rectangle in the y-axis.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="RectU.width">
+            <td><code>width</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The distance along the x-axis.</p>
+<p>The region includes x values starting at <code>x</code> and increasing along the
+x-axis.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="RectU.height">
+            <td><code>height</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The distance along the y-axis.</p>
+<p>The region includes y values starting at <code>y</code> and increasing along the
+y-axis.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Size  {#Size data-text="Size"}
 *Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=58)*
 <p>The integer dimensions of a rectangular region in a 2D cartesian space.</p>
@@ -611,7 +664,7 @@ units.</p>
 </table>
 
 ### Transform  {#Transform data-text="Transform"}
-*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=268)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=295)*
 <p>A projective transformation of a 3D cartesian space.</p>
 <p>A transform consists of a 4x4 matrix that operates in homogeneous
 coordinates. For example, a point located at (x, y, z) in the cartesian
