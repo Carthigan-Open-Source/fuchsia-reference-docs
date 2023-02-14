@@ -130,7 +130,7 @@ previous request to complete, the connection will be closed.</p>
 </table>
 
 ## Controller {#Controller}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=105)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=87)*
 <p>An interface that gives clients of <code>Manager</code> (element proposers) control
 over the proposed element's lifecycle and annotations.</p>
 <h2>Lifecycle</h2>
@@ -361,42 +361,15 @@ element until a more appropriate time.</p>
 <ul>
 <li><code>spec.component_url</code> is required</li>
 </ul>
-<p>If <code>spec.additional_services</code> is specified,</p>
-<ul>
-<li>
-<p><code>spec.component_url</code> must point to a CFv1 component
-(<code>additional_services</code> is not supported for CFv2 components)</p>
-</li>
-<li>
-<p>The <a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList.host_directory'>ServiceList.host_directory</a> field in
-<code>spec.additional_services</code> must be set to a channel to a directory hosting
-the services (<a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList.provider'>ServiceList.provider</a> is not supported
-and must be null)</p>
-</li>
-</ul>
-<p>If <code>spec.arguments</code> is specified,</p>
-<ul>
-<li><code>spec.component_url</code> must point to a CFv1 component
-(<code>arguments</code> is not supported for CFv2 components)</li>
-</ul>
 <ul>
 <li><code>spec</code> describes the element to add</li>
 <li><code>controller</code> can be used to observe and affect the lifecycle of the
 element, and to set and get annotations on the element</li>
 </ul>
 <ul>
-<li>error <code>ProposeElementError.NOT_FOUND</code> if <code>spec.component_url</code> is missing or
-could not be resolved</li>
-<li>error <code>ProposeElementError.INVALID_ARGS</code>
-if <code>spec.additional_services</code>:
-<ul>
-<li>is specified for a CFv2 <code>spec.component_url</code>, or</li>
-<li>does not have a valid <a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList.host_directory'>ServiceList.host_directory</a>, or</li>
-<li>contains a non-null <a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList.provider'>ServiceList.provider</a>
-if <code>spec.arguments</code>:</li>
-<li>is specified for a CFv2 <code>spec.component_url</code></li>
-</ul>
-</li>
+<li>error <code>ProposeElementError.NOT_FOUND</code> if <code>spec.component_url</code> could not be resolved</li>
+<li>error <code>ProposeElementError.INVALID_ARGS</code> if a required field is not present or annotations
+are invalid</li>
 </ul>
 
 
@@ -585,7 +558,7 @@ within <code>namespace</code>.</p>
 &lt;EMPTY&gt;
 
 ### Manager_ProposeElement_Response  {#Manager_ProposeElement_Response data-text="Manager_ProposeElement_Response"}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=69)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=47)*
 
 &lt;EMPTY&gt;
 
@@ -627,7 +600,7 @@ Type: <code>uint32</code>
 ### ProposeElementError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ProposeElementError data-text="ProposeElementError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=88)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=70)*
 <p>Errors that can be returned when attempting to add elements to a session.</p>
 
 <table>
@@ -692,7 +665,7 @@ Type: <code>uint32</code>
 ### Spec [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Spec data-text="Spec"}
 
 
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=73)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=51)*
 <p>Description of an element to be added to a session.</p>
 
 <table>
@@ -715,22 +688,22 @@ Type: <code>uint32</code>
             <td><p>Initial annotations on the element. Required, but can be an empty vector.</p>
 </td>
         </tr>
-        <tr id="Spec.additional_services">
-<td><h3 id="Spec.additional_services" class="add-link hide-from-toc">3</h3></td>
-            <td><code>additional_services</code></td>
+        <tr id="Spec.">
+<td><h3 id="Spec." class="add-link hide-from-toc">3</h3></td>
+            <td><code>RESERVED</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList'>ServiceList</a></code>
+                <code></code>
             </td>
-            <td><p>A list of services passed to the Element. Optional.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 </td>
         </tr>
-        <tr id="Spec.arguments">
-<td><h3 id="Spec.arguments" class="add-link hide-from-toc">4</h3></td>
-            <td><code>arguments</code></td>
+        <tr id="Spec.">
+<td><h3 id="Spec." class="add-link hide-from-toc">4</h3></td>
+            <td><code>RESERVED</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code></code>
             </td>
-            <td><p>Arguments provided to the component. Optional.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 </td>
         </tr>
 </table>
@@ -908,7 +881,7 @@ unset for Gfx views.</p>
 </table>
 
 ### Manager_ProposeElement_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_ProposeElement_Result data-text="Manager_ProposeElement_Result"}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=69)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=47)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Manager_ProposeElement_Result.response">
