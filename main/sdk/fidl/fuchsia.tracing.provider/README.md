@@ -117,7 +117,7 @@ finished.</p>
 
 
 ## Registry {#Registry}
-*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=83)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=82)*
 <p>The service which trace providers use to register themselves with
 the tracing system.
 Note that one property of this interface is that once registration is made
@@ -221,7 +221,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
 ## **STRUCTS**
 
 ### ProviderConfig [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProviderConfig data-text="ProviderConfig"}
-*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=149)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=148)*
 <p>Trace provider configuration.</p>
 
 <table>
@@ -268,7 +268,7 @@ any in-flight trace data.</p>
 </table>
 
 ### StartOptions  {#StartOptions data-text="StartOptions"}
-*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=208)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=207)*
 <p>Additional options to control tracing at start.</p>
 
 <table>

@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Publisher {#Publisher}
-*Defined in [fuchsia.debugdata/publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugdata/publisher.fidl;l=13)*
+*Defined in [fuchsia.debugdata/publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugdata/publisher.fidl;l=12)*
 <p>Publisher defines the interface for publishing instrumentation data.</p>
 
 
