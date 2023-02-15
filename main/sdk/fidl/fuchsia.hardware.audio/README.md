@@ -707,7 +707,7 @@ ring buffer is not changed.
 By default all channels are active.
 If the driver does not support deactivating channels it must return <code>ZX_ERR_NOT_SUPPORTED</code>.
 If the mask is incorrect, i.e. enables channels outside the number of bits
-to use for a given <code>number_of_channels</code>, then the driver may return <code>ZX_ERR_INVALID_ARGS</code>.
+to use for a given <code>number_of_channels</code>, then the driver must return <code>ZX_ERR_INVALID_ARGS</code>.
 The <code>set_time</code> value (in the CLOCK_MONOTONIC timeline) indicates when configuring
 the hardware to activate or deactivate channels is completed. <code>set_time</code> does not include
 the potential <code>turn_on_delay</code>, the driver does not delay the reply waiting for the
