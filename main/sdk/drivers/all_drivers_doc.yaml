@@ -2786,26 +2786,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: leaf
-  path: //src/devices/tests/v2/composite
-  short_description: Driver Framework composite integration test leaf driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: root
-  path: //src/devices/tests/v2/composite
-  short_description: Driver Framework composite integration test root driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: init-test
   path: //src/devices/tests/v2/ddk-init-test
   short_description: Driver to test init
