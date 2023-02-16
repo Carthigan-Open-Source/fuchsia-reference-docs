@@ -256,41 +256,33 @@ previous request to complete, the connection will be closed.</p>
 </table>
 
 ## GraphicalPresenter {#GraphicalPresenter}
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=16)*
-<p>An interface used to present graphical views.</p>
-<p>The <code>GraphicalPresenter</code> protocol is typically implemented by a session component or
-its child that presents element views.</p>
-<p>The presented views can be annotated with <code>fuchsia.element.Annotations</code> to communicate
-presentation properties to the <code>GraphicalPresenter</code>.</p>
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=11)*
+<p>An interface used to instruct a server to present graphical views, and observe
+and control the view's lifecycle.</p>
 
 
 ### PresentView {#GraphicalPresenter.PresentView}
 
 <p>Presents the view described by <code>view_spec</code>.</p>
-<h2>ViewController</h2>
-<p><code>view_controller</code> allows clients to receive a <code>ViewController</code> for the
-presented view. The client can use the <code>ViewController</code> to control the view's
-presentation and receive events.</p>
-<p>If <code>view_controller</code> is closed, the client can assume that the view is
-no longer being presented, and will not be presented in the future.</p>
-<p>If the client closes the <code>view_controller</code>, or does not provide a request
-to <code>PresentView</code>, the view may be dismissed at any time with no signal to the client.</p>
-<h2>Errors</h2>
-<p><code>PresentView</code> errors are signaled by closing <code>view_controller</code>
-with an epitaph, <code>ViewControllerEpitaph</code>. See <a class='link' href='#ViewController'>ViewController</a>.</p>
+<p>If <code>view_controller_request</code> is provided, it will be connected to a <code>ViewController</code>
+implemented by the <code>GraphicalPresenter</code> server. When the view is dismissed,
+the <code>ViewController</code> channel is closed with a <code>ZX_OK</code>, at which point it is safe
+to clean up resources backing the view. To dismiss the view, the client should
+call <code>ViewController.Dismiss()</code> and wait for the <code>ZX_OK</code> epitaph.
+Not providing a <code>view_controller_request</code> handle will make it impossible for the
+client to observe the view's lifecycle.</p>
 <ul>
 <li><code>view_spec</code> describes the view to present</li>
-<li><code>annotation_controller</code> a handle to make changes to the respective element's
-annotations</li>
+<li><code>annotation_controller</code> a handle to an <code>AnnotationController</code>, allowing the
+<code>GraphicalPresenter</code> server to observe and update the view's annotations.</li>
 <li><code>view_controller_request</code> an optional request for a controller for the view</li>
 </ul>
 <ul>
 <li>error <code>view_spec</code>  must contain <code>view_holder_token</code> and <code>view_ref</code> for Gfx views,
 OR <code>viewport_creation_token</code> for Flatland views, but never both. If both are
-set, error <code>PresentViewError.INVALID_ARGS</code> is thrown.</li>
+set, error <code>PresentViewError.INVALID_ARGS</code> is returned.</li>
 <li>error <code>PresentViewError.INVALID_ARGS</code> if <code>spec.view_holder_token</code> or
-<code>spec.view_ref</code> are missing or invalid</li>
-<li>error <code>PresentViewError</code> if the view could not be presented</li>
+<code>spec.view_ref</code> are missing or invalid.</li>
 </ul>
 
 
@@ -406,30 +398,19 @@ are invalid</li>
 </table>
 
 ## ViewController {#ViewController}
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=106)*
-<p>An interface that gives clients of <code>GraphicalPresenter</code> control over a view
-that was presented.</p>
-<h2>Lifecycle</h2>
-<p>The client must keep <code>ViewController</code> connected to ensure the view is
-presented. Once <code>ViewController</code> is closed, the view will be
-permanently dismissed.</p>
-<p>For example, if the view originates from an element, the component
-that manages the element's lifecycle may choose to stop the element's
-component once the <code>ViewController</code> is closed.</p>
-<h2>Epitaph</h2>
-<p>This protocol is closed with an epitaph:</p>
-<ul>
-<li><code>ZX_OK</code> when the view is dismissed</li>
-</ul>
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=70)*
+<p>Gives clients of <code>GraphicalPresenter</code> control over an individual view
+presented through <code>PresentView()</code>.</p>
 
 
 ### Dismiss {#ViewController.Dismiss}
 
-<p>Instructs the presenter to dismiss the associated view.</p>
-<p>This call results in the <code>ViewController</code> being closed with a
-<code>ZX_OK</code> epitaph once any exit animation has been performed, the
-view/view holder connection has been severed, and the component
-instance serving the view can be terminated.</p>
+<p>Instructs the presenter to dismiss the associated view. Once dismissed,
+the <code>ViewController</code> channel is closed with a <code>ZX_OK</code> epitaph. At this
+point, it is safe to clean up any resources (such as terminating
+a component) backing the view.</p>
+<p>Clients should call <code>Dismiss()</code> prior to closing the <code>ViewController</code>
+channel themselves.</p>
 
 
 
@@ -440,7 +421,7 @@ instance serving the view can be terminated.</p>
 
 ### OnPresented {#ViewController.OnPresented}
 
-<p>Informs the view controller that the view was presented successfully.</p>
+<p>An event that signals that the view is now being presented.</p>
 
 
 
@@ -553,7 +534,7 @@ within <code>namespace</code>.</p>
 </table>
 
 ### GraphicalPresenter_PresentView_Response  {#GraphicalPresenter_PresentView_Response data-text="GraphicalPresenter_PresentView_Response"}
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=50)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=35)*
 
 &lt;EMPTY&gt;
 
@@ -584,7 +565,7 @@ Type: <code>uint32</code>
 ### PresentViewError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PresentViewError data-text="PresentViewError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=54)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=39)*
 <p>An error returned when <code>GraphicalPresenter</code> fails to present a view.</p>
 
 <table>
@@ -592,7 +573,7 @@ Type: <code>uint32</code>
         <tr id="PresentViewError.INVALID_ARGS">
 <td><h3 id="PresentViewError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
             <td><code>1</code></td>
-            <td><p>The provided <code>ViewSpec</code> is malformed.</p>
+            <td><p>The provided <code>ViewSpec</code> is invalid.</p>
 </td>
         </tr>
 </table>
@@ -711,7 +692,7 @@ Type: <code>uint32</code>
 ### ViewSpec [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ViewSpec data-text="ViewSpec"}
 
 
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=60)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=45)*
 <p>A description of a view that can be presented by a <code>GraphicalPresenter</code>.</p>
 
 <table>
@@ -723,7 +704,8 @@ Type: <code>uint32</code>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewHolderToken'>ViewHolderToken</a></code>
             </td>
             <td><p>The view holder token for the presented Gfx view. Must be unset for
-Flatland views.</p>
+Flatland views. One of <code>view_holder_token</code> or <code>viewport_creation_token</code>
+must be set.</p>
 </td>
         </tr>
         <tr id="ViewSpec.view_ref">
@@ -742,14 +724,9 @@ views.</p>
             <td>
                 <code><a class='link' href='#Annotations'>Annotations</a></code>
             </td>
-            <td><p>The annotations associated with the presented view.</p>
-<p>The presenter must observe incoming annotations and update the presentation
-accordingly.</p>
-<p>For views that come from elements, the annotations are expected to be the same
-as the annotations for the element. For example, if the <code>GraphicalPresenter</code>
-component uses <code>ElementManager</code> to add an element to the session, and gives it
-an annotation, the presenter can expect that annotation to be passed back in
-<code>ViewSpec.annotations</code> for the associated view.</p>
+            <td><p>The initial annotations associated with the presented view. Updates to
+annotations are observed through the <code>AnnotationController</code> passed
+to <code>PresentView()</code>.</p>
 <p>Optional.</p>
 </td>
         </tr>
@@ -760,7 +737,8 @@ an annotation, the presenter can expect that annotation to be passed back in
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewportCreationToken'>ViewportCreationToken</a></code>
             </td>
             <td><p>The viewport creation token for the presented Flatland view. Must be
-unset for Gfx views.</p>
+unset for Gfx views. One of <code>view_holder_token</code> or <code>viewport_creation_token</code>
+must be set.</p>
 </td>
         </tr>
 </table>
@@ -859,7 +837,7 @@ unset for Gfx views.</p>
 </table>
 
 ### GraphicalPresenter_PresentView_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#GraphicalPresenter_PresentView_Result data-text="GraphicalPresenter_PresentView_Result"}
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=50)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=35)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="GraphicalPresenter_PresentView_Result.response">
