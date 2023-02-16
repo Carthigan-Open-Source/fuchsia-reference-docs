@@ -31,8 +31,7 @@ Global fx options: fx [OPTION]  ...
       incremental
             (default=disabled, current=disabled)
             Packages are published and served incrementally by 'fx serve-updates'
-            as they are built using the legacy incremental publisher. Explicit
-            'fx build' is not required for most operations.
+            as they are built. Explicit 'fx build' is not required for most operations.
       incremental_legacy
             (default=disabled, current=disabled)
             Packages are published and served incrementally by 'fx serve-updates'
