@@ -193,30 +193,52 @@ that are passed to <code>CreateChild</code> at runtime.</p>
 ### Availability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Availability data-text="Availability"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=48)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=54)*
 <p>Describes the expected availability of the capability.</p>
+<p>Some capabilities may not be present on all system configurations. In those
+cases, the availability will be declared as <code>OPTIONAL</code> along the chains of
+exposes/offers/uses, and the capability would be routed from <code>void</code> on
+system configurations where it does not make sense to route or provide a
+particular capability (e.g. graphical capabilities on a headless system).</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="Availability.REQUIRED">
 <td><h3 id="Availability.REQUIRED" class="add-link hide-from-toc">REQUIRED</h3></td>
             <td><code>1</code></td>
-            <td></td>
+            <td><p>The capability must be available. Failure to route the capability is an
+error.</p>
+</td>
         </tr>
         <tr id="Availability.OPTIONAL">
 <td><h3 id="Availability.OPTIONAL" class="add-link hide-from-toc">OPTIONAL</h3></td>
             <td><code>2</code></td>
-            <td></td>
+            <td><p>Inside a use declaration: the component can function if it fails to
+obtain the capability.</p>
+<p>Inside an offer/expose declaration: the capability may not be available
+in some system configurations. As a corollary, the target component must
+not have a required dependency on the capability.</p>
+</td>
         </tr>
         <tr id="Availability.SAME_AS_TARGET">
 <td><h3 id="Availability.SAME_AS_TARGET" class="add-link hide-from-toc">SAME_AS_TARGET</h3></td>
             <td><code>3</code></td>
-            <td></td>
+            <td><p>If the target of the corresponding offer declaration requires the
+capability, then the behavior is equivalent to required. If the target
+has an optional dependency on the capability, then the behavior is
+equivalent to optional. This is useful for container components that
+would like to change their routing availability based on ones inside.</p>
+<p>This value is not allowed inside a use or expose declaration.</p>
+</td>
         </tr>
         <tr id="Availability.TRANSITIONAL">
 <td><h3 id="Availability.TRANSITIONAL" class="add-link hide-from-toc">TRANSITIONAL</h3></td>
             <td><code>4</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+            <td><p>The source may omit the route completely without even having to route
+from <code>void</code>.</p>
+<p><a class='link' href='#TRANSITIONAL'>TRANSITIONAL</a> is used for soft transitions that introduce new
+capabilities.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 </td>
         </tr>
 </table>
@@ -993,7 +1015,7 @@ Must be non-empty, unique among built-in capabilities.</p>
 ### ExposeDirectory  {#ExposeDirectory data-text="ExposeDirectory"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=65)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=73)*
 <p>Declares a directory exposed to a component's containing realm, such as a
 directory exposed by the component or one of its children at runtime.</p>
 
@@ -1057,12 +1079,22 @@ required iff <code>source == self</code>.</p>
             <td><p>The subdirectory of this directory to expose instead of the root. Optional.</p>
 </td>
         </tr>
+        <tr id="ExposeDirectory.availability">
+<td><h3 id="ExposeDirectory.availability" class="add-link hide-from-toc">7</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>The availability of this capability. See <a class='link' href='#Availability'>Availability</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+</td>
+        </tr>
 </table>
 
 ### ExposeEventStream  {#ExposeEventStream data-text="ExposeEventStream"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=126)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=146)*
 <p>Declares an event stream exposed to a component's containing realm, such as
 an event stream exposed by the component or one of its children at runtime.</p>
 
@@ -1116,12 +1148,22 @@ child (or array of children) which the event is about.</p>
             <td><p>The name by which the capability is being exposed.</p>
 </td>
         </tr>
+        <tr id="ExposeEventStream.availability">
+<td><h3 id="ExposeEventStream.availability" class="add-link hide-from-toc">6</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>The availability of this capability. See <a class='link' href='#Availability'>Availability</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+</td>
+        </tr>
 </table>
 
 ### ExposeProtocol  {#ExposeProtocol data-text="ExposeProtocol"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=46)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=50)*
 <p>Declares a protocol exposed to a component's containing realm, such as
 a protocol exposed by the component or one of its children at runtime.</p>
 <p>To learn more about protocols, see:
@@ -1168,12 +1210,22 @@ realm or the framework.</p>
             <td><p>The name by which the capability is being exposed.</p>
 </td>
         </tr>
+        <tr id="ExposeProtocol.availability">
+<td><h3 id="ExposeProtocol.availability" class="add-link hide-from-toc">5</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>The availability of this capability. See <a class='link' href='#Availability'>Availability</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+</td>
+        </tr>
 </table>
 
 ### ExposeResolver  {#ExposeResolver data-text="ExposeResolver"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=109)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=125)*
 <p>Declares a resolver exposed to a component's containing realm, such as a
 resolver exposed by the component or one of its children at runtime.</p>
 
@@ -1216,12 +1268,22 @@ be <code>self</code> or <code>child</code>.</p>
             <td><p>The name by which the capability is being exposed.</p>
 </td>
         </tr>
+        <tr id="ExposeResolver.availability">
+<td><h3 id="ExposeResolver.availability" class="add-link hide-from-toc">5</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>The availability of this capability. See <a class='link' href='#Availability'>Availability</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+</td>
+        </tr>
 </table>
 
 ### ExposeRunner  {#ExposeRunner data-text="ExposeRunner"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=91)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=103)*
 <p>Declares a runner exposed to a component's containing realm, such as a
 runner exposed by the component or one of its children at runtime.</p>
 
@@ -1263,6 +1325,16 @@ framework.</p>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
             <td><p>The name by which the capability is being exposed.</p>
+</td>
+        </tr>
+        <tr id="ExposeRunner.availability">
+<td><h3 id="ExposeRunner.availability" class="add-link hide-from-toc">5</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>The availability of this capability. See <a class='link' href='#Availability'>Availability</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
         </tr>
 </table>
@@ -1317,12 +1389,22 @@ framework.</p>
             <td><p>The name by which the capability is being exposed.</p>
 </td>
         </tr>
+        <tr id="ExposeService.availability">
+<td><h3 id="ExposeService.availability" class="add-link hide-from-toc">5</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>The availability of this capability. See <a class='link' href='#Availability'>Availability</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+</td>
+        </tr>
 </table>
 
 ### OfferDirectory  {#OfferDirectory data-text="OfferDirectory"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=134)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=163)*
 <p>Declares a directory offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component
 itself, or one of its other children.</p>
@@ -1418,7 +1500,7 @@ target.</p>
 ### OfferEvent  {#OfferEvent data-text="OfferEvent"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=239)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=268)*
 <p>Declares an event offered by a component.</p>
 
 <table>
@@ -1490,7 +1572,7 @@ target.</p>
 ### OfferEventStream  {#OfferEventStream data-text="OfferEventStream"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=268)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=297)*
 <p>Declares an event stream offered by a component.</p>
 
 <table>
@@ -1575,7 +1657,7 @@ target.</p>
 ### OfferProtocol  {#OfferProtocol data-text="OfferProtocol"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=101)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=130)*
 <p>Declares a protocol offered by a component to one of its children,
 which may have been offered by the component's containing realm, the
 component itself, or one of its other children.</p>
@@ -1653,7 +1735,7 @@ target.</p>
 ### OfferResolver  {#OfferResolver data-text="OfferResolver"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=222)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=251)*
 <p>Declares a resolver capability offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
@@ -1703,7 +1785,7 @@ or one of its other children.</p>
 ### OfferRunner  {#OfferRunner data-text="OfferRunner"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=203)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=232)*
 <p>Declares a runner offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
@@ -1753,7 +1835,7 @@ or one of its other children.</p>
 ### OfferService  {#OfferService data-text="OfferService"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=62)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=91)*
 <p>Declares a service offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
@@ -1808,7 +1890,7 @@ must offer or use the capability with <code>optional</code> availability.</p>
             </td>
             <td><p>The list of allow listed instances to be offered. Instances of the service
 not in this list will not be accessible by the target component.
-If this is not set that means all instances from the source service are 
+If this is not set that means all instances from the source service are
 offered.</p>
 </td>
         </tr>
@@ -1840,7 +1922,7 @@ target.</p>
 ### OfferStorage  {#OfferStorage data-text="OfferStorage"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=175)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=204)*
 <p>Declares a storage capability offered by a component to one of its children,
 such as meta storage offered by the component's containing realm or cache
 storage offered by the component itself.</p>
