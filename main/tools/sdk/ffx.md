@@ -63,7 +63,6 @@ Built-in Commands:
   self-test         Execute the ffx self-test (e2e) suite
   test              Run test suite
   trace             Interact with the tracing subsystem.
-  triage            Analyze Logs and Inspect in snapshots to find problems.
   storage           Manage Fuchsia Filesystems
   guest             Manage guest operating systems
   assembly          Assemble images
@@ -97,6 +96,7 @@ ffx --machine json inspect show
   setui             Modify and query settings.
   sl4f              Manage the sl4f server
   starnix           Control starnix processes
+  triage            Analyze Logs and Inspect in snapshots to find problems.
   wlan              Developer tool for manipulating WLAN state.
 
 Note: There may be more commands available, use `ffx commands` for a complete list.
