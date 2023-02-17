@@ -102,7 +102,9 @@ subsequent calls return when the value changes.</p>
             <td>
                 <code><a class='link' href='#Rgbc'>Rgbc</a></code>
             </td>
-            <td><p>Light intensities measured by the light sensor.</p>
+            <td><p>Light intensities measured by the light sensor in raw sensor counts. The
+value will vary depending on the specific hardware used. This field will
+always be populated.</p>
 </td>
         </tr>
         <tr id="LightSensorData.calculated_lux">
@@ -111,7 +113,8 @@ subsequent calls return when the value changes.</p>
             <td>
                 <code>float32</code>
             </td>
-            <td><p>A weighted sum of the RGBC intensities.</p>
+            <td><p>A weighted sum of the RGBC intensities. This field will always be
+populated.</p>
 </td>
         </tr>
         <tr id="LightSensorData.correlated_color_temperature">
@@ -120,7 +123,31 @@ subsequent calls return when the value changes.</p>
             <td>
                 <code>float32</code>
             </td>
-            <td><p>The color temperature of the measured light.</p>
+            <td><p>The color temperature of the measured light. This field will always be
+populated.</p>
+</td>
+        </tr>
+        <tr id="LightSensorData.si_rgbc">
+<td><h3 id="LightSensorData.si_rgbc" class="add-link hide-from-toc">4</h3></td>
+            <td><code>si_rgbc</code></td>
+            <td>
+                <code><a class='link' href='#Rgbc'>Rgbc</a></code>
+            </td>
+            <td><p>Light intensities measured by the light sensor in the International
+System (SI) units of uW/cm^2. This field will always be populated.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+</td>
+        </tr>
+        <tr id="LightSensorData.is_calibrated">
+<td><h3 id="LightSensorData.is_calibrated" class="add-link hide-from-toc">5</h3></td>
+            <td><code>is_calibrated</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether or not the si_rgbc, calculated_lux and
+correlated_color_temperature values are calibrated. This field will
+always be populated.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
         </tr>
 </table>
