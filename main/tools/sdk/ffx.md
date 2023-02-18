@@ -55,7 +55,6 @@ Built-in Commands:
   driver            Support driver development workflows
   fuzz              Start and manage fuzzers.
   input             Config input feature
-  log               Display logs from a target device
   overnet           Interact with the Overnet mesh
   process_explorer  Query processes related information
   product-bundle    Discover and access product bundle metadata and image data.
@@ -84,6 +83,7 @@ For example to see
 ```
 ffx --machine json inspect show
 ```
+  log               Display logs from a target device
   package           Create and publish Fuchsia packages
   platform          Manage platform build prerequisites
   power             Control system power features
