@@ -55,7 +55,6 @@ Built-in Commands:
   driver            Support driver development workflows
   fuzz              Start and manage fuzzers.
   input             Config input feature
-  log               Display logs from a target device
   overnet           Interact with the Overnet mesh
   process_explorer  Query processes related information
   product-bundle    Discover and access product bundle metadata and image data.
@@ -63,7 +62,6 @@ Built-in Commands:
   self-test         Execute the ffx self-test (e2e) suite
   test              Run test suite
   trace             Interact with the tracing subsystem.
-  triage            Analyze Logs and Inspect in snapshots to find problems.
   storage           Manage Fuchsia Filesystems
   guest             Manage guest operating systems
   assembly          Assemble images
@@ -85,6 +83,7 @@ For example to see
 ```
 ffx --machine json inspect show
 ```
+  log               Display logs from a target device
   package           Create and publish Fuchsia packages
   platform          Manage platform build prerequisites
   power             Control system power features
@@ -97,6 +96,7 @@ ffx --machine json inspect show
   setui             Modify and query settings.
   sl4f              Manage the sl4f server
   starnix           Control starnix processes
+  triage            Analyze Logs and Inspect in snapshots to find problems.
   wlan              Developer tool for manipulating WLAN state.
 
 Note: There may be more commands available, use `ffx commands` for a complete list.
