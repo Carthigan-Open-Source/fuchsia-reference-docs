@@ -62,7 +62,6 @@ Built-in Commands:
   self-test         Execute the ffx self-test (e2e) suite
   test              Run test suite
   trace             Interact with the tracing subsystem.
-  storage           Manage Fuchsia Filesystems
   guest             Manage guest operating systems
   assembly          Assemble images
   audio             Interact with the audio subsystem.
@@ -98,6 +97,7 @@ ffx --machine json inspect show
   starnix           Control starnix processes
   triage            Analyze Logs and Inspect in snapshots to find problems.
   wlan              Developer tool for manipulating WLAN state.
+  storage           Manage Fuchsia Filesystems
 
 Note: There may be more commands available, use `ffx commands` for a complete list.
 See 'ffx <command> help' for more information on a specific command.
