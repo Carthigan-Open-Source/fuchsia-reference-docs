@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Realm {#Realm}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=74)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=107)*
 <p>This protocol is for the DriverTestRealm. It is an integration test
 framework for drivers.</p>
 
@@ -76,11 +76,86 @@ the DriverTestRealm.</p>
         </tr>
 </table>
 
+### Expose  {#Expose data-text="Expose"}
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=34)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Expose.service_name">
+            <td><code>service_name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="Expose.collection">
+            <td><code>collection</code></td>
+            <td>
+                <code><a class='link' href='#Collection'>Collection</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Offer  {#Offer data-text="Offer"}
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=28)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Offer.protocol_name">
+            <td><code>protocol_name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="Offer.collection">
+            <td><code>collection</code></td>
+            <td>
+                <code><a class='link' href='#Collection'>Collection</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Realm_Start_Response  {#Realm_Start_Response data-text="Realm_Start_Response"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=82)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=115)*
 
 &lt;EMPTY&gt;
 
+
+## **ENUMS**
+
+### Collection [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Collection data-text="Collection"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=21)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="Collection.UNKNOWN">
+<td><h3 id="Collection.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="Collection.BOOT_DRIVERS">
+<td><h3 id="Collection.BOOT_DRIVERS" class="add-link hide-from-toc">BOOT_DRIVERS</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="Collection.PACKAGE_DRIVERS">
+<td><h3 id="Collection.PACKAGE_DRIVERS" class="add-link hide-from-toc">PACKAGE_DRIVERS</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+</table>
 
 
 ## **TABLES**
@@ -88,7 +163,7 @@ the DriverTestRealm.</p>
 ### RealmArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RealmArgs data-text="RealmArgs"}
 
 
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=21)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=40)*
 <p>A list of arguments that can be used to configure DriverTestRealm.</p>
 
 <table>
@@ -201,13 +276,35 @@ Default: empty</p>
 Default: driver-integration-test</p>
 </td>
         </tr>
+        <tr id="RealmArgs.offers">
+<td><h3 id="RealmArgs.offers" class="add-link hide-from-toc">11</h3></td>
+            <td><code>offers</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Offer'>Offer</a>&gt;</code>
+            </td>
+            <td><p>Specify additional offers from the test to a driver collection
+Default: empty</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="RealmArgs.exposes">
+<td><h3 id="RealmArgs.exposes" class="add-link hide-from-toc">12</h3></td>
+            <td><code>exposes</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Expose'>Expose</a>&gt;</code>
+            </td>
+            <td><p>Specify services to expose from the test to a driver collection
+Default: empty</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 
 ## **UNIONS**
 
 ### Realm_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_Start_Result data-text="Realm_Start_Result"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=82)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=115)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_Start_Result.response">
