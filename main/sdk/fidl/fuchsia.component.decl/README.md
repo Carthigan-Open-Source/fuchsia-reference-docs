@@ -10,7 +10,7 @@
 ## **STRUCTS**
 
 ### CapabilityRef  {#CapabilityRef data-text="CapabilityRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=49)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=48)*
 <p>A reference to a capability declared in this component.</p>
 
 <table>
@@ -37,8 +37,7 @@
                 <code><a class='link' href='#child_name'>child_name</a></code>
             </td>
             <td><p>The name assigned to the child by its parent. If <code>collection</code> is set,
-<code>name</code> is scoped to <code>collection</code> and the child is a dynamic instance.
-Required.</p>
+<code>name</code> is scoped to <code>collection</code> and the child is a dynamic instance.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -56,7 +55,7 @@ a component declaration. Optional.</p>
 </table>
 
 ### CollectionRef  {#CollectionRef data-text="CollectionRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=41)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=40)*
 <p>A reference to one of the component's collections.</p>
 
 <table>
@@ -109,7 +108,7 @@ a component declaration. Optional.</p>
 &lt;EMPTY&gt;
 
 ### FrameworkRef  {#FrameworkRef data-text="FrameworkRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=46)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=45)*
 <p>A reference to the component framework itself.</p>
 
 &lt;EMPTY&gt;
@@ -154,7 +153,7 @@ in FIDL declarations.</p>
 &lt;EMPTY&gt;
 
 ### VoidRef  {#VoidRef data-text="VoidRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=54)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=53)*
 <p>A reference to an intentionally missing offer source.</p>
 
 &lt;EMPTY&gt;
@@ -165,7 +164,7 @@ in FIDL declarations.</p>
 ### AllowedOffers [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AllowedOffers data-text="AllowedOffers"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/collection.fidl;l=65)*
+*Defined in [fuchsia.component.decl/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/collection.fidl;l=68)*
 <p>The kinds of offers that can target the children in a collection.</p>
 
 <table>
@@ -341,7 +340,7 @@ migrated v1 components.</p>
 ### Durability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Durability data-text="Durability"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/collection.fidl;l=52)*
+*Defined in [fuchsia.component.decl/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/collection.fidl;l=55)*
 <p>The durability of component instances created in a collection.</p>
 
 <table>
@@ -365,7 +364,7 @@ it stops.</p>
 ### EnvironmentExtends [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EnvironmentExtends data-text="EnvironmentExtends"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=40)*
+*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=43)*
 <p>Specifies how a declared environment's initial set of properties are assigned.</p>
 
 <table>
@@ -388,7 +387,7 @@ Inherited properties include any fields defined in <code>EnvironmentDecl</code>.
 ### OnTerminate [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OnTerminate data-text="OnTerminate"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=52)*
+*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=51)*
 <p>Describes the action to take if this component instance terminates
 unexpectedly.</p>
 
@@ -413,7 +412,7 @@ security policy.</p>
 ### StartupMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StartupMode data-text="StartupMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=41)*
+*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=40)*
 <p>Describes under what conditions the component may be started.</p>
 
 <table>
@@ -437,25 +436,27 @@ started by binding to it.</p>
 ### StorageId [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StorageId data-text="StorageId"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=84)*
-<p>Declares which identifier to use to key a component's isolated storage directory.</p>
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=90)*
+<p>Declares which identifier to use to key a component's isolated storage
+directory.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="StorageId.STATIC_INSTANCE_ID">
 <td><h3 id="StorageId.STATIC_INSTANCE_ID" class="add-link hide-from-toc">STATIC_INSTANCE_ID</h3></td>
             <td><code>1</code></td>
-            <td><p>Isolated storage directories are keyed using a component's instance ID specified in the
-component ID index. Components which are not listed in the index cannot use or open this
-storage capability.</p>
+            <td><p>Isolated storage directories are keyed using a component's instance ID
+specified in the component ID index. Components which are not listed in
+the index cannot use or open this storage capability.</p>
 </td>
         </tr>
         <tr id="StorageId.STATIC_INSTANCE_ID_OR_MONIKER">
 <td><h3 id="StorageId.STATIC_INSTANCE_ID_OR_MONIKER" class="add-link hide-from-toc">STATIC_INSTANCE_ID_OR_MONIKER</h3></td>
             <td><code>2</code></td>
-            <td><p>Isolated storage directories are keyed using a component's instance ID if one is specified
-in the component ID index. Otherwise, a component's relative moniker from the storage
-capability is used to key its isolated storage directory.</p>
+            <td><p>Isolated storage directories are keyed using a component's instance ID
+if one is specified in the component ID index. Otherwise, a component's
+relative moniker from the storage capability is used to key its isolated
+storage directory.</p>
 </td>
         </tr>
 </table>
@@ -477,7 +478,7 @@ capability is used to key its isolated storage directory.</p>
             <td>
                 <code><a class='link' href='#child_name'>child_name</a></code>
             </td>
-            <td><p>The name assigned to the child by its parent.</p>
+            <td><p>(Required) The name assigned to the child by its parent.</p>
 <p>Must be non-empty, unique among all siblings, and contain only the
 following characters: [a-z0-9-_.].</p>
 </td>
@@ -488,7 +489,7 @@ following characters: [a-z0-9-_.].</p>
             <td>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
-            <td><p>The child component's URL.</p>
+            <td><p>(Required) The child component's URL.</p>
 <p>Must be non-empty and a well-formed URL.</p>
 </td>
         </tr>
@@ -498,7 +499,7 @@ following characters: [a-z0-9-_.].</p>
             <td>
                 <code><a class='link' href='#StartupMode'>StartupMode</a></code>
             </td>
-            <td><p>The startup mode for the component instance.</p>
+            <td><p>(Required) The startup mode for the component instance.</p>
 <p>Must be set.</p>
 </td>
         </tr>
@@ -508,7 +509,7 @@ following characters: [a-z0-9-_.].</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The environment assigned to this child.</p>
+            <td><p>(Optional) The environment assigned to this child.</p>
 <p>May be unset, in which case the child will inherit the parent component's
 environment. If set, the name must reference an environment defined in
 the <code>ComponentDecl</code> and it must contain only the following characters:
@@ -521,8 +522,8 @@ the <code>ComponentDecl</code> and it must contain only the following characters
             <td>
                 <code><a class='link' href='#OnTerminate'>OnTerminate</a></code>
             </td>
-            <td><p>The action to take if this component instance terminates unexpectedly.</p>
-<p>May be unset, in which case defaults to <code>NONE</code>.</p>
+            <td><p>(Optional, defaults to <code>NONE</code>) The action to take if this component
+instance terminates unexpectedly.</p>
 </td>
         </tr>
 </table>
@@ -541,8 +542,8 @@ the <code>ComponentDecl</code> and it must contain only the following characters
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name of the collection. Instances created in the collection are
-scoped to this name.</p>
+            <td><p>(Required) The name of the collection. Instances created in the
+collection are scoped to this name.</p>
 </td>
         </tr>
         <tr id="Collection.durability">
@@ -551,7 +552,7 @@ scoped to this name.</p>
             <td>
                 <code><a class='link' href='#Durability'>Durability</a></code>
             </td>
-            <td><p>The durability of instances in the collection.</p>
+            <td><p>(Required) The durability of instances in the collection.</p>
 </td>
         </tr>
         <tr id="Collection.environment">
@@ -560,10 +561,12 @@ scoped to this name.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The environment assigned to child instances in this collection.</p>
-<p>Must be non-empty, reference an environment defined in the containing
-<code>ComponentDecl</code>, and contain only the following characters:
-[a-z0-9-_.].</p>
+            <td><p>(Optional) The environment assigned to child instances in this
+collection.</p>
+<p>May be unset, in which case children in this collection will inherit the
+parent component's environment. If set, the name must reference an
+environment defined in the <code>ComponentDecl</code> and it must contain only the
+following characters: [a-z0-9-_.].</p>
 </td>
         </tr>
         <tr id="Collection.allowed_offers">
@@ -572,8 +575,8 @@ scoped to this name.</p>
             <td>
                 <code><a class='link' href='#AllowedOffers'>AllowedOffers</a></code>
             </td>
-            <td><p>The kinds of offers that can target the child instances in this
-collection. The default value is <code>STATIC_ONLY</code>.</p>
+            <td><p>(Optional, defaults to <code>STATIC_ONLY</code>) The kinds of offers that can
+target the child instances in this collection.</p>
 <p>Only components using the <code>dynamic_offers</code> restricted feature may set
 this field.</p>
 </td>
@@ -584,8 +587,8 @@ this field.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Whether child instances in this collection can have names longer than
-the default length limit of 100.</p>
+            <td><p>(Optional, defaults to <code>false</code>) Whether child instances in this
+collection can have names longer than the default length limit of 100.</p>
 <p>Only components using the <code>allow_long_names</code> restricted feature may set
 this field.</p>
 </td>
@@ -596,9 +599,10 @@ this field.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Whether the data in isolated storage used by dynamic child instances and
-their descendants will persist after the instances are destroyed. New
-dynamic instances inherit the previous instances' data stores.</p>
+            <td><p>(Optional) Whether the data in isolated storage used by dynamic child
+instances and their descendants will persist after the instances are
+destroyed. New dynamic instances inherit the previous instances' data
+stores.</p>
 <p>This setting can be overridden by a lower-level collection that is a
 descendant of a collection that enables/disables this setting.</p>
 <p>This setting applies to all storage capabilities consumed by the
@@ -626,7 +630,7 @@ those that don't.</p>
             <td>
                 <code><a class='link' href='#Program'>Program</a></code>
             </td>
-            <td><p>Information about the program to run when the component is executed.
+            <td><p>(Optional) Information about the program to run when the component is executed.
 Omitted for non-executable components.</p>
 </td>
         </tr>
@@ -636,7 +640,7 @@ Omitted for non-executable components.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#Use'>Use</a>&gt;</code>
             </td>
-            <td><p>List of capabilities used by the component. These consist of
+            <td><p>(Optional) List of capabilities used by the component. These consist of
 capabilities offered to the component that are installed in its incoming
 namespace.</p>
 <p>The used capabilities must be unique and non-overlapping.</p>
@@ -648,7 +652,7 @@ namespace.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#Expose'>Expose</a>&gt;</code>
             </td>
-            <td><p>List of capabilities exposed by the component. These consist of
+            <td><p>(Optional) List of capabilities exposed by the component. These consist of
 capabilities that are made visible to the parent. The parent
 may <code>offer</code> these capabilities to its children, but not <code>use</code> them.</p>
 <p>The exposed capabilities must be unique and non-overlapping.</p>
@@ -660,7 +664,7 @@ may <code>offer</code> these capabilities to its children, but not <code>use</co
             <td>
                 <code>vector&lt;<a class='link' href='#Offer'>Offer</a>&gt;</code>
             </td>
-            <td><p>List of capabilities offered to the component's children. These consist
+            <td><p>(Optional) List of capabilities offered to the component's children. These consist
 of capabilities that the given children may <code>use</code>, which may come from a
 child, the parent, or the component's own outgoing namespace.</p>
 <p>The offered capabilities must be unique and non-overlapping.</p>
@@ -672,7 +676,7 @@ child, the parent, or the component's own outgoing namespace.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#Capability'>Capability</a>&gt;</code>
             </td>
-            <td><p>List of capabilities defined by the component.</p>
+            <td><p>(Optional) List of capabilities defined by the component.</p>
 </td>
         </tr>
         <tr id="Component.children">
@@ -681,7 +685,7 @@ child, the parent, or the component's own outgoing namespace.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#Child'>Child</a>&gt;</code>
             </td>
-            <td><p>The component's statically instantiated children. The children must have
+            <td><p>(Optional) The component's statically instantiated children. The children must have
 unique names.</p>
 </td>
         </tr>
@@ -691,7 +695,7 @@ unique names.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#Collection'>Collection</a>&gt;</code>
             </td>
-            <td><p>The component's collections. The collections must have unique names.</p>
+            <td><p>(Optional) The component's collections. The collections must have unique names.</p>
 </td>
         </tr>
         <tr id="Component.environments">
@@ -700,7 +704,7 @@ unique names.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#Environment'>Environment</a>&gt;</code>
             </td>
-            <td><p>List of environments created by this component.
+            <td><p>(Optional) List of environments created by this component.
 Environments are assigned to children and control aspects of a child component's
 runtime.</p>
 </td>
@@ -711,7 +715,7 @@ runtime.</p>
             <td>
                 <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
             </td>
-            <td><p>Additional metadata about the component.</p>
+            <td><p>(Optional) Additional metadata about the component.</p>
 </td>
         </tr>
         <tr id="Component.config">
@@ -720,7 +724,7 @@ runtime.</p>
             <td>
                 <code><a class='link' href='#ConfigSchema'>ConfigSchema</a></code>
             </td>
-            <td><p>The schema of the component's configuration interface.</p>
+            <td><p>(Optional) The schema of the component's configuration interface.</p>
 </td>
         </tr>
 </table>
@@ -739,7 +743,7 @@ runtime.</p>
             <td>
                 <code><a class='link' href='#ConfigKey'>ConfigKey</a></code>
             </td>
-            <td><p>The identifier for this config field.
+            <td><p>(Required) The identifier for this config field.
 This key will be used to match overrides.</p>
 </td>
         </tr>
@@ -749,7 +753,7 @@ This key will be used to match overrides.</p>
             <td>
                 <code><a class='link' href='#ConfigType'>ConfigType</a></code>
             </td>
-            <td><p>The type of config values. Config values are verified
+            <td><p>(Required) The type of config values. Config values are verified
 against this layout at build time and run time.</p>
 </td>
         </tr>
@@ -769,7 +773,7 @@ against this layout at build time and run time.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#ConfigField'>ConfigField</a>&gt;</code>
             </td>
-            <td><p>Ordered fields of the component's configuration interface.</p>
+            <td><p>(Required) Ordered fields of the component's configuration interface.</p>
 </td>
         </tr>
         <tr id="ConfigSchema.checksum">
@@ -778,7 +782,7 @@ against this layout at build time and run time.</p>
             <td>
                 <code><a class='link' href='#ConfigChecksum'>ConfigChecksum</a></code>
             </td>
-            <td><p>Checksum over the config declaration.</p>
+            <td><p>(Required) Checksum over the config declaration.</p>
 </td>
         </tr>
         <tr id="ConfigSchema.value_source">
@@ -787,7 +791,7 @@ against this layout at build time and run time.</p>
             <td>
                 <code><a class='link' href='#ConfigValueSource'>ConfigValueSource</a></code>
             </td>
-            <td><p>Strategy used to resolve config values.</p>
+            <td><p>(Required) Strategy used to resolve config values.</p>
 </td>
         </tr>
 </table>
@@ -795,7 +799,7 @@ against this layout at build time and run time.</p>
 ### DebugProtocolRegistration  {#DebugProtocolRegistration data-text="DebugProtocolRegistration"}
 
 
-*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=89)*
+*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=93)*
 <p>Registers a protocol in the environment as a debug capability. This makes
 it available to any component in the environment that uses it with
 <code>source == debug</code>.</p>
@@ -810,8 +814,8 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the capability relative to the component itself. Must be
-<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+            <td><p>(Required) The provider of the capability relative to the component
+itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
         </tr>
         <tr id="DebugProtocolRegistration.source_name">
@@ -820,7 +824,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>Name identifying the protocol being offered.</p>
+            <td><p>(Required) Name identifying the protocol being offered.</p>
 </td>
         </tr>
         <tr id="DebugProtocolRegistration.target_name">
@@ -829,7 +833,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name by which the capability is being offered.</p>
+            <td><p>(Required) The name by which the capability is being offered.</p>
 </td>
         </tr>
 </table>
@@ -837,7 +841,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 ### Directory  {#Directory data-text="Directory"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=49)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=51)*
 <p>Declares a directory capability backed by this component.</p>
 <p>To learn more about directories, see:
 https://fuchsia.dev/fuchsia-src/glossary#directory</p>
@@ -850,7 +854,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name of this directory.</p>
+            <td><p>(Required) The name of this directory.</p>
 </td>
         </tr>
         <tr id="Directory.source_path">
@@ -859,7 +863,8 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td><p>The path to the directory in the component's outgoing directory.</p>
+            <td><p>(Required) The path to the directory in the component's outgoing
+directory.</p>
 </td>
         </tr>
         <tr id="Directory.rights">
@@ -868,7 +873,8 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Rights'>Rights</a></code>
             </td>
-            <td><p>The maximum rights that can be set by a component using this directory.</p>
+            <td><p>(Required) The maximum rights that can be set by a component using this
+directory.</p>
 </td>
         </tr>
 </table>
@@ -887,7 +893,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name of this environment.</p>
+            <td><p>(Required) The name of this environment.</p>
 </td>
         </tr>
         <tr id="Environment.extends">
@@ -896,7 +902,8 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
             <td>
                 <code><a class='link' href='#EnvironmentExtends'>EnvironmentExtends</a></code>
             </td>
-            <td><p>Specifies how the initial state of this environment is constructed.</p>
+            <td><p>(Required) Specifies how the initial state of this environment is
+constructed.</p>
 </td>
         </tr>
         <tr id="Environment.runners">
@@ -905,7 +912,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
             <td>
                 <code>vector&lt;<a class='link' href='#RunnerRegistration'>RunnerRegistration</a>&gt;</code>
             </td>
-            <td><p>List of runners available in this environment.</p>
+            <td><p>(Optional) List of runners available in this environment.</p>
 <p>This list determines the total set of runners that are available for any
 component in the environment to use.</p>
 </td>
@@ -916,10 +923,11 @@ component in the environment to use.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#ResolverRegistration'>ResolverRegistration</a>&gt;</code>
             </td>
-            <td><p>List of component resolvers and the URL schemes they are registered to resolve.
-These registrations determine how components are resolved in the realm.
-If the component URL scheme does not match any of these resolvers, URL resolution
-is delegated to the parent environment, if this environment <code>extends</code> from <code>REALM</code>.</p>
+            <td><p>(Optional) List of component resolvers and the URL schemes they are
+registered to resolve. These registrations determine how components are
+resolved in the realm. If the component URL scheme does not match any of
+these resolvers, URL resolution is delegated to the parent environment,
+if this environment <code>extends</code> from <code>REALM</code>.</p>
 </td>
         </tr>
         <tr id="Environment.debug_capabilities">
@@ -928,7 +936,8 @@ is delegated to the parent environment, if this environment <code>extends</code>
             <td>
                 <code>vector&lt;<a class='link' href='#DebugRegistration'>DebugRegistration</a>&gt;</code>
             </td>
-            <td><p>Expose capabilties to debug section when component manager allows it.</p>
+            <td><p>(Optional) Expose capabilties to debug section when component manager
+allows it.</p>
 <p>These capabilities are accessible to any component in the environment
 with a <code>use</code> declaration with <code>source == debug</code>.  Only capabilities
 intended to support development should be declared here, and they are
@@ -941,8 +950,8 @@ only allowed if explicitly included in the component manager allowlist.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>The duration in milliseconds that the component will have to stop before
-it is killed.</p>
+            <td><p>(Optional) The duration in milliseconds that the component will have to
+stop before it is killed.</p>
 </td>
         </tr>
 </table>
@@ -950,7 +959,7 @@ it is killed.</p>
 ### Event  {#Event data-text="Event"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=120)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=132)*
 <p>Declares an event capability which component instances may subscribe to.
 This type cannot be used in <code>fuchsia.component.decl.Component</code>. It is only
 used for the framework's built-in capabilities declared in
@@ -964,8 +973,8 @@ used for the framework's built-in capabilities declared in
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name of this event.
-Must be non-empty, unique among built-in capabilities.</p>
+            <td><p>(Required) The name of this event.</p>
+<p>Must be unique among built-in capabilities.</p>
 </td>
         </tr>
 </table>
@@ -973,9 +982,9 @@ Must be non-empty, unique among built-in capabilities.</p>
 ### EventStream  {#EventStream data-text="EventStream"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=131)*
-<p>Declares an event_stream capability
-This type cannot be used in <code>fuchsia.component.decl.Component</code>. It is only
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=145)*
+<p>Declares an event_stream capability</p>
+<p>This type cannot be used in <code>fuchsia.component.decl.Component</code>. It is only
 used for the framework's built-in capabilities declared in
 <code>internal.Config</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
@@ -988,8 +997,8 @@ used for the framework's built-in capabilities declared in
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name of this event stream.
-Must be non-empty, unique among built-in capabilities.</p>
+            <td><p>(Required) The name of this event stream.</p>
+<p>Must be unique among built-in capabilities.</p>
 </td>
         </tr>
 </table>
@@ -1008,14 +1017,15 @@ Must be non-empty, unique among built-in capabilities.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td></td>
+            <td><p>(Required) The event names to subscribe to.</p>
+</td>
         </tr>
 </table>
 
 ### ExposeDirectory  {#ExposeDirectory data-text="ExposeDirectory"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=73)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=76)*
 <p>Declares a directory exposed to a component's containing realm, such as a
 directory exposed by the component or one of its children at runtime.</p>
 
@@ -1027,8 +1037,8 @@ directory exposed by the component or one of its children at runtime.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the capability relative to the component itself. Must
-be <code>self</code> or <code>child</code>.</p>
+            <td><p>(Required) The provider of the capability relative to the component
+itself. Must be <code>self</code> or <code>child</code>.</p>
 </td>
         </tr>
         <tr id="ExposeDirectory.source_name">
@@ -1037,8 +1047,8 @@ be <code>self</code> or <code>child</code>.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>Name identifying the directory, by which it was presented to this
-component.</p>
+            <td><p>(Required) Name identifying the directory, by which it was presented to
+this component.</p>
 </td>
         </tr>
         <tr id="ExposeDirectory.target">
@@ -1047,8 +1057,8 @@ component.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The destination to which the directory is exposed: either the component's realm or the
-framework.</p>
+            <td><p>(Required) The destination to which the directory is exposed: either the
+component's realm or the framework.</p>
 </td>
         </tr>
         <tr id="ExposeDirectory.target_name">
@@ -1057,7 +1067,7 @@ framework.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name by which the capability is being exposed.</p>
+            <td><p>(Required) The name by which the capability is being exposed.</p>
 </td>
         </tr>
         <tr id="ExposeDirectory.rights">
@@ -1066,8 +1076,8 @@ framework.</p>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Rights'>Rights</a></code>
             </td>
-            <td><p>The maximum rights that can be set by a component using this directory,
-required iff <code>source == self</code>.</p>
+            <td><p>(Optional) The maximum rights that can be set by a component using this
+directory. If unset, the rights are inherited from <code>source</code>.</p>
 </td>
         </tr>
         <tr id="ExposeDirectory.subdir">
@@ -1076,7 +1086,8 @@ required iff <code>source == self</code>.</p>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td><p>The subdirectory of this directory to expose instead of the root. Optional.</p>
+            <td><p>(Optional) The subdirectory of this directory to expose instead of the
+root.</p>
 </td>
         </tr>
         <tr id="ExposeDirectory.availability">
@@ -1085,7 +1096,8 @@ required iff <code>source == self</code>.</p>
             <td>
                 <code><a class='link' href='#Availability'>Availability</a></code>
             </td>
-            <td><p>The availability of this capability. See <a class='link' href='#Availability'>Availability</a>.</p>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+See <a class='link' href='#Availability'>Availability</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
         </tr>
@@ -1094,7 +1106,7 @@ required iff <code>source == self</code>.</p>
 ### ExposeEventStream  {#ExposeEventStream data-text="ExposeEventStream"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=146)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=155)*
 <p>Declares an event stream exposed to a component's containing realm, such as
 an event stream exposed by the component or one of its children at runtime.</p>
 
@@ -1106,8 +1118,8 @@ an event stream exposed by the component or one of its children at runtime.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the capability relative to the component itself. Must
-be <code>child</code>, or <code>framework</code>.</p>
+            <td><p>(Required) The provider of the capability relative to the component
+itself. Must be <code>child</code>, or <code>framework</code>.</p>
 </td>
         </tr>
         <tr id="ExposeEventStream.source_name">
@@ -1116,7 +1128,7 @@ be <code>child</code>, or <code>framework</code>.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name of the event stream</p>
+            <td><p>(Required) The name of the event stream</p>
 </td>
         </tr>
         <tr id="ExposeEventStream.scope">
@@ -1125,9 +1137,9 @@ be <code>child</code>, or <code>framework</code>.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#Ref'>Ref</a>&gt;</code>
             </td>
-            <td><p>When an event is exposed from framework,
-the scope is required and allows one to define the
-child (or array of children) which the event is about.</p>
+            <td><p>(Required) When an event is exposed from framework, the scope is
+required and allows one to define the child (or array of children) which
+the event is about.</p>
 </td>
         </tr>
         <tr id="ExposeEventStream.target">
@@ -1136,7 +1148,7 @@ child (or array of children) which the event is about.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The destination to which the event stream is exposed.</p>
+            <td><p>(Required) The destination to which the event stream is exposed.</p>
 </td>
         </tr>
         <tr id="ExposeEventStream.target_name">
@@ -1145,7 +1157,7 @@ child (or array of children) which the event is about.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name by which the capability is being exposed.</p>
+            <td><p>(Required) The name by which the capability is being exposed.</p>
 </td>
         </tr>
         <tr id="ExposeEventStream.availability">
@@ -1154,7 +1166,8 @@ child (or array of children) which the event is about.</p>
             <td>
                 <code><a class='link' href='#Availability'>Availability</a></code>
             </td>
-            <td><p>The availability of this capability. See <a class='link' href='#Availability'>Availability</a>.</p>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+See <a class='link' href='#Availability'>Availability</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
         </tr>
@@ -1163,7 +1176,7 @@ child (or array of children) which the event is about.</p>
 ### ExposeProtocol  {#ExposeProtocol data-text="ExposeProtocol"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=50)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=52)*
 <p>Declares a protocol exposed to a component's containing realm, such as
 a protocol exposed by the component or one of its children at runtime.</p>
 <p>To learn more about protocols, see:
@@ -1177,8 +1190,8 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the capability relative to the component itself. Must
-be <code>self</code> or <code>child</code>.</p>
+            <td><p>(Required) The provider of the capability relative to the component
+itself. Must be <code>self</code> or <code>child</code>.</p>
 </td>
         </tr>
         <tr id="ExposeProtocol.source_name">
@@ -1187,8 +1200,8 @@ be <code>self</code> or <code>child</code>.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>Name identifying the protocol, by which it was presented to this
-component.</p>
+            <td><p>(Required) Name identifying the protocol, by which it was presented to
+this component.</p>
 </td>
         </tr>
         <tr id="ExposeProtocol.target">
@@ -1197,8 +1210,8 @@ component.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The destination to which the protocol is exposed: either the component's
-realm or the framework.</p>
+            <td><p>(Required) The destination to which the protocol is exposed: either the
+component's realm or the framework.</p>
 </td>
         </tr>
         <tr id="ExposeProtocol.target_name">
@@ -1207,7 +1220,7 @@ realm or the framework.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name by which the capability is being exposed.</p>
+            <td><p>(Required) The name by which the capability is being exposed.</p>
 </td>
         </tr>
         <tr id="ExposeProtocol.availability">
@@ -1216,7 +1229,8 @@ realm or the framework.</p>
             <td>
                 <code><a class='link' href='#Availability'>Availability</a></code>
             </td>
-            <td><p>The availability of this capability. See <a class='link' href='#Availability'>Availability</a>.</p>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+See <a class='link' href='#Availability'>Availability</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
         </tr>
@@ -1225,7 +1239,7 @@ realm or the framework.</p>
 ### ExposeResolver  {#ExposeResolver data-text="ExposeResolver"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=125)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=132)*
 <p>Declares a resolver exposed to a component's containing realm, such as a
 resolver exposed by the component or one of its children at runtime.</p>
 
@@ -1237,8 +1251,8 @@ resolver exposed by the component or one of its children at runtime.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the capability relative to the component itself. Must
-be <code>self</code> or <code>child</code>.</p>
+            <td><p>(Required) The provider of the capability relative to the component
+itself. Must be <code>self</code> or <code>child</code>.</p>
 </td>
         </tr>
         <tr id="ExposeResolver.source_name">
@@ -1247,7 +1261,8 @@ be <code>self</code> or <code>child</code>.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name of the resolver, by which it was presented to this component.</p>
+            <td><p>(Required) The name of the resolver, by which it was presented to this
+component.</p>
 </td>
         </tr>
         <tr id="ExposeResolver.target">
@@ -1256,7 +1271,7 @@ be <code>self</code> or <code>child</code>.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The destination to which the resolver is exposed</p>
+            <td><p>(Required) The destination to which the resolver is exposed</p>
 </td>
         </tr>
         <tr id="ExposeResolver.target_name">
@@ -1265,7 +1280,7 @@ be <code>self</code> or <code>child</code>.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name by which the capability is being exposed.</p>
+            <td><p>(Required) The name by which the capability is being exposed.</p>
 </td>
         </tr>
         <tr id="ExposeResolver.availability">
@@ -1274,7 +1289,8 @@ be <code>self</code> or <code>child</code>.</p>
             <td>
                 <code><a class='link' href='#Availability'>Availability</a></code>
             </td>
-            <td><p>The availability of this capability. See <a class='link' href='#Availability'>Availability</a>.</p>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+See <a class='link' href='#Availability'>Availability</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
         </tr>
@@ -1283,7 +1299,7 @@ be <code>self</code> or <code>child</code>.</p>
 ### ExposeRunner  {#ExposeRunner data-text="ExposeRunner"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=103)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=108)*
 <p>Declares a runner exposed to a component's containing realm, such as a
 runner exposed by the component or one of its children at runtime.</p>
 
@@ -1295,8 +1311,8 @@ runner exposed by the component or one of its children at runtime.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the capability relative to the component itself. Must
-be <code>self</code> or <code>child</code>.</p>
+            <td><p>(Required) The provider of the capability relative to the component
+itself. Must be <code>self</code> or <code>child</code>.</p>
 </td>
         </tr>
         <tr id="ExposeRunner.source_name">
@@ -1305,7 +1321,8 @@ be <code>self</code> or <code>child</code>.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name of the runner, by which it was presented to this component.</p>
+            <td><p>(Required) The name of the runner, by which it was presented to this
+component.</p>
 </td>
         </tr>
         <tr id="ExposeRunner.target">
@@ -1314,8 +1331,8 @@ be <code>self</code> or <code>child</code>.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The destination to which the runner is exposed: either the component's realm or the
-framework.</p>
+            <td><p>(Required) The destination to which the runner is exposed: either the
+component's realm or the framework.</p>
 </td>
         </tr>
         <tr id="ExposeRunner.target_name">
@@ -1324,7 +1341,7 @@ framework.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name by which the capability is being exposed.</p>
+            <td><p>(Required) The name by which the capability is being exposed.</p>
 </td>
         </tr>
         <tr id="ExposeRunner.availability">
@@ -1333,7 +1350,8 @@ framework.</p>
             <td>
                 <code><a class='link' href='#Availability'>Availability</a></code>
             </td>
-            <td><p>The availability of this capability. See <a class='link' href='#Availability'>Availability</a>.</p>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+See <a class='link' href='#Availability'>Availability</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
         </tr>
@@ -1342,7 +1360,7 @@ framework.</p>
 ### ExposeService  {#ExposeService data-text="ExposeService"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=24)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=25)*
 <p>Declares a service exposed to a component's containing realm, such as a
 service exposed by the component or one of its children at runtime.</p>
 <p>To learn more about services, see:
@@ -1356,8 +1374,8 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the capability relative to the component itself. Must
-be <code>self</code> or <code>child</code>.</p>
+            <td><p>(Required) The provider of the capability relative to the component
+itself. Must be <code>self</code> or <code>child</code>.</p>
 </td>
         </tr>
         <tr id="ExposeService.source_name">
@@ -1366,8 +1384,8 @@ be <code>self</code> or <code>child</code>.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>Name identifying the service, by which it was presented to this
-component.</p>
+            <td><p>(Required) Name identifying the service, by which it was presented to
+this component.</p>
 </td>
         </tr>
         <tr id="ExposeService.target">
@@ -1376,8 +1394,8 @@ component.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The destination to which the service is exposed: either the component's realm or the
-framework.</p>
+            <td><p>(Required) The destination to which the service is exposed: either the
+component's realm or the framework.</p>
 </td>
         </tr>
         <tr id="ExposeService.target_name">
@@ -1386,7 +1404,7 @@ framework.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name by which the capability is being exposed.</p>
+            <td><p>(Required) The name by which the capability is being exposed.</p>
 </td>
         </tr>
         <tr id="ExposeService.availability">
@@ -1395,7 +1413,8 @@ framework.</p>
             <td>
                 <code><a class='link' href='#Availability'>Availability</a></code>
             </td>
-            <td><p>The availability of this capability. See <a class='link' href='#Availability'>Availability</a>.</p>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+See <a class='link' href='#Availability'>Availability</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
         </tr>
@@ -1404,7 +1423,7 @@ framework.</p>
 ### OfferDirectory  {#OfferDirectory data-text="OfferDirectory"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=163)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=164)*
 <p>Declares a directory offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component
 itself, or one of its other children.</p>
@@ -1417,10 +1436,10 @@ itself, or one of its other children.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the capability relative to the component itself. Must be
-<code>parent</code>, <code>self</code>, <code>child</code>, <code>framework</code>, or <code>void</code>. If set to <code>void</code>,
-then the target must offer or use the capability with <code>optional</code>
-availability.</p>
+            <td><p>(Required) The provider of the capability relative to the component
+itself. Must be <code>parent</code>, <code>self</code>, <code>child</code>, <code>framework</code>, or <code>void</code>. If
+set to <code>void</code>, then the target must offer or use the capability with
+<code>optional</code> availability.</p>
 </td>
         </tr>
         <tr id="OfferDirectory.source_name">
@@ -1429,7 +1448,7 @@ availability.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>Name identifying the directory being offered.</p>
+            <td><p>(Required) Name identifying the directory being offered.</p>
 </td>
         </tr>
         <tr id="OfferDirectory.target">
@@ -1438,7 +1457,7 @@ availability.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>Reference to the target of the capability. Must be <code>child</code> or
+            <td><p>(Required) Reference to the target of the capability. Must be <code>child</code> or
 <code>collection</code>.</p>
 </td>
         </tr>
@@ -1448,7 +1467,7 @@ availability.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name by which the capability is being offered.</p>
+            <td><p>(Required) The name by which the capability is being offered.</p>
 </td>
         </tr>
         <tr id="OfferDirectory.rights">
@@ -1457,8 +1476,8 @@ availability.</p>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Rights'>Rights</a></code>
             </td>
-            <td><p>The maximum rights that can be set by a component using this directory,
-required iff <code>source == self</code>.</p>
+            <td><p>(Optional) The maximum rights that can be set by a component using this
+directory. IF unset, the rights are inherited from <code>source</code>.</p>
 </td>
         </tr>
         <tr id="OfferDirectory.subdir">
@@ -1467,7 +1486,8 @@ required iff <code>source == self</code>.</p>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td><p>The subdirectory of this directory to offer instead of the root. Optional.</p>
+            <td><p>(Optional) The subdirectory of this directory to offer instead of the
+root. Optional.</p>
 </td>
         </tr>
         <tr id="OfferDirectory.dependency_type">
@@ -1476,9 +1496,9 @@ required iff <code>source == self</code>.</p>
             <td>
                 <code><a class='link' href='#DependencyType'>DependencyType</a></code>
             </td>
-            <td><p>The dependency type this offer represents. A component which receives a
-weak offer must support the offered capability being unavailable at any
-point.</p>
+            <td><p>(Required) The dependency type this offer represents. A component which
+receives a weak offer must support the offered capability being
+unavailable at any point.</p>
 </td>
         </tr>
         <tr id="OfferDirectory.availability">
@@ -1487,12 +1507,12 @@ point.</p>
             <td>
                 <code><a class='link' href='#Availability'>Availability</a></code>
             </td>
-            <td><p>The availability of this capability. If set to <code>required</code>, the target
-may use or offer the capability with either <code>required</code> or <code>optional</code>
-availability. If set to <code>optional</code>, the target must use or offer the
-capability with <code>optional</code> availability. The <code>same_as_target</code> value
-causes this offer's availability to match the availability set in the
-target.</p>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+If set to <code>required</code>, the target may use or offer the capability with
+either <code>required</code> or <code>optional</code> availability. If set to <code>optional</code>, the
+target must use or offer the capability with <code>optional</code> availability.
+The <code>same_as_target</code> value causes this offer's availability to match the
+availability set in the target.</p>
 </td>
         </tr>
 </table>
@@ -1500,7 +1520,7 @@ target.</p>
 ### OfferEvent  {#OfferEvent data-text="OfferEvent"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=268)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=271)*
 <p>Declares an event offered by a component.</p>
 
 <table>
@@ -1511,9 +1531,9 @@ target.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the capability relative to the component itself. Must be
-<code>parent</code> or <code>void</code>. If set to <code>void</code>, then the target must offer or use
-the capability with <code>optional</code> availability.</p>
+            <td><p>(Required) The provider of the capability relative to the component
+itself. Must be <code>parent</code> or <code>void</code>. If set to <code>void</code>, then the target
+must offer or use the capability with <code>optional</code> availability.</p>
 </td>
         </tr>
         <tr id="OfferEvent.source_name">
@@ -1522,7 +1542,7 @@ the capability with <code>optional</code> availability.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>Name of the event being offered.</p>
+            <td><p>(Required) Name of the event being offered.</p>
 </td>
         </tr>
         <tr id="OfferEvent.target">
@@ -1531,7 +1551,8 @@ the capability with <code>optional</code> availability.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>Reference to the target of the event. Must be <code>child</code> or <code>collection</code>.</p>
+            <td><p>(Required) Reference to the target of the event. Must be <code>child</code> or
+<code>collection</code>.</p>
 </td>
         </tr>
         <tr id="OfferEvent.target_name">
@@ -1540,7 +1561,7 @@ the capability with <code>optional</code> availability.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>Name under which the event is being offered.</p>
+            <td><p>(Required) Name under which the event is being offered.</p>
 </td>
         </tr>
         <tr id="OfferEvent.filter">
@@ -1549,8 +1570,8 @@ the capability with <code>optional</code> availability.</p>
             <td>
                 <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
             </td>
-            <td><p>Filter for the event. The structure of the filter depends on the event type. May be absent
-for some events.</p>
+            <td><p>(Optional) Filter for the event. The structure of the filter depends on
+the event type. May be absent for some events. (TODO: which ones?)</p>
 </td>
         </tr>
         <tr id="OfferEvent.availability">
@@ -1559,12 +1580,12 @@ for some events.</p>
             <td>
                 <code><a class='link' href='#Availability'>Availability</a></code>
             </td>
-            <td><p>The availability of this capability. If set to <code>required</code>, the target
-may use or offer the capability with either <code>required</code> or <code>optional</code>
-availability. If set to <code>optional</code>, the target must use or offer the
-capability with <code>optional</code> availability. The <code>same_as_target</code> value
-causes this offer's availability to match the availability set in the
-target.</p>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+If set to <code>required</code>, the target may use or offer the capability with
+either <code>required</code> or <code>optional</code> availability. If set to <code>optional</code>, the
+target must use or offer the capability with <code>optional</code> availability.
+The <code>same_as_target</code> value causes this offer's availability to match the
+availability set in the target.</p>
 </td>
         </tr>
 </table>
@@ -1572,7 +1593,7 @@ target.</p>
 ### OfferEventStream  {#OfferEventStream data-text="OfferEventStream"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=297)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=301)*
 <p>Declares an event stream offered by a component.</p>
 
 <table>
@@ -1583,9 +1604,10 @@ target.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the capability relative to the component itself. Must be
-<code>parent</code>, <code>framework</code>, <code>child</code>, or <code>void</code>. If set to <code>void</code>, then the
-target must offer or use the capability with <code>optional</code> availability.</p>
+            <td><p>(Required) The provider of the capability relative to the component
+itself. Must be <code>parent</code>, <code>framework</code>, <code>child</code>, or <code>void</code>. If set to
+<code>void</code>, then the target must offer or use the capability with <code>optional</code>
+availability.</p>
 </td>
         </tr>
         <tr id="OfferEventStream.source_name">
@@ -1594,7 +1616,7 @@ target must offer or use the capability with <code>optional</code> availability.
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>Name of the event being offered.</p>
+            <td><p>(Required) Name of the event being offered.</p>
 </td>
         </tr>
         <tr id="OfferEventStream.scope">
@@ -1603,11 +1625,11 @@ target must offer or use the capability with <code>optional</code> availability.
             <td>
                 <code>vector&lt;<a class='link' href='#Ref'>Ref</a>&gt;</code>
             </td>
-            <td><p>When an event is offered from framework, the scope is required and allows
-one to define the child (or array of children) which the event is about.
-When the event is offered from parent, the scope can be used to downscope
-the event to a certain child scope, otherwise the event will carry the
-scope coming from the parent.</p>
+            <td><p>(Optional) When an event is offered from framework, the scope is
+required and allows one to define the child (or array of children) which
+the event is about. When the event is offered from parent, the scope can
+be used to downscope the event to a certain child scope, otherwise the
+event will carry the scope coming from the parent.</p>
 </td>
         </tr>
         <tr id="OfferEventStream.target">
@@ -1616,7 +1638,7 @@ scope coming from the parent.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The destination to which the event stream is offered.</p>
+            <td><p>(Required) The destination to which the event stream is offered.</p>
 </td>
         </tr>
         <tr id="OfferEventStream.target_name">
@@ -1625,7 +1647,7 @@ scope coming from the parent.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>Name under which the event stream is being offered.</p>
+            <td><p>(Required) Name under which the event stream is being offered.</p>
 </td>
         </tr>
         <tr id="OfferEventStream.filter">
@@ -1634,8 +1656,8 @@ scope coming from the parent.</p>
             <td>
                 <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
             </td>
-            <td><p>Filter for the event stream. Only present for DirectoryReady events
-and CapabilityRequested events</p>
+            <td><p>(Optional) Filter for the event stream. Only present for DirectoryReady
+events and CapabilityRequested events</p>
 </td>
         </tr>
         <tr id="OfferEventStream.availability">
@@ -1644,12 +1666,12 @@ and CapabilityRequested events</p>
             <td>
                 <code><a class='link' href='#Availability'>Availability</a></code>
             </td>
-            <td><p>The availability of this capability. If set to <code>required</code>, the target
-may use or offer the capability with either <code>required</code> or <code>optional</code>
-availability. If set to <code>optional</code>, the target must use or offer the
-capability with <code>optional</code> availability. The <code>same_as_target</code> value
-causes this offer's availability to match the availability set in the
-target.</p>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+If set to <code>required</code>, the target may use or offer the capability with
+either <code>required</code> or <code>optional</code> availability. If set to <code>optional</code>, the
+target must use or offer the capability with <code>optional</code> availability.
+The <code>same_as_target</code> value causes this offer's availability to match the
+availability set in the target.</p>
 </td>
         </tr>
 </table>
@@ -1657,7 +1679,7 @@ target.</p>
 ### OfferProtocol  {#OfferProtocol data-text="OfferProtocol"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=130)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=131)*
 <p>Declares a protocol offered by a component to one of its children,
 which may have been offered by the component's containing realm, the
 component itself, or one of its other children.</p>
@@ -1672,10 +1694,10 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the capability relative to the component itself. Must be
-<code>parent</code>, <code>self</code>, <code>child</code>, <code>framework</code>, or <code>void</code>. If set to <code>void</code>,
-then the target must offer or use the capability with <code>optional</code>
-availability.</p>
+            <td><p>(Required) The provider of the capability relative to the component
+itself. Must be <code>parent</code>, <code>self</code>, <code>child</code>, <code>framework</code>, or <code>void</code>. If
+set to <code>void</code>, then the target must offer or use the capability with
+<code>optional</code> availability.</p>
 </td>
         </tr>
         <tr id="OfferProtocol.source_name">
@@ -1684,7 +1706,7 @@ availability.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>Name identifying the protocol being offered.</p>
+            <td><p>(Required) Name identifying the protocol being offered.</p>
 </td>
         </tr>
         <tr id="OfferProtocol.target">
@@ -1693,7 +1715,7 @@ availability.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>Reference to the target. Must be <code>child</code> or <code>collection</code>.</p>
+            <td><p>(Required) Reference to the target. Must be <code>child</code> or <code>collection</code>.</p>
 </td>
         </tr>
         <tr id="OfferProtocol.target_name">
@@ -1702,7 +1724,7 @@ availability.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name by which the capability is being offered.</p>
+            <td><p>(Required) The name by which the capability is being offered.</p>
 </td>
         </tr>
         <tr id="OfferProtocol.dependency_type">
@@ -1711,9 +1733,9 @@ availability.</p>
             <td>
                 <code><a class='link' href='#DependencyType'>DependencyType</a></code>
             </td>
-            <td><p>The dependency type this offer represents. A component which receives a
-weak offer must support the offered capability being unavailable at any
-point.</p>
+            <td><p>(Required) The dependency type this offer represents. A component which
+receives a weak offer must support the offered capability being
+unavailable at any point.</p>
 </td>
         </tr>
         <tr id="OfferProtocol.availability">
@@ -1722,12 +1744,12 @@ point.</p>
             <td>
                 <code><a class='link' href='#Availability'>Availability</a></code>
             </td>
-            <td><p>The availability of this capability. If set to <code>required</code>, the target
-may use or offer the capability with either <code>required</code> or <code>optional</code>
-availability. If set to <code>optional</code>, the target must use or offer the
-capability with <code>optional</code> availability. The <code>same_as_target</code> value
-causes this offer's availability to match the availability set in the
-target.</p>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+If set to <code>required</code>, the target may use or offer the capability with
+either <code>required</code> or <code>optional</code> availability. If set to <code>optional</code>, the
+target must use or offer the capability with <code>optional</code> availability.
+The <code>same_as_target</code> value causes this offer's availability to match the
+availability set in the target.</p>
 </td>
         </tr>
 </table>
@@ -1735,7 +1757,7 @@ target.</p>
 ### OfferResolver  {#OfferResolver data-text="OfferResolver"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=251)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=254)*
 <p>Declares a resolver capability offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
@@ -1748,8 +1770,8 @@ or one of its other children.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the capability relative to the component itself. Must be
-<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+            <td><p>(Required) The provider of the capability relative to the component
+itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
         </tr>
         <tr id="OfferResolver.source_name">
@@ -1758,7 +1780,7 @@ or one of its other children.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>Name of the resolver being offered.</p>
+            <td><p>(Required) Name of the resolver being offered.</p>
 </td>
         </tr>
         <tr id="OfferResolver.target">
@@ -1767,7 +1789,7 @@ or one of its other children.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>Reference to the target of the capability. Must be <code>child</code> or
+            <td><p>(Required) Reference to the target of the capability. Must be <code>child</code> or
 <code>collection</code>.</p>
 </td>
         </tr>
@@ -1777,7 +1799,7 @@ or one of its other children.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>Name under which the capability is being offered.</p>
+            <td><p>(Required) Name under which the capability is being offered.</p>
 </td>
         </tr>
 </table>
@@ -1785,7 +1807,7 @@ or one of its other children.</p>
 ### OfferRunner  {#OfferRunner data-text="OfferRunner"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=232)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=235)*
 <p>Declares a runner offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
@@ -1798,8 +1820,8 @@ or one of its other children.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the capability relative to the component itself. Must be
-<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+            <td><p>(Required) The provider of the capability relative to the component
+itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
         </tr>
         <tr id="OfferRunner.source_name">
@@ -1808,7 +1830,7 @@ or one of its other children.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>Name of the runner being offered.</p>
+            <td><p>(Required) Name of the runner being offered.</p>
 </td>
         </tr>
         <tr id="OfferRunner.target">
@@ -1817,7 +1839,7 @@ or one of its other children.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>Reference to the target of the capability. Must be <code>child</code> or
+            <td><p>(Required) Reference to the target of the capability. Must be <code>child</code> or
 <code>collection</code>.</p>
 </td>
         </tr>
@@ -1827,7 +1849,7 @@ or one of its other children.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>Name under which the capability is being offered.</p>
+            <td><p>(Required) Name under which the capability is being offered.</p>
 </td>
         </tr>
 </table>
@@ -1850,9 +1872,10 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the capability relative to the component itself. Must be
-<code>parent</code>, <code>self</code>, <code>child</code>, or <code>void</code>. If set to <code>void</code>, then the target
-must offer or use the capability with <code>optional</code> availability.</p>
+            <td><p>(Required) The provider of the capability relative to the component
+itself. Must be <code>parent</code>, <code>self</code>, <code>child</code>, or <code>void</code>. If set to <code>void</code>,
+then the target must offer or use the capability with <code>optional</code>
+availability.</p>
 </td>
         </tr>
         <tr id="OfferService.source_name">
@@ -1861,7 +1884,7 @@ must offer or use the capability with <code>optional</code> availability.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>Name identifying the service being offered.</p>
+            <td><p>(Required) Name identifying the service being offered.</p>
 </td>
         </tr>
         <tr id="OfferService.target">
@@ -1870,7 +1893,7 @@ must offer or use the capability with <code>optional</code> availability.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>Reference to the target. Must be <code>child</code> or <code>collection</code>.</p>
+            <td><p>(Required) Reference to the target. Must be <code>child</code> or <code>collection</code>.</p>
 </td>
         </tr>
         <tr id="OfferService.target_name">
@@ -1879,7 +1902,7 @@ must offer or use the capability with <code>optional</code> availability.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name under which the capability is being offered.</p>
+            <td><p>(Required) The name under which the capability is being offered.</p>
 </td>
         </tr>
         <tr id="OfferService.source_instance_filter">
@@ -1888,10 +1911,10 @@ must offer or use the capability with <code>optional</code> availability.</p>
             <td>
                 <code>vector&lt;string&gt;</code>
             </td>
-            <td><p>The list of allow listed instances to be offered. Instances of the service
-not in this list will not be accessible by the target component.
-If this is not set that means all instances from the source service are
-offered.</p>
+            <td><p>(Optional) The list of allow listed instances to be offered. Instances
+of the service not in this list will not be accessible by the target
+component. If this is not set that means all instances from the source
+service are offered.</p>
 </td>
         </tr>
         <tr id="OfferService.renamed_instances">
@@ -1900,7 +1923,7 @@ offered.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#NameMapping'>NameMapping</a>&gt;</code>
             </td>
-            <td><p>List of renamed service instances.</p>
+            <td><p>(Optional) List of renamed service instances.</p>
 </td>
         </tr>
         <tr id="OfferService.availability">
@@ -1909,12 +1932,12 @@ offered.</p>
             <td>
                 <code><a class='link' href='#Availability'>Availability</a></code>
             </td>
-            <td><p>The availability of this capability. If set to <code>required</code>, the target
-may use or offer the capability with either <code>required</code> or <code>optional</code>
-availability. If set to <code>optional</code>, the target must use or offer the
-capability with <code>optional</code> availability. The <code>same_as_target</code> value
-causes this offer's availability to match the availability set in the
-target.</p>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+If set to <code>required</code>, the target may use or offer the capability with
+either <code>required</code> or <code>optional</code> availability. If set to <code>optional</code>, the
+target must use or offer the capability with <code>optional</code> availability.
+The <code>same_as_target</code> value causes this offer's availability to match the
+availability set in the target.</p>
 </td>
         </tr>
 </table>
@@ -1922,7 +1945,7 @@ target.</p>
 ### OfferStorage  {#OfferStorage data-text="OfferStorage"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=204)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=206)*
 <p>Declares a storage capability offered by a component to one of its children,
 such as meta storage offered by the component's containing realm or cache
 storage offered by the component itself.</p>
@@ -1935,7 +1958,7 @@ storage offered by the component itself.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name of the storage capability being offered</p>
+            <td><p>(Required) The name of the storage capability being offered</p>
 </td>
         </tr>
         <tr id="OfferStorage.source">
@@ -1944,9 +1967,10 @@ storage offered by the component itself.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the capability relative to the component itself. Must be
-<code>parent</code>, <code>storage</code>, or <code>void</code>. If set to <code>void</code>, then the target must
-offer or use the capability with <code>optional</code> availability.</p>
+            <td><p>(Required) The provider of the capability relative to the component
+itself. Must be <code>parent</code>, <code>storage</code>, or <code>void</code>. If set to <code>void</code>, then
+the target must offer or use the capability with <code>optional</code>
+availability.</p>
 </td>
         </tr>
         <tr id="OfferStorage.target">
@@ -1955,7 +1979,7 @@ offer or use the capability with <code>optional</code> availability.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>Reference to the target of the capability. Must be <code>child</code> or
+            <td><p>(Required) Reference to the target of the capability. Must be <code>child</code> or
 <code>collection</code>.</p>
 </td>
         </tr>
@@ -1965,7 +1989,7 @@ offer or use the capability with <code>optional</code> availability.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name the storage capability is being offered as</p>
+            <td><p>(Required) The name the storage capability is being offered as</p>
 </td>
         </tr>
         <tr id="OfferStorage.availability">
@@ -1974,12 +1998,12 @@ offer or use the capability with <code>optional</code> availability.</p>
             <td>
                 <code><a class='link' href='#Availability'>Availability</a></code>
             </td>
-            <td><p>The availability of this capability. If set to <code>required</code>, the target
-may use or offer the capability with either <code>required</code> or <code>optional</code>
-availability. If set to <code>optional</code>, the target must use or offer the
-capability with <code>optional</code> availability. The <code>same_as_target</code> value
-causes this offer's availability to match the availability set in the
-target.</p>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+If set to <code>required</code>, the target may use or offer the capability with
+either <code>required</code> or <code>optional</code> availability. If set to <code>optional</code>, the
+target must use or offer the capability with <code>optional</code> availability.
+The <code>same_as_target</code> value causes this offer's availability to match the
+availability set in the target.</p>
 </td>
         </tr>
 </table>
@@ -2002,8 +2026,8 @@ https://fuchsia.dev/fuchsia-src/glossary#runner</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name of the runner to use to run the component. Must match a
-<code>RunnerRegistration</code> in the component's environment.</p>
+            <td><p>(Required) The name of the runner to use to run the component. Must
+match a <code>RunnerRegistration</code> in the component's environment.</p>
 </td>
         </tr>
         <tr id="Program.info">
@@ -2012,9 +2036,9 @@ https://fuchsia.dev/fuchsia-src/glossary#runner</p>
             <td>
                 <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
             </td>
-            <td><p>Information about the program to run when the component is executed. The
-component manager provides the contents of this dictionary to the runner
-when executing this program.</p>
+            <td><p>(Required) Information about the program to run when the component is
+executed. The component manager provides the contents of this dictionary
+to the runner when executing this program.</p>
 <p>For instance, this might contain a path to the program's executable
 image, or program arguments.</p>
 <ul>
@@ -2029,7 +2053,7 @@ vector.</li>
 ### Protocol  {#Protocol data-text="Protocol"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=37)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=38)*
 <p>Declares a protocol capability backed by this component.</p>
 <p>To learn more about protocols, see:
 https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
@@ -2042,7 +2066,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name of this protocol.</p>
+            <td><p>(Required) The name of this protocol.</p>
 </td>
         </tr>
         <tr id="Protocol.source_path">
@@ -2051,7 +2075,8 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td><p>The path to the protocol in the component's outgoing directory.</p>
+            <td><p>(Required) The path to the protocol in the component's outgoing
+directory.</p>
 </td>
         </tr>
 </table>
@@ -2059,9 +2084,10 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 ### Resolver  {#Resolver data-text="Resolver"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=107)*
-<p>Declares a resolver which is responsible for resolving component URLs to actual components.
-See <code>fuchsia.component.resolution.Resolver</code> for the protocol resolvers are expected to implement.</p>
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=117)*
+<p>Declares a resolver which is responsible for resolving component URLs to
+actual components. See <code>fuchsia.component.resolution.Resolver</code> for the
+protocol resolvers are expected to implement.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2071,8 +2097,8 @@ See <code>fuchsia.component.resolution.Resolver</code> for the protocol resolver
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name of this resolver.
-Must be non-empty, unique among resolvers declared in the same <code>ComponentDecl</code>.</p>
+            <td><p>(Required) The name of this resolver.</p>
+<p>Must be unique among resolvers declared in the same <code>ComponentDecl</code>.</p>
 </td>
         </tr>
         <tr id="Resolver.source_path">
@@ -2081,7 +2107,8 @@ Must be non-empty, unique among resolvers declared in the same <code>ComponentDe
             <td>
                 <code>string[1024]</code>
             </td>
-            <td><p>The path to the resolver protocol in the component's outgoing directory</p>
+            <td><p>(Required) The path to the resolver protocol in the component's outgoing
+directory</p>
 </td>
         </tr>
 </table>
@@ -2089,7 +2116,7 @@ Must be non-empty, unique among resolvers declared in the same <code>ComponentDe
 ### ResolverRegistration  {#ResolverRegistration data-text="ResolverRegistration"}
 
 
-*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=63)*
+*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=67)*
 <p>A mapping of URL scheme to resolver name.</p>
 
 <table>
@@ -2100,7 +2127,7 @@ Must be non-empty, unique among resolvers declared in the same <code>ComponentDe
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name of the resolver.</p>
+            <td><p>(Required) The name of the resolver.</p>
 </td>
         </tr>
         <tr id="ResolverRegistration.source">
@@ -2109,8 +2136,8 @@ Must be non-empty, unique among resolvers declared in the same <code>ComponentDe
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the capability relative to the component itself. Must be
-<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+            <td><p>(Required) The provider of the capability relative to the component
+itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
         </tr>
         <tr id="ResolverRegistration.scheme">
@@ -2119,9 +2146,9 @@ Must be non-empty, unique among resolvers declared in the same <code>ComponentDe
             <td>
                 <code><a class='link' href='#url_scheme'>url_scheme</a></code>
             </td>
-            <td><p>The URL scheme the resolver is registered to handle.
-Only one resolver may be registered to a particular URL scheme.
-The URL scheme must start with a lowercase ASCII letter (a-z), and may contain
+            <td><p>(Required) The URL scheme the resolver is registered to handle. Only one
+resolver may be registered to a particular URL scheme. The URL scheme
+must start with a lowercase ASCII letter (a-z), and may contain
 lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</code>.</p>
 </td>
         </tr>
@@ -2130,7 +2157,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
 ### Runner  {#Runner data-text="Runner"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=96)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=103)*
 <p>Declares a runner capability backed by a service.</p>
 
 <table>
@@ -2141,8 +2168,8 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name of this runner.
-Must be non-empty, unique among runners declared in the same <code>ComponentDecl</code>.</p>
+            <td><p>(Required) The name of this runner.</p>
+<p>Must unique among runners declared in the same <code>ComponentDecl</code>.</p>
 </td>
         </tr>
         <tr id="Runner.source_path">
@@ -2151,7 +2178,8 @@ Must be non-empty, unique among runners declared in the same <code>ComponentDecl
             <td>
                 <code>string[1024]</code>
             </td>
-            <td><p>The path to the runner protocol in the component's outgoing directory.</p>
+            <td><p>(Required) The path to the runner protocol in the component's outgoing
+directory.</p>
 </td>
         </tr>
 </table>
@@ -2159,7 +2187,7 @@ Must be non-empty, unique among runners declared in the same <code>ComponentDecl
 ### RunnerRegistration  {#RunnerRegistration data-text="RunnerRegistration"}
 
 
-*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=49)*
+*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=52)*
 <p>A repository of the runners available in an environment.</p>
 
 <table>
@@ -2170,8 +2198,8 @@ Must be non-empty, unique among runners declared in the same <code>ComponentDecl
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name of the runner capability as it's exposed to, offered, or
-defined by this component.</p>
+            <td><p>(Required) The name of the runner capability as it's exposed to,
+offered, or defined by this component.</p>
 </td>
         </tr>
         <tr id="RunnerRegistration.source">
@@ -2180,8 +2208,8 @@ defined by this component.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the capability relative to the component itself. Must be
-<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+            <td><p>(Required) The provider of the capability relative to the component
+itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
         </tr>
         <tr id="RunnerRegistration.target_name">
@@ -2190,7 +2218,8 @@ defined by this component.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name by which the runner is made available in this environment.</p>
+            <td><p>(Required) The name by which the runner is made available in this
+environment.</p>
 </td>
         </tr>
 </table>
@@ -2211,7 +2240,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name of this service.</p>
+            <td><p>(Required) The name of this service.</p>
 </td>
         </tr>
         <tr id="Service.source_path">
@@ -2220,7 +2249,8 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td><p>The path to the service in the component's outgoing directory.</p>
+            <td><p>(Required) The path to the service in the component's outgoing
+directory.</p>
 </td>
         </tr>
 </table>
@@ -2228,7 +2258,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 ### Storage  {#Storage data-text="Storage"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=62)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=66)*
 <p>Declares a storage capability backed by a directory from which data, cache,
 or meta storage can be offered.</p>
 
@@ -2240,7 +2270,7 @@ or meta storage can be offered.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name of this storage</p>
+            <td><p>(Required) The name of this storage</p>
 </td>
         </tr>
         <tr id="Storage.source">
@@ -2249,8 +2279,8 @@ or meta storage can be offered.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the backing directory capability relative to the
-component itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+            <td><p>(Required) The provider of the backing directory capability relative to
+the component itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
         </tr>
         <tr id="Storage.backing_dir">
@@ -2259,8 +2289,8 @@ component itself. Must be <code>parent</code>, <code>self</code>, or <code>child
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name of the directory capability from <code>source</code> that backs the
-storage.</p>
+            <td><p>(Required) The name of the directory capability from <code>source</code> that backs
+the storage.</p>
 </td>
         </tr>
         <tr id="Storage.subdir">
@@ -2269,7 +2299,8 @@ storage.</p>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td><p>The subdirectory of the source directory that will back the storage</p>
+            <td><p>(Optional) The subdirectory of the source directory that will back the
+storage</p>
 </td>
         </tr>
         <tr id="Storage.storage_id">
@@ -2278,9 +2309,9 @@ storage.</p>
             <td>
                 <code><a class='link' href='#StorageId'>StorageId</a></code>
             </td>
-            <td><p>This enum determines how to key a component's isolated storage directory.
-Each option corresponds to a different key'ing strategy.
-This field is required.</p>
+            <td><p>(Required) This enum determines how to key a component's isolated
+storage directory. Each option corresponds to a different key'ing
+strategy.</p>
 </td>
         </tr>
 </table>
@@ -2288,7 +2319,7 @@ This field is required.</p>
 ### UseDirectory  {#UseDirectory data-text="UseDirectory"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=93)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=95)*
 <p>Declares a directory used by a component, which was offered to it.</p>
 
 <table>
@@ -2299,9 +2330,9 @@ This field is required.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the directory relative to the component itself. Must
-be <code>parent</code>, <code>framework</code>, or <code>child</code>. If the availability is set to
-<code>optional</code>, then this must be set to <code>parent</code>.</p>
+            <td><p>(Required) The provider of the directory relative to the component
+itself. Must be <code>parent</code>, <code>framework</code>, or <code>child</code>. If the availability
+is set to <code>optional</code>, then this must be set to <code>parent</code>.</p>
 </td>
         </tr>
         <tr id="UseDirectory.source_name">
@@ -2310,8 +2341,8 @@ be <code>parent</code>, <code>framework</code>, or <code>child</code>. If the av
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>Name identifying the directory, by which it was presented to this
-component.</p>
+            <td><p>(Required) Name identifying the directory, by which it was presented to
+this component.</p>
 </td>
         </tr>
         <tr id="UseDirectory.target_path">
@@ -2320,8 +2351,8 @@ component.</p>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td><p>The path where the capability should be installed in the component's
-namespace.</p>
+            <td><p>(Required) The path where the capability should be installed in the
+component's namespace.</p>
 <p>Must be an absolute path starting with /.</p>
 </td>
         </tr>
@@ -2331,7 +2362,7 @@ namespace.</p>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Rights'>Rights</a></code>
             </td>
-            <td><p>The rights required by the component to use this directory.</p>
+            <td><p>(Required) The rights required by the component to use this directory.</p>
 </td>
         </tr>
         <tr id="UseDirectory.subdir">
@@ -2340,7 +2371,8 @@ namespace.</p>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td><p>The subdirectory of this directory to use instead of the root. Optional.</p>
+            <td><p>(Optional) The subdirectory of this directory to use instead of the
+root.</p>
 </td>
         </tr>
         <tr id="UseDirectory.dependency_type">
@@ -2349,7 +2381,7 @@ namespace.</p>
             <td>
                 <code><a class='link' href='#DependencyType'>DependencyType</a></code>
             </td>
-            <td><p>The dependency type this use represents.</p>
+            <td><p>(Required) The dependency type this use represents.</p>
 <p>A component which offers a capability to a child from itself and uses a
 capability from the same child, must mark the dependency as <code>weak</code>.  A
 <code>weak</code> dependency implies that the capability may become unavailable at
@@ -2364,9 +2396,10 @@ dependency, the parent shuts down before the child.</p>
             <td>
                 <code><a class='link' href='#Availability'>Availability</a></code>
             </td>
-            <td><p>The availability of this capability. If set to <code>required</code>, the component
-is likely to malfunction if this capability is not provided. If set to
-<code>optional</code>, the component can handle the capability's absence.</p>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+If set to <code>required</code>, the component is likely to malfunction if this
+capability is not provided. If set to <code>optional</code>, the component can
+handle the capability's absence.</p>
 </td>
         </tr>
 </table>
@@ -2374,7 +2407,7 @@ is likely to malfunction if this capability is not provided. If set to
 ### UseEvent  {#UseEvent data-text="UseEvent"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=151)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=156)*
 <p>Declares an event used by a component, which was offered to it.</p>
 
 <table>
@@ -2385,8 +2418,9 @@ is likely to malfunction if this capability is not provided. If set to
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the event. Must be <code>realm</code> or <code>framework</code>. If the
-availability is set to <code>optional</code>, then this must be set to <code>parent</code>.</p>
+            <td><p>(Required) The provider of the event. Must be <code>realm</code> or <code>framework</code>. If
+the availability is set to <code>optional</code>, then this must be set to
+<code>parent</code>.</p>
 </td>
         </tr>
         <tr id="UseEvent.source_name">
@@ -2395,7 +2429,8 @@ availability is set to <code>optional</code>, then this must be set to <code>par
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>Name identifying the event which was presented to this component.</p>
+            <td><p>(Required) Name identifying the event which was presented to this
+component.</p>
 </td>
         </tr>
         <tr id="UseEvent.target_name">
@@ -2404,7 +2439,7 @@ availability is set to <code>optional</code>, then this must be set to <code>par
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name which the component will use to refer to this event.</p>
+            <td><p>(Required) The name which the component will use to refer to this event.</p>
 </td>
         </tr>
         <tr id="UseEvent.filter">
@@ -2413,8 +2448,8 @@ availability is set to <code>optional</code>, then this must be set to <code>par
             <td>
                 <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
             </td>
-            <td><p>Filter for the event. The structure of the filter depends on the event type. May be absent
-for some events.</p>
+            <td><p>(Optional) Filter for the event. The structure of the filter depends on
+the event type. May be absent for some events. (TODO: which ones?)</p>
 </td>
         </tr>
         <tr id="UseEvent.dependency_type">
@@ -2423,7 +2458,7 @@ for some events.</p>
             <td>
                 <code><a class='link' href='#DependencyType'>DependencyType</a></code>
             </td>
-            <td><p>The dependency type this use represents.</p>
+            <td><p>(Required) The dependency type this use represents.</p>
 <p>A component which offers a capability to a child from itself and uses a
 capability from the same child, must mark the dependency as <code>weak</code>.  A
 <code>weak</code> dependency implies that the capability may become unavailable at
@@ -2438,9 +2473,10 @@ dependency, the parent shuts down before the child.</p>
             <td>
                 <code><a class='link' href='#Availability'>Availability</a></code>
             </td>
-            <td><p>The availability of this capability. If set to <code>required</code>, the component
-is likely to malfunction if this capability is not provided. If set to
-<code>optional</code>, the component can handle the capability's absence.</p>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+If set to <code>required</code>, the component is likely to malfunction if this
+capability is not provided. If set to <code>optional</code>, the component can
+handle the capability's absence.</p>
 </td>
         </tr>
 </table>
@@ -2448,7 +2484,7 @@ is likely to malfunction if this capability is not provided. If set to
 ### UseEventStream  {#UseEventStream data-text="UseEventStream"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=198)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=207)*
 <p>Declares an EventStream used by a component.</p>
 
 <table>
@@ -2459,7 +2495,7 @@ is likely to malfunction if this capability is not provided. If set to
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The names of the event streams.</p>
+            <td><p>(Required) The names of the event streams.</p>
 </td>
         </tr>
         <tr id="UseEventStream.source">
@@ -2468,7 +2504,7 @@ is likely to malfunction if this capability is not provided. If set to
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the event. Must be <code>parent</code>, <code>framework</code>, or <code>child</code>. If
+            <td><p>(Required) The provider of the event. Must be <code>parent</code>, <code>framework</code>, or <code>child</code>. If
 the availability is set to <code>optional</code>, then this must be set to
 <code>parent</code>.</p>
 </td>
@@ -2479,11 +2515,11 @@ the availability is set to <code>optional</code>, then this must be set to
             <td>
                 <code>vector&lt;<a class='link' href='#Ref'>Ref</a>&gt;</code>
             </td>
-            <td><p>When an event is used from framework, the scope is required to specify
-the child (or array of children) which the event will be about.
-When the event is used from parent, the scope can be used to downscope
-the event to a certain child scope, otherwise the event will carry the
-scope coming from the parent.</p>
+            <td><p>(Optional) When an event is used from framework, the scope is required
+to specify the child (or array of children) which the event will be
+about. When the event is used from parent, the scope can be used to
+downscope the event to a certain child scope, otherwise the event will
+carry the scope coming from the parent.</p>
 </td>
         </tr>
         <tr id="UseEventStream.target_path">
@@ -2492,8 +2528,8 @@ scope coming from the parent.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The path where the capability should be installed in the component's namespace.
-Must be an absolute path starting with /.</p>
+            <td><p>(Required) The path where the capability should be installed in the
+component's namespace. Must be an absolute path starting with /.</p>
 </td>
         </tr>
         <tr id="UseEventStream.availability">
@@ -2502,9 +2538,10 @@ Must be an absolute path starting with /.</p>
             <td>
                 <code><a class='link' href='#Availability'>Availability</a></code>
             </td>
-            <td><p>The availability of this capability. If set to <code>required</code>, the component
-is likely to malfunction if this capability is not provided. If set to
-<code>optional</code>, the component can handle the capability's absence.</p>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+If set to <code>required</code>, the component is likely to malfunction if this
+capability is not provided. If set to <code>optional</code>, the component can
+handle the capability's absence.</p>
 </td>
         </tr>
         <tr id="UseEventStream.filter">
@@ -2513,8 +2550,9 @@ is likely to malfunction if this capability is not provided. If set to
             <td>
                 <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
             </td>
-            <td><p>Filter for the event stream. The structure of the filter depends on the event stream type.
-May be absent for some events.</p>
+            <td><p>(Optional) Filter for the event stream. The structure of the filter
+depends on the event stream type. Only supported for the
+<code>DirectoryReady</code> and <code>CapabilityRequested</code> event types.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 </td>
         </tr>
@@ -2523,7 +2561,7 @@ May be absent for some events.</p>
 ### UseEventStreamDeprecated  {#UseEventStreamDeprecated data-text="UseEventStreamDeprecated"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=183)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=191)*
 <p>Declares a static EventStream used by a component.</p>
 
 <table>
@@ -2534,7 +2572,7 @@ May be absent for some events.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>The name of the event stream.</p>
+            <td><p>(Required) The name of the event stream.</p>
 </td>
         </tr>
         <tr id="UseEventStreamDeprecated.subscriptions">
@@ -2543,7 +2581,7 @@ May be absent for some events.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#EventSubscription'>EventSubscription</a>&gt;[100]</code>
             </td>
-            <td><p>The set of events to which this EventStream is subscribed.
+            <td><p>(Required) The set of events to which this EventStream is subscribed.
 Note: This vector must be non-empty.</p>
 </td>
         </tr>
@@ -2553,9 +2591,10 @@ Note: This vector must be non-empty.</p>
             <td>
                 <code><a class='link' href='#Availability'>Availability</a></code>
             </td>
-            <td><p>The availability of this capability. If set to <code>required</code>, the component
-is likely to malfunction if this capability is not provided. If set to
-<code>optional</code>, the component can handle the capability's absence.</p>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+If set to <code>required</code>, the component is likely to malfunction if this
+capability is not provided. If set to <code>optional</code>, the component can
+handle the capability's absence.</p>
 </td>
         </tr>
 </table>
@@ -2563,7 +2602,7 @@ is likely to malfunction if this capability is not provided. If set to
 ### UseProtocol  {#UseProtocol data-text="UseProtocol"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=60)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=61)*
 <p>Declares a protocol used by a component, which was offered to it.</p>
 <p>A protocol is a service with a single instance, provided by a single FIDL
 protocol.</p>
@@ -2576,7 +2615,7 @@ protocol.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the protocol relative to the component itself.
+            <td><p>(Required) The provider of the protocol relative to the component itself.
 Must be <code>parent</code>, <code>framework</code>, <code>debug</code>, <code>capability</code>, or <code>child</code>. If the
 availability is set to <code>optional</code>, then this must be set to <code>parent</code>.</p>
 </td>
@@ -2587,7 +2626,7 @@ availability is set to <code>optional</code>, then this must be set to <code>par
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>Name identifying the protocol, by which it was presented to this
+            <td><p>(Required) Name identifying the protocol, by which it was presented to this
 component.</p>
 </td>
         </tr>
@@ -2597,7 +2636,7 @@ component.</p>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td><p>The path where the capability should be installed in the component's
+            <td><p>(Required) The path where the capability should be installed in the component's
 namespace.</p>
 <p>Must be an absolute path starting with /.</p>
 </td>
@@ -2608,7 +2647,7 @@ namespace.</p>
             <td>
                 <code><a class='link' href='#DependencyType'>DependencyType</a></code>
             </td>
-            <td><p>The dependency type this use represents.</p>
+            <td><p>(Required) The dependency type this use represents.</p>
 <p>A component which offers a capability to a child from itself and uses a
 capability from the same child, must mark the dependency as <code>weak</code>.  A
 <code>weak</code> dependency implies that the capability may become unavailable at
@@ -2623,9 +2662,10 @@ dependency, the parent shuts down before the child.</p>
             <td>
                 <code><a class='link' href='#Availability'>Availability</a></code>
             </td>
-            <td><p>The availability of this capability. If set to <code>required</code>, the component
-is likely to malfunction if this capability is not provided. If set to
-<code>optional</code>, the component can handle the capability's absence.</p>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+If set to <code>required</code>, the component is likely to malfunction if this
+capability is not provided. If set to <code>optional</code>, the component can
+handle the capability's absence.</p>
 </td>
         </tr>
 </table>
@@ -2646,9 +2686,9 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the service relative to the component itself. Must
-be <code>parent</code> or <code>framework</code>. If the availability is set to <code>optional</code>,
-then this must be set to <code>parent</code>.</p>
+            <td><p>(Required) The provider of the service relative to the component itself.
+Must be <code>parent</code> or <code>framework</code>. If the availability is set to
+<code>optional</code>, then this must be set to <code>parent</code>.</p>
 </td>
         </tr>
         <tr id="UseService.source_name">
@@ -2657,8 +2697,8 @@ then this must be set to <code>parent</code>.</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>Name identifying the service, by which it was presented to this
-component.</p>
+            <td><p>(Required) Name identifying the service, by which it was presented to
+this component.</p>
 </td>
         </tr>
         <tr id="UseService.target_path">
@@ -2667,8 +2707,8 @@ component.</p>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td><p>The path where the capability should be installed in the component's
-namespace.</p>
+            <td><p>(Required) The path where the capability should be installed in the
+component's namespace.</p>
 <p>Must be an absolute path starting with /.</p>
 </td>
         </tr>
@@ -2678,7 +2718,7 @@ namespace.</p>
             <td>
                 <code><a class='link' href='#DependencyType'>DependencyType</a></code>
             </td>
-            <td><p>The dependency type this use represents.</p>
+            <td><p>(Required) The dependency type this use represents.</p>
 <p>A component which offers a capability to a child from itself and uses a
 capability from the same child, must mark the dependency as <code>weak</code>.  A
 <code>weak</code> dependency implies that the capability may become unavailable at
@@ -2693,9 +2733,10 @@ dependency, the parent shuts down before the child.</p>
             <td>
                 <code><a class='link' href='#Availability'>Availability</a></code>
             </td>
-            <td><p>The availability of this capability. If set to <code>required</code>, the component
-is likely to malfunction if this capability is not provided. If set to
-<code>optional</code>, the component can handle the capability's absence.</p>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+If set to <code>required</code>, the component is likely to malfunction if this
+capability is not provided. If set to <code>optional</code>, the component can
+handle the capability's absence.</p>
 </td>
         </tr>
 </table>
@@ -2703,7 +2744,7 @@ is likely to malfunction if this capability is not provided. If set to
 ### UseStorage  {#UseStorage data-text="UseStorage"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=132)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=136)*
 <p>Declares storage used by a component, which was offered to it.</p>
 
 <table>
@@ -2714,8 +2755,8 @@ is likely to malfunction if this capability is not provided. If set to
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>Name identifying the storage, by which it was presented to this
-component. If the availability is set to <code>optional</code>, then this must
+            <td><p>(Required) Name identifying the storage, by which it was presented to
+this component. If the availability is set to <code>optional</code>, then this must
 be set to <code>parent</code>.</p>
 </td>
         </tr>
@@ -2725,8 +2766,8 @@ be set to <code>parent</code>.</p>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td><p>The path where the capability should be installed in the component's
-namespace.</p>
+            <td><p>(Required) The path where the capability should be installed in the
+component's namespace.</p>
 <p>Must be an absolute path starting with /.</p>
 </td>
         </tr>
@@ -2736,9 +2777,10 @@ namespace.</p>
             <td>
                 <code><a class='link' href='#Availability'>Availability</a></code>
             </td>
-            <td><p>The availability of this capability. If set to <code>required</code>, the component
-is likely to malfunction if this capability is not provided. If set to
-<code>optional</code>, the component can handle the capability's absence.</p>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+If set to <code>required</code>, the component is likely to malfunction if this
+capability is not provided. If set to <code>optional</code>, the component can
+handle the capability's absence.</p>
 </td>
         </tr>
 </table>
@@ -2846,13 +2888,13 @@ Two configuration interfaces are the same if their checksums are the same.</p>
             <td>
                 <code>string</code>
             </td>
-            <td><p>The path within the component's package at which to find config value files.</p>
+            <td><p>(Required) The path within the component's package at which to find config value files.</p>
 </td>
         </tr>
 </table>
 
 ### DebugRegistration [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DebugRegistration data-text="DebugRegistration"}
-*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=79)*
+*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=83)*
 <p>Declares a capability registered in the debug section of an environment.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -2867,9 +2909,10 @@ Two configuration interfaces are the same if their checksums are the same.</p>
 </table>
 
 ### Expose [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Expose data-text="Expose"}
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=10)*
-<p>Declares a capability exposed to either a component's containing realm or to the framework.
-For example, a legacy service exposed by the component at runtime.</p>
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=11)*
+<p>Declares a capability exposed to either a component's containing realm or to
+the framework. For example, a legacy service exposed by the component at
+runtime.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Expose.service">
