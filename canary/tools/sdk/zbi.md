@@ -131,6 +131,7 @@ Extracted items use the file names shown below:
     CONTAINER            001.container.zbi          001.container.bin
     KERNEL_X64           001.kernel_x64.zbi         001.kernel_x64.bin
     KERNEL_ARM64         001.kernel_arm64.zbi       001.kernel_arm64.bin
+    KERNEL_RISCV64       001.kernel_riscv64.zbi     001.kernel_riscv64.bin
     DISCARD              001.discard.zbi            001.discard.bin
     RAMDISK              001.ramdisk.zbi            001.ramdisk.bin
     BOOTFS               001.bootfs.zbi             001.bootfs.bin
