@@ -41,7 +41,6 @@ Command | Description
 [size-check](../cmd/size-check.md) | Convenience wrapper for running the product size checker.
 [smoke-test](../cmd/smoke-test.md) | Runs a Python helper script inside the fx environment
 [sniff.py](../cmd/sniff.py.md) | 
-[update-rust-3p-outdated.py](../cmd/update-rust-3p-outdated.py.md) | 
 [wipe-partition-tables](../cmd/wipe-partition-tables.md) | run bootserver for wiping partition tables
 [zbi_json_to_d3js.py](../cmd/zbi_json_to_d3js.py.md) | 
 [zedmon](../cmd/zedmon.md) | run zedmon client
