@@ -25,9 +25,13 @@ __Options:__
 --source_file=/path/to/file
     (required) the file to be compressed.
 --compressed_file=/path/to/file
-    (optional) the compressed file output path (override if existing). This file contains compressed bytes and additional 0x00 padding bytes at the end of the output file to ensure compressed file size matches the size in stdout.
+    (optional) the compressed file output path (override if existing). Unless --type is specified, will contain compressed data with zero-padding at the end to ensure the compressed file size matches the size in stdout.
+--type=TYPE
+    (optional) If specified, uses specified type for size calculation, and will output blob in delivery format. Output is only compressed if space is saved. Supported types:
+	0 - uncompressed
+	1 - zstd-chunked, default compression level
 --disable_size_alignment
-    not align the final compressed output size with block size.
+    Do not align compressed output with block size. Incompatible with --type.
 --help
     print this usage message.
 --verbose
