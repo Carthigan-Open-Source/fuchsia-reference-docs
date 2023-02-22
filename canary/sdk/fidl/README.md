@@ -17,6 +17,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.accessibility.tts/index">fuchsia.accessibility.tts</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.accessibility.virtualkeyboard/index">fuchsia.accessibility.virtualkeyboard</a></td>
     <td></td>
 </tr>
