@@ -14,6 +14,9 @@ toc:
   - title: fuchsia.accessibility.semantics
     path: /reference/fidl/fuchsia.accessibility.semantics
     version_added: "7"
+  - title: fuchsia.accessibility.tts
+    path: /reference/fidl/fuchsia.accessibility.tts
+    version_added: ""
   - title: fuchsia.accessibility.virtualkeyboard
     path: /reference/fidl/fuchsia.accessibility.virtualkeyboard
     version_added: "7"
