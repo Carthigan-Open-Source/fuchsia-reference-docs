@@ -407,9 +407,6 @@ toc:
   - title: fuchsia.ui.pointer
     path: /reference/fidl/fuchsia.ui.pointer
     version_added: "7"
-  - title: fuchsia.ui.pointer.augment
-    path: /reference/fidl/fuchsia.ui.pointer.augment
-    version_added: "7"
   - title: fuchsia.ui.pointerinjector
     path: /reference/fidl/fuchsia.ui.pointerinjector
     version_added: "7"
