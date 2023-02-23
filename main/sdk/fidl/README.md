@@ -228,6 +228,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.power.sensor/index">fuchsia.hardware.power.sensor</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.power.statecontrol/index">fuchsia.hardware.power.statecontrol</a></td>
     <td></td>
 </tr>
@@ -240,6 +244,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.radar/index">fuchsia.hardware.radar</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.temperature/index">fuchsia.hardware.temperature</a></td>
     <td></td>
 </tr>
 <tr>

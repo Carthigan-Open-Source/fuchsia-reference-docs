@@ -170,6 +170,9 @@ toc:
   - title: fuchsia.hardware.network
     path: /reference/fidl/fuchsia.hardware.network
     version_added: "7"
+  - title: fuchsia.hardware.power.sensor
+    path: /reference/fidl/fuchsia.hardware.power.sensor
+    version_added: "11"
   - title: fuchsia.hardware.power.statecontrol
     path: /reference/fidl/fuchsia.hardware.power.statecontrol
     version_added: "7"
@@ -179,6 +182,9 @@ toc:
   - title: fuchsia.hardware.radar
     path: /reference/fidl/fuchsia.hardware.radar
     version_added: "7"
+  - title: fuchsia.hardware.temperature
+    path: /reference/fidl/fuchsia.hardware.temperature
+    version_added: "11"
   - title: fuchsia.hwinfo
     path: /reference/fidl/fuchsia.hwinfo
     version_added: "7"
