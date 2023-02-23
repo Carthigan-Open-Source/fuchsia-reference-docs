@@ -3038,6 +3038,16 @@ drivers_documentation:
   - USB
   families: []
   manufacturer: AMLogic
+  models:
+  - A113L
+  name: a1-usb-phy
+  path: //src/devices/usb/drivers/a1-usb-phy
+  short_description: AMLogic USB PHY driver for A1
+  supported_system_configurations: []
+- areas:
+  - USB
+  families: []
+  manufacturer: AMLogic
   models: []
   name: aml-usb-crg-phy-v2
   path: //src/devices/usb/drivers/aml-usb-crg-phy-v2
