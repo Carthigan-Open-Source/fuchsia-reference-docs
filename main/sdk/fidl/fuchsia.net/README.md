@@ -27,7 +27,7 @@
 </table>
 
 ### Ipv4AddressWithPrefix  {#Ipv4AddressWithPrefix data-text="Ipv4AddressWithPrefix"}
-*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=62)*
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=65)*
 <p>An IPv4 address with its subnet prefix length.</p>
 
 <table>
@@ -80,7 +80,7 @@
 </table>
 
 ### Ipv6Address  {#Ipv6Address data-text="Ipv6Address"}
-*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=37)*
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=38)*
 <p>Ipv6Address is expressed in network byte order, so the most significant byte
 (&quot;ff&quot; in the address &quot;ff02::1&quot;) will be at index 0.</p>
 
@@ -97,7 +97,7 @@
 </table>
 
 ### Ipv6AddressWithPrefix  {#Ipv6AddressWithPrefix data-text="Ipv6AddressWithPrefix"}
-*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=71)*
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=74)*
 <p>An IPv6 address with its subnet prefix length.</p>
 
 <table>
@@ -164,7 +164,7 @@ interface identifier.</p>
 </table>
 
 ### MacAddress  {#MacAddress data-text="MacAddress"}
-*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=80)*
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=83)*
 <p>A MAC address used to identify a network interface on the data link layer within the network.</p>
 
 <table>
@@ -180,7 +180,7 @@ interface identifier.</p>
 </table>
 
 ### Subnet  {#Subnet data-text="Subnet"}
-*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=50)*
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=52)*
 <p>An IP address with its subnet prefix length.</p>
 
 <table>
@@ -199,10 +199,9 @@ interface identifier.</p>
             <td>
                 <code>uint8</code>
             </td>
-            <td><p>The prefix length of the netmask. E.g. for 192.168.1.0/24, the prefix
-length is 24, corresponding to a netmask of 255.255.255.0.
-For Ipv4, prefix_len must be in the range [0, 32].
-For Ipv6, prefix_len must be in the range [0, 128].</p>
+            <td><p>The number of bits set to 1 in the subnet mask.</p>
+<p>When <a class='link' href='#addr'>addr</a> is <a class='link' href='#IpAddress.ipv4'>IpAddress.ipv4</a>, must be in the range <code>[0, 32]</code>.
+When <a class='link' href='#addr'>addr</a> is <a class='link' href='#IpAddress.ipv6'>IpAddress.ipv6</a>, must be in the range <code>[0, 128]</code>.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -236,7 +235,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### IpAddress [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#IpAddress data-text="IpAddress"}
-*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=42)*
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=44)*
 <p>Represents an IP address that may be either v4 or v6.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -323,7 +322,7 @@ by a period (e.g. abc.com has two labels, 'abc' and 'com').</p>
 </td>
         </tr>
         <tr id="RouteMetric">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=85">RouteMetric</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=88">RouteMetric</a></td>
             <td>
                 <code>uint32</code></td>
             <td><p>The metric of a route. Lower metrics indicate higher priority.</p>
