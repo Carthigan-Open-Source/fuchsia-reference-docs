@@ -3255,6 +3255,17 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Display
+  families: []
+  manufacturer: AMLogic
+  models:
+  - S905D2
+  - A311D
+  name: amlogic-display-vim3
+  path: //src/graphics/display/drivers/amlogic-display
+  short_description: AMLogic display driver
+  supported_system_configurations: []
+- areas:
+  - Display
   families:
   - generic
   manufacturer: ''
