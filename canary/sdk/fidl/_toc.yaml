@@ -1,9 +1,9 @@
 toc:
 - versioning:
     library_name: fidl
-    versions: ["HEAD", "7", "8", "9", "10", "11"]
+    versions: ["HEAD", "7", "8", "9", "10", "11", "12"]
     selector_label: API Level
-    default_version: "11"
+    default_version: "12"
 - title: Overview
   path: /reference/fidl/README.md
 - title: API
@@ -170,6 +170,9 @@ toc:
   - title: fuchsia.hardware.network
     path: /reference/fidl/fuchsia.hardware.network
     version_added: "7"
+  - title: fuchsia.hardware.power.sensor
+    path: /reference/fidl/fuchsia.hardware.power.sensor
+    version_added: "11"
   - title: fuchsia.hardware.power.statecontrol
     path: /reference/fidl/fuchsia.hardware.power.statecontrol
     version_added: "7"
@@ -179,6 +182,9 @@ toc:
   - title: fuchsia.hardware.radar
     path: /reference/fidl/fuchsia.hardware.radar
     version_added: "7"
+  - title: fuchsia.hardware.temperature
+    path: /reference/fidl/fuchsia.hardware.temperature
+    version_added: "11"
   - title: fuchsia.hwinfo
     path: /reference/fidl/fuchsia.hwinfo
     version_added: "7"
@@ -275,6 +281,12 @@ toc:
   - title: fuchsia.mem
     path: /reference/fidl/fuchsia.mem
     version_added: "7"
+  - title: fuchsia.memory.debug
+    path: /reference/fidl/fuchsia.memory.debug
+    version_added: "12"
+  - title: fuchsia.memory.inspection
+    path: /reference/fidl/fuchsia.memory.inspection
+    version_added: "12"
   - title: fuchsia.memorypressure
     path: /reference/fidl/fuchsia.memorypressure
     version_added: "7"
