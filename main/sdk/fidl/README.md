@@ -385,6 +385,14 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.memory.debug/index">fuchsia.memory.debug</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.memory.inspection/index">fuchsia.memory.inspection</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.memorypressure/index">fuchsia.memorypressure</a></td>
     <td></td>
 </tr>
