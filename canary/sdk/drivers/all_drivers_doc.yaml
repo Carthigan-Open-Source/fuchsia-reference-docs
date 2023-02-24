@@ -580,17 +580,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Connectivity
-  - Test
-  - Wlan
-  families: []
-  manufacturer: Broadcom
-  models: []
-  name: brcmfmac-test
-  path: //src/connectivity/wlan/drivers/third_party/broadcom/brcmfmac
-  short_description: Broadcom BCM43xx FullMAC WLAN testing driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
   - Ethernet
   families: []
   manufacturer: Intel
@@ -3033,6 +3022,16 @@ drivers_documentation:
   name: tpm-lpc
   path: //src/devices/tpm/drivers/tpm-lpc
   short_description: TPM LPC Driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families: []
+  manufacturer: AMLogic
+  models:
+  - A113L
+  name: a1-usb-phy
+  path: //src/devices/usb/drivers/a1-usb-phy
+  short_description: AMLogic USB PHY driver for A1
   supported_system_configurations: []
 - areas:
   - USB
