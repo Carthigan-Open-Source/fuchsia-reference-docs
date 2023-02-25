@@ -35,5 +35,6 @@ Command | Description
 [check-deps](../cmd/check-deps.md) | checks dependency graph in areas
 [compdb](../cmd/compdb.md) | DEPRECATED
 [goma](../cmd/goma.md) | manage Goma distributed compilation client
+[ls-buildid](../cmd/ls-buildid.md) | Find binaries among build directories, the checkout, and cloud storage
 [symbol-index](../cmd/symbol-index.md) | (deprecated) manipulate the symbol-index file
 [validate-sdk](../cmd/validate-sdk.md) | Attempt to build a few known SDK-based OOT repos based on a core SDK

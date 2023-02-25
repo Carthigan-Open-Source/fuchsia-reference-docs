@@ -169,6 +169,7 @@ Command | Category | Description
 [init-partition-tables](cmd/init-partition-tables.md) | [Other](other/README.md) | run bootserver for initializing partition tables
 [iquery](cmd/iquery.md) | [Other](other/README.md) | 
 [lint](cmd/lint.md) | [Source tree](source_tree/README.md) | runs source linters on modified files
+[ls-buildid](cmd/ls-buildid.md) | [Build](build/README.md) | Find binaries among build directories, the checkout, and cloud storage
 [make-fuchsia-vol](cmd/make-fuchsia-vol.md) | [Other](other/README.md) | build a fuchsia persistent disk
 [mkinstaller](cmd/mkinstaller.md) | [Software delivery](software_delivery/README.md) | make a Fuchsia installer image
 [move-docs](cmd/move-docs.md) | [Documentation](documentation/README.md) | Helper tool to batch move docs from one location to another

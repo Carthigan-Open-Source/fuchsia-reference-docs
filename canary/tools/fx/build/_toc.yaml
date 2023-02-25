@@ -65,6 +65,8 @@ toc:
   path: /reference/tools/fx/cmd/compdb.md
 - title: "goma"
   path: /reference/tools/fx/cmd/goma.md
+- title: "ls-buildid"
+  path: /reference/tools/fx/cmd/ls-buildid.md
 - title: "symbol-index"
   path: /reference/tools/fx/cmd/symbol-index.md
 - title: "validate-sdk"
