@@ -185,7 +185,7 @@ Default: DriverTestRealm's package directory</p>
                 <code>string</code>
             </td>
             <td><p>The URL for the driver that will be bound to root.
-Default: fuchsia-boot:///#driver/test-parent-sys.so
+Default: fuchsia-boot:///#meta/test-parent-sys.cm
 NOTE: The test parent driver is not included by default. This must
 be included in your package to work correctly.</p>
 </td>
