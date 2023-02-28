@@ -5166,6 +5166,118 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### CodecProfile [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CodecProfile data-text="CodecProfile"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=656)*
+<p>A list of permitted codec profiles. This list should be flexible since codecs can and will be added
+in the future. This can contain both video and audio profiles if needed.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="CodecProfile.H264PROFILE_BASELINE">
+<td><h3 id="CodecProfile.H264PROFILE_BASELINE" class="add-link hide-from-toc">H264PROFILE_BASELINE</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="CodecProfile.H264PROFILE_MAIN">
+<td><h3 id="CodecProfile.H264PROFILE_MAIN" class="add-link hide-from-toc">H264PROFILE_MAIN</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="CodecProfile.H264PROFILE_EXTENDED">
+<td><h3 id="CodecProfile.H264PROFILE_EXTENDED" class="add-link hide-from-toc">H264PROFILE_EXTENDED</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="CodecProfile.H264PROFILE_HIGH">
+<td><h3 id="CodecProfile.H264PROFILE_HIGH" class="add-link hide-from-toc">H264PROFILE_HIGH</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="CodecProfile.H264PROFILE_HIGH10PROFILE">
+<td><h3 id="CodecProfile.H264PROFILE_HIGH10PROFILE" class="add-link hide-from-toc">H264PROFILE_HIGH10PROFILE</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+        <tr id="CodecProfile.H264PROFILE_HIGH422PROFILE">
+<td><h3 id="CodecProfile.H264PROFILE_HIGH422PROFILE" class="add-link hide-from-toc">H264PROFILE_HIGH422PROFILE</h3></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr>
+        <tr id="CodecProfile.H264PROFILE_HIGH444PREDICTIVEPROFILE">
+<td><h3 id="CodecProfile.H264PROFILE_HIGH444PREDICTIVEPROFILE" class="add-link hide-from-toc">H264PROFILE_HIGH444PREDICTIVEPROFILE</h3></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr>
+        <tr id="CodecProfile.H264PROFILE_SCALABLEBASELINE">
+<td><h3 id="CodecProfile.H264PROFILE_SCALABLEBASELINE" class="add-link hide-from-toc">H264PROFILE_SCALABLEBASELINE</h3></td>
+            <td><code>7</code></td>
+            <td></td>
+        </tr>
+        <tr id="CodecProfile.H264PROFILE_SCALABLEHIGH">
+<td><h3 id="CodecProfile.H264PROFILE_SCALABLEHIGH" class="add-link hide-from-toc">H264PROFILE_SCALABLEHIGH</h3></td>
+            <td><code>8</code></td>
+            <td></td>
+        </tr>
+        <tr id="CodecProfile.H264PROFILE_STEREOHIGH">
+<td><h3 id="CodecProfile.H264PROFILE_STEREOHIGH" class="add-link hide-from-toc">H264PROFILE_STEREOHIGH</h3></td>
+            <td><code>9</code></td>
+            <td></td>
+        </tr>
+        <tr id="CodecProfile.H264PROFILE_MULTIVIEWHIGH">
+<td><h3 id="CodecProfile.H264PROFILE_MULTIVIEWHIGH" class="add-link hide-from-toc">H264PROFILE_MULTIVIEWHIGH</h3></td>
+            <td><code>10</code></td>
+            <td></td>
+        </tr>
+        <tr id="CodecProfile.VP8PROFILE_ANY">
+<td><h3 id="CodecProfile.VP8PROFILE_ANY" class="add-link hide-from-toc">VP8PROFILE_ANY</h3></td>
+            <td><code>11</code></td>
+            <td></td>
+        </tr>
+        <tr id="CodecProfile.VP9PROFILE_PROFILE0">
+<td><h3 id="CodecProfile.VP9PROFILE_PROFILE0" class="add-link hide-from-toc">VP9PROFILE_PROFILE0</h3></td>
+            <td><code>12</code></td>
+            <td></td>
+        </tr>
+        <tr id="CodecProfile.VP9PROFILE_PROFILE1">
+<td><h3 id="CodecProfile.VP9PROFILE_PROFILE1" class="add-link hide-from-toc">VP9PROFILE_PROFILE1</h3></td>
+            <td><code>13</code></td>
+            <td></td>
+        </tr>
+        <tr id="CodecProfile.VP9PROFILE_PROFILE2">
+<td><h3 id="CodecProfile.VP9PROFILE_PROFILE2" class="add-link hide-from-toc">VP9PROFILE_PROFILE2</h3></td>
+            <td><code>14</code></td>
+            <td></td>
+        </tr>
+        <tr id="CodecProfile.VP9PROFILE_PROFILE3">
+<td><h3 id="CodecProfile.VP9PROFILE_PROFILE3" class="add-link hide-from-toc">VP9PROFILE_PROFILE3</h3></td>
+            <td><code>15</code></td>
+            <td></td>
+        </tr>
+        <tr id="CodecProfile.HEVCPROFILE_MAIN">
+<td><h3 id="CodecProfile.HEVCPROFILE_MAIN" class="add-link hide-from-toc">HEVCPROFILE_MAIN</h3></td>
+            <td><code>16</code></td>
+            <td></td>
+        </tr>
+        <tr id="CodecProfile.HEVCPROFILE_MAIN10">
+<td><h3 id="CodecProfile.HEVCPROFILE_MAIN10" class="add-link hide-from-toc">HEVCPROFILE_MAIN10</h3></td>
+            <td><code>17</code></td>
+            <td></td>
+        </tr>
+        <tr id="CodecProfile.HEVCPROFILE_MAIN_STILL_PICTURE">
+<td><h3 id="CodecProfile.HEVCPROFILE_MAIN_STILL_PICTURE" class="add-link hide-from-toc">HEVCPROFILE_MAIN_STILL_PICTURE</h3></td>
+            <td><code>18</code></td>
+            <td></td>
+        </tr>
+        <tr id="CodecProfile.MJPEG_BASELINE">
+<td><h3 id="CodecProfile.MJPEG_BASELINE" class="add-link hide-from-toc">MJPEG_BASELINE</h3></td>
+            <td><code>19</code></td>
+            <td></td>
+        </tr>
+</table>
+
 ### ColorSpace [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorSpace data-text="ColorSpace"}
 Type: <code>uint32</code>
 
@@ -5617,7 +5729,7 @@ decryptor.</li>
 ### FormatDetails  {#FormatDetails data-text="FormatDetails"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=678)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=704)*
 <p>FormatDetails</p>
 <p>This describes/details the format on input or output of a StreamProcessor
 (separate instances for input vs. output).</p>
@@ -5692,6 +5804,25 @@ timestamps on input, or due to input being provided in increments of the
 encoder's input chunk size (based on the encoder settings and calculated
 independently by the client).  Set if timestamp extrapolation is known to be
 needed or known to be acceptable to the client.</p>
+</td>
+        </tr>
+        <tr id="FormatDetails.profile">
+<td><h3 id="FormatDetails.profile" class="add-link hide-from-toc">8</h3></td>
+            <td><code>profile</code></td>
+            <td>
+                <code><a class='link' href='#CodecProfile'>CodecProfile</a></code>
+            </td>
+            <td><p>The codec profile for the given encoder or decoder.</p>
+<p>For encoders: This value is completely optional. A client may want to specify the codec
+profile used for protocol compatibility reasons (i.e. WebRTC). However if the value is not
+set then the the encoder is free to choose any supported codec profile.</p>
+<p>For decoders: This value is optional but providing it is best practice (at least of
+unencrypted streams). Container formats include the encoded profile and this should be
+provided to the decoder. Certain formats like VP9 and AV1 include the encoded profile in
+their elementary bitstream so it is possible for those decoders to figure out the profile
+the stream is encoded in. Regardless, clients should provide the encoded profile if
+possible.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
         </tr>
 </table>
