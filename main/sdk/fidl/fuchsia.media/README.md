@@ -1689,6 +1689,11 @@ function is determined by the call to Play(...)</li>
 <p>If R(P(X)) &lt; RefClock.Now() + MLT
 Then the packet is late, and some (or all) of the packet's payload will
 need to be skipped in order to present the packet at the scheduled time.</p>
+<p>The value <code>min_lead_time_nsec = 0</code> is a special value which indicates
+that the AudioRenderer is not yet routed to an output device. If <code>Play</code>
+is called before the AudioRenderer is routed, any played packets will be
+dropped. Clients should wait until <code>min_lead_time_nsec &gt; 0</code> before
+calling <code>Play</code>.</p>
 
 
 
