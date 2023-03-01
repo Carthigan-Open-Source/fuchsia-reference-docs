@@ -28,8 +28,7 @@ __Options:__
     (optional) the compressed file output path (override if existing). Unless --type is specified, will contain compressed data with zero-padding at the end to ensure the compressed file size matches the size in stdout.
 --type=TYPE
     (optional) If specified, uses specified type for size calculation, and will output blob in delivery format. Output is only compressed if space is saved. Supported types:
-	0 - uncompressed
-	1 - zstd-chunked, default compression level
+	1 - Type A: zstd-chunked, default compression level
 --disable_size_alignment
     Do not align compressed output with block size. Incompatible with --type.
 --help
