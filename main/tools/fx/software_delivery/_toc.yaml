@@ -33,6 +33,8 @@ toc:
   path: /reference/tools/fx/cmd/force-ota-from-devhost.md
 - title: "gc"
   path: /reference/tools/fx/cmd/gc.md
+- title: "is-incremental-publisher-running"
+  path: /reference/tools/fx/cmd/is-incremental-publisher-running.md
 - title: "mkinstaller"
   path: /reference/tools/fx/cmd/mkinstaller.md
 - title: "remove-update-source"
