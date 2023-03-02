@@ -1330,17 +1330,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: test-pci
-  path: //src/devices/bus/drivers/platform/test
-  short_description: Platform bus test driver
-  supported_system_configurations: []
-- areas:
-  - Bus
-  - Platform
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: test-power
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
