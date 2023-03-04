@@ -16,7 +16,13 @@ Usage: fx format-code
   --files   Allows the user to specify files.  Files are comma separated.
             Globs are dealt with by bash; fx format-code "--files=foo/*" will
             work as expected.
-  --target  Allows the user to specify a gn target.
+  --target  Allows the user to specify a gn target. If the template for the
+            given target is defined in a .gni file, the files to format may
+            be forwarded to another target, and specifying the target may not
+            work.  The workaround is to pass the target to which the files
+            are forwarded, instead.  Specifically, as of January 2023, you
+            can only use this with rustc binary and library targets by
+            appending ".actual" to them.
   --git     The default; it uses `git diff` against the newest parent
             commit in the upstream branch (or against HEAD if no such commit
             is found).  Files that are locally modified, staged or touched by
