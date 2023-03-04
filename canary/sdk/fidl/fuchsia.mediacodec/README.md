@@ -346,7 +346,7 @@ warnings/errors when a new value is added.</p>
 ### CodecFactoryGetDetailedCodecDescriptionsResponse  {#CodecFactoryGetDetailedCodecDescriptionsResponse data-text="CodecFactoryGetDetailedCodecDescriptionsResponse"}
 
 
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=570)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=569)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
