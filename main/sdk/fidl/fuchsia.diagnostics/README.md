@@ -124,17 +124,7 @@ in the system.</p>
 
 ### RegisterInterest {#LogSettings.RegisterInterest}
 
-<p>Requests a change in interest for the matched components.</p>
-<p>Each component holds a set of requested interests.</p>
-<p>When a new request on LogSettings#RegisterInterest is received,
-the sets for matched components receive the new minimum interest.
-If the interest is less than the previous minimum interest, then a
-<code>RegisterInterest</code> request is sent with the new minimum interest.</p>
-<p>If a connection to <code>LogSettings</code> sends another <code>RegisterInterest</code>
-request, its previous interest request will be undone.</p>
-<p>When the connection to <code>LogSettings</code> is finished, the interests are
-undone. Each matched component minimum interest is updated with the
-new minimum interest in the set.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 12</span></div>
 
 
 
@@ -150,6 +140,40 @@ new minimum interest in the set.</p>
         </tr>
 </table>
 
+
+### SetInterest {#LogSettings.SetInterest}
+
+<p>Requests a change in interest for the matched components.</p>
+<p>Each component holds a set of requested interests.</p>
+<p>When a new request on LogSettings#SetInterest is received,
+the sets for matched components receive the new minimum interest.
+If the interest is less than the previous minimum interest, then a
+<code>SetInterest</code> request is sent with the new minimum interest.</p>
+<p>If a connection to <code>LogSettings</code> sends another <code>SetInterest</code>
+request, its previous interest request will be undone.</p>
+<p>When the connection to <code>LogSettings</code> is finished, the interests are
+undone. Each matched component minimum interest is updated with the
+new minimum interest in the set.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+
+
+
+#### Request {#LogSettings.SetInterest_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>selectors</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#LogInterestSelector'>LogInterestSelector</a>&gt;[64]</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#LogSettings.SetInterest_Response}
+
+&lt;EMPTY&gt;
 
 
 ## **STRUCTS**
