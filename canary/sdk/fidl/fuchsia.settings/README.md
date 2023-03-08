@@ -210,47 +210,6 @@ will be closed.</p>
         </tr>
 </table>
 
-### WatchLightSensor {#Display.WatchLightSensor}
-
-<p>Obtains the current data from the light sensor. Returns immediately on
-first call; subsequent calls return when the light sensor value changes
-by a certain amount measured in lux.</p>
-<p>If this call fails, it is considered a fatal error and the channel
-will be closed.</p>
-<h1>Deprecation</h1>
-<p>This method returns raw sensor values, and does not handle auto gain
-functionality. It is being replaced with the Watch method on
-fuchsia.lightsensor.Sensor, which does handle autogain. This will be 
-Removed in API Version 11.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
-
-
-
-#### Request {#Display.WatchLightSensor_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>delta</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Display.WatchLightSensor_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>light_sensor_data</code></td>
-            <td>
-                <code><a class='link' href='#LightSensorData'>LightSensorData</a></code>
-            </td>
-        </tr>
-</table>
-
 ## DoNotDisturb {#DoNotDisturb}
 *Defined in [fuchsia.settings/do_not_disturb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/do_not_disturb.fidl;l=15)*
 <p>Modify or watch do-not-disturb (DND) mode. While DND is active, distractions
@@ -2100,39 +2059,6 @@ visible until the light group is back on.</p>
                 <code>vector&lt;<a class='link' href='#LightState'>LightState</a>&gt;</code>
             </td>
             <td><p>States of the lights in this group.</p>
-</td>
-        </tr>
-</table>
-
-### LightSensorData  {#LightSensorData data-text="LightSensorData"}
-
-
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=84)*
-<h1>Deprecation</h1>
-<p>This struct is being replaced with the struct
-fuchsia.lightsensor.LightSensorData. The [illuminance_lux] value here was
-incorrectly named and actually represents the clear color channel from the
-light sensor. This struct will be removed in API version 11.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="LightSensorData.illuminance_lux">
-<td><h3 id="LightSensorData.illuminance_lux" class="add-link hide-from-toc">1</h3></td>
-            <td><code>illuminance_lux</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Brightness from the light sensor (a.k.a. the <code>Clear</code> value in RGBC).</p>
-</td>
-        </tr>
-        <tr id="LightSensorData.color">
-<td><h3 id="LightSensorData.color" class="add-link hide-from-toc">2</h3></td>
-            <td><code>color</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.types/'>fuchsia.ui.types</a>/<a class='link' href='../fuchsia.ui.types/#ColorRgb'>ColorRgb</a></code>
-            </td>
-            <td><p>Color measured by light sensor in rgb.</p>
 </td>
         </tr>
 </table>
