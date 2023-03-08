@@ -16,6 +16,7 @@ REMOTE-PATH  defaults to ~/fuchsia. The path on the to FUCHSIA_DIR on the workst
  --tunnel-ports=NNN1,NNN2,NNN3 comma-separated list of additional ports to
                                tunnel. This is used for e2e tests running on
                                remote host that needs to reach the local device.
+  --repo-port port             port that the repository server will listen on.
 
 HOST and DIR are persisted in the file //.fx-remote-config and are reused as
 defaults in future invocations of any 'fx *-remote' tools.
