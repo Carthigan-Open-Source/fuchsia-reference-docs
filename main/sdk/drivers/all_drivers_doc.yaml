@@ -1341,17 +1341,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: test-power-sensor
-  path: //src/devices/bus/drivers/platform/test
-  short_description: Platform bus test driver
-  supported_system_configurations: []
-- areas:
-  - Bus
-  - Platform
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: test-pwm
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
