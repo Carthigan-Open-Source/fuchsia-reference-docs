@@ -2840,6 +2840,24 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: rebind_child
+  path: //src/devices/tests/v2/rebind
+  short_description: Driver used for testing rebinding DFv2 nodes
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: rebind_parent
+  path: //src/devices/tests/v2/rebind
+  short_description: Driver used for testing rebinding DFv2 nodes
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
