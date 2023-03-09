@@ -28,6 +28,10 @@ Global fx options: fx [OPTION]  ...
   -x                        Print commands and their arguments as they are executed.
   -xx                       Print extra logging of the fx tool itself (implies -x)
   --enable|disable=FEATURE  Enable or disable a feature (non-persistent). Valid features:
+      fxtest_auto_publishes_packages
+            (default=enabled, current=enabled)
+            Enables 'fx test' to automatically publish packages to the package
+            repository server.
       incremental
             (default=disabled, current=disabled)
             Packages are published and served incrementally by 'fx serve-updates'
