@@ -7,7 +7,8 @@ start fuchsia in qemu with a FVM disk
 
 usage: fx qemu [--no-build] [-z <zbi_image>] [--uefi <image>] [--archive <tgt>]
 
-     -z <zbi_image>   use <zbi_image> instead of the default.
+     -z <zbi_image>   use <zbi_image> instead of the default (- for none)
+     -t <boot_shim>   use <boot_shim> instead of the default
      --uefi <image>   Boot through UEFI and do so with the supplied UEFI filesystem or disk
                       image. Mutually exclusive with '-z' and '-t'.
      --no-build       do not attempt to build the fvm and the default zbi images.
