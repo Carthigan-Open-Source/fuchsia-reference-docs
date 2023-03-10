@@ -643,13 +643,18 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 
 ### GetVmo {#RingBuffer.GetVmo}
 
-<p>Requests a shared buffer to be used for moving bulk audio data. Requests the buffer size to
-fit at least <code>min_frames</code>, and returns the actual <code>num_frames</code> allocated in
-<code>ring_buffer</code>.</p>
-<p>Drivers must incorporate any internal requirements when reporting the ring buffer size
-in the actual <code>num_frames</code> allocated. For instance the driver, not the client, must take
-into account any ring buffer data copy semantics like minimum hardware or virtual FIFO copy
-size as required by the driver.</p>
+<p>Requests a shared buffer to be used for moving bulk audio data between client and driver.
+The client requests <code>min_frames</code> as the size for part of the ring buffer it needs.
+The driver returns the actual size of allocated ring buffer space in <code>num_frames</code>.</p>
+<p><code>num_frames</code> must be at least <code>min_frames</code> plus <code>driver_transfer_bytes</code> (in frames) such
+that ring buffer contents can be transfered in and out, or else the call must be failed
+with GetVmoError.INVALID_ARGS.</p>
+<p>The driver may increase the ring buffer size beyond <code>min_frames</code> plus
+<code>driver_transfer_bytes</code> (in frames) due to any internal requirements, for instance
+alignment.</p>
+<p>Clients can treat the entire returned ring buffer as safe to access, except for the
+<code>driver_transfer_bytes</code> immediately adjacent to the current position, see the
+<code>driver_transfer_bytes</code> parameter specification in <code>RingBufferProperties</code> for more details.</p>
 <p>If <code>clock_recovery_notifications_per_ring</code> is non-zero, the driver will send replies to
 <code>WatchClockRecoveryPositionInfo</code> client requests at most at
 <code>clock_recovery_notifications_per_ring</code> frequency. These notifications are meant to be used
@@ -1466,7 +1471,7 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
 </table>
 
 ### RingBuffer_GetVmo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Response data-text="RingBuffer_GetVmo_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=351)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=358)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1489,7 +1494,7 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Response  {#RingBuffer_SetActiveChannels_Response data-text="RingBuffer_SetActiveChannels_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=399)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=406)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2598,7 +2603,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### RingBuffer_GetVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Result data-text="RingBuffer_GetVmo_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=351)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=358)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_GetVmo_Result.response">
@@ -2620,7 +2625,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_SetActiveChannels_Result data-text="RingBuffer_SetActiveChannels_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=399)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=406)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_SetActiveChannels_Result.response">
