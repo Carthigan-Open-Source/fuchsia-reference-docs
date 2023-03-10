@@ -34,7 +34,6 @@ Command | Description
 [use](../cmd/use.md) | re-use a previous build directory set up by `fx set`
 [check-deps](../cmd/check-deps.md) | checks dependency graph in areas
 [compdb](../cmd/compdb.md) | DEPRECATED
-[gn-desc](../cmd/gn-desc.md) | query the GN build graph
 [goma](../cmd/goma.md) | manage Goma distributed compilation client
 [ls-buildid](../cmd/ls-buildid.md) | Find binaries among build directories, the checkout, and cloud storage
 [symbol-index](../cmd/symbol-index.md) | (deprecated) manipulate the symbol-index file
