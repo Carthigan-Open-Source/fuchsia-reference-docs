@@ -63,6 +63,8 @@ toc:
   path: /reference/tools/fx/cmd/check-deps.md
 - title: "compdb"
   path: /reference/tools/fx/cmd/compdb.md
+- title: "gn-desc"
+  path: /reference/tools/fx/cmd/gn-desc.md
 - title: "goma"
   path: /reference/tools/fx/cmd/goma.md
 - title: "ls-buildid"
