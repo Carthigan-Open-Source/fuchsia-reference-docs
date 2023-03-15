@@ -47,7 +47,6 @@ Built-in Commands:
   target            Interact with a target device or emulator
   version           Print out ffx tool and daemon versions
   net               View and manage target network configuration
-  agis              Agis Service
   coverage          Show coverage from test outputs
   cts               Build and run CTS tests.
   doctor            Run common checks for the ffx tool and host environment
@@ -58,6 +57,7 @@ Built-in Commands:
   test              Run test suite
   trace             Interact with the tracing subsystem.
   net-test-realm    Manage a running Network Test Realm
+  agis              Agis Service
   assembly          Assemble images
   audio             Interact with the audio subsystem.
   component         Discover and manage components
