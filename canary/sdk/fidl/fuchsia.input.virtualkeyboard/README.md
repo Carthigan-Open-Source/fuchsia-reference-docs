@@ -196,7 +196,7 @@ For example, Root Presenter, or the Workstation Session.</li>
 ### Create {#ControllerCreator.Create}
 
 <p>Requests that the <code>Controller</code> at the other end of the
-<code>request&lt;Controller&gt;</code> channel be associated with the <code>View</code>
+<code>server_end:Controller</code> channel be associated with the <code>View</code>
 referenced by <code>view_ref</code>.</p>
 <p>When <code>Controller.RequestShow()</code> is called, the <code>Controller</code>
 implementer will will attempt to provide a keyboard optimized

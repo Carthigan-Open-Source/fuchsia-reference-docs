@@ -74,7 +74,7 @@ may change dynamically.</p>
 <ul>
 <li>The initial state is indicated by <code>is_visible</code>.</li>
 <li>The <code>Registry</code> consumer will update state by invoking
-methods on the provided <code>request&lt;Listener&gt;</code>.</li>
+methods on the provided <code>server_end:Listener</code>.</li>
 </ul>
 <h1>Notes</h1>
 <ul>
