@@ -47,7 +47,6 @@ Built-in Commands:
   target            Interact with a target device or emulator
   version           Print out ffx tool and daemon versions
   net               View and manage target network configuration
-  coverage          Show coverage from test outputs
   cts               Build and run CTS tests.
   doctor            Run common checks for the ffx tool and host environment
   fuzz              Start and manage fuzzers.
@@ -60,6 +59,7 @@ Built-in Commands:
   assembly          Assemble images
   audio             Interact with the audio subsystem.
   component         Discover and manage components
+  coverage          Show coverage from test outputs
   debug             Start a debugging session.
   driver            Support driver development workflows
   efi               Manipulate efi partition
