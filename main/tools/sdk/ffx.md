@@ -51,7 +51,6 @@ Built-in Commands:
   coverage          Show coverage from test outputs
   cts               Build and run CTS tests.
   doctor            Run common checks for the ffx tool and host environment
-  driver            Support driver development workflows
   fuzz              Start and manage fuzzers.
   input             Config input feature
   process_explorer  Query processes related information
@@ -63,6 +62,7 @@ Built-in Commands:
   audio             Interact with the audio subsystem.
   component         Discover and manage components
   debug             Start a debugging session.
+  driver            Support driver development workflows
   efi               Manipulate efi partition
   emu               Start and manage Fuchsia emulators.
   flutter           Interact with Flutter components on the target.
