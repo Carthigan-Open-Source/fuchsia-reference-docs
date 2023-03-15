@@ -47,7 +47,6 @@ Built-in Commands:
   target            Interact with a target device or emulator
   version           Print out ffx tool and daemon versions
   net               View and manage target network configuration
-  net-test-realm    Manage a running Network Test Realm
   agis              Agis Service
   coverage          Show coverage from test outputs
   cts               Build and run CTS tests.
@@ -55,13 +54,11 @@ Built-in Commands:
   driver            Support driver development workflows
   fuzz              Start and manage fuzzers.
   input             Config input feature
-  overnet           Interact with the Overnet mesh
   process_explorer  Query processes related information
   product-bundle    Discover and access product bundle metadata and image data.
-  sdk               Modify or query the installed SDKs
-  self-test         Execute the ffx self-test (e2e) suite
   test              Run test suite
   trace             Interact with the tracing subsystem.
+  net-test-realm    Manage a running Network Test Realm
   assembly          Assemble images
   audio             Interact with the audio subsystem.
   component         Discover and manage components
@@ -82,6 +79,7 @@ For example to see
 ffx --machine json inspect show
 ```
   log               Display logs from a target device
+  overnet           Interact with the Overnet mesh
   package           Create and publish Fuchsia packages
   platform          Manage platform build prerequisites
   power             Control system power features
@@ -89,6 +87,8 @@ ffx --machine json inspect show
   profile           Profile run-time information from various subsystems
   repository        Inspect and manage package repositories
   scrutiny          Audit the security of Fuchsia
+  sdk               Modify or query the installed SDKs
+  self-test         Execute the ffx self-test (e2e) suite
   session           Control the session component. See
                     https://fuchsia.dev/glossary#session-component.
   setui             Modify and query settings.
