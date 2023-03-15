@@ -57,7 +57,6 @@ Built-in Commands:
   input             Config input feature
   process_explorer  Query processes related information
   product-bundle    Discover and access product bundle metadata and image data.
-  self-test         Execute the ffx self-test (e2e) suite
   test              Run test suite
   trace             Interact with the tracing subsystem.
   assembly          Assemble images
@@ -89,6 +88,7 @@ ffx --machine json inspect show
   repository        Inspect and manage package repositories
   scrutiny          Audit the security of Fuchsia
   sdk               Modify or query the installed SDKs
+  self-test         Execute the ffx self-test (e2e) suite
   session           Control the session component. See
                     https://fuchsia.dev/glossary#session-component.
   setui             Modify and query settings.
