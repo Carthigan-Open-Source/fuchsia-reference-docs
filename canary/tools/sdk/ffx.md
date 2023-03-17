@@ -39,6 +39,7 @@ __Options:__
   -v, --verbose     logs ffx output to stdio according to log level
   --help            display usage information
 
+
 Built-in Commands:
 
   config            View and switch default and user configurations
