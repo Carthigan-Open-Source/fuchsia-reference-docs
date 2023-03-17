@@ -30,7 +30,7 @@ Access the `zxio_t` field within an `fdio_t`.
 
 ## zxio_storage_t typedef {:#zxio_storage_t}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/fdio.h#101)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/fdio.h#102)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="kwd">typedef</span> <span class="typ">struct zxio_storage</span> <span class="typ">zxio_storage_t</span>;
@@ -189,7 +189,7 @@ calling `fdio_unsafe_release` upon success.
 
 ## fdio_zxio_create(…) {:#fdio_zxio_create}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/fdio.h#117)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/fdio.h#118)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">fdio_t *</span> <b>fdio_zxio_create</b>(<span class="typ">zxio_storage_t **</span> out_storage);
