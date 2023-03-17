@@ -668,7 +668,7 @@ drivers_documentation:
   manufacturer: ''
   models: []
   name: driver-host-restart-driver
-  path: //src/devices/bin/driver_host
+  path: //src/devices/bin/driver_host/tests
   short_description: Driver Framework driver-host test driver
   supported_system_configurations: []
 - areas:
@@ -678,7 +678,7 @@ drivers_documentation:
   manufacturer: ''
   models: []
   name: driver-host-test-child-driver
-  path: //src/devices/bin/driver_host
+  path: //src/devices/bin/driver_host/tests
   short_description: Driver Framework driver-host test driver
   supported_system_configurations: []
 - areas:
@@ -688,7 +688,7 @@ drivers_documentation:
   manufacturer: ''
   models: []
   name: driver-host-test-driver
-  path: //src/devices/bin/driver_host
+  path: //src/devices/bin/driver_host/tests
   short_description: Driver Framework driver-host test driver
   supported_system_configurations: []
 - areas:
@@ -698,7 +698,7 @@ drivers_documentation:
   manufacturer: ''
   models: []
   name: unit-test-fail
-  path: //src/devices/bin/driver_host
+  path: //src/devices/bin/driver_host/tests
   short_description: Driver Framework driver-host test driver
   supported_system_configurations: []
 - areas:
@@ -708,7 +708,7 @@ drivers_documentation:
   manufacturer: ''
   models: []
   name: unit-test-pass
-  path: //src/devices/bin/driver_host
+  path: //src/devices/bin/driver_host/tests
   short_description: Driver Framework driver-host test driver
   supported_system_configurations: []
 - areas:
