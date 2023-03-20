@@ -50,7 +50,6 @@ Built-in Commands:
   net               View and manage target network configuration
   cts               Build and run CTS tests.
   doctor            Run common checks for the ffx tool and host environment
-  fuzz              Start and manage fuzzers.
   process_explorer  Query processes related information
   product-bundle    Discover and access product bundle metadata and image data.
   test              Run test suite
@@ -67,6 +66,7 @@ Built-in Commands:
   emu               Start and manage Fuchsia emulators.
   flutter           Interact with Flutter components on the target.
   input             Config input feature
+  fuzz              Start and manage fuzzers.
   inspect           Query component nodes exposed via the Inspect API. 
 
 If you
