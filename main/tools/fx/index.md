@@ -63,7 +63,6 @@ Command | Category | Description
 [list-usb-disks](cmd/list-usb-disks.md) | [Other](other/README.md) | list attached usb disks
 [log](cmd/log.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | listen for logs from the on-device log\_listener
 [mdlint](cmd/mdlint.md) | [Code submission and review](code_submission_and_review/README.md) | Markdown linter
-[mem](cmd/mem.md) | [Diagnostic](diagnostic/README.md) | invoke mem tool on target device
 [merge-package-config](cmd/merge-package-config.md) | [Other](other/README.md) | 
 [metrics](cmd/metrics.md) | [Other](other/README.md) | manage collection of metrics in fx tools
 [mkzedboot](cmd/mkzedboot.md) | [Software delivery](software_delivery/README.md) | make a zedboot USB key
