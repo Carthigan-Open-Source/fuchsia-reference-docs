@@ -1,6 +1,4 @@
 toc:
-- title: "mem"
-  path: /reference/tools/fx/cmd/mem.md
 - title: "clippy"
   path: /reference/tools/fx/cmd/clippy.md
 - title: "dis"
