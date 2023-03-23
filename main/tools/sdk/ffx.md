@@ -50,7 +50,6 @@ Built-in Commands:
   net               View and manage target network configuration
   cts               Build and run CTS tests.
   doctor            Run common checks for the ffx tool and host environment
-  process_explorer  Query processes related information
   product-bundle    Discover and access product bundle metadata and image data.
   test              Run test suite
   trace             Interact with the tracing subsystem.
@@ -84,6 +83,7 @@ ffx --machine json inspect show
   package           Create and publish Fuchsia packages
   platform          Manage platform build prerequisites
   power             Control system power features
+  process_explorer  Query processes related information
   product           Discover and access product bundle metadata and image data.
   profile           Profile run-time information from various subsystems
   repository        Inspect and manage package repositories
