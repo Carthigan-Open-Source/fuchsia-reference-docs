@@ -52,7 +52,6 @@ Built-in Commands:
   doctor            Run common checks for the ffx tool and host environment
   product-bundle    Discover and access product bundle metadata and image data.
   test              Run test suite
-  trace             Interact with the tracing subsystem.
   net-test-realm    Manage a running Network Test Realm
   agis              Agis Service
   assembly          Assemble images
@@ -95,6 +94,7 @@ ffx --machine json inspect show
   setui             Modify and query settings.
   sl4f              Manage the sl4f server
   starnix           Control starnix processes
+  trace             Interact with the tracing subsystem.
   triage            Analyze Logs and Inspect in snapshots to find problems.
   wlan              Developer tool for manipulating WLAN state.
   storage           Manage Fuchsia Filesystems
