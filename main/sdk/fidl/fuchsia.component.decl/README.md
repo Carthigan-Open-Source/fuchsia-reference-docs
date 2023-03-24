@@ -1283,17 +1283,6 @@ component.</p>
             <td><p>(Required) The name by which the capability is being exposed.</p>
 </td>
         </tr>
-        <tr id="ExposeResolver.availability">
-<td><h3 id="ExposeResolver.availability" class="add-link hide-from-toc">5</h3></td>
-            <td><code>availability</code></td>
-            <td>
-                <code><a class='link' href='#Availability'>Availability</a></code>
-            </td>
-            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
-See <a class='link' href='#Availability'>Availability</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
-</td>
-        </tr>
 </table>
 
 ### ExposeRunner  {#ExposeRunner data-text="ExposeRunner"}
@@ -1342,17 +1331,6 @@ component's realm or the framework.</p>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
             <td><p>(Required) The name by which the capability is being exposed.</p>
-</td>
-        </tr>
-        <tr id="ExposeRunner.availability">
-<td><h3 id="ExposeRunner.availability" class="add-link hide-from-toc">5</h3></td>
-            <td><code>availability</code></td>
-            <td>
-                <code><a class='link' href='#Availability'>Availability</a></code>
-            </td>
-            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
-See <a class='link' href='#Availability'>Availability</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
         </tr>
 </table>
