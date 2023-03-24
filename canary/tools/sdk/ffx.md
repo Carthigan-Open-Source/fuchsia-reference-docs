@@ -50,10 +50,8 @@ Built-in Commands:
   net               View and manage target network configuration
   cts               Build and run CTS tests.
   doctor            Run common checks for the ffx tool and host environment
-  process_explorer  Query processes related information
   product-bundle    Discover and access product bundle metadata and image data.
   test              Run test suite
-  trace             Interact with the tracing subsystem.
   net-test-realm    Manage a running Network Test Realm
   agis              Agis Service
   assembly          Assemble images
@@ -84,6 +82,7 @@ ffx --machine json inspect show
   package           Create and publish Fuchsia packages
   platform          Manage platform build prerequisites
   power             Control system power features
+  process_explorer  Query processes related information
   product           Discover and access product bundle metadata and image data.
   profile           Profile run-time information from various subsystems
   repository        Inspect and manage package repositories
@@ -95,6 +94,7 @@ ffx --machine json inspect show
   setui             Modify and query settings.
   sl4f              Manage the sl4f server
   starnix           Control starnix processes
+  trace             Interact with the tracing subsystem.
   triage            Analyze Logs and Inspect in snapshots to find problems.
   wlan              Developer tool for manipulating WLAN state.
   storage           Manage Fuchsia Filesystems
