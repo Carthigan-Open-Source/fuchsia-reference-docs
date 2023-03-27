@@ -117,7 +117,7 @@ FormattedDataHierarchies.</li>
 </table>
 
 ## InspectSink {#InspectSink}
-*Defined in [fuchsia.diagnostics/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/inspect_sink.fidl;l=10)*
+*Defined in [fuchsia.diagnostics/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/inspect_sink.fidl;l=13)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -507,7 +507,7 @@ the current selector.</p>
 ### InspectSinkPublishRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectSinkPublishRequest data-text="InspectSinkPublishRequest"}
 
 
-*Defined in [fuchsia.diagnostics/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/inspect_sink.fidl;l=13)*
+*Defined in [fuchsia.diagnostics/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/inspect_sink.fidl;l=16)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -516,6 +516,14 @@ the current selector.</p>
             <td><code>tree</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.inspect/'>fuchsia.inspect</a>/<a class='link' href='../fuchsia.inspect/#Tree'>Tree</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="InspectSinkPublishRequest.name">
+<td><h3 id="InspectSinkPublishRequest.name" class="add-link hide-from-toc">2</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[4096]</code>
             </td>
             <td></td>
         </tr>
@@ -949,6 +957,15 @@ canonical selectors we've ecountered.</p>
                 </td>
                 <td><code>uint16</code></td>
             <td></td>
+        </tr>
+        <tr id="MAX_NAME_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/inspect_sink.fidl;l=9">MAX_NAME_LENGTH</a></td>
+                <td>
+                    <code>4096</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
         <tr id="MAX_STRING_SELECTOR_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=8">MAX_STRING_SELECTOR_LENGTH</a></td>
