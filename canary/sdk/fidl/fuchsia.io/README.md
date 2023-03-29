@@ -73,7 +73,7 @@ to acquire the given type of lock.</li>
 </table>
 
 ## Directory {#Directory}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=176)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=179)*
 
 
 ### AddInotifyFilter {#Directory.AddInotifyFilter}
@@ -1117,7 +1117,7 @@ watcher request channel.</p>
 </table>
 
 ## Directory1 {#Directory1}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=241)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=244)*
 <p>Directory defines a node which is capable of containing other Objects.</p>
 
 
@@ -2203,7 +2203,7 @@ in the <a class='link' href='#Directory.Enumerate'>Directory.Enumerate</a> call.
 </table>
 
 ## DirectoryWatcher {#DirectoryWatcher}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=146)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=149)*
 <p>DirectoryWatcher transmits messages from a filesystem server
 about events happening in the filesystem. Clients can register
 new watchers using the <code>Directory.Watch</code> method, where they can
@@ -3134,7 +3134,7 @@ directory.</p>
 
 
 ## Node {#Node}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=56)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=59)*
 
 
 ### Clone {#Node.Clone}
@@ -3615,7 +3615,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ## Node1 {#Node1}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=62)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=65)*
 <p>Node defines the minimal interface for entities which can be accessed in a filesystem.</p>
 
 
@@ -4103,7 +4103,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ## Openable {#Openable}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=182)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=185)*
 
 
 ### Open {#Openable.Open}
@@ -4203,6 +4203,511 @@ read access without actually read anything, and return an empty
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Readable_Read_Result'>Readable_Read_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+## Symlink {#Symlink}
+*Defined in [fuchsia.io/symlink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/symlink.fidl;l=22)*
+<p>A ['Node'] which contains a symbolic link.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### Clone {#Symlink.Clone}
+
+<p>Create another connection to the same remote object.</p>
+<p><code>flags</code> may be any of:</p>
+<ul>
+<li><code>OpenFlags.RIGHT_*</code></li>
+<li><code>OpenFlags.APPEND</code></li>
+<li><code>OpenFlags.DESCRIBE</code></li>
+<li><code>OpenFlags.CLONE_SAME_RIGHTS</code></li>
+</ul>
+<p>All other flags are ignored.</p>
+<p>The <code>OpenFlags.RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
+cloned object.
+The cloned object must have rights less than or equal to the original object, otherwise
+returns <code>ZX_ERR_ACCESS_DENIED</code>.
+Alternatively, pass <code>OpenFlags.CLONE_SAME_RIGHTS</code> to inherit the rights on the source connection.
+It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together with
+<code>OpenFlags.CLONE_SAME_RIGHTS</code>.</p>
+
+
+
+#### Request {#Symlink.Clone_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>object</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+### Close {#Symlink.Close}
+
+<p>Terminates the connection.</p>
+<p>After calling <code>Close</code>, the client must not send any other requests.</p>
+<p>Servers, after sending the status response, should close the connection
+regardless of status and without sending an epitaph.</p>
+<p>Closing the client end of the channel should be semantically equivalent
+to calling <code>Close</code> without knowing when the close has completed or its
+status.</p>
+
+
+
+#### Request {#Symlink.Close_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Symlink.Close_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Closeable_Close_Result'>Closeable_Close_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### Describe {#Symlink.Describe}
+
+
+
+
+#### Request {#Symlink.Describe_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Symlink.Describe_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#SymlinkInfo'>SymlinkInfo</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetAttr {#Symlink.GetAttr}
+
+<p>Acquires information about the node.</p>
+<p>This method does not require any rights.</p>
+
+
+
+#### Request {#Symlink.GetAttr_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Symlink.GetAttr_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>attributes</code></td>
+            <td>
+                <code><a class='link' href='#NodeAttributes'>NodeAttributes</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetAttributes {#Symlink.GetAttributes}
+
+<p>Acquires information about the node.</p>
+<p>The attributes of a node should be stable, independent of the
+specific protocol used to access it.</p>
+<p>If a particular attribute is not applicable or not supported,
+filesystems should leave the corresponding field absent.</p>
+<ul>
+<li><code>query</code> a bit-mask specifying which attributes to fetch. The server
+should not return more than necessary.</li>
+</ul>
+<ul>
+<li><code>attributes</code> the returned attributes.</li>
+</ul>
+<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
+
+
+
+#### Request {#Symlink.GetAttributes_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>query</code></td>
+            <td>
+                <code><a class='link' href='#NodeAttributesQuery'>NodeAttributesQuery</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Symlink.GetAttributes_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Node2_GetAttributes_Result'>Node2_GetAttributes_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetConnectionInfo {#Symlink.GetConnectionInfo}
+
+<p>Acquires information about the connection.</p>
+<p>This method does not require any rights.</p>
+
+
+
+#### Request {#Symlink.GetConnectionInfo_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Symlink.GetConnectionInfo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetFlags {#Symlink.GetFlags}
+
+<p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
+<p>This method does not require any rights.</p>
+
+
+
+#### Request {#Symlink.GetFlags_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Symlink.GetFlags_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
+            </td>
+        </tr>
+</table>
+
+### OnOpen {#Symlink.OnOpen}
+
+<p>An event produced eagerly by a FIDL server if requested by <code>OpenFlags.DESCRIBE</code>.</p>
+<p>Indicates the success or failure of the open operation, and optionally describes the
+object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
+(the same as would be returned by <code>Describe</code>).</p>
+
+
+
+
+#### Response {#Symlink.OnOpen_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#NodeInfoDeprecated'>NodeInfoDeprecated</a>?</code>
+            </td>
+        </tr>
+</table>
+
+### OnRepresentation {#Symlink.OnRepresentation}
+
+<p>An event produced eagerly by the server if requested by
+<a class='link' href='#NodeFlags.GET_REPRESENTATION'>NodeFlags.GET_REPRESENTATION</a>. This event will be the first message
+from the server, and is sent exactly once.</p>
+<p>The active variant corresponds to one of the supported protocols of
+the node, and represents the result of the connection-time
+negotiation. Provides auxiliary handles if applicable.</p>
+<p>If the client specified more than one protocol in <code>protocols</code> during
+<a class='link' href='#Directory.Open'>Directory.Open</a>, the <a class='link' href='#Representation'>Representation</a> carries additionally the
+result of the connection-time negotiation via its tag.</p>
+<p>The elements have one-to-one correspondence with the members of
+<a class='link' href='#NodeProtocolKinds'>NodeProtocolKinds</a>.</p>
+<p>This is a special case of <a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Queryable.Query'>Queryable.Query</a> +
+inherent <code>Describe</code> methods on the specific protocols. It exists as
+an optimization to avoid an additional round trip.</p>
+
+
+
+
+#### Response {#Symlink.OnRepresentation_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Representation'>Representation</a></code>
+            </td>
+        </tr>
+</table>
+
+### Query {#Symlink.Query}
+
+
+
+
+#### Request {#Symlink.Query_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Symlink.Query_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>protocol</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr>
+</table>
+
+### QueryFilesystem {#Symlink.QueryFilesystem}
+
+<p>Query the filesystem for filesystem-specific information.</p>
+
+
+
+#### Request {#Symlink.QueryFilesystem_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Symlink.QueryFilesystem_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#FilesystemInfo'>FilesystemInfo</a>?</code>
+            </td>
+        </tr>
+</table>
+
+### Reopen {#Symlink.Reopen}
+
+<p>Creates another connection to the same node.</p>
+<ul>
+<li><code>object_request</code> is the server end of a channel created for the new
+connection. The caller may proceed to send messages on the
+corresponding client end right away.</li>
+</ul>
+
+
+
+#### Request {#Symlink.Reopen_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>rights_request</code></td>
+            <td>
+                <code><a class='link' href='#RightsRequest'>RightsRequest</a>?</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>object_request</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+### SetAttr {#Symlink.SetAttr}
+
+<p>Updates information about the node.</p>
+<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
+
+
+
+#### Request {#Symlink.SetAttr_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#NodeAttributeFlags'>NodeAttributeFlags</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>attributes</code></td>
+            <td>
+                <code><a class='link' href='#NodeAttributes'>NodeAttributes</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Symlink.SetAttr_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr>
+</table>
+
+### SetFlags {#Symlink.SetFlags}
+
+<p>Changes the <code>Directory.Open</code> flags used to access the file.
+Supported flags which can be turned on / off:</p>
+<ul>
+<li><code>OpenFlags.APPEND</code></li>
+</ul>
+<p>This method does not require any rights.</p>
+
+
+
+#### Request {#Symlink.SetFlags_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Symlink.SetFlags_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr>
+</table>
+
+### Sync {#Symlink.Sync}
+
+<p>Synchronizes updates to the node to the underlying media, if it exists.</p>
+<p>This method will return when the filesystem server has flushed the
+relevant updates to the underlying media, but does not guarantee the
+underlying media has persisted the information, nor that any information
+is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
+between operations.</p>
+<p>This method does not require any rights.</p>
+
+
+
+#### Request {#Symlink.Sync_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Symlink.Sync_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### UpdateAttributes {#Symlink.UpdateAttributes}
+
+<p>Updates information about the node.</p>
+<ul>
+<li><code>attributes</code> the presence of a table field in <code>attributes</code> indicates
+the intent to update the corresponding attribute.</li>
+</ul>
+<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
+
+
+
+#### Request {#Symlink.UpdateAttributes_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#MutableNodeAttributes'>MutableNodeAttributes</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Symlink.UpdateAttributes_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Node2_UpdateAttributes_Result'>Node2_UpdateAttributes_Result</a></code>
             </td>
         </tr>
 </table>
@@ -4314,12 +4819,12 @@ not extend beyond the beginning of the file.</p>
 &lt;EMPTY&gt;
 
 ### Directory2_Rename_Response  {#Directory2_Rename_Response data-text="Directory2_Rename_Response"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=271)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=273)*
 
 &lt;EMPTY&gt;
 
 ### Directory2_Unlink_Response  {#Directory2_Unlink_Response data-text="Directory2_Unlink_Response"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=240)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=242)*
 
 &lt;EMPTY&gt;
 
@@ -4342,12 +4847,12 @@ implementations should leave the corresponding field absent.</p>
 </table>
 
 ### DirectoryObject  {#DirectoryObject data-text="DirectoryObject"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=116)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=119)*
 
 &lt;EMPTY&gt;
 
 ### FileObject [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FileObject data-text="FileObject"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=100)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=103)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4442,7 +4947,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo  {#FilesystemInfo data-text="FilesystemInfo"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=166)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=175)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4600,17 +5105,17 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### Node2_Sync_Response  {#Node2_Sync_Response data-text="Node2_Sync_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=224)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=232)*
 
 &lt;EMPTY&gt;
 
 ### Node2_UpdateAttributes_Response  {#Node2_UpdateAttributes_Response data-text="Node2_UpdateAttributes_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=212)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=220)*
 
 &lt;EMPTY&gt;
 
 ### NodeAttributes  {#NodeAttributes data-text="NodeAttributes"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=37)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=40)*
 <p>NodeAttributes defines generic information about a filesystem node.</p>
 
 <table>
@@ -4681,7 +5186,7 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### NodeAttributes2  {#NodeAttributes2 data-text="NodeAttributes2"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=176)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=184)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4832,9 +5337,24 @@ assign rights on the new connection based on one of these modes.</p>
 </table>
 
 ### Service  {#Service data-text="Service"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=97)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=100)*
 
 &lt;EMPTY&gt;
+
+### SymlinkObject  {#SymlinkObject data-text="SymlinkObject"}
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=123)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="SymlinkObject.target">
+            <td><code>target</code></td>
+            <td>
+                <code><a class='link' href='#SymlinkTarget'>SymlinkTarget</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Writable_Write_Response  {#Writable_Write_Response data-text="Writable_Write_Response"}
 *Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=270)*
@@ -4914,6 +5434,13 @@ Type: <code>uint8</code>
             <td><p>A dirent representing a file object.</p>
 </td>
         </tr>
+        <tr id="DirentType.SYMLINK">
+<td><h3 id="DirentType.SYMLINK" class="add-link hide-from-toc">SYMLINK</h3></td>
+            <td><code>10</code></td>
+            <td><p>A symbolic link.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
         <tr id="DirentType.SERVICE">
 <td><h3 id="DirentType.SERVICE" class="add-link hide-from-toc">SERVICE</h3></td>
             <td><code>16</code></td>
@@ -4925,7 +5452,7 @@ Type: <code>uint8</code>
 ### OpenMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OpenMode data-text="OpenMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=146)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=148)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5026,7 +5553,7 @@ The seek offset will be the file size plus <code>offset</code> bytes.</p>
 ### WatchEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchEvent data-text="WatchEvent"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=148)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=151)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5191,7 +5718,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 ### DirectoryEnumerateOptions  {#DirectoryEnumerateOptions data-text="DirectoryEnumerateOptions"}
 
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=249)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=251)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -5262,7 +5789,7 @@ operations in the <a class='link' href='#File'>File</a> protocol.</p>
 ### ImmutableNodeAttributes  {#ImmutableNodeAttributes data-text="ImmutableNodeAttributes"}
 
 
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=180)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=188)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -5453,12 +5980,41 @@ have the corresponding rights.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="NodeProtocols.symlink">
+<td><h3 id="NodeProtocols.symlink" class="add-link hide-from-toc">3</h3></td>
+            <td><code>symlink</code></td>
+            <td>
+                <code><a class='link' href='#SymlinkProtocolFlags'>SymlinkProtocolFlags</a></code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+</table>
+
+### SymlinkInfo  {#SymlinkInfo data-text="SymlinkInfo"}
+
+
+*Defined in [fuchsia.io/symlink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/symlink.fidl;l=14)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SymlinkInfo.target">
+<td><h3 id="SymlinkInfo.target" class="add-link hide-from-toc">1</h3></td>
+            <td><code>target</code></td>
+            <td>
+                <code><a class='link' href='#SymlinkTarget'>SymlinkTarget</a></code>
+            </td>
+            <td><p>The symbolic link has no meaning on the server; the client is free to interpret the
+target however it chooses.</p>
+</td>
+        </tr>
 </table>
 
 ### UnlinkOptions  {#UnlinkOptions data-text="UnlinkOptions"}
 
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=233)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=235)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -5524,7 +6080,7 @@ connection.</p>
 </table>
 
 ### Directory2_Rename_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory2_Rename_Result data-text="Directory2_Rename_Result"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=271)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=273)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory2_Rename_Result.response">
@@ -5546,7 +6102,7 @@ connection.</p>
 </table>
 
 ### Directory2_Unlink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory2_Unlink_Result data-text="Directory2_Unlink_Result"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=240)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=242)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory2_Unlink_Result.response">
@@ -5700,7 +6256,7 @@ connection.</p>
 </table>
 
 ### Node2_GetAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_GetAttributes_Result data-text="Node2_GetAttributes_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=176)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=184)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_GetAttributes_Result.response">
@@ -5722,7 +6278,7 @@ connection.</p>
 </table>
 
 ### Node2_Sync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_Sync_Result data-text="Node2_Sync_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=224)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=232)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_Sync_Result.response">
@@ -5744,7 +6300,7 @@ connection.</p>
 </table>
 
 ### Node2_UpdateAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_UpdateAttributes_Result data-text="Node2_UpdateAttributes_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=212)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=220)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_UpdateAttributes_Result.response">
@@ -5766,7 +6322,7 @@ connection.</p>
 </table>
 
 ### NodeInfoDeprecated [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodeInfoDeprecated data-text="NodeInfoDeprecated"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=95)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=98)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="NodeInfoDeprecated.service">
@@ -5794,6 +6350,16 @@ connection.</p>
                 <code><a class='link' href='#DirectoryObject'>DirectoryObject</a></code>
             </td>
             <td><p>The connection composes <a class='link' href='#Directory'>Directory</a>.</p>
+</td>
+        </tr>
+        <tr id="NodeInfoDeprecated.symlink">
+<td><h3 id="NodeInfoDeprecated.symlink" class="add-link hide-from-toc">4</h3></td>
+            <td><code>symlink</code></td>
+            <td>
+                <code><a class='link' href='#SymlinkObject'>SymlinkObject</a></code>
+            </td>
+            <td><p>The connection composes ['Symlink'].</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
 </table>
@@ -5860,6 +6426,19 @@ connection speaks the <a class='link' href='#Directory'>Directory</a> protocol.<
 selection of this variant in <a class='link' href='#Representation'>Representation</a> implies that the
 connection speaks the <a class='link' href='#File'>File</a> protocol.</p>
 <p>See <a class='link' href='#NodeProtocolKinds.FILE'>NodeProtocolKinds.FILE</a>.</p>
+</td>
+        </tr>
+        <tr id="Representation.symlink">
+<td><h3 id="Representation.symlink" class="add-link hide-from-toc">4</h3></td>
+            <td><code>symlink</code></td>
+            <td>
+                <code><a class='link' href='#SymlinkInfo'>SymlinkInfo</a></code>
+            </td>
+            <td><p>Auxilliary data for the symlink representation of a node. The
+selection of this variant in <a class='link' href='#Representation'>Representation</a> implies that the
+connection speaks the <a class='link' href='#Symlink'>Symlink</a> protocol.</p>
+<p>See <a class='link' href='#NodeProtocolKinds.SYMLINK'>NodeProtocolKinds.SYMLINK</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
 </table>
@@ -6114,7 +6693,7 @@ by the 'flags' argument.</p>
 ### NodeAttributesQuery [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NodeAttributesQuery}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=151)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=159)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6228,6 +6807,14 @@ depending on the flags used during opening.</p>
             <td>4</td>
             <td><p>The file representation of a node.</p>
 <p>The connection will speak the <a class='link' href='#File'>File</a> protocol.</p>
+</td>
+        </tr>
+        <tr id="NodeProtocolKinds.SYMLINK">
+<td><h3 id="NodeProtocolKinds.SYMLINK" class="add-link hide-from-toc">SYMLINK</h3></td>
+            <td>8</td>
+            <td><p>The symlink representation of a node.</p>
+<p>The connection will speak the <a class='link' href='#Symlink'>Symlink</a> protocol.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
 </table>
@@ -6451,10 +7038,19 @@ contents by triggering name conflicts during node creation.</p>
         </tr>
 </table>
 
+### SymlinkProtocolFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SymlinkProtocolFlags}
+Type: <code>uint64</code>
+
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=140)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+</table>
+
 ### UnlinkFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UnlinkFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=234)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=236)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6532,7 +7128,7 @@ the file.</p>
 ### WatchMask [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchMask}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=163)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=166)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6590,7 +7186,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="INO_UNKNOWN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=127">INO_UNKNOWN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=130">INO_UNKNOWN</a></td>
                 <td>
                     <code>18446744073709551615</code>
                 </td>
@@ -6619,7 +7215,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
         <tr id="MAX_FS_NAME_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=54">MAX_FS_NAME_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=57">MAX_FS_NAME_BUFFER</a></td>
                 <td>
                     <code>32</code>
                 </td>
@@ -6691,7 +7287,7 @@ definitions.</p>
             <td></td>
         </tr>
         <tr id="MODE_TYPE_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=34">MODE_TYPE_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=37">MODE_TYPE_MASK</a></td>
                 <td>
                     <code>1044480</code>
                 </td>
@@ -6702,12 +7298,21 @@ for a node type is to take 'mode', bitwise AND it with the
 </td>
         </tr>
         <tr id="MODE_TYPE_SERVICE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=29">MODE_TYPE_SERVICE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=32">MODE_TYPE_SERVICE</a></td>
                 <td>
                     <code>65536</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
+        </tr>
+        <tr id="MODE_TYPE_SYMLINK">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=30">MODE_TYPE_SYMLINK</a></td>
+                <td>
+                    <code>40960</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
         <tr id="MOVE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/inotify.fidl;l=47">MOVE</a></td>
@@ -6742,6 +7347,13 @@ for a node type is to take 'mode', bitwise AND it with the
         <tr id="R_STAR_DIR">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=50">R_STAR_DIR</a></td>
             <td><p>Alias for directory permission alias r*</p>
+</td>
+        </tr>
+        <tr id="SYMLINK_PROTOCOL_NAME">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/symlink.fidl;l=11">SYMLINK_PROTOCOL_NAME</a></td>
+                    <td><code>fuchsia.io/Symlink</code></td>
+                    <td><code>String</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
         <tr id="W_STAR_DIR">
@@ -6838,6 +7450,12 @@ are allowed on a connection.</p>
 <p>Invoking an operation without the corresponding right results in a
 <code>ZX_ERR_ACCESS_DENIED</code> error.</p>
 </td>
+        </tr>
+        <tr id="SymlinkTarget">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/symlink.fidl;l=7">SymlinkTarget</a></td>
+            <td>
+                <code>vector</code>[<code><a class='link' href='#MAX_PATH_LENGTH'>MAX_PATH_LENGTH</a></code>]</td>
+            <td></td>
         </tr>
         <tr id="Token">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=50">Token</a></td>
