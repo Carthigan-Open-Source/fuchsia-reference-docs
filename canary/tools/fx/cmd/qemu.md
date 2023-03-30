@@ -26,7 +26,7 @@ archive.  They are:
 2) fuchsia-ssh.zbi
    This file is the image to be used as the initial ramdisk for the VM. When using QEMU,
    pass this file to the VM instance using the -initrd option.
-3) fvm_raw.blk
+3) raw.blk
    This file is the initial raw image of the block device for the VM.  It is
    not present in a "bringup" build configuration, but should be present for
    "core" builds and beyond.  When using QEMU, this file is provided to the
