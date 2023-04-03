@@ -258,6 +258,64 @@ status.</p>
         </tr>
 </table>
 
+### CreateSymlink {#Directory.CreateSymlink}
+
+<p>Creates a symbolic link.</p>
+<p><code>name</code> is the name to be given to the created symbolic link.
+<code>target</code> is the target of the symbolic link, which has no meaning on the server. The server
+will perform no validation of <code>target</code> except for a server chosen maximum length.</p>
+<ul>
+<li>
+<p><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></p>
+</li>
+<li>
+<p>error <code>ZX_ERR_ALREADY_EXISTS</code> if <code>name</code> already exists.</p>
+</li>
+<li>
+<p>error <code>ZX_ERR_BAD_PATH</code> if <code>target</code> exceeds the server length limit for symbolic links.</p>
+</li>
+<li>
+<p>error <code>ZX_ERR_INVALID_ARGS</code> if <code>name</code> is not a valid <a class='link' href='#Name'>Name</a>.</p>
+</li>
+<li>
+<p>error <code>ZX_ERR_NOT_SUPPORTED</code> if creating symbolic links is not supported by the server.</p>
+</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Directory.CreateSymlink_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='#Name'>Name</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>target</code></td>
+            <td>
+                <code><a class='link' href='#SymlinkTarget'>SymlinkTarget</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Directory.CreateSymlink_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Directory2_CreateSymlink_Result'>Directory2_CreateSymlink_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### Enumerate {#Directory.Enumerate}
 
 <p>Initiates a directory listing operation over the input channel,
@@ -1758,6 +1816,64 @@ status.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Closeable_Close_Result'>Closeable_Close_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### CreateSymlink {#Directory2.CreateSymlink}
+
+<p>Creates a symbolic link.</p>
+<p><code>name</code> is the name to be given to the created symbolic link.
+<code>target</code> is the target of the symbolic link, which has no meaning on the server. The server
+will perform no validation of <code>target</code> except for a server chosen maximum length.</p>
+<ul>
+<li>
+<p><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></p>
+</li>
+<li>
+<p>error <code>ZX_ERR_ALREADY_EXISTS</code> if <code>name</code> already exists.</p>
+</li>
+<li>
+<p>error <code>ZX_ERR_BAD_PATH</code> if <code>target</code> exceeds the server length limit for symbolic links.</p>
+</li>
+<li>
+<p>error <code>ZX_ERR_INVALID_ARGS</code> if <code>name</code> is not a valid <a class='link' href='#Name'>Name</a>.</p>
+</li>
+<li>
+<p>error <code>ZX_ERR_NOT_SUPPORTED</code> if creating symbolic links is not supported by the server.</p>
+</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Directory2.CreateSymlink_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='#Name'>Name</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>target</code></td>
+            <td>
+                <code><a class='link' href='#SymlinkTarget'>SymlinkTarget</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Directory2.CreateSymlink_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Directory2_CreateSymlink_Result'>Directory2_CreateSymlink_Result</a></code>
             </td>
         </tr>
 </table>
@@ -4818,6 +4934,11 @@ not extend beyond the beginning of the file.</p>
 
 &lt;EMPTY&gt;
 
+### Directory2_CreateSymlink_Response  {#Directory2_CreateSymlink_Response data-text="Directory2_CreateSymlink_Response"}
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=316)*
+
+&lt;EMPTY&gt;
+
 ### Directory2_Rename_Response  {#Directory2_Rename_Response data-text="Directory2_Rename_Response"}
 *Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=273)*
 
@@ -6076,6 +6197,28 @@ connection.</p>
             <td><p>Requests that the underlying <a class='link' href='#Node'>Node</a> protocol be served on the
 connection.</p>
 </td>
+        </tr>
+</table>
+
+### Directory2_CreateSymlink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory2_CreateSymlink_Result data-text="Directory2_CreateSymlink_Result"}
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=316)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Directory2_CreateSymlink_Result.response">
+<td><h3 id="Directory2_CreateSymlink_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Directory2_CreateSymlink_Response'>Directory2_CreateSymlink_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Directory2_CreateSymlink_Result.err">
+<td><h3 id="Directory2_CreateSymlink_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
