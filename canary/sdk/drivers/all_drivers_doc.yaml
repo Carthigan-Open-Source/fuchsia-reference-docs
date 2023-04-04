@@ -2570,6 +2570,36 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: composite
+  path: //src/devices/tests/runtime-composite-test/drivers
+  short_description: Driver Framework runtime composite test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf-driver
+  path: //src/devices/tests/runtime-composite-test/drivers
+  short_description: Driver Framework runtime composite test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root-driver
+  path: //src/devices/tests/runtime-composite-test/drivers
+  short_description: Driver Framework runtime composite test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: string-bind-child
   path: //src/devices/tests/string-bind-test
   short_description: Driver Framework bind test driver
