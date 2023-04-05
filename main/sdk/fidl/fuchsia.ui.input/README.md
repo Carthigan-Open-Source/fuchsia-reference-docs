@@ -98,38 +98,6 @@
 </table>
 
 
-## InputDeviceRegistry {#InputDeviceRegistry}
-*Defined in [fuchsia.ui.input/input_device_registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_device_registry.fidl;l=11)*
-<p>Service to receive input events.</p>
-<p>Input devices can describe their capabilities using <code>DeviceDescriptor</code>
-and register themselves with the <code>InputDeviceRegistry</code>.</p>
-
-
-### RegisterDevice {#InputDeviceRegistry.RegisterDevice}
-
-<p>Register a device with the capabilities described by <code>DeviceDescriptor</code></p>
-
-
-
-#### Request {#InputDeviceRegistry.RegisterDevice_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>descriptor</code></td>
-            <td>
-                <code><a class='link' href='#DeviceDescriptor'>DeviceDescriptor</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>input_device</code></td>
-            <td>
-                <code>server_end&lt;<a class='link' href='#InputDevice'>InputDevice</a>&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
 ## InputMethodEditor {#InputMethodEditor}
 *Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=78)*
 <p>A interface for interacting with a text input control.</p>
