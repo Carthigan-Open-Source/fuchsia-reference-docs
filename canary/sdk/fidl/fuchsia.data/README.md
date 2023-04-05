@@ -10,7 +10,7 @@
 ## **STRUCTS**
 
 ### DictionaryEntry  {#DictionaryEntry data-text="DictionaryEntry"}
-*Defined in [fuchsia.data/data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.data/data.fidl;l=23)*
+*Defined in [fuchsia.data/data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.data/data.fidl;l=27)*
 <p>A key/value pair in a <code>Dictionary</code>.</p>
 
 <table>
@@ -40,7 +40,7 @@
 ### Dictionary  {#Dictionary data-text="Dictionary"}
 
 
-*Defined in [fuchsia.data/data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.data/data.fidl;l=15)*
+*Defined in [fuchsia.data/data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.data/data.fidl;l=19)*
 <p>A dictionary is a sequence of key/value pairs.
 Keys must be unique and sorted in lexicographically increasing order.</p>
 
@@ -60,7 +60,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 ## **UNIONS**
 
 ### DictionaryValue [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DictionaryValue data-text="DictionaryValue"}
-*Defined in [fuchsia.data/data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.data/data.fidl;l=32)*
+*Defined in [fuchsia.data/data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.data/data.fidl;l=36)*
 <p>A dictionary's value is a string, a list of strings, or a list of objects.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -68,7 +68,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 <td><h3 id="DictionaryValue.str" class="add-link hide-from-toc">1</h3></td>
             <td><code>str</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string[8192]</code>
             </td>
             <td></td>
         </tr>
@@ -121,11 +121,12 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
             <td></td>
         </tr>
         <tr id="MAX_VALUE_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.data/data.fidl;l=11">MAX_VALUE_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.data/data.fidl;l=15">MAX_VALUE_LENGTH</a></td>
                 <td>
-                    <code>1024</code>
+                    <code>8192</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+</td>
         </tr>
 </table>
