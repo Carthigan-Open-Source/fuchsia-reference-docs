@@ -50,7 +50,6 @@ Contains parallel arrays of handles, path names, and types.
 <span class="kwd">struct</span> fdio_flat_namespace {
     <span class="typ">size_t</span> count;
     <span class="typ">zx_handle_t *</span> handle;
-    <span class="typ">uint32_t *</span> type;
     <span class="typ">const char *const *</span> path;
 };
 </pre>
@@ -64,15 +63,6 @@ The number of elements in the other arrays of this struct.
 ### handle
 
 handle[i] is the zx_handle_t representing that element in the namespace.
-
-### type
-
-type[i] is a handle info entry as defined in zircon/processargs.h by PA_HND.
-
-Note: when PA_HND_TYPE of this field is PA_NS_DIR, PA_HND_ARG of this field is the value used
-to index into `path`. This means that special care must be taken when manipulating these values
-e.g. when combining multiple namespaces or reordering entries therein. In effect PA_HND_ARG of
-this field is redundant with `path` at the same offset.
 
 ### path
 
@@ -191,7 +181,7 @@ Changes the current directory to "/" in the provided namespace.
 
 ## fdio_ns_connect(…) {:#fdio_ns_connect}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#160)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#152)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">zx_status_t</span> <b>fdio_ns_connect</b>(<span class="typ">fdio_ns_t *</span> ns,
@@ -233,7 +223,7 @@ This function always returns `ZX_OK`.
 
 ## fdio_ns_export(…) {:#fdio_ns_export}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#154)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#146)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">zx_status_t</span> <b>fdio_ns_export</b>(<span class="typ">fdio_ns_t *</span> ns,
@@ -249,7 +239,7 @@ The whole data structure can be released with fdio_ns_free_flat_ns().
 
 ## fdio_ns_export_root(…) {:#fdio_ns_export_root}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#155)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#147)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">zx_status_t</span> <b>fdio_ns_export_root</b>(<span class="typ">fdio_flat_namespace_t **</span> out);
@@ -258,7 +248,7 @@ The whole data structure can be released with fdio_ns_free_flat_ns().
 
 ## fdio_ns_free_flat_ns(…) {:#fdio_ns_free_flat_ns}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#212)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#204)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">void</span> <b>fdio_ns_free_flat_ns</b>(<span class="typ">fdio_flat_namespace_t *</span> ns);
@@ -294,7 +284,7 @@ Whether `path` is bound to a remote directory in `ns`.
 
 ## fdio_ns_open(…) {:#fdio_ns_open}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#185)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#177)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">zx_status_t</span> <b>fdio_ns_open</b>(<span class="typ">fdio_ns_t *</span> ns,
@@ -338,7 +328,7 @@ Opens the root directory of the namespace as a file descriptor
 
 ## fdio_ns_service_connect(…) {:#fdio_ns_service_connect}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#206)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#198)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">zx_status_t</span> <b>fdio_ns_service_connect</b>(<span class="typ">fdio_ns_t *</span> ns,
