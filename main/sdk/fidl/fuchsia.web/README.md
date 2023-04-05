@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Context {#Context}
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=226)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=228)*
 <p>Manages browsing state (e.g. LocalStorage, cookies, etc) associated with a set of <a class='link' href='#Frame'>Frame</a>.</p>
 
 
@@ -554,7 +554,7 @@ that must be present when using this method.</p>
 ### DisableHeadlessRendering {#Frame.DisableHeadlessRendering}
 
 <p>Stops headless rendering of the Frame.</p>
-<p>May only be used on a Context created with the <code>HEADLESS</code> feature flag.</p>
+<p>May only be used on a Context created with <a class='link' href='#ContextFeatureFlags.HEADLESS'>ContextFeatureFlags.HEADLESS</a>.</p>
 
 
 
@@ -567,7 +567,7 @@ that must be present when using this method.</p>
 
 <p>Enables headless rendering of the Frame.</p>
 <p>This is used when content depends on layout and/or animation events firing normally.
-May only be used on a Context created with the <code>HEADLESS</code> feature flag.</p>
+May only be used on a Context created with <a class='link' href='#ContextFeatureFlags.HEADLESS'>ContextFeatureFlags.HEADLESS</a>.</p>
 
 
 
@@ -1138,7 +1138,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
 &lt;EMPTY&gt;
 
 ## FrameHost {#FrameHost}
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=301)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=303)*
 <p>Used by <a class='link' href='#Context'>Context</a> clients to delegate <a class='link' href='#Frame'>Frame</a> hosting capabilities to selected peers.</p>
 
 
@@ -1453,7 +1453,7 @@ the acknowledgement callback is invoked.</p>
 ## **STRUCTS**
 
 ### Context_GetRemoteDebuggingPort_Response  {#Context_GetRemoteDebuggingPort_Response data-text="Context_GetRemoteDebuggingPort_Response"}
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=259)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=261)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1540,7 +1540,7 @@ specified <a class='link' href='#InputTypes'>InputTypes</a>.</p>
 ### AutoplayPolicy [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AutoplayPolicy data-text="AutoplayPolicy"}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=310)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=312)*
 <p>Specifies the policy for automatic (non user-initiated) playback of video and audio content.</p>
 
 <table>
@@ -1993,7 +1993,7 @@ e.g. &quot;/&quot; allows access from all paths.</p>
 ### CreateContextParams [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateContextParams data-text="CreateContextParams"}
 
 
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=124)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=126)*
 <p>Parameters specifying the configuration for a new <a class='link' href='#Context'>Context</a>.</p>
 
 <table>
@@ -2011,7 +2011,7 @@ directory:</p>
 <li><a class='link' href='../fuchsia.device/'>fuchsia.device</a>/<a class='link' href='../fuchsia.device/#NameProvider'>NameProvider</a></li>
 <li><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Provider'>Provider</a></li>
 <li><a class='link' href='../fuchsia.intl/'>fuchsia.intl</a>/<a class='link' href='../fuchsia.intl/#PropertyProvider'>PropertyProvider</a></li>
-<li><a class='link' href='../fuchsia.kernel/'>fuchsia.kernel</a>/<a class='link' href='../fuchsia.kernel/#VmexResource'>VmexResource</a> (unless <a class='link' href='#DISABLE_DYNAMIC_CODE_GENERATION'>DISABLE_DYNAMIC_CODE_GENERATION</a> is set)</li>
+<li><a class='link' href='../fuchsia.kernel/'>fuchsia.kernel</a>/<a class='link' href='../fuchsia.kernel/#VmexResource'>VmexResource</a> (unless <a class='link' href='#ContextFeatureFlags.DISABLE_DYNAMIC_CODE_GENERATION'>ContextFeatureFlags.DISABLE_DYNAMIC_CODE_GENERATION</a> is set)</li>
 <li><a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a></li>
 <li><a class='link' href='../fuchsia.memorypressure/'>fuchsia.memorypressure</a>/<a class='link' href='../fuchsia.memorypressure/#Provider'>Provider</a></li>
 <li><a class='link' href='../fuchsia.process/'>fuchsia.process</a>/<a class='link' href='../fuchsia.process/#Launcher'>Launcher</a></li>
@@ -2176,7 +2176,7 @@ not exceed the specified size.</p>
 ### CreateFrameParams [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateFrameParams data-text="CreateFrameParams"}
 
 
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=265)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=267)*
 <p>Parameters specifying the configuration for a new <a class='link' href='#Frame'>Frame</a>.</p>
 
 <table>
@@ -2850,7 +2850,7 @@ Requests are allowed by default.</p>
 ## **UNIONS**
 
 ### Context_GetRemoteDebuggingPort_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Context_GetRemoteDebuggingPort_Result data-text="Context_GetRemoteDebuggingPort_Result"}
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=259)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=261)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Context_GetRemoteDebuggingPort_Result.response">
@@ -3156,8 +3156,9 @@ And a <code>root-ssl-certificates</code> directory containing <code>cert.pem</co
         <tr id="ContextFeatureFlags.HARDWARE_VIDEO_DECODER">
 <td><h3 id="ContextFeatureFlags.HARDWARE_VIDEO_DECODER" class="add-link hide-from-toc">HARDWARE_VIDEO_DECODER</h3></td>
             <td>8</td>
-            <td><p>Enables hardware video decoding. <code>VULKAN</code> must be enabled as well. Requires the following
-service:</p>
+            <td><p>Enables hardware video decoding.
+<a class='link' href='#ContextFeatureFlags.VULKAN'>ContextFeatureFlags.VULKAN</a> must be enabled as well.
+Requires the following service:</p>
 <ul>
 <li><a class='link' href='../fuchsia.mediacodec/'>fuchsia.mediacodec</a>/<a class='link' href='../fuchsia.mediacodec/#CodecFactory'>CodecFactory</a></li>
 </ul>
@@ -3169,13 +3170,14 @@ service:</p>
             <td><p>Disables video codecs that cannot be decoded in hardware.
 Software decoders will only be used as fallbacks for hardware decoders, such as when
 insufficient resources are available.
-Requires the <code>HARDWARE_VIDEO_DECODER</code> flag.</p>
+Requires <a class='link' href='#ContextFeatureFlags.HARDWARE_VIDEO_DECODER'>ContextFeatureFlags.HARDWARE_VIDEO_DECODER</a>.</p>
 </td>
         </tr>
         <tr id="ContextFeatureFlags.WIDEVINE_CDM">
 <td><h3 id="ContextFeatureFlags.WIDEVINE_CDM" class="add-link hide-from-toc">WIDEVINE_CDM</h3></td>
             <td>32</td>
-            <td><p>Enables Widevine CDM modules for EME API. <code>VULKAN</code> feature must be enabled as well.
+            <td><p>Enables Widevine CDM modules for EME API.
+<a class='link' href='#ContextFeatureFlags.VULKAN'>ContextFeatureFlags.VULKAN</a> must be enabled as well.
 Requires <a class='link' href='../fuchsia.media.drm/'>fuchsia.media.drm</a>/<a class='link' href='../fuchsia.media.drm/#Widevine'>Widevine</a> service. Requires that a <code>cdm_data_directory</code> be
 specified in <a class='link' href='#CreateContextParams'>CreateContextParams</a>.</p>
 </td>
@@ -3184,7 +3186,7 @@ specified in <a class='link' href='#CreateContextParams'>CreateContextParams</a>
 <td><h3 id="ContextFeatureFlags.HEADLESS" class="add-link hide-from-toc">HEADLESS</h3></td>
             <td>64</td>
             <td><p>Allows embedders to render web content without graphical output or Scenic.
-Not compatible with the <code>VULKAN</code> flag.</p>
+Not compatible with <a class='link' href='#ContextFeatureFlags.VULKAN'>ContextFeatureFlags.VULKAN</a>.</p>
 </td>
         </tr>
         <tr id="ContextFeatureFlags.LEGACYMETRICS">
@@ -3205,8 +3207,8 @@ Requires <a class='link' href='../fuchsia.ui.input3/'>fuchsia.ui.input3</a>/<a c
             <td>512</td>
             <td><p>Enables the use of onscreen virtual keyboards. The implementation will manage the state of
 the keyboard in response to input/focus events in web content.
-Requires the <a class='link' href='../fuchsia.input.virtualkeyboard/'>fuchsia.input.virtualkeyboard</a>/<a class='link' href='../fuchsia.input.virtualkeyboard/#ControllerCreator'>ControllerCreator</a> service and the
-<code>KEYBOARD</code> ContextFeatureFlag.</p>
+Requires the <a class='link' href='../fuchsia.input.virtualkeyboard/'>fuchsia.input.virtualkeyboard</a>/<a class='link' href='../fuchsia.input.virtualkeyboard/#ControllerCreator'>ControllerCreator</a> service and
+<a class='link' href='#ContextFeatureFlags.KEYBOARD'>ContextFeatureFlags.KEYBOARD</a>.</p>
 </td>
         </tr>
         <tr id="ContextFeatureFlags.DISABLE_DYNAMIC_CODE_GENERATION">
