@@ -480,6 +480,26 @@ drivers_documentation:
   short_description: USB QMI telephony driver
   supported_system_configurations: []
 - areas:
+  - Telephony
+  - Test
+  families: []
+  manufacturer: Sierra Wireless
+  models: []
+  name: at-fake-transport
+  path: //src/connectivity/telephony/tests/fake-drivers/at-fake-transport
+  short_description: Sierra Wireless fake telephony driver
+  supported_system_configurations: []
+- areas:
+  - Telephony
+  - Test
+  families: []
+  manufacturer: Qualcomm
+  models: []
+  name: qmi-function
+  path: //src/connectivity/telephony/tests/fake-drivers/usb-qmi-function
+  short_description: Qualcomm QMI fake telephony driver
+  supported_system_configurations: []
+- areas:
   - Connectivity
   - Wlan
   families:
