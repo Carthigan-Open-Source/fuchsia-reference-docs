@@ -27,7 +27,7 @@ Options
       --analytics=disable          Disable collection of analytics and save the
                                    status in a configuration file.
 
-  --auth
+  --auth [deprecated]
       Starts the authentication process for symbol servers.
 
   --build-id-dir=<path>
