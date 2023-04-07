@@ -42,6 +42,7 @@ Command | Category | Description
 [get-build-dir](cmd/get-build-dir.md) | [Build](build/README.md) | print the current fuchsia build directory
 [get-device](cmd/get-device.md) | [Device discovery](device_discovery/README.md) | print the current selected device name
 [get-device-addr](cmd/get-device-addr.md) | [Device discovery](device_discovery/README.md) | print the Fuchsia address of the current selected device
+[get-flash-source](cmd/get-flash-source.md) | [Internal api](internal_api/README.md) | Builds and returns a list of a desired set of build artifacts
 [get-src-dir](cmd/get-src-dir.md) | [Build](build/README.md) | print the Fuchsia source directory (checkout root, aka "//")
 [get-workspace-dir](cmd/get-workspace-dir.md) | [Build](build/README.md) | print the Bazel workspace directory
 [gn](cmd/gn.md) | [Build](build/README.md) | meta-build system that generates build files for Ninja
