@@ -200,7 +200,7 @@ conditions above.</li>
 &lt;EMPTY&gt;
 
 ### Lookup_LookupHostname_Response  {#Lookup_LookupHostname_Response data-text="Lookup_LookupHostname_Response"}
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=68)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=75)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -215,7 +215,7 @@ conditions above.</li>
 </table>
 
 ### Lookup_LookupIp_Response  {#Lookup_LookupIp_Response data-text="Lookup_LookupIp_Response"}
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=56)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=58)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -376,12 +376,23 @@ selection described in
 <p>If not set, interpreted as false.</p>
 </td>
         </tr>
+        <tr id="LookupIpOptions.canonical_name_lookup">
+<td><h3 id="LookupIpOptions.canonical_name_lookup" class="add-link hide-from-toc">4</h3></td>
+            <td><code>canonical_name_lookup</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Include the canonical name.</p>
+<p>If not set, interpreted as false.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+</td>
+        </tr>
 </table>
 
 ### LookupResult  {#LookupResult data-text="LookupResult"}
 
 
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=57)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=59)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -394,6 +405,17 @@ selection described in
             <td><p>The IP addresses resulting from a lookup.</p>
 <p>If sorting was requested, <code>addresses</code> is sorted in order of
 preference, most preferred destination address first.</p>
+</td>
+        </tr>
+        <tr id="LookupResult.canonical_name">
+<td><h3 id="LookupResult.canonical_name" class="add-link hide-from-toc">2</h3></td>
+            <td><code>canonical_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Hostname'>Hostname</a></code>
+            </td>
+            <td><p>The canonical name of the requested hostname.</p>
+<p>Provided only if requested.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 </td>
         </tr>
 </table>
@@ -494,7 +516,7 @@ preference, most preferred destination address first.</p>
 </table>
 
 ### Lookup_LookupHostname_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Lookup_LookupHostname_Result data-text="Lookup_LookupHostname_Result"}
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=68)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=75)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Lookup_LookupHostname_Result.response">
@@ -516,7 +538,7 @@ preference, most preferred destination address first.</p>
 </table>
 
 ### Lookup_LookupIp_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Lookup_LookupIp_Result data-text="Lookup_LookupIp_Result"}
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=56)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=58)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Lookup_LookupIp_Result.response">
