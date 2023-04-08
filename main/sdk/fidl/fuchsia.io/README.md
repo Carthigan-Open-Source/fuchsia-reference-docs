@@ -820,11 +820,6 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 ### Reopen {#Directory.Reopen}
 
 <p>Creates another connection to the same node.</p>
-<ul>
-<li><code>object_request</code> is the server end of a channel created for the new
-connection. The caller may proceed to send messages on the
-corresponding client end right away.</li>
-</ul>
 
 
 
@@ -835,7 +830,7 @@ corresponding client end right away.</li>
         <tr>
             <td><code>rights_request</code></td>
             <td>
-                <code><a class='link' href='#RightsRequest'>RightsRequest</a>?</code>
+                <code><a class='link' href='#RightsRequest'>RightsRequest</a></code>
             </td>
         </tr>
         <tr>
@@ -2015,11 +2010,6 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 ### Reopen {#Directory2.Reopen}
 
 <p>Creates another connection to the same node.</p>
-<ul>
-<li><code>object_request</code> is the server end of a channel created for the new
-connection. The caller may proceed to send messages on the
-corresponding client end right away.</li>
-</ul>
 
 
 
@@ -2030,7 +2020,7 @@ corresponding client end right away.</li>
         <tr>
             <td><code>rights_request</code></td>
             <td>
-                <code><a class='link' href='#RightsRequest'>RightsRequest</a>?</code>
+                <code><a class='link' href='#RightsRequest'>RightsRequest</a></code>
             </td>
         </tr>
         <tr>
@@ -2761,11 +2751,6 @@ read access without actually reading anything, and return an empty
 ### Reopen {#File.Reopen}
 
 <p>Creates another connection to the same node.</p>
-<ul>
-<li><code>object_request</code> is the server end of a channel created for the new
-connection. The caller may proceed to send messages on the
-corresponding client end right away.</li>
-</ul>
 
 
 
@@ -2776,7 +2761,7 @@ corresponding client end right away.</li>
         <tr>
             <td><code>rights_request</code></td>
             <td>
-                <code><a class='link' href='#RightsRequest'>RightsRequest</a>?</code>
+                <code><a class='link' href='#RightsRequest'>RightsRequest</a></code>
             </td>
         </tr>
         <tr>
@@ -3447,11 +3432,6 @@ an optimization to avoid an additional round trip.</p>
 ### Reopen {#Node.Reopen}
 
 <p>Creates another connection to the same node.</p>
-<ul>
-<li><code>object_request</code> is the server end of a channel created for the new
-connection. The caller may proceed to send messages on the
-corresponding client end right away.</li>
-</ul>
 
 
 
@@ -3462,7 +3442,7 @@ corresponding client end right away.</li>
         <tr>
             <td><code>rights_request</code></td>
             <td>
-                <code><a class='link' href='#RightsRequest'>RightsRequest</a>?</code>
+                <code><a class='link' href='#RightsRequest'>RightsRequest</a></code>
             </td>
         </tr>
         <tr>
@@ -4010,11 +3990,6 @@ an optimization to avoid an additional round trip.</p>
 ### Reopen {#Node2.Reopen}
 
 <p>Creates another connection to the same node.</p>
-<ul>
-<li><code>object_request</code> is the server end of a channel created for the new
-connection. The caller may proceed to send messages on the
-corresponding client end right away.</li>
-</ul>
 
 
 
@@ -4025,7 +4000,7 @@ corresponding client end right away.</li>
         <tr>
             <td><code>rights_request</code></td>
             <td>
-                <code><a class='link' href='#RightsRequest'>RightsRequest</a>?</code>
+                <code><a class='link' href='#RightsRequest'>RightsRequest</a></code>
             </td>
         </tr>
         <tr>
@@ -4545,11 +4520,6 @@ an optimization to avoid an additional round trip.</p>
 ### Reopen {#Symlink.Reopen}
 
 <p>Creates another connection to the same node.</p>
-<ul>
-<li><code>object_request</code> is the server end of a channel created for the new
-connection. The caller may proceed to send messages on the
-corresponding client end right away.</li>
-</ul>
 
 
 
@@ -4560,7 +4530,7 @@ corresponding client end right away.</li>
         <tr>
             <td><code>rights_request</code></td>
             <td>
-                <code><a class='link' href='#RightsRequest'>RightsRequest</a>?</code>
+                <code><a class='link' href='#RightsRequest'>RightsRequest</a></code>
             </td>
         </tr>
         <tr>
@@ -4819,12 +4789,12 @@ not extend beyond the beginning of the file.</p>
 &lt;EMPTY&gt;
 
 ### Directory2_Rename_Response  {#Directory2_Rename_Response data-text="Directory2_Rename_Response"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=273)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=295)*
 
 &lt;EMPTY&gt;
 
 ### Directory2_Unlink_Response  {#Directory2_Unlink_Response data-text="Directory2_Unlink_Response"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=242)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=264)*
 
 &lt;EMPTY&gt;
 
@@ -5105,12 +5075,12 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### Node2_Sync_Response  {#Node2_Sync_Response data-text="Node2_Sync_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=232)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=234)*
 
 &lt;EMPTY&gt;
 
 ### Node2_UpdateAttributes_Response  {#Node2_UpdateAttributes_Response data-text="Node2_UpdateAttributes_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=220)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=222)*
 
 &lt;EMPTY&gt;
 
@@ -5186,7 +5156,7 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### NodeAttributes2  {#NodeAttributes2 data-text="NodeAttributes2"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=184)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=186)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5219,119 +5189,6 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
                 <code><a class='link' href='#Transfer'>Transfer</a></code>
             </td>
             <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### RightsRequest  {#RightsRequest data-text="RightsRequest"}
-*Defined in [fuchsia.io/rights-request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-request.fidl;l=71)*
-<p>Options for requesting rights on the new connection.</p>
-<h2>Rights Hierarchy</h2>
-<p>Respecting principles of least privileges, rights in general must meet
-the following restrictions:</p>
-<ul>
-<li>A connection must have nonzero rights.</li>
-<li>From the perspective of a client, rights must never increase in a
-derived connection.</li>
-<li>From the perspective of a directory proxy, it must ensure that
-new connections opened through it cannot have more rights than
-the connection where the proxy received the <code>Open</code>/<code>Reopen</code> call.</li>
-</ul>
-<p>The proper enforcement of the rights hierarchy is a powerful refinement
-over the existing access control facilities offered by directory
-sandboxing.</p>
-<h2>Rights vs Abilities</h2>
-<p>The rights on a connection limits the set of operations allowed on that
-connection, but does not guarantee their availability, because the
-object may not support it.</p>
-<p>See <a class='link' href='#Rights'>Rights</a> and <a class='link' href='#Abilities'>Abilities</a>.</p>
-<h2>Implementation Notes</h2>
-<p>When a directory proxy encounters an absent <code>rights</code> field, let <code>r</code> be
-the rights on the connection where it received this request, the proxy
-should fill in this field with the following:</p>
-<pre><code>RightsRequest {
-    at_most: r,
-    at_least: 0,
-    resolution: RightsResolution.MAXIMIZE,
-}
-</code></pre>
-<p>before forwarding the request to the remote party.</p>
-<p>Because opening a new connection may involve multiple hops through
-directory proxies, we require the client to set an upper bound and lower
-bound on the rights request, and intermediate proxies to refine these
-bounds.</p>
-<p>The rights manipulation should be implemented mechanically
-without knowledge of any specific rights, and servers should propagate
-unknown bits members, to gracefully handle future rights extensions.</p>
-<h2>Implementation Notes</h2>
-<p>It could be common for a client to request an exact set of rights.
-We recommend client libraries to define a helper function like follows:</p>
-<pre><code>fn Exact(exact_rights: Rights) -&gt; RightsRequest {
-    RightsRequest {
-        at_most: exact_rights,
-        at_least: exact_rights,
-        resolution: RightsResolution.MAXIMIZE,
-    }
-}
-</code></pre>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="RightsRequest.at_most">
-            <td><code>at_most</code></td>
-            <td>
-                <code><a class='link' href='#Rights'>Rights</a></code>
-            </td>
-            <td><p>Sets an upper bound on the resulting rights. The exact rights will
-depend on <code>resolution</code>.</p>
-<h2>Implementation Notes</h2>
-<p>When a directory proxy encounters this variant, it should compute the
-intersection between this and the rights on the connection where it
-received the request, to shrink the rights.</p>
-<ul>
-<li>If the intersection is empty, or not a superset of <code>at_least</code>,
-the proxy should close <code>object_request</code> with the
-<code>ZX_ERR_ACCESS_DENIED</code> epitaph.</li>
-<li>Otherwise, the proxy should forward the <code>Open</code> call as usual,
-but update <code>at_most</code> with the shrunk rights.</li>
-</ul>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="RightsRequest.at_least">
-            <td><code>at_least</code></td>
-            <td>
-                <code><a class='link' href='#Rights'>Rights</a></code>
-            </td>
-            <td><p>Sets a lower bound on the resulting rights. The exact rights will
-depend on <code>resolution</code>.</p>
-<ul>
-<li>During <a class='link' href='#Directory.Open'>Directory.Open</a>, you may only specify the same rights as
-what the directory connection already has, or a subset of those.</li>
-<li>During <a class='link' href='#Node.Reopen'>Node.Reopen</a>, similarly, you may only specify the same or
-a subset of rights possessed by the original connection.</li>
-<li>Exceeding those rights causes <code>object_request</code> to be closed with a
-<code>ZX_ERR_ACCESS_DENIED</code> epitaph.</li>
-</ul>
-<p>Therefore there are these invariants which should be maintained:</p>
-<pre><code>at_most ⊋ {}
-at_most ⊃ at_least
-rights_on_connection_where_open_is_received ⊋ {}
-rights_on_connection_where_open_is_received ⊃ at_least
-</code></pre>
-<p>using the superset (<code>⊃</code>), proper superset (<code>⊋</code>),
-and empty set (<code>{}</code>) notations.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="RightsRequest.resolution">
-            <td><code>resolution</code></td>
-            <td>
-                <code><a class='link' href='#RightsResolution'>RightsResolution</a></code>
-            </td>
-            <td><p>When an <code>Open</code>/<code>Reopen</code> request reaches its final remote server, it should
-assign rights on the new connection based on one of these modes.</p>
-</td>
             <td>No default</td>
         </tr>
 </table>
@@ -5452,7 +5309,7 @@ Type: <code>uint8</code>
 ### OpenMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OpenMode data-text="OpenMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=148)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=167)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5476,43 +5333,6 @@ one atomic step.</p>
             <td><p>Assert that the object does not exist, then create it.
 The assertion and creation are performed in one atomic
 step.</p>
-</td>
-        </tr>
-</table>
-
-### RightsResolution [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RightsResolution data-text="RightsResolution"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.io/rights-request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-request.fidl;l=113)*
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="RightsResolution.MAXIMIZE">
-<td><h3 id="RightsResolution.MAXIMIZE" class="add-link hide-from-toc">MAXIMIZE</h3></td>
-            <td><code>1</code></td>
-            <td><p>The rights will be the intersection between <a class='link' href='#RightsRequest.at_most'>RightsRequest.at_most</a>
-and the connection where the <code>Open</code>/<code>Reopen</code> request was received,
-closing <code>object_request</code> with <code>ZX_ERR_ACCESS_DENIED</code> if it is empty.</p>
-</td>
-        </tr>
-        <tr id="RightsResolution.POSIX">
-<td><h3 id="RightsResolution.POSIX" class="add-link hide-from-toc">POSIX</h3></td>
-            <td><code>2</code></td>
-            <td><p>The rights will be determined by the following rules:</p>
-<ul>
-<li>If the negotiated protocol on the new connection is
-<a class='link' href='#Directory'>Directory</a>, the rules from the <code>MAXIMIZE</code> case applies.</li>
-<li>Otherwise, the rights will be <a class='link' href='#RightsRequest.at_least'>RightsRequest.at_least</a> if it
-does not exceed rights on the current connection.</li>
-<li>Otherwise, <code>object_request</code> should be closed with
-<code>ZX_ERR_ACCESS_DENIED</code>.</li>
-</ul>
-<p>The motivation for this enum is to facilitate implementing POSIX
-compatibility layers. The POSIX file permission model relies on ambient
-authority: access control on files are resolved based on the <code>mode</code> of
-the file, and the current user. There is no concept of hierarchical
-permissions. Fuchsia, on the other hand, restricts rights on file
-connections to never exceed that of its containing directory connection.</p>
 </td>
         </tr>
 </table>
@@ -5663,7 +5483,7 @@ right on a file connection, but the file itself does not have the
 ### ConnectorInfo  {#ConnectorInfo data-text="ConnectorInfo"}
 
 
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=97)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=99)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -5718,7 +5538,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 ### DirectoryEnumerateOptions  {#DirectoryEnumerateOptions data-text="DirectoryEnumerateOptions"}
 
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=251)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=273)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -5727,10 +5547,44 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 ### DirectoryInfo  {#DirectoryInfo data-text="DirectoryInfo"}
 
 
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=104)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=106)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+</table>
+
+### DirectoryProtocolOptions  {#DirectoryProtocolOptions data-text="DirectoryProtocolOptions"}
+
+
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=117)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DirectoryProtocolOptions.maximum_rights">
+<td><h3 id="DirectoryProtocolOptions.maximum_rights" class="add-link hide-from-toc">1</h3></td>
+            <td><code>maximum_rights</code></td>
+            <td>
+                <code><a class='link' href='#Rights'>Rights</a></code>
+            </td>
+            <td><p>The maximum rights to be negotiated.</p>
+<p>When present, indicates that the caller requests
+rights equal to the intersection of this value and
+the rights on the requesting connection. This acts
+as a high water mark that prevents rights escalation
+as this request is proxied over multiple hops; each
+proxy must intersect the value with the rights on the
+requesting connection before proxying on.</p>
+<p>This field is necessary to express POSIX semantics
+where <code>open</code> of a directory must be <code>O_RDONLY</code> yet
+<code>openat</code> can be used to open non-directory nodes
+within that directory with privileges exceeding
+<code>O_RDONLY</code>. This means that POSIX clients must
+always set this to the full set of <a class='link' href='#Rights'>Rights</a> to
+implement <code>open</code> or <code>openat</code> calls which do not
+forbid directories (e.g. <code>O_WRONLY</code> and <code>O_RDWR</code>
+do forbid directories).</p>
+</td>
+        </tr>
 </table>
 
 ### FileInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FileInfo data-text="FileInfo"}
@@ -5789,7 +5643,7 @@ operations in the <a class='link' href='#File'>File</a> protocol.</p>
 ### ImmutableNodeAttributes  {#ImmutableNodeAttributes data-text="ImmutableNodeAttributes"}
 
 
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=188)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=190)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -5940,19 +5794,20 @@ unambiguously inferred e.g. both <code>directory</code> and <code>file</code> ar
 set, the request must fail.</p>
 </td>
         </tr>
-        <tr id="NodeOptions.rights_request">
-<td><h3 id="NodeOptions.rights_request" class="add-link hide-from-toc">4</h3></td>
-            <td><code>rights_request</code></td>
+        <tr id="NodeOptions.rights">
+<td><h3 id="NodeOptions.rights" class="add-link hide-from-toc">4</h3></td>
+            <td><code>rights</code></td>
             <td>
-                <code><a class='link' href='#RightsRequest'>RightsRequest</a></code>
+                <code><a class='link' href='#Rights'>Rights</a></code>
             </td>
-            <td><p>Requests rights on the new connection according to the
-specified rules.</p>
-<p>If absent, inherits at most the rights from the connection
-where the <code>Open</code> call is made. If the path crosses
-intermediate proxies, a proxy may strip elements from the
-resulting rights if the intermediate connection does not
-have the corresponding rights.</p>
+            <td><p>Requested rights on the new connection.</p>
+<p>If <a class='link' href='#rights'>rights</a> exceed the rights of the requesting connection
+then <a class='link' href='#object_request'>object_request</a> will be closed with a
+<code>ZX_ERR_ACCESS_DENIED</code> epitaph.</p>
+<p>Ignored if <a class='link' href='#DirectoryProtocolOptions.maximum_rights'>DirectoryProtocolOptions.maximum_rights</a> is
+present and the negotiated protocol is <a class='link' href='#Directory'>Directory</a>.</p>
+<p>If absent, inherits the rights from the requesting
+connection.</p>
 </td>
         </tr>
 </table>
@@ -5968,7 +5823,7 @@ have the corresponding rights.</p>
 <td><h3 id="NodeProtocols.directory" class="add-link hide-from-toc">1</h3></td>
             <td><code>directory</code></td>
             <td>
-                <code><a class='link' href='#DirectoryProtocolFlags'>DirectoryProtocolFlags</a></code>
+                <code><a class='link' href='#DirectoryProtocolOptions'>DirectoryProtocolOptions</a></code>
             </td>
             <td></td>
         </tr>
@@ -5987,6 +5842,28 @@ have the corresponding rights.</p>
                 <code><a class='link' href='#SymlinkProtocolFlags'>SymlinkProtocolFlags</a></code>
             </td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+</table>
+
+### RightsRequest  {#RightsRequest data-text="RightsRequest"}
+
+
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=43)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="RightsRequest.rights">
+<td><h3 id="RightsRequest.rights" class="add-link hide-from-toc">1</h3></td>
+            <td><code>rights</code></td>
+            <td>
+                <code><a class='link' href='#Rights'>Rights</a></code>
+            </td>
+            <td><p>Requested rights on the new connection.</p>
+<p>If <a class='link' href='#rights'>rights</a> exceed the rights of the requesting connection
+then <a class='link' href='#object_request'>object_request</a> will be closed with a
+<code>ZX_ERR_ACCESS_DENIED</code> epitaph.</p>
+<p>If absent, inherits the rights from the requesting connection.</p>
 </td>
         </tr>
 </table>
@@ -6014,7 +5891,7 @@ target however it chooses.</p>
 ### UnlinkOptions  {#UnlinkOptions data-text="UnlinkOptions"}
 
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=235)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=257)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6080,7 +5957,7 @@ connection.</p>
 </table>
 
 ### Directory2_Rename_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory2_Rename_Result data-text="Directory2_Rename_Result"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=273)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=295)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory2_Rename_Result.response">
@@ -6102,7 +5979,7 @@ connection.</p>
 </table>
 
 ### Directory2_Unlink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory2_Unlink_Result data-text="Directory2_Unlink_Result"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=242)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=264)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory2_Unlink_Result.response">
@@ -6256,7 +6133,7 @@ connection.</p>
 </table>
 
 ### Node2_GetAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_GetAttributes_Result data-text="Node2_GetAttributes_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=184)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=186)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_GetAttributes_Result.response">
@@ -6278,7 +6155,7 @@ connection.</p>
 </table>
 
 ### Node2_Sync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_Sync_Result data-text="Node2_Sync_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=232)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=234)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_Sync_Result.response">
@@ -6300,7 +6177,7 @@ connection.</p>
 </table>
 
 ### Node2_UpdateAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_UpdateAttributes_Result data-text="Node2_UpdateAttributes_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=220)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=222)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_UpdateAttributes_Result.response">
@@ -6387,7 +6264,7 @@ connection.</p>
 </table>
 
 ### Representation [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Representation data-text="Representation"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=88)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=90)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Representation.connector">
@@ -6477,19 +6354,10 @@ Type: <code>uint64</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
 </table>
 
-### DirectoryProtocolFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DirectoryProtocolFlags}
-Type: <code>uint64</code>
-
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=119)*
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-</table>
-
 ### FileProtocolFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FileProtocolFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=120)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=139)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6693,7 +6561,7 @@ by the 'flags' argument.</p>
 ### NodeAttributesQuery [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NodeAttributesQuery}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=159)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=161)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -7041,7 +6909,7 @@ contents by triggering name conflicts during node creation.</p>
 ### SymlinkProtocolFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SymlinkProtocolFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=140)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=159)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -7050,7 +6918,7 @@ Type: <code>uint64</code>
 ### UnlinkFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UnlinkFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=236)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=258)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
