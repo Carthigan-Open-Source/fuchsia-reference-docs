@@ -558,6 +558,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.ui.display.singleton/index">fuchsia.ui.display.singleton</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.ui.gfx/index">fuchsia.ui.gfx</a></td>
     <td></td>
 </tr>
