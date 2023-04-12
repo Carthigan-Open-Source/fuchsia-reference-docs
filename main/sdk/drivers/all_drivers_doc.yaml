@@ -3322,6 +3322,8 @@ drivers_documentation:
   families: []
   manufacturer: AMLogic
   models:
+  - T931
+  - S905D3
   - S905D2
   - A311D
   name: amlogic-display
@@ -3333,6 +3335,8 @@ drivers_documentation:
   families: []
   manufacturer: AMLogic
   models:
+  - T931
+  - S905D3
   - S905D2
   - A311D
   name: amlogic-display-vim3
