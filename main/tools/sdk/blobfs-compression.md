@@ -23,14 +23,16 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 --source_file=/path/to/file
-    (required) the file to be compressed.
+    The file to be compressed.
 --compressed_file=/path/to/file
-    (optional) the compressed file output path (override if existing). Unless --type is specified, will contain compressed data with zero-padding at the end to ensure the compressed file size matches the size in stdout.
+    The compressed file output path (override if existing). Unless --type is specified, will contain compressed data with zero-padding at the end to ensure the compressed file size matches the size in stdout.
 --type=TYPE
-    (optional) If specified, uses specified type for size calculation, and will output blob in delivery format. Output is only compressed if space is saved. Supported types:
+    If specified, use specified type when generating the output. Supported types:
 	1 - Type A: zstd-chunked, default compression level
 --disable_size_alignment
     Do not align compressed output with block size. Incompatible with --type.
+--calculate_digest=/path/to/file
+    Calculate the Merkle root/digest of a delivery blob (i.e. one created with --type). Other options are ignored if set.
 --help
     print this usage message.
 --verbose
