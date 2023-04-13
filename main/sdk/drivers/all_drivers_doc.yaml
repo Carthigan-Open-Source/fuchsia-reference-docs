@@ -3927,6 +3927,16 @@ drivers_documentation:
   short_description: Texas Instruments Lp8556 backlight driver
   supported_system_configurations: []
 - areas:
+  - Display
+  families: []
+  manufacturer: Khadas
+  models:
+  - VIM3
+  name: vim3-pwm-backlight
+  path: //src/ui/backlight/drivers/vim3-pwm-backlight
+  short_description: VIM3 LCD PWM backlight driver
+  supported_system_configurations: []
+- areas:
   - Input
   families:
   - generic
