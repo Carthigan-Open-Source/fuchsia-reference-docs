@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=122)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=128)*
 <p>An HTTP and HTTPS loader.</p>
 <p>The loader can service many HTTP or HTTPS requests concurrently. The loader tracks
 all the outstanding requests and will cancel them all if the client closes
@@ -82,7 +82,7 @@ to the <code>LoaderClient</code>.</p>
 
 
 ## LoaderClient {#LoaderClient}
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=151)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=157)*
 <p>A client interface used with <code>Loader.Start</code>.</p>
 <p>Closing the underlying channel will cancel the associated HTTP transaction.</p>
 
@@ -118,7 +118,7 @@ underlying channel.</p>
 ## **STRUCTS**
 
 ### Header  {#Header data-text="Header"}
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=33)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=39)*
 <p>An HTTP header field.</p>
 
 <table>
@@ -126,7 +126,7 @@ underlying channel.</p>
         <tr id="Header.name">
             <td><code>name</code></td>
             <td>
-                <code>vector&lt;uint8&gt;</code>
+                <code><a class='link' href='#HeaderName'>HeaderName</a></code>
             </td>
             <td><p>The name of the header field.</p>
 </td>
@@ -135,7 +135,7 @@ underlying channel.</p>
         <tr id="Header.value">
             <td><code>value</code></td>
             <td>
-                <code>vector&lt;uint8&gt;</code>
+                <code><a class='link' href='#HeaderValue'>HeaderValue</a></code>
             </td>
             <td><p>The value of the header field.</p>
 </td>
@@ -193,7 +193,7 @@ more specific statuses. Retry is optional.</p>
 ### RedirectTarget  {#RedirectTarget data-text="RedirectTarget"}
 
 
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=80)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=86)*
 <p>A description of the redirect the server requested.</p>
 <p>The semantics of an HTTP redirect vary according to the status code use to
 generate the redirect. This structure ensures that the loader and its client
@@ -233,7 +233,7 @@ agree on the interpretation of the redirect response from the server.</p>
 ### Request [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Request data-text="Request"}
 
 
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=51)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=57)*
 <p>An HTTP request.</p>
 
 <table>
@@ -293,7 +293,7 @@ provided, the implementation will provide a reasonable default.</p>
 ### Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Response data-text="Response"}
 
 
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=92)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=98)*
 <p>A response to an HTTP request.</p>
 
 <table>
@@ -368,7 +368,7 @@ set.</p>
 ## **UNIONS**
 
 ### Body [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Body data-text="Body"}
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=42)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=48)*
 <p>The body of an HTTP request.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -399,6 +399,20 @@ set.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="HeaderName">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=33">HeaderName</a></td>
+            <td>
+                <code>vector</code>[<code><a class='link' href='../fidl/'>fidl</a>/<a class='link' href='../fidl/#MAX'>MAX</a></code>]</td>
+            <td><p>Friendly alias for a vector of bytes containing a header name.</p>
+</td>
+        </tr>
+        <tr id="HeaderValue">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=36">HeaderValue</a></td>
+            <td>
+                <code>vector</code>[<code><a class='link' href='../fidl/'>fidl</a>/<a class='link' href='../fidl/#MAX'>MAX</a></code>]</td>
+            <td><p>Friendly alias for a vector of bytes containing a header value.</p>
+</td>
+        </tr>
         <tr id="Method">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=11">Method</a></td>
             <td>
