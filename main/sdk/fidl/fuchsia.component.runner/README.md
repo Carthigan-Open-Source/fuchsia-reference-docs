@@ -311,7 +311,7 @@ until ZX_EVENTPAIR_PEER_CLOSED is signaled on this eventpair. They also
 ensure that runtime_dir is served before waiting on this eventpair.
 ELF debuggers can query the runtime_dir to decide whether to attach before
 they drop the other side of the eventpair, which is sent in the payload of
-the DebugStarted event in fuchsia.sys2.events.</p>
+the DebugStarted event in fuchsia.component.events.</p>
 </td>
         </tr>
 </table>
