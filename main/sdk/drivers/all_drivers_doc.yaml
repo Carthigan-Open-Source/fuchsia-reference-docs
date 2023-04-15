@@ -3964,6 +3964,7 @@ drivers_documentation:
   manufacturer: Focaltech
   models:
   - Ft3x27
+  - Ft5336
   - Ft6336
   name: focaltech
   path: //src/ui/input/drivers/focaltech
