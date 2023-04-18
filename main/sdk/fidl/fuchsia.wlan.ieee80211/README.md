@@ -1163,6 +1163,15 @@ name of this constant to emphasize the importance that it not be applied
 to the length of a UTF-8 encoded string.</p>
 </td>
         </tr>
+        <tr id="MAX_SUPPORTED_BASIC_RATES">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=111">MAX_SUPPORTED_BASIC_RATES</a></td>
+                <td>
+                    <code>12</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
+</td>
+        </tr>
         <tr id="MAX_UNIQUE_CHANNEL_NUMBERS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=26">MAX_UNIQUE_CHANNEL_NUMBERS</a></td>
                 <td>
