@@ -1115,15 +1115,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: sherlock-dai-test
-  path: //src/devices/board/drivers/sherlock
-  short_description: Sherlock BT Diagnostic board driver
-  supported_system_configurations: []
-- areas:
-  - Board
-  families: []
-  manufacturer: ''
-  models: []
   name: sherlock-factory
   path: //src/devices/board/drivers/sherlock
   short_description: Sherlock factory board driver
@@ -3777,17 +3768,6 @@ drivers_documentation:
   name: tas58xx
   path: //src/media/audio/drivers/codecs/tas58xx
   short_description: Texas Instruments 5720 audio hardware codec driver
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: dai-test
-  path: //src/media/audio/drivers/dai-test
-  short_description: Example driver connects to a DAI driver and provides StreamConfig
   supported_system_configurations: []
 - areas:
   - Media
