@@ -37,6 +37,8 @@ toc:
   path: /reference/tools/fx/cmd/is-incremental-publisher-running.md
 - title: "mkinstaller"
   path: /reference/tools/fx/cmd/mkinstaller.md
+- title: "mkinstaller-remote"
+  path: /reference/tools/fx/cmd/mkinstaller-remote.md
 - title: "remove-update-source"
   path: /reference/tools/fx/cmd/remove-update-source.md
 - title: "show-package"
