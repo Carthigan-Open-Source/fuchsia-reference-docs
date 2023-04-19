@@ -598,6 +598,17 @@ drivers_documentation:
   short_description: FreeBSD Intel ethernet driver(NUC 11 and later)
   supported_system_configurations: []
 - areas:
+  - Connectivity
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: overnet-usb
+  path: //src/connectivity/overnet/usb
+  short_description: Overnet USB driver
+  supported_system_configurations: []
+- areas:
   - USB
   families:
   - generic
