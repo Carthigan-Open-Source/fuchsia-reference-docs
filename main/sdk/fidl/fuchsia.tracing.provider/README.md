@@ -148,7 +148,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
         <tr>
             <td><code>pid</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
             </td>
         </tr>
         <tr>
@@ -187,7 +187,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
         <tr>
             <td><code>pid</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
             </td>
         </tr>
         <tr>

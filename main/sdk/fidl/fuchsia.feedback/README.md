@@ -1149,7 +1149,7 @@ always have a value this field is provided.</p>
 <td><h3 id="NativeCrashReport.process_koid" class="add-link hide-from-toc">3</h3></td>
             <td><code>process_koid</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
             </td>
             <td><p>The kernel object id of the crashed process.</p>
 </td>
@@ -1167,7 +1167,7 @@ always have a value this field is provided.</p>
 <td><h3 id="NativeCrashReport.thread_koid" class="add-link hide-from-toc">5</h3></td>
             <td><code>thread_koid</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
             </td>
             <td><p>The kernel object id of the crashed thread.</p>
 </td>

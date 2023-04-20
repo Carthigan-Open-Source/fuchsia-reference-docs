@@ -230,7 +230,7 @@ increases), in W's coordinate system.</p>
 <td><h3 id="ViewDescriptor.view_ref_koid" class="add-link hide-from-toc">1</h3></td>
             <td><code>view_ref_koid</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
             </td>
             <td><p>This view's fuchsia.ui.views.ViewRef koid.</p>
 </td>

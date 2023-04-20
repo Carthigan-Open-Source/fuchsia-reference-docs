@@ -192,7 +192,7 @@ zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
         <tr>
             <td><code>token_server_koid</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
             </td>
         </tr>
 </table>

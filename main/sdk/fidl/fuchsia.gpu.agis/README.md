@@ -68,7 +68,7 @@ that matches the client id |id|.</p>
         <tr>
             <td><code>process_koid</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
             </td>
         </tr>
         <tr>
@@ -305,7 +305,7 @@ Inspector (AGI) application.</p>
 <td><h3 id="Vtc.process_koid" class="add-link hide-from-toc">2</h3></td>
             <td><code>process_koid</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
             </td>
             <td></td>
         </tr>

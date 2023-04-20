@@ -55,7 +55,7 @@ returned.</p>
         <tr>
             <td><code>view_ref_koid</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
             </td>
         </tr>
 </table>
