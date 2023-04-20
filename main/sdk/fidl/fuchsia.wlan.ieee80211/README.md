@@ -1048,6 +1048,37 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
         </tr>
 </table>
 
+### WlanAccessCategory [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanAccessCategory data-text="WlanAccessCategory"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=57)*
+<p>IEEE Std 802.11-2020 9.4.2.173</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="WlanAccessCategory.BACKGROUND">
+<td><h3 id="WlanAccessCategory.BACKGROUND" class="add-link hide-from-toc">BACKGROUND</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanAccessCategory.BEST_EFFORT">
+<td><h3 id="WlanAccessCategory.BEST_EFFORT" class="add-link hide-from-toc">BEST_EFFORT</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanAccessCategory.VIDEO">
+<td><h3 id="WlanAccessCategory.VIDEO" class="add-link hide-from-toc">VIDEO</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanAccessCategory.VOICE">
+<td><h3 id="WlanAccessCategory.VOICE" class="add-link hide-from-toc">VOICE</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+</table>
+
 
 
 
