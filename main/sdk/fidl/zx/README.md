@@ -13,7 +13,7 @@
 ### obj_type [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#obj_type data-text="obj_type"}
 Type: <code>uint32</code>
 
-*Defined in [zx/zx_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=85)*
+*Defined in [zx/zx_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=80)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -304,7 +304,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="CHANNEL_MAX_MSG_BYTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=79">CHANNEL_MAX_MSG_BYTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=74">CHANNEL_MAX_MSG_BYTES</a></td>
                 <td>
                     <code>65536</code>
                 </td>
@@ -312,7 +312,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="CHANNEL_MAX_MSG_HANDLES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=80">CHANNEL_MAX_MSG_HANDLES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=75">CHANNEL_MAX_MSG_HANDLES</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -328,7 +328,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="MAX_CPUS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=82">MAX_CPUS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=77">MAX_CPUS</a></td>
                 <td>
                     <code>512</code>
                 </td>
@@ -336,7 +336,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="MAX_NAME_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=81">MAX_NAME_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=76">MAX_NAME_LEN</a></td>
                 <td>
                     <code>32</code>
                 </td>
@@ -401,14 +401,8 @@ Type: <code>uint32</code>
                 <code>uint32</code></td>
             <td></td>
         </tr>
-        <tr id="procarg">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=69">procarg</a></td>
-            <td>
-                <code>uint32</code></td>
-            <td></td>
-        </tr>
         <tr id="signals">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=74">signals</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=69">signals</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>

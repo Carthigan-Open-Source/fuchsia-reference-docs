@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/launcher.fidl;l=114)*
+*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/launcher.fidl;l=113)*
 <p>A low-level interface for launching processes.</p>
 <p>This interface is used for manually assembling a process. The caller supplies
 all the capabilities for the newly created process.</p>
@@ -278,13 +278,12 @@ library loader scoped to that package.</p>
 ## **STRUCTS**
 
 ### HandleInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#HandleInfo data-text="HandleInfo"}
-*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/launcher.fidl;l=17)*
+*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/launcher.fidl;l=16)*
 <p>Information about a handle provided to a process at startup.</p>
 <p>Processes are given a set of initial handles as part of the bootstrapping
-sequence. Some of these handles are associated with zx.procarg identifiers
-that designate their intended use by the new process.</p>
-<p>This structure represents one such handle and its associated zx.procarg
-identifier.</p>
+sequence. Some of these handles are associated with process argument
+identifiers that designate their intended use by the new process.</p>
+<p>This structure represents one such handle and its associated identifier.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -300,7 +299,7 @@ identifier.</p>
         <tr id="HandleInfo.id">
             <td><code>id</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#procarg'>procarg</a></code>
+                <code>uint32</code>
             </td>
             <td><p>Process argument identifier.</p>
 <p>See &lt;zircon/processargs.h&gt; for definitions of well-known process
@@ -311,7 +310,7 @@ arguments.</p>
 </table>
 
 ### LaunchInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#LaunchInfo data-text="LaunchInfo"}
-*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/launcher.fidl;l=46)*
+*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/launcher.fidl;l=45)*
 <p>The information needed to launch a process.</p>
 
 <table>
@@ -346,7 +345,7 @@ arguments.</p>
 </table>
 
 ### NameInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NameInfo data-text="NameInfo"}
-*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/launcher.fidl;l=35)*
+*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/launcher.fidl;l=34)*
 <p>A namespace entry provided to a process at startup.</p>
 <p>Processes are given a set of initial handles as part of the bootstrapping
 sequence. Some of these handles are associated with paths that designate
@@ -377,7 +376,7 @@ their intended use by the new process as namespace entries.</p>
 </table>
 
 ### ProcessStartData [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProcessStartData data-text="ProcessStartData"}
-*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/launcher.fidl;l=60)*
+*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/launcher.fidl;l=59)*
 <p>The information required to start a process.</p>
 <p>To start the process, call <code>zx_process_start</code> with the arguments provided.</p>
 
