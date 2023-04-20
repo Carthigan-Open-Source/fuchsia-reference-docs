@@ -1509,7 +1509,7 @@ the VMO index of the buffer so that the server can reuse it in the future.</p>
 ## Screenshot {#Screenshot}
 *Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=21)*
 <p>Collects the current graphical content of a display.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
 
 ### Take {#Screenshot.Take}
@@ -2062,7 +2062,7 @@ Type: <code>uint8</code>
 
 *Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=12)*
 <p>The different formats of Screenshot that can be requested.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
