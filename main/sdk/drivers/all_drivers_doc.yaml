@@ -3833,6 +3833,17 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: audio-test-root
+  path: //src/media/audio/drivers/tests/realm
+  short_description: Test root driver for audio integration tests
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Test
+  - Audio
+  families: []
+  manufacturer: ''
+  models: []
   name: test-codec
   path: //src/media/audio/drivers/tests/realm
   short_description: Test driver with good Codec behavior for DriverTestRealm integration
