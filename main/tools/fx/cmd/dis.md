@@ -3,7 +3,7 @@
 Dumps disassembly for binaries from the build.
 
 ```none
-usage: fx dis [-l | -S | -n] BINARY...
+usage: fx dis [-l | -S | -n | -L | -P <path to objdump>] BINARY...
 
 Dump disassembly for a binary to a file in the build directory.
 
@@ -12,6 +12,7 @@ Dump disassembly for a binary to a file in the build directory.
   -r                        list relocations interleaved with assembly
   -n                        do not demangle symbol names
   -L                        use llvm-objdump rather than GNU objdump
+  -P <path>                 use objdump binary in argument
 
 Each BINARY can be the name of the binary file without directory, e.g.
 "libzircon.so" or "zircon.elf"; or the name of a GN target, e.g. "zircon";
