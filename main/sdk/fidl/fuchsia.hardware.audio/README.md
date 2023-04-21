@@ -283,7 +283,7 @@ in this case the client may obtain a new codec protocol channel and retry.</p>
         <tr>
             <td><code>start_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
         </tr>
 </table>
@@ -313,7 +313,7 @@ protocol channel, in this case the client may obtain a new codec protocol channe
         <tr>
             <td><code>start_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
         </tr>
 </table>
@@ -771,7 +771,7 @@ with an error <code>ZX_ERR_BAD_STATE</code> returned.</p>
         <tr>
             <td><code>start_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
         </tr>
 </table>
@@ -1449,7 +1449,7 @@ receiver.</p>
         <tr id="RingBufferPositionInfo.timestamp">
             <td><code>timestamp</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>The driver's best estimate of the time (in the CLOCK_MONOTONIC timeline) at which the
 playback/capture pointer reached the position indicated by <code>position</code>.
@@ -1501,7 +1501,7 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
         <tr id="RingBuffer_SetActiveChannels_Response.set_time">
             <td><code>set_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1746,7 +1746,7 @@ Each element of the vector defines attributes of a single channel.</p>
 <td><h3 id="CodecFormatInfo.external_delay" class="add-link hide-from-toc">1</h3></td>
             <td><code>external_delay</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>The driver's best estimate of the external delay (in nanoseconds) present in the pipeline
 for the chosen format. When precisely synchronizing presentation across multiple entities
@@ -1758,7 +1758,7 @@ If not included <code>external_delay</code> is unknown.</p>
 <td><h3 id="CodecFormatInfo.turn_on_delay" class="add-link hide-from-toc">2</h3></td>
             <td><code>turn_on_delay</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>The driver's best estimate of the amount of time (in nanoseconds) it takes the hardware to
 actually start playback/capture after a <code>Start</code> command is issued.
@@ -1772,7 +1772,7 @@ If not included <code>turn_on_delay</code> is unknown.</p>
 <td><h3 id="CodecFormatInfo.turn_off_delay" class="add-link hide-from-toc">3</h3></td>
             <td><code>turn_off_delay</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>The driver's best estimate of the amount of time (in nanoseconds) it takes the hardware to
 actually stop playback/capture after a <code>Stop</code> command is issued.
@@ -1892,7 +1892,7 @@ unspecified.</p>
 <td><h3 id="DelayInfo.internal_delay" class="add-link hide-from-toc">1</h3></td>
             <td><code>internal_delay</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>The driver's best estimate of the delay internal to the hardware it abstracts for
 the chosen format.</p>
@@ -1917,7 +1917,7 @@ to copy data in and out of the ring buffer, specified via <code>RingBufferProper
 <td><h3 id="DelayInfo.external_delay" class="add-link hide-from-toc">2</h3></td>
             <td><code>external_delay</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>The driver's best estimate of the delay external to the hardware it abstracts for
 the chosen format.</p>
@@ -2106,7 +2106,7 @@ respond to <code>WatchPlugState</code> only the first time it is called, with <c
 <td><h3 id="PlugState.plug_state_time" class="add-link hide-from-toc">2</h3></td>
             <td><code>plug_state_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>Timestamps the information provided in the rest of the fields of this struct. Required.</p>
 </td>
@@ -2125,7 +2125,7 @@ respond to <code>WatchPlugState</code> only the first time it is called, with <c
 <td><h3 id="RingBufferProperties.external_delay" class="add-link hide-from-toc">1</h3></td>
             <td><code>external_delay</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>The driver's best estimate of the external delay present in the presentation pipeline for
 the chosen format. When precisely synchronizing presentation across multiple entities
@@ -2165,7 +2165,7 @@ and release fences after writing.</p>
 <td><h3 id="RingBufferProperties.turn_on_delay" class="add-link hide-from-toc">4</h3></td>
             <td><code>turn_on_delay</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>The driver's best estimate of the amount of time it takes the hardware to actually start
 playback/capture, after a channel is activated by <code>SetActiveChannels</code>.
@@ -2480,7 +2480,7 @@ notification updates to recover the hardware's clock.</p>
 <td><h3 id="Codec_GetDaiFormats_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -2502,7 +2502,7 @@ notification updates to recover the hardware's clock.</p>
 <td><h3 id="Codec_SetDaiFormat_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -2549,7 +2549,7 @@ notification updates to recover the hardware's clock.</p>
 <td><h3 id="Dai_GetDaiFormats_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -2571,7 +2571,7 @@ notification updates to recover the hardware's clock.</p>
 <td><h3 id="Dai_GetRingBufferFormats_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -2615,7 +2615,7 @@ notification updates to recover the hardware's clock.</p>
 <td><h3 id="RingBuffer_SetActiveChannels_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>

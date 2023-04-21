@@ -185,7 +185,7 @@ https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/actions/
 <td><h3 id="UserActionEvent.time" class="add-link hide-from-toc">2</h3></td>
             <td><code>time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>Required timestamp of the event occurrence. See TimeTicks in
 https://cs.chromium.org/chromium/src/base/time/time.h</p>

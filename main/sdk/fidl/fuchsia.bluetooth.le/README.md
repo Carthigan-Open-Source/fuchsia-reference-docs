@@ -1452,7 +1452,7 @@ this contains the advertising data last received from the peer.</p>
 <td><h3 id="Peer.last_updated" class="add-link hide-from-toc">8</h3></td>
             <td><code>last_updated</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>The value of the system monotonic clock, measured at the time this peer
 was last updated (e.g. due to reception of an advertisement).</p>
@@ -1533,7 +1533,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/uri-scheme-name-string
 <td><h3 id="ScanData.timestamp" class="add-link hide-from-toc">7</h3></td>
             <td><code>timestamp</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>The monotonic time when this scan data was received.</p>
 </td>

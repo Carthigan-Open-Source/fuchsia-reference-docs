@@ -135,7 +135,7 @@ in <code>ProcessStartData</code> to actually start the process.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -175,7 +175,7 @@ state and is ready to launch another process.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -257,7 +257,7 @@ library loader scoped to that package.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>

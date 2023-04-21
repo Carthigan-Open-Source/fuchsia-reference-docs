@@ -124,7 +124,7 @@ order in which the changes occurred.</p>
 <td><h3 id="Address.valid_until" class="add-link hide-from-toc">2</h3></td>
             <td><code>valid_until</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>The time after which the address will no longer be valid.</p>
 <p>Its value must be greater than 0. A value of <code>ZX_TIME_INFINITE</code>
@@ -340,7 +340,7 @@ prefix.</p>
 <td><h3 id="PreferredLifetimeInfo.preferred_until" class="add-link hide-from-toc">1</h3></td>
             <td><code>preferred_until</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>The end of the preferred lifetime.</p>
 <p>The address/prefix should <em>not</em> be considered deprecated if <code>zx.time</code>

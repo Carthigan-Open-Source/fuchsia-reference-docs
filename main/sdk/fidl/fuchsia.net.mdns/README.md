@@ -44,7 +44,7 @@ if not.</li>
         <tr>
             <td><code>timeout</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
         </tr>
         <tr>
@@ -402,7 +402,7 @@ unsuccessful resolution is indicated when both addresses are null.</p>
         <tr>
             <td><code>timeout</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
         </tr>
 </table>
@@ -643,7 +643,7 @@ there is no endpoint (IP &amp; port).</p>
         <tr>
             <td><code>timeout</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
         </tr>
         <tr>
@@ -1024,7 +1024,7 @@ local proxy hosts, this value will be zero.</p>
         <tr id="HostAddress.ttl">
             <td><code>ttl</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Time-to-live of the relevant A or AAAA resource. In the case of the local host or local
 proxy hosts, this value will be 2 minutes, the default A/AAAA TTL.</p>
@@ -1090,7 +1090,7 @@ channel being closed.</p>
         <tr id="Publication.ptr_ttl">
             <td><code>ptr_ttl</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Time-to-live for PTR resource records.</p>
 </td>
@@ -1099,7 +1099,7 @@ channel being closed.</p>
         <tr id="Publication.srv_ttl">
             <td><code>srv_ttl</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Time-to-live for SRV resource records.</p>
 </td>
@@ -1108,7 +1108,7 @@ channel being closed.</p>
         <tr id="Publication.txt_ttl">
             <td><code>txt_ttl</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Time-to-live for TXT resource records.</p>
 </td>
@@ -1634,7 +1634,7 @@ the default SRV weight of 0 is used.</p>
 <td><h3 id="ServiceInstancePublication.ptr_ttl" class="add-link hide-from-toc">5</h3></td>
             <td><code>ptr_ttl</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Time-to-live for PTR resource records. If this value is not supplied, the default PTR TTL
 of 2 minutes is used. This value is rounded down to the nearest second.</p>
@@ -1644,7 +1644,7 @@ of 2 minutes is used. This value is rounded down to the nearest second.</p>
 <td><h3 id="ServiceInstancePublication.srv_ttl" class="add-link hide-from-toc">6</h3></td>
             <td><code>srv_ttl</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Time-to-live for SRV resource records. If this value is not supplied, the default SRV TTL
 of 2 minutes is used. This value is rounded down to the nearest second.</p>
@@ -1654,7 +1654,7 @@ of 2 minutes is used. This value is rounded down to the nearest second.</p>
 <td><h3 id="ServiceInstancePublication.txt_ttl" class="add-link hide-from-toc">7</h3></td>
             <td><code>txt_ttl</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Time-to-live for TXT resource records. If this value is not supplied, the default TXT TTL
 of 75 minutes is used. This value is rounded down to the nearest second.</p>

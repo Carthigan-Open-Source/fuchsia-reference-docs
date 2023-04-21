@@ -78,7 +78,7 @@ Gregorian calendar.</p>
         <tr>
             <td><code>absolute_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
         </tr>
 </table>
@@ -153,7 +153,7 @@ epoch.</p>
         <tr>
             <td><code>at_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
         </tr>
 </table>
@@ -267,7 +267,7 @@ Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday<
         <tr id="TimeZones_CivilToAbsoluteTime_Response.absolute_time">
             <td><code>absolute_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -750,7 +750,7 @@ used.</p>
 <td><h3 id="TimeZoneInfo.total_offset_at_time" class="add-link hide-from-toc">2</h3></td>
             <td><code>total_offset_at_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>The total offset (including Daylight Savings, if the time zone is in Daylight Savings Time)
 from UTC at the queried time (<code>at_time</code>). If the time zone is ahead of UTC, this will be a

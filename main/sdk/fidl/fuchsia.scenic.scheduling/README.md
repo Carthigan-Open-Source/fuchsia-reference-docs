@@ -17,7 +17,7 @@
         <tr id="FramePresentedInfo.actual_presentation_time">
             <td><code>actual_presentation_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>The time the frame was presented to the user. This value was captured
 after the fact, differentiating it from the <code>presentation_time</code>s
@@ -98,7 +98,7 @@ OnFramePresented() event.</p>
 <td><h3 id="PresentReceivedInfo.present_received_time" class="add-link hide-from-toc">1</h3></td>
             <td><code>present_received_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>The time Scenic receives the Present2 call.</p>
 </td>
@@ -107,7 +107,7 @@ OnFramePresented() event.</p>
 <td><h3 id="PresentReceivedInfo.latched_time" class="add-link hide-from-toc">2</h3></td>
             <td><code>latched_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>The time Scenic latched the Present2 call to. This is guaranteed to be
 greater than the <code>present_received_time</code>.</p>
@@ -128,7 +128,7 @@ the <code>CLOCK_MONOTONIC</code> timebase.</p>
 <td><h3 id="PresentationInfo.latch_point" class="add-link hide-from-toc">1</h3></td>
             <td><code>latch_point</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>The time where Scenic processes all pending updates to its scene graph
 and render a new frame. Clients should aim to have all  commands sent
@@ -141,7 +141,7 @@ is guaranteed to be less than <code>presentation_time</code>.</p>
 <td><h3 id="PresentationInfo.presentation_time" class="add-link hide-from-toc">2</h3></td>
             <td><code>presentation_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>The time in which the enqueued operations submitted before <code>latch_point</code>
 take visible effect. This time is usually but not necessarily vsync.</p>

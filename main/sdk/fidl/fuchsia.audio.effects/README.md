@@ -273,7 +273,7 @@ by this table.</p>
 <td><h3 id="ProcessMetrics.wall_time" class="add-link hide-from-toc">2</h3></td>
             <td><code>wall_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Total wall-clock time from the moment the Process call is received to
 the moment a response is returned.</p>
@@ -283,7 +283,7 @@ the moment a response is returned.</p>
 <td><h3 id="ProcessMetrics.cpu_time" class="add-link hide-from-toc">3</h3></td>
             <td><code>cpu_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Total amount of time spent running on the CPU.
 See zx_info_task_runtime.cpu_time.</p>
@@ -293,7 +293,7 @@ See zx_info_task_runtime.cpu_time.</p>
 <td><h3 id="ProcessMetrics.queue_time" class="add-link hide-from-toc">4</h3></td>
             <td><code>queue_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Total amount of time spent waiting to run. Only counts &quot;ready&quot; time.
 See zx_info_task_runtime.queue_time.</p>
@@ -303,7 +303,7 @@ See zx_info_task_runtime.queue_time.</p>
 <td><h3 id="ProcessMetrics.page_fault_time" class="add-link hide-from-toc">5</h3></td>
             <td><code>page_fault_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Total amount of time spent handling page faults.
 See zx_info_task_runtime.page_fault_time.</p>
@@ -313,7 +313,7 @@ See zx_info_task_runtime.page_fault_time.</p>
 <td><h3 id="ProcessMetrics.kernel_lock_contention_time" class="add-link hide-from-toc">6</h3></td>
             <td><code>kernel_lock_contention_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Total amount of time spent waiting on contended kernel locks.
 See zx_info_task_runtime.lock_contention_time.</p>
@@ -449,7 +449,7 @@ allowed.</p>
 <td><h3 id="ProcessorCreator_Create_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -471,7 +471,7 @@ allowed.</p>
 <td><h3 id="Processor_Process_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>

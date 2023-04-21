@@ -887,7 +887,7 @@ server causing a crash in a high-level UI widget.</p>
 <td><h3 id="CrashReport.program_uptime" class="add-link hide-from-toc">6</h3></td>
             <td><code>program_uptime</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>How long the program was running before it crashed.</p>
 </td>
@@ -1027,7 +1027,7 @@ characters will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
 <td><h3 id="GetAnnotationsParameters.collection_timeout_per_annotation" class="add-link hide-from-toc">1</h3></td>
             <td><code>collection_timeout_per_annotation</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Annotations are collected in parallel from various places in the platform, each with a
 timeout.</p>
@@ -1050,7 +1050,7 @@ certain time.</p>
 <td><h3 id="GetSnapshotParameters.collection_timeout_per_data" class="add-link hide-from-toc">1</h3></td>
             <td><code>collection_timeout_per_data</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>A snapshot aggregates various data from the platform (device uptime, logs, Inspect data,
 etc.) that are collected in parallel. Internally, each data collection is done within a
@@ -1112,7 +1112,7 @@ always have a value this field is provided.</p>
 <td><h3 id="LastReboot.uptime" class="add-link hide-from-toc">3</h3></td>
             <td><code>uptime</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>The uptime of the device before it rebooted.</p>
 </td>
@@ -1288,7 +1288,7 @@ separately to index or augment them so we provide them separately as well.</p>
 <td><h3 id="CrashReporter_File_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>

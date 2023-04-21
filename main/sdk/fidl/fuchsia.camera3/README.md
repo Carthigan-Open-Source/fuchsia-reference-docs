@@ -657,7 +657,7 @@ or generate nominal timestamps using the associated stream's framerate.</p>
         <tr id="FrameInfo.timestamp">
             <td><code>timestamp</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>The value of the system monotonic clock, measured at the time the hardware completed
 populating the buffer.</p>
@@ -855,7 +855,7 @@ or generate nominal timestamps using the associated stream's framerate.</p>
 <td><h3 id="FrameInfo2.timestamp" class="add-link hide-from-toc">3</h3></td>
             <td><code>timestamp</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>The value of the system monotonic clock, measured at the time the hardware completed
 populating the buffer.</p>
@@ -865,7 +865,7 @@ populating the buffer.</p>
 <td><h3 id="FrameInfo2.capture_timestamp" class="add-link hide-from-toc">4</h3></td>
             <td><code>capture_timestamp</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>The value of the system monotonic clock, measured at the time the hardware completed
 populating the original buffer used to derive the contents of this buffer.</p>

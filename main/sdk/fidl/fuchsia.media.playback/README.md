@@ -177,7 +177,7 @@ false, constrain the capabilities of the player.</p>
         <tr>
             <td><code>duration_ns</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
         </tr>
         <tr>
@@ -477,7 +477,7 @@ transition.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -519,7 +519,7 @@ transition.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -595,7 +595,7 @@ false, constrain the capabilities of the player.</p>
         <tr>
             <td><code>duration_ns</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
         </tr>
         <tr>
@@ -741,7 +741,7 @@ transition.</p>
         <tr id="PlayerStatus.duration">
             <td><code>duration</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Duration of the content.</p>
 </td>
@@ -918,7 +918,7 @@ general means of dismissing a problem.</p>
         <tr id="SourceStatus.duration">
             <td><code>duration</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Duration of the content.</p>
 </td>

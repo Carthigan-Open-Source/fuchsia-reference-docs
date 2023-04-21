@@ -32,7 +32,7 @@ in <code>buffer</code> is in &quot;inspect-vmo&quot; format, documented elsewher
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -63,7 +63,7 @@ limited to an unspecified rate, but approximately every few seconds).</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -129,7 +129,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -160,7 +160,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -538,7 +538,7 @@ PerCpuStats) over a time duration.</p>
         <tr>
             <td><code>duration</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
         </tr>
 </table>
@@ -914,7 +914,7 @@ for all CPUs.</p>
 <td><h3 id="PerCpuStats.idle_time" class="add-link hide-from-toc">3</h3></td>
             <td><code>idle_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td></td>
         </tr>

@@ -312,7 +312,7 @@ change in position, relative to the context view.</p>
 <td><h3 id="ViewTreeSnapshot.time" class="add-link hide-from-toc">1</h3></td>
             <td><code>time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>When the snapshot was taken. Timebase is monotonic time.</p>
 </td>
@@ -342,7 +342,7 @@ change in position, relative to the context view.</p>
 <td><h3 id="WatchResponse.epoch_end" class="add-link hide-from-toc">1</h3></td>
             <td><code>epoch_end</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>When the response is sent. Timebase is monotonic time.</p>
 </td>

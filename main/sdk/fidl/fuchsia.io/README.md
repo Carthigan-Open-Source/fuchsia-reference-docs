@@ -364,7 +364,7 @@ absent, <code>iterator</code> will be closed with a <code>ZX_ERR_ACCESS_DENIED</
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -461,7 +461,7 @@ should not return more than necessary.</li>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -494,7 +494,7 @@ remains open.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -550,7 +550,7 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -572,7 +572,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -748,7 +748,7 @@ what is allowed.</li>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -806,7 +806,7 @@ directory contents by triggering name conflicts during file creation.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -920,7 +920,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -959,7 +959,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -995,7 +995,7 @@ Supported flags which can be turned on / off:</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -1165,7 +1165,7 @@ watcher request channel.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -1234,7 +1234,7 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -1264,7 +1264,7 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -1297,7 +1297,7 @@ remains open.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -1353,7 +1353,7 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -1375,7 +1375,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -1455,7 +1455,7 @@ Exceeding those rights causes an access denied error to be transmitted in the
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -1513,7 +1513,7 @@ directory contents by triggering name conflicts during file creation.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -1543,7 +1543,7 @@ directory contents by triggering name conflicts during file creation.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -1582,7 +1582,7 @@ directory contents by triggering name conflicts during file creation.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -1618,7 +1618,7 @@ Supported flags which can be turned on / off:</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -1664,7 +1664,7 @@ watcher request channel.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -2497,7 +2497,7 @@ status.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -2647,7 +2647,7 @@ implementation is free to choose the semantics of the returned VMO.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -2675,7 +2675,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -2758,7 +2758,7 @@ an optimization to avoid an additional round trip.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -3008,7 +3008,7 @@ of the file.</li>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -3044,7 +3044,7 @@ Supported flags which can be turned on / off:</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -3329,7 +3329,7 @@ status.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -3426,7 +3426,7 @@ should not return more than necessary.</li>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -3454,7 +3454,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -3537,7 +3537,7 @@ an optimization to avoid an additional round trip.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -3607,7 +3607,7 @@ an optimization to avoid an additional round trip.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -3643,7 +3643,7 @@ Supported flags which can be turned on / off:</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -3777,7 +3777,7 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -3807,7 +3807,7 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -3835,7 +3835,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -3864,7 +3864,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -3909,7 +3909,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -3945,7 +3945,7 @@ Supported flags which can be turned on / off:</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -4417,7 +4417,7 @@ status.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -4514,7 +4514,7 @@ should not return more than necessary.</li>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -4542,7 +4542,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -4625,7 +4625,7 @@ an optimization to avoid an additional round trip.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
         <tr>
@@ -4695,7 +4695,7 @@ an optimization to avoid an additional round trip.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -4731,7 +4731,7 @@ Supported flags which can be turned on / off:</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -6049,7 +6049,7 @@ target however it chooses.</p>
 <td><h3 id="AdvisoryLocking_AdvisoryLock_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -6097,7 +6097,7 @@ connection.</p>
 <td><h3 id="Directory2_CreateSymlink_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -6119,7 +6119,7 @@ connection.</p>
 <td><h3 id="Directory2_Rename_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -6141,7 +6141,7 @@ connection.</p>
 <td><h3 id="Directory2_Unlink_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -6163,7 +6163,7 @@ connection.</p>
 <td><h3 id="DirectoryIterator_GetNext_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -6185,7 +6185,7 @@ connection.</p>
 <td><h3 id="File_GetBackingMemory_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -6207,7 +6207,7 @@ connection.</p>
 <td><h3 id="File_ReadAt_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -6229,7 +6229,7 @@ connection.</p>
 <td><h3 id="File_Resize_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -6251,7 +6251,7 @@ connection.</p>
 <td><h3 id="File_Seek_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -6273,7 +6273,7 @@ connection.</p>
 <td><h3 id="File_WriteAt_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -6295,7 +6295,7 @@ connection.</p>
 <td><h3 id="Node2_GetAttributes_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -6317,7 +6317,7 @@ connection.</p>
 <td><h3 id="Node2_Sync_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -6339,7 +6339,7 @@ connection.</p>
 <td><h3 id="Node2_UpdateAttributes_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -6404,7 +6404,7 @@ connection.</p>
 <td><h3 id="Readable_Read_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -6483,7 +6483,7 @@ connection speaks the <a class='link' href='#Symlink'>Symlink</a> protocol.</p>
 <td><h3 id="Writable_Write_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -7478,7 +7478,7 @@ are allowed on a connection.</p>
         <tr id="Token">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=50">Token</a></td>
             <td>
-                <code>zx/handle</code></td>
+                <code>zx/Handle</code></td>
             <td><p>The type to identify a connection to a node.
 It represents a capability: a reference to a node with associated rights.</p>
 </td>

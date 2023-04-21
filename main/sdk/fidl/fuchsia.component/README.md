@@ -735,7 +735,7 @@ be created. The other side is sent to the runner in ComponentStartInfo.</p>
 <td><h3 id="EventHeader.timestamp" class="add-link hide-from-toc">4</h3></td>
             <td><code>timestamp</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>Time when the event occurred.</p>
 </td>
@@ -788,7 +788,7 @@ be created. The other side is sent to the runner in ComponentStartInfo.</p>
 <td><h3 id="StoppedPayload.status" class="add-link hide-from-toc">1</h3></td>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td><p>The epitaph set on the fuchsia.component.runner/ComponentController
 protocol channel. This is the exit status of the component. The

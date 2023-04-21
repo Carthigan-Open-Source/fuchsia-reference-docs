@@ -37,7 +37,7 @@ not receive new state until this acknowledgement is done.</p>
         <tr>
             <td><code>transition_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
         </tr>
 </table>

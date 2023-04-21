@@ -249,7 +249,7 @@ by the absence of the <code>SEEK</code> flag in <code>PlayerCapabilities</code>,
         <tr>
             <td><code>position</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
         </tr>
 </table>
@@ -478,7 +478,7 @@ by the absence of the <code>SEEK</code> flag in <code>PlayerCapabilities</code>,
         <tr>
             <td><code>position</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
         </tr>
 </table>
@@ -713,7 +713,7 @@ is an offset from the beginning of the media.</p>
         <tr>
             <td><code>position</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
         </tr>
 </table>
@@ -1320,7 +1320,7 @@ to be MEDIA.</p>
 <td><h3 id="PlayerStatus.duration" class="add-link hide-from-toc">1</h3></td>
             <td><code>duration</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Total duration of playing media.</p>
 <p>If this value is omitted, the duration is unknown, not applicable or unchanged. Initially,

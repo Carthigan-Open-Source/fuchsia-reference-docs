@@ -487,7 +487,7 @@ displayed at a given <code>presentation_time</code>, they should aim to have all
         <tr>
             <td><code>requested_prediction_span</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
         </tr>
 </table>
@@ -619,7 +619,7 @@ struct.</p>
 <td><h3 id="Present2Args.requested_presentation_time" class="add-link hide-from-toc">1</h3></td>
             <td><code>requested_presentation_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p><code>requested_presentation_time</code> specifies the time on or after which the
 client would like the enqueued operations to take visible effect
@@ -666,7 +666,7 @@ states have been fully-rendered and presented to the display.</p>
 <td><h3 id="Present2Args.requested_prediction_span" class="add-link hide-from-toc">4</h3></td>
             <td><code>requested_prediction_span</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p><code>requested_prediction_span</code> is the amount of time into the future Scenic
 will provide predictions for. A span of 0 is guaranteed to provide at

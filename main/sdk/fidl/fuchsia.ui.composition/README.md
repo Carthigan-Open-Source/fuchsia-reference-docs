@@ -2243,7 +2243,7 @@ argument is omitted Flatland will use a reasonable default, specified below.</p>
 <td><h3 id="PresentArgs.requested_presentation_time" class="add-link hide-from-toc">1</h3></td>
             <td><code>requested_presentation_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p><code>requested_presentation_time</code> specifies the time on or after which the client would like the
 enqueued operations to take visible effect (light up pixels on the screen), expressed in

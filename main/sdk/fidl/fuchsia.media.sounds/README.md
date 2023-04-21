@@ -189,7 +189,7 @@ or if the sound is not currently playing, this method does nothing. If more than
         <tr id="Player_AddSoundFromFile_Response.duration">
             <td><code>duration</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -252,7 +252,7 @@ Type: <code>uint32</code>
 <td><h3 id="Player_AddSoundFromFile_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>

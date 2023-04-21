@@ -768,7 +768,7 @@ A client must not include this field in a <code>SetElement</code> if
 <td><h3 id="DynamicsBandState.attack" class="add-link hide-from-toc">8</h3></td>
             <td><code>attack</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Attack time. Optional.
 If not included, the attack time is unspecified.
@@ -780,7 +780,7 @@ A client must not include this field in a <code>SetElement</code> if
 <td><h3 id="DynamicsBandState.release" class="add-link hide-from-toc">9</h3></td>
             <td><code>release</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Release time. Optional.
 If not included, the release time is unspecified.
@@ -828,7 +828,7 @@ A client must not include this field in a <code>SetElement</code> if
 <td><h3 id="DynamicsBandState.lookahead" class="add-link hide-from-toc">13</h3></td>
             <td><code>lookahead</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Look-ahead time. Optional.
 If not included, the look-ahead time is unspecified.
@@ -1338,7 +1338,7 @@ Required.</p>
 <td><h3 id="Latency.latency_time" class="add-link hide-from-toc">1</h3></td>
             <td><code>latency_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Latency added to the pipeline as a zx.duration.</p>
 </td>
@@ -1370,7 +1370,7 @@ Required.</p>
 <td><h3 id="Reader_GetElements_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -1392,7 +1392,7 @@ Required.</p>
 <td><h3 id="Reader_GetTopologies_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -1414,7 +1414,7 @@ Required.</p>
 <td><h3 id="SignalProcessing_SetElementState_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -1436,7 +1436,7 @@ Required.</p>
 <td><h3 id="SignalProcessing_SetTopology_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>

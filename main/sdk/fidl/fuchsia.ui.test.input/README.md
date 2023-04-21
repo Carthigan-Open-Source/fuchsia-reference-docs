@@ -589,7 +589,7 @@ event.</p>
 <td><h3 id="MouseInputListenerReportMouseInputRequest.time_received" class="add-link hide-from-toc">3</h3></td>
             <td><code>time_received</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>The monotonic time (ns) the mouse event was received by the client.
 Note that this value should be used with caution. Some reporters may not be
@@ -838,7 +838,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 <td><h3 id="TouchInputListenerReportTouchInputRequest.time_received" class="add-link hide-from-toc">3</h3></td>
             <td><code>time_received</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>The monotonic time (ns) the pointer data was received by the reporter.
 Note that this value should be used with caution. Some reporters may not be

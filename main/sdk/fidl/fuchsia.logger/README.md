@@ -339,7 +339,7 @@ Listener would be discarded if the limit is not followed.</p>
         <tr id="LogMessage.time">
             <td><code>time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p><a href="https://fuchsia.dev/fuchsia-src/reference/syscalls/clock_get_monotonic.md">zx_clock_get_monotonic</a></p>
 </td>

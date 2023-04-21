@@ -282,7 +282,7 @@ Content-Length header will automatically be added.</p>
 <td><h3 id="Request.deadline" class="add-link hide-from-toc">5</h3></td>
             <td><code>deadline</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>Determines when to give up on waiting for a response from the server. If no deadline is
 provided, the implementation will provide a reasonable default.</p>

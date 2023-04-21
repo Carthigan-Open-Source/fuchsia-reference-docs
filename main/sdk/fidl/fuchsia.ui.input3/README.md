@@ -785,7 +785,7 @@ At least one of <code>key</code> and <code>key_meaning</code>  must be set for a
 <td><h3 id="KeyEvent.timestamp" class="add-link hide-from-toc">1</h3></td>
             <td><code>timestamp</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>Time in nanoseconds when the event was recorded, in the <code>CLOCK_MONOTONIC</code> time base.
 The timestamp is <strong>required</strong> on every key event, and users can expect that it

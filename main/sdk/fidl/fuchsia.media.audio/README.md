@@ -163,7 +163,7 @@ Time 9: Ramp 3 completes; current scale value is now 0.0 (<code>MUTED_GAIN_DB</c
         <tr>
             <td><code>duration</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
         </tr>
         <tr>

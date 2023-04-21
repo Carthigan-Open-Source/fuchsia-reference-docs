@@ -159,7 +159,7 @@ current factory reset state.</p>
 <td><h3 id="FactoryResetCountdownState.scheduled_reset_time" class="add-link hide-from-toc">1</h3></td>
             <td><code>scheduled_reset_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>The time of when factory reset is scheduled to be triggered when a
 countdown for factory reset is in progress with respect to the monotonic
@@ -198,7 +198,7 @@ Values: [0.0 - 100.0]</p>
 <td><h3 id="ProgressRendererRender2Request.elapsed_time" class="add-link hide-from-toc">3</h3></td>
             <td><code>elapsed_time</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Time to take to move slowly to percent_complete
 Optional, only used with status ACTIVE

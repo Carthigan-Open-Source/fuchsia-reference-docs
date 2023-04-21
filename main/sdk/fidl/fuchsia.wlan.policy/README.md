@@ -1063,7 +1063,7 @@ information about any connected clients.</p>
 <td><h3 id="Bss.timestamp_nanos" class="add-link hide-from-toc">4</h3></td>
             <td><code>timestamp_nanos</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>Time of the scan result relative to when the system was powered on.
 See https://fuchsia.dev/fuchsia-src/concepts/time/language_support#monotonic_time</p>

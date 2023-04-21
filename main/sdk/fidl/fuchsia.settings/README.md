@@ -960,7 +960,7 @@ will be closed.</p>
         <tr id="Autorepeat.delay">
             <td><code>delay</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>The duration between key actuation and autorepeat actuation.</p>
 </td>
@@ -969,7 +969,7 @@ will be closed.</p>
         <tr id="Autorepeat.period">
             <td><code>period</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>The duration between two successive autorepeat actuations (1/rate). Rate is defined as
 once the autorepeat kicks in, the frequency at which repeated key actuations are

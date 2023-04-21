@@ -2313,7 +2313,7 @@ densely packed, so the stride is always <code>4 * width</code> and the total siz
 <td><h3 id="FrameCloseRequest.timeout" class="add-link hide-from-toc">1</h3></td>
             <td><code>timeout</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Optional.</p>
 </td>
