@@ -1296,7 +1296,7 @@ attenuation should be applied.</p>
         <tr>
             <td><code>rights_attenuation_masks</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#rights'>rights</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Rights'>Rights</a>&gt;[64]</code>
             </td>
         </tr>
 </table>
@@ -1864,7 +1864,7 @@ which are not configurable via these protocols.</p>
         <tr>
             <td><code>rights_attenuation_masks</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#rights'>rights</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Rights'>Rights</a>&gt;[64]</code>
             </td>
         </tr>
 </table>

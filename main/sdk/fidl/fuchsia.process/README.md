@@ -414,7 +414,7 @@ their intended use by the new process as namespace entries.</p>
         <tr id="ProcessStartData.entry">
             <td><code>entry</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#vaddr'>vaddr</a></code>
+                <code>uint64</code>
             </td>
             <td><p>The address of the initial entry point in the process.</p>
 <p>Should be passed to <code>zx_process_start</code> when starting the process.</p>
@@ -424,7 +424,7 @@ their intended use by the new process as namespace entries.</p>
         <tr id="ProcessStartData.stack">
             <td><code>stack</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#vaddr'>vaddr</a></code>
+                <code>uint64</code>
             </td>
             <td><p>The stack pointer value for the initial thread of the process.</p>
 <p>Should be passed to <code>zx_process_start</code> when starting the process.</p>
@@ -444,7 +444,7 @@ their intended use by the new process as namespace entries.</p>
         <tr id="ProcessStartData.vdso_base">
             <td><code>vdso_base</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#vaddr'>vaddr</a></code>
+                <code>uint64</code>
             </td>
             <td><p>The base address of the vDSO to pass to the process on startup.</p>
 <p>Should be passed to <code>zx_process_start</code> when starting the process.</p>
@@ -454,7 +454,7 @@ their intended use by the new process as namespace entries.</p>
         <tr id="ProcessStartData.base">
             <td><code>base</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#vaddr'>vaddr</a></code>
+                <code>uint64</code>
             </td>
             <td><p>The base load address of the ELF file loaded.</p>
 <p>Most often used by debuggers or other tools that inspect the process.</p>
