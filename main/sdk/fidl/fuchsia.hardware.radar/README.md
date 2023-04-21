@@ -14,7 +14,7 @@
 
 ### GetBurstProperties {#RadarBurstReader.GetBurstProperties}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
 
 
