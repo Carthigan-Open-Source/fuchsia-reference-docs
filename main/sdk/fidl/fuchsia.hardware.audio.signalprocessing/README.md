@@ -1340,7 +1340,7 @@ Required.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
-            <td><p>Latency added to the pipeline as a zx.duration.</p>
+            <td><p>Latency added to the pipeline as a zx.Duration.</p>
 </td>
         </tr>
         <tr id="Latency.latency_frames">

@@ -532,7 +532,7 @@ for more information.</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=25)*
-<p><b>DEPRECATED </b>- Use protocol specific error enums and zx.status instead</p>
+<p><b>DEPRECATED </b>- Use protocol specific error enums and zx.Status instead</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="ErrorCode.UNKNOWN">

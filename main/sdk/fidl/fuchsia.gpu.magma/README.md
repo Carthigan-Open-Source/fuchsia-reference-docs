@@ -343,7 +343,7 @@ when the reads are completed.</p>
 ## Primary {#Primary}
 *Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=204)*
 <p>If a system driver error occurs, or if the client sends a message that the client should have
-known is invalid, the connection will be closed and a zx.status sent via epitaph.</p>
+known is invalid, the connection will be closed and a zx.Status sent via epitaph.</p>
 
 
 ### AddPerformanceCounterBufferOffsetsToPool {#Primary.AddPerformanceCounterBufferOffsetsToPool}

@@ -130,7 +130,7 @@ order in which the changes occurred.</p>
 <p>Its value must be greater than 0. A value of <code>ZX_TIME_INFINITE</code>
 indicates that the address will always be valid. The value is
 derived from the monotonic clock.</p>
-<p>As a <code>zx.time</code>, the value has
+<p>As a <code>zx.Time</code>, the value has
 <a href="https://fuchsia.dev/fuchsia-src/concepts/time/monotonic">monotonic clock semantics</a>,
 which implies that it has no meaning outside of the host on which it
 was generated and no meaning across host restarts.</p>
@@ -343,7 +343,7 @@ prefix.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
             <td><p>The end of the preferred lifetime.</p>
-<p>The address/prefix should <em>not</em> be considered deprecated if <code>zx.time</code>
+<p>The address/prefix should <em>not</em> be considered deprecated if <code>zx.Time</code>
 is in the past. <code>preferred_until</code> is exchanged as a means to inform
 the deadline where deprecation is expected to happen.</p>
 <p>The preferred lifetime of addresses is defined in
@@ -351,7 +351,7 @@ the deadline where deprecation is expected to happen.</p>
 <p>Addresses configured using a delegated prefix must have a preferred
 lifetime no longer than that of the prefix according to
 <a href="https://datatracker.ietf.org/doc/html/rfc8415#section-6.3">RFC 8415, section 6.3</a>.</p>
-<p>Must be greater than 0. If <code>zx.time.INFINITE</code>, the preferred lifetime
+<p>Must be greater than 0. If <code>zx.Time.INFINITE</code>, the preferred lifetime
 does not expire.</p>
 </td>
         </tr>

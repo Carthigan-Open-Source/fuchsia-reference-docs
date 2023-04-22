@@ -13,7 +13,7 @@
 <p>A method of obtaining view tree snapshots for a particular view, the &quot;context
 view&quot;, and its child views, if any. The returned data is a sequence of
 snapshots during the period of observation, which starts at the client's
-prior Watch() call's <a class='link' href='#epoch_end'>epoch_end</a> (or zx.time 0), and ending at the
+prior Watch() call's <a class='link' href='#epoch_end'>epoch_end</a> (or zx.Time 0), and ending at the
 current <a class='link' href='#epoch_end'>epoch_end</a>. The timebase is ZX_CLOCK_MONOTONIC.</p>
 <p>Clients typically obtain a <code>ViewTreeWatcher</code> capability from within a test,
 and it is not generally possible to obtain outside of a test environment.

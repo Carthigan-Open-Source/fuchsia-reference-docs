@@ -729,7 +729,7 @@ the calling Node or node_ref Node.</li>
 <p>Provide BufferCollectionConstraints to the logical BufferCollection.</p>
 <p>A participant may only call SetConstraints() once.</p>
 <p>Sometimes the initiator is a participant only in the sense of wanting to
-keep an eye on success/failure to populate with buffers, and zx.status
+keep an eye on success/failure to populate with buffers, and zx.Status
 on failure.  In that case, <code>has_constraints</code> can be false, and
 <code>constraints</code> will be ignored.</p>
 <p>VMO handles will not be provided to the client that sends null

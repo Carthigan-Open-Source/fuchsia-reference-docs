@@ -14,7 +14,7 @@
 <p>A buffer for data whose size is not necessarily a multiple of the page
 size.</p>
 <p>DEPRECATED: This type is superfluous and deprecated. Instead of using this type,
-use a zx.handle:VMO object and store the size of the contents in the ZX_PROP_VMO_CONTENT_SIZE
+use a zx.Handle:VMO object and store the size of the contents in the ZX_PROP_VMO_CONTENT_SIZE
 property.</p>
 
 <table>

@@ -40,7 +40,7 @@ output[k].buffer[output[k].latency_frames].</p>
 subdivided into multiple stages.</li>
 </ul>
 <ul>
-<li>error A zx.status value indicating success or failure.</li>
+<li>error A zx.Status value indicating success or failure.</li>
 </ul>
 
 
@@ -92,7 +92,7 @@ name is up to the implementor.</li>
 <li>response <code>processor_configuration</code> Description of the new processor.</li>
 </ul>
 <ul>
-<li>error A zx.status value indicating success or failure.</li>
+<li>error A zx.Status value indicating success or failure.</li>
 </ul>
 
 

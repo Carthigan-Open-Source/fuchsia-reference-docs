@@ -18,7 +18,7 @@ https://fuchsia.dev/fuchsia-src/concepts/components/v2/lifecycle#binding.</p>
 <p>When a component connects to protocol, the component exposing this capability
 will be started if it's not already running. Upon a failure to start, the
 component framework will close the server end of the channel with a
-zx.status epitaph.</p>
+zx.Status epitaph.</p>
 <p>Note: The component doesn't need to serve this protocol, it is implemented
 by the framework.</p>
 

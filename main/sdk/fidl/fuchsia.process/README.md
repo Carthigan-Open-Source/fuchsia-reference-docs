@@ -216,7 +216,7 @@ global pool of shared libraries. Instead, every process has an associated
 <code>fuchsia.ldsvc.Loader</code>, which provides access to a private pool of shared
 libraries appropriate for that process.</p>
 <p>This interface provides a protocol for resolving a name into both the
-<code>zx.handle:VMO</code> for the executable and the <code>fuchsia.ldsvc.Loader</code> for its
+<code>zx.Handle:VMO</code> for the executable and the <code>fuchsia.ldsvc.Loader</code> for its
 associated shared libraries.</p>
 <p>This interface is rarely used directly. Instead, <code>fdio_spawn</code> and
 <code>fdio_spawn_etc</code> use this interface internally when they try to run a file

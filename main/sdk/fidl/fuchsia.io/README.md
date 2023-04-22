@@ -2553,7 +2553,7 @@ should not return more than necessary.</li>
 
 ### GetBackingMemory {#File.GetBackingMemory}
 
-<p>Acquires a <a class='link' href='#zx.handle:VMO'>zx.handle:VMO</a> representing this file, if there is one,
+<p>Acquires a <a class='link' href='#zx.Handle:VMO'>zx.Handle:VMO</a> representing this file, if there is one,
 with the requested access rights.</p>
 <p>Implementations are not required to implement files backed by VMOs so
 this request may fail. Additionally, implementations may only support
@@ -2565,10 +2565,10 @@ implementation is free to choose the semantics of the returned VMO.</p>
 <li>request <code>flags</code> a <a class='link' href='#VmoFlags'>VmoFlags</a> indicating the desired mode of access.</li>
 </ul>
 <ul>
-<li>response <code>vmo</code> the requested <a class='link' href='#zx.handle:VMO'>zx.handle:VMO</a>.</li>
+<li>response <code>vmo</code> the requested <a class='link' href='#zx.Handle:VMO'>zx.Handle:VMO</a>.</li>
 </ul>
 <ul>
-<li>error a <a class='link' href='#zx.status'>zx.status</a> value indicating the failure.</li>
+<li>error a <a class='link' href='#zx.Status'>zx.Status</a> value indicating the failure.</li>
 </ul>
 <p>This method requires the following rights:</p>
 <ul>
