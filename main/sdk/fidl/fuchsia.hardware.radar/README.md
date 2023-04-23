@@ -132,7 +132,7 @@ time the burst was received.</li>
 
 ### OnBurst2 {#RadarBurstReader.OnBurst2}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
 
 
