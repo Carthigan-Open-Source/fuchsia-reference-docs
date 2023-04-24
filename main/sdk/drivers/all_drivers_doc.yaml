@@ -3340,8 +3340,8 @@ drivers_documentation:
   models:
   - generic
   name: display
-  path: //src/graphics/display/drivers/display
-  short_description: Core display controller interface driver
+  path: //src/graphics/display/drivers/coordinator
+  short_description: Multiplexes between display engine drivers and the system compositor
   supported_system_configurations: []
 - areas:
   - Display
