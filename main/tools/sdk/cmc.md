@@ -39,9 +39,9 @@ __SUBCOMMANDS:__
     format                 format a json file
     help                   Prints this message or the help of the given subcommand(s)
     include                add contents from includes if any
-    merge                  merge the listed cmx files
+    merge                  merge the listed cml or cmx files
     print-cml-reference    print generated .cml reference documentation
-    validate               validate that one or more cmx files are valid
+    validate               validate that one or more cml files are valid
     validate-references    validate component manifest {.cmx|.cml} against package manifest.
 ```
 
@@ -239,7 +239,7 @@ ARGS:
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 cmc-merge 
-merge the listed cmx files
+merge the listed cml or cmx files
 
 USAGE:
     cmc merge [OPTIONS] [FILE]...
@@ -307,7 +307,7 @@ __OPTIONS:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 cmc-validate 
-validate that one or more cmx files are valid
+validate that one or more cml files are valid
 
 USAGE:
     cmc validate [OPTIONS] [--] [FILE]...
