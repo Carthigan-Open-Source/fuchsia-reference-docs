@@ -64,54 +64,6 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
         </tr>
 </table>
 
-### GetInfo {#Codec.GetInfo}
-
-<p>Retrieves textual information about the codec.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 11</span></div>
-
-
-
-#### Request {#Codec.GetInfo_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Codec.GetInfo_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#CodecInfo'>CodecInfo</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetPlugDetectCapabilities {#Codec.GetPlugDetectCapabilities}
-
-<p>Retrieves Plug Detect Capabilities.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 11</span></div>
-
-
-
-#### Request {#Codec.GetPlugDetectCapabilities_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Codec.GetPlugDetectCapabilities_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>plug_detect_capabilities</code></td>
-            <td>
-                <code><a class='link' href='#PlugDetectCapabilities'>PlugDetectCapabilities</a></code>
-            </td>
-        </tr>
-</table>
-
 ### GetProperties {#Codec.GetProperties}
 
 <p>Retrieves top level static properties.</p>
@@ -1093,42 +1045,6 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 
 
 ## **STRUCTS**
-
-### CodecInfo  {#CodecInfo data-text="CodecInfo"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=11)*
-<p>Textual information about the codec.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 11</span></div>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="CodecInfo.unique_id">
-            <td><code>unique_id</code></td>
-            <td>
-                <code>string[16]</code>
-            </td>
-            <td><p>Unique identifier for the codec.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="CodecInfo.manufacturer">
-            <td><code>manufacturer</code></td>
-            <td>
-                <code>string[256]</code>
-            </td>
-            <td><p>Name of the codec manufacturer.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="CodecInfo.product_name">
-            <td><code>product_name</code></td>
-            <td>
-                <code>string[256]</code>
-            </td>
-            <td><p>Product name of the codec.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### Codec_GetDaiFormats_Response  {#Codec_GetDaiFormats_Response data-text="Codec_GetDaiFormats_Response"}
 *Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=179)*
