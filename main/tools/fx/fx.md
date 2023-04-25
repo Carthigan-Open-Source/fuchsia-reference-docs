@@ -33,7 +33,7 @@ Global fx options: fx [OPTION]  ...
             Enables 'fx test' to automatically publish packages to the package
             repository server.
       incremental
-            (default=disabled, current=disabled)
+            (default=enabled, current=enabled)
             Packages are published and served incrementally by 'fx serve-updates'
             as they are built. Explicit 'fx build' is not required for most operations.
       incremental_legacy
