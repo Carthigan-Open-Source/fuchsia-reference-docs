@@ -3339,7 +3339,7 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: display
+  name: display-coordinator
   path: //src/graphics/display/drivers/coordinator
   short_description: Multiplexes between display engine drivers and the system compositor
   supported_system_configurations: []
