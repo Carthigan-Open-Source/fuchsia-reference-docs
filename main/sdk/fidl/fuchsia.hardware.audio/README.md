@@ -371,7 +371,7 @@ connections.</p>
 
 
 ## Dai {#Dai}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=27)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=32)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_dai">Digital Audio Interface</a>.</p>
 
@@ -853,7 +853,7 @@ first <code>WatchDelayInfo</code> sent by the client. The driver will not respon
 </table>
 
 ## StreamConfig {#StreamConfig}
-*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=108)*
+*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=87)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a></p>
 
@@ -1353,7 +1353,7 @@ For more detailed information see
 </table>
 
 ### Dai_GetDaiFormats_Response  {#Dai_GetDaiFormats_Response data-text="Dai_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=50)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=55)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1368,7 +1368,7 @@ For more detailed information see
 </table>
 
 ### Dai_GetRingBufferFormats_Response  {#Dai_GetRingBufferFormats_Response data-text="Dai_GetRingBufferFormats_Response"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=58)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=63)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1633,20 +1633,20 @@ Type: <code>uint32</code>
 ### PlugDetectCapabilities [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PlugDetectCapabilities data-text="PlugDetectCapabilities"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=36)*
+*Defined in [fuchsia.hardware.audio/plug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/plug.fidl;l=20)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="PlugDetectCapabilities.HARDWIRED">
 <td><h3 id="PlugDetectCapabilities.HARDWIRED" class="add-link hide-from-toc">HARDWIRED</h3></td>
             <td><code>0</code></td>
-            <td><p>Stream is hardwired (will always be plugged in).</p>
+            <td><p>Driver is hardwired (will always be plugged in).</p>
 </td>
         </tr>
         <tr id="PlugDetectCapabilities.CAN_ASYNC_NOTIFY">
 <td><h3 id="PlugDetectCapabilities.CAN_ASYNC_NOTIFY" class="add-link hide-from-toc">CAN_ASYNC_NOTIFY</h3></td>
             <td><code>1</code></td>
-            <td><p>Stream is able to asynchronously notify of plug state changes.</p>
+            <td><p>Driver is able to asynchronously notify of plug state changes.</p>
 </td>
         </tr>
 </table>
@@ -1877,6 +1877,17 @@ unspecified.</p>
 unspecified.</p>
 </td>
         </tr>
+        <tr id="DaiProperties.unique_id">
+<td><h3 id="DaiProperties.unique_id" class="add-link hide-from-toc">4</h3></td>
+            <td><code>unique_id</code></td>
+            <td>
+                <code>uint8[16]</code>
+            </td>
+            <td><p>A unique identifier for the driver.
+If not included, there is no unique id for the driver.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### DelayInfo  {#DelayInfo data-text="DelayInfo"}
@@ -1959,7 +1970,7 @@ to copy data in and out of the ring buffer, specified via <code>RingBufferProper
 ### GainState  {#GainState data-text="GainState"}
 
 
-*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=13)*
+*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=12)*
 <p>Gain state requested by the client or returned by the driver.</p>
 
 <table>
@@ -2085,7 +2096,7 @@ additional bits will be ignored. Required.</p>
 ### PlugState  {#PlugState data-text="PlugState"}
 
 
-*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=28)*
+*Defined in [fuchsia.hardware.audio/plug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/plug.fidl;l=12)*
 <p>Plug state as returned by the driver.
 If the driver reports a <code>plug_detect_capabilities</code> equal to HARDWIRED, then the driver should
 respond to <code>WatchPlugState</code> only the first time it is called, with <code>plugged</code> set to true and
@@ -2099,7 +2110,7 @@ respond to <code>WatchPlugState</code> only the first time it is called, with <c
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Stream is currently plugged in. Required</p>
+            <td><p>Driver is currently plugged in. Required</p>
 </td>
         </tr>
         <tr id="PlugState.plug_state_time">
@@ -2310,7 +2321,7 @@ processing abstracted by the driver; those are communicated by the <code>interna
 ### StreamProperties  {#StreamProperties data-text="StreamProperties"}
 
 
-*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=44)*
+*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=23)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2534,7 +2545,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Dai_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Dai_GetDaiFormats_Result data-text="Dai_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=50)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=55)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Dai_GetDaiFormats_Result.response">
@@ -2556,7 +2567,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Dai_GetRingBufferFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Dai_GetRingBufferFormats_Result data-text="Dai_GetRingBufferFormats_Result"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=58)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=63)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Dai_GetRingBufferFormats_Result.response">
@@ -2772,7 +2783,7 @@ notification updates to recover the hardware's clock.</p>
             <td></td>
         </tr>
         <tr id="MAX_UI_STRING_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=10">MAX_UI_STRING_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=9">MAX_UI_STRING_SIZE</a></td>
                 <td>
                     <code>256</code>
                 </td>
@@ -2780,7 +2791,7 @@ notification updates to recover the hardware's clock.</p>
             <td></td>
         </tr>
         <tr id="UNIQUE_ID_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=9">UNIQUE_ID_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=8">UNIQUE_ID_SIZE</a></td>
                 <td>
                     <code>16</code>
                 </td>
