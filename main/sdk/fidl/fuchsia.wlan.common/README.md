@@ -332,7 +332,7 @@ See IEEE 802.11-2016 4.5.5, 11.8, and 11.9.</p>
 </table>
 
 ### WlanTxStatus  {#WlanTxStatus data-text="WlanTxStatus"}
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=179)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=180)*
 <p>TX status reports are used by the Minstrel rate selection algorithm
 Tests should use the default value in //src/connectivity/wlan/testing/hw-sim/src/lib.rs</p>
 
@@ -732,7 +732,7 @@ Supports rates of up to 9.6 Gbps (whew!)</p>
 ### WlanSoftmacHardwareCapabilityBit [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanSoftmacHardwareCapabilityBit data-text="WlanSoftmacHardwareCapabilityBit"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=188)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=189)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -772,11 +772,12 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### WlanTxResult [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanTxResult data-text="WlanTxResult"}
+### WlanTxResult [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanTxResult data-text="WlanTxResult"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=170)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=171)*
 <p>Outcome of a packet transmission.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -855,7 +856,7 @@ PHY entities.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="WlanSoftmacHardwareCapability">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=212">WlanSoftmacHardwareCapability</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=213">WlanSoftmacHardwareCapability</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>
