@@ -371,7 +371,7 @@ connections.</p>
 
 
 ## Dai {#Dai}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=32)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=55)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_dai">Digital Audio Interface</a>.</p>
 
@@ -1353,7 +1353,7 @@ For more detailed information see
 </table>
 
 ### Dai_GetDaiFormats_Response  {#Dai_GetDaiFormats_Response data-text="Dai_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=55)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=78)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1368,7 +1368,7 @@ For more detailed information see
 </table>
 
 ### Dai_GetRingBufferFormats_Response  {#Dai_GetRingBufferFormats_Response data-text="Dai_GetRingBufferFormats_Response"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=63)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=86)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1885,6 +1885,36 @@ unspecified.</p>
             </td>
             <td><p>A unique identifier for the driver.
 If not included, there is no unique id for the driver.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="DaiProperties.clock_domain">
+<td><h3 id="DaiProperties.clock_domain" class="add-link hide-from-toc">5</h3></td>
+            <td><code>clock_domain</code></td>
+            <td>
+                <code><a class='link' href='#ClockDomain'>ClockDomain</a></code>
+            </td>
+            <td><p>An identifier for the clock domain in which this hardware operates. If
+two hardware devices have the same clock domain, their clock rates are
+identical and perfectly synchronized. Although these two clocks have the
+same rate, the clock positions may be offset from each other by an
+arbitrary (but fixed) amount. The clock_domain typically comes from a
+system wide entity, such as a platform bus or global clock tree.</p>
+<p>There are two special values:</p>
+<ul>
+<li>
+<p>CLOCK_DOMAIN_MONOTONIC means the hardware is operating at the same
+rate as the system montonic clock.</p>
+</li>
+<li>
+<p>CLOCK_DOMAIN_EXTERNAL means the hardware is operating at an unknown
+rate and is not synchronized with any known clock, not even with
+other clocks in domain CLOCK_DOMAIN_EXTERNAL.</p>
+</li>
+</ul>
+<p>If the domain is not CLOCK_DOMAIN_MONOTONIC, client must use position
+notification updates to recover the hardware's clock.</p>
+<p>Required.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
@@ -2545,7 +2575,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Dai_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Dai_GetDaiFormats_Result data-text="Dai_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=55)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=78)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Dai_GetDaiFormats_Result.response">
@@ -2567,7 +2597,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Dai_GetRingBufferFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Dai_GetRingBufferFormats_Result data-text="Dai_GetRingBufferFormats_Result"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=63)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=86)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Dai_GetRingBufferFormats_Result.response">
