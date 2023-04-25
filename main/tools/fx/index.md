@@ -177,6 +177,7 @@ Command | Category | Description
 [move-docs](cmd/move-docs.md) | [Documentation](documentation/README.md) | Helper tool to batch move docs from one location to another
 [overnet](cmd/overnet.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | start an overnet host-pipe to target device
 [pending-commits](cmd/pending-commits.md) | [Source tree](source_tree/README.md) | view commits not yet published to global integration
+[publish](cmd/publish.md) | [Software delivery](software_delivery/README.md) | publish a set of packages
 [qemu-cipd-ensure](cmd/qemu-cipd-ensure.md) | [Other](other/README.md) | Generate CIPD files to download the current QEMU package.
 [remove-update-source](cmd/remove-update-source.md) | [Software delivery](software_delivery/README.md) | deregisters dev host as target's update source
 [roll-compiler](cmd/roll-compiler.md) | [Other](other/README.md) | 
