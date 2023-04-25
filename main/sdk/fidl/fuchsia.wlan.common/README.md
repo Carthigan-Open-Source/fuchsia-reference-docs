@@ -407,32 +407,32 @@ Type: <code>uint32</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="ChannelBandwidth.CBW20">
 <td><h3 id="ChannelBandwidth.CBW20" class="add-link hide-from-toc">CBW20</h3></td>
-            <td><code>0</code></td>
+            <td><code>1</code></td>
             <td></td>
         </tr>
         <tr id="ChannelBandwidth.CBW40">
 <td><h3 id="ChannelBandwidth.CBW40" class="add-link hide-from-toc">CBW40</h3></td>
-            <td><code>1</code></td>
+            <td><code>2</code></td>
             <td></td>
         </tr>
         <tr id="ChannelBandwidth.CBW40BELOW">
 <td><h3 id="ChannelBandwidth.CBW40BELOW" class="add-link hide-from-toc">CBW40BELOW</h3></td>
-            <td><code>2</code></td>
+            <td><code>3</code></td>
             <td></td>
         </tr>
         <tr id="ChannelBandwidth.CBW80">
 <td><h3 id="ChannelBandwidth.CBW80" class="add-link hide-from-toc">CBW80</h3></td>
-            <td><code>3</code></td>
+            <td><code>4</code></td>
             <td></td>
         </tr>
         <tr id="ChannelBandwidth.CBW160">
 <td><h3 id="ChannelBandwidth.CBW160" class="add-link hide-from-toc">CBW160</h3></td>
-            <td><code>4</code></td>
+            <td><code>5</code></td>
             <td></td>
         </tr>
         <tr id="ChannelBandwidth.CBW80P80">
 <td><h3 id="ChannelBandwidth.CBW80P80" class="add-link hide-from-toc">CBW80P80</h3></td>
-            <td><code>5</code></td>
+            <td><code>6</code></td>
             <td></td>
         </tr>
 </table>
