@@ -93,7 +93,6 @@ ffx --machine json inspect show
                     https://fuchsia.dev/glossary#session-component.
   setui             Modify and query settings.
   sl4f              Manage the sl4f server
-  starnix           Control starnix processes
   trace             Interact with the tracing subsystem.
   triage            Analyze Logs and Inspect in snapshots to find problems.
   wlan              Developer tool for manipulating WLAN state.
