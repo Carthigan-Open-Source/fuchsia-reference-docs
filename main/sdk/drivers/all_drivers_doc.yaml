@@ -3441,6 +3441,15 @@ drivers_documentation:
 - areas:
   - Graphics
   families: []
+  manufacturer: ''
+  models: []
+  name: virtio_gpu
+  path: //src/graphics/display/drivers/virtio-guest
+  short_description: Virtio emulation GPU driver
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families: []
   manufacturer: AMLogic
   models:
   - S912
@@ -3554,15 +3563,6 @@ drivers_documentation:
   name: libmsd_vsi_test
   path: //src/graphics/drivers/msd-vsi-vip
   short_description: Test Magma Service Driver for Verisilicon ML
-  supported_system_configurations: []
-- areas:
-  - Graphics
-  families: []
-  manufacturer: ''
-  models: []
-  name: virtio_gpu
-  path: //src/graphics/drivers/virtio
-  short_description: Virtio emulation GPU driver
   supported_system_configurations: []
 - areas:
   - Misc
