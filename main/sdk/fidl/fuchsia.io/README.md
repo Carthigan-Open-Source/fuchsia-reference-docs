@@ -264,7 +264,9 @@ status.</p>
 <p>Creates a symbolic link.</p>
 <p><code>name</code> is the name to be given to the created symbolic link.
 <code>target</code> is the target of the symbolic link, which has no meaning on the server. The server
-will perform no validation of <code>target</code> except for a server chosen maximum length.</p>
+will perform no validation of <code>target</code> except for a server chosen maximum length.
+<code>connection</code> is an optional server end of a channel that will speak the Symlink protocol
+on the successfully created node.</p>
 <ul>
 <li>
 <p><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></p>
@@ -300,6 +302,12 @@ will perform no validation of <code>target</code> except for a server chosen max
             <td><code>target</code></td>
             <td>
                 <code><a class='link' href='#SymlinkTarget'>SymlinkTarget</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>connection</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Symlink'>Symlink</a>&gt;?</code>
             </td>
         </tr>
 </table>
@@ -1822,7 +1830,9 @@ status.</p>
 <p>Creates a symbolic link.</p>
 <p><code>name</code> is the name to be given to the created symbolic link.
 <code>target</code> is the target of the symbolic link, which has no meaning on the server. The server
-will perform no validation of <code>target</code> except for a server chosen maximum length.</p>
+will perform no validation of <code>target</code> except for a server chosen maximum length.
+<code>connection</code> is an optional server end of a channel that will speak the Symlink protocol
+on the successfully created node.</p>
 <ul>
 <li>
 <p><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></p>
@@ -1858,6 +1868,12 @@ will perform no validation of <code>target</code> except for a server chosen max
             <td><code>target</code></td>
             <td>
                 <code><a class='link' href='#SymlinkTarget'>SymlinkTarget</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>connection</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Symlink'>Symlink</a>&gt;?</code>
             </td>
         </tr>
 </table>
@@ -4908,7 +4924,7 @@ not extend beyond the beginning of the file.</p>
 &lt;EMPTY&gt;
 
 ### Directory2_CreateSymlink_Response  {#Directory2_CreateSymlink_Response data-text="Directory2_CreateSymlink_Response"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=341)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=344)*
 
 &lt;EMPTY&gt;
 
@@ -6082,7 +6098,7 @@ connection.</p>
 </table>
 
 ### Directory2_CreateSymlink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory2_CreateSymlink_Result data-text="Directory2_CreateSymlink_Result"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=341)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=344)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory2_CreateSymlink_Result.response">
