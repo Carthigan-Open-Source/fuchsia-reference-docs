@@ -38,8 +38,8 @@ __SUBCOMMANDS:__
     compile                compile a CML file
     format                 format a json file
     help                   Prints this message or the help of the given subcommand(s)
-    include                add contents from includes if any
-    merge                  merge the listed cml or cmx files
+    include                recursively process contents from includes, and validate the result
+    merge                  merge the listed cml or cmx files. Does NOT validate the resulting manifest.
     print-cml-reference    print generated .cml reference documentation
     validate               validate that one or more cml files are valid
     validate-references    validate component manifest {.cmx|.cml} against package manifest.
@@ -195,7 +195,7 @@ ARGS:
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 cmc-include 
-add contents from includes if any
+recursively process contents from includes, and validate the result
 
 USAGE:
     cmc include [OPTIONS] <FILE>
@@ -239,7 +239,7 @@ ARGS:
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 cmc-merge 
-merge the listed cml or cmx files
+merge the listed cml or cmx files. Does NOT validate the resulting manifest.
 
 USAGE:
     cmc merge [OPTIONS] [FILE]...
