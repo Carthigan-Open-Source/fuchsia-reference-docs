@@ -49,6 +49,7 @@ Built-in Commands:
   version           Print out ffx tool and daemon versions
   net               View and manage target network configuration
   cts               Build and run CTS tests.
+  debug             Start a debugging session.
   doctor            Run common checks for the ffx tool and host environment
   product-bundle    Discover and access product bundle metadata and image data.
   test              Run test suite
@@ -58,7 +59,6 @@ Built-in Commands:
   audio             Interact with the audio subsystem.
   component         Discover and manage components
   coverage          Show coverage from test outputs
-  debug             Start a debugging session.
   driver            Support driver development workflows
   efi               Manipulate efi partition
   emu               Start and manage Fuchsia emulators.
