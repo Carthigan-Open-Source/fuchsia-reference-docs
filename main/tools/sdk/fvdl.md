@@ -66,7 +66,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: fvdl start [-H] [-N] [--host-gpu] [--software-gpu] [--hidpi-scaling] [-u <upscript>] [-p <pointing-device>] [-w <window-width>] [-h <window-height>] [--ram-mb <ram-mb>] [--audio <audio>] [-s <image-size>] [-F <device-proto>] [--device-spec <device-spec>] [-e <aemu-path>] [--aemu-version <aemu-version>] [-d <vdl-path>] [--vdl-version <vdl-version>] [-x <grpcwebproxy>] [-X <grpcwebproxy-path>] [--grpcwebproxy-version <grpcwebproxy-version>] [-v <sdk-version>] [--gcs-bucket <gcs-bucket>] [--image-name <image-name>] [-l <emulator-log>] [--port-map <port-map>] [--vdl-output <vdl-output>] [-c <kernel-args>] [--nointeractive] [-i] [--debugger] [-m] [--emu-only] [--nopackageserver] [-P] [--packages-to-serve <packages-to-serve>] [--package-server-log <package-server-log>] [--amber-unpack-root <amber-unpack-root>] [--envs <envs...>] [--noacceleration] [--package-server-port <package-server-port>] [-a <amber-files>] [-f <fvm-image>] [-k <kernel-image>] [-z <zbi-image>] [-A <image-architecture>] [--ssh <ssh>] [-V] [--dry-run] [--cpu-count <cpu-count>] [--sdk] [--isolated-ffx-config-path <isolated-ffx-config-path>]
+Usage: fvdl start [-H] [-N] [--host-gpu] [--software-gpu] [--hidpi-scaling] [-u <upscript>] [-p <pointing-device>] [-w <window-width>] [-h <window-height>] [--ram-mb <ram-mb>] [--audio <audio>] [-s <image-size>] [-F <device-proto>] [--device-spec <device-spec>] [-e <aemu-path>] [--aemu-version <aemu-version>] [-d <vdl-path>] [--vdl-version <vdl-version>] [-x <grpcwebproxy>] [-X <grpcwebproxy-path>] [--grpcwebproxy-version <grpcwebproxy-version>] [-v <sdk-version>] [--gcs-bucket <gcs-bucket>] [--image-name <image-name>] [-l <emulator-log>] [--port-map <port-map>] [--vdl-output <vdl-output>] [-c <kernel-args>] [--nointeractive] [-i] [--debugger] [-m] [--emu-only] [--nopackageserver] [-P] [--packages-to-serve <packages-to-serve>] [--package-server-log <package-server-log>] [--amber-unpack-root <amber-unpack-root>] [--envs <envs...>] [--noacceleration] [--package-server-port <package-server-port>] [-a <amber-files>] [-f <disk-image>] [-k <kernel-image>] [-z <zbi-image>] [-A <image-architecture>] [--ssh <ssh>] [-V] [--dry-run] [--cpu-count <cpu-count>] [--sdk] [--isolated-ffx-config-path <isolated-ffx-config-path>]
 
 Starting Fuchsia Emulator
 
@@ -162,7 +162,7 @@ __Options:__
                     ~/.fuchsia/<image_name>/<sdk_version>/. If not set
                     (default), image files will be stored in a temp location and
                     removed with `kill` subcommand. If image location is
-                    specified with --kernel-image, --zbi-image, --fvm-image
+                    specified with --kernel-image, --zbi-image, --disk-image
                     etc., the cached image will be overwritten for the specified
                     image file.
   --debugger        bool, pause on launch and wait for a debugger process to
@@ -197,7 +197,8 @@ __Options:__
                     int, port to an existing package server running on the host.
   -a, --amber-files string, absolute path to amber-files location, path name
                     must end with 'amber-files'.
-  -f, --fvm-image   string, absolute path to fvm image file location.
+  -f, --disk-image  string, absolute path to disk image (Fxfs or FVM) file
+                    location.
   -k, --kernel-image
                     string, absolute path to kernel image file location. If
                     specified --zbi-image and --image-architecture must also be
@@ -210,7 +211,7 @@ __Options:__
   -A, --image-architecture
                     string, specifies image architecture, accepted values are
                     'arm64' or 'x64'. Required if image override flags (i.e
-                    --fvm-image, --kernel-image, --zbi-image, or --amber-files)
+                    --disk-image, --kernel-image, --zbi-image, or --amber-files)
                     are specified.
   --ssh             string, specifies an alternative path for ssh keys. The
                     emulator defaults to the user's $HOME/.ssh directory if none
