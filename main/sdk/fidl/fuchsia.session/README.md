@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=11)*
+*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=10)*
 <p>A protocol used to launch sessions.</p>
 
 
@@ -59,7 +59,7 @@ could not be started. No session will be running at this point.</li>
 </table>
 
 ## Restarter {#Restarter}
-*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=47)*
+*Defined in [fuchsia.session/restarter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/restarter.fidl;l=8)*
 <p>A protocol used to restart the currently running session.</p>
 
 
@@ -98,12 +98,12 @@ could not be started. No session will be running at this point.</li>
 ## **STRUCTS**
 
 ### Launcher_Launch_Response  {#Launcher_Launch_Response data-text="Launcher_Launch_Response"}
-*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=27)*
+*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=26)*
 
 &lt;EMPTY&gt;
 
 ### Restarter_Restart_Response  {#Restarter_Restart_Response data-text="Restarter_Restart_Response"}
-*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=56)*
+*Defined in [fuchsia.session/restarter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/restarter.fidl;l=17)*
 
 &lt;EMPTY&gt;
 
@@ -113,7 +113,7 @@ could not be started. No session will be running at this point.</li>
 ### LaunchError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LaunchError data-text="LaunchError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=31)*
+*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=30)*
 <p>An error that occurs when launching a session.</p>
 
 <table>
@@ -147,7 +147,7 @@ Type: <code>uint32</code>
 ### RestartError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RestartError data-text="RestartError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=60)*
+*Defined in [fuchsia.session/restarter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/restarter.fidl;l=21)*
 <p>An error that occurs when restarting a session.</p>
 
 <table>
@@ -184,7 +184,7 @@ Type: <code>uint32</code>
 ### LaunchConfiguration  {#LaunchConfiguration data-text="LaunchConfiguration"}
 
 
-*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=75)*
+*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=45)*
 <p>Describes a session to launch.</p>
 
 <table>
@@ -204,7 +204,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Launcher_Launch_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Launcher_Launch_Result data-text="Launcher_Launch_Result"}
-*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=27)*
+*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=26)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Launcher_Launch_Result.response">
@@ -226,7 +226,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Restarter_Restart_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Restarter_Restart_Result data-text="Restarter_Restart_Result"}
-*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=56)*
+*Defined in [fuchsia.session/restarter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/restarter.fidl;l=17)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Restarter_Restart_Result.response">
