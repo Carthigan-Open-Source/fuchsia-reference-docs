@@ -222,12 +222,12 @@ not have a required dependency on the capability.</p>
         <tr id="Availability.SAME_AS_TARGET">
 <td><h3 id="Availability.SAME_AS_TARGET" class="add-link hide-from-toc">SAME_AS_TARGET</h3></td>
             <td><code>3</code></td>
-            <td><p>If the target of the corresponding offer declaration requires the
-capability, then the behavior is equivalent to required. If the target
-has an optional dependency on the capability, then the behavior is
-equivalent to optional. This is useful for container components that
+            <td><p>If the target of the corresponding offer or expose declaration requires
+the capability, then the behavior is equivalent to required. If the
+target has an optional dependency on the capability, then the behavior
+is equivalent to optional. This is useful for container components that
 would like to change their routing availability based on ones inside.</p>
-<p>This value is not allowed inside a use or expose declaration.</p>
+<p>This value is not allowed inside a use declaration.</p>
 </td>
         </tr>
         <tr id="Availability.TRANSITIONAL">
@@ -1002,7 +1002,7 @@ used for the framework's built-in capabilities declared in
 ### ExposeDirectory  {#ExposeDirectory data-text="ExposeDirectory"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=76)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=80)*
 <p>Declares a directory exposed to a component's containing realm, such as a
 directory exposed by the component or one of its children at runtime.</p>
 
@@ -1015,7 +1015,9 @@ directory exposed by the component or one of its children at runtime.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>(Required) The provider of the capability relative to the component
-itself. Must be <code>self</code> or <code>child</code>.</p>
+itself. Must be <code>self</code> or <code>child</code>, or <code>void</code>. If set to <code>void</code>, then the
+target must expose, offer, or use the capability with <code>OPTIONAL</code> or
+<code>TRANSITIONAL</code> availability.</p>
 </td>
         </tr>
         <tr id="ExposeDirectory.source_name">
@@ -1083,7 +1085,7 @@ See <a class='link' href='#Availability'>Availability</a>.</p>
 ### ExposeEventStream  {#ExposeEventStream data-text="ExposeEventStream"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=155)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=161)*
 <p>Declares an event stream exposed to a component's containing realm, such as
 an event stream exposed by the component or one of its children at runtime.</p>
 
@@ -1153,7 +1155,7 @@ See <a class='link' href='#Availability'>Availability</a>.</p>
 ### ExposeProtocol  {#ExposeProtocol data-text="ExposeProtocol"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=52)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=54)*
 <p>Declares a protocol exposed to a component's containing realm, such as
 a protocol exposed by the component or one of its children at runtime.</p>
 <p>To learn more about protocols, see:
@@ -1168,7 +1170,9 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>(Required) The provider of the capability relative to the component
-itself. Must be <code>self</code> or <code>child</code>.</p>
+itself. Must be <code>self</code> or <code>child</code>, or <code>void</code>. If set to <code>void</code>, then the
+target must expose, offer, or use the capability with <code>OPTIONAL</code> or
+<code>TRANSITIONAL</code> availability.</p>
 </td>
         </tr>
         <tr id="ExposeProtocol.source_name">
@@ -1216,7 +1220,7 @@ See <a class='link' href='#Availability'>Availability</a>.</p>
 ### ExposeResolver  {#ExposeResolver data-text="ExposeResolver"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=132)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=138)*
 <p>Declares a resolver exposed to a component's containing realm, such as a
 resolver exposed by the component or one of its children at runtime.</p>
 
@@ -1265,7 +1269,7 @@ component.</p>
 ### ExposeRunner  {#ExposeRunner data-text="ExposeRunner"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=108)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=114)*
 <p>Declares a runner exposed to a component's containing realm, such as a
 runner exposed by the component or one of its children at runtime.</p>
 
@@ -1330,7 +1334,9 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>(Required) The provider of the capability relative to the component
-itself. Must be <code>self</code> or <code>child</code>.</p>
+itself. Must be <code>self</code> or <code>child</code>, or <code>void</code>. If set to <code>void</code>, then the
+target must expose, offer, or use the capability with <code>OPTIONAL</code> or
+<code>TRANSITIONAL</code> availability.</p>
 </td>
         </tr>
         <tr id="ExposeService.source_name">
@@ -1394,7 +1400,7 @@ itself, or one of its other children.</p>
             <td><p>(Required) The provider of the capability relative to the component
 itself. Must be <code>parent</code>, <code>self</code>, <code>child</code>, <code>framework</code>, or <code>void</code>. If
 set to <code>void</code>, then the target must offer or use the capability with
-<code>optional</code> availability.</p>
+<code>OPTIONAL</code> or <code>TRANSITIONAL</code> availability.</p>
 </td>
         </tr>
         <tr id="OfferDirectory.source_name">
@@ -1488,8 +1494,8 @@ availability set in the target.</p>
             </td>
             <td><p>(Required) The provider of the capability relative to the component
 itself. Must be <code>parent</code>, <code>framework</code>, <code>child</code>, or <code>void</code>. If set to
-<code>void</code>, then the target must offer or use the capability with <code>optional</code>
-availability.</p>
+<code>void</code>, then the target must offer or use the capability with <code>OPTIONAL</code>
+or <code>TRANSITIONAL</code> availability.</p>
 </td>
         </tr>
         <tr id="OfferEventStream.source_name">
@@ -1579,7 +1585,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             <td><p>(Required) The provider of the capability relative to the component
 itself. Must be <code>parent</code>, <code>self</code>, <code>child</code>, <code>framework</code>, or <code>void</code>. If
 set to <code>void</code>, then the target must offer or use the capability with
-<code>optional</code> availability.</p>
+<code>OPTIONAL</code> or <code>TRANSITIONAL</code> availability.</p>
 </td>
         </tr>
         <tr id="OfferProtocol.source_name">
@@ -1756,8 +1762,8 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
             </td>
             <td><p>(Required) The provider of the capability relative to the component
 itself. Must be <code>parent</code>, <code>self</code>, <code>child</code>, or <code>void</code>. If set to <code>void</code>,
-then the target must offer or use the capability with <code>optional</code>
-availability.</p>
+then the target must offer or use the capability with <code>OPTIONAL</code> or
+<code>TRANSITIONAL</code> availability.</p>
 </td>
         </tr>
         <tr id="OfferService.source_name">
@@ -1851,8 +1857,8 @@ storage offered by the component itself.</p>
             </td>
             <td><p>(Required) The provider of the capability relative to the component
 itself. Must be <code>parent</code>, <code>storage</code>, or <code>void</code>. If set to <code>void</code>, then
-the target must offer or use the capability with <code>optional</code>
-availability.</p>
+the target must offer or use the capability with <code>OPTIONAL</code> or
+<code>TRANSITIONAL</code> availability.</p>
 </td>
         </tr>
         <tr id="OfferStorage.target">
