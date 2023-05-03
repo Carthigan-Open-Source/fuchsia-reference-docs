@@ -146,6 +146,55 @@ in FIDL declarations.</p>
 
 &lt;EMPTY&gt;
 
+### ResolvedConfig  {#ResolvedConfig data-text="ResolvedConfig"}
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=145)*
+<p>A configuration that has been completely resolved by component manager.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="ResolvedConfig.fields">
+            <td><code>fields</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ResolvedConfigField'>ResolvedConfigField</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="ResolvedConfig.checksum">
+            <td><code>checksum</code></td>
+            <td>
+                <code><a class='link' href='#ConfigChecksum'>ConfigChecksum</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ResolvedConfigField  {#ResolvedConfigField data-text="ResolvedConfigField"}
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=151)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="ResolvedConfigField.key">
+            <td><code>key</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="ResolvedConfigField.value">
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#ConfigValue'>ConfigValue</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### SelfRef  {#SelfRef data-text="SelfRef"}
 *Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=23)*
 <p>A reference to the component itself.</p>
@@ -792,6 +841,56 @@ against this layout at build time and run time.</p>
                 <code><a class='link' href='#ConfigValueSource'>ConfigValueSource</a></code>
             </td>
             <td><p>(Required) Strategy used to resolve config values.</p>
+</td>
+        </tr>
+</table>
+
+### ConfigValueSpec  {#ConfigValueSpec data-text="ConfigValueSpec"}
+
+
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=139)*
+<p>An individual configuration value. It is matched against a specific configuration field based
+on its offset within <code>ValuesData.values</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ConfigValueSpec.value">
+<td><h3 id="ConfigValueSpec.value" class="add-link hide-from-toc">1</h3></td>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#ConfigValue'>ConfigValue</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### ConfigValuesData  {#ConfigValuesData data-text="ConfigValuesData"}
+
+
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=128)*
+<p>Contents of the configuration value file. Defines the base values for a component's config.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ConfigValuesData.values">
+<td><h3 id="ConfigValuesData.values" class="add-link hide-from-toc">1</h3></td>
+            <td><code>values</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ConfigValueSpec'>ConfigValueSpec</a>&gt;</code>
+            </td>
+            <td><p>The concrete values for the component's configuration.</p>
+</td>
+        </tr>
+        <tr id="ConfigValuesData.checksum">
+<td><h3 id="ConfigValuesData.checksum" class="add-link hide-from-toc">2</h3></td>
+            <td><code>checksum</code></td>
+            <td>
+                <code><a class='link' href='#ConfigChecksum'>ConfigChecksum</a></code>
+            </td>
+            <td><p>A SHA-256 checksum of the configuration schema. Must match the checksum in the component
+manifest and config parser library used to resolve the final configuration.</p>
 </td>
         </tr>
 </table>
@@ -2647,6 +2746,119 @@ Two configuration interfaces are the same if their checksums are the same.</p>
         </tr>
 </table>
 
+### ConfigSingleValue [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConfigSingleValue data-text="ConfigSingleValue"}
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=98)*
+<p>A single configuration value.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ConfigSingleValue.bool">
+<td><h3 id="ConfigSingleValue.bool" class="add-link hide-from-toc">1</h3></td>
+            <td><code>bool</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConfigSingleValue.uint8">
+<td><h3 id="ConfigSingleValue.uint8" class="add-link hide-from-toc">2</h3></td>
+            <td><code>uint8</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConfigSingleValue.uint16">
+<td><h3 id="ConfigSingleValue.uint16" class="add-link hide-from-toc">3</h3></td>
+            <td><code>uint16</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConfigSingleValue.uint32">
+<td><h3 id="ConfigSingleValue.uint32" class="add-link hide-from-toc">4</h3></td>
+            <td><code>uint32</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConfigSingleValue.uint64">
+<td><h3 id="ConfigSingleValue.uint64" class="add-link hide-from-toc">5</h3></td>
+            <td><code>uint64</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConfigSingleValue.int8">
+<td><h3 id="ConfigSingleValue.int8" class="add-link hide-from-toc">6</h3></td>
+            <td><code>int8</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConfigSingleValue.int16">
+<td><h3 id="ConfigSingleValue.int16" class="add-link hide-from-toc">7</h3></td>
+            <td><code>int16</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConfigSingleValue.int32">
+<td><h3 id="ConfigSingleValue.int32" class="add-link hide-from-toc">8</h3></td>
+            <td><code>int32</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConfigSingleValue.int64">
+<td><h3 id="ConfigSingleValue.int64" class="add-link hide-from-toc">9</h3></td>
+            <td><code>int64</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConfigSingleValue.string">
+<td><h3 id="ConfigSingleValue.string" class="add-link hide-from-toc">10</h3></td>
+            <td><code>string</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### ConfigValue [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConfigValue data-text="ConfigValue"}
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=91)*
+<p>A configuration value which can be provided to a component.</p>
+<p>Used both for storing configuration at-rest and in runtime configuration APIs.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ConfigValue.single">
+<td><h3 id="ConfigValue.single" class="add-link hide-from-toc">1</h3></td>
+            <td><code>single</code></td>
+            <td>
+                <code><a class='link' href='#ConfigSingleValue'>ConfigSingleValue</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConfigValue.vector">
+<td><h3 id="ConfigValue.vector" class="add-link hide-from-toc">2</h3></td>
+            <td><code>vector</code></td>
+            <td>
+                <code><a class='link' href='#ConfigVectorValue'>ConfigVectorValue</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### ConfigValueSource [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConfigValueSource data-text="ConfigValueSource"}
 *Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=33)*
 <p>Strategies available for resolving configuration values.</p>
@@ -2660,6 +2872,94 @@ Two configuration interfaces are the same if their checksums are the same.</p>
             </td>
             <td><p>(Required) The path within the component's package at which to find config value files.</p>
 </td>
+        </tr>
+</table>
+
+### ConfigVectorValue [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConfigVectorValue data-text="ConfigVectorValue"}
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=113)*
+<p>A vector configuration value.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ConfigVectorValue.bool_vector">
+<td><h3 id="ConfigVectorValue.bool_vector" class="add-link hide-from-toc">1</h3></td>
+            <td><code>bool_vector</code></td>
+            <td>
+                <code>vector&lt;bool&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConfigVectorValue.uint8_vector">
+<td><h3 id="ConfigVectorValue.uint8_vector" class="add-link hide-from-toc">2</h3></td>
+            <td><code>uint8_vector</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConfigVectorValue.uint16_vector">
+<td><h3 id="ConfigVectorValue.uint16_vector" class="add-link hide-from-toc">3</h3></td>
+            <td><code>uint16_vector</code></td>
+            <td>
+                <code>vector&lt;uint16&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConfigVectorValue.uint32_vector">
+<td><h3 id="ConfigVectorValue.uint32_vector" class="add-link hide-from-toc">4</h3></td>
+            <td><code>uint32_vector</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConfigVectorValue.uint64_vector">
+<td><h3 id="ConfigVectorValue.uint64_vector" class="add-link hide-from-toc">5</h3></td>
+            <td><code>uint64_vector</code></td>
+            <td>
+                <code>vector&lt;uint64&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConfigVectorValue.int8_vector">
+<td><h3 id="ConfigVectorValue.int8_vector" class="add-link hide-from-toc">6</h3></td>
+            <td><code>int8_vector</code></td>
+            <td>
+                <code>vector&lt;int8&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConfigVectorValue.int16_vector">
+<td><h3 id="ConfigVectorValue.int16_vector" class="add-link hide-from-toc">7</h3></td>
+            <td><code>int16_vector</code></td>
+            <td>
+                <code>vector&lt;int16&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConfigVectorValue.int32_vector">
+<td><h3 id="ConfigVectorValue.int32_vector" class="add-link hide-from-toc">8</h3></td>
+            <td><code>int32_vector</code></td>
+            <td>
+                <code>vector&lt;int32&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConfigVectorValue.int64_vector">
+<td><h3 id="ConfigVectorValue.int64_vector" class="add-link hide-from-toc">9</h3></td>
+            <td><code>int64_vector</code></td>
+            <td>
+                <code>vector&lt;int64&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConfigVectorValue.string_vector">
+<td><h3 id="ConfigVectorValue.string_vector" class="add-link hide-from-toc">10</h3></td>
+            <td><code>string_vector</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
