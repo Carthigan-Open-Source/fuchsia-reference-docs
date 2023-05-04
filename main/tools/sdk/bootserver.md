@@ -29,6 +29,7 @@ __options:__
   --board_name <name>      name of the board files are meant for
   --boot <file>            use the supplied file as a kernel
   --fvm <file>             use the supplied file as a sparse FVM image (up to 4 times)
+  --fxfs <file>            use the supplied file as an Fxfs image
   --bootloader <file>      use the supplied file as a BOOTLOADER image
   --firmware <file>        use the supplied file as a FIRMWARE image of default type
   --firmware-<type> <file> use the supplied file as a FIRMWARE image of the given type
