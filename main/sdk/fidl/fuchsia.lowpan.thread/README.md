@@ -160,7 +160,7 @@ does not support this protocol.</li>
 
 
 ## Feature {#Feature}
-*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=53)*
+*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=77)*
 <p>Protocol for fetching and updating the OpenThread feature configuration
 for a specific LoWPAN interface.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
@@ -218,7 +218,7 @@ interface.</p>
 &lt;EMPTY&gt;
 
 ## FeatureConnector {#FeatureConnector}
-*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=27)*
+*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=51)*
 <p>Protocol for connecting to <a class='link' href='#Feature'>Feature</a> on a LoWPAN device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -385,13 +385,70 @@ key and key/value separator byte.</p>
 </table>
 
 
+## **ENUMS**
+
+### DetailedLoggingLevel [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DetailedLoggingLevel data-text="DetailedLoggingLevel"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=9)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="DetailedLoggingLevel.LOWPAN_LOG_UNSPECIFIED">
+<td><h3 id="DetailedLoggingLevel.LOWPAN_LOG_UNSPECIFIED" class="add-link hide-from-toc">LOWPAN_LOG_UNSPECIFIED</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="DetailedLoggingLevel.LOWPAN_LOG_EMERG">
+<td><h3 id="DetailedLoggingLevel.LOWPAN_LOG_EMERG" class="add-link hide-from-toc">LOWPAN_LOG_EMERG</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="DetailedLoggingLevel.LOWPAN_LOG_ALERT">
+<td><h3 id="DetailedLoggingLevel.LOWPAN_LOG_ALERT" class="add-link hide-from-toc">LOWPAN_LOG_ALERT</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="DetailedLoggingLevel.LOWPAN_LOG_CRIT">
+<td><h3 id="DetailedLoggingLevel.LOWPAN_LOG_CRIT" class="add-link hide-from-toc">LOWPAN_LOG_CRIT</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="DetailedLoggingLevel.LOWPAN_LOG_ERR">
+<td><h3 id="DetailedLoggingLevel.LOWPAN_LOG_ERR" class="add-link hide-from-toc">LOWPAN_LOG_ERR</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+        <tr id="DetailedLoggingLevel.LOWPAN_LOG_WARNING">
+<td><h3 id="DetailedLoggingLevel.LOWPAN_LOG_WARNING" class="add-link hide-from-toc">LOWPAN_LOG_WARNING</h3></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr>
+        <tr id="DetailedLoggingLevel.LOWPAN_LOG_NOTICE">
+<td><h3 id="DetailedLoggingLevel.LOWPAN_LOG_NOTICE" class="add-link hide-from-toc">LOWPAN_LOG_NOTICE</h3></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr>
+        <tr id="DetailedLoggingLevel.LOWPAN_LOG_INFO">
+<td><h3 id="DetailedLoggingLevel.LOWPAN_LOG_INFO" class="add-link hide-from-toc">LOWPAN_LOG_INFO</h3></td>
+            <td><code>7</code></td>
+            <td></td>
+        </tr>
+        <tr id="DetailedLoggingLevel.LOWPAN_LOG_DEBUG">
+<td><h3 id="DetailedLoggingLevel.LOWPAN_LOG_DEBUG" class="add-link hide-from-toc">LOWPAN_LOG_DEBUG</h3></td>
+            <td><code>8</code></td>
+            <td></td>
+        </tr>
+</table>
+
 
 ## **TABLES**
 
 ### FeatureConfig  {#FeatureConfig data-text="FeatureConfig"}
 
 
-*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=13)*
+*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=26)*
 <p>OpenThread feature configuration.</p>
 <p>This table describes what OpenThread features are enabled or disabled
 for a given interface. See the <a class='link' href='#Feature'>Feature</a> protocol for more information.</p>
@@ -424,6 +481,29 @@ for a given interface. See the <a class='link' href='#Feature'>Feature</a> proto
                 <code>bool</code>
             </td>
             <td><p>Determines if SRP replication is enabled or disabled.</p>
+</td>
+        </tr>
+        <tr id="FeatureConfig.detailed_logging_enabled">
+<td><h3 id="FeatureConfig.detailed_logging_enabled" class="add-link hide-from-toc">4</h3></td>
+            <td><code>detailed_logging_enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Determines if detailed logging is enabled. If set to
+false, default logging level set in config file should
+be used in lowpan-ot-driver.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+</td>
+        </tr>
+        <tr id="FeatureConfig.detailed_logging_level">
+<td><h3 id="FeatureConfig.detailed_logging_level" class="add-link hide-from-toc">5</h3></td>
+            <td><code>detailed_logging_level</code></td>
+            <td>
+                <code><a class='link' href='#DetailedLoggingLevel'>DetailedLoggingLevel</a></code>
+            </td>
+            <td><p>Set target log level. The value will be used only if
+<code>detailed_logging_enabled</code> is set to true.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 </td>
         </tr>
 </table>
