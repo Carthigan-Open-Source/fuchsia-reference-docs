@@ -450,41 +450,6 @@ should not return more than necessary.</li>
         </tr>
 </table>
 
-### GetExtendedAttribute {#Directory.GetExtendedAttribute}
-
-<p>Get the value associated with the given attribute <code>name</code> for this node.</p>
-<p>Attribute names have a maximum length of MAX_ATTRIBUTE_NAME. No
-particular structure is imposed on them.</p>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Directory.GetExtendedAttribute_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeName'>ExtendedAttributeName</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Directory.GetExtendedAttribute_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_GetExtendedAttribute_Result'>Node2_GetExtendedAttribute_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### GetFlags {#Directory.GetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
@@ -597,31 +562,6 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
             </td>
         </tr>
 </table>
-
-### ListExtendedAttributes {#Directory.ListExtendedAttributes}
-
-<p>Creates an iterator over all the extended attribute names associated
-with this node. If an error occurs it is returned as an epitaph on the
-iterator request channel, and then the channel is closed.</p>
-<p>GetExtendedAttributes can be used with any of these names to retrieve
-the associated value.</p>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Directory.ListExtendedAttributes_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>iterator</code></td>
-            <td>
-                <code>server_end&lt;<a class='link' href='#ExtendedAttributeIterator'>ExtendedAttributeIterator</a>&gt;</code>
-            </td>
-        </tr>
-</table>
-
 
 ### OnOpen {#Directory.OnOpen}
 
@@ -885,40 +825,6 @@ directory contents by triggering name conflicts during file creation.</p>
         </tr>
 </table>
 
-### RemoveExtendedAttribute {#Directory.RemoveExtendedAttribute}
-
-<p>Remove the specified extended attribute.</p>
-<p>If the attribute doesn't exist, ZX_ERR_NOT_FOUND is returned.</p>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Directory.RemoveExtendedAttribute_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeName'>ExtendedAttributeName</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Directory.RemoveExtendedAttribute_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_RemoveExtendedAttribute_Result'>Node2_RemoveExtendedAttribute_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### Rename {#Directory.Rename}
 
 <p>Renames a node named <code>src</code> to the name <code>dst</code>, in a directory represented
@@ -1062,48 +968,6 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-        </tr>
-</table>
-
-### SetExtendedAttribute {#Directory.SetExtendedAttribute}
-
-<p>Set the value for the given attribute <code>name</code> to <code>value</code> for this node.</p>
-<p>The attribute name may exist, in which case the attribute is updated.
-If the attribute doesn't exist, it is created. The name should have no
-null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Directory.SetExtendedAttribute_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeName'>ExtendedAttributeName</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeValue'>ExtendedAttributeValue</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Directory.SetExtendedAttribute_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_SetExtendedAttribute_Result'>Node2_SetExtendedAttribute_Result</a></code>
             </td>
         </tr>
 </table>
@@ -2122,66 +1986,6 @@ should not return more than necessary.</li>
         </tr>
 </table>
 
-### GetExtendedAttribute {#Directory2.GetExtendedAttribute}
-
-<p>Get the value associated with the given attribute <code>name</code> for this node.</p>
-<p>Attribute names have a maximum length of MAX_ATTRIBUTE_NAME. No
-particular structure is imposed on them.</p>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Directory2.GetExtendedAttribute_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeName'>ExtendedAttributeName</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Directory2.GetExtendedAttribute_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_GetExtendedAttribute_Result'>Node2_GetExtendedAttribute_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### ListExtendedAttributes {#Directory2.ListExtendedAttributes}
-
-<p>Creates an iterator over all the extended attribute names associated
-with this node. If an error occurs it is returned as an epitaph on the
-iterator request channel, and then the channel is closed.</p>
-<p>GetExtendedAttributes can be used with any of these names to retrieve
-the associated value.</p>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Directory2.ListExtendedAttributes_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>iterator</code></td>
-            <td>
-                <code>server_end&lt;<a class='link' href='#ExtendedAttributeIterator'>ExtendedAttributeIterator</a>&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
 ### OnRepresentation {#Directory2.OnRepresentation}
 
 <p>An event produced eagerly by the server if requested by
@@ -2278,40 +2082,6 @@ what is allowed.</li>
         </tr>
 </table>
 
-### RemoveExtendedAttribute {#Directory2.RemoveExtendedAttribute}
-
-<p>Remove the specified extended attribute.</p>
-<p>If the attribute doesn't exist, ZX_ERR_NOT_FOUND is returned.</p>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Directory2.RemoveExtendedAttribute_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeName'>ExtendedAttributeName</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Directory2.RemoveExtendedAttribute_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_RemoveExtendedAttribute_Result'>Node2_RemoveExtendedAttribute_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### Rename {#Directory2.Rename}
 
 <p>Renames a node named <code>src</code> to the name <code>dst</code>, in a directory represented
@@ -2395,48 +2165,6 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
         </tr>
 </table>
 
-
-### SetExtendedAttribute {#Directory2.SetExtendedAttribute}
-
-<p>Set the value for the given attribute <code>name</code> to <code>value</code> for this node.</p>
-<p>The attribute name may exist, in which case the attribute is updated.
-If the attribute doesn't exist, it is created. The name should have no
-null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Directory2.SetExtendedAttribute_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeName'>ExtendedAttributeName</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeValue'>ExtendedAttributeValue</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Directory2.SetExtendedAttribute_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_SetExtendedAttribute_Result'>Node2_SetExtendedAttribute_Result</a></code>
-            </td>
-        </tr>
-</table>
 
 ### Sync {#Directory2.Sync}
 
@@ -2616,36 +2344,6 @@ path to the entry the event is refering to. It will be empty if
 the event isn't referencing a particular entry (e.g. for the
 <code>IDLE</code> event).</p>
 
-
-## ExtendedAttributeIterator {#ExtendedAttributeIterator}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=321)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-### GetNext {#ExtendedAttributeIterator.GetNext}
-
-<p>Get the next chunk of extended attribute names. If this is the last
-chunk, last will be true, and the channel will be closed after the
-call.</p>
-
-
-
-#### Request {#ExtendedAttributeIterator.GetNext_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#ExtendedAttributeIterator.GetNext_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeIterator_GetNext_Result'>ExtendedAttributeIterator_GetNext_Result</a></code>
-            </td>
-        </tr>
-</table>
 
 ## File {#File}
 *Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=54)*
@@ -2946,41 +2644,6 @@ implementation is free to choose the semantics of the returned VMO.</p>
         </tr>
 </table>
 
-### GetExtendedAttribute {#File.GetExtendedAttribute}
-
-<p>Get the value associated with the given attribute <code>name</code> for this node.</p>
-<p>Attribute names have a maximum length of MAX_ATTRIBUTE_NAME. No
-particular structure is imposed on them.</p>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#File.GetExtendedAttribute_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeName'>ExtendedAttributeName</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File.GetExtendedAttribute_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_GetExtendedAttribute_Result'>Node2_GetExtendedAttribute_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### GetFlags {#File.GetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
@@ -3010,31 +2673,6 @@ particular structure is imposed on them.</p>
             </td>
         </tr>
 </table>
-
-### ListExtendedAttributes {#File.ListExtendedAttributes}
-
-<p>Creates an iterator over all the extended attribute names associated
-with this node. If an error occurs it is returned as an epitaph on the
-iterator request channel, and then the channel is closed.</p>
-<p>GetExtendedAttributes can be used with any of these names to retrieve
-the associated value.</p>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#File.ListExtendedAttributes_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>iterator</code></td>
-            <td>
-                <code>server_end&lt;<a class='link' href='#ExtendedAttributeIterator'>ExtendedAttributeIterator</a>&gt;</code>
-            </td>
-        </tr>
-</table>
-
 
 ### OnOpen {#File.OnOpen}
 
@@ -3244,40 +2882,6 @@ read access without actually reading anything, and return an empty
         </tr>
 </table>
 
-### RemoveExtendedAttribute {#File.RemoveExtendedAttribute}
-
-<p>Remove the specified extended attribute.</p>
-<p>If the attribute doesn't exist, ZX_ERR_NOT_FOUND is returned.</p>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#File.RemoveExtendedAttribute_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeName'>ExtendedAttributeName</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File.RemoveExtendedAttribute_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_RemoveExtendedAttribute_Result'>Node2_RemoveExtendedAttribute_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### Reopen {#File.Reopen}
 
 <p>Creates another connection to the same node.</p>
@@ -3421,48 +3025,6 @@ of the file.</li>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-        </tr>
-</table>
-
-### SetExtendedAttribute {#File.SetExtendedAttribute}
-
-<p>Set the value for the given attribute <code>name</code> to <code>value</code> for this node.</p>
-<p>The attribute name may exist, in which case the attribute is updated.
-If the attribute doesn't exist, it is created. The name should have no
-null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#File.SetExtendedAttribute_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeName'>ExtendedAttributeName</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeValue'>ExtendedAttributeValue</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File.SetExtendedAttribute_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_SetExtendedAttribute_Result'>Node2_SetExtendedAttribute_Result</a></code>
             </td>
         </tr>
 </table>
@@ -3861,41 +3423,6 @@ should not return more than necessary.</li>
         </tr>
 </table>
 
-### GetExtendedAttribute {#Node.GetExtendedAttribute}
-
-<p>Get the value associated with the given attribute <code>name</code> for this node.</p>
-<p>Attribute names have a maximum length of MAX_ATTRIBUTE_NAME. No
-particular structure is imposed on them.</p>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Node.GetExtendedAttribute_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeName'>ExtendedAttributeName</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Node.GetExtendedAttribute_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_GetExtendedAttribute_Result'>Node2_GetExtendedAttribute_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### GetFlags {#Node.GetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
@@ -3925,31 +3452,6 @@ particular structure is imposed on them.</p>
             </td>
         </tr>
 </table>
-
-### ListExtendedAttributes {#Node.ListExtendedAttributes}
-
-<p>Creates an iterator over all the extended attribute names associated
-with this node. If an error occurs it is returned as an epitaph on the
-iterator request channel, and then the channel is closed.</p>
-<p>GetExtendedAttributes can be used with any of these names to retrieve
-the associated value.</p>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Node.ListExtendedAttributes_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>iterator</code></td>
-            <td>
-                <code>server_end&lt;<a class='link' href='#ExtendedAttributeIterator'>ExtendedAttributeIterator</a>&gt;</code>
-            </td>
-        </tr>
-</table>
-
 
 ### OnOpen {#Node.OnOpen}
 
@@ -4062,40 +3564,6 @@ an optimization to avoid an additional round trip.</p>
         </tr>
 </table>
 
-### RemoveExtendedAttribute {#Node.RemoveExtendedAttribute}
-
-<p>Remove the specified extended attribute.</p>
-<p>If the attribute doesn't exist, ZX_ERR_NOT_FOUND is returned.</p>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Node.RemoveExtendedAttribute_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeName'>ExtendedAttributeName</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Node.RemoveExtendedAttribute_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_RemoveExtendedAttribute_Result'>Node2_RemoveExtendedAttribute_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### Reopen {#Node.Reopen}
 
 <p>Creates another connection to the same node.</p>
@@ -4156,48 +3624,6 @@ an optimization to avoid an additional round trip.</p>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-        </tr>
-</table>
-
-### SetExtendedAttribute {#Node.SetExtendedAttribute}
-
-<p>Set the value for the given attribute <code>name</code> to <code>value</code> for this node.</p>
-<p>The attribute name may exist, in which case the attribute is updated.
-If the attribute doesn't exist, it is created. The name should have no
-null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Node.SetExtendedAttribute_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeName'>ExtendedAttributeName</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeValue'>ExtendedAttributeValue</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Node.SetExtendedAttribute_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_SetExtendedAttribute_Result'>Node2_SetExtendedAttribute_Result</a></code>
             </td>
         </tr>
 </table>
@@ -4541,7 +3967,7 @@ Supported flags which can be turned on / off:</p>
 </table>
 
 ## Node2 {#Node2}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=61)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=33)*
 <p>Node defines the minimal protocol for entities which can be accessed
 in a filesystem.</p>
 
@@ -4642,66 +4068,6 @@ should not return more than necessary.</li>
         </tr>
 </table>
 
-### GetExtendedAttribute {#Node2.GetExtendedAttribute}
-
-<p>Get the value associated with the given attribute <code>name</code> for this node.</p>
-<p>Attribute names have a maximum length of MAX_ATTRIBUTE_NAME. No
-particular structure is imposed on them.</p>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Node2.GetExtendedAttribute_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeName'>ExtendedAttributeName</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Node2.GetExtendedAttribute_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_GetExtendedAttribute_Result'>Node2_GetExtendedAttribute_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### ListExtendedAttributes {#Node2.ListExtendedAttributes}
-
-<p>Creates an iterator over all the extended attribute names associated
-with this node. If an error occurs it is returned as an epitaph on the
-iterator request channel, and then the channel is closed.</p>
-<p>GetExtendedAttributes can be used with any of these names to retrieve
-the associated value.</p>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Node2.ListExtendedAttributes_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>iterator</code></td>
-            <td>
-                <code>server_end&lt;<a class='link' href='#ExtendedAttributeIterator'>ExtendedAttributeIterator</a>&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
 ### OnRepresentation {#Node2.OnRepresentation}
 
 <p>An event produced eagerly by the server if requested by
@@ -4756,40 +4122,6 @@ an optimization to avoid an additional round trip.</p>
         </tr>
 </table>
 
-### RemoveExtendedAttribute {#Node2.RemoveExtendedAttribute}
-
-<p>Remove the specified extended attribute.</p>
-<p>If the attribute doesn't exist, ZX_ERR_NOT_FOUND is returned.</p>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Node2.RemoveExtendedAttribute_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeName'>ExtendedAttributeName</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Node2.RemoveExtendedAttribute_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_RemoveExtendedAttribute_Result'>Node2_RemoveExtendedAttribute_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### Reopen {#Node2.Reopen}
 
 <p>Creates another connection to the same node.</p>
@@ -4814,48 +4146,6 @@ an optimization to avoid an additional round trip.</p>
         </tr>
 </table>
 
-
-### SetExtendedAttribute {#Node2.SetExtendedAttribute}
-
-<p>Set the value for the given attribute <code>name</code> to <code>value</code> for this node.</p>
-<p>The attribute name may exist, in which case the attribute is updated.
-If the attribute doesn't exist, it is created. The name should have no
-null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Node2.SetExtendedAttribute_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeName'>ExtendedAttributeName</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeValue'>ExtendedAttributeValue</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Node2.SetExtendedAttribute_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_SetExtendedAttribute_Result'>Node2_SetExtendedAttribute_Result</a></code>
-            </td>
-        </tr>
-</table>
 
 ### Sync {#Node2.Sync}
 
@@ -5221,41 +4511,6 @@ should not return more than necessary.</li>
         </tr>
 </table>
 
-### GetExtendedAttribute {#Symlink.GetExtendedAttribute}
-
-<p>Get the value associated with the given attribute <code>name</code> for this node.</p>
-<p>Attribute names have a maximum length of MAX_ATTRIBUTE_NAME. No
-particular structure is imposed on them.</p>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Symlink.GetExtendedAttribute_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeName'>ExtendedAttributeName</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Symlink.GetExtendedAttribute_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_GetExtendedAttribute_Result'>Node2_GetExtendedAttribute_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### GetFlags {#Symlink.GetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
@@ -5285,31 +4540,6 @@ particular structure is imposed on them.</p>
             </td>
         </tr>
 </table>
-
-### ListExtendedAttributes {#Symlink.ListExtendedAttributes}
-
-<p>Creates an iterator over all the extended attribute names associated
-with this node. If an error occurs it is returned as an epitaph on the
-iterator request channel, and then the channel is closed.</p>
-<p>GetExtendedAttributes can be used with any of these names to retrieve
-the associated value.</p>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Symlink.ListExtendedAttributes_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>iterator</code></td>
-            <td>
-                <code>server_end&lt;<a class='link' href='#ExtendedAttributeIterator'>ExtendedAttributeIterator</a>&gt;</code>
-            </td>
-        </tr>
-</table>
-
 
 ### OnOpen {#Symlink.OnOpen}
 
@@ -5422,40 +4652,6 @@ an optimization to avoid an additional round trip.</p>
         </tr>
 </table>
 
-### RemoveExtendedAttribute {#Symlink.RemoveExtendedAttribute}
-
-<p>Remove the specified extended attribute.</p>
-<p>If the attribute doesn't exist, ZX_ERR_NOT_FOUND is returned.</p>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Symlink.RemoveExtendedAttribute_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeName'>ExtendedAttributeName</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Symlink.RemoveExtendedAttribute_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_RemoveExtendedAttribute_Result'>Node2_RemoveExtendedAttribute_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### Reopen {#Symlink.Reopen}
 
 <p>Creates another connection to the same node.</p>
@@ -5516,48 +4712,6 @@ an optimization to avoid an additional round trip.</p>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-        </tr>
-</table>
-
-### SetExtendedAttribute {#Symlink.SetExtendedAttribute}
-
-<p>Set the value for the given attribute <code>name</code> to <code>value</code> for this node.</p>
-<p>The attribute name may exist, in which case the attribute is updated.
-If the attribute doesn't exist, it is created. The name should have no
-null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Symlink.SetExtendedAttribute_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeName'>ExtendedAttributeName</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeValue'>ExtendedAttributeValue</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Symlink.SetExtendedAttribute_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_SetExtendedAttribute_Result'>Node2_SetExtendedAttribute_Result</a></code>
             </td>
         </tr>
 </table>
@@ -5806,29 +4960,6 @@ implementations should leave the corresponding field absent.</p>
 *Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=119)*
 
 &lt;EMPTY&gt;
-
-### ExtendedAttributeIterator_GetNext_Response  {#ExtendedAttributeIterator_GetNext_Response data-text="ExtendedAttributeIterator_GetNext_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=326)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="ExtendedAttributeIterator_GetNext_Response.attributes">
-            <td><code>attributes</code></td>
-            <td>
-                <code>vector&lt;vector&lt;uint8&gt;&gt;[128]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="ExtendedAttributeIterator_GetNext_Response.last">
-            <td><code>last</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### FileObject [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FileObject data-text="FileObject"}
 *Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=103)*
@@ -6084,23 +5215,13 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
         </tr>
 </table>
 
-### Node2_RemoveExtendedAttribute_Response  {#Node2_RemoveExtendedAttribute_Response data-text="Node2_RemoveExtendedAttribute_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=317)*
-
-&lt;EMPTY&gt;
-
-### Node2_SetExtendedAttribute_Response  {#Node2_SetExtendedAttribute_Response data-text="Node2_SetExtendedAttribute_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=305)*
-
-&lt;EMPTY&gt;
-
 ### Node2_Sync_Response  {#Node2_Sync_Response data-text="Node2_Sync_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=262)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=234)*
 
 &lt;EMPTY&gt;
 
 ### Node2_UpdateAttributes_Response  {#Node2_UpdateAttributes_Response data-text="Node2_UpdateAttributes_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=250)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=222)*
 
 &lt;EMPTY&gt;
 
@@ -6176,7 +5297,7 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### NodeAttributes2  {#NodeAttributes2 data-text="NodeAttributes2"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=214)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=186)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -6480,7 +5601,7 @@ method until the requested lock can be acquired.</p>
 ### ConnectionInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ConnectionInfo data-text="ConnectionInfo"}
 
 
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=46)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=18)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6503,7 +5624,7 @@ right on a file connection, but the file itself does not have the
 ### ConnectorInfo  {#ConnectorInfo data-text="ConnectorInfo"}
 
 
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=127)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=99)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6567,7 +5688,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 ### DirectoryInfo  {#DirectoryInfo data-text="DirectoryInfo"}
 
 
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=134)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=106)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6663,7 +5784,7 @@ operations in the <a class='link' href='#File'>File</a> protocol.</p>
 ### ImmutableNodeAttributes  {#ImmutableNodeAttributes data-text="ImmutableNodeAttributes"}
 
 
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=218)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=190)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6730,7 +5851,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 ### MutableNodeAttributes  {#MutableNodeAttributes data-text="MutableNodeAttributes"}
 
 
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=37)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=9)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6869,7 +5990,7 @@ connection.</p>
 ### RightsRequest  {#RightsRequest data-text="RightsRequest"}
 
 
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=71)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=43)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -7064,54 +6185,6 @@ connection.</p>
         </tr>
 </table>
 
-### ExtendedAttributeIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ExtendedAttributeIterator_GetNext_Result data-text="ExtendedAttributeIterator_GetNext_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=326)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="ExtendedAttributeIterator_GetNext_Result.response">
-<td><h3 id="ExtendedAttributeIterator_GetNext_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeIterator_GetNext_Response'>ExtendedAttributeIterator_GetNext_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="ExtendedAttributeIterator_GetNext_Result.err">
-<td><h3 id="ExtendedAttributeIterator_GetNext_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### ExtendedAttributeValue [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ExtendedAttributeValue data-text="ExtendedAttributeValue"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=32)*
-<p>The value type for an extended attribute. If the value is less than 32768
-bytes, then it is included inline. Values larger than this size are written
-into a vmo buffer.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="ExtendedAttributeValue.bytes">
-<td><h3 id="ExtendedAttributeValue.bytes" class="add-link hide-from-toc">1</h3></td>
-            <td><code>bytes</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[32768]</code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="ExtendedAttributeValue.buffer">
-<td><h3 id="ExtendedAttributeValue.buffer" class="add-link hide-from-toc">2</h3></td>
-            <td><code>buffer</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### File_GetBackingMemory_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File_GetBackingMemory_Result data-text="File_GetBackingMemory_Result"}
 *Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=211)*
 <table>
@@ -7223,7 +6296,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node2_GetAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_GetAttributes_Result data-text="Node2_GetAttributes_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=214)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=186)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_GetAttributes_Result.response">
@@ -7244,74 +6317,8 @@ into a vmo buffer.</p>
         </tr>
 </table>
 
-### Node2_GetExtendedAttribute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Node2_GetExtendedAttribute_Result data-text="Node2_GetExtendedAttribute_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=290)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Node2_GetExtendedAttribute_Result.response">
-<td><h3 id="Node2_GetExtendedAttribute_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#ExtendedAttributeValue'>ExtendedAttributeValue</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Node2_GetExtendedAttribute_Result.err">
-<td><h3 id="Node2_GetExtendedAttribute_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### Node2_RemoveExtendedAttribute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_RemoveExtendedAttribute_Result data-text="Node2_RemoveExtendedAttribute_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=317)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Node2_RemoveExtendedAttribute_Result.response">
-<td><h3 id="Node2_RemoveExtendedAttribute_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Node2_RemoveExtendedAttribute_Response'>Node2_RemoveExtendedAttribute_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Node2_RemoveExtendedAttribute_Result.err">
-<td><h3 id="Node2_RemoveExtendedAttribute_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### Node2_SetExtendedAttribute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_SetExtendedAttribute_Result data-text="Node2_SetExtendedAttribute_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=305)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Node2_SetExtendedAttribute_Result.response">
-<td><h3 id="Node2_SetExtendedAttribute_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Node2_SetExtendedAttribute_Response'>Node2_SetExtendedAttribute_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Node2_SetExtendedAttribute_Result.err">
-<td><h3 id="Node2_SetExtendedAttribute_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### Node2_Sync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_Sync_Result data-text="Node2_Sync_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=262)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=234)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_Sync_Result.response">
@@ -7333,7 +6340,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node2_UpdateAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_UpdateAttributes_Result data-text="Node2_UpdateAttributes_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=250)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=222)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_UpdateAttributes_Result.response">
@@ -7420,7 +6427,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Representation [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Representation data-text="Representation"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=118)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=90)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Representation.connector">
@@ -7718,7 +6725,7 @@ by the 'flags' argument.</p>
 ### NodeAttributesQuery [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NodeAttributesQuery}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=189)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=161)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -8221,16 +7228,6 @@ Type: <code>uint32</code>
 from Readdir and GetAttr.</p>
 </td>
         </tr>
-        <tr id="MAX_ATTRIBUTE_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=11">MAX_ATTRIBUTE_NAME</a></td>
-                <td>
-                    <code>255</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td><p>The maximum size for an extended attribute name.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-</td>
-        </tr>
         <tr id="MAX_BUF">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=103">MAX_BUF</a></td>
                 <td>
@@ -8257,27 +7254,6 @@ This capacity is currently set somewhat arbitrarily.</p>
                 </td>
                 <td><code>uint64</code></td>
             <td></td>
-        </tr>
-        <tr id="MAX_INLINE_ATTRIBUTE_VALUE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=22">MAX_INLINE_ATTRIBUTE_VALUE</a></td>
-                <td>
-                    <code>32768</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td><p>The maximum size for an extended attribute value to be included inline.
-Values larger than this size are passed in a vmo.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-</td>
-        </tr>
-        <tr id="MAX_LIST_ATTRIBUTES_CHUNK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=26">MAX_LIST_ATTRIBUTES_CHUNK</a></td>
-                <td>
-                    <code>128</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td><p>The maximum size of a chunk in the ListExtendedAttributes iterator.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-</td>
         </tr>
         <tr id="MAX_NAME_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=25">MAX_NAME_LENGTH</a></td>
@@ -8377,7 +7353,7 @@ for a node type is to take 'mode', bitwise AND it with the
 </td>
         </tr>
         <tr id="NODE_PROTOCOL_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=57">NODE_PROTOCOL_NAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=29">NODE_PROTOCOL_NAME</a></td>
                     <td><code>fuchsia.io/Node</code></td>
                     <td><code>String</code></td>
             <td></td>
@@ -8440,16 +7416,6 @@ are supported by it.</p>
 <code>ZX_ERR_NOT_SUPPORTED</code> error.
 Note that if both the access denied and the not supported error conditions
 apply, the access denied case takes precedence.</p>
-</td>
-        </tr>
-        <tr id="ExtendedAttributeName">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=17">ExtendedAttributeName</a></td>
-            <td>
-                <code>vector</code>[<code><a class='link' href='#MAX_ATTRIBUTE_NAME'>MAX_ATTRIBUTE_NAME</a></code>]</td>
-            <td><p>The name of an extended attribute. It can not contain any null bytes. Other
-than that and the maximum size, no particular structure is imposed on the
-name.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
         <tr id="Id">
