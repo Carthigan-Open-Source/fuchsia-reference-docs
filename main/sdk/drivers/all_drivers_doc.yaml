@@ -3513,16 +3513,6 @@ drivers_documentation:
   manufacturer: ARM
   models:
   - generic
-  name: libmsd_arm_dfv2
-  path: //src/graphics/drivers/msd-arm-mali
-  short_description: Magma Service Driver for ARM Mali - DFv2 version
-  supported_system_configurations: []
-- areas:
-  - Graphics
-  families: []
-  manufacturer: ARM
-  models:
-  - generic
   name: libmsd_arm_rebind
   path: //src/graphics/drivers/msd-arm-mali
   short_description: Magma Service Driver for ARM Mali
