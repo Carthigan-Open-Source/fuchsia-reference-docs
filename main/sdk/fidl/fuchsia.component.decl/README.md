@@ -71,7 +71,7 @@ a component declaration. Optional.</p>
 </table>
 
 ### ConfigType  {#ConfigType data-text="ConfigType"}
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=50)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=54)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -147,7 +147,7 @@ in FIDL declarations.</p>
 &lt;EMPTY&gt;
 
 ### ResolvedConfig  {#ResolvedConfig data-text="ResolvedConfig"}
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=145)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=156)*
 <p>A configuration that has been completely resolved by component manager.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
@@ -172,7 +172,7 @@ in FIDL declarations.</p>
 </table>
 
 ### ResolvedConfigField  {#ResolvedConfigField data-text="ResolvedConfigField"}
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=151)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=162)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
 <table>
@@ -294,7 +294,7 @@ capabilities.</p>
 ### ConfigTypeLayout [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConfigTypeLayout data-text="ConfigTypeLayout"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=60)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=64)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -806,6 +806,16 @@ This key will be used to match overrides.</p>
 against this layout at build time and run time.</p>
 </td>
         </tr>
+        <tr id="ConfigField.mutability">
+<td><h3 id="ConfigField.mutability" class="add-link hide-from-toc">3</h3></td>
+            <td><code>mutability</code></td>
+            <td>
+                <code><a class='link' href='#ConfigMutability'>ConfigMutability</a></code>
+            </td>
+            <td><p>Allowed sources for runtime overrides of this field's value.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+</td>
+        </tr>
 </table>
 
 ### ConfigSchema  {#ConfigSchema data-text="ConfigSchema"}
@@ -848,7 +858,7 @@ against this layout at build time and run time.</p>
 ### ConfigValueSpec  {#ConfigValueSpec data-text="ConfigValueSpec"}
 
 
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=139)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=150)*
 <p>An individual configuration value. It is matched against a specific configuration field based
 on its offset within <code>ValuesData.values</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
@@ -868,7 +878,7 @@ on its offset within <code>ValuesData.values</code>.</p>
 ### ConfigValuesData  {#ConfigValuesData data-text="ConfigValuesData"}
 
 
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=128)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=139)*
 <p>Contents of the configuration value file. Defines the base values for a component's config.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
@@ -2747,7 +2757,7 @@ Two configuration interfaces are the same if their checksums are the same.</p>
 </table>
 
 ### ConfigSingleValue [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConfigSingleValue data-text="ConfigSingleValue"}
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=98)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=109)*
 <p>A single configuration value.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 <table>
@@ -2835,7 +2845,7 @@ Two configuration interfaces are the same if their checksums are the same.</p>
 </table>
 
 ### ConfigValue [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConfigValue data-text="ConfigValue"}
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=91)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=102)*
 <p>A configuration value which can be provided to a component.</p>
 <p>Used both for storing configuration at-rest and in runtime configuration APIs.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
@@ -2876,7 +2886,7 @@ Two configuration interfaces are the same if their checksums are the same.</p>
 </table>
 
 ### ConfigVectorValue [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConfigVectorValue data-text="ConfigVectorValue"}
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=113)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=124)*
 <p>A vector configuration value.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 <table>
@@ -3036,7 +3046,7 @@ runtime.</p>
 </table>
 
 ### LayoutConstraint [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LayoutConstraint data-text="LayoutConstraint"}
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=81)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=85)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="LayoutConstraint.max_size">
@@ -3050,7 +3060,7 @@ runtime.</p>
 </table>
 
 ### LayoutParameter [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LayoutParameter data-text="LayoutParameter"}
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=75)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=79)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="LayoutParameter.nested_type">
@@ -3271,6 +3281,25 @@ component.</p>
         </tr>
 </table>
 
+
+## **BITS**
+
+### ConfigMutability [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConfigMutability}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=93)*
+<p>Allowed sources for runtime overrides of a config field's value.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="ConfigMutability.PARENT">
+<td><h3 id="ConfigMutability.PARENT" class="add-link hide-from-toc">PARENT</h3></td>
+            <td>1</td>
+            <td><p>Allow parent components to provide overrides for the configuration field.</p>
+</td>
+        </tr>
+</table>
 
 
 ## **CONSTANTS**
