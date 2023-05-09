@@ -436,7 +436,7 @@ Inherited properties include any fields defined in <code>EnvironmentDecl</code>.
 ### OnTerminate [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OnTerminate data-text="OnTerminate"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=51)*
+*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=60)*
 <p>Describes the action to take if this component instance terminates
 unexpectedly.</p>
 
@@ -461,7 +461,7 @@ security policy.</p>
 ### StartupMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StartupMode data-text="StartupMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=40)*
+*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=49)*
 <p>Describes under what conditions the component may be started.</p>
 
 <table>
@@ -573,6 +573,19 @@ the <code>ComponentDecl</code> and it must contain only the following characters
             </td>
             <td><p>(Optional, defaults to <code>NONE</code>) The action to take if this component
 instance terminates unexpectedly.</p>
+</td>
+        </tr>
+        <tr id="Child.config_overrides">
+<td><h3 id="Child.config_overrides" class="add-link hide-from-toc">6</h3></td>
+            <td><code>config_overrides</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ConfigOverride'>ConfigOverride</a>&gt;</code>
+            </td>
+            <td><p>Configuration overrides to apply to the child's base configuration.</p>
+<p>For a configuration field to be overridden it must be marked as mutable by parent.</p>
+<p>Parents must pass <code>ConfigOverride</code> values which match the child's declared schema types
+exactly.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 </td>
         </tr>
 </table>
@@ -815,6 +828,33 @@ against this layout at build time and run time.</p>
             <td><p>Allowed sources for runtime overrides of this field's value.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 </td>
+        </tr>
+</table>
+
+### ConfigOverride  {#ConfigOverride data-text="ConfigOverride"}
+
+
+*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=72)*
+<p>A directive to override the value of a particular configuration field in the child.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ConfigOverride.key">
+<td><h3 id="ConfigOverride.key" class="add-link hide-from-toc">1</h3></td>
+            <td><code>key</code></td>
+            <td>
+                <code><a class='link' href='#ConfigKey'>ConfigKey</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConfigOverride.value">
+<td><h3 id="ConfigOverride.value" class="add-link hide-from-toc">2</h3></td>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#ConfigValue'>ConfigValue</a></code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
