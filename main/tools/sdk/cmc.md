@@ -17,8 +17,12 @@ USAGE:
     cmc [OPTIONS] <SUBCOMMAND>
 
 FLAGS:
-    -h, --help       Prints help information
-    -V, --version    Prints version information
+    -h, --help       
+            Prints help information
+
+    -V, --version    
+            Prints version information
+
 
 ```
 
@@ -26,7 +30,9 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-    -s, --stamp <stamp>    Stamp this file on success
+    -s, --stamp <stamp>    
+            Stamp this file on success
+
 
 ```
 
@@ -243,6 +249,8 @@ ARGS:
 
 cmc-merge 
 merge the listed cml or cmx files. Does NOT validate the resulting manifest.
+
+The semantics for merging are the same ones used for `include`: https://fuchsia.dev/reference/cml#include
 
 USAGE:
     cmc merge [OPTIONS] [FILE]...
