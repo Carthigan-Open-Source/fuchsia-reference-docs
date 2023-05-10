@@ -126,7 +126,7 @@ a ViewRef for that View.</p>
 </table>
 
 ## Flatland {#Flatland}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=430)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=424)*
 <p>Each Flatland instance contains a Graph, which consists of a set of objects, and the
 relationships between those objects. The client can specify a subset of those objects
 (specifically, the directed acyclic graph starting at the root transform) to be presented as
@@ -1246,7 +1246,7 @@ be set using this function.</p>
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1026)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1020)*
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
@@ -1697,7 +1697,7 @@ space. They are not gamma-corrected nor premultiplied.</p>
 </table>
 
 ### HitRegion  {#HitRegion data-text="HitRegion"}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=408)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=402)*
 <p>An interactive area of a View, placed in the coordinate space of a specific Transform.</p>
 
 <table>
@@ -1831,7 +1831,7 @@ queued more <a class='link' href='#Present'>Present</a>s than allowed.</p>
 ### HitTestInteraction [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HitTestInteraction data-text="HitTestInteraction"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=396)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=390)*
 <p>The kind of hit test interaction expected for a hit region.</p>
 
 <table>
@@ -2201,7 +2201,7 @@ coordinate system. The HiDPI-aware clients should scale this by <code>device_pix
 ### OnNextFrameBeginValues  {#OnNextFrameBeginValues data-text="OnNextFrameBeginValues"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=358)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=352)*
 <p>Fields that a client needs in order to produce its next frame, returned in
 <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a>. Each field is guaranteed to be  set and contain valid information.</p>
 
@@ -2277,11 +2277,28 @@ will execute the presented commands. Not signaling <code>acquire_fences</code> w
             <td>
                 <code>vector&lt;event&gt;[16]</code>
             </td>
-            <td><p>Flatland will signal all <code>release_fences</code> when the resources and shared buffers from this
-<a class='link' href='#Present'>Present</a> are no longer in use. Callers should not modify shared resources, such as
-BufferCollections, until after these fences are signaled.</p>
-<p>If an error occurs, release fences are not necessarily fired as Flatland can close the
-client's instance at any point.</p>
+            <td><p>Flatland will signal all <code>release_fences</code> when it is safe to reuse resources which no longer
+appear in the local scene graph at the time of the current <a class='link' href='#Present'>Present</a>.  At the latest, this
+will happen when the local scene graph (checkpointed at this <a class='link' href='#Present'>Present</a>) has been
+integrated into the global scene graph, and the global scene has been displayed on screen.</p>
+<p>(Under some circumstances, the fences may be signaled earlier, but clients do not need to
+worry about this: the fences will only be signaled when it is safe to reuse the associated
+resources).</p>
+<p>These fences are intended to manage the reuse of shared memory resources such as sysmem
+buffers.  For example, it is undesirable for the client to render into an image which is
+currently displayed on screen, because this may result in graphical artifacts such as
+tearing.</p>
+<p>It is up to the client to maintain the mapping between each fence and the resources which
+will become reusable when the fence is signaled.  A common strategy is to keep track of
+resources which were used by the previous <a class='link' href='#Present'>Present</a> but are no longer used by the current
+<a class='link' href='#Present'>Present</a>.  For example, if an image is removed from the scene by the current <a class='link' href='#Present'>Present</a>,
+the client would insert a fence here.  When the fence is later signaled, the client knows
+that it is safe to render into the image and insert it into the local scene graph in a
+subsequent <a class='link' href='#Present'>Present</a>.</p>
+<p>If an error occurs, Flatland may close the channel without signaling these fences.  Clients
+may immediately release shared buffers, but they should not immediately modify such buffers,
+because they may still be displayed on screen.  There is currently no good signal available
+to the client about when it is safe to reuse shared buffers.</p>
 <p>The default <code>release_fences</code> value is the empty vector.</p>
 </td>
         </tr>
@@ -2304,11 +2321,8 @@ it.</p>
             <td>
                 <code>vector&lt;event&gt;[16]</code>
             </td>
-            <td><p>Flatland will wait until all of a Flatland instance's <code>server_wait_fences</code> are ready before
-it will execute the presented commands. Not signaling <code>server_wait_fences</code> will block the
-current <a class='link' href='#Present'>Present</a> as well as the following ones even if their <code>server_wait_fences</code> are
-signaled.</p>
-<p>The default <code>server_wait_fences</code> value is the empty vector.</p>
+            <td><p>Unused.  Originally intended to be a renaming of <code>acquire_fences</code>, but was never hooked up.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div>
 </td>
         </tr>
         <tr id="PresentArgs.server_signal_fences">
@@ -2317,23 +2331,8 @@ signaled.</p>
             <td>
                 <code>vector&lt;event&gt;[16]</code>
             </td>
-            <td><p>(read this one carefully, it may be counter-intuitive)</p>
-<p>Flatland will signal all <code>server_signal_fences</code> when the resources and shared buffers from
-<em>the previous</em> <a class='link' href='#Present'>Present</a> are no longer in use. Callers should not modify shared resources,
-such as BufferCollections, until after these fences are signaled. Otherwise, there may be
-graphical artifacts such as tearing, caused by the client modifying content which is still
-visible on screen.</p>
-<p>The following example explains why the fences correspond to the previous frame's resources,
-not the current frame.  Consider an app which uses a separate image for a pop-up dialog,
-which will disappear immediately if the user taps elsewhere.  The app cannot tell whether
-the image will be removed next frame because, if this happens, it will be due to user input
-which has not yet occurred.  Since the image will probably continue to be presented next
-frame, it wouldn't make sense to provide a fence this frame.</p>
-<p>If an error occurs, Flatland may close the channel without signaling these fences.  Clients
-may immediately release shared buffers, but they should not immediately modify such buffers,
-because they may still be displayed on screen.  There is currently no good signal available
-to the client about when it is safe to reuse shared buffers.</p>
-<p>The default <code>server_signal_fences</code> value is the empty vector.</p>
+            <td><p>Unused.  Originally intended to be a renaming of <code>release_fences</code>, but was never hooked up.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div>
 </td>
         </tr>
 </table>
@@ -2566,7 +2565,7 @@ client should copy the data to a private VMO.</p>
 ### ViewBoundProtocols [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ViewBoundProtocols data-text="ViewBoundProtocols"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=370)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=364)*
 <p>The protocol endpoints bound to a Flatland ViewCreationToken. These protocols operate on the
 View that ViewCreationToken created in the Flatland session.</p>
 
@@ -2783,7 +2782,7 @@ Type: <code>uint16</code>
             <td></td>
         </tr>
         <tr id="MAX_HIT_REGION_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=393">MAX_HIT_REGION_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=387">MAX_HIT_REGION_COUNT</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -2806,7 +2805,7 @@ Type: <code>uint16</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="FuturePresentationInfos">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=354">FuturePresentationInfos</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=348">FuturePresentationInfos</a></td>
             <td>
                 <code>vector</code>[<code>8</code>]</td>
             <td><p>A user-defined identifier for future presentation info. A maximum of 8
