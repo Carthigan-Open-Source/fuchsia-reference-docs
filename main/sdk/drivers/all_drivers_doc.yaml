@@ -2564,46 +2564,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: legacy-composite
-  path: //src/devices/tests/multibind-composite-test/drivers
-  short_description: Driver Framework multibind legacy composite driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: root-driver
-  path: //src/devices/tests/multibind-composite-test/drivers
-  short_description: Driver Framework node group test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: spec-composite-1-driver
-  path: //src/devices/tests/multibind-composite-test/drivers
-  short_description: Driver Framework multibind legacy composite driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: spec-composite-2
-  path: //src/devices/tests/multibind-composite-test/drivers
-  short_description: Driver Framework multibind legacy composite driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: leaf-driver
   path: //src/devices/tests/node-group-test/drivers
   short_description: Driver Framework node group test driver
