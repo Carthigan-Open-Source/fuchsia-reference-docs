@@ -34,6 +34,7 @@ the GN graph relative to the build directory.
                `boot-tests`-- returns the list of boot tests
                `generated-sources`-- returns the list of generated sources
                 (e.g., FIDL and Banjo bindings).
+               `product-bundle` -- returns the root of the product bundle
 
 ```
 
