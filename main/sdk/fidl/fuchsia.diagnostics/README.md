@@ -116,31 +116,6 @@ FormattedDataHierarchies.</li>
         </tr>
 </table>
 
-## InspectSink {#InspectSink}
-*Defined in [fuchsia.diagnostics/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/inspect_sink.fidl;l=13)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-### Publish {#InspectSink.Publish}
-
-<p>Publishes a handle to the <code>fuchsia.inspect.Tree</code> protocol that the server can use to read
-Inspect data, including lazy nodes.</p>
-
-
-
-#### Request {#InspectSink.Publish_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#InspectSinkPublishRequest'>InspectSinkPublishRequest</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ## LogSettings {#LogSettings}
 *Defined in [fuchsia.diagnostics/log_settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_settings.fidl;l=22)*
 <p>This protocol allows clients to modify the logging behavior of components
@@ -501,31 +476,6 @@ is aware of.</p>
 specifies the component names that are matched by
 the current selector.</p>
 </td>
-        </tr>
-</table>
-
-### InspectSinkPublishRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectSinkPublishRequest data-text="InspectSinkPublishRequest"}
-
-
-*Defined in [fuchsia.diagnostics/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/inspect_sink.fidl;l=16)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="InspectSinkPublishRequest.tree">
-<td><h3 id="InspectSinkPublishRequest.tree" class="add-link hide-from-toc">1</h3></td>
-            <td><code>tree</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.inspect/'>fuchsia.inspect</a>/<a class='link' href='../fuchsia.inspect/#Tree'>Tree</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="InspectSinkPublishRequest.name">
-<td><h3 id="InspectSinkPublishRequest.name" class="add-link hide-from-toc">2</h3></td>
-            <td><code>name</code></td>
-            <td>
-                <code>string[4096]</code>
-            </td>
-            <td></td>
         </tr>
 </table>
 
@@ -957,15 +907,6 @@ canonical selectors we've ecountered.</p>
                 </td>
                 <td><code>uint16</code></td>
             <td></td>
-        </tr>
-        <tr id="MAX_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/inspect_sink.fidl;l=9">MAX_NAME_LENGTH</a></td>
-                <td>
-                    <code>4096</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-</td>
         </tr>
         <tr id="MAX_STRING_SELECTOR_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=8">MAX_STRING_SELECTOR_LENGTH</a></td>

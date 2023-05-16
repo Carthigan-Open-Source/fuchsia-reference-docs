@@ -8,6 +8,31 @@
 
 ## **PROTOCOLS**
 
+## InspectSink {#InspectSink}
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=11)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### Publish {#InspectSink.Publish}
+
+<p>Publishes a handle to the <code>fuchsia.inspect.Tree</code> protocol that the server can use to read
+Inspect data, including lazy nodes.</p>
+
+
+
+#### Request {#InspectSink.Publish_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#InspectSinkPublishRequest'>InspectSinkPublishRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ## Tree {#Tree}
 *Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=56)*
 <p>The Tree protocol represents a hierarchy of Inspect VMOs.</p>
@@ -133,6 +158,31 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 
 ## **TABLES**
 
+### InspectSinkPublishRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectSinkPublishRequest data-text="InspectSinkPublishRequest"}
+
+
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=14)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="InspectSinkPublishRequest.tree">
+<td><h3 id="InspectSinkPublishRequest.tree" class="add-link hide-from-toc">1</h3></td>
+            <td><code>tree</code></td>
+            <td>
+                <code><a class='link' href='#Tree'>Tree</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="InspectSinkPublishRequest.name">
+<td><h3 id="InspectSinkPublishRequest.name" class="add-link hide-from-toc">2</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### TreeContent [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TreeContent data-text="TreeContent"}
 
 
@@ -159,6 +209,15 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_NAME_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=7">MAX_NAME_LENGTH</a></td>
+                <td>
+                    <code>4096</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
         <tr id="MAX_TREE_NAME_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=9">MAX_TREE_NAME_LENGTH</a></td>
                 <td>
