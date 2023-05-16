@@ -19,6 +19,8 @@ toc:
   path: /reference/tools/fx/cmd/run-e2e-tests.md
 - title: "smoke-test"
   path: /reference/tools/fx/cmd/smoke-test.md
+- title: "test-rustdoc"
+  path: /reference/tools/fx/cmd/test-rustdoc.md
 - title: "test-stats"
   path: /reference/tools/fx/cmd/test-stats.md
 - title: "test-stats.py"

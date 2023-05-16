@@ -12,5 +12,6 @@ Command | Description
 [exec-host-tests](../cmd/exec-host-tests.md) | 
 [run-e2e-tests](../cmd/run-e2e-tests.md) | run e2e tests
 [smoke-test](../cmd/smoke-test.md) | Finds and runs tests affected by the current change.
+[test-rustdoc](../cmd/test-rustdoc.md) | runs "fx rustdoc" on all rust targets
 [test-stats](../cmd/test-stats.md) | Query and calculate test stats.
 [test-stats.py](../cmd/test-stats.py.md) | Query and calculate test stats.

@@ -207,6 +207,7 @@ Command | Category | Description
 [sniff.py](cmd/sniff.py.md) | [Other](other/README.md) | 
 [symbol-index](cmd/symbol-index.md) | [Build](build/README.md) | (deprecated) manipulate the symbol-index file
 [sync-from-stem](cmd/sync-from-stem.md) | [Source tree](source_tree/README.md) | sync integration and deps to a state matching fuchsia.git state
+[test-rustdoc](cmd/test-rustdoc.md) | [Test](test/README.md) | runs "fx rustdoc" on all rust targets
 [test-stats](cmd/test-stats.md) | [Test](test/README.md) | Query and calculate test stats.
 [test-stats.py](cmd/test-stats.py.md) | [Test](test/README.md) | Query and calculate test stats.
 [traceutil](cmd/traceutil.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Fuchsia tracing utility
