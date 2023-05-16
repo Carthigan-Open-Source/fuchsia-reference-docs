@@ -89,8 +89,7 @@ ffx --machine json inspect show
   scrutiny          Audit the security of Fuchsia
   sdk               Modify or query the installed SDKs
   self-test         Execute the ffx self-test (e2e) suite
-  session           Control the session component. See
-                    https://fuchsia.dev/glossary#session-component.
+  session           Control the session component.
   setui             Modify and query settings.
   sl4f              Manage the sl4f server
   trace             Interact with the tracing subsystem.
