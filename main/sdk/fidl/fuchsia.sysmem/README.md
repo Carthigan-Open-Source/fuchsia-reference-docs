@@ -3390,7 +3390,7 @@ See above in this file for heap identifier values.</p>
 </table>
 
 ### ColorSpace  {#ColorSpace data-text="ColorSpace"}
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=122)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=112)*
 <p>Describes how the pixels within an image are meant to be presented.
 Simple color spaces need only a type.
 Parametric color spaces may require additional properties.</p>
@@ -4188,7 +4188,7 @@ data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
 ### ColorSpaceType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorSpaceType data-text="ColorSpaceType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=152)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=142)*
 <p>This list has a separate entry for each variant of a color space standard.</p>
 <p>For this reason, should we ever add support for the RGB variant of 709, for
 example, we'd add a separate entry to this list for that variant.  Similarly
@@ -4357,16 +4357,14 @@ contained within (in contrast with Vulkan).</p>
 <td><h3 id="PixelFormatType.R8G8B8A8" class="add-link hide-from-toc">R8G8B8A8</h3></td>
             <td><code>1</code></td>
             <td><p>RGB only, 8 bits per each of R/G/B/A sample
-Compatible with VK_FORMAT_R8G8B8A8_UNORM.
-Compatible with ZX_PIXEL_FORMAT_ABGR_8888 and ZX_PIXEL_FORMAT_BGR_888x.</p>
+Compatible with VK_FORMAT_R8G8B8A8_UNORM.</p>
 </td>
         </tr>
         <tr id="PixelFormatType.BGRA32">
 <td><h3 id="PixelFormatType.BGRA32" class="add-link hide-from-toc">BGRA32</h3></td>
             <td><code>101</code></td>
             <td><p>32bpp BGRA, 1 plane.  RGB only, 8 bits per each of B/G/R/A sample.
-Compatible with VK_FORMAT_B8G8R8A8_UNORM.
-Compatible with ZX_PIXEL_FORMAT_RGB_x888 and ZX_PIXEL_FORMAT_ARGB_8888.</p>
+Compatible with VK_FORMAT_B8G8R8A8_UNORM.</p>
 </td>
         </tr>
         <tr id="PixelFormatType.I420">
@@ -4387,8 +4385,7 @@ Not compatible with any vulkan format.</p>
 <td><h3 id="PixelFormatType.NV12" class="add-link hide-from-toc">NV12</h3></td>
             <td><code>104</code></td>
             <td><p>YUV only, 8 bits per Y sample
-Compatible with VK_FORMAT_G8_B8R8_2PLANE_420_UNORM.
-Compatible with ZX_PIXEL_FORMAT_NV12.</p>
+Compatible with VK_FORMAT_G8_B8R8_2PLANE_420_UNORM.</p>
 </td>
         </tr>
         <tr id="PixelFormatType.YUY2">
@@ -4414,40 +4411,35 @@ Compatible with VK_FORMAT_G8_B8_R8_3PLANE_420_UNORM with B and R swizzled.</p>
 <td><h3 id="PixelFormatType.BGR24" class="add-link hide-from-toc">BGR24</h3></td>
             <td><code>108</code></td>
             <td><p>24bpp BGR, 1 plane. RGB only, 8 bits per each of B/G/R sample
-Compatible with VK_FORMAT_B8G8R8_UNORM.
-Compatible with ZX_PIXEL_FORMAT_RGB_888.</p>
+Compatible with VK_FORMAT_B8G8R8_UNORM.</p>
 </td>
         </tr>
         <tr id="PixelFormatType.RGB565">
 <td><h3 id="PixelFormatType.RGB565" class="add-link hide-from-toc">RGB565</h3></td>
             <td><code>109</code></td>
             <td><p>16bpp RGB, 1 plane. 5 bits R, 6 bits G, 5 bits B
-Compatible with VK_FORMAT_R5G6B5_UNORM_PACK16.
-Compatible with ZX_PIXEL_FORMAT_RGB_565.</p>
+Compatible with VK_FORMAT_R5G6B5_UNORM_PACK16.</p>
 </td>
         </tr>
         <tr id="PixelFormatType.RGB332">
 <td><h3 id="PixelFormatType.RGB332" class="add-link hide-from-toc">RGB332</h3></td>
             <td><code>110</code></td>
             <td><p>8bpp RGB, 1 plane. 3 bits R, 3 bits G, 2 bits B
-Not compatible with any vulkan format.
-Compatible with ZX_PIXEL_FORMAT_RGB_332.</p>
+Not compatible with any vulkan format.</p>
 </td>
         </tr>
         <tr id="PixelFormatType.RGB2220">
 <td><h3 id="PixelFormatType.RGB2220" class="add-link hide-from-toc">RGB2220</h3></td>
             <td><code>111</code></td>
             <td><p>8bpp RGB, 1 plane. 2 bits R, 2 bits G, 2 bits B
-Not compatible with any vulkan format.
-Compatible with ZX_PIXEL_FORMAT_RGB_2220.</p>
+Not compatible with any vulkan format.</p>
 </td>
         </tr>
         <tr id="PixelFormatType.L8">
 <td><h3 id="PixelFormatType.L8" class="add-link hide-from-toc">L8</h3></td>
             <td><code>112</code></td>
             <td><p>8bpp, Luminance-only (red, green and blue have identical values.)
-Compatible with VK_FORMAT_R8_UNORM.
-Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
+Compatible with VK_FORMAT_R8_UNORM.</p>
 </td>
         </tr>
         <tr id="PixelFormatType.R8">
@@ -4468,16 +4460,14 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
 <td><h3 id="PixelFormatType.A2R10G10B10" class="add-link hide-from-toc">A2R10G10B10</h3></td>
             <td><code>115</code></td>
             <td><p>32bpp RGBA, 1 plane. 2 bits A, 10 bits R/G/B.
-Compatible with VK_FORMAT_A2R10G10B10_UNORM_PACK32.
-Compatible with ZX_PIXEL_FORMAT_ARGB_2_10_10_10.</p>
+Compatible with VK_FORMAT_A2R10G10B10_UNORM_PACK32.</p>
 </td>
         </tr>
         <tr id="PixelFormatType.A2B10G10R10">
 <td><h3 id="PixelFormatType.A2B10G10R10" class="add-link hide-from-toc">A2B10G10R10</h3></td>
             <td><code>116</code></td>
             <td><p>32bpp BGRA, 1 plane. 2 bits A, 10 bits R/G/B.
-Compatible with VK_FORMAT_A2B10G10R10_UNORM_PACK32.
-Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
+Compatible with VK_FORMAT_A2B10G10R10_UNORM_PACK32.</p>
 </td>
         </tr>
         <tr id="PixelFormatType.DO_NOT_CARE">
