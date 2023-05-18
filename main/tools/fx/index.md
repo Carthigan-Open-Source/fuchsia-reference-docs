@@ -94,7 +94,7 @@ Command | Category | Description
 [self-build](cmd/self-build.md) | [Build](build/README.md) | build the minimal host dependencies to run fx main workflows
 [self-test](cmd/self-test.md) | [Test](test/README.md) | run tests of fx and subcommands
 [serial](cmd/serial.md) | [Device management](device_management/README.md) | attach to a serial console
-[serve](cmd/serve.md) | [Software delivery](software_delivery/README.md) | start `pave` and `serve-updates` in a single command
+[serve](cmd/serve.md) | [Software delivery](software_delivery/README.md) | start the update server and attach to a running fuchsia device
 [serve-remote](cmd/serve-remote.md) | [Other](other/README.md) | serve from a remote workstation
 [serve-updates](cmd/serve-updates.md) | [Software delivery](software_delivery/README.md) | start the update server and attach to a running fuchsia device
 [set](cmd/set.md) | [Build](build/README.md) | set up a build directory
