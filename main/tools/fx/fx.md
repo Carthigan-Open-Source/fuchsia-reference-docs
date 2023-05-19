@@ -34,16 +34,16 @@ Global fx options: fx [OPTION]  ...
             repository server.
       incremental
             (default=enabled, current=enabled)
-            Packages are published and served incrementally by 'fx serve-updates'
+            Packages are published and served incrementally by 'fx serve'
             as they are built. Explicit 'fx build' is not required for most operations.
       incremental_legacy
             (default=disabled, current=disabled)
-            Packages are published and served incrementally by 'fx serve-updates'
+            Packages are published and served incrementally by 'fx serve'
             as they are built using the legacy incremental publisher. Explicit
             'fx build' is not required for most operations.
       incremental_new
             (default=disabled, current=disabled)
-            Packages are published and served incrementally by 'fx serve-updates'
+            Packages are published and served incrementally by 'fx serve'
             as they are built. Explicit 'fx build' is not required for most operations.
       legacy_fastboot
             (default=disabled, current=disabled)

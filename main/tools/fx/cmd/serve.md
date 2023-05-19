@@ -3,7 +3,7 @@
 start the update server and attach to a running fuchsia device
 
 ```none
-usage: fx serve [-v] [-l host[:port]] [-c version] [-a target] [--name NAME]
+usage: fx serve [-v] [-l host[:port]] [-c version] [--no-auto-config] [--name NAME]
 
   -l host:port       host and port that "pm serve" will listen on
   -c version         configuration format version for the served config.json
