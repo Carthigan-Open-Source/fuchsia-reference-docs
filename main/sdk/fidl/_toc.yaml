@@ -1,7 +1,7 @@
 toc:
 - versioning:
     library_name: fidl
-    versions: ["HEAD", "7", "8", "9", "10", "11", "12"]
+    versions: ["7", "8", "9", "10", "11", "12", "HEAD"]
     selector_label: API Level
     default_version: "12"
 - title: Overview
