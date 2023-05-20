@@ -413,7 +413,7 @@ it stops.</p>
 ### EnvironmentExtends [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EnvironmentExtends data-text="EnvironmentExtends"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=44)*
+*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=43)*
 <p>Specifies how a declared environment's initial set of properties are assigned.</p>
 
 <table>
@@ -948,7 +948,7 @@ manifest and config parser library used to resolve the final configuration.</p>
 ### DebugProtocolRegistration  {#DebugProtocolRegistration data-text="DebugProtocolRegistration"}
 
 
-*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=94)*
+*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=93)*
 <p>Registers a protocol in the environment as a debug capability. This makes
 it available to any component in the environment that uses it with
 <code>source == debug</code>.</p>
@@ -1085,7 +1085,7 @@ if this environment <code>extends</code> from <code>REALM</code>.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#DebugRegistration'>DebugRegistration</a>&gt;</code>
             </td>
-            <td><p>(Optional) Expose capabilities to debug section when component manager
+            <td><p>(Optional) Expose capabilties to debug section when component manager
 allows it.</p>
 <p>These capabilities are accessible to any component in the environment
 with a <code>use</code> declaration with <code>source == debug</code>.  Only capabilities
@@ -1100,8 +1100,7 @@ only allowed if explicitly included in the component manager allowlist.</p>
                 <code>uint32</code>
             </td>
             <td><p>(Optional) The duration in milliseconds that the component will have to
-stop before it is killed. Required if this environment <code>extends</code> from
-<code>NONE</code>.</p>
+stop before it is killed.</p>
 </td>
         </tr>
 </table>
@@ -2154,7 +2153,7 @@ directory</p>
 ### ResolverRegistration  {#ResolverRegistration data-text="ResolverRegistration"}
 
 
-*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=68)*
+*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=67)*
 <p>A mapping of URL scheme to resolver name.</p>
 
 <table>
@@ -2225,7 +2224,7 @@ directory.</p>
 ### RunnerRegistration  {#RunnerRegistration data-text="RunnerRegistration"}
 
 
-*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=53)*
+*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=52)*
 <p>A repository of the runners available in an environment.</p>
 
 <table>
@@ -3015,7 +3014,7 @@ Two configuration interfaces are the same if their checksums are the same.</p>
 </table>
 
 ### DebugRegistration [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DebugRegistration data-text="DebugRegistration"}
-*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=84)*
+*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=83)*
 <p>Declares a capability registered in the debug section of an environment.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
