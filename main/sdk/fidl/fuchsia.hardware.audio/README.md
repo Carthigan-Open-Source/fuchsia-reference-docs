@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Codec {#Codec}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=115)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=142)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_codec">[Audio Codec Interface]</a>.</p>
 
@@ -322,8 +322,328 @@ connections.</p>
 </table>
 
 
+## Composite {#Composite}
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=66)*
+<p>The <code>Composite</code> interface is a FIDL protocol exposed by audio drivers. The <code>Composite</code> interface
+is generic and allows the configuration of various audio hardware types including those supported
+by the <code>StreamConfig</code>, <code>Dai</code> and <code>Codec</code> FIDL interfaces. The <code>Composite</code> interface is more
+generic and provides more flexible routing within audio subsystems. Also see
+<a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/composite.md">Audio Driver Composite</a></p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+
+
+### CreateRingBuffer {#Composite.CreateRingBuffer}
+
+<p><code>CreateRingBuffer</code> is sent by clients to select a ring buffer format for the
+<code>RING_BUFFER</code> <code>ENDPOINT</code> type processing element specified by <code>processing_element_id</code>.
+The format is based on information that the driver provides in <code>GetRingBufferFormats</code>,
+what is supported by the client, and any other requirement.
+The returned <code>ring_buffer</code> channel is used to access and control the audio buffer provided
+by the driver.
+Returns <code>INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
+by <code>GetElements</code>.
+Returns <code>WRONG_TYPE</code> if the <code>ElementType</code> of the element represented by the id is not
+<code>ENDPOINT</code> with <code>EndpointType</code> <code>RING_BUFFER</code>.</p>
+
+
+
+#### Request {#Composite.CreateRingBuffer_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>processing_element_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>format</code></td>
+            <td>
+                <code><a class='link' href='#Format'>Format</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>ring_buffer</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#RingBuffer'>RingBuffer</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Composite.CreateRingBuffer_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Composite_CreateRingBuffer_Result'>Composite_CreateRingBuffer_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetDaiFormats {#Composite.GetDaiFormats}
+
+<p>Retrieves the DAI formats supported by a <code>DAI_INTERCONNECT</code> <code>ENDPOINT</code> type processing
+element in the topology supported by this driver as returned by <code>GetElements</code> from
+fuchsia.hardware.audio.signalprocessing.
+Returns <code>SHOULD_WAIT</code> if the DAI formats are not available at the time, the client
+may retry at a later time.
+Returns <code>INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
+by <code>GetElements</code>.
+Returns <code>WRONG_TYPE</code> if the <code>ElementType</code> of the element represented by the id is not
+<code>ENDPOINT</code> with <code>EndpointType</code> <code>DAI_INTERCONNECT</code>.
+Retrieving multiple <code>DaiSupportedFormats</code> allows for cases where exclusive combinations of
+the parameters in SupportedFormats may be supported.</p>
+
+
+
+#### Request {#Composite.GetDaiFormats_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>processing_element_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Composite.GetDaiFormats_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Composite_GetDaiFormats_Result'>Composite_GetDaiFormats_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetHealthState {#Composite.GetHealthState}
+
+<p>Retrieves top level health state.
+A driver not responding promptly can be used as an indication of an unhealthy driver.</p>
+
+
+
+#### Request {#Composite.GetHealthState_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Composite.GetHealthState_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#HealthState'>HealthState</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetProperties {#Composite.GetProperties}
+
+<p>Retrieves top level static properties.</p>
+
+
+
+#### Request {#Composite.GetProperties_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Composite.GetProperties_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#CompositeProperties'>CompositeProperties</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetRingBufferFormats {#Composite.GetRingBufferFormats}
+
+<p>Retrieves the ring buffer formats supported by a <code>RING_BUFFER</code> <code>ENDPOINT</code> type processing
+element in the topology supported by this driver as returned by <code>GetElements</code> from
+fuchsia.hardware.audio.signalprocessing.
+Returns <code>SHOULD_WAIT</code> if the ring buffer formats are not available at the time, the
+client may retry at a later time.
+Returns <code>INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
+by <code>GetElements</code>.
+Returns <code>WRONG_TYPE</code> if the <code>ElementType</code> of the element represented by the id is not
+<code>ENDPOINT</code> with <code>EndpointType</code> <code>RING_BUFFER</code>.
+Retrieving multiple <code>SupportedFormats</code> allows for cases where exclusive combinations of
+the parameters in <code>SupportedFormats</code> may be supported.</p>
+
+
+
+#### Request {#Composite.GetRingBufferFormats_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>processing_element_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Composite.GetRingBufferFormats_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Composite_GetRingBufferFormats_Result'>Composite_GetRingBufferFormats_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### Reset {#Composite.Reset}
+
+<p>Resets the hardware including all DAI interconnects and signal processing.
+As a result, all channels obtained by <code>CreateRingBuffer</code> will be closed.</p>
+<p><code>Reset</code> returns when the hardware is fully reset. At this point, a client would need to
+reconfigure any DAI interconnects, select a signal processing topology and reconfigure
+any processing elements, and reconstruct any ring buffers.</p>
+<p>If the driver can't successfully reset the hardware, it will return an error and then close
+the protocol channel, in this case the client may obtain a new protocol channel and retry.</p>
+
+
+
+#### Request {#Composite.Reset_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Composite.Reset_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Composite_Reset_Result'>Composite_Reset_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### SetDaiFormat {#Composite.SetDaiFormat}
+
+<p><code>SetDaiFormat</code> is sent by clients to select a DAI format for the <code>DAI_INTERCONNECT</code>
+<code>ENDPOINT</code> type processing element specified by <code>processing_element_id</code>.
+The format is based on information that the driver provides in <code>GetDaiFormats</code>, what is
+supported by the client, and any other requirement.
+Returns <code>INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
+by <code>GetElements</code>.
+Returns <code>WRONG_TYPE</code> if the <code>ElementType</code> of the element represented by the id is not
+<code>ENDPOINT</code> with <code>EndpointType</code> <code>DAI_INTERCONNECT</code>.</p>
+
+
+
+#### Request {#Composite.SetDaiFormat_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>processing_element_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>format</code></td>
+            <td>
+                <code><a class='link' href='#DaiFormat'>DaiFormat</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Composite.SetDaiFormat_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Composite_SetDaiFormat_Result'>Composite_SetDaiFormat_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### SignalProcessingConnect {#Composite.SignalProcessingConnect}
+
+<p>Connect to a <code>SignalProcessing</code> protocol.
+Multiple connections may be supported, if a new connection request is not supported, i.e.
+the maximum number of connections have already been created, for instance one, then the
+<code>protocol</code> channel (not the channel upon which <code>SignalProcessingConnect</code> is being called)
+will be closed with an ZX_ERR_ALREADY_BOUND epitaph.
+If signal processing is not supported at all, then the <code>protocol</code> channel (again, not the
+channel upon which <code>SignalProcessingConnect</code> is being called) will be closed with a
+ZX_ERR_NOT_SUPPORTED epitaph.
+This method is named <code>SignalProcessingConnect</code> instead of <code>Connect</code> because this protocol
+is intended to be composed, and hence the more verbose name allows differentiation and
+improved clarity.</p>
+
+
+
+#### Request {#Composite.SignalProcessingConnect_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>protocol</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#SignalProcessing'>SignalProcessing</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+## CompositeConnector {#CompositeConnector}
+*Defined in [fuchsia.hardware.audio/composite_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite_connector.fidl;l=9)*
+<p>For an overview see
+<a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/composite.md">Audio Composite Devices</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+
+
+### Connect {#CompositeConnector.Connect}
+
+<p>Connect to a <code>Device</code> protocol.
+This method allows a component to serve FIDL outside the devhost's control.</p>
+
+
+
+#### Request {#CompositeConnector.Connect_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>composite_protocol</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Composite'>Composite</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
 ## Dai {#Dai}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=55)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=61)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_dai">Digital Audio Interface</a>.</p>
 
@@ -537,7 +857,7 @@ improved clarity.</p>
 
 
 ## Health {#Health}
-*Defined in [fuchsia.hardware.audio/health.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/health.fidl;l=15)*
+*Defined in [fuchsia.hardware.audio/health.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/health.fidl;l=17)*
 
 
 ### GetHealthState {#Health.GetHealthState}
@@ -565,7 +885,7 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 </table>
 
 ## RingBuffer {#RingBuffer}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=310)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=313)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a></p>
 
@@ -805,7 +1125,7 @@ first <code>WatchDelayInfo</code> sent by the client. The driver will not respon
 </table>
 
 ## StreamConfig {#StreamConfig}
-*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=87)*
+*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=109)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a></p>
 
@@ -1047,7 +1367,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 ## **STRUCTS**
 
 ### Codec_GetDaiFormats_Response  {#Codec_GetDaiFormats_Response data-text="Codec_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=179)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=206)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1062,7 +1382,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### Codec_SetDaiFormat_Response  {#Codec_SetDaiFormat_Response data-text="Codec_SetDaiFormat_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=187)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=214)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1075,6 +1395,51 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
             <td>No default</td>
         </tr>
 </table>
+
+### Composite_CreateRingBuffer_Response  {#Composite_CreateRingBuffer_Response data-text="Composite_CreateRingBuffer_Response"}
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=120)*
+
+&lt;EMPTY&gt;
+
+### Composite_GetDaiFormats_Response  {#Composite_GetDaiFormats_Response data-text="Composite_GetDaiFormats_Response"}
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=135)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Composite_GetDaiFormats_Response.dai_formats">
+            <td><code>dai_formats</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DaiSupportedFormats'>DaiSupportedFormats</a>&gt;[64]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Composite_GetRingBufferFormats_Response  {#Composite_GetRingBufferFormats_Response data-text="Composite_GetRingBufferFormats_Response"}
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=102)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Composite_GetRingBufferFormats_Response.ring_buffer_formats">
+            <td><code>ring_buffer_formats</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SupportedFormats'>SupportedFormats</a>&gt;[64]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Composite_Reset_Response  {#Composite_Reset_Response data-text="Composite_Reset_Response"}
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=82)*
+
+&lt;EMPTY&gt;
+
+### Composite_SetDaiFormat_Response  {#Composite_SetDaiFormat_Response data-text="Composite_SetDaiFormat_Response"}
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=150)*
+
+&lt;EMPTY&gt;
 
 ### DaiFormat  {#DaiFormat data-text="DaiFormat"}
 *Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=87)*
@@ -1269,7 +1634,7 @@ For more detailed information see
 </table>
 
 ### Dai_GetDaiFormats_Response  {#Dai_GetDaiFormats_Response data-text="Dai_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=78)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=84)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1284,7 +1649,7 @@ For more detailed information see
 </table>
 
 ### Dai_GetRingBufferFormats_Response  {#Dai_GetRingBufferFormats_Response data-text="Dai_GetRingBufferFormats_Response"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=86)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=92)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1299,7 +1664,7 @@ For more detailed information see
 </table>
 
 ### PcmFormat  {#PcmFormat data-text="PcmFormat"}
-*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=94)*
+*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=111)*
 <p>Format supporting non-compressed PCM audio. Frames are made up of <code>number_of_channels</code> samples
 which have <code>valid_bits_per_sample</code> bits of left-justified data within <code>bytes_per_sample</code>.
 bytes. For more detailed information see
@@ -1358,7 +1723,7 @@ receiver.</p>
 </table>
 
 ### RingBufferPositionInfo  {#RingBufferPositionInfo data-text="RingBufferPositionInfo"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=288)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=291)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1387,7 +1752,7 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
 </table>
 
 ### RingBuffer_GetVmo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Response data-text="RingBuffer_GetVmo_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=357)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=360)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1410,7 +1775,7 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Response  {#RingBuffer_SetActiveChannels_Response data-text="RingBuffer_SetActiveChannels_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=405)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=408)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1525,10 +1890,51 @@ Type: <code>uint8</code>
         </tr>
 </table>
 
+### DriverError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DriverError data-text="DriverError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.audio/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/common.fidl;l=12)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="DriverError.INTERNAL_ERROR">
+<td><h3 id="DriverError.INTERNAL_ERROR" class="add-link hide-from-toc">INTERNAL_ERROR</h3></td>
+            <td><code>1</code></td>
+            <td><p>The driver encountered an otherwise unspecified error while performing the operation.</p>
+</td>
+        </tr>
+        <tr id="DriverError.NOT_SUPPORTED">
+<td><h3 id="DriverError.NOT_SUPPORTED" class="add-link hide-from-toc">NOT_SUPPORTED</h3></td>
+            <td><code>2</code></td>
+            <td><p>The operation is not implemented, supported, or enabled.</p>
+</td>
+        </tr>
+        <tr id="DriverError.INVALID_ARGS">
+<td><h3 id="DriverError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
+            <td><code>3</code></td>
+            <td><p>An argument is invalid.</p>
+</td>
+        </tr>
+        <tr id="DriverError.WRONG_TYPE">
+<td><h3 id="DriverError.WRONG_TYPE" class="add-link hide-from-toc">WRONG_TYPE</h3></td>
+            <td><code>4</code></td>
+            <td><p>The subject of the operation is the wrong type to perform the operation.</p>
+</td>
+        </tr>
+        <tr id="DriverError.SHOULD_WAIT">
+<td><h3 id="DriverError.SHOULD_WAIT" class="add-link hide-from-toc">SHOULD_WAIT</h3></td>
+            <td><code>5</code></td>
+            <td><p>The operation cannot be performed currently but potentially could succeed if
+the caller waits for a prerequisite to be satisfied.</p>
+</td>
+        </tr>
+</table>
+
 ### GetVmoError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GetVmoError data-text="GetVmoError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=300)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=303)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1611,9 +2017,9 @@ Type: <code>uint8</code>
                 <code>uint32</code>
             </td>
             <td><p>Minimum frequency guaranteed to be emitted by (or captured in) this channel, in Hz.
-Optional.
 If both <code>min_frequency</code> and <code>max_frequency</code> are not included, then this channel is assumed
 to cover the full frequency range of this device.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="ChannelAttributes.max_frequency">
@@ -1623,9 +2029,9 @@ to cover the full frequency range of this device.</p>
                 <code>uint32</code>
             </td>
             <td><p>Maximum frequency guaranteed to be emitted by (or captured in) this channel, in Hz.
-Optional.
 If both <code>min_frequency</code> and <code>max_frequency</code> are not included, then this channel is assumed
 to cover the full frequency range of this device.</p>
+<p>Optional.</p>
 </td>
         </tr>
 </table>
@@ -1633,7 +2039,7 @@ to cover the full frequency range of this device.</p>
 ### ChannelSet  {#ChannelSet data-text="ChannelSet"}
 
 
-*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=43)*
+*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=45)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1643,9 +2049,10 @@ to cover the full frequency range of this device.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#ChannelAttributes'>ChannelAttributes</a>&gt;[64]</code>
             </td>
-            <td><p>Describes attributes for this channel set. Required.
+            <td><p>Describes attributes for this channel set.
 The size of this vector defines the number of channels supported by this <code>ChannelSet</code>.
 Each element of the vector defines attributes of a single channel.</p>
+<p>Required.</p>
 </td>
         </tr>
 </table>
@@ -1653,7 +2060,7 @@ Each element of the vector defines attributes of a single channel.</p>
 ### CodecFormatInfo  {#CodecFormatInfo data-text="CodecFormatInfo"}
 
 
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=89)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=110)*
 <p>Codec format information.</p>
 
 <table>
@@ -1666,8 +2073,9 @@ Each element of the vector defines attributes of a single channel.</p>
             </td>
             <td><p>The driver's best estimate of the external delay (in nanoseconds) present in the pipeline
 for the chosen format. When precisely synchronizing presentation across multiple entities
-(e.g. devices), the external delay should be taken into account. Optional.
+(e.g. devices), the external delay should be taken into account.
 If not included <code>external_delay</code> is unknown.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="CodecFormatInfo.turn_on_delay">
@@ -1680,8 +2088,9 @@ If not included <code>external_delay</code> is unknown.</p>
 actually start playback/capture after a <code>Start</code> command is issued.
 It may take some time for the hardware to get into fully operational mode, for example due
 a power state change. This delay must be taken into account if not getting the initial audio
-samples played or captured is not acceptable. Optional.
+samples played or captured is not acceptable.
 If not included <code>turn_on_delay</code> is unknown.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="CodecFormatInfo.turn_off_delay">
@@ -1694,8 +2103,9 @@ If not included <code>turn_on_delay</code> is unknown.</p>
 actually stop playback/capture after a <code>Stop</code> command is issued.
 It may take some time for the hardware to get into fully stopped mode, for example due
 a power state change. This delay must be taken into account if playback/capture of samples
-after a 'Stop' command is not acceptable. Optional.
+after a 'Stop' command is not acceptable.
 If not included, the turn off delay is unknown.</p>
+<p>Optional.</p>
 </td>
         </tr>
 </table>
@@ -1714,8 +2124,9 @@ If not included, the turn off delay is unknown.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Codec type is input or output.
-If not included, then the codec may be used for both input and output.</p>
+            <td><p>Driver type is input (true) or output (false)
+If not included, then the driver may be used for both input and output.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="CodecProperties.manufacturer">
@@ -1725,6 +2136,7 @@ If not included, then the codec may be used for both input and output.</p>
                 <code>string[256]</code>
             </td>
             <td><p>UI string for the manufacturer name. If not included, the manufacturer is unspecified.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="CodecProperties.product">
@@ -1734,6 +2146,7 @@ If not included, then the codec may be used for both input and output.</p>
                 <code>string[256]</code>
             </td>
             <td><p>UI string for the product name. If not included, the product name is unspecified.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="CodecProperties.unique_id">
@@ -1744,6 +2157,7 @@ If not included, then the codec may be used for both input and output.</p>
             </td>
             <td><p>Unique identifier for the codec.
 If not included, there is no unique id for the Codec.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="CodecProperties.plug_detect_capabilities">
@@ -1752,7 +2166,94 @@ If not included, there is no unique id for the Codec.</p>
             <td>
                 <code><a class='link' href='#PlugDetectCapabilities'>PlugDetectCapabilities</a></code>
             </td>
-            <td><p>Plug Detect Capabilities. Required.</p>
+            <td><p>Plug Detect Capabilities.</p>
+<p>Required.</p>
+</td>
+        </tr>
+</table>
+
+### CompositeProperties  {#CompositeProperties data-text="CompositeProperties"}
+
+
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=9)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="CompositeProperties.is_input">
+<td><h3 id="CompositeProperties.is_input" class="add-link hide-from-toc">1</h3></td>
+            <td><code>is_input</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Driver type is input (true) or output (false)
+If not included, then the driver may be used for both input and output.</p>
+<p>Optional.</p>
+</td>
+        </tr>
+        <tr id="CompositeProperties.manufacturer">
+<td><h3 id="CompositeProperties.manufacturer" class="add-link hide-from-toc">2</h3></td>
+            <td><code>manufacturer</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+            <td><p>UI string for the manufacturer name. If not set, the manufacturer is unknown.</p>
+<p>Optional.</p>
+</td>
+        </tr>
+        <tr id="CompositeProperties.product">
+<td><h3 id="CompositeProperties.product" class="add-link hide-from-toc">3</h3></td>
+            <td><code>product</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+            <td><p>UI string for the product name. If not set, the product name is unknown.</p>
+<p>Optional.</p>
+</td>
+        </tr>
+        <tr id="CompositeProperties.unique_id">
+<td><h3 id="CompositeProperties.unique_id" class="add-link hide-from-toc">4</h3></td>
+            <td><code>unique_id</code></td>
+            <td>
+                <code>uint8[16]</code>
+            </td>
+            <td><p>A unique identifier. If not included, there is no unique id for the Device.
+<code>unique_id</code> arrays starting with 0x42, 0x54, ... (or <code>BT</code> in ASCII) are
+reserved for drivers implementing Bluetooth technologies.
+<code>unique_id</code> arrays starting with 0x55, 0x53, 0x42, ... (or <code>USB</code> in ASCII) are
+reserved for drivers implementing USB technologies.
+Note that even though the above values map to readable ASCII characters, array
+values can span the entire uint8 range (0-255).</p>
+<p>Optional.</p>
+</td>
+        </tr>
+        <tr id="CompositeProperties.clock_domain">
+<td><h3 id="CompositeProperties.clock_domain" class="add-link hide-from-toc">5</h3></td>
+            <td><code>clock_domain</code></td>
+            <td>
+                <code><a class='link' href='#ClockDomain'>ClockDomain</a></code>
+            </td>
+            <td><p>An identifier for the clock domain in which this hardware operates. If
+two hardware devices have the same clock domain, their clock rates are
+identical and perfectly synchronized. Although these two clocks have the
+same rate, the clock positions may be offset from each other by an
+arbitrary (but fixed) amount. The clock_domain typically comes from a
+system wide entity, such as a platform bus or global clock tree.</p>
+<p>There are two special values:</p>
+<ul>
+<li>
+<p><code>CLOCK_DOMAIN_MONOTONIC</code> means the hardware is operating at the same
+rate as the system montonic clock.</p>
+</li>
+<li>
+<p><code>CLOCK_DOMAIN_EXTERNAL</code> means the hardware is operating at an unknown
+rate and is not synchronized with any known clock, not even with
+other clocks in domain <code>CLOCK_DOMAIN_EXTERNAL</code>.</p>
+</li>
+</ul>
+<p>If the domain is not <code>CLOCK_DOMAIN_MONOTONIC</code>, client must use position
+notification updates to recover the hardware's clock.</p>
+<p>Required.</p>
 </td>
         </tr>
 </table>
@@ -1770,7 +2271,8 @@ If not included, there is no unique id for the Codec.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Dai type is input or output. Required.</p>
+            <td><p>Driver type is input (true) or output (false)</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="DaiProperties.manufacturer">
@@ -1779,8 +2281,8 @@ If not included, there is no unique id for the Codec.</p>
             <td>
                 <code>string[256]</code>
             </td>
-            <td><p>Name of the DAI interface provider manufacturer. If not included, the manufacturer is
-unspecified.</p>
+            <td><p>UI string for the manufacturer name. If not included, the manufacturer is unspecified.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="DaiProperties.product_name">
@@ -1789,8 +2291,8 @@ unspecified.</p>
             <td>
                 <code>string[256]</code>
             </td>
-            <td><p>Product name of the DAI interface provider. If not included, the product name is
-unspecified.</p>
+            <td><p>UI string for the product name. If not included, the product name is unspecified.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="DaiProperties.unique_id">
@@ -1801,6 +2303,7 @@ unspecified.</p>
             </td>
             <td><p>A unique identifier for the driver.
 If not included, there is no unique id for the driver.</p>
+<p>Optional.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
@@ -1819,16 +2322,16 @@ system wide entity, such as a platform bus or global clock tree.</p>
 <p>There are two special values:</p>
 <ul>
 <li>
-<p>CLOCK_DOMAIN_MONOTONIC means the hardware is operating at the same
+<p><code>CLOCK_DOMAIN_MONOTONIC</code> means the hardware is operating at the same
 rate as the system montonic clock.</p>
 </li>
 <li>
-<p>CLOCK_DOMAIN_EXTERNAL means the hardware is operating at an unknown
+<p><code>CLOCK_DOMAIN_EXTERNAL</code> means the hardware is operating at an unknown
 rate and is not synchronized with any known clock, not even with
-other clocks in domain CLOCK_DOMAIN_EXTERNAL.</p>
+other clocks in domain <code>CLOCK_DOMAIN_EXTERNAL</code>.</p>
 </li>
 </ul>
-<p>If the domain is not CLOCK_DOMAIN_MONOTONIC, client must use position
+<p>If the domain is not <code>CLOCK_DOMAIN_MONOTONIC</code>, client must use position
 notification updates to recover the hardware's clock.</p>
 <p>Required.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -1891,6 +2394,7 @@ capture).</p>
 <p>This delay must not include the inherent delay added by the temporary buffering needed
 to copy data in and out of the ring buffer, specified via <code>RingBufferProperties</code>
 <code>driver_transfer_bytes</code>.</p>
+<p>Optional.</p>
 </td>
         </tr>
 </table>
@@ -1898,7 +2402,7 @@ to copy data in and out of the ring buffer, specified via <code>RingBufferProper
 ### Format  {#Format data-text="Format"}
 
 
-*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=85)*
+*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=100)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1908,7 +2412,8 @@ to copy data in and out of the ring buffer, specified via <code>RingBufferProper
             <td>
                 <code><a class='link' href='#PcmFormat'>PcmFormat</a></code>
             </td>
-            <td><p>Format supporting non-compressed PCM samples. Required.</p>
+            <td><p>Format supporting non-compressed PCM samples.</p>
+<p>Required.</p>
 </td>
         </tr>
 </table>
@@ -1916,7 +2421,7 @@ to copy data in and out of the ring buffer, specified via <code>RingBufferProper
 ### GainState  {#GainState data-text="GainState"}
 
 
-*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=12)*
+*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=9)*
 <p>Gain state requested by the client or returned by the driver.</p>
 
 <table>
@@ -1928,6 +2433,7 @@ to copy data in and out of the ring buffer, specified via <code>RingBufferProper
                 <code>bool</code>
             </td>
             <td><p>Current mute state. If not included, the state is unmuted.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="GainState.agc_enabled">
@@ -1937,6 +2443,7 @@ to copy data in and out of the ring buffer, specified via <code>RingBufferProper
                 <code>bool</code>
             </td>
             <td><p>Current Automatic Gain Control (AGC) state. If not included, AGC is disabled.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="GainState.gain_db">
@@ -1945,7 +2452,8 @@ to copy data in and out of the ring buffer, specified via <code>RingBufferProper
             <td>
                 <code>float32</code>
             </td>
-            <td><p>Current gain in decibels. Required.</p>
+            <td><p>Current gain in decibels.</p>
+<p>Required.</p>
 </td>
         </tr>
 </table>
@@ -1963,11 +2471,12 @@ to copy data in and out of the ring buffer, specified via <code>RingBufferProper
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Driver is currently healthy. Optional.
+            <td><p>Driver is currently healthy.
 No health information is provided if this field is not included.
 This allows drivers to signal their health state in scenarios where they have not enough
 capabilities or resources to recover on their own, for instance not able to power down the
 hardware via a GPIO or control over the power subsystem.</p>
+<p>Optional.</p>
 </td>
         </tr>
 </table>
@@ -1975,7 +2484,7 @@ hardware via a GPIO or control over the power subsystem.</p>
 ### PcmSupportedFormats  {#PcmSupportedFormats data-text="PcmSupportedFormats"}
 
 
-*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=61)*
+*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=67)*
 <p>Format supporting non-compressed PCM audio. Frames are made up of number of channels samples
 which have <code>valid_bits_per_sample</code> bits of left-justified data within <code>bytes_per_sample</code>
 bytes. All values listed in each vector are supported. When not all combinations supported by
@@ -1991,10 +2500,11 @@ For more detailed information see <a href="https://fuchsia.dev/fuchsia-src/conce
             <td>
                 <code>vector&lt;<a class='link' href='#ChannelSet'>ChannelSet</a>&gt;[64]</code>
             </td>
-            <td><p>Vector of possible <code>ChannelSets</code> supported. Required.
+            <td><p>Vector of possible <code>ChannelSets</code> supported.
 A <code>ChannelSet</code> defines a number of channels supported plus a number of optional
 attributes for these channels.
 Only one <code>ChannelSet</code> is allowed for each unique number of channels.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="PcmSupportedFormats.sample_formats">
@@ -2003,7 +2513,8 @@ Only one <code>ChannelSet</code> is allowed for each unique number of channels.<
             <td>
                 <code>vector&lt;<a class='link' href='#SampleFormat'>SampleFormat</a>&gt;[3]</code>
             </td>
-            <td><p>Vector of possible <code>SampleFormat</code>s supported. Required.</p>
+            <td><p>Vector of possible <code>SampleFormat</code>s supported.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="PcmSupportedFormats.bytes_per_sample">
@@ -2013,8 +2524,8 @@ Only one <code>ChannelSet</code> is allowed for each unique number of channels.<
                 <code>vector&lt;uint8&gt;[8]</code>
             </td>
             <td><p>Vector of possible number of bits allocated to hold a sample,
-equal or bigger than the actual sample size in <code>valid_bits_per_sample</code> in ascending order.
-Required.</p>
+equal or bigger than the actual sample size in <code>valid_bits_per_sample</code> in ascending order.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="PcmSupportedFormats.valid_bits_per_sample">
@@ -2025,7 +2536,8 @@ Required.</p>
             </td>
             <td><p>Vector of possible number of bits in a sample in ascending order, must be equal or smaller
 than <code>bytes_per_sample</code> for samples to fit. If smaller, bits are left justified, and any
-additional bits will be ignored. Required.</p>
+additional bits will be ignored.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="PcmSupportedFormats.frame_rates">
@@ -2034,7 +2546,8 @@ additional bits will be ignored. Required.</p>
             <td>
                 <code>vector&lt;uint32&gt;[64]</code>
             </td>
-            <td><p>Vector of possible frame rates supported in ascending order. Required.</p>
+            <td><p>Vector of possible frame rates supported in ascending order.</p>
+<p>Required.</p>
 </td>
         </tr>
 </table>
@@ -2073,7 +2586,7 @@ respond to <code>WatchPlugState</code> only the first time it is called, with <c
 ### RingBufferProperties  {#RingBufferProperties data-text="RingBufferProperties"}
 
 
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=59)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=60)*
 <p>Properties of the ring buffer. These values don't change once the ring buffer is created.</p>
 
 <table>
@@ -2133,6 +2646,7 @@ a power state change or communication delays within the driver's multiple hardwa
 as in a Bluetooth driver. This delay must be taken into account if not getting the initial
 audio samples played or captured is not acceptable.
 If not included <code>turn_on_delay</code> is unknown.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="RingBufferProperties.driver_transfer_bytes">
@@ -2267,7 +2781,7 @@ processing abstracted by the driver; those are communicated by the <code>interna
 ### StreamProperties  {#StreamProperties data-text="StreamProperties"}
 
 
-*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=23)*
+*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=26)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2284,6 +2798,7 @@ reserved for drivers implementing Bluetooth technologies.
 reserved for drivers implementing USB technologies.
 Note that even though the above values map to readable ASCII characters, array
 values can span the entire uint8 range (0-255).</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="StreamProperties.is_input">
@@ -2292,7 +2807,8 @@ values can span the entire uint8 range (0-255).</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Stream type is input or output. Required.</p>
+            <td><p>Driver type is input (true) or output (false)</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="StreamProperties.can_mute">
@@ -2302,6 +2818,7 @@ values can span the entire uint8 range (0-255).</p>
                 <code>bool</code>
             </td>
             <td><p>Gain mute capability. If not included, the StreamConfig can't mute.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="StreamProperties.can_agc">
@@ -2311,6 +2828,7 @@ values can span the entire uint8 range (0-255).</p>
                 <code>bool</code>
             </td>
             <td><p>Automatic Gain Control (AGC) capability. If not included, the StreamConfig can't AGC.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="StreamProperties.min_gain_db">
@@ -2319,7 +2837,8 @@ values can span the entire uint8 range (0-255).</p>
             <td>
                 <code>float32</code>
             </td>
-            <td><p>Minimum gain in decibels. Required.</p>
+            <td><p>Minimum gain in decibels.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="StreamProperties.max_gain_db">
@@ -2328,7 +2847,8 @@ values can span the entire uint8 range (0-255).</p>
             <td>
                 <code>float32</code>
             </td>
-            <td><p>Maximum gain in decibels. Required.</p>
+            <td><p>Maximum gain in decibels.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="StreamProperties.gain_step_db">
@@ -2338,8 +2858,8 @@ values can span the entire uint8 range (0-255).</p>
                 <code>float32</code>
             </td>
             <td><p>Gain step in decibels, this value must not be negative, but may be zero to convey an
-effectively continuous range of values. Must not exceed <code>max_gain_db</code> - <code>min_gain_db</code>.
-Required.</p>
+effectively continuous range of values. Must not exceed <code>max_gain_db</code> - <code>min_gain_db</code>.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="StreamProperties.plug_detect_capabilities">
@@ -2348,7 +2868,8 @@ Required.</p>
             <td>
                 <code><a class='link' href='#PlugDetectCapabilities'>PlugDetectCapabilities</a></code>
             </td>
-            <td><p>Plug Detect Capabilities. Required.</p>
+            <td><p>Plug Detect Capabilities.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="StreamProperties.manufacturer">
@@ -2358,6 +2879,7 @@ Required.</p>
                 <code>string[256]</code>
             </td>
             <td><p>UI string for the manufacturer name. If not included, the manufacturer is unspecified.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="StreamProperties.product">
@@ -2367,6 +2889,7 @@ Required.</p>
                 <code>string[256]</code>
             </td>
             <td><p>UI string for the product name. If not included, the product name is unspecified.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="StreamProperties.clock_domain">
@@ -2384,16 +2907,16 @@ system wide entity, such as a platform bus or global clock tree.</p>
 <p>There are two special values:</p>
 <ul>
 <li>
-<p>CLOCK_DOMAIN_MONOTONIC means the hardware is operating at the same
+<p><code>CLOCK_DOMAIN_MONOTONIC</code> means the hardware is operating at the same
 rate as the system montonic clock.</p>
 </li>
 <li>
-<p>CLOCK_DOMAIN_EXTERNAL means the hardware is operating at an unknown
+<p><code>CLOCK_DOMAIN_EXTERNAL</code> means the hardware is operating at an unknown
 rate and is not synchronized with any known clock, not even with
-other clocks in domain CLOCK_DOMAIN_EXTERNAL.</p>
+other clocks in domain <code>CLOCK_DOMAIN_EXTERNAL</code>.</p>
 </li>
 </ul>
-<p>If the domain is not CLOCK_DOMAIN_MONOTONIC, client must use position
+<p>If the domain is not <code>CLOCK_DOMAIN_MONOTONIC</code>, client must use position
 notification updates to recover the hardware's clock.</p>
 <p>Required.</p>
 </td>
@@ -2403,7 +2926,7 @@ notification updates to recover the hardware's clock.</p>
 ### SupportedFormats  {#SupportedFormats data-text="SupportedFormats"}
 
 
-*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=50)*
+*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=54)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2413,7 +2936,8 @@ notification updates to recover the hardware's clock.</p>
             <td>
                 <code><a class='link' href='#PcmSupportedFormats'>PcmSupportedFormats</a></code>
             </td>
-            <td><p>Supported formats for non-compressed PCM samples with attributes. Required.</p>
+            <td><p>Supported formats for non-compressed PCM samples with attributes.</p>
+<p>Required.</p>
 </td>
         </tr>
 </table>
@@ -2422,7 +2946,7 @@ notification updates to recover the hardware's clock.</p>
 ## **UNIONS**
 
 ### Codec_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Codec_GetDaiFormats_Result data-text="Codec_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=179)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=206)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Codec_GetDaiFormats_Result.response">
@@ -2444,7 +2968,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Codec_SetDaiFormat_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Codec_SetDaiFormat_Result data-text="Codec_SetDaiFormat_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=187)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=214)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Codec_SetDaiFormat_Result.response">
@@ -2460,6 +2984,116 @@ notification updates to recover the hardware's clock.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Composite_CreateRingBuffer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_CreateRingBuffer_Result data-text="Composite_CreateRingBuffer_Result"}
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=120)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Composite_CreateRingBuffer_Result.response">
+<td><h3 id="Composite_CreateRingBuffer_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Composite_CreateRingBuffer_Response'>Composite_CreateRingBuffer_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Composite_CreateRingBuffer_Result.err">
+<td><h3 id="Composite_CreateRingBuffer_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DriverError'>DriverError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Composite_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_GetDaiFormats_Result data-text="Composite_GetDaiFormats_Result"}
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=135)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Composite_GetDaiFormats_Result.response">
+<td><h3 id="Composite_GetDaiFormats_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Composite_GetDaiFormats_Response'>Composite_GetDaiFormats_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Composite_GetDaiFormats_Result.err">
+<td><h3 id="Composite_GetDaiFormats_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DriverError'>DriverError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Composite_GetRingBufferFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_GetRingBufferFormats_Result data-text="Composite_GetRingBufferFormats_Result"}
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=102)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Composite_GetRingBufferFormats_Result.response">
+<td><h3 id="Composite_GetRingBufferFormats_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Composite_GetRingBufferFormats_Response'>Composite_GetRingBufferFormats_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Composite_GetRingBufferFormats_Result.err">
+<td><h3 id="Composite_GetRingBufferFormats_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DriverError'>DriverError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Composite_Reset_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_Reset_Result data-text="Composite_Reset_Result"}
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=82)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Composite_Reset_Result.response">
+<td><h3 id="Composite_Reset_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Composite_Reset_Response'>Composite_Reset_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Composite_Reset_Result.err">
+<td><h3 id="Composite_Reset_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DriverError'>DriverError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Composite_SetDaiFormat_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_SetDaiFormat_Result data-text="Composite_SetDaiFormat_Result"}
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=150)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Composite_SetDaiFormat_Result.response">
+<td><h3 id="Composite_SetDaiFormat_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Composite_SetDaiFormat_Response'>Composite_SetDaiFormat_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Composite_SetDaiFormat_Result.err">
+<td><h3 id="Composite_SetDaiFormat_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DriverError'>DriverError</a></code>
             </td>
             <td></td>
         </tr>
@@ -2491,7 +3125,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Dai_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Dai_GetDaiFormats_Result data-text="Dai_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=78)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=84)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Dai_GetDaiFormats_Result.response">
@@ -2513,7 +3147,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Dai_GetRingBufferFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Dai_GetRingBufferFormats_Result data-text="Dai_GetRingBufferFormats_Result"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=86)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=92)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Dai_GetRingBufferFormats_Result.response">
@@ -2535,7 +3169,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### RingBuffer_GetVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Result data-text="RingBuffer_GetVmo_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=357)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=360)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_GetVmo_Result.response">
@@ -2557,7 +3191,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_SetActiveChannels_Result data-text="RingBuffer_SetActiveChannels_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=405)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=408)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_SetActiveChannels_Result.response">
@@ -2673,7 +3307,7 @@ notification updates to recover the hardware's clock.</p>
             <td></td>
         </tr>
         <tr id="MAX_COUNT_FORMATS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/common.fidl;l=6">MAX_COUNT_FORMATS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/common.fidl;l=9">MAX_COUNT_FORMATS</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -2729,7 +3363,7 @@ notification updates to recover the hardware's clock.</p>
             <td></td>
         </tr>
         <tr id="MAX_UI_STRING_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=9">MAX_UI_STRING_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/common.fidl;l=7">MAX_UI_STRING_SIZE</a></td>
                 <td>
                     <code>256</code>
                 </td>
@@ -2737,7 +3371,7 @@ notification updates to recover the hardware's clock.</p>
             <td></td>
         </tr>
         <tr id="UNIQUE_ID_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=8">UNIQUE_ID_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/common.fidl;l=6">UNIQUE_ID_SIZE</a></td>
                 <td>
                     <code>16</code>
                 </td>
