@@ -231,7 +231,7 @@ __OPTIONS:__
             file to write the merged results to, will print to stdout if not provided
 
         --validate <validate>             
-            validate the result [default: false]
+            validate the result [default: true]
 
 
 ARGS:
