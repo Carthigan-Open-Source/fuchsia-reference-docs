@@ -45,10 +45,10 @@ __SUBCOMMANDS:__
     format                 format a json file
     help                   Prints this message or the help of the given subcommand(s)
     include                recursively process contents from includes, and optionally validate the result
-    merge                  merge the listed cml or cmx files. Does NOT validate the resulting manifest.
+    merge                  merge the listed manifest files. Does NOT validate the resulting manifest.
     print-cml-reference    print generated .cml reference documentation
     validate               validate that one or more cml files are valid
-    validate-references    validate component manifest {.cmx|.cml} against package manifest.
+    validate-references    validate a component manifest against package manifest.
 ```
 
 ## check-includes
@@ -177,11 +177,10 @@ USAGE:
     cmc format [FLAGS] [OPTIONS] <FILE>
 
 FLAGS:
-        --cml         interpret input file as JSON5 CML, and output in the preferred style, preserving all comments
-                      (this is the default for `.cml` files; implies `--pretty`)
+        --cml         deprecated and ignored. Please do not use (fxbug.dev/109014).
     -h, --help        Prints help information
     -i, --in-place    replace the input file with the formatted output (implies `--output <inputfile>`)
-    -p, --pretty      whether to pretty-print the results (otherwise minify JSON documents; ignored for JSON5)
+    -p, --pretty      deprecated and ignored. Please do not use (fxbug.dev/109014).
     -V, --version     Prints version information
 
 ```
@@ -248,7 +247,7 @@ ARGS:
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 cmc-merge 
-merge the listed cml or cmx files. Does NOT validate the resulting manifest.
+merge the listed manifest files. Does NOT validate the resulting manifest.
 
 The semantics for merging are the same ones used for `include`: https://fuchsia.dev/reference/cml#include
 
@@ -337,9 +336,6 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-        --extra_schema <extra_schemas>...
-            extra JSON schema files to additionally validate against. A custom error message - to be displayed if the
-            schema fails to validate - can be specified by adding a ':' separator and the message after the path.
         --must-offer-protocol <must_offer_protocol>...
             verifies that all children and collections are offered the given protocols
             
@@ -363,7 +359,7 @@ ARGS:
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 cmc-validate-references 
-validate component manifest {.cmx|.cml} against package manifest.
+validate a component manifest against package manifest.
 
 USAGE:
     cmc validate-references [OPTIONS] --component-manifest <Component Manifest> --package-manifest <Package Manifest>
