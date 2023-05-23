@@ -396,6 +396,112 @@ DDK assumes the number of attempts per packet will not exceed 255. (typically &l
         </tr>
 </table>
 
+### WlanWmmAccessCategoryParameters  {#WlanWmmAccessCategoryParameters data-text="WlanWmmAccessCategoryParameters"}
+*Defined in [fuchsia.wlan.common/associnfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/associnfo.fidl;l=27)*
+<p>WFA WMM v1.2, 2.2.2</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanWmmAccessCategoryParameters.ecw_min">
+            <td><code>ecw_min</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Lower bound of contention window in exponential form
+<code>cw_min = 2^(ecw_min) - 1</code>. The unit for contention window is &quot;slot time&quot;, which
+is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanWmmAccessCategoryParameters.ecw_max">
+            <td><code>ecw_max</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Upper bound of contention window in exponential form
+<code>cw_max = 2^(ecw_max) - 1</code>. The unit for contention window is &quot;slot time&quot;, which
+is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanWmmAccessCategoryParameters.aifsn">
+            <td><code>aifsn</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Arbitration Interframe Spacing Number (control wait time between sending each frame)</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanWmmAccessCategoryParameters.txop_limit">
+            <td><code>txop_limit</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>TXOP limit in unit of 32 microseconds</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanWmmAccessCategoryParameters.acm">
+            <td><code>acm</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether admission control is mandatory</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanWmmParameters  {#WlanWmmParameters data-text="WlanWmmParameters"}
+*Defined in [fuchsia.wlan.common/associnfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/associnfo.fidl;l=17)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanWmmParameters.apsd">
+            <td><code>apsd</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanWmmParameters.ac_be_params">
+            <td><code>ac_be_params</code></td>
+            <td>
+                <code><a class='link' href='#WlanWmmAccessCategoryParameters'>WlanWmmAccessCategoryParameters</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanWmmParameters.ac_bk_params">
+            <td><code>ac_bk_params</code></td>
+            <td>
+                <code><a class='link' href='#WlanWmmAccessCategoryParameters'>WlanWmmAccessCategoryParameters</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanWmmParameters.ac_vi_params">
+            <td><code>ac_vi_params</code></td>
+            <td>
+                <code><a class='link' href='#WlanWmmAccessCategoryParameters'>WlanWmmAccessCategoryParameters</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanWmmParameters.ac_vo_params">
+            <td><code>ac_vo_params</code></td>
+            <td>
+                <code><a class='link' href='#WlanWmmAccessCategoryParameters'>WlanWmmAccessCategoryParameters</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 ## **ENUMS**
 
@@ -632,6 +738,36 @@ Type: <code>uint8</code>
         <tr id="WlanBand.FIVE_GHZ">
 <td><h3 id="WlanBand.FIVE_GHZ" class="add-link hide-from-toc">FIVE_GHZ</h3></td>
             <td><code>1</code></td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanKeyType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanKeyType data-text="WlanKeyType"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.common/associnfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/associnfo.fidl;l=9)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="WlanKeyType.PAIRWISE">
+<td><h3 id="WlanKeyType.PAIRWISE" class="add-link hide-from-toc">PAIRWISE</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanKeyType.GROUP">
+<td><h3 id="WlanKeyType.GROUP" class="add-link hide-from-toc">GROUP</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanKeyType.IGTK">
+<td><h3 id="WlanKeyType.IGTK" class="add-link hide-from-toc">IGTK</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanKeyType.PEER">
+<td><h3 id="WlanKeyType.PEER" class="add-link hide-from-toc">PEER</h3></td>
+            <td><code>4</code></td>
             <td></td>
         </tr>
 </table>
@@ -912,6 +1048,30 @@ PHY entities.</p>
                 <td><code>uint8</code></td>
             <td><p>This constant defines fixed length for arrays containing PHY types supported by
 PHY entities.</p>
+</td>
+        </tr>
+        <tr id="WLAN_MAC_MAX_EXT_RATES">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/associnfo.fidl;l=55">WLAN_MAC_MAX_EXT_RATES</a></td>
+                <td>
+                    <code>255</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
+</td>
+        </tr>
+        <tr id="WLAN_MAC_MAX_SUPP_RATES">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/associnfo.fidl;l=52">WLAN_MAC_MAX_SUPP_RATES</a></td>
+                <td>
+                    <code>8</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Information defined only within a context of association
+Beware the subtle interpretation of each field: they are designed to
+reflect the parameters safe to use within an association
+Many parameters do not distinguish Rx capability from Tx capability.
+In those cases, a capability is commonly applied to both Rx and Tx.
+Some parameters are distinctively for Rx only, and some are Tx only.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
 </td>
         </tr>
         <tr id="WLAN_TX_RESULT_MAX_ENTRY">
