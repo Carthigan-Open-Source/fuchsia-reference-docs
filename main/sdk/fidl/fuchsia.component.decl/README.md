@@ -1151,7 +1151,7 @@ used for the framework's built-in capabilities declared in
 ### ExposeDirectory  {#ExposeDirectory data-text="ExposeDirectory"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=80)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=81)*
 <p>Declares a directory exposed to a component's containing realm, such as a
 directory exposed by the component or one of its children at runtime.</p>
 
@@ -1231,80 +1231,10 @@ See <a class='link' href='#Availability'>Availability</a>.</p>
         </tr>
 </table>
 
-### ExposeEventStream  {#ExposeEventStream data-text="ExposeEventStream"}
-
-
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=161)*
-<p>Declares an event stream exposed to a component's containing realm, such as
-an event stream exposed by the component or one of its children at runtime.</p>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="ExposeEventStream.source">
-<td><h3 id="ExposeEventStream.source" class="add-link hide-from-toc">1</h3></td>
-            <td><code>source</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>(Required) The provider of the capability relative to the component
-itself. Must be <code>child</code>, or <code>framework</code>.</p>
-</td>
-        </tr>
-        <tr id="ExposeEventStream.source_name">
-<td><h3 id="ExposeEventStream.source_name" class="add-link hide-from-toc">2</h3></td>
-            <td><code>source_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>(Required) The name of the event stream</p>
-</td>
-        </tr>
-        <tr id="ExposeEventStream.scope">
-<td><h3 id="ExposeEventStream.scope" class="add-link hide-from-toc">3</h3></td>
-            <td><code>scope</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Ref'>Ref</a>&gt;</code>
-            </td>
-            <td><p>(Required) When an event is exposed from framework, the scope is
-required and allows one to define the child (or array of children) which
-the event is about.</p>
-</td>
-        </tr>
-        <tr id="ExposeEventStream.target">
-<td><h3 id="ExposeEventStream.target" class="add-link hide-from-toc">4</h3></td>
-            <td><code>target</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>(Required) The destination to which the event stream is exposed.</p>
-</td>
-        </tr>
-        <tr id="ExposeEventStream.target_name">
-<td><h3 id="ExposeEventStream.target_name" class="add-link hide-from-toc">5</h3></td>
-            <td><code>target_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>(Required) The name by which the capability is being exposed.</p>
-</td>
-        </tr>
-        <tr id="ExposeEventStream.availability">
-<td><h3 id="ExposeEventStream.availability" class="add-link hide-from-toc">6</h3></td>
-            <td><code>availability</code></td>
-            <td>
-                <code><a class='link' href='#Availability'>Availability</a></code>
-            </td>
-            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
-See <a class='link' href='#Availability'>Availability</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
-</td>
-        </tr>
-</table>
-
 ### ExposeProtocol  {#ExposeProtocol data-text="ExposeProtocol"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=54)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=55)*
 <p>Declares a protocol exposed to a component's containing realm, such as
 a protocol exposed by the component or one of its children at runtime.</p>
 <p>To learn more about protocols, see:
@@ -1369,7 +1299,7 @@ See <a class='link' href='#Availability'>Availability</a>.</p>
 ### ExposeResolver  {#ExposeResolver data-text="ExposeResolver"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=138)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=139)*
 <p>Declares a resolver exposed to a component's containing realm, such as a
 resolver exposed by the component or one of its children at runtime.</p>
 
@@ -1418,7 +1348,7 @@ component.</p>
 ### ExposeRunner  {#ExposeRunner data-text="ExposeRunner"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=114)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=115)*
 <p>Declares a runner exposed to a component's containing realm, such as a
 runner exposed by the component or one of its children at runtime.</p>
 
@@ -1468,7 +1398,7 @@ component's realm or the framework.</p>
 ### ExposeService  {#ExposeService data-text="ExposeService"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=25)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=26)*
 <p>Declares a service exposed to a component's containing realm, such as a
 service exposed by the component or one of its children at runtime.</p>
 <p>To learn more about services, see:
@@ -3072,14 +3002,6 @@ runtime.</p>
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#ExposeResolver'>ExposeResolver</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Expose.event_stream">
-<td><h3 id="Expose.event_stream" class="add-link hide-from-toc">6</h3></td>
-            <td><code>event_stream</code></td>
-            <td>
-                <code><a class='link' href='#ExposeEventStream'>ExposeEventStream</a></code>
             </td>
             <td></td>
         </tr>
