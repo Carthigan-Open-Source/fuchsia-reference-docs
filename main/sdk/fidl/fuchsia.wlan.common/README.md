@@ -331,15 +331,16 @@ See IEEE 802.11-2016 4.5.5, 11.8, and 11.9.</p>
         </tr>
 </table>
 
-### WlanTxStatus  {#WlanTxStatus data-text="WlanTxStatus"}
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=175)*
+### WlanTxResult  {#WlanTxResult data-text="WlanTxResult"}
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=178)*
 <p>TX status reports are used by the Minstrel rate selection algorithm
 Tests should use the default value in //src/connectivity/wlan/testing/hw-sim/src/lib.rs</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="WlanTxStatus.tx_status_entry">
-            <td><code>tx_status_entry</code></td>
+        <tr id="WlanTxResult.tx_result_entry">
+            <td><code>tx_result_entry</code></td>
             <td>
                 <code>[8]</code>
             </td>
@@ -348,7 +349,7 @@ WLAN_TX_VECTOR_IDX_INVALID indicates no more entries.</p>
 </td>
             <td>No default</td>
         </tr>
-        <tr id="WlanTxStatus.peer_addr">
+        <tr id="WlanTxResult.peer_addr">
             <td><code>peer_addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -357,24 +358,25 @@ WLAN_TX_VECTOR_IDX_INVALID indicates no more entries.</p>
 </td>
             <td>No default</td>
         </tr>
-        <tr id="WlanTxStatus.result">
-            <td><code>result</code></td>
+        <tr id="WlanTxResult.result_code">
+            <td><code>result_code</code></td>
             <td>
-                <code><a class='link' href='#WlanTxResult'>WlanTxResult</a></code>
+                <code><a class='link' href='#WlanTxResultCode'>WlanTxResultCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
 </table>
 
-### WlanTxStatusEntry  {#WlanTxStatusEntry data-text="WlanTxStatusEntry"}
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=157)*
-<p>One entry in a WlanTxStatus report. Indicates a number of attempted transmissions on
+### WlanTxResultEntry  {#WlanTxResultEntry data-text="WlanTxResultEntry"}
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=159)*
+<p>One entry in a WlanTxResult report. Indicates a number of attempted transmissions on
 a particular tx vector, but does not imply successful transmission.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="WlanTxStatusEntry.tx_vector_idx">
+        <tr id="WlanTxResultEntry.tx_vector_idx">
             <td><code>tx_vector_idx</code></td>
             <td>
                 <code>uint16</code>
@@ -382,7 +384,7 @@ a particular tx vector, but does not imply successful transmission.</p>
             <td></td>
             <td>No default</td>
         </tr>
-        <tr id="WlanTxStatusEntry.attempts">
+        <tr id="WlanTxResultEntry.attempts">
             <td><code>attempts</code></td>
             <td>
                 <code>uint8</code>
@@ -400,7 +402,7 @@ DDK assumes the number of attempts per packet will not exceed 255. (typically &l
 ### BssType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BssType data-text="BssType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=211)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=214)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
 
 <table>
@@ -767,7 +769,7 @@ Supports rates of up to 9.6 Gbps (whew!)</p>
 ### WlanSoftmacHardwareCapabilityBit [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanSoftmacHardwareCapabilityBit data-text="WlanSoftmacHardwareCapabilityBit"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=184)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=187)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -807,23 +809,23 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### WlanTxResult [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanTxResult data-text="WlanTxResult"}
+### WlanTxResultCode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanTxResultCode data-text="WlanTxResultCode"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=166)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=168)*
 <p>Outcome of a packet transmission.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="WlanTxResult.FAILED">
-<td><h3 id="WlanTxResult.FAILED" class="add-link hide-from-toc">FAILED</h3></td>
+        <tr id="WlanTxResultCode.FAILED">
+<td><h3 id="WlanTxResultCode.FAILED" class="add-link hide-from-toc">FAILED</h3></td>
             <td><code>0</code></td>
             <td><p>ACK was not received or transmission otherwise failed.</p>
 </td>
         </tr>
-        <tr id="WlanTxResult.SUCCESS">
-<td><h3 id="WlanTxResult.SUCCESS" class="add-link hide-from-toc">SUCCESS</h3></td>
+        <tr id="WlanTxResultCode.SUCCESS">
+<td><h3 id="WlanTxResultCode.SUCCESS" class="add-link hide-from-toc">SUCCESS</h3></td>
             <td><code>1</code></td>
             <td><p>ACK was received from peer.</p>
 </td>
@@ -836,7 +838,7 @@ Type: <code>uint8</code>
 ### JoinBssRequest  {#JoinBssRequest data-text="JoinBssRequest"}
 
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=227)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=230)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
 
 <table>
@@ -912,13 +914,14 @@ PHY entities.</p>
 PHY entities.</p>
 </td>
         </tr>
-        <tr id="WLAN_TX_STATUS_MAX_ENTRY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=153">WLAN_TX_STATUS_MAX_ENTRY</a></td>
+        <tr id="WLAN_TX_RESULT_MAX_ENTRY">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=154">WLAN_TX_RESULT_MAX_ENTRY</a></td>
                 <td>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
+</td>
         </tr>
         <tr id="WLAN_TX_VECTOR_IDX_INVALID">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=151">WLAN_TX_VECTOR_IDX_INVALID</a></td>
@@ -935,7 +938,7 @@ PHY entities.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="WlanSoftmacHardwareCapability">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=208">WlanSoftmacHardwareCapability</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=211">WlanSoftmacHardwareCapability</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>
