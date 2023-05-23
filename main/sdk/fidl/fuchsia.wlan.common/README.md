@@ -397,6 +397,41 @@ DDK assumes the number of attempts per packet will not exceed 255. (typically &l
 
 ## **ENUMS**
 
+### BssType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BssType data-text="BssType"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=211)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="BssType.UNKNOWN">
+<td><h3 id="BssType.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="BssType.INFRASTRUCTURE">
+<td><h3 id="BssType.INFRASTRUCTURE" class="add-link hide-from-toc">INFRASTRUCTURE</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="BssType.INDEPENDENT">
+<td><h3 id="BssType.INDEPENDENT" class="add-link hide-from-toc">INDEPENDENT</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="BssType.MESH">
+<td><h3 id="BssType.MESH" class="add-link hide-from-toc">MESH</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="BssType.PERSONAL">
+<td><h3 id="BssType.PERSONAL" class="add-link hide-from-toc">PERSONAL</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+</table>
+
 ### ChannelBandwidth [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ChannelBandwidth data-text="ChannelBandwidth"}
 Type: <code>uint32</code>
 
@@ -795,6 +830,50 @@ Type: <code>uint8</code>
         </tr>
 </table>
 
+
+## **TABLES**
+
+### JoinBssRequest  {#JoinBssRequest data-text="JoinBssRequest"}
+
+
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=227)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="JoinBssRequest.bssid">
+<td><h3 id="JoinBssRequest.bssid" class="add-link hide-from-toc">1</h3></td>
+            <td><code>bssid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="JoinBssRequest.bss_type">
+<td><h3 id="JoinBssRequest.bss_type" class="add-link hide-from-toc">2</h3></td>
+            <td><code>bss_type</code></td>
+            <td>
+                <code><a class='link' href='#BssType'>BssType</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="JoinBssRequest.remote">
+<td><h3 id="JoinBssRequest.remote" class="add-link hide-from-toc">3</h3></td>
+            <td><code>remote</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="JoinBssRequest.beacon_period">
+<td><h3 id="JoinBssRequest.beacon_period" class="add-link hide-from-toc">4</h3></td>
+            <td><code>beacon_period</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 
 
