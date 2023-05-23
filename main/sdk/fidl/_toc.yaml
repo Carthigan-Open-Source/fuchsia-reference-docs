@@ -494,6 +494,9 @@ toc:
   - title: fuchsia.wlan.product.deprecatedconfiguration
     path: /reference/fidl/fuchsia.wlan.product.deprecatedconfiguration
     version_added: "7"
+  - title: fuchsia.wlan.softmac
+    path: /reference/fidl/fuchsia.wlan.softmac
+    version_added: "HEAD"
   - title: zx
     path: /reference/fidl/zx
     version_added: "7"
