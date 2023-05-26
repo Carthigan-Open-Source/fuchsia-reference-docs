@@ -842,7 +842,7 @@ permissions.</p>
 <td><h3 id="StatusCode.BAD_STATE" class="add-link hide-from-toc">BAD_STATE</h3></td>
             <td><code>13</code></td>
             <td><p>The radar driver or proxy was not in the correct state for this call.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 </td>
         </tr>
 </table>
