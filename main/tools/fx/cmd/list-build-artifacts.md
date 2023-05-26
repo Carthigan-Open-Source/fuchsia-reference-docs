@@ -9,6 +9,7 @@ Builds and returns a list of paths to special sets of build artifacts within
 the GN graph relative to the build directory.
 
  --build       build the artifacts as well as returning a list of them
+ --show-label  show the GN label rather than the path
  --allow-empty do not fail if no such artifacts are found
  --expect-one  fail if zero or more than one artifacts are found. This
                option is mutually exclusive from `--allow-empty`.
