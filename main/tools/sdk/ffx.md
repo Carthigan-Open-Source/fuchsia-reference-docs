@@ -51,7 +51,6 @@ Built-in Commands:
   cts               Build and run CTS tests.
   debug             Start a debugging session.
   doctor            Run common checks for the ffx tool and host environment
-  product-bundle    Discover and access product bundle metadata and image data.
   test              Run test suite
   net-test-realm    Manage a running Network Test Realm
   agis              Agis Service
@@ -84,6 +83,7 @@ ffx --machine json inspect show
   power             Control system power features
   process_explorer  Query processes related information
   product           Discover and access product bundle metadata and image data.
+  product-bundle    Discover and access product bundle metadata and image data.
   profile           Profile run-time information from various subsystems
   repository        Inspect and manage package repositories
   scrutiny          Audit the security of Fuchsia
