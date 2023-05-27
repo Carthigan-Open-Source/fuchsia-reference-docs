@@ -37,6 +37,8 @@ toc:
   path: /reference/tools/fx/cmd/gnu.md
 - title: "overnet"
   path: /reference/tools/fx/cmd/overnet.md
+- title: "pprof"
+  path: /reference/tools/fx/cmd/pprof.md
 - title: "run-boot-test"
   path: /reference/tools/fx/cmd/run-boot-test.md
 - title: "run-dart-action"

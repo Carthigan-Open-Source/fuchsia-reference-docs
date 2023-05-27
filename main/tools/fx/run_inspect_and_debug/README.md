@@ -21,6 +21,7 @@ Command | Description
 [gdb](../cmd/gdb.md) | Run GDB, the GNU DeBugger.
 [gnu](../cmd/gnu.md) | Provides a shortcut to the prebuilt GNU diagnostic tools
 [overnet](../cmd/overnet.md) | start an overnet host-pipe to target device
+[pprof](../cmd/pprof.md) | pprof wrapper that gives access to local files in symbol-index
 [run-boot-test](../cmd/run-boot-test.md) | Run a ZBI test
 [run-dart-action](../cmd/run-dart-action.md) | Run Dart actions (analysis, test, target-test)
 [run-in-build](../cmd/run-in-build.md) | Run a command in the build directory
