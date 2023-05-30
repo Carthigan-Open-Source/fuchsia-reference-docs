@@ -1117,6 +1117,15 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: qemu-riscv64
+  path: //src/devices/board/drivers/qemu-riscv64
+  short_description: QEMU RISCV64 board driver
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
+  manufacturer: ''
+  models: []
   name: sherlock
   path: //src/devices/board/drivers/sherlock
   short_description: Sherlock board driver
