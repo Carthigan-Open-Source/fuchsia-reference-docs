@@ -187,6 +187,7 @@ other processes:
 
   - [fdio_bind_to_fd(…)](fdio.h.md#fdio_bind_to_fd)
   - [fdio_create(…)](fdio.h.md#fdio_create)
+  - [fdio_currently_allocated_fd_count()](fdio.h.md#fdio_currently_allocated_fd_count)
   - [fdio_cwd_clone(…)](fd.h.md#fdio_cwd_clone)
   - [fdio_default_create()](fdio.h.md#fdio_default_create)
   - [fdio_fd_clone(…)](fd.h.md#fdio_fd_clone)

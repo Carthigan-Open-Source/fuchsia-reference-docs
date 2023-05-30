@@ -93,6 +93,17 @@ If the `zx_handle_t` is a channel, then the channel must implement the
   * `ZX_ERR_NOT_SUPPORTED`: The kernel object type is not valid for an FD.
 
 
+## fdio_currently_allocated_fd_count() {:#fdio_currently_allocated_fd_count}
+
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/fdio.h#121)
+
+<pre class="devsite-disable-click-to-copy">
+<span class="typ">size_t</span> <b>fdio_currently_allocated_fd_count</b>();
+</pre>
+
+Returns the number of file descriptors currently allocated in this process.
+
+
 ## fdio_default_create() {:#fdio_default_create}
 
 [Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/fdio.h#40)
