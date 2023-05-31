@@ -484,7 +484,7 @@ toc:
     version_added: "7"
   - title: fuchsia.wlan.phyimpl
     path: /reference/fidl/fuchsia.wlan.phyimpl
-    version_added: ""
+    version_added: "HEAD"
   - title: fuchsia.wlan.policy
     path: /reference/fidl/fuchsia.wlan.policy
     version_added: "7"
