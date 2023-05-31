@@ -92,7 +92,7 @@ View's client should set the configuration prior to calling
 
 
 ## ViewProvider {#ViewProvider}
-*Defined in [fuchsia.ui.app/view_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_provider.fidl;l=20)*
+*Defined in [fuchsia.ui.app/view_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_provider.fidl;l=19)*
 <p>ViewProvider is the standard mechanism for two modules to each obtain half
 of a shared eventpair token.  The shared token is a capability allowing the
 modules to ask Scenic to create a ViewHolder/View pair.  The resulting
@@ -101,51 +101,6 @@ View and ViewHolder are linked together until either one is destroyed.</p>
 eventpair token, and use this to create the linked ViewHolder/View.
 ViewProvider is given for the convenience of clients that don't require
 a more complex implementation.</p>
-
-
-### CreateView {#ViewProvider.CreateView}
-
-<p>Creates a new View under the control of the ViewProvider.</p>
-<p><code>token</code> is one half of the shared eventpair which will bind the new View
-to its associated ViewHolder.  The ViewProvider will use <code>token</code> to
-create its internal View representation.  The caller is expected to use
-its half to create corresponding ViewHolder object.</p>
-<p><code>incoming_services</code> allows clients to request services from the
-ViewProvider implementation.  <code>outgoing_services</code> allows clients to
-provide services of their own to the ViewProvider implementation.</p>
-<p>Clients can embed a ViewHolder (and by proxy the paired View) into their
-scene graph by using <code>Node.AddChild()</code>.  The ViewHolder cannot itself
-have any children. A ViewProvider implementation can nest scene objects
-within its View by using <code>View.AddChild()</code>.  The View itself
-cannot be a child of anything.</p>
-<p>Modules can use these mechanisms to establish a distributed,
-inter-process scene graph.</p>
-
-
-
-#### Request {#ViewProvider.CreateView_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>token</code></td>
-            <td>
-                <code>handle&lt;eventpair&gt;</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>incoming_services</code></td>
-            <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceProvider'>ServiceProvider</a>&gt;?</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>outgoing_services</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceProvider'>ServiceProvider</a>?</code>
-            </td>
-        </tr>
-</table>
 
 
 ### CreateView2 {#ViewProvider.CreateView2}
@@ -237,7 +192,7 @@ night mode, high contrast mode, etc.</p>
 ### CreateView2Args [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateView2Args data-text="CreateView2Args"}
 
 
-*Defined in [fuchsia.ui.app/view_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_provider.fidl;l=81)*
+*Defined in [fuchsia.ui.app/view_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_provider.fidl;l=52)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
