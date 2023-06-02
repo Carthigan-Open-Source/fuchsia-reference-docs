@@ -73,7 +73,7 @@ to acquire the given type of lock.</li>
 </table>
 
 ## Directory {#Directory}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=179)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=180)*
 
 
 ### AddInotifyFilter {#Directory.AddInotifyFilter}
@@ -1315,7 +1315,7 @@ watcher request channel.</p>
 </table>
 
 ## Directory1 {#Directory1}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=244)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=245)*
 <p>Directory defines a node which is capable of containing other Objects.</p>
 
 
@@ -2599,7 +2599,7 @@ in the <a class='link' href='#Directory.Enumerate'>Directory.Enumerate</a> call.
 </table>
 
 ## DirectoryWatcher {#DirectoryWatcher}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=149)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=150)*
 <p>DirectoryWatcher transmits messages from a filesystem server
 about events happening in the filesystem. Clients can register
 new watchers using the <code>Directory.Watch</code> method, where they can
@@ -4923,7 +4923,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ## Openable {#Openable}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=185)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=186)*
 
 
 ### Open {#Openable.Open}
@@ -6283,7 +6283,7 @@ on that file.</p>
 ### DirentType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DirentType data-text="DirentType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=112)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=113)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6393,7 +6393,7 @@ The seek offset will be the file size plus <code>offset</code> bytes.</p>
 ### WatchEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchEvent data-text="WatchEvent"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=151)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=152)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -7783,7 +7783,7 @@ that occurred on server side, to be notified to clients. See InotifyEvent.</p>
 ### ModeType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ModeType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=99)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=100)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -8032,8 +8032,9 @@ It is ONLY valid to pass the following flags together with <code>NODE_REFERENCE<
 otherwise an error is returned.
 If an object is opened or cloned using this method, the resulting connection does not carry
 any permission flags.
-The resulting node allows a limited set of operations: <code>GetAttr</code>, <code>Clone</code>, <code>Close</code>, <code>Describe</code>,
-and, if the node is a file, these extra operations: <code>GetFlags</code>, <code>SetFlags</code>.</li>
+The resulting connection allows a limited set of operations: <code>GetAttr</code>, <code>Clone</code>, <code>Close</code>,
+<code>Describe</code>, and <code>GetFlags</code>. The connection will speak the <code>Node</code> protocol. Calling <code>SetAttr</code>
+or <code>SetFlags</code> will result in <code>ZX_ERR_BAD_HANDLE</code>.</li>
 </ul>
 </td>
         </tr>
@@ -8273,7 +8274,7 @@ the file.</p>
 ### WatchMask [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchMask}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=166)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=167)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -8332,7 +8333,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="INO_UNKNOWN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=130">INO_UNKNOWN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=131">INO_UNKNOWN</a></td>
                 <td>
                     <code>18446744073709551615</code>
                 </td>
@@ -8352,7 +8353,7 @@ from Readdir and GetAttr.</p>
 </td>
         </tr>
         <tr id="MAX_BUF">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=103">MAX_BUF</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=104">MAX_BUF</a></td>
                 <td>
                     <code>8192</code>
                 </td>
@@ -8362,7 +8363,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
         <tr id="MAX_FILENAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=108">MAX_FILENAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=109">MAX_FILENAME</a></td>
                 <td>
                     <code>255</code>
                 </td>
@@ -8503,12 +8504,12 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
         <tr id="OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=96">OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=97">OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE</a></td>
             <td><p>Flags used when opening a node reference must fall within this mask.</p>
 </td>
         </tr>
         <tr id="OPEN_RIGHTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=92">OPEN_RIGHTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=93">OPEN_RIGHTS</a></td>
             <td><p>All known rights.</p>
 </td>
         </tr>
