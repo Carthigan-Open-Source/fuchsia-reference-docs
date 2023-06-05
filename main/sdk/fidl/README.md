@@ -159,6 +159,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.device.fs/index">fuchsia.device.fs</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.diagnostics/index">fuchsia.diagnostics</a></td>
     <td></td>
 </tr>
