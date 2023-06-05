@@ -50,8 +50,8 @@ Built-in Commands:
   net               View and manage target network configuration
   cts               Build and run CTS tests.
   debug             Start a debugging session.
-  doctor            Run common checks for the ffx tool and host environment
   test              Run test suite
+  doctor            Run common checks for the ffx tool and host environment
   net-test-realm    Manage a running Network Test Realm
   agis              Agis Service
   assembly          Assemble images
