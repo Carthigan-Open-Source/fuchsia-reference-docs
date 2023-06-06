@@ -3916,6 +3916,15 @@ drivers_documentation:
   short_description: Virtual audio driver used for integration testing
   supported_system_configurations: []
 - areas:
+  - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: fake_battery
+  path: //src/power/fake-battery
+  short_description: Fake battery driver
+  supported_system_configurations: []
+- areas:
   - Storage
   families:
   - generic
