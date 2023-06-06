@@ -61,7 +61,6 @@ Built-in Commands:
   driver            Support driver development workflows
   efi               Manipulate efi partition
   emu               Start and manage Fuchsia emulators.
-  flutter           Interact with Flutter components on the target.
   input             Config input feature
   fuzz              Start and manage fuzzers.
   inspect           Query component nodes exposed via the Inspect API. 
