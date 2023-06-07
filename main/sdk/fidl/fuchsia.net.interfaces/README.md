@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## State {#State}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=113)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=139)*
 <p>Network interface state inspection and observation.</p>
 
 
@@ -47,7 +47,7 @@ to enqueue an event.</li>
 
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=148)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=174)*
 <p>Observer protocol for changes to network interfaces (addition, deletion, and
 interface property changes).</p>
 
@@ -100,13 +100,49 @@ order in which the changes occurred.</p>
 &lt;EMPTY&gt;
 
 
+## **ENUMS**
+
+### AddressAssignmentState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AddressAssignmentState data-text="AddressAssignmentState"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=61)*
+<p>Assignment state of an IP address.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="AddressAssignmentState.TENTATIVE">
+<td><h3 id="AddressAssignmentState.TENTATIVE" class="add-link hide-from-toc">TENTATIVE</h3></td>
+            <td><code>1</code></td>
+            <td><p>Address assignment is in progress, e.g. Duplicate Address Detection
+is being performed. The address cannot be used when in this state
+(cannot bind to it yet or receive packets destined to it).</p>
+<p>The Duplicate Address Detection mechanism is described in
+<a href="https://tools.ietf.org/html/rfc4862#section-5.4">RFC 4862, section 5.4</a></p>
+</td>
+        </tr>
+        <tr id="AddressAssignmentState.ASSIGNED">
+<td><h3 id="AddressAssignmentState.ASSIGNED" class="add-link hide-from-toc">ASSIGNED</h3></td>
+            <td><code>2</code></td>
+            <td><p>The address is assigned to an interface.</p>
+</td>
+        </tr>
+        <tr id="AddressAssignmentState.UNAVAILABLE">
+<td><h3 id="AddressAssignmentState.UNAVAILABLE" class="add-link hide-from-toc">UNAVAILABLE</h3></td>
+            <td><code>3</code></td>
+            <td><p>The address is unavailable, e.g. if the interface holding the address
+is offline.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **TABLES**
 
 ### Address  {#Address data-text="Address"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=68)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=94)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -153,7 +189,7 @@ was generated and no meaning across host restarts.</p>
 ### Properties  {#Properties data-text="Properties"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=60)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=86)*
 <p>Properties of a network interface.</p>
 
 <table>
@@ -229,7 +265,7 @@ have the same <code>Address.addr</code> value.</p>
 ### WatcherOptions  {#WatcherOptions data-text="WatcherOptions"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=125)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=151)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -250,7 +286,7 @@ have the same <code>Address.addr</code> value.</p>
 ## **UNIONS**
 
 ### DeviceClass [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DeviceClass data-text="DeviceClass"}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=96)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=122)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DeviceClass.loopback">
@@ -274,7 +310,7 @@ have the same <code>Address.addr</code> value.</p>
 </table>
 
 ### Event [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Event data-text="Event"}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=169)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=195)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Event.existing">
@@ -381,7 +417,7 @@ extended.</p>
 ### AddressPropertiesInterest [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AddressPropertiesInterest}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=135)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=161)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
