@@ -50,7 +50,6 @@ Built-in Commands:
   net               View and manage target network configuration
   cts               Build and run CTS tests.
   debug             Start a debugging session.
-  test              Run test suite
   doctor            Run common checks for the ffx tool and host environment
   net-test-realm    Manage a running Network Test Realm
   agis              Agis Service
@@ -91,6 +90,7 @@ ffx --machine json inspect show
   session           Control the session component.
   setui             Modify and query settings.
   sl4f              Manage the sl4f server
+  test              Run test suite
   trace             Interact with the tracing subsystem.
   profiler          Interact with the profiling subsystem.
   triage            Analyze Logs and Inspect in snapshots to find problems.
