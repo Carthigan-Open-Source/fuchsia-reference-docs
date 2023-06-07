@@ -96,7 +96,6 @@ Command | Category | Description
 [serial](cmd/serial.md) | [Device management](device_management/README.md) | attach to a serial console
 [serve](cmd/serve.md) | [Software delivery](software_delivery/README.md) | start the update server and attach to a running fuchsia device
 [serve-remote](cmd/serve-remote.md) | [Other](other/README.md) | serve from a remote workstation
-[serve-updates](cmd/serve-updates.md) | [Software delivery](software_delivery/README.md) | start the update server and attach to a running fuchsia device
 [set](cmd/set.md) | [Build](build/README.md) | set up a build directory
 [set-build-dir](cmd/set-build-dir.md) | [Build](build/README.md) | set the default build directory used by other fx commands
 [set-device](cmd/set-device.md) | [Device discovery](device_discovery/README.md) | set the default device to interact with
