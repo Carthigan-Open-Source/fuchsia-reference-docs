@@ -48,7 +48,6 @@ Built-in Commands:
   target            Interact with a target device or emulator
   version           Print out ffx tool and daemon versions
   net               View and manage target network configuration
-  cts               Build and run CTS tests.
   debug             Start a debugging session.
   doctor            Run common checks for the ffx tool and host environment
   net-test-realm    Manage a running Network Test Realm
