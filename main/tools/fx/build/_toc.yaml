@@ -3,6 +3,8 @@ toc:
   path: /reference/tools/fx/cmd/args.md
 - title: "bazel"
   path: /reference/tools/fx/cmd/bazel.md
+- title: "bazel-tool"
+  path: /reference/tools/fx/cmd/bazel-tool.md
 - title: "build"
   path: /reference/tools/fx/cmd/build.md
 - title: "clean"
