@@ -657,7 +657,7 @@ The value must conform to all constraints as defined by the schema.</p>
 <li><code>NO_SUCH_CONFIG_FIELD</code>: <code>key</code> could not be found in component's config schema</li>
 <li><code>CONFIG_VALUE_INVALID</code>: <code>value</code> does not meet config schema constraints</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
 
 
 
@@ -680,7 +680,7 @@ The value must conform to all constraints as defined by the schema.</p>
         <tr>
             <td><code>value</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component.config/'>fuchsia.component.config</a>/<a class='link' href='../fuchsia.component.config/#ValueSpec'>ValueSpec</a></code>
+                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#ConfigValueSpec'>ConfigValueSpec</a></code>
             </td>
         </tr>
 </table>
