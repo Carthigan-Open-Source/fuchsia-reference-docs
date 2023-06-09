@@ -141,8 +141,8 @@ Extracted items use the file names shown below:
     CRASHLOG             001.crashlog.zbi           001.crashlog.bin
     NVRAM                001.nvram.zbi              001.nvram.bin
     PLATFORM_ID          001.platform_id.zbi        001.platform_id.bin
-    CPU_CONFIG           001.cpu_config.zbi         001.cpu_config.bin
-    CPU_TOPOLOGY         001.cpu_topology.zbi       001.cpu_topology.bin
+    DEPRECATED_CPU_TOPOLOGY_V1 001.deprecated_cpu_topology_v1.zbi 001.deprecated_cpu_topology_v1.bin
+    DEPRECATED_CPU_TOPOLOGY_V2 001.deprecated_cpu_topology_v2.zbi 001.deprecated_cpu_topology_v2.bin
     MEM_CONFIG           001.mem_config.zbi         001.mem_config.bin
     KERNEL_DRIVER        001.kernel_driver.zbi      001.kernel_driver.bin
     ACPI_RSDP            001.acpi_rsdp.zbi          001.acpi_rsdp.bin
