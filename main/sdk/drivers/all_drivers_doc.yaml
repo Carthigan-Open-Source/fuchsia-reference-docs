@@ -1273,17 +1273,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: test-child-2.proxy
-  path: //src/devices/bus/drivers/platform/test
-  short_description: Platform bus test driver
-  supported_system_configurations: []
-- areas:
-  - Bus
-  - Platform
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: test-child-3
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
