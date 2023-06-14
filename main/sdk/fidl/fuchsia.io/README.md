@@ -76,69 +76,6 @@ to acquire the given type of lock.</li>
 *Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=180)*
 
 
-### AddInotifyFilter {#Directory.AddInotifyFilter}
-
-<p>Adds a new inotify filter for an object relative to this directory object.</p>
-<ul>
-<li>
-<p>'filter` is a mask of different inotify events that need to be watched by the server
-for a specific file/directory.</p>
-</li>
-<li>
-<p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters,
-and should never be empty; i.e., &quot;&quot; is an invalid path. Paths should not contain
-a leading &quot;/&quot;.</p>
-</li>
-</ul>
-<p>+<code>watch_descriptor</code> is client assigned value to identify a filter.
-Server shouldn't trust the client-assigned watch_descriptor. They should just send it
-back to the client in the socket.
-This value is not used by server, but it is returned back as part of InotifyEvent,
-to help the client correlate filter with events on this filter.</p>
-<ul>
-<li><code>socket</code> is shared between different filter objects i.e every new filter will
-have a different server end of the socket and there will be a single client end per
-inotify instance on inotify init.</li>
-</ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 13</span> <span class="fidl-attribute fidl-version">Deprecated: 12</span></div>
-
-
-
-#### Request {#Directory.AddInotifyFilter_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>path</code></td>
-            <td>
-                <code><a class='link' href='#Path'>Path</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>filter</code></td>
-            <td>
-                <code><a class='link' href='#InotifyWatchMask'>InotifyWatchMask</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>watch_descriptor</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>socket</code></td>
-            <td>
-                <code>handle&lt;socket&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Directory.AddInotifyFilter_Response}
-
-&lt;EMPTY&gt;
-
 ### AdvisoryLock {#Directory.AdvisoryLock}
 
 <p>Acquires an advisory lock on the underlying file.</p>
@@ -1818,69 +1755,6 @@ watcher request channel.</p>
 <p>A <a class='link' href='#Node2'>Node2</a> that is capable of containing other nodes.</p>
 
 
-### AddInotifyFilter {#Directory2.AddInotifyFilter}
-
-<p>Adds a new inotify filter for an object relative to this directory object.</p>
-<ul>
-<li>
-<p>'filter` is a mask of different inotify events that need to be watched by the server
-for a specific file/directory.</p>
-</li>
-<li>
-<p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters,
-and should never be empty; i.e., &quot;&quot; is an invalid path. Paths should not contain
-a leading &quot;/&quot;.</p>
-</li>
-</ul>
-<p>+<code>watch_descriptor</code> is client assigned value to identify a filter.
-Server shouldn't trust the client-assigned watch_descriptor. They should just send it
-back to the client in the socket.
-This value is not used by server, but it is returned back as part of InotifyEvent,
-to help the client correlate filter with events on this filter.</p>
-<ul>
-<li><code>socket</code> is shared between different filter objects i.e every new filter will
-have a different server end of the socket and there will be a single client end per
-inotify instance on inotify init.</li>
-</ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 13</span> <span class="fidl-attribute fidl-version">Deprecated: 12</span></div>
-
-
-
-#### Request {#Directory2.AddInotifyFilter_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>path</code></td>
-            <td>
-                <code><a class='link' href='#Path'>Path</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>filter</code></td>
-            <td>
-                <code><a class='link' href='#InotifyWatchMask'>InotifyWatchMask</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>watch_descriptor</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>socket</code></td>
-            <td>
-                <code>handle&lt;socket&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Directory2.AddInotifyFilter_Response}
-
-&lt;EMPTY&gt;
-
 ### AdvisoryLock {#Directory2.AdvisoryLock}
 
 <p>Acquires an advisory lock on the underlying file.</p>
@@ -2618,7 +2492,7 @@ the event isn't referencing a particular entry (e.g. for the
 
 
 ## ExtendedAttributeIterator {#ExtendedAttributeIterator}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=348)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=352)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -3679,17 +3553,6 @@ successful write of zero bytes.</li>
             </td>
         </tr>
 </table>
-
-## Inotifier {#Inotifier}
-*Defined in [fuchsia.io/inotify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/inotify.fidl;l=13)*
-<p>Inotifier implements the linux Inotify functionality.
-It provides a mechanism for monitoring filesystem
-events.  Inotify can be used to monitor individual files, or to
-monitor directories.  When a directory is monitored, inotify will
-return events for the directory itself, and for files inside the
-directory.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 13</span> <span class="fidl-attribute fidl-version">Deprecated: 12</span></div>
-
 
 ## Node {#Node}
 *Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=59)*
@@ -5770,17 +5633,17 @@ not extend beyond the beginning of the file.</p>
 &lt;EMPTY&gt;
 
 ### Directory2_CreateSymlink_Response  {#Directory2_CreateSymlink_Response data-text="Directory2_CreateSymlink_Response"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=377)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=380)*
 
 &lt;EMPTY&gt;
 
 ### Directory2_Rename_Response  {#Directory2_Rename_Response data-text="Directory2_Rename_Response"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=330)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=333)*
 
 &lt;EMPTY&gt;
 
 ### Directory2_Unlink_Response  {#Directory2_Unlink_Response data-text="Directory2_Unlink_Response"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=299)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=302)*
 
 &lt;EMPTY&gt;
 
@@ -5808,7 +5671,7 @@ implementations should leave the corresponding field absent.</p>
 &lt;EMPTY&gt;
 
 ### ExtendedAttributeIterator_GetNext_Response  {#ExtendedAttributeIterator_GetNext_Response data-text="ExtendedAttributeIterator_GetNext_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=353)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=357)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -6036,71 +5899,23 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
         </tr>
 </table>
 
-### InotifyEvent  {#InotifyEvent data-text="InotifyEvent"}
-*Defined in [fuchsia.io/inotify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/inotify.fidl;l=56)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 13</span> <span class="fidl-attribute fidl-version">Deprecated: 12</span></div>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="InotifyEvent.watch_descriptor">
-            <td><code>watch_descriptor</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="InotifyEvent.mask">
-            <td><code>mask</code></td>
-            <td>
-                <code><a class='link' href='#InotifyWatchMask'>InotifyWatchMask</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="InotifyEvent.cookie">
-            <td><code>cookie</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="InotifyEvent.len">
-            <td><code>len</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="InotifyEvent.filename">
-            <td><code>filename</code></td>
-            <td>
-                <code><a class='link' href='#Path'>Path</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Node2_RemoveExtendedAttribute_Response  {#Node2_RemoveExtendedAttribute_Response data-text="Node2_RemoveExtendedAttribute_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=344)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=348)*
 
 &lt;EMPTY&gt;
 
 ### Node2_SetExtendedAttribute_Response  {#Node2_SetExtendedAttribute_Response data-text="Node2_SetExtendedAttribute_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=332)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=336)*
 
 &lt;EMPTY&gt;
 
 ### Node2_Sync_Response  {#Node2_Sync_Response data-text="Node2_Sync_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=289)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=293)*
 
 &lt;EMPTY&gt;
 
 ### Node2_UpdateAttributes_Response  {#Node2_UpdateAttributes_Response data-text="Node2_UpdateAttributes_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=277)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=281)*
 
 &lt;EMPTY&gt;
 
@@ -6507,6 +6322,16 @@ right on a file connection, but the file itself does not have the
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ConnectorInfo.attributes">
+<td><h3 id="ConnectorInfo.attributes" class="add-link hide-from-toc">1</h3></td>
+            <td><code>attributes</code></td>
+            <td>
+                <code><a class='link' href='#NodeAttributes2'>NodeAttributes2</a></code>
+            </td>
+            <td><p>Requested attributes for the object. This is only populated if requested.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### DirectoryEntry  {#DirectoryEntry data-text="DirectoryEntry"}
@@ -6558,7 +6383,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 ### DirectoryEnumerateOptions  {#DirectoryEnumerateOptions data-text="DirectoryEnumerateOptions"}
 
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=308)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=311)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6887,8 +6712,9 @@ then <a class='link' href='#object_request'>object_request</a> will be closed wi
 <code>ZX_ERR_ACCESS_DENIED</code> epitaph.</p>
 <p>This applies in addition to
 <a class='link' href='#DirectoryProtocolOptions.optional_rights'>DirectoryProtocolOptions.optional_rights</a>.</p>
-<p>If absent, inherits the rights from the requesting
-connection.</p>
+<p>If absent, inherits appropriate rights from the requesting
+connection. For example, if using the node protocol, only
+the GET_ATTRIBUTES right is inherited.</p>
 </td>
         </tr>
         <tr id="NodeOptions.attributes">
@@ -6898,7 +6724,9 @@ connection.</p>
                 <code><a class='link' href='#NodeAttributesQuery'>NodeAttributesQuery</a></code>
             </td>
             <td><p>If the <code>GET_REPRESENTATION</code> flag is set, attributes to be
-returned in <a class='link' href='#Node.OnRepresentation'>Node.OnRepresentation</a>.</p>
+returned in <a class='link' href='#Node.OnRepresentation'>Node.OnRepresentation</a>. This requires the
+GET_ATTRIBUTES right on the parent connection, but this is
+not required on the resulting connection.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
@@ -7021,7 +6849,7 @@ target however it chooses.</p>
 ### UnlinkOptions  {#UnlinkOptions data-text="UnlinkOptions"}
 
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=292)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=295)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -7087,7 +6915,7 @@ connection.</p>
 </table>
 
 ### Directory2_CreateSymlink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory2_CreateSymlink_Result data-text="Directory2_CreateSymlink_Result"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=377)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=380)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory2_CreateSymlink_Result.response">
@@ -7109,7 +6937,7 @@ connection.</p>
 </table>
 
 ### Directory2_Rename_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory2_Rename_Result data-text="Directory2_Rename_Result"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=330)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=333)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory2_Rename_Result.response">
@@ -7131,7 +6959,7 @@ connection.</p>
 </table>
 
 ### Directory2_Unlink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory2_Unlink_Result data-text="Directory2_Unlink_Result"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=299)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=302)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory2_Unlink_Result.response">
@@ -7175,7 +7003,7 @@ connection.</p>
 </table>
 
 ### ExtendedAttributeIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ExtendedAttributeIterator_GetNext_Result data-text="ExtendedAttributeIterator_GetNext_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=353)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=357)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ExtendedAttributeIterator_GetNext_Result.response">
@@ -7333,7 +7161,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node2_GetAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_GetAttributes_Result data-text="Node2_GetAttributes_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=268)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=272)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_GetAttributes_Result.response">
@@ -7355,7 +7183,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node2_GetExtendedAttribute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Node2_GetExtendedAttribute_Result data-text="Node2_GetExtendedAttribute_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=317)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=321)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_GetExtendedAttribute_Result.response">
@@ -7377,7 +7205,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node2_RemoveExtendedAttribute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_RemoveExtendedAttribute_Result data-text="Node2_RemoveExtendedAttribute_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=344)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=348)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_RemoveExtendedAttribute_Result.response">
@@ -7399,7 +7227,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node2_SetExtendedAttribute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_SetExtendedAttribute_Result data-text="Node2_SetExtendedAttribute_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=332)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=336)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_SetExtendedAttribute_Result.response">
@@ -7421,7 +7249,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node2_Sync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_Sync_Result data-text="Node2_Sync_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=289)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=293)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_Sync_Result.response">
@@ -7443,7 +7271,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node2_UpdateAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_UpdateAttributes_Result data-text="Node2_UpdateAttributes_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=277)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=281)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_UpdateAttributes_Result.response">
@@ -7669,129 +7497,6 @@ Type: <code>uint32</code>
             <td>33554432</td>
             <td><p>Indicates the file is ready for writing.</p>
 </td>
-        </tr>
-</table>
-
-### InotifyWatchMask [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InotifyWatchMask}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.io/inotify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/inotify.fidl;l=19)*
-<p>Used by InotifyAddWatch to indicate the server the events to be watched on.
-Also used by <a class='link' href='#Node.Inotify'>Node.Inotify</a> to indicate the types of events
-that occurred on server side, to be notified to clients. See InotifyEvent.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 13</span> <span class="fidl-attribute fidl-version">Deprecated: 12</span></div>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="InotifyWatchMask.ACCESS">
-<td><h3 id="InotifyWatchMask.ACCESS" class="add-link hide-from-toc">ACCESS</h3></td>
-            <td>1</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.MODIFY">
-<td><h3 id="InotifyWatchMask.MODIFY" class="add-link hide-from-toc">MODIFY</h3></td>
-            <td>2</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.ATTRIB">
-<td><h3 id="InotifyWatchMask.ATTRIB" class="add-link hide-from-toc">ATTRIB</h3></td>
-            <td>4</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.CLOSE_WRITE">
-<td><h3 id="InotifyWatchMask.CLOSE_WRITE" class="add-link hide-from-toc">CLOSE_WRITE</h3></td>
-            <td>8</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.CLOSE_NOWRITE">
-<td><h3 id="InotifyWatchMask.CLOSE_NOWRITE" class="add-link hide-from-toc">CLOSE_NOWRITE</h3></td>
-            <td>16</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.OPEN">
-<td><h3 id="InotifyWatchMask.OPEN" class="add-link hide-from-toc">OPEN</h3></td>
-            <td>32</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.MOVED_FROM">
-<td><h3 id="InotifyWatchMask.MOVED_FROM" class="add-link hide-from-toc">MOVED_FROM</h3></td>
-            <td>64</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.MOVED_TO">
-<td><h3 id="InotifyWatchMask.MOVED_TO" class="add-link hide-from-toc">MOVED_TO</h3></td>
-            <td>128</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.CREATE">
-<td><h3 id="InotifyWatchMask.CREATE" class="add-link hide-from-toc">CREATE</h3></td>
-            <td>256</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.DELETE">
-<td><h3 id="InotifyWatchMask.DELETE" class="add-link hide-from-toc">DELETE</h3></td>
-            <td>512</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.DELETE_SELF">
-<td><h3 id="InotifyWatchMask.DELETE_SELF" class="add-link hide-from-toc">DELETE_SELF</h3></td>
-            <td>1024</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.MOVE_SELF">
-<td><h3 id="InotifyWatchMask.MOVE_SELF" class="add-link hide-from-toc">MOVE_SELF</h3></td>
-            <td>2048</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.UNMOUNT">
-<td><h3 id="InotifyWatchMask.UNMOUNT" class="add-link hide-from-toc">UNMOUNT</h3></td>
-            <td>8192</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.Q_OVERFLOW">
-<td><h3 id="InotifyWatchMask.Q_OVERFLOW" class="add-link hide-from-toc">Q_OVERFLOW</h3></td>
-            <td>16384</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.IGNORED">
-<td><h3 id="InotifyWatchMask.IGNORED" class="add-link hide-from-toc">IGNORED</h3></td>
-            <td>32768</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.ONLYDIR">
-<td><h3 id="InotifyWatchMask.ONLYDIR" class="add-link hide-from-toc">ONLYDIR</h3></td>
-            <td>16777216</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.DONT_FOLLOW">
-<td><h3 id="InotifyWatchMask.DONT_FOLLOW" class="add-link hide-from-toc">DONT_FOLLOW</h3></td>
-            <td>33554432</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.EXCL_UNLINK">
-<td><h3 id="InotifyWatchMask.EXCL_UNLINK" class="add-link hide-from-toc">EXCL_UNLINK</h3></td>
-            <td>67108864</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.MASK_CREATE">
-<td><h3 id="InotifyWatchMask.MASK_CREATE" class="add-link hide-from-toc">MASK_CREATE</h3></td>
-            <td>268435456</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.MASK_ADD">
-<td><h3 id="InotifyWatchMask.MASK_ADD" class="add-link hide-from-toc">MASK_ADD</h3></td>
-            <td>536870912</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.ISDIRECTORY">
-<td><h3 id="InotifyWatchMask.ISDIRECTORY" class="add-link hide-from-toc">ISDIRECTORY</h3></td>
-            <td>1073741824</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.ONESHOT">
-<td><h3 id="InotifyWatchMask.ONESHOT" class="add-link hide-from-toc">ONESHOT</h3></td>
-            <td>2147483648</td>
-            <td></td>
         </tr>
 </table>
 
@@ -8229,7 +7934,7 @@ Type: <code>uint64</code>
 ### UnlinkFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UnlinkFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=293)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=296)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -8348,11 +8053,6 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
-        <tr id="CLOSE_ALL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/inotify.fidl;l=49">CLOSE_ALL</a></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 13</span> <span class="fidl-attribute fidl-version">Deprecated: 12</span></div>
-</td>
-        </tr>
         <tr id="DIRECTORY_PROTOCOL_NAME">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=52">DIRECTORY_PROTOCOL_NAME</a></td>
                     <td><code>fuchsia.io/Directory</code></td>
@@ -8523,11 +8223,6 @@ for a node type is to take 'mode', bitwise AND it with the
                 </td>
                 <td><code>uint32</code></td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-</td>
-        </tr>
-        <tr id="MOVE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/inotify.fidl;l=52">MOVE</a></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 13</span> <span class="fidl-attribute fidl-version">Deprecated: 12</span></div>
 </td>
         </tr>
         <tr id="NODE_PROTOCOL_NAME">
