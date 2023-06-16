@@ -885,7 +885,7 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 </table>
 
 ## RingBuffer {#RingBuffer}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=313)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=338)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a></p>
 
@@ -1723,7 +1723,7 @@ receiver.</p>
 </table>
 
 ### RingBufferPositionInfo  {#RingBufferPositionInfo data-text="RingBufferPositionInfo"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=291)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=316)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1752,7 +1752,7 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
 </table>
 
 ### RingBuffer_GetVmo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Response data-text="RingBuffer_GetVmo_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=360)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=385)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1775,7 +1775,7 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Response  {#RingBuffer_SetActiveChannels_Response data-text="RingBuffer_SetActiveChannels_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=408)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=433)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1934,7 +1934,7 @@ the caller waits for a prerequisite to be satisfied.</p>
 ### GetVmoError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GetVmoError data-text="GetVmoError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=303)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=328)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -2351,21 +2351,19 @@ notification updates to recover the hardware's clock.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
-            <td><p>The driver's best estimate of the delay internal to the hardware it abstracts for
-the chosen format.</p>
-<p>&quot;Internal&quot; refers to the hardware on the side of any hardware interconnect (DAI)
-that provides the ring buffer, for instance an SoC audio subsystem, whereas &quot;external&quot;
-refers to hardware on the other side of any hardware interconnect (DAI), for
-instance hardware codecs.</p>
+            <td><p>The driver's best estimate (for the chosen format) of the delay internal to the hardware it
+abstracts.</p>
+<p>&quot;Internal&quot; refers to the hardware between the hardware interconnect (DAI) and the ring
+buffer (e.g. an SoC audio subsystem), whereas &quot;external&quot; refers to hardware on the far side
+of any hardware interconnect (DAI) (e.g. hardware codecs).</p>
 <p>For a given frame during playback, this is any delay after the driver/HW copies it
 out of the ring-buffer, before it exits any hardware interconnect.
-For a given frame during recording, this is any delay before the driver/HW copies
-it into the ring-buffer, after it enters the hardware interconnect.</p>
-<p><code>internal_delay</code> must be taken into account by the client when determining either
-the minimum lead time requirement (for playback) or the minimum capture delay (for
-capture).</p>
+For a given frame during recording, this is any delay after it enters the hardware
+interconnect, before the driver/HW copies it into the ring-buffer.</p>
+<p><code>internal_delay</code> must be taken into account by the client when determining the requirements
+for minimum lead time (during playback) and minimum capture delay (during capture).</p>
 <p>This delay must not include the inherent delay added by the temporary buffering needed
-to copy data in and out of the ring buffer, specified via <code>RingBufferProperties</code>
+to copy data in and out of the ring buffer, which is contained in <code>RingBufferProperties</code>
 <code>driver_transfer_bytes</code>.</p>
 <p>Required.</p>
 </td>
@@ -2376,21 +2374,18 @@ to copy data in and out of the ring buffer, specified via <code>RingBufferProper
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
-            <td><p>The driver's best estimate of the delay external to the hardware it abstracts for
-the chosen format.</p>
-<p>&quot;Internal&quot; refers to the hardware on the side of any hardware interconnect (DAI)
-that provides the ring buffer, for instance an SoC audio subsystem, whereas &quot;external&quot;
-refers to hardware on the other side of any hardware interconnect (DAI), for
-instance hardware codecs.</p>
-<p>If not included <code>external_delay</code> is unknown. If unknown, the client may treat
-<code>external_delay</code> as it chooses, e.g. may autodetect it, consider it zero, consider
-it a large number, etc.</p>
-<p><code>external_delay</code> must be taken into account by the client when determining either
-the minimum lead time requirement (for playback) or the minimum capture delay (for
-capture).</p>
-<p>This delay must not include the inherent delay added by the temporary buffering needed
-to copy data in and out of the ring buffer, specified via <code>RingBufferProperties</code>
-<code>driver_transfer_bytes</code>.</p>
+            <td><p>The driver's best estimate (for the chosen format) of the delay external to the hardware it
+abstracts.</p>
+<p>&quot;External&quot; refers to hardware on the far side of any hardware interconnect (DAI) (e.g.
+hardware codecs), whereas &quot;internal&quot; refers to hardware between the hardware interconnect
+(DAI) and the ring buffer (e.g. an SoC audio subsystem).</p>
+<p><code>external_delay</code> must be taken into account by the client when determining the requirements
+for minimum lead time (during playback) and minimum capture delay (during capture).</p>
+<p>If not included, <code>external_delay</code> is unknown. If unknown, a client may treat it however it
+chooses (consider it zero or some large number, autodetect it, etc).</p>
+<p>Like <code>internal_delay</code>, this delay must not include the inherent delay added by the temporary
+buffering needed to copy data in and out of the ring buffer, which is contained in
+<code>RingBufferProperties</code> field <code>driver_transfer_bytes</code>.</p>
 <p>Optional.</p>
 </td>
         </tr>
@@ -2583,7 +2578,7 @@ respond to <code>WatchPlugState</code> only the first time it is called, with <c
 ### RingBufferProperties  {#RingBufferProperties data-text="RingBufferProperties"}
 
 
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=60)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=55)*
 <p>Properties of the ring buffer. These values don't change once the ring buffer is created.</p>
 
 <table>
@@ -2594,9 +2589,9 @@ respond to <code>WatchPlugState</code> only the first time it is called, with <c
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
-            <td><p>The driver's best estimate of the external delay present in the presentation pipeline for
-the chosen format. When precisely synchronizing presentation across multiple entities
-(e.g. devices), the external delay should be taken into account.
+            <td><p>The driver's best estimate (for the chosen format) of the delay external to the hardware it
+abstracts. External delay must be taken into account when precisely synchronizing
+presentation across multiple entities (e.g. devices).
 If not included <code>external_delay</code> is unknown.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
 </td>
@@ -2616,15 +2611,15 @@ If not included <code>external_delay</code> is unknown.</p>
                 <code>bool</code>
             </td>
             <td><p>When set to true, indicates that the ring buffer runs in a different cache coherency domain,
-hence clients need to make sure that their data has been flushed all the way to main memory
-(in the case of playback) or that their view of the ring buffer will need to be invalidated
-before read (in the case of capture).</p>
-<p>When set to false, indicates that the ring buffer runs in the same cache coherency domain,
-hence the driver does not require flushing/invalidation, as in there is no hardware external
-to the CPUs reading/writing from/to main memory bypassing the CPUs.
-Note that in this case the driver and client still need to make sure they synchronize their
-access to the data, for instance inserting the appropriate acquire fences before reading
-and release fences after writing.</p>
+and thus clients must ensure that their data writes are flushed all the way to main memory
+(during playback), or that their view of the ring buffer must be invalidated before any
+reads (during capture). This is because there may be hardware external to the CPUs that
+reads/writes main memory, bypassing the CPUs.</p>
+<p>When set to false, indicates that the ring buffer runs in the same cache coherency domain as
+the CPUs, hence the driver is not required to flush/invalidate the ring buffer.
+Note that in this case, the driver and client still must synchronize their data access, for
+instance by inserting the appropriate acquire fences before reading and releasing fences
+after writing.</p>
 <p>Required.</p>
 </td>
         </tr>
@@ -2634,15 +2629,15 @@ and release fences after writing.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
-            <td><p>The driver's best estimate of the amount of time it takes the hardware to actually start
-playback/capture, after a channel is activated by <code>SetActiveChannels</code>.
-Restated: the driver estimates that after <code>SetActiveChannels</code> enables a channel, its data
-will resume flowing at approximately <code>set_time</code> + <code>turn_on_delay</code>.
-It may take some time for the hardware to get into fully operational mode, for example due
-a power state change or communication delays within the driver's multiple hardware entities
-as in a Bluetooth driver. This delay must be taken into account if not getting the initial
-audio samples played or captured is not acceptable.
-If not included <code>turn_on_delay</code> is unknown.</p>
+            <td><p>The driver's best estimate of the time needed for the hardware to emit (during playback) or
+accept (during capture) frames, after a channel is activated by <code>SetActiveChannels</code>.
+The driver estimates that after <code>SetActiveChannels(channel)-&gt;(set_time)</code> enables a channel,
+its data will resume flowing at approximately <code>set_time</code> + <code>turn_on_delay</code>.
+Hardware can take time to become fully operational (e.g. due to a power state change, or
+communication delays between a Bluetooth driver's multiple hardware entities). The client
+must take this delay into account, if it is unacceptable to drop the actual audio frames
+and instead play/capture silence during this interval.
+If not included, <code>turn_on_delay</code> is unknown.</p>
 <p>Optional.</p>
 </td>
         </tr>
@@ -2652,123 +2647,144 @@ If not included <code>turn_on_delay</code> is unknown.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Size (in bytes) representing a temporary buffer used by the driver/HW in order to transfer
-(consume or produce) the ring buffer contents.</p>
+            <td><p>Size (in bytes) of the temporary buffer used by the driver/HW when consuming or generating
+the ring buffer contents.</p>
 <p>The ring buffer contents must be produced and consumed at the rate specified with the
-<code>CreateRingBuffer</code> command; however, some amount of buffering is required when the data is
-written into and read from the ring buffer. For playback, the data is consumed by the driver
-by reading ahead up to <code>driver_transfer_bytes</code>. For capture, the data is produced by the
-driver holding up to <code>driver_transfer_bytes</code> at a time before committing it to the ring
-buffer.</p>
-<p>Let's define ‘begin pointer’ and 'end pointer' as position pointers in the ring buffer,
-represented as 'B' and 'E' in the figures below, that bound the portion of the ring buffer
-that are unsafe for reading or writing by the client at a given point in time.</p>
+<code>CreateRingBuffer</code> command, using data transfers between a temporary buffer and the ring
+buffer. For playback, audio frames are consumed by the driver in transfers as large as
+<code>driver_transfer_bytes</code>. For capture, audio frames are produced by the driver in transfers
+as large as <code>driver_transfer_bytes</code>. In both cases, this many frames must accumulate before
+they are read from or committed to the ring buffer.</p>
+<p>These data transfers mean that there is always a section of the ring buffer that is unsafe
+for the client to be writing/reading. This unsafe buffer region is defined on one side by
+the current position 'P', and on the other side by the 'safe pointer' location 'S'. Once the
+ring buffer starts, these two pointers begin moving, and the region between these pointers
+must not be read or written by the client at that time. The diagrams below note these
+pointers as 'P' and 'S'.</p>
+<p>During playback, client must write data BEFORE hardware transfers occur. During capture,
+client can read captured data only AFTER hardware transfers occur. For this reason, during
+playback 'S' is always ahead of 'P', whereas during capture 'S' is always behind 'P'.</p>
 <h2>Playback</h2>
-<p>For playback, it is safe for a client to write only to the part of the ring buffer that is
-not simultaneously being read by the driver/HW. Before the ring buffer is started, clients
-of output devices may write initial data starting at the very beginning of the ring buffer
-at least <code>driver_transfer_bytes</code> of audio since they must always stay at least that far
-ahead of where the driver/HW is reading. Note that if the client does not write to the
-beginning of the ring buffer, then it is relying on the zeroed-out contents of the VMO as
-the initial audio to be read by the driver/HW.
-It is therefore not safe for the client to copy additional data to the ring buffer between
-'B' and 'E', the part already in use which may or may not already be consumed. The client
-may safely write to any other portion of the ring buffer from 'E' to '0/B'.</p>
+<p>Before they start the ring buffer, clients may safely write any ring buffer location. It is
+recommended that they write at least <code>driver_transfer_bytes</code> of initial audio (since they
+must always stay at least that far ahead of where the driver/HW is reading). Otherwise the
+client relies on the zeroed-out contents of the VMO to be the initial audio read by the
+driver/HW.
+Once the ring buffer is started, it is not safe for the client to write data to the ring
+buffer between 'P' and 'S', because this represents data already in use (potentially already
+consumed). The client may safely write the rest of the ring buffer (between 'S' and '0/P').</p>
 <pre><code>                                      Ring Buffer
  +-------------------------+-------------------------------------------------------------+
- |&lt;---      unsafe     ---&gt;|&lt;---                  safe (empty)                       ---&gt;|
+ |&lt;---      unsafe     ---&gt;|&lt;---     safe (empty unless prewritten by the client)    ---&gt;|
  |&lt;`driver_transfer_bytes`&gt;|                                                             |
  +-------------------------+-------------------------------------------------------------+
-0/B                        E                                                             0
+ 0=P                       S                                                             0
 </code></pre>
-<p>As time passes, the driver/HW reads the data in chunks of unknown size (up to the amount of
-<code>driver_transfer_bytes</code>) at the rate specified in <code>CreateRingBuffer</code>, and the begin/end
-pointers move to the right of '0' at the same rate. As a result, the area to which it is
-unsafe for the client to write moves gradually forward through the ring buffer, but
-maintains a constant size equal to <code>driver_transfer_bytes</code>. For instance after some time we
-now have:</p>
+<p>As time passes, the driver/HW reads the data in chunks of <code>driver_transfer_bytes</code> or less,
+at the rate specified in <code>CreateRingBuffer</code>. The Position/Safe pointers move to the right at
+the same rate, but do so smoothly. As a result, the &quot;unsafe for client writes&quot; area moves
+gradually through the ring buffer, while maintaining a constant size equal to
+<code>driver_transfer_bytes</code>. Thus, after some period we now have:</p>
 <pre><code>                                      Ring Buffer
  +------------+-------------------------+------------------------------------------------+
- [&lt;-- safe --&gt;|&lt;---      unsafe     ---&gt;|&lt;--               safe (empty)               --&gt;|
+ |&lt;-- safe --&gt;|&lt;---      unsafe     ---&gt;|&lt;--      safe (empty unless prewritten)      --&gt;|
  |            |&lt;`driver_transfer_bytes`&gt;|                                                |
  +------------+-------------------------+------------------------------------------------+
- 0            B                         E                                                0
+ 0            P                         S                                                0
 </code></pre>
-<p>In steady state, i.e. once the process has wrapped around the ring buffer, any area outside
-of the pointers 'B' and 'E' is safe to write:</p>
+<p>Later, 'S' wraps around the ring buffer before 'P' does. Note that the region from 0 to 'S',
+plus the region from 'P' to the end of the ring buffer, adds up to <code>driver_transfer_bytes</code>:</p>
+<pre><code>                                      Ring Buffer
+ +---------------+------------------------------------------------------------+----------+
+ |&lt;--- unsafe --&gt;|&lt;---                        safe                        ---&gt;|&lt;-unsafe-&gt;|
+ |&lt;`driver_transf|                                                            |er_bytes`&gt;|
+ +---------------+------------------------------------------------------------+----------+
+ 0               S                                                            P          0
+</code></pre>
+<p>In steady state, any area outside of the pointers 'P' and 'S' is safe to write:</p>
 <pre><code>                                      Ring Buffer
  +--------------------------------+-------------------------+----------------------------+
  [&lt;--           safe           --&gt;|&lt;---      unsafe     ---&gt;|&lt;--         safe         --&gt;|
  |                                |&lt;`driver_transfer_bytes`&gt;|                            |
  +--------------------------------+-------------------------+----------------------------+
- 0                                B                         E                            0
+ 0                                P                         S                            0
 </code></pre>
 <h2>Recording</h2>
-<p>For recording, it is safe for a client to read only the part of the ring buffer that is not
-simultaneously being written by the driver/HW. At the moment when the ring buffer is started
-by the client, the driver has not written any amount of data to the ring buffer, so there
-is nothing for the client to read:</p>
+<p>While recording, it is only safe for the client to read that part of the ring buffer that is
+not simultaneously being written by the driver/HW. Before capture begins, it may read the
+entire ring buffer, but the driver has not yet written anything for the client to read. This
+is the ring buffer at the moment that the client starts the ring buffer:</p>
 <pre><code>                                      Ring Buffer
  +---------------------------------------------------------------------------------------+
  [&lt;---                                   empty                                        --&gt;|
  +---------------------------------------------------------------------------------------+
-0/B/E                                                                                     0
+0=S=P                                                                                    0
 </code></pre>
-<p>The driver/HW begins writing to the ring buffer starting at '0'. As time passes, the
-driver/HW writes data in chunks of unknown size (up to <code>driver_transfer_bytes</code>) at the rate
-specified in <code>CreateRingBuffer</code>. Until an amount of data equal to <code>driver_transfer_bytes</code>
-has been written into the ring buffer by the driver/HW, it is not safe for the client to
-read any data:</p>
+<p>Once capture begins, the driver/HW acquires frames, eventually making its first data
+transfer to the ring buffer starting at '0'. These transfers are of unknown size but may be
+as large as <code>driver_transfer_bytes</code>; they occur at the rate specified in <code>CreateRingBuffer</code>.
+Before the driver/HW writes at least <code>driver_transfer_bytes</code> into the ring buffer, the
+client cannot yet safely read any of the newly captured frames:</p>
 <pre><code>                                      Ring Buffer
  +----------------+----------------------------------------------------------------------+
  [&lt;--- unsafe ---&gt;|&lt;--                               empty                            --&gt;|
  |&lt;`driver_transfer_bytes`&gt;|                                                             |
  +----------------+----------------------------------------------------------------------+
-0/B               E                                                                      0
+0=S               P                                                                      0
 </code></pre>
-<p>Once <code>driver_transfer_bytes</code> of data have been copied into the ring buffer by the driver/HW,
-it is safe for the client to read the data from '0' to 'B'. It is unsafe to read the data
-from ‘B’ to ‘E’, the area in which the driver/HW is simultaneously writing. This unsafe
-area moves gradually forward through the ring buffer, but maintains a constant size equal
-to <code>driver_transfer_bytes</code>. For instance after some time we now have:</p>
+<p>Once the driver/HW has written at least <code>driver_transfer_bytes</code> of data into the ring
+buffer, 'S' begins to smoothly move forward at the same rate as 'P' (as determined by the
+ring buffer's rate and sample format). The client can safely read frames in the region
+between '0' and 'S'. It is unsafe for the client to read data between 'S' and 'P', because
+this is where the driver/HW is simultaneously writing. This region gradually  progresses
+across the ring buffer, maintaining a constant size of <code>driver_transfer_bytes</code>.
+After some time we have:</p>
 <pre><code>                                      Ring Buffer
- +------------+-------------------------+------------------------------------------------+
- [&lt;-- safe --&gt;|&lt;---      unsafe     ---&gt;|&lt;--                  empty                   --&gt;|
- |            |&lt;`driver_transfer_bytes`&gt;|                                                |
- +------------+-------------------------+------------------------------------------------+
- 0            B                         E                                                0
+ +----------------------+-------------------------+--------------------------------------+
+ [&lt;--      safe      --&gt;|&lt;---      unsafe     ---&gt;|&lt;--             empty              --&gt;|
+ |                      |&lt;`driver_transfer_bytes`&gt;|                                      |
+ +----------------------+-------------------------+--------------------------------------+
+ 0                      S                         P                                      0
+</code></pre>
+<p>Later, 'P' wraps around the ring buffer before 'S' does. Note that the region from 0 to 'P',
+plus the region from 'S' to the end of the ring buffer, adds up to <code>driver_transfer_bytes</code>:</p>
+<pre><code>                                      Ring Buffer
+ +-----------+------------------------------------------------------------+--------------+
+ |&lt;--unsafe-&gt;|&lt;---                        safe                        ---&gt;|&lt;---unsafe---&gt;|
+ |&lt;`driver_tr|                                                            |ansfer_bytes`&gt;|
+ +-----------+------------------------------------------------------------+--------------+
+ 0           P                                                            S              0
 </code></pre>
 <p>In steady state, i.e. once the process has wrapped around the ring buffer, any area outside
-of the pointers 'B' and 'E' is safe to read:</p>
+of pointers 'S' and 'P' is safe to read:</p>
 <pre><code>                                      Ring Buffer
  +--------------------------------+-------------------------+----------------------------+
  [&lt;--           safe           --&gt;|&lt;---      unsafe     ---&gt;|&lt;--         safe         --&gt;|
  |                                |&lt;`driver_transfer_bytes`&gt;|                            |
  +--------------------------------+-------------------------+----------------------------+
- 0                                B                         E                            0
+ 0                                S                         P                            0
 </code></pre>
 <h2>Hardware versus software</h2>
 <p>The ring buffer data may be directly consumed/generated by hardware, i.e.
 <code>driver_transfer_bytes</code> can be mapped directly to the size of a hardware FIFO block, since a
 hardware FIFO block determines the upper limit amount of data read ahead or held back.
-Note that if the FIFO buffer is used in a &quot;ping pong&quot; manner (such that only half the FIFO
-buffer size is copied at a time), and this is true not only on steady state but also the
-very first time the driver copies data to or from the ring buffer, then
-<code>driver_transfer_bytes</code> may be set to half the FIFO buffer size. If the hardware at any time
-copies data to/from the ring buffer in an amount equal to the entire FIFO buffer size (for
-instance the first copy from the ring buffer to fill an initially empty hardware FIFO), then
-<code>driver_transfer_bytes</code> must be set to the entire size of the FIFO buffer.</p>
+Note that if the FIFO buffer is not used in the traditional &quot;high water&quot; way (such as a
+&quot;ping pong&quot; design where only half the FIFO size is used at any time -- even during the very
+first transfers at <code>Start</code> time), then <code>driver_transfer_bytes</code> may be set to a smaller value
+but must be at least equal to the largest amount of data ever stored in the FIFO buffer.
+Even if the transfer size never exceeds half the size of the FIFO, if the full size of the
+FIFO is used (for instance, upon <code>Start</code> when filling an initially empty hardware FIFO),
+then <code>driver_transfer_bytes</code> must be set to the entire size of the FIFO buffer.</p>
 <p>The ring buffer data may instead be consumed/generated by audio driver software that is
 conceptually situated between the ring buffer and the audio hardware. In this case, for
-playback, the <code>driver_transfer_bytes</code> read ahead amount is set large enough such that the
-driver guarantees no undetected underruns, this assuming the client is generating the data
-as determined by the <code>CreateRingBuffer</code> and <code>Start</code> commands. For capture, the
-<code>driver_transfer_bytes</code> held back amount is set large enough such that the driver guarantees
-no undetected underruns when generating the data as determined by the <code>CreateRingBuffer</code> and
-<code>Start</code> commands.</p>
-<p>This size must not include the impact of any delays caused by hardware or software
-processing abstracted by the driver; those are communicated by the <code>internal_delay</code> and
-<code>external_delay</code> fields in <code>DelayInfo</code> and are entirely orthogonal to this value.</p>
+playback, the <code>driver_transfer_bytes</code> read ahead amount must be large enough such that the
+driver guarantees no undetected underruns, based on the client requirement to generate data
+based on the <code>CreateRingBuffer</code> rate and the <code>start_time</code> from <code>Start</code>. For capture,
+<code>driver_transfer_bytes</code> must be large enough for the driver to guarantee no underruns when
+generating the data as determined by the <code>CreateRingBuffer</code> and <code>Start</code> commands.</p>
+<p><code>driver_transfer_bytes</code> must not include the impact of delays caused by hardware or software
+processing abstracted by the driver. Those delays are communicated by <code>internal_delay</code> and
+<code>external_delay</code> fields in <code>DelayInfo</code>; they are orthogonal to this value.</p>
 <p>Required.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
@@ -3166,7 +3182,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### RingBuffer_GetVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Result data-text="RingBuffer_GetVmo_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=360)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=385)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_GetVmo_Result.response">
@@ -3188,7 +3204,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_SetActiveChannels_Result data-text="RingBuffer_SetActiveChannels_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=408)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=433)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_SetActiveChannels_Result.response">
