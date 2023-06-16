@@ -58,6 +58,121 @@ could not be started. No session will be running at this point.</li>
         </tr>
 </table>
 
+## Lifecycle {#Lifecycle}
+*Defined in [fuchsia.session/lifecycle.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/lifecycle.fidl;l=11)*
+<p>A protocol used to control the session's lifecycle.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
+
+
+### Restart {#Lifecycle.Restart}
+
+<p>Restarts the session.</p>
+<p>This stops the existing session and starts a new session with the same
+session URL as the previous one.</p>
+<p>Returns once the new session component has been created and started.</p>
+<ul>
+<li>error <code>LifecycleError.NOT_FOUND</code> if there is no existing session.</li>
+<li>error <code>LifecycleError.RESOLVE_COMPONENT_FAILED</code> if the session URL
+could not be resolved to a component.</li>
+<li>error <code>LifecycleError.DESTROY_COMPONENT_FAILED</code> if the session component
+could not be destroyed. The previous session will continue to exist at
+this point and the component may be running.</li>
+<li>error <code>LifecycleError.CREATE_COMPONENT_FAILED</code> if the session component
+could not be started. No session will be running at this point.</li>
+</ul>
+
+
+
+#### Request {#Lifecycle.Restart_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Lifecycle.Restart_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Lifecycle_Restart_Result'>Lifecycle_Restart_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### Start {#Lifecycle.Start}
+
+<p>Starts the session.</p>
+<p>Returns after the session component has been created and started.</p>
+<ul>
+<li>error <code>LifecycleError.NOT_FOUND</code> if <code>session_url</code> has not been provided
+and there is no configured default session URL.</li>
+<li>error <code>LifecycleError.ALREADY_STARTED</code> if a session has already been started.</li>
+<li>error <code>LifecycleError.RESOLVE_COMPONENT_FAILED</code> if <code>session_url</code> could not be
+resolved to a component.</li>
+<li>error <code>LifecycleError.DESTROY_COMPONENT_FAILED</code> if an existing session component
+could not be destroyed. The existing session remains running at this point.</li>
+<li>error <code>LifecycleError.CREATE_COMPONENT_FAILED</code> if the session component
+could not be started. No session will be running at this point.</li>
+</ul>
+
+
+
+#### Request {#Lifecycle.Start_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#LifecycleStartRequest'>LifecycleStartRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Lifecycle.Start_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Lifecycle_Start_Result'>Lifecycle_Start_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### Stop {#Lifecycle.Stop}
+
+<p>Stops the session.</p>
+<p>Returns after the session component has been destroyed.</p>
+<ul>
+<li>error <code>LifecycleError.NOT_FOUND</code> if the session has not been started.</li>
+<li>error <code>LifecycleError.DESTROY_COMPONENT_FAILED</code> if the session component
+could not be destroyed. The previous session will continue to exist at
+this point and the component may be running.</li>
+</ul>
+
+
+
+#### Request {#Lifecycle.Stop_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Lifecycle.Stop_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Lifecycle_Stop_Result'>Lifecycle_Stop_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Restarter {#Restarter}
 *Defined in [fuchsia.session/restarter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/restarter.fidl;l=8)*
 <p>A protocol used to restart the currently running session.</p>
@@ -102,6 +217,21 @@ could not be started. No session will be running at this point.</li>
 
 &lt;EMPTY&gt;
 
+### Lifecycle_Restart_Response  {#Lifecycle_Restart_Response data-text="Lifecycle_Restart_Response"}
+*Defined in [fuchsia.session/lifecycle.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/lifecycle.fidl;l=57)*
+
+&lt;EMPTY&gt;
+
+### Lifecycle_Start_Response  {#Lifecycle_Start_Response data-text="Lifecycle_Start_Response"}
+*Defined in [fuchsia.session/lifecycle.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/lifecycle.fidl;l=30)*
+
+&lt;EMPTY&gt;
+
+### Lifecycle_Stop_Response  {#Lifecycle_Stop_Response data-text="Lifecycle_Stop_Response"}
+*Defined in [fuchsia.session/lifecycle.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/lifecycle.fidl;l=40)*
+
+&lt;EMPTY&gt;
+
 ### Restarter_Restart_Response  {#Restarter_Restart_Response data-text="Restarter_Restart_Response"}
 *Defined in [fuchsia.session/restarter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/restarter.fidl;l=17)*
 
@@ -140,6 +270,47 @@ Type: <code>uint32</code>
 <td><h3 id="LaunchError.CREATE_COMPONENT_FAILED" class="add-link hide-from-toc">CREATE_COMPONENT_FAILED</h3></td>
             <td><code>4</code></td>
             <td><p>The session component could not be created.</p>
+</td>
+        </tr>
+</table>
+
+### LifecycleError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LifecycleError data-text="LifecycleError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.session/lifecycle.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/lifecycle.fidl;l=62)*
+<p>An error that occurs when updating the lifecycle a session.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="LifecycleError.NOT_FOUND">
+<td><h3 id="LifecycleError.NOT_FOUND" class="add-link hide-from-toc">NOT_FOUND</h3></td>
+            <td><code>1</code></td>
+            <td><p>The session has not been started or there is no default session URL configured.</p>
+</td>
+        </tr>
+        <tr id="LifecycleError.ALREADY_STARTED">
+<td><h3 id="LifecycleError.ALREADY_STARTED" class="add-link hide-from-toc">ALREADY_STARTED</h3></td>
+            <td><code>2</code></td>
+            <td><p>The session has already been started.</p>
+</td>
+        </tr>
+        <tr id="LifecycleError.RESOLVE_COMPONENT_FAILED">
+<td><h3 id="LifecycleError.RESOLVE_COMPONENT_FAILED" class="add-link hide-from-toc">RESOLVE_COMPONENT_FAILED</h3></td>
+            <td><code>3</code></td>
+            <td><p>The session component could not be resolved.</p>
+</td>
+        </tr>
+        <tr id="LifecycleError.CREATE_COMPONENT_FAILED">
+<td><h3 id="LifecycleError.CREATE_COMPONENT_FAILED" class="add-link hide-from-toc">CREATE_COMPONENT_FAILED</h3></td>
+            <td><code>4</code></td>
+            <td><p>The session component could not be created.</p>
+</td>
+        </tr>
+        <tr id="LifecycleError.DESTROY_COMPONENT_FAILED">
+<td><h3 id="LifecycleError.DESTROY_COMPONENT_FAILED" class="add-link hide-from-toc">DESTROY_COMPONENT_FAILED</h3></td>
+            <td><code>5</code></td>
+            <td><p>The session component could not be destroyed.</p>
 </td>
         </tr>
 </table>
@@ -200,6 +371,25 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### LifecycleStartRequest  {#LifecycleStartRequest data-text="LifecycleStartRequest"}
+
+
+*Defined in [fuchsia.session/lifecycle.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/lifecycle.fidl;l=25)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="LifecycleStartRequest.session_url">
+<td><h3 id="LifecycleStartRequest.session_url" class="add-link hide-from-toc">1</h3></td>
+            <td><code>session_url</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td><p>The component URL of the session.</p>
+<p>Optional. If omitted, uses the default configured session URL, if available.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **UNIONS**
 
@@ -220,6 +410,96 @@ Type: <code>uint32</code>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LaunchError'>LaunchError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Lifecycle_Restart_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Lifecycle_Restart_Result data-text="Lifecycle_Restart_Result"}
+*Defined in [fuchsia.session/lifecycle.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/lifecycle.fidl;l=57)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Lifecycle_Restart_Result.response">
+<td><h3 id="Lifecycle_Restart_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Lifecycle_Restart_Response'>Lifecycle_Restart_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Lifecycle_Restart_Result.err">
+<td><h3 id="Lifecycle_Restart_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#LifecycleError'>LifecycleError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Lifecycle_Restart_Result.transport_err">
+<td><h3 id="Lifecycle_Restart_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>transport_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Lifecycle_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Lifecycle_Start_Result data-text="Lifecycle_Start_Result"}
+*Defined in [fuchsia.session/lifecycle.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/lifecycle.fidl;l=30)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Lifecycle_Start_Result.response">
+<td><h3 id="Lifecycle_Start_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Lifecycle_Start_Response'>Lifecycle_Start_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Lifecycle_Start_Result.err">
+<td><h3 id="Lifecycle_Start_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#LifecycleError'>LifecycleError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Lifecycle_Start_Result.transport_err">
+<td><h3 id="Lifecycle_Start_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>transport_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Lifecycle_Stop_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Lifecycle_Stop_Result data-text="Lifecycle_Stop_Result"}
+*Defined in [fuchsia.session/lifecycle.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/lifecycle.fidl;l=40)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Lifecycle_Stop_Result.response">
+<td><h3 id="Lifecycle_Stop_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Lifecycle_Stop_Response'>Lifecycle_Stop_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Lifecycle_Stop_Result.err">
+<td><h3 id="Lifecycle_Stop_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#LifecycleError'>LifecycleError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Lifecycle_Stop_Result.transport_err">
+<td><h3 id="Lifecycle_Stop_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>transport_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
