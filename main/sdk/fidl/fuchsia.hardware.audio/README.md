@@ -1022,9 +1022,10 @@ For input channels, it is not required that the driver zero-out inactive channel
 ### Start {#RingBuffer.Start}
 
 <p>Start the ring buffer. The <code>start_time</code> value (in the CLOCK_MONOTONIC timeline) indicates
-when position began moving, starting at the beginning of the ring buffer.
-external_delay impact should not be incorporated into 'start_time'.
-If <code>Start</code> is called before <code>SetActiveChannels</code>, then by default all channels are active.
+when position began moving, starting at the beginning of the ring buffer,
+i.e. the driver/HW has started to read or write from or to the ring buffer position 0,
+subject to the buffering described in <code>driver_transfer_bytes</code>.</p>
+<p>If <code>Start</code> is called before <code>SetActiveChannels</code>, then by default all channels are active.
 If <code>Start</code> is called before <code>GetVmo</code>, the channel must be closed with <code>ZX_ERR_BAD_STATE</code>.
 If <code>Start</code> is called while this RingBuffer is already started, the channel must be closed
 with an error <code>ZX_ERR_BAD_STATE</code> returned.</p>
@@ -1071,8 +1072,11 @@ If <code>Stop</code> is called before <code>GetVmo</code>, the channel must be c
 client's first <code>WatchClockRecoveryPositionInfo</code> call, but will not respond to subsequent
 client calls until the position information has changed from what was most recently
 provided to that client. The driver must not respond to a
-<code>WatchClockRecoveryPositionInfo</code> until after it has replied to the <code>Start</code> command. If
-<code>clock_recovery_notifications_per_ring</code> is not zero, the driver will reply with its
+<code>WatchClockRecoveryPositionInfo</code> until after it has replied to the <code>Start</code> command.
+At the <code>start_time</code> returned by <code>Start</code>, position is always 0. From there, it
+progresses at the rate specified by the rate, sample format (and clock domain,
+if the device is not in the same clock domain as<code>CLOCK_MONOTONIC</code>).
+If <code>clock_recovery_notifications_per_ring</code> is not zero, the driver will reply with its
 estimated position to be used for clock recovery at most at
 <code>clock_recovery_notifications_per_ring</code> frequency.
 <code>WatchClockRecoveryPositionInfo</code> may only be called after <code>GetVmo</code> was called, hence a
@@ -1752,7 +1756,7 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
 </table>
 
 ### RingBuffer_GetVmo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Response data-text="RingBuffer_GetVmo_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=385)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=388)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1775,7 +1779,7 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Response  {#RingBuffer_SetActiveChannels_Response data-text="RingBuffer_SetActiveChannels_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=433)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=438)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2658,9 +2662,9 @@ they are read from or committed to the ring buffer.</p>
 <p>These data transfers mean that there is always a section of the ring buffer that is unsafe
 for the client to be writing/reading. This unsafe buffer region is defined on one side by
 the current position 'P', and on the other side by the 'safe pointer' location 'S'. Once the
-ring buffer starts, these two pointers begin moving, and the region between these pointers
-must not be read or written by the client at that time. The diagrams below note these
-pointers as 'P' and 'S'.</p>
+ring buffer starts, these two pointers begin moving. 'P' begins moving from position 0 at
+the <code>start_time</code> from <code>Start</code>. The region between these pointers must not be read or
+written by the client at that time. The diagrams below note these pointers as 'P' and 'S'.</p>
 <p>During playback, client must write data BEFORE hardware transfers occur. During capture,
 client can read captured data only AFTER hardware transfers occur. For this reason, during
 playback 'S' is always ahead of 'P', whereas during capture 'S' is always behind 'P'.</p>
@@ -3182,7 +3186,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### RingBuffer_GetVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Result data-text="RingBuffer_GetVmo_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=385)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=388)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_GetVmo_Result.response">
@@ -3204,7 +3208,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_SetActiveChannels_Result data-text="RingBuffer_SetActiveChannels_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=433)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=438)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_SetActiveChannels_Result.response">
