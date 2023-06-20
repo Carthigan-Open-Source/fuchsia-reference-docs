@@ -19,8 +19,6 @@ toc:
   path: /reference/tools/fx/cmd/pave-zedboot.md
 - title: "DEPRECATED! push-package"
   path: /reference/tools/fx/cmd/push-package.md
-- title: "report-bug"
-  path: /reference/tools/fx/cmd/report-bug.md
 - title: "serve"
   path: /reference/tools/fx/cmd/serve.md
 - title: "DEPRECATED! update"

@@ -85,7 +85,6 @@ Command | Category | Description
 [push-package](cmd/push-package.md) | [Software delivery](software_delivery/README.md) | DEPRECATED! push packages to a device
 [qemu](cmd/qemu.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | start fuchsia in qemu with a FVM disk
 [reboot](cmd/reboot.md) | [Device management](device_management/README.md) | reboot a target fuchsia system
-[report-bug](cmd/report-bug.md) | [Software delivery](software_delivery/README.md) | 
 [repro](cmd/repro.md) | [Build](build/README.md) | Locally replicate the result of infra builds and tests
 [rfc](cmd/rfc.md) | [Source tree](source_tree/README.md) | Scaffold new RFCs
 [run-host-tests](cmd/run-host-tests.md) | [Test](test/README.md) | DEPRECATED! build and run tests on host
