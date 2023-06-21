@@ -1030,6 +1030,12 @@ null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
                 <code><a class='link' href='#ExtendedAttributeValue'>ExtendedAttributeValue</a></code>
             </td>
         </tr>
+        <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#SetExtendedAttributeMode'>SetExtendedAttributeMode</a></code>
+            </td>
+        </tr>
 </table>
 
 
@@ -2297,6 +2303,12 @@ null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
                 <code><a class='link' href='#ExtendedAttributeValue'>ExtendedAttributeValue</a></code>
             </td>
         </tr>
+        <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#SetExtendedAttributeMode'>SetExtendedAttributeMode</a></code>
+            </td>
+        </tr>
 </table>
 
 
@@ -2492,7 +2504,7 @@ the event isn't referencing a particular entry (e.g. for the
 
 
 ## ExtendedAttributeIterator {#ExtendedAttributeIterator}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=352)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=365)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -3326,6 +3338,12 @@ null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
                 <code><a class='link' href='#ExtendedAttributeValue'>ExtendedAttributeValue</a></code>
             </td>
         </tr>
+        <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#SetExtendedAttributeMode'>SetExtendedAttributeMode</a></code>
+            </td>
+        </tr>
 </table>
 
 
@@ -4050,6 +4068,12 @@ null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
                 <code><a class='link' href='#ExtendedAttributeValue'>ExtendedAttributeValue</a></code>
             </td>
         </tr>
+        <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#SetExtendedAttributeMode'>SetExtendedAttributeMode</a></code>
+            </td>
+        </tr>
 </table>
 
 
@@ -4703,6 +4727,12 @@ null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#ExtendedAttributeValue'>ExtendedAttributeValue</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#SetExtendedAttributeMode'>SetExtendedAttributeMode</a></code>
             </td>
         </tr>
 </table>
@@ -5410,6 +5440,12 @@ null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
                 <code><a class='link' href='#ExtendedAttributeValue'>ExtendedAttributeValue</a></code>
             </td>
         </tr>
+        <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#SetExtendedAttributeMode'>SetExtendedAttributeMode</a></code>
+            </td>
+        </tr>
 </table>
 
 
@@ -5671,7 +5707,7 @@ implementations should leave the corresponding field absent.</p>
 &lt;EMPTY&gt;
 
 ### ExtendedAttributeIterator_GetNext_Response  {#ExtendedAttributeIterator_GetNext_Response data-text="ExtendedAttributeIterator_GetNext_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=357)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=370)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5900,12 +5936,12 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### Node2_RemoveExtendedAttribute_Response  {#Node2_RemoveExtendedAttribute_Response data-text="Node2_RemoveExtendedAttribute_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=348)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=361)*
 
 &lt;EMPTY&gt;
 
 ### Node2_SetExtendedAttribute_Response  {#Node2_SetExtendedAttribute_Response data-text="Node2_SetExtendedAttribute_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=336)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=349)*
 
 &lt;EMPTY&gt;
 
@@ -6201,6 +6237,35 @@ The seek offset will be the current seek offset plus <code>offset</code> bytes.<
             <td><code>2</code></td>
             <td><p>Seek from the end of the file.
 The seek offset will be the file size plus <code>offset</code> bytes.</p>
+</td>
+        </tr>
+</table>
+
+### SetExtendedAttributeMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SetExtendedAttributeMode data-text="SetExtendedAttributeMode"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=337)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="SetExtendedAttributeMode.SET">
+<td><h3 id="SetExtendedAttributeMode.SET" class="add-link hide-from-toc">SET</h3></td>
+            <td><code>1</code></td>
+            <td><p>Set the value of the extended attribute regardless of whether it
+already exists.</p>
+</td>
+        </tr>
+        <tr id="SetExtendedAttributeMode.CREATE">
+<td><h3 id="SetExtendedAttributeMode.CREATE" class="add-link hide-from-toc">CREATE</h3></td>
+            <td><code>2</code></td>
+            <td><p>Create a new extended attribute. Fail if it already exists.</p>
+</td>
+        </tr>
+        <tr id="SetExtendedAttributeMode.REPLACE">
+<td><h3 id="SetExtendedAttributeMode.REPLACE" class="add-link hide-from-toc">REPLACE</h3></td>
+            <td><code>3</code></td>
+            <td><p>Replace the value of an existing extended attribute. Fail if it
+doesn't already exist.</p>
 </td>
         </tr>
 </table>
@@ -7003,7 +7068,7 @@ connection.</p>
 </table>
 
 ### ExtendedAttributeIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ExtendedAttributeIterator_GetNext_Result data-text="ExtendedAttributeIterator_GetNext_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=357)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=370)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ExtendedAttributeIterator_GetNext_Result.response">
@@ -7205,7 +7270,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node2_RemoveExtendedAttribute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_RemoveExtendedAttribute_Result data-text="Node2_RemoveExtendedAttribute_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=348)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=361)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_RemoveExtendedAttribute_Result.response">
@@ -7227,7 +7292,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node2_SetExtendedAttribute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_SetExtendedAttribute_Result data-text="Node2_SetExtendedAttribute_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=336)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=349)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_SetExtendedAttribute_Result.response">
