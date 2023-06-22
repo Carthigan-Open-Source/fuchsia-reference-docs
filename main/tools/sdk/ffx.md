@@ -79,7 +79,10 @@ Built-in Commands:
   setui             Modify and query settings.
   sl4f              Manage the sl4f server
   test              Run test suite
-  trace             Interact with the tracing subsystem.
+  trace             Tracing is a tool that allows you to collect, aggregate, and
+                    visualize diagnostic
+tracing information from both userspace
+                    processes and the Zircon kernel on a Fuchsia device.
   profiler          Interact with the profiling subsystem.
   triage            Analyze Logs and Inspect in snapshots to find problems.
   wlan              Developer tool for manipulating WLAN state.
