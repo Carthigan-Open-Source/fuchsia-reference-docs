@@ -47,6 +47,7 @@ Built-in Commands:
   schema            Print out ffx schema
   target            Interact with a target device or emulator
   version           Print out ffx tool and daemon versions
+  platform          Manage platform build prerequisites
   net               View and manage target network configuration
   debug             Start a debugging session.
   doctor            Run common checks for the ffx tool and host environment
@@ -65,7 +66,6 @@ Built-in Commands:
   log               Display logs from a target device
   overnet           Interact with the Overnet mesh
   package           Create and publish Fuchsia packages
-  platform          Manage platform build prerequisites
   power             Control system power features
   process_explorer  Query processes related information
   product           Discover and access product bundle metadata and image data.
