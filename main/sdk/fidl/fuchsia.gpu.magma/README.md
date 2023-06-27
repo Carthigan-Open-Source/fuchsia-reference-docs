@@ -130,7 +130,7 @@ descending order of preference.</p>
 </table>
 
 ## DependencyInjection {#DependencyInjection}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=418)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=446)*
 <p>This protocol is implemented by ZX_PROTOCOL_GPU_DEPENDENCY_INJECTION devices. It's used
 to inject dependencies on other services into the MSD. It can be used
 only by a privileged process.</p>
@@ -283,12 +283,12 @@ descending order of preference.</p>
 </table>
 
 ## Notification {#Notification}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=383)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=411)*
 <p>This protocol is empty as the message contents are vendor specific.</p>
 
 
 ## PerformanceCounterAccess {#PerformanceCounterAccess}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=386)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=414)*
 <p>This protocol is implemented by ZX_PROTOCOL_GPU_PERFORMANCE_COUNTERS devices.</p>
 
 
@@ -317,7 +317,7 @@ Primary.EnablePerformanceCounterAccess.</p>
 </table>
 
 ## PerformanceCounterEvents {#PerformanceCounterEvents}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=394)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=422)*
 
 
 ### OnPerformanceCounterReadCompleted {#PerformanceCounterEvents.OnPerformanceCounterReadCompleted}
@@ -341,7 +341,7 @@ when the reads are completed.</p>
 </table>
 
 ## Primary {#Primary}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=204)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=216)*
 <p>If a system driver error occurs, or if the client sends a message that the client should have
 known is invalid, the connection will be closed and a zx.Status sent via epitaph.</p>
 
@@ -674,9 +674,29 @@ observed, but not necessarily completed.</p>
 
 &lt;EMPTY&gt;
 
-### ImportObject2 {#Primary.ImportObject2}
+### ImportObject {#Primary.ImportObject}
 
 <p>Imports an object for use in the system driver.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
+
+
+
+#### Request {#Primary.ImportObject_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PrimaryImportObjectRequest'>PrimaryImportObjectRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### ImportObject2 {#Primary.ImportObject2}
+
+<p>DEPRECATED: use ImportObject.</p>
 
 
 
@@ -1030,7 +1050,7 @@ descending order of preference.</p>
 ## **STRUCTS**
 
 ### BufferRange  {#BufferRange data-text="BufferRange"}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=188)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=200)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1061,7 +1081,7 @@ descending order of preference.</p>
 </table>
 
 ### CommandBuffer  {#CommandBuffer data-text="CommandBuffer"}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=166)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=180)*
 <p>A command buffer may be used to pass hardware instructions in a shared buffer (VMO).</p>
 
 <table>
@@ -1092,7 +1112,7 @@ descending order of preference.</p>
 ### BufferOp [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BufferOp data-text="BufferOp"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=134)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=148)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1116,7 +1136,7 @@ pages in that range, but the pages retain their contents.</p>
 ### ObjectType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ObjectType data-text="ObjectType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=127)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=134)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1224,7 +1244,7 @@ src/graphics/lib/magma/include/magma/magma_common_defs.h</p>
 ### PerformanceCounterEventsOnPerformanceCounterReadCompletedRequest  {#PerformanceCounterEventsOnPerformanceCounterReadCompletedRequest data-text="PerformanceCounterEventsOnPerformanceCounterReadCompletedRequest"}
 
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=397)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=425)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1275,10 +1295,55 @@ src/graphics/lib/magma/include/magma/magma_common_defs.h</p>
         </tr>
 </table>
 
+### PrimaryImportObjectRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PrimaryImportObjectRequest data-text="PrimaryImportObjectRequest"}
+
+
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=226)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="PrimaryImportObjectRequest.object">
+<td><h3 id="PrimaryImportObjectRequest.object" class="add-link hide-from-toc">1</h3></td>
+            <td><code>object</code></td>
+            <td>
+                <code><a class='link' href='#Object'>Object</a></code>
+            </td>
+            <td><p>Required.</p>
+</td>
+        </tr>
+        <tr id="PrimaryImportObjectRequest.object_type">
+<td><h3 id="PrimaryImportObjectRequest.object_type" class="add-link hide-from-toc">2</h3></td>
+            <td><code>object_type</code></td>
+            <td>
+                <code><a class='link' href='#ObjectType'>ObjectType</a></code>
+            </td>
+            <td><p>Required.</p>
+</td>
+        </tr>
+        <tr id="PrimaryImportObjectRequest.object_id">
+<td><h3 id="PrimaryImportObjectRequest.object_id" class="add-link hide-from-toc">3</h3></td>
+            <td><code>object_id</code></td>
+            <td>
+                <code><a class='link' href='#ObjectId'>ObjectId</a></code>
+            </td>
+            <td><p>Required.</p>
+</td>
+        </tr>
+        <tr id="PrimaryImportObjectRequest.flags">
+<td><h3 id="PrimaryImportObjectRequest.flags" class="add-link hide-from-toc">4</h3></td>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#ImportFlags'>ImportFlags</a></code>
+            </td>
+            <td><p>Optional</p>
+</td>
+        </tr>
+</table>
+
 ### PrimaryMapBufferRequest  {#PrimaryMapBufferRequest data-text="PrimaryMapBufferRequest"}
 
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=258)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=286)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1313,7 +1378,7 @@ src/graphics/lib/magma/include/magma/magma_common_defs.h</p>
 ### PrimaryUnmapBufferRequest  {#PrimaryUnmapBufferRequest data-text="PrimaryUnmapBufferRequest"}
 
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=270)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=298)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1384,13 +1449,36 @@ src/graphics/lib/magma/include/magma/magma_common_defs.h</p>
         </tr>
 </table>
 
+### Object [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Object data-text="Object"}
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=128)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Object.semaphore">
+<td><h3 id="Object.semaphore" class="add-link hide-from-toc">1</h3></td>
+            <td><code>semaphore</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Object.buffer">
+<td><h3 id="Object.buffer" class="add-link hide-from-toc">2</h3></td>
+            <td><code>buffer</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 
 ## **BITS**
 
 ### CommandBufferFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CommandBufferFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=160)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=174)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1426,10 +1514,25 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### ImportFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ImportFlags}
+Type: <code>uint64</code>
+
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=144)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="ImportFlags.SEMAPHORE_ONE_SHOT">
+<td><h3 id="ImportFlags.SEMAPHORE_ONE_SHOT" class="add-link hide-from-toc">SEMAPHORE_ONE_SHOT</h3></td>
+            <td>1</td>
+            <td></td>
+        </tr>
+</table>
+
 ### MapFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MapFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=148)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=162)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1466,7 +1569,7 @@ faults should cause an error.</p>
 ### ResultFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ResultFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=180)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=194)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1494,7 +1597,7 @@ the hardware being in protected mode for part of the time.</p>
 </td>
         </tr>
         <tr id="MAX_IMMEDIATE_COMMANDS_DATA_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=146">MAX_IMMEDIATE_COMMANDS_DATA_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=160">MAX_IMMEDIATE_COMMANDS_DATA_SIZE</a></td>
                 <td>
                     <code>2048</code>
                 </td>
@@ -1509,19 +1612,19 @@ the hardware being in protected mode for part of the time.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="ContextId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=194">ContextId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=206">ContextId</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>
         </tr>
         <tr id="ObjectId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=186">ObjectId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=141">ObjectId</a></td>
             <td>
                 <code>uint64</code></td>
             <td></td>
         </tr>
         <tr id="PerformanceCounterPoolId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=178">PerformanceCounterPoolId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=192">PerformanceCounterPoolId</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>Performance counter pools contain byte ranges of buffers. Whenever a performance counter dump is
@@ -1531,7 +1634,7 @@ are arbitrary uint64 values that are allocated by the client.</p>
 </td>
         </tr>
         <tr id="PerformanceCounterSet">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=200">PerformanceCounterSet</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=212">PerformanceCounterSet</a></td>
             <td>
                 <code>vector</code>[<code>64</code>]</td>
             <td><p>Describes a set of performance counters. The exact meaning depends on the specific driver, but
@@ -1539,7 +1642,7 @@ often is a bitvector representing whether each performance counter is enabled or
 </td>
         </tr>
         <tr id="PerformanceCounterTriggerId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=196">PerformanceCounterTriggerId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=208">PerformanceCounterTriggerId</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>
