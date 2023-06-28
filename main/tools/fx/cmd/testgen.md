@@ -3,7 +3,7 @@
 Component integration test auto-generator
 
 ```none
-Usage: fx testgen -l <path/to/.cm> -o <path/to/test/root/dir>
+Usage: fx testgen integration_test --component-manifest <path/to/.cm> -o <path/to/test/root/dir>
 See 'fx testgen --help' for more help
 ```
 
