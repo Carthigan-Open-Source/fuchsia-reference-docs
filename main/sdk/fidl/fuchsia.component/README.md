@@ -24,7 +24,7 @@ by the framework.</p>
 
 
 ## ChildIterator {#ChildIterator}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=147)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=152)*
 <p>A protocol to iterate over the list of children in a realm.</p>
 
 
@@ -49,6 +49,73 @@ no more children.</p>
             <td><code>children</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#ChildRef'>ChildRef</a>&gt;[128]</code>
+            </td>
+        </tr>
+</table>
+
+## Controller {#Controller}
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=13)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
+
+
+### IsStarted {#Controller.IsStarted}
+
+<p>Returns true if this instance is currently running.</p>
+
+
+
+#### Request {#Controller.IsStarted_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Controller.IsStarted_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Controller_IsStarted_Result'>Controller_IsStarted_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### Start {#Controller.Start}
+
+<p>Start the component, optionally providing additional handles to be given
+to the component. Returns INSTANCE_ALREADY_RUNNING if the instance is
+currently running.</p>
+
+
+
+#### Request {#Controller.Start_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>args</code></td>
+            <td>
+                <code><a class='link' href='#StartChildArgs'>StartChildArgs</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>execution_controller</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#ExecutionController'>ExecutionController</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Controller.Start_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Controller_Start_Result'>Controller_Start_Result</a></code>
             </td>
         </tr>
 </table>
@@ -97,6 +164,46 @@ that subscribe has completed before components are started.</p>
 #### Response {#EventStream.WaitForReady_Response}
 
 &lt;EMPTY&gt;
+
+## ExecutionController {#ExecutionController}
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=52)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
+
+
+### OnStop {#ExecutionController.OnStop}
+
+<p>When the child is stopped due to <code>Stop</code> being called, the child exiting
+on its own, or for any other reason, <code>OnStop</code> is called and then this
+channel is closed.</p>
+
+
+
+
+#### Response {#ExecutionController.OnStop_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>stopped_payload</code></td>
+            <td>
+                <code><a class='link' href='#StoppedPayload'>StoppedPayload</a></code>
+            </td>
+        </tr>
+</table>
+
+### Stop {#ExecutionController.Stop}
+
+<p>Initiates a stop action on this component. Once complete, OnStop will be
+called with the stopped payload.</p>
+<p>Note that a component may stop running on its own at any time, so it is
+possible for <code>OnStop</code> to be received before <code>Stop</code> is called.</p>
+
+
+
+#### Request {#ExecutionController.Stop_Request}
+
+&lt;EMPTY&gt;
+
 
 ## Realm {#Realm}
 *Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=33)*
@@ -311,6 +418,26 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
 
 ## **STRUCTS**
 
+### Controller_IsStarted_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Controller_IsStarted_Response data-text="Controller_IsStarted_Response"}
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=23)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Controller_IsStarted_Response.is_started">
+            <td><code>is_started</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Controller_Start_Response  {#Controller_Start_Response data-text="Controller_Start_Response"}
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=20)*
+
+&lt;EMPTY&gt;
+
 ### Realm_CreateChild_Response  {#Realm_CreateChild_Response data-text="Realm_CreateChild_Response"}
 *Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=73)*
 
@@ -420,6 +547,13 @@ or one of the handles provided to the call had insufficient rights.</p>
 <td><h3 id="Error.INSTANCE_CANNOT_UNRESOLVE" class="add-link hide-from-toc">INSTANCE_CANNOT_UNRESOLVE</h3></td>
             <td><code>13</code></td>
             <td><p>Failed to unresolve the component.</p>
+</td>
+        </tr>
+        <tr id="Error.INSTANCE_ALREADY_STARTED">
+<td><h3 id="Error.INSTANCE_ALREADY_STARTED" class="add-link hide-from-toc">INSTANCE_ALREADY_STARTED</h3></td>
+            <td><code>14</code></td>
+            <td><p>The component instance has already been started.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
 </td>
         </tr>
 </table>
@@ -576,6 +710,17 @@ offer itself is destroyed simultaneously.</p>
 <p>In order to set this field to a non-empty value, the collection in which
 the child component is being created must specify
 <code>ComponentDecl.allowed_offers = STATIC_AND_DYNAMIC</code>.</p>
+</td>
+        </tr>
+        <tr id="CreateChildArgs.controller">
+<td><h3 id="CreateChildArgs.controller" class="add-link hide-from-toc">3</h3></td>
+            <td><code>controller</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Controller'>Controller</a>&gt;</code>
+            </td>
+            <td><p>The controller for this component, which may be used to influence the
+component's lifecycle.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
 </td>
         </tr>
 </table>
@@ -742,6 +887,38 @@ be created. The other side is sent to the runner in ComponentStartInfo.</p>
         </tr>
 </table>
 
+### NamespaceEntry [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NamespaceEntry data-text="NamespaceEntry"}
+
+
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=72)*
+<p>A single component namespace entry, which describes a namespace mount point
+(<code>path</code>) and the directory backing it (<code>directory</code>). This type is usually
+composed inside a vector.  See <code>ComponentStartInfo.ns</code> for more details.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="NamespaceEntry.path">
+<td><h3 id="NamespaceEntry.path" class="add-link hide-from-toc">1</h3></td>
+            <td><code>path</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>The mount point for the directory, including a
+leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config/data&quot;.</p>
+</td>
+        </tr>
+        <tr id="NamespaceEntry.directory">
+<td><h3 id="NamespaceEntry.directory" class="add-link hide-from-toc">2</h3></td>
+            <td><code>directory</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+            </td>
+            <td><p>The directory mounted at the above <code>path</code>.</p>
+</td>
+        </tr>
+</table>
+
 ### PurgedPayload  {#PurgedPayload data-text="PurgedPayload"}
 
 
@@ -762,6 +939,44 @@ be created. The other side is sent to the runner in ComponentStartInfo.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+</table>
+
+### StartChildArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StartChildArgs data-text="StartChildArgs"}
+
+
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=29)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="StartChildArgs.numbered_handles">
+<td><h3 id="StartChildArgs.numbered_handles" class="add-link hide-from-toc">1</h3></td>
+            <td><code>numbered_handles</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.process/'>fuchsia.process</a>/<a class='link' href='../fuchsia.process/#HandleInfo'>HandleInfo</a>&gt;[128]</code>
+            </td>
+            <td><p>The numbered handles to pass to the component instance.</p>
+<p>Only PA_FD and PA_USER* handles are valid arguments, and inclusion of
+any other handles will result in an error.</p>
+<p>If the runner for the component does not support the numbered handles it
+is expected to close the handles.</p>
+<p>If set, the values given here will override the handles given in
+CreateChildArgs.</p>
+</td>
+        </tr>
+        <tr id="StartChildArgs.namespace_entries">
+<td><h3 id="StartChildArgs.namespace_entries" class="add-link hide-from-toc">2</h3></td>
+            <td><code>namespace_entries</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NamespaceEntry'>NamespaceEntry</a>&gt;[32]</code>
+            </td>
+            <td><p>The namespace generated by component manager will be extended to include
+any namespace entries listed here before being given to the component's
+runner.</p>
+<p>If there are any conflicting entries, the ones listed here will take
+precedence.</p>
+</td>
+        </tr>
 </table>
 
 ### StartedPayload  {#StartedPayload data-text="StartedPayload"}
@@ -811,6 +1026,50 @@ of the ComponentController protocol.</p>
 
 
 ## **UNIONS**
+
+### Controller_IsStarted_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Controller_IsStarted_Result data-text="Controller_IsStarted_Result"}
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=23)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Controller_IsStarted_Result.response">
+<td><h3 id="Controller_IsStarted_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_IsStarted_Response'>Controller_IsStarted_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Controller_IsStarted_Result.err">
+<td><h3 id="Controller_IsStarted_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Controller_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_Start_Result data-text="Controller_Start_Result"}
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=20)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Controller_Start_Result.response">
+<td><h3 id="Controller_Start_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_Start_Response'>Controller_Start_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Controller_Start_Result.err">
+<td><h3 id="Controller_Start_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### EventPayload [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EventPayload data-text="EventPayload"}
 *Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=61)*
@@ -1071,6 +1330,15 @@ to a component. This is merely a limit for a single invocation of the
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
+        </tr>
+        <tr id="MAX_NAMESPACE_COUNT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=10">MAX_NAMESPACE_COUNT</a></td>
+                <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
+</td>
         </tr>
         <tr id="MAX_NAME_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=6">MAX_NAME_LENGTH</a></td>
