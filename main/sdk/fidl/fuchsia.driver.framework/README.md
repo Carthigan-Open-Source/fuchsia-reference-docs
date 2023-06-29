@@ -1,0 +1,933 @@
+<link rel="stylesheet" href="../style.css" />
+
+[TOC]
+# fuchsia.driver.framework
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
+
+
+## **PROTOCOLS**
+
+## CompositeNodeManager {#CompositeNodeManager}
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=66)*
+<p>Protocol through which board drivers can create composite node specs.</p>
+<p>Composite node specs are created at runtime to dynamically bridge the
+static bind rules of a composite driver with the dynamic bind properties
+of nodes in the system so that the driver bind rules are more generic and reusable.</p>
+
+
+### AddSpec {#CompositeNodeManager.AddSpec}
+
+<p>Adds the given composite node specification to the driver framework.</p>
+
+
+
+#### Request {#CompositeNodeManager.AddSpec_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#CompositeNodeSpec'>CompositeNodeSpec</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#CompositeNodeManager.AddSpec_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#CompositeNodeManager_AddSpec_Result'>CompositeNodeManager_AddSpec_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+## Node {#Node}
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=152)*
+<p>Protocol through which a driver manages a node that it is bound to.</p>
+
+
+### AddChild {#Node.AddChild}
+
+<p>Adds a child node to this node.</p>
+<p>If <code>node</code> is present, this driver takes responsibility for binding to
+the newly created child. Otherwise, the driver framework will locate an
+appropriate driver to bind the child to.</p>
+
+
+
+#### Request {#Node.AddChild_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>args</code></td>
+            <td>
+                <code><a class='link' href='#NodeAddArgs'>NodeAddArgs</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>controller</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#NodeController'>NodeController</a>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>node</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;?</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Node.AddChild_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Node_AddChild_Result'>Node_AddChild_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+## NodeController {#NodeController}
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=101)*
+<p>Protocol through which a parent node controls one of its children.</p>
+
+
+### OnBind {#NodeController.OnBind}
+
+<p>Event that is triggered when the associated <code>Node</code> is bound to a driver.</p>
+
+
+
+
+#### Response {#NodeController.OnBind_Response}
+
+&lt;EMPTY&gt;
+
+### Remove {#NodeController.Remove}
+
+<p>Removes the node and all of its children.</p>
+
+
+
+#### Request {#NodeController.Remove_Request}
+
+&lt;EMPTY&gt;
+
+
+### RequestBind {#NodeController.RequestBind}
+
+<p>Request that the framework attempts to bind a driver to this node.
+This is an <em>additional</em> request for binding as the framework attempts to bind a node once
+when the node is created.</p>
+<ul>
+<li>error <code>ZX_ERR_ALREADY_BOUND</code> if the node is already bound and <code>force_rebind</code> is false.</li>
+<li>error <code>ZX_ERR_ALREADY_EXISTS</code> if the node has an outstanding |RequestBind| call which has
+not completed.</li>
+</ul>
+
+
+
+#### Request {#NodeController.RequestBind_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#NodeControllerRequestBindRequest'>NodeControllerRequestBindRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#NodeController.RequestBind_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#NodeController_RequestBind_Result'>NodeController_RequestBind_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+
+## **STRUCTS**
+
+### BindRule  {#BindRule data-text="BindRule"}
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=14)*
+<p>Represents a bind rule in a parent specification.</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="BindRule.key">
+            <td><code>key</code></td>
+            <td>
+                <code><a class='link' href='#NodePropertyKey'>NodePropertyKey</a></code>
+            </td>
+            <td><p>Property key.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="BindRule.condition">
+            <td><code>condition</code></td>
+            <td>
+                <code><a class='link' href='#Condition'>Condition</a></code>
+            </td>
+            <td><p>Condition for evaluating the property values in
+the matching process. The values must be ACCEPT
+or REJECT.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="BindRule.values">
+            <td><code>values</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NodePropertyValue'>NodePropertyValue</a>&gt;[64]</code>
+            </td>
+            <td><p>A list of property values. Must not be empty. The property
+values must be the same type.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### CompositeNodeManager_AddSpec_Response  {#CompositeNodeManager_AddSpec_Response data-text="CompositeNodeManager_AddSpec_Response"}
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=68)*
+
+&lt;EMPTY&gt;
+
+### NodeController_RequestBind_Response  {#NodeController_RequestBind_Response data-text="NodeController_RequestBind_Response"}
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=119)*
+
+&lt;EMPTY&gt;
+
+### NodeProperty  {#NodeProperty data-text="NodeProperty"}
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=54)*
+<p>Definition of a property for a node. A property is commonly used to match a
+node to a driver for driver binding.</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="NodeProperty.key">
+            <td><code>key</code></td>
+            <td>
+                <code><a class='link' href='#NodePropertyKey'>NodePropertyKey</a></code>
+            </td>
+            <td><p>Key for the property.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="NodeProperty.value">
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#NodePropertyValue'>NodePropertyValue</a></code>
+            </td>
+            <td><p>Value for the property.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Node_AddChild_Response  {#Node_AddChild_Response data-text="Node_AddChild_Response"}
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=162)*
+
+&lt;EMPTY&gt;
+
+### ParentSpec  {#ParentSpec data-text="ParentSpec"}
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=30)*
+<p>Specification for a node that parents the composite node created from the
+composite node specification.</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="ParentSpec.bind_rules">
+            <td><code>bind_rules</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#BindRule'>BindRule</a>&gt;[64]</code>
+            </td>
+            <td><p>Parent's bind rules. Property keys must be unique. Must not be empty.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="ParentSpec.properties">
+            <td><code>properties</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NodeProperty'>NodeProperty</a>&gt;[64]</code>
+            </td>
+            <td><p>Properties for matching against a composite driver's bind rules.
+Keys must be unique.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+## **ENUMS**
+
+### CompositeNodeSpecError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CompositeNodeSpecError data-text="CompositeNodeSpecError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=50)*
+<p>Error codes for the CompositeNodeManager protocol.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="CompositeNodeSpecError.MISSING_ARGS">
+<td><h3 id="CompositeNodeSpecError.MISSING_ARGS" class="add-link hide-from-toc">MISSING_ARGS</h3></td>
+            <td><code>1</code></td>
+            <td><p>An argument of the composite node spec was not provided.</p>
+</td>
+        </tr>
+        <tr id="CompositeNodeSpecError.EMPTY_NODES">
+<td><h3 id="CompositeNodeSpecError.EMPTY_NODES" class="add-link hide-from-toc">EMPTY_NODES</h3></td>
+            <td><code>2</code></td>
+            <td><p>The given composite node spec's <code>nodes</code> is empty.</p>
+</td>
+        </tr>
+        <tr id="CompositeNodeSpecError.ALREADY_EXISTS">
+<td><h3 id="CompositeNodeSpecError.ALREADY_EXISTS" class="add-link hide-from-toc">ALREADY_EXISTS</h3></td>
+            <td><code>3</code></td>
+            <td><p>The <code>name</code> in the given composite node spec is a duplicate of an already
+created composite node spec.</p>
+</td>
+        </tr>
+</table>
+
+### Condition [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Condition data-text="Condition"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=7)*
+<p>Represents a bind rule condition.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="Condition.UNKNOWN">
+<td><h3 id="Condition.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="Condition.ACCEPT">
+<td><h3 id="Condition.ACCEPT" class="add-link hide-from-toc">ACCEPT</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="Condition.REJECT">
+<td><h3 id="Condition.REJECT" class="add-link hide-from-toc">REJECT</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+</table>
+
+### NodeError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NodeError data-text="NodeError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=127)*
+<p>Error codes for the Node protocol.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="NodeError.INTERNAL">
+<td><h3 id="NodeError.INTERNAL" class="add-link hide-from-toc">INTERNAL</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="NodeError.NODE_REMOVED">
+<td><h3 id="NodeError.NODE_REMOVED" class="add-link hide-from-toc">NODE_REMOVED</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="NodeError.NAME_MISSING">
+<td><h3 id="NodeError.NAME_MISSING" class="add-link hide-from-toc">NAME_MISSING</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="NodeError.NAME_INVALID">
+<td><h3 id="NodeError.NAME_INVALID" class="add-link hide-from-toc">NAME_INVALID</h3></td>
+            <td><code>4</code></td>
+            <td><p>The Node's name is invalid. Specifically, it must not contain a period
+in its name.</p>
+</td>
+        </tr>
+        <tr id="NodeError.NAME_ALREADY_EXISTS">
+<td><h3 id="NodeError.NAME_ALREADY_EXISTS" class="add-link hide-from-toc">NAME_ALREADY_EXISTS</h3></td>
+            <td><code>5</code></td>
+            <td><p>A sibling Node exists with the same name.</p>
+</td>
+        </tr>
+        <tr id="NodeError.OFFER_SOURCE_NAME_MISSING">
+<td><h3 id="NodeError.OFFER_SOURCE_NAME_MISSING" class="add-link hide-from-toc">OFFER_SOURCE_NAME_MISSING</h3></td>
+            <td><code>6</code></td>
+            <td><p>An offer for this Node is missing a source name.</p>
+</td>
+        </tr>
+        <tr id="NodeError.OFFER_REF_EXISTS">
+<td><h3 id="NodeError.OFFER_REF_EXISTS" class="add-link hide-from-toc">OFFER_REF_EXISTS</h3></td>
+            <td><code>7</code></td>
+            <td><p>An offer for this Node should not have a source or target.</p>
+</td>
+        </tr>
+        <tr id="NodeError.SYMBOL_NAME_MISSING">
+<td><h3 id="NodeError.SYMBOL_NAME_MISSING" class="add-link hide-from-toc">SYMBOL_NAME_MISSING</h3></td>
+            <td><code>8</code></td>
+            <td><p>A symbol for this Node is missing a name.</p>
+</td>
+        </tr>
+        <tr id="NodeError.SYMBOL_ADDRESS_MISSING">
+<td><h3 id="NodeError.SYMBOL_ADDRESS_MISSING" class="add-link hide-from-toc">SYMBOL_ADDRESS_MISSING</h3></td>
+            <td><code>9</code></td>
+            <td><p>A symbol for this Node is missing an address.</p>
+</td>
+        </tr>
+        <tr id="NodeError.SYMBOL_ALREADY_EXISTS">
+<td><h3 id="NodeError.SYMBOL_ALREADY_EXISTS" class="add-link hide-from-toc">SYMBOL_ALREADY_EXISTS</h3></td>
+            <td><code>10</code></td>
+            <td><p>There is another symbol for this Node with the same name.</p>
+</td>
+        </tr>
+</table>
+
+
+## **TABLES**
+
+### CompositeNodeSpec  {#CompositeNodeSpec data-text="CompositeNodeSpec"}
+
+
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=40)*
+<p>Struct that represents a composite node specification.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="CompositeNodeSpec.name">
+<td><h3 id="CompositeNodeSpec.name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The composite node spec's name.</p>
+</td>
+        </tr>
+        <tr id="CompositeNodeSpec.parents">
+<td><h3 id="CompositeNodeSpec.parents" class="add-link hide-from-toc">2</h3></td>
+            <td><code>parents</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ParentSpec'>ParentSpec</a>&gt;</code>
+            </td>
+            <td><p>The nodes in the composite node spec. Must not be empty. The first node is
+the primary node.</p>
+</td>
+        </tr>
+</table>
+
+### DevfsAddArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DevfsAddArgs data-text="DevfsAddArgs"}
+
+
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=63)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DevfsAddArgs.connector">
+<td><h3 id="DevfsAddArgs.connector" class="add-link hide-from-toc">1</h3></td>
+            <td><code>connector</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.device.fs/'>fuchsia.device.fs</a>/<a class='link' href='../fuchsia.device.fs/#Connector'>Connector</a></code>
+            </td>
+            <td><p>This is the connector to be installed in devfs.
+<code>Connect()</code> will be called when a client connects to this node in the filesystem.
+Optional: If this is not provided then an empty node will appear in devfs.</p>
+</td>
+        </tr>
+        <tr id="DevfsAddArgs.class_name">
+<td><h3 id="DevfsAddArgs.class_name" class="add-link hide-from-toc">2</h3></td>
+            <td><code>class_name</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+            <td><p>This is the class name for installing this node in devfs.
+The node will be placed within /dev/class/{class_name}.
+If <code>class_name</code> does not exist under /dev/class/ it will be created.
+Optional: If this is not provided then the node will only be added via topological path.</p>
+</td>
+        </tr>
+        <tr id="DevfsAddArgs.inspect">
+<td><h3 id="DevfsAddArgs.inspect" class="add-link hide-from-toc">3</h3></td>
+            <td><code>inspect</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td><p>This is a vmo of inspect data that will be installed in devfs.
+Optional: If this is not provided then the devfs's inspect data will be empty.</p>
+</td>
+        </tr>
+</table>
+
+### DriverStartArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DriverStartArgs data-text="DriverStartArgs"}
+
+
+*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=15)*
+<p>Arguments for starting a driver.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DriverStartArgs.node">
+<td><h3 id="DriverStartArgs.node" class="add-link hide-from-toc">1</h3></td>
+            <td><code>node</code></td>
+            <td>
+                <code><a class='link' href='#Node'>Node</a></code>
+            </td>
+            <td><p>Node that the driver is bound to.</p>
+</td>
+        </tr>
+        <tr id="DriverStartArgs.symbols">
+<td><h3 id="DriverStartArgs.symbols" class="add-link hide-from-toc">2</h3></td>
+            <td><code>symbols</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NodeSymbol'>NodeSymbol</a>&gt;[64]</code>
+            </td>
+            <td><p>Symbols provided to the driver, for |node|. These come from the driver
+that added |node|, and are filtered to the symbols requested in the bind
+program.</p>
+</td>
+        </tr>
+        <tr id="DriverStartArgs.url">
+<td><h3 id="DriverStartArgs.url" class="add-link hide-from-toc">3</h3></td>
+            <td><code>url</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
+            </td>
+            <td><p>URL of the package containing the driver. This is purely informational,
+used only to provide data for inspect.</p>
+</td>
+        </tr>
+        <tr id="DriverStartArgs.program">
+<td><h3 id="DriverStartArgs.program" class="add-link hide-from-toc">4</h3></td>
+            <td><code>program</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
+            </td>
+            <td><p>Information about the driver to start. Currently, we support the
+following entries:</p>
+<ol>
+<li>&quot;binary&quot;: a string containing the package-relative path to the
+driver binary.</li>
+<li>&quot;colocate&quot; (optional): a string containing &quot;true&quot; or &quot;false&quot;
+specifying whether the driver should be colocated in the same
+driver host as the driver that added |node|. If not specified, the
+driver will be launched in a new driver host.</li>
+<li>&quot;default_dispatcher_opts&quot; (optional): an array of strings specifying
+the options for creating the default dispatcher. A string can be one
+of the following:
+<ul>
+<li><code>allow_sync_calls</code>: allows synchronous calls to be done on the
+default dispatcher's thread.</li>
+</ul>
+</li>
+<li>&quot;default_dispatcher_scheduler_role&quot; (optional): the scheduler role to
+set for the default dispatcher created for the driver.</li>
+</ol>
+</td>
+        </tr>
+        <tr id="DriverStartArgs.incoming">
+<td><h3 id="DriverStartArgs.incoming" class="add-link hide-from-toc">5</h3></td>
+            <td><code>incoming</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.component.runner/'>fuchsia.component.runner</a>/<a class='link' href='../fuchsia.component.runner/#ComponentNamespaceEntry'>ComponentNamespaceEntry</a>&gt;[32]</code>
+            </td>
+            <td><p>Incoming namespace provided to the driver.</p>
+</td>
+        </tr>
+        <tr id="DriverStartArgs.outgoing_dir">
+<td><h3 id="DriverStartArgs.outgoing_dir" class="add-link hide-from-toc">6</h3></td>
+            <td><code>outgoing_dir</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+            </td>
+            <td><p>Outgoing directory served by the driver.</p>
+</td>
+        </tr>
+        <tr id="DriverStartArgs.config">
+<td><h3 id="DriverStartArgs.config" class="add-link hide-from-toc">7</h3></td>
+            <td><code>config</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td><p>Configuration passed to the driver.</p>
+</td>
+        </tr>
+        <tr id="DriverStartArgs.node_name">
+<td><h3 id="DriverStartArgs.node_name" class="add-link hide-from-toc">8</h3></td>
+            <td><code>node_name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The name of the node the driver is bound to.</p>
+</td>
+        </tr>
+</table>
+
+### NodeAddArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodeAddArgs data-text="NodeAddArgs"}
+
+
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=81)*
+<p>Arguments for adding a node.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="NodeAddArgs.name">
+<td><h3 id="NodeAddArgs.name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='#NodeName'>NodeName</a></code>
+            </td>
+            <td><p>Name of the node.</p>
+</td>
+        </tr>
+        <tr id="NodeAddArgs.offers">
+<td><h3 id="NodeAddArgs.offers" class="add-link hide-from-toc">2</h3></td>
+            <td><code>offers</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Offer'>Offer</a>&gt;[128]</code>
+            </td>
+            <td><p>Capabilities to offer to the driver that is bound to this node.
+The driver must ensure these capabilities are added to its outgoing directory
+before adding the child node.</p>
+</td>
+        </tr>
+        <tr id="NodeAddArgs.symbols">
+<td><h3 id="NodeAddArgs.symbols" class="add-link hide-from-toc">3</h3></td>
+            <td><code>symbols</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NodeSymbol'>NodeSymbol</a>&gt;[64]</code>
+            </td>
+            <td><p>Functions to provide to the driver that is bound to this node.</p>
+</td>
+        </tr>
+        <tr id="NodeAddArgs.properties">
+<td><h3 id="NodeAddArgs.properties" class="add-link hide-from-toc">4</h3></td>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#NodePropertyVector'>NodePropertyVector</a></code>
+            </td>
+            <td><p>Properties of the node.</p>
+</td>
+        </tr>
+        <tr id="NodeAddArgs.devfs_args">
+<td><h3 id="NodeAddArgs.devfs_args" class="add-link hide-from-toc">5</h3></td>
+            <td><code>devfs_args</code></td>
+            <td>
+                <code><a class='link' href='#DevfsAddArgs'>DevfsAddArgs</a></code>
+            </td>
+            <td><p>The arguments for how this node should be added to devfs.</p>
+</td>
+        </tr>
+</table>
+
+### NodeControllerRequestBindRequest  {#NodeControllerRequestBindRequest data-text="NodeControllerRequestBindRequest"}
+
+
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=111)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="NodeControllerRequestBindRequest.force_rebind">
+<td><h3 id="NodeControllerRequestBindRequest.force_rebind" class="add-link hide-from-toc">1</h3></td>
+            <td><code>force_rebind</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If this is true, then the node unbinds from its matched driver before it attempts to
+bind through the normal bind process.</p>
+</td>
+        </tr>
+        <tr id="NodeControllerRequestBindRequest.driver_url_suffix">
+<td><h3 id="NodeControllerRequestBindRequest.driver_url_suffix" class="add-link hide-from-toc">2</h3></td>
+            <td><code>driver_url_suffix</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>If this is set, then only drivers matching this URL suffix will be considered in
+binding.
+E.g: &quot;gpt.cm&quot;, &quot;meta/gpt.cm&quot;, &quot;fuchsia-boot:///#meta/gpt.cm&quot;.</p>
+</td>
+        </tr>
+</table>
+
+### NodeSymbol  {#NodeSymbol data-text="NodeSymbol"}
+
+
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=32)*
+<p>Definition of a symbol provided by a driver for a node. A symbol is local to
+a driver host.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="NodeSymbol.name">
+<td><h3 id="NodeSymbol.name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+            <td><p>Name of the symbol.</p>
+</td>
+        </tr>
+        <tr id="NodeSymbol.address">
+<td><h3 id="NodeSymbol.address" class="add-link hide-from-toc">2</h3></td>
+            <td><code>address</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Virtual address of the symbol, within a driver host's process.</p>
+</td>
+        </tr>
+</table>
+
+
+## **UNIONS**
+
+### CompositeNodeManager_AddSpec_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CompositeNodeManager_AddSpec_Result data-text="CompositeNodeManager_AddSpec_Result"}
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=68)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="CompositeNodeManager_AddSpec_Result.response">
+<td><h3 id="CompositeNodeManager_AddSpec_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#CompositeNodeManager_AddSpec_Response'>CompositeNodeManager_AddSpec_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CompositeNodeManager_AddSpec_Result.err">
+<td><h3 id="CompositeNodeManager_AddSpec_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#CompositeNodeSpecError'>CompositeNodeSpecError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### NodeController_RequestBind_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#NodeController_RequestBind_Result data-text="NodeController_RequestBind_Result"}
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=119)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="NodeController_RequestBind_Result.response">
+<td><h3 id="NodeController_RequestBind_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#NodeController_RequestBind_Response'>NodeController_RequestBind_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="NodeController_RequestBind_Result.err">
+<td><h3 id="NodeController_RequestBind_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### NodePropertyKey [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#NodePropertyKey data-text="NodePropertyKey"}
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=40)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="NodePropertyKey.int_value">
+<td><h3 id="NodePropertyKey.int_value" class="add-link hide-from-toc">1</h3></td>
+            <td><code>int_value</code></td>
+            <td>
+                <code><a class='link' href='#NodePropertyKeyUint'>NodePropertyKeyUint</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="NodePropertyKey.string_value">
+<td><h3 id="NodePropertyKey.string_value" class="add-link hide-from-toc">2</h3></td>
+            <td><code>string_value</code></td>
+            <td>
+                <code><a class='link' href='#NodePropertyKeyString'>NodePropertyKeyString</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### NodePropertyValue [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#NodePropertyValue data-text="NodePropertyValue"}
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=45)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="NodePropertyValue.int_value">
+<td><h3 id="NodePropertyValue.int_value" class="add-link hide-from-toc">1</h3></td>
+            <td><code>int_value</code></td>
+            <td>
+                <code><a class='link' href='#NodePropertyValueUint'>NodePropertyValueUint</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="NodePropertyValue.string_value">
+<td><h3 id="NodePropertyValue.string_value" class="add-link hide-from-toc">2</h3></td>
+            <td><code>string_value</code></td>
+            <td>
+                <code><a class='link' href='#NodePropertyValueString'>NodePropertyValueString</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="NodePropertyValue.bool_value">
+<td><h3 id="NodePropertyValue.bool_value" class="add-link hide-from-toc">3</h3></td>
+            <td><code>bool_value</code></td>
+            <td>
+                <code><a class='link' href='#NodePropertyValueBool'>NodePropertyValueBool</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="NodePropertyValue.enum_value">
+<td><h3 id="NodePropertyValue.enum_value" class="add-link hide-from-toc">4</h3></td>
+            <td><code>enum_value</code></td>
+            <td>
+                <code><a class='link' href='#NodePropertyValueEnum'>NodePropertyValueEnum</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Node_AddChild_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_AddChild_Result data-text="Node_AddChild_Result"}
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=162)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Node_AddChild_Result.response">
+<td><h3 id="Node_AddChild_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Node_AddChild_Response'>Node_AddChild_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Node_AddChild_Result.err">
+<td><h3 id="Node_AddChild_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#NodeError'>NodeError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_NAMESPACE_COUNT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=12">MAX_NAMESPACE_COUNT</a></td>
+                <td>
+                    <code><a class='link' href='../fuchsia.component.runner/'>fuchsia.component.runner</a>/<a class='link' href='../fuchsia.component.runner/#MAX_NAMESPACE_COUNT'>MAX_NAMESPACE_COUNT</a></code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+        <tr id="MAX_NODE_NAME_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=24">MAX_NODE_NAME_LENGTH</a></td>
+                <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
+        <tr id="MAX_OFFER_COUNT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=20">MAX_OFFER_COUNT</a></td>
+                <td>
+                    <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#MAX_DYNAMIC_OFFER_COUNT'>MAX_DYNAMIC_OFFER_COUNT</a></code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+        <tr id="MAX_PROPERTY_COUNT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=22">MAX_PROPERTY_COUNT</a></td>
+                <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
+        <tr id="MAX_SYMBOL_COUNT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=21">MAX_SYMBOL_COUNT</a></td>
+                <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
+        <tr id="MAX_SYMBOL_NAME_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=25">MAX_SYMBOL_NAME_LENGTH</a></td>
+                <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
+</table>
+
+## **ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="NodeName">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=28">NodeName</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#MAX_NODE_NAME_LENGTH'>MAX_NODE_NAME_LENGTH</a></code>]</td>
+            <td></td>
+        </tr>
+        <tr id="NodePropertyKeyString">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=13">NodePropertyKeyString</a></td>
+            <td>
+                <code>string</code>[<code>256</code>]</td>
+            <td></td>
+        </tr>
+        <tr id="NodePropertyKeyUint">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=14">NodePropertyKeyUint</a></td>
+            <td>
+                <code>uint32</code></td>
+            <td></td>
+        </tr>
+        <tr id="NodePropertyValueBool">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=17">NodePropertyValueBool</a></td>
+            <td>
+                <code>bool</code></td>
+            <td></td>
+        </tr>
+        <tr id="NodePropertyValueEnum">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=18">NodePropertyValueEnum</a></td>
+            <td>
+                <code>string</code>[<code>256</code>]</td>
+            <td></td>
+        </tr>
+        <tr id="NodePropertyValueString">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=16">NodePropertyValueString</a></td>
+            <td>
+                <code>string</code>[<code>256</code>]</td>
+            <td></td>
+        </tr>
+        <tr id="NodePropertyValueUint">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=15">NodePropertyValueUint</a></td>
+            <td>
+                <code>uint32</code></td>
+            <td></td>
+        </tr>
+        <tr id="NodePropertyVector">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=27">NodePropertyVector</a></td>
+            <td>
+                <code>vector</code>[<code><a class='link' href='#MAX_PROPERTY_COUNT'>MAX_PROPERTY_COUNT</a></code>]</td>
+            <td></td>
+        </tr>
+</table>

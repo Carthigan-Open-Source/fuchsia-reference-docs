@@ -1,9 +1,9 @@
 toc:
 - versioning:
     library_name: fidl
-    versions: ["7", "8", "9", "10", "11", "12", "HEAD"]
+    versions: ["7", "8", "9", "10", "11", "12", "13", "HEAD"]
     selector_label: API Level
-    default_version: "12"
+    default_version: "13"
 - title: Overview
   path: /reference/fidl/README.md
 - title: API
@@ -128,6 +128,9 @@ toc:
   - title: fuchsia.diagnostics.types
     path: /reference/fidl/fuchsia.diagnostics.types
     version_added: "7"
+  - title: fuchsia.driver.framework
+    path: /reference/fidl/fuchsia.driver.framework
+    version_added: "13"
   - title: fuchsia.driver.test
     path: /reference/fidl/fuchsia.driver.test
     version_added: "7"
