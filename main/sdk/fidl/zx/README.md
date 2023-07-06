@@ -291,6 +291,16 @@ Type: <code>uint32</code>
             <td>4194304</td>
             <td></td>
         </tr>
+        <tr id="Rights.ATTACH_VMO">
+<td><h3 id="Rights.ATTACH_VMO" class="add-link hide-from-toc">ATTACH_VMO</h3></td>
+            <td>8388608</td>
+            <td></td>
+        </tr>
+        <tr id="Rights.MANAGE_VMO">
+<td><h3 id="Rights.MANAGE_VMO" class="add-link hide-from-toc">MANAGE_VMO</h3></td>
+            <td>16777216</td>
+            <td></td>
+        </tr>
         <tr id="Rights.SAME_RIGHTS">
 <td><h3 id="Rights.SAME_RIGHTS" class="add-link hide-from-toc">SAME_RIGHTS</h3></td>
             <td>2147483648</td>
@@ -320,11 +330,11 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="DEFAULT_CHANNEL_RIGHTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=41">DEFAULT_CHANNEL_RIGHTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=43">DEFAULT_CHANNEL_RIGHTS</a></td>
             <td></td>
         </tr>
         <tr id="DEFAULT_EVENT_RIGHTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=43">DEFAULT_EVENT_RIGHTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=45">DEFAULT_EVENT_RIGHTS</a></td>
             <td></td>
         </tr>
         <tr id="MAX_CPUS">
@@ -344,19 +354,19 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="RIGHTS_BASIC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=36">RIGHTS_BASIC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=38">RIGHTS_BASIC</a></td>
             <td></td>
         </tr>
         <tr id="RIGHTS_IO">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=37">RIGHTS_IO</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=39">RIGHTS_IO</a></td>
             <td></td>
         </tr>
         <tr id="RIGHTS_POLICY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=39">RIGHTS_POLICY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=41">RIGHTS_POLICY</a></td>
             <td></td>
         </tr>
         <tr id="RIGHTS_PROPERTY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=38">RIGHTS_PROPERTY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=40">RIGHTS_PROPERTY</a></td>
             <td></td>
         </tr>
 </table>
