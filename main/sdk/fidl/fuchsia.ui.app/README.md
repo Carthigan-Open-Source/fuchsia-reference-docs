@@ -44,6 +44,7 @@ changes using other Scenic interfaces such as <code>fuchsia.ui.Scenic</code>
 and <code>fuchsia.ui.SessionListener</code>.</li>
 </ul>
 <p>TODO(fxbug.dev/24402): Migrate all implementations of <code>ViewProvider</code> to use <code>View</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 
 ### Attach {#View.Attach}
@@ -168,10 +169,11 @@ will fail.</p>
 ## **STRUCTS**
 
 ### ViewConfig  {#ViewConfig data-text="ViewConfig"}
-*Defined in [fuchsia.ui.app/view_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_config.fidl;l=11)*
+*Defined in [fuchsia.ui.app/view_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_config.fidl;l=12)*
 <p>Collection of properties that provide affect the rendering of a view's
 contents. This might include internationalization settings, font scaling,
 night mode, high contrast mode, etc.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>

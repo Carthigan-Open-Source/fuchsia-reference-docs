@@ -294,8 +294,9 @@ Each call to <code>PresentView</code> creates a new <code>Presentation</code>. H
 ### DisplayUsage [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DisplayUsage data-text="DisplayUsage"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.policy/display_usage.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/display_usage.fidl;l=7)*
-<p>Describes the intended usage of the display.</p>
+*Defined in [fuchsia.ui.policy/display_usage.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/display_usage.fidl;l=8)*
+<p>Describes the intended usage ofthe display.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
