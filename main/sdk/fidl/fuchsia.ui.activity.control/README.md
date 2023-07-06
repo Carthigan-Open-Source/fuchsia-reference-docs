@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Control {#Control}
-*Defined in [fuchsia.ui.activity.control/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity.control/control.fidl;l=21)*
+*Defined in [fuchsia.ui.activity.control/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity.control/control.fidl;l=20)*
 <p>The Control protocol can be used to override the activity state of the
 Activity Service (fuchsia.ui.activity).</p>
 <p>State provided through this interface takes precedence over state which
@@ -27,7 +27,6 @@ All listeners registered through the Provider protocol will immediately
 be notified of the new state.</p>
 <p>Typically, state transitions should occur minutes apart (e.g.
 transition from ACTIVE to IDLE after 15 minutes of inactivity).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
 
 
 

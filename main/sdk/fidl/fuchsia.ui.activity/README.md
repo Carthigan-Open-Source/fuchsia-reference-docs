@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Listener {#Listener}
-*Defined in [fuchsia.ui.activity/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/provider.fidl;l=27)*
+*Defined in [fuchsia.ui.activity/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/provider.fidl;l=24)*
 <p>The Listener protocol subscribes to changes in the system's activity
 state. Clients which care about the activity state of the system are
 expected to implement this protocol and subscribe via Provider.WatchState.</p>
@@ -20,7 +20,6 @@ expected to implement this protocol and subscribe via Provider.WatchState.</p>
 <p>Callback that is invoked whenever the system state changes.
 The Listener is expected to acknowledge each call explicitly and will
 not receive new state until this acknowledgement is done.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
 
 
 
@@ -48,7 +47,7 @@ not receive new state until this acknowledgement is done.</p>
 &lt;EMPTY&gt;
 
 ## Provider {#Provider}
-*Defined in [fuchsia.ui.activity/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/provider.fidl;l=12)*
+*Defined in [fuchsia.ui.activity/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/provider.fidl;l=11)*
 <p>The Provider protocol offers a subscription interface through
 which clients can watch for changes in the system's activity state.</p>
 
@@ -59,7 +58,6 @@ which clients can watch for changes in the system's activity state.</p>
 The server will always invoke listener.OnStateChanged at least once with
 the initial state, and after that invoke listener.OnStateChanged
 whenever the system's state changes.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
 
 
 
