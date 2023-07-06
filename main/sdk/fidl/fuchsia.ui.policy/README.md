@@ -195,11 +195,11 @@ registered media buttons event occurs.</p>
 
 
 ## Presenter {#Presenter}
-*Defined in [fuchsia.ui.policy/presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presenter.fidl;l=13)*
+*Defined in [fuchsia.ui.policy/presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presenter.fidl;l=17)*
 <p>The Presenter service provides a way for applications to ask that a view be
 added to a view tree, leaving any window management concerns up to the
 discretion of the presenter implementation.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
 
 
 ### PresentOrReplaceView {#Presenter.PresentOrReplaceView}
