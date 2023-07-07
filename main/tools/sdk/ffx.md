@@ -60,7 +60,6 @@ Built-in Commands:
   driver            Support driver development workflows
   efi               Manipulate efi partition
   emu               Start and manage Fuchsia emulators.
-  input             Config input feature
   fuzz              Start and manage fuzzers.
   inspect           Query component nodes exposed via the Inspect API.
   log               Display logs from a target device
