@@ -435,6 +435,7 @@ offered than a generic <code>ServiceProvider</code>.</p>
 
 ### GetPresentation {#SessionShellContext.GetPresentation}
 
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span></div>
 
 
 

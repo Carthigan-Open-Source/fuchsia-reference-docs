@@ -150,7 +150,7 @@ registered media buttons event occurs.</p>
 
 ## PointerCaptureListenerHACK {#PointerCaptureListenerHACK}
 *Defined in [fuchsia.ui.policy/presentation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presentation.fidl;l=9)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
 
 
 ### OnPointerEvent {#PointerCaptureListenerHACK.OnPointerEvent}
@@ -172,8 +172,8 @@ registered media buttons event occurs.</p>
 
 
 ## Presentation {#Presentation}
-*Defined in [fuchsia.ui.policy/presentation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presentation.fidl;l=17)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
+*Defined in [fuchsia.ui.policy/presentation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presentation.fidl;l=16)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
 
 
 ### CapturePointerEventsHACK {#Presentation.CapturePointerEventsHACK}
