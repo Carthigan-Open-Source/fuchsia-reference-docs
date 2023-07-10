@@ -140,3 +140,19 @@
 
 
 
+
+## **SERVICES**
+
+### Service {#Service data-text="Service"}
+
+*Defined in [fuchsia.hardware.power.sensor/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.sensor/sensor.fidl;l=18)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="device">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.sensor/sensor.fidl;l=19">device</a></td>
+            <td>
+                <code>fuchsia.hardware.power.sensor/Device</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>

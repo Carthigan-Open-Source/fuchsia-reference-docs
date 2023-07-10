@@ -3408,3 +3408,110 @@ notification updates to recover the hardware's clock.</p>
             <td></td>
         </tr>
 </table>
+
+## **SERVICES**
+
+### CodecConnectorService {#CodecConnectorService data-text="CodecConnectorService"}
+
+*Defined in [fuchsia.hardware.audio/codec_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec_connector.fidl;l=17)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="codec_connector">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec_connector.fidl;l=18">codec_connector</a></td>
+            <td>
+                <code>fuchsia.hardware.audio/CodecConnector</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
+### CodecService {#CodecService data-text="CodecService"}
+
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=271)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="codec">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=272">codec</a></td>
+            <td>
+                <code>fuchsia.hardware.audio/Codec</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
+### CompositeConnectorService {#CompositeConnectorService data-text="CompositeConnectorService"}
+
+*Defined in [fuchsia.hardware.audio/composite_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite_connector.fidl;l=18)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="composite_connector">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite_connector.fidl;l=19">composite_connector</a></td>
+            <td>
+                <code>fuchsia.hardware.audio/CompositeConnector</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
+### DaiConnectorService {#DaiConnectorService data-text="DaiConnectorService"}
+
+*Defined in [fuchsia.hardware.audio/dai_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_connector.fidl;l=15)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="dai_connector">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_connector.fidl;l=16">dai_connector</a></td>
+            <td>
+                <code>fuchsia.hardware.audio/DaiConnector</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
+### DaiService {#DaiService data-text="DaiService"}
+
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=109)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="dai">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=110">dai</a></td>
+            <td>
+                <code>fuchsia.hardware.audio/Dai</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
+### DeviceService {#DeviceService data-text="DeviceService"}
+
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=162)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="device">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=163">device</a></td>
+            <td>
+                <code>fuchsia.hardware.audio/Composite</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
+### StreamConfigConnectorService {#StreamConfigConnectorService data-text="StreamConfigConnectorService"}
+
+*Defined in [fuchsia.hardware.audio/stream_config_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config_connector.fidl;l=16)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="stream_config_connector">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config_connector.fidl;l=17">stream_config_connector</a></td>
+            <td>
+                <code>fuchsia.hardware.audio/StreamConfigConnector</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
+### StreamConfigService {#StreamConfigService data-text="StreamConfigService"}
+
+*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=166)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="stream_config">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=167">stream_config</a></td>
+            <td>
+                <code>fuchsia.hardware.audio/StreamConfig</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>

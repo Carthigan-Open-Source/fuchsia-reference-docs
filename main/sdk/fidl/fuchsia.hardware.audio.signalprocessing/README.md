@@ -1901,3 +1901,19 @@ to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
             <td></td>
         </tr>
 </table>
+
+## **SERVICES**
+
+### ConnectorService {#ConnectorService data-text="ConnectorService"}
+
+*Defined in [fuchsia.hardware.audio.signalprocessing/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/connector.fidl;l=25)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="connector">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/connector.fidl;l=26">connector</a></td>
+            <td>
+                <code>fuchsia.hardware.audio.signalprocessing/Connector</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>

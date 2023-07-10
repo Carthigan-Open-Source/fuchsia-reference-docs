@@ -2355,3 +2355,19 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
 </table>
+
+## **SERVICES**
+
+### Service {#Service data-text="Service"}
+
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=581)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="wlan_softmac">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=582">wlan_softmac</a></td>
+            <td>
+                <code>fuchsia.wlan.softmac/WlanSoftmac</code>
+            </td>
+            <td>Driver</td>
+        </tr>
+</table>

@@ -616,3 +616,19 @@ requires more than two octets.</p>
             <td></td>
         </tr>
 </table>
+
+## **SERVICES**
+
+### Service {#Service data-text="Service"}
+
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=96)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="wlan_phy_impl">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=97">wlan_phy_impl</a></td>
+            <td>
+                <code>fuchsia.wlan.phyimpl/WlanPhyImpl</code>
+            </td>
+            <td>Driver</td>
+        </tr>
+</table>
