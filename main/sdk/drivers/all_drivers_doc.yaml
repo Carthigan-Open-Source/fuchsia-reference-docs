@@ -1151,6 +1151,16 @@ drivers_documentation:
 - areas:
   - Board
   families: []
+  manufacturer: Khadas
+  models:
+  - Vim3
+  name: vim3-devicetree
+  path: //src/devices/board/drivers/vim3-devicetree
+  short_description: Vim3 devicetree board driver
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
   manufacturer: ''
   models: []
   name: platform-bus-x86
