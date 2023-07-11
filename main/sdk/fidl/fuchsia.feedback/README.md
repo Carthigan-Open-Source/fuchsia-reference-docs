@@ -342,9 +342,10 @@ There are also a lot of clients that are not interested in the screenshot.</p>
 </table>
 
 ## DataProviderController {#DataProviderController}
-*Defined in [fuchsia.feedback/data_provider_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider_controller.fidl;l=9)*
+*Defined in [fuchsia.feedback/data_provider_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider_controller.fidl;l=11)*
 <p>Used to externally control the data provider, say when disk space is becoming scarce or user
 privacy settings change.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 13</span></div>
 
 
 ### DisableAndDropPersistentLogs {#DataProviderController.DisableAndDropPersistentLogs}
