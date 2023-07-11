@@ -3000,6 +3000,36 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: target_1_no_colocate
+  path: //src/devices/tests/v2/replace-driver
+  short_description: Driver Framework reload driver integration test target_1 driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: target_1_replacement
+  path: //src/devices/tests/v2/replace-driver/target-1-replacement
+  short_description: Driver Framework reload driver integration test target_1 driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: target_2_replacement
+  path: //src/devices/tests/v2/replace-driver/target-2-replacement
+  short_description: Driver Framework reload driver integration test target_2 driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: leaf
   path: //src/devices/tests/v2/runtime-dispatcher
   short_description: Driver Framework runtime dispatcher integration test leaf driver
