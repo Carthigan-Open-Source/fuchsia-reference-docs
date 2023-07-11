@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.ui.scenic
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
 ## **PROTOCOLS**
@@ -567,11 +567,6 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             </td>
         </tr>
 </table>
-
-
-## Snapshot {#Snapshot}
-*Defined in [fuchsia.ui.scenic/snapshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/snapshot.fidl;l=8)*
-<p>Defines an interface to take view snapshots.</p>
 
 
 

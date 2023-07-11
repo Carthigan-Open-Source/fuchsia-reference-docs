@@ -890,7 +890,6 @@ with scenic.  This matrix is required to have the form</p>
 [ 0    0    0    1  ]</p>
 <p>where Sx, Sy, and Sz are scale factors and Tx, Ty, Tz are the translation factors for
 the x, y, and z components.</p>
-<p>TODO(fxb.dev/87181): Deprecate.</p>
 </td>
         </tr>
         <tr id="Node.container_id">

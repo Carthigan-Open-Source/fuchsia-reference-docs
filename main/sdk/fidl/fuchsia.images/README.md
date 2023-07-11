@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## ImagePipe2 {#ImagePipe2}
-*Defined in [fuchsia.images/image_pipe2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_pipe2.fidl;l=71)*
+*Defined in [fuchsia.images/image_pipe2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_pipe2.fidl;l=73)*
 <p>ImagePipe is a mechanism for streaming shared images between a producer
 and a consumer which may be running in different processes.</p>
 <p>Conceptually, the image pipe maintains a table of image resources supplied
@@ -71,6 +71,7 @@ an indeterminate state.  This will typically happen when the other party
 (or one of its delegates) has crashed.  The safest course of action is to
 close the image pipe, release all resources which were shared with the
 other party, and re-establish the connection to recover.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 
 ### AddBufferCollection {#ImagePipe2.AddBufferCollection}
@@ -302,31 +303,6 @@ the image may still be in use in the presentation queue.</p>
 
 ## **STRUCTS**
 
-### EncodedImage [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EncodedImage data-text="EncodedImage"}
-*Defined in [fuchsia.images/encoded_image.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/encoded_image.fidl;l=8)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="EncodedImage.vmo">
-            <td><code>vmo</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-            <td><p>The vmo.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="EncodedImage.size">
-            <td><code>size</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>The size of the image in the vmo in bytes.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### ImageInfo  {#ImageInfo data-text="ImageInfo"}
 *Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=126)*
 <p>Information about a graphical image (texture) including its format and size.</p>
@@ -407,10 +383,11 @@ the image may still be in use in the presentation queue.</p>
 </table>
 
 ### PresentationInfo  {#PresentationInfo data-text="PresentationInfo"}
-*Defined in [fuchsia.images/presentation_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/presentation_info.fidl;l=9)*
+*Defined in [fuchsia.images/presentation_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/presentation_info.fidl;l=10)*
 <p>Information returned by methods such as <code>ImagePipe.PresentImage()</code> and
 <code>Session.Present()</code>, when the consumer begins preparing the first frame
 which includes the presented content.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -495,8 +472,9 @@ Type: <code>uint32</code>
 ### MemoryType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MemoryType data-text="MemoryType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/memory_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/memory_type.fidl;l=7)*
+*Defined in [fuchsia.images/memory_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/memory_type.fidl;l=8)*
 <p>Specifies the type of VMO's memory.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -663,11 +641,12 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_ACQUIRE_RELEASE_FENCE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_pipe2.fidl;l=10">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_pipe2.fidl;l=11">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
                 <td>
                     <code>16</code>
                 </td>
                 <td><code>int32</code></td>
-            <td></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+</td>
         </tr>
 </table>

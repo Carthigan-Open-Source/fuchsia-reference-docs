@@ -4418,7 +4418,7 @@ stream.</p>
 </table>
 
 ### SubpictureStreamType  {#SubpictureStreamType data-text="SubpictureStreamType"}
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=152)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=153)*
 <p>Describes the type of a subpicture elementary stream.</p>
 
 &lt;EMPTY&gt;
@@ -4451,7 +4451,7 @@ each range in the subsample.</p>
 </table>
 
 ### TextStreamType  {#TextStreamType data-text="TextStreamType"}
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=144)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=145)*
 <p>Describes the type of a text elementary stream.</p>
 
 &lt;EMPTY&gt;
@@ -4536,7 +4536,8 @@ Cannot be zero.</p>
             <td>
                 <code><a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#PixelFormat'>PixelFormat</a></code>
             </td>
-            <td></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+</td>
             <td>No default</td>
         </tr>
         <tr id="VideoStreamType.color_space">
@@ -5281,7 +5282,7 @@ in the future. This can contain both video and audio profiles if needed.</p>
 ### ColorSpace [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorSpace data-text="ColorSpace"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=132)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=133)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

@@ -137,6 +137,7 @@ same event pair. The <code>view_ref</code> can be cloned before passing it to th
 which will allow clients to track the view (e.g., in a focus chain update).</p>
 <p><code>view_ref_control</code> must not have the ZX_RIGHT_DUPLICATE set, or view creation
 will fail.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 
 
@@ -194,7 +195,7 @@ night mode, high contrast mode, etc.</p>
 ### CreateView2Args [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateView2Args data-text="CreateView2Args"}
 
 
-*Defined in [fuchsia.ui.app/view_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_provider.fidl;l=52)*
+*Defined in [fuchsia.ui.app/view_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_provider.fidl;l=53)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
