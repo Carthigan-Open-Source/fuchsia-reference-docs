@@ -130,7 +130,7 @@ previous request to complete, the connection will be closed.</p>
 </table>
 
 ## Controller {#Controller}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=87)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=84)*
 <p>An interface that gives clients of <code>Manager</code> (element proposers) control
 over the proposed element's lifecycle and annotations.</p>
 <h2>Lifecycle</h2>
@@ -325,19 +325,16 @@ set, error <code>PresentViewError.INVALID_ARGS</code> is returned.</li>
 </table>
 
 ## Manager {#Manager}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=25)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=22)*
 <p>An interface used to add elements to a session.</p>
 <p>An <em>element</em> is a component that is expected to be instantiated as a child
-of the session and to interact with the user in some way. An <em>element proposer</em>
-is a component that calls <code>ProposeElement</code> to add an element to the session.</p>
-<p>The session will typically implement <code>Manager</code> and provide it
-to its child element proposers.</p>
-<p>For example, an element proposer may be a non-interactive application that
+of the session and to interact with the user in some way.</p>
+<p>The session will typically implement <code>Manager</code> and route it where needed.
+For tools like <code>ffx session add</code> to work, the session must expose <code>Manager</code>
+to its parent.</p>
+<p>For example, a component in the session may be a non-interactive application that
 listens to the network for a command to display an element to the user.
-When it receives the command, the element proposer proposes to add an
-element to the session via the <code>Manager</code> protocol. Similarly,
-the element proposer may be part of an interactive user interface that
-proposes elements based on user input.</p>
+When it receives the command, the component calls <code>ProposeElement()</code>.</p>
 
 
 ### ProposeElement {#Manager.ProposeElement}
@@ -539,7 +536,7 @@ within <code>namespace</code>.</p>
 &lt;EMPTY&gt;
 
 ### Manager_ProposeElement_Response  {#Manager_ProposeElement_Response data-text="Manager_ProposeElement_Response"}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=47)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=44)*
 
 &lt;EMPTY&gt;
 
@@ -581,7 +578,7 @@ Type: <code>uint32</code>
 ### ProposeElementError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ProposeElementError data-text="ProposeElementError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=70)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=67)*
 <p>Errors that can be returned when attempting to add elements to a session.</p>
 
 <table>
@@ -646,7 +643,7 @@ Type: <code>uint32</code>
 ### Spec [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Spec data-text="Spec"}
 
 
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=51)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=48)*
 <p>Description of an element to be added to a session.</p>
 
 <table>
@@ -859,7 +856,7 @@ must be set.</p>
 </table>
 
 ### Manager_ProposeElement_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_ProposeElement_Result data-text="Manager_ProposeElement_Result"}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=47)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=44)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Manager_ProposeElement_Result.response">
