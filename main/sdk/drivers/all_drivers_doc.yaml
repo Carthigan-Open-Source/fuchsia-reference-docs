@@ -4238,18 +4238,6 @@ drivers_documentation:
   short_description: AMLogic GPIO light driver
   supported_system_configurations: []
 - areas:
-  - GPIO
-  - Light
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: gpio-light
-  path: //src/ui/light/drivers/gpio-light
-  short_description: GPIO lights core driver
-  supported_system_configurations: []
-- areas:
   - Light
   families:
   - Lp
