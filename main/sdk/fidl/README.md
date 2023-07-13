@@ -424,7 +424,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.modular/index">fuchsia.modular</a></td>
-    <td></td>
+    <td> # Deprecation</td>
 </tr>
 <tr>
     <td><a href="fuchsia.net/index">fuchsia.net</a></td>
