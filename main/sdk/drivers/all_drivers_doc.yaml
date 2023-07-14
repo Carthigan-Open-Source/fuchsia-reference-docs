@@ -1476,18 +1476,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - GPIO
-  - Test
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: gpio-test
-  path: //src/devices/gpio/drivers/gpio-test
-  short_description: Core GPIO test driver
-  supported_system_configurations: []
-- areas:
-  - GPIO
   families: []
   manufacturer: NXP
   models: []
