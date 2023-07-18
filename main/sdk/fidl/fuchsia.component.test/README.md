@@ -246,7 +246,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 <p>Adds a component to the realm whose implementation will be provided by
 the client. When this component should be started, the runner channel
 passed into <code>Build</code> will receive a start request for a component whose
-<code>ProgramDecl</code> contains the relative moniker from the root of the
+<code>ProgramDecl</code> contains the moniker from the root of the
 constructed realm for the child that is to be run under the <code>program</code>
 key <code>LOCAL_COMPONENT_NAME</code>.</p>
 <p>Errors:</p>

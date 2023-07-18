@@ -444,7 +444,7 @@ the stream, newly arrived data is buffered.</p>
 
 
 *Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=65)*
-<p>Specifies a pattern of component relative monikers which
+<p>Specifies a pattern of component monikers which
 identify components being selected for.</p>
 <p>Component selectors support wildcarding, which will glob a single &quot;level&quot; of a
 component moniker. eg:

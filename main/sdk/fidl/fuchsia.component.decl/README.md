@@ -504,7 +504,7 @@ the index cannot use or open this storage capability.</p>
             <td><code>2</code></td>
             <td><p>Isolated storage directories are keyed using a component's instance ID
 if one is specified in the component ID index. Otherwise, a component's
-relative moniker from the storage capability is used to key its isolated
+moniker from the storage capability is used to key its isolated
 storage directory.</p>
 </td>
         </tr>
