@@ -23,7 +23,6 @@ Command | Category | Description
 [bootfs-size-report](cmd/bootfs-size-report.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | produce an uncompressed size report from a ZBI
 [build](cmd/build.md) | [Build](build/README.md) | Run Ninja to build Fuchsia
 [build-metrics](cmd/build-metrics.md) | [Other](other/README.md) | manage build metrics configuration
-[build-push](cmd/build-push.md) | [Software delivery](software_delivery/README.md) | DEPRECATED! build Fuchsia and push to device
 [cipd](cmd/cipd.md) | [Source tree](source_tree/README.md) | run the cipd command line tool
 [clean](cmd/clean.md) | [Build](build/README.md) | clean the current Fuchsia build artifacts
 [clean-build](cmd/clean-build.md) | [Build](build/README.md) | Clean the build directory and then perform a full build
@@ -82,7 +81,6 @@ Command | Category | Description
 [pave-remote](cmd/pave-remote.md) | [Other](other/README.md) | Remotely build, fetch and pave
 [pave-zedboot](cmd/pave-zedboot.md) | [Software delivery](software_delivery/README.md) | run bootserver for paving zedboot
 [pave-zedboot-remote](cmd/pave-zedboot-remote.md) | [Other](other/README.md) | Remotely build, fetch and pave zedboot
-[push-package](cmd/push-package.md) | [Software delivery](software_delivery/README.md) | DEPRECATED! push packages to a device
 [qemu](cmd/qemu.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | start fuchsia in qemu with a FVM disk
 [reboot](cmd/reboot.md) | [Device management](device_management/README.md) | reboot a target fuchsia system
 [repro](cmd/repro.md) | [Build](build/README.md) | Locally replicate the result of infra builds and tests

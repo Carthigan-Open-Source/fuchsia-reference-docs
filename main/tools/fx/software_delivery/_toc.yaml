@@ -1,8 +1,6 @@
 toc:
 - title: "add-update-source"
   path: /reference/tools/fx/cmd/add-update-source.md
-- title: "DEPRECATED! build-push"
-  path: /reference/tools/fx/cmd/build-push.md
 - title: "is-package-server-running"
   path: /reference/tools/fx/cmd/is-package-server-running.md
 - title: "mkzedboot"
@@ -17,8 +15,6 @@ toc:
   path: /reference/tools/fx/cmd/pave.md
 - title: "pave-zedboot"
   path: /reference/tools/fx/cmd/pave-zedboot.md
-- title: "DEPRECATED! push-package"
-  path: /reference/tools/fx/cmd/push-package.md
 - title: "serve"
   path: /reference/tools/fx/cmd/serve.md
 - title: "DEPRECATED! update"
