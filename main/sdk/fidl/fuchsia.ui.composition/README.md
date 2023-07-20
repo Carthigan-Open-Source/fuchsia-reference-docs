@@ -39,7 +39,7 @@ BufferCollection as their backing memory.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Allocator_RegisterBufferCollection_Result'>Allocator_RegisterBufferCollection_Result</a></code>
             </td>
@@ -1423,7 +1423,7 @@ be released.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ScreenCapture_Configure_Result'>ScreenCapture_Configure_Result</a></code>
             </td>
@@ -1467,7 +1467,7 @@ must be called to make a buffer available before this function can be called suc
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ScreenCapture_GetNextFrame_Result'>ScreenCapture_GetNextFrame_Result</a></code>
             </td>
@@ -1499,7 +1499,7 @@ the VMO index of the buffer so that the server can reuse it in the future.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ScreenCapture_ReleaseFrame_Result'>ScreenCapture_ReleaseFrame_Result</a></code>
             </td>

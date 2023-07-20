@@ -51,7 +51,7 @@ could not be started. No session will be running at this point.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Launcher_Launch_Result'>Launcher_Launch_Result</a></code>
             </td>
@@ -93,7 +93,7 @@ could not be started. No session will be running at this point.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Lifecycle_Restart_Result'>Lifecycle_Restart_Result</a></code>
             </td>
@@ -136,7 +136,7 @@ could not be started. No session will be running at this point.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Lifecycle_Start_Result'>Lifecycle_Start_Result</a></code>
             </td>
@@ -166,7 +166,7 @@ this point and the component may be running.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Lifecycle_Stop_Result'>Lifecycle_Stop_Result</a></code>
             </td>
@@ -202,7 +202,7 @@ could not be started. No session will be running at this point.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Restarter_Restart_Result'>Restarter_Restart_Result</a></code>
             </td>

@@ -526,7 +526,7 @@ recommended before calling <code>Advertise</code> again.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Peripheral_Advertise_Result'>Peripheral_Advertise_Result</a></code>
             </td>
@@ -617,7 +617,7 @@ initiated. In this case the <code>handle</code> will be closed.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Peripheral_StartAdvertising_Result'>Peripheral_StartAdvertising_Result</a></code>
             </td>

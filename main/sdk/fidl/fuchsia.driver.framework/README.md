@@ -40,7 +40,7 @@ of nodes in the system so that the driver bind rules are more generic and reusab
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#CompositeNodeManager_AddSpec_Result'>CompositeNodeManager_AddSpec_Result</a></code>
             </td>
@@ -91,7 +91,7 @@ appropriate driver to bind the child to.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node_AddChild_Result'>Node_AddChild_Result</a></code>
             </td>
@@ -156,7 +156,7 @@ not completed.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#NodeController_RequestBind_Result'>NodeController_RequestBind_Result</a></code>
             </td>

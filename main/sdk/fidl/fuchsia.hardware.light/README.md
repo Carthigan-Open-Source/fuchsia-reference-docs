@@ -40,7 +40,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Light_GetCurrentBrightnessValue_Result'>Light_GetCurrentBrightnessValue_Result</a></code>
             </td>
@@ -74,7 +74,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Light_GetCurrentRgbValue_Result'>Light_GetCurrentRgbValue_Result</a></code>
             </td>
@@ -109,7 +109,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Light_GetCurrentSimpleValue_Result'>Light_GetCurrentSimpleValue_Result</a></code>
             </td>
@@ -145,7 +145,7 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Light_GetGroupCurrentBrightnessValue_Result'>Light_GetGroupCurrentBrightnessValue_Result</a></code>
             </td>
@@ -180,7 +180,7 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Light_GetGroupCurrentRgbValue_Result'>Light_GetGroupCurrentRgbValue_Result</a></code>
             </td>
@@ -216,7 +216,7 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Light_GetGroupCurrentSimpleValue_Result'>Light_GetGroupCurrentSimpleValue_Result</a></code>
             </td>
@@ -248,7 +248,7 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Light_GetGroupInfo_Result'>Light_GetGroupInfo_Result</a></code>
             </td>
@@ -280,7 +280,7 @@ index: Index of the light defined by board. Must be less than value returned by 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Light_GetInfo_Result'>Light_GetInfo_Result</a></code>
             </td>
@@ -371,7 +371,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Light_SetBrightnessValue_Result'>Light_SetBrightnessValue_Result</a></code>
             </td>
@@ -413,7 +413,7 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Light_SetGroupBrightnessValue_Result'>Light_SetGroupBrightnessValue_Result</a></code>
             </td>
@@ -454,7 +454,7 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Light_SetGroupRgbValue_Result'>Light_SetGroupRgbValue_Result</a></code>
             </td>
@@ -496,7 +496,7 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Light_SetGroupSimpleValue_Result'>Light_SetGroupSimpleValue_Result</a></code>
             </td>
@@ -536,7 +536,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Light_SetRgbValue_Result'>Light_SetRgbValue_Result</a></code>
             </td>
@@ -577,7 +577,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Light_SetSimpleValue_Result'>Light_SetSimpleValue_Result</a></code>
             </td>

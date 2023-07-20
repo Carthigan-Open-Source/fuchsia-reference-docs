@@ -49,7 +49,7 @@ be returned. The variant of <code>destination</code> determines variant of
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#State_Resolve_Result'>State_Resolve_Result</a></code>
             </td>

@@ -43,7 +43,7 @@ completion of this call.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Bootstrap_ImportWeaveConfig_Result'>Bootstrap_ImportWeaveConfig_Result</a></code>
             </td>
@@ -72,7 +72,7 @@ rest.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#FactoryDataManager_GetPairingCode_Result'>FactoryDataManager_GetPairingCode_Result</a></code>
             </td>
@@ -95,7 +95,7 @@ rest.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#FactoryDataManager_GetWeaveCertificate_Result'>FactoryDataManager_GetWeaveCertificate_Result</a></code>
             </td>
@@ -163,7 +163,7 @@ a key-pair compatible with the Signer protocol (e.g. P256).</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Provisioner_GenerateKeyPair_Result'>Provisioner_GenerateKeyPair_Result</a></code>
             </td>
@@ -203,7 +203,7 @@ DER SEQUENCE. This operation must support SHA1 and SHA256 hash values.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Signer_SignHash_Result'>Signer_SignHash_Result</a></code>
             </td>
@@ -244,7 +244,7 @@ hash values.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Signer_SignHashWithPrivateKey_Result'>Signer_SignHashWithPrivateKey_Result</a></code>
             </td>
@@ -294,7 +294,7 @@ exposes.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Stack_GetQrCode_Result'>Stack_GetQrCode_Result</a></code>
             </td>
@@ -351,7 +351,7 @@ directory for a particular endpoint.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Stack_ResetConfig_Result'>Stack_ResetConfig_Result</a></code>
             </td>

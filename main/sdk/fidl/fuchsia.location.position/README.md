@@ -32,7 +32,7 @@ controls than more general location services.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#EmergencyProvider_GetCurrent_Result'>EmergencyProvider_GetCurrent_Result</a></code>
             </td>

@@ -49,7 +49,7 @@ that was resolved.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Resolver_Resolve_Result'>Resolver_Resolve_Result</a></code>
             </td>
@@ -97,7 +97,7 @@ path to its containing subpackage (for example,
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Resolver_ResolveWithContext_Result'>Resolver_ResolveWithContext_Result</a></code>
             </td>

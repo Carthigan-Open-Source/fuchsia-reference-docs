@@ -88,7 +88,7 @@ code to the network.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Call_SendDtmfCode_Result'>Call_SendDtmfCode_Result</a></code>
             </td>
@@ -185,7 +185,7 @@ close the handle,</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#HandsFree_WatchPeerConnected_Result'>HandsFree_WatchPeerConnected_Result</a></code>
             </td>
@@ -451,7 +451,7 @@ progress and the system does not support additional calls.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#PeerHandler_RequestOutgoingCall_Result'>PeerHandler_RequestOutgoingCall_Result</a></code>
             </td>
@@ -485,7 +485,7 @@ Cancellation is not supported by the device.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#PeerHandler_SetNrecMode_Result'>PeerHandler_SetNrecMode_Result</a></code>
             </td>

@@ -164,7 +164,7 @@ The <a class='link' href='#Monitor'>Monitor</a>, if provided, will not receive a
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Manager_CheckNow_Result'>Manager_CheckNow_Result</a></code>
             </td>

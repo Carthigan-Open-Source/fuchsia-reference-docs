@@ -50,7 +50,7 @@ LE transports depending on the technologies that the peer is known to support.</
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Access_Connect_Result'>Access_Connect_Result</a></code>
             </td>
@@ -89,7 +89,7 @@ instances.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Access_Disconnect_Result'>Access_Disconnect_Result</a></code>
             </td>
@@ -127,7 +127,7 @@ given <code>id</code>.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Access_Forget_Result'>Access_Forget_Result</a></code>
             </td>
@@ -167,7 +167,7 @@ discoverable mode session is active. NOTE: The system may remain discoverable un
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Access_MakeDiscoverable_Result'>Access_MakeDiscoverable_Result</a></code>
             </td>
@@ -223,7 +223,7 @@ connected on the requested transport.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Access_Pair_Result'>Access_Pair_Result</a></code>
             </td>
@@ -353,7 +353,7 @@ discovery is in progress. NOTE: The radio will continue performing discovery unt
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Access_StartDiscovery_Result'>Access_StartDiscovery_Result</a></code>
             </td>
@@ -448,7 +448,7 @@ no effect (the client may retry by obtaining another protocol handle).</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Bootstrap_Commit_Result'>Bootstrap_Commit_Result</a></code>
             </td>
@@ -537,7 +537,7 @@ procedures will be terminated.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#HostWatcher_SetActive_Result'>HostWatcher_SetActive_Result</a></code>
             </td>

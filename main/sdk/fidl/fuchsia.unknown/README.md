@@ -60,7 +60,7 @@ status.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Closeable_Close_Result'>Closeable_Close_Result</a></code>
             </td>

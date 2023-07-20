@@ -75,7 +75,7 @@ been injected.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#RadarBurstInjector_EnqueueBursts_Result'>RadarBurstInjector_EnqueueBursts_Result</a></code>
             </td>
@@ -171,7 +171,7 @@ it starts to deliver the enqueued bursts.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#RadarBurstInjector_StartBurstInjection_Result'>RadarBurstInjector_StartBurstInjection_Result</a></code>
             </td>
@@ -209,7 +209,7 @@ to receive bursts from the driver again.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#RadarBurstInjector_StopBurstInjection_Result'>RadarBurstInjector_StopBurstInjection_Result</a></code>
             </td>
@@ -401,7 +401,7 @@ assumed to be at least the burst size, and the sizes of <code>vmo_ids</code> and
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#RadarBurstReader_RegisterVmos_Result'>RadarBurstReader_RegisterVmos_Result</a></code>
             </td>
@@ -509,7 +509,7 @@ requested VMOs.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#RadarBurstReader_UnregisterVmos_Result'>RadarBurstReader_UnregisterVmos_Result</a></code>
             </td>
@@ -556,7 +556,7 @@ provided server channel.
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#RadarBurstReaderProvider_Connect_Result'>RadarBurstReaderProvider_Connect_Result</a></code>
             </td>

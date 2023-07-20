@@ -37,7 +37,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Collector_DownloadStoredSnapshot_Result'>Collector_DownloadStoredSnapshot_Result</a></code>
             </td>
@@ -68,7 +68,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Collector_ListStoredSnapshots_Result'>Collector_ListStoredSnapshots_Result</a></code>
             </td>
@@ -99,7 +99,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Collector_TakeLiveSnapshot_Result'>Collector_TakeLiveSnapshot_Result</a></code>
             </td>

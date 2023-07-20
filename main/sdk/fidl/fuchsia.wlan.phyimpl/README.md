@@ -36,7 +36,7 @@ Generally expected to succeed if the device is in a functional state.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanPhyImpl_ClearCountry_Result'>WlanPhyImpl_ClearCountry_Result</a></code>
             </td>
@@ -70,7 +70,7 @@ ZX_ERR_NOT_SUPPORTED: device does not support the specified role.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanPhyImpl_CreateIface_Result'>WlanPhyImpl_CreateIface_Result</a></code>
             </td>
@@ -104,7 +104,7 @@ ZX_ERR_SHOULD_WAIT: Device is busy and cannot be removed, try again later.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanPhyImpl_DestroyIface_Result'>WlanPhyImpl_DestroyIface_Result</a></code>
             </td>
@@ -129,7 +129,7 @@ Generally expected to succeed if the device is in a functional state.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanPhyImpl_GetCountry_Result'>WlanPhyImpl_GetCountry_Result</a></code>
             </td>
@@ -153,7 +153,7 @@ likely to be retrieved from Firmware.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanPhyImpl_GetPowerSaveMode_Result'>WlanPhyImpl_GetPowerSaveMode_Result</a></code>
             </td>
@@ -176,7 +176,7 @@ likely to be retrieved from Firmware.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanPhyImpl_GetSupportedMacRoles_Result'>WlanPhyImpl_GetSupportedMacRoles_Result</a></code>
             </td>
@@ -209,7 +209,7 @@ ZX_ERR_NOT_FOUND: Specified country code not supported. PHY state is left unchan
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanPhyImpl_SetCountry_Result'>WlanPhyImpl_SetCountry_Result</a></code>
             </td>
@@ -243,7 +243,7 @@ ZX_ERR_NOT_SUPPORTED: Specified Power Save mode not supported.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanPhyImpl_SetPowerSaveMode_Result'>WlanPhyImpl_SetPowerSaveMode_Result</a></code>
             </td>

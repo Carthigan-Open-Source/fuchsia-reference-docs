@@ -65,7 +65,7 @@ to acquire the given type of lock.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#AdvisoryLocking_AdvisoryLock_Result'>AdvisoryLocking_AdvisoryLock_Result</a></code>
             </td>
@@ -120,7 +120,7 @@ to acquire the given type of lock.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#AdvisoryLocking_AdvisoryLock_Result'>AdvisoryLocking_AdvisoryLock_Result</a></code>
             </td>
@@ -189,7 +189,7 @@ status.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Closeable_Close_Result'>Closeable_Close_Result</a></code>
             </td>
@@ -255,7 +255,7 @@ on the successfully created node.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Directory2_CreateSymlink_Result'>Directory2_CreateSymlink_Result</a></code>
             </td>
@@ -356,7 +356,7 @@ should not return more than necessary.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_GetAttributes_Result'>Node2_GetAttributes_Result</a></code>
             </td>
@@ -415,7 +415,7 @@ particular structure is imposed on them.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_GetExtendedAttribute_Result'>Node2_GetExtendedAttribute_Result</a></code>
             </td>
@@ -849,7 +849,7 @@ directory contents by triggering name conflicts during file creation.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_RemoveExtendedAttribute_Result'>Node2_RemoveExtendedAttribute_Result</a></code>
             </td>
@@ -908,7 +908,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Directory2_Rename_Result'>Directory2_Rename_Result</a></code>
             </td>
@@ -1044,7 +1044,7 @@ null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_SetExtendedAttribute_Result'>Node2_SetExtendedAttribute_Result</a></code>
             </td>
@@ -1109,7 +1109,7 @@ between operations.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
             </td>
@@ -1168,7 +1168,7 @@ something other than a directory was found.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Directory2_Unlink_Result'>Directory2_Unlink_Result</a></code>
             </td>
@@ -1204,7 +1204,7 @@ the intent to update the corresponding attribute.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_UpdateAttributes_Result'>Node2_UpdateAttributes_Result</a></code>
             </td>
@@ -1805,7 +1805,7 @@ to acquire the given type of lock.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#AdvisoryLocking_AdvisoryLock_Result'>AdvisoryLocking_AdvisoryLock_Result</a></code>
             </td>
@@ -1834,7 +1834,7 @@ status.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Closeable_Close_Result'>Closeable_Close_Result</a></code>
             </td>
@@ -1900,7 +1900,7 @@ on the successfully created node.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Directory2_CreateSymlink_Result'>Directory2_CreateSymlink_Result</a></code>
             </td>
@@ -1971,7 +1971,7 @@ should not return more than necessary.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_GetAttributes_Result'>Node2_GetAttributes_Result</a></code>
             </td>
@@ -2030,7 +2030,7 @@ particular structure is imposed on them.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_GetExtendedAttribute_Result'>Node2_GetExtendedAttribute_Result</a></code>
             </td>
@@ -2185,7 +2185,7 @@ what is allowed.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_RemoveExtendedAttribute_Result'>Node2_RemoveExtendedAttribute_Result</a></code>
             </td>
@@ -2244,7 +2244,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Directory2_Rename_Result'>Directory2_Rename_Result</a></code>
             </td>
@@ -2317,7 +2317,7 @@ null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_SetExtendedAttribute_Result'>Node2_SetExtendedAttribute_Result</a></code>
             </td>
@@ -2346,7 +2346,7 @@ between operations.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
             </td>
@@ -2405,7 +2405,7 @@ something other than a directory was found.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Directory2_Unlink_Result'>Directory2_Unlink_Result</a></code>
             </td>
@@ -2441,7 +2441,7 @@ the intent to update the corresponding attribute.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_UpdateAttributes_Result'>Node2_UpdateAttributes_Result</a></code>
             </td>
@@ -2477,7 +2477,7 @@ in the <a class='link' href='#Directory.Enumerate'>Directory.Enumerate</a> call.
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#DirectoryIterator_GetNext_Result'>DirectoryIterator_GetNext_Result</a></code>
             </td>
@@ -2526,7 +2526,7 @@ call.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ExtendedAttributeIterator_GetNext_Result'>ExtendedAttributeIterator_GetNext_Result</a></code>
             </td>
@@ -2584,7 +2584,7 @@ to acquire the given type of lock.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#AdvisoryLocking_AdvisoryLock_Result'>AdvisoryLocking_AdvisoryLock_Result</a></code>
             </td>
@@ -2653,7 +2653,7 @@ status.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Closeable_Close_Result'>Closeable_Close_Result</a></code>
             </td>
@@ -2748,7 +2748,7 @@ should not return more than necessary.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_GetAttributes_Result'>Node2_GetAttributes_Result</a></code>
             </td>
@@ -2801,7 +2801,7 @@ implementation is free to choose the semantics of the returned VMO.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#File_GetBackingMemory_Result'>File_GetBackingMemory_Result</a></code>
             </td>
@@ -2860,7 +2860,7 @@ particular structure is imposed on them.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_GetExtendedAttribute_Result'>Node2_GetExtendedAttribute_Result</a></code>
             </td>
@@ -3072,7 +3072,7 @@ read access without actually read anything, and return an empty
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Readable_Read_Result'>Readable_Read_Result</a></code>
             </td>
@@ -3123,7 +3123,7 @@ read access without actually reading anything, and return an empty
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#File_ReadAt_Result'>File_ReadAt_Result</a></code>
             </td>
@@ -3157,7 +3157,7 @@ read access without actually reading anything, and return an empty
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_RemoveExtendedAttribute_Result'>Node2_RemoveExtendedAttribute_Result</a></code>
             </td>
@@ -3218,7 +3218,7 @@ as if it was zeroed.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#File_Resize_Result'>File_Resize_Result</a></code>
             </td>
@@ -3265,7 +3265,7 @@ of the file.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#File_Seek_Result'>File_Seek_Result</a></code>
             </td>
@@ -3352,7 +3352,7 @@ null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_SetExtendedAttribute_Result'>Node2_SetExtendedAttribute_Result</a></code>
             </td>
@@ -3417,7 +3417,7 @@ between operations.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
             </td>
@@ -3453,7 +3453,7 @@ the intent to update the corresponding attribute.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_UpdateAttributes_Result'>Node2_UpdateAttributes_Result</a></code>
             </td>
@@ -3507,7 +3507,7 @@ in append mode.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Writable_Write_Result'>Writable_Write_Result</a></code>
             </td>
@@ -3565,7 +3565,7 @@ successful write of zero bytes.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#File_WriteAt_Result'>File_WriteAt_Result</a></code>
             </td>
@@ -3638,7 +3638,7 @@ status.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Closeable_Close_Result'>Closeable_Close_Result</a></code>
             </td>
@@ -3711,7 +3711,7 @@ should not return more than necessary.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_GetAttributes_Result'>Node2_GetAttributes_Result</a></code>
             </td>
@@ -3770,7 +3770,7 @@ particular structure is imposed on them.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_GetExtendedAttribute_Result'>Node2_GetExtendedAttribute_Result</a></code>
             </td>
@@ -3970,7 +3970,7 @@ an optimization to avoid an additional round trip.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_RemoveExtendedAttribute_Result'>Node2_RemoveExtendedAttribute_Result</a></code>
             </td>
@@ -4082,7 +4082,7 @@ null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_SetExtendedAttribute_Result'>Node2_SetExtendedAttribute_Result</a></code>
             </td>
@@ -4147,7 +4147,7 @@ between operations.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
             </td>
@@ -4183,7 +4183,7 @@ the intent to update the corresponding attribute.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_UpdateAttributes_Result'>Node2_UpdateAttributes_Result</a></code>
             </td>
@@ -4455,7 +4455,7 @@ status.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Closeable_Close_Result'>Closeable_Close_Result</a></code>
             </td>
@@ -4498,7 +4498,7 @@ should not return more than necessary.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_GetAttributes_Result'>Node2_GetAttributes_Result</a></code>
             </td>
@@ -4557,7 +4557,7 @@ particular structure is imposed on them.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_GetExtendedAttribute_Result'>Node2_GetExtendedAttribute_Result</a></code>
             </td>
@@ -4670,7 +4670,7 @@ an optimization to avoid an additional round trip.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_RemoveExtendedAttribute_Result'>Node2_RemoveExtendedAttribute_Result</a></code>
             </td>
@@ -4743,7 +4743,7 @@ null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_SetExtendedAttribute_Result'>Node2_SetExtendedAttribute_Result</a></code>
             </td>
@@ -4772,7 +4772,7 @@ between operations.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
             </td>
@@ -4808,7 +4808,7 @@ the intent to update the corresponding attribute.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_UpdateAttributes_Result'>Node2_UpdateAttributes_Result</a></code>
             </td>
@@ -4913,7 +4913,7 @@ read access without actually read anything, and return an empty
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Readable_Read_Result'>Readable_Read_Result</a></code>
             </td>
@@ -4988,7 +4988,7 @@ status.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Closeable_Close_Result'>Closeable_Close_Result</a></code>
             </td>
@@ -5083,7 +5083,7 @@ should not return more than necessary.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_GetAttributes_Result'>Node2_GetAttributes_Result</a></code>
             </td>
@@ -5142,7 +5142,7 @@ particular structure is imposed on them.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_GetExtendedAttribute_Result'>Node2_GetExtendedAttribute_Result</a></code>
             </td>
@@ -5342,7 +5342,7 @@ an optimization to avoid an additional round trip.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_RemoveExtendedAttribute_Result'>Node2_RemoveExtendedAttribute_Result</a></code>
             </td>
@@ -5454,7 +5454,7 @@ null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_SetExtendedAttribute_Result'>Node2_SetExtendedAttribute_Result</a></code>
             </td>
@@ -5519,7 +5519,7 @@ between operations.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
             </td>
@@ -5555,7 +5555,7 @@ the intent to update the corresponding attribute.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Node2_UpdateAttributes_Result'>Node2_UpdateAttributes_Result</a></code>
             </td>
@@ -5613,7 +5613,7 @@ in append mode.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Writable_Write_Result'>Writable_Write_Result</a></code>
             </td>

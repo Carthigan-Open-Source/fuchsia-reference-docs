@@ -60,7 +60,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Iovar_Get_Result'>Iovar_Get_Result</a></code>
             </td>
@@ -110,7 +110,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Iovar_Set_Result'>Iovar_Set_Result</a></code>
             </td>

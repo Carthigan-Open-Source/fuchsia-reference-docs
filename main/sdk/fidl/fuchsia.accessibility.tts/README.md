@@ -56,7 +56,7 @@ is called.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Engine_Enqueue_Result'>Engine_Enqueue_Result</a></code>
             </td>
@@ -80,7 +80,7 @@ are all finished playing.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Engine_Speak_Result'>Engine_Speak_Result</a></code>
             </td>
@@ -122,7 +122,7 @@ already registered.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#EngineRegistry_RegisterEngine_Result'>EngineRegistry_RegisterEngine_Result</a></code>
             </td>
@@ -162,7 +162,7 @@ engine at a time. If already in use, BUSY error is returned.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#TtsManager_OpenEngine_Result'>TtsManager_OpenEngine_Result</a></code>
             </td>

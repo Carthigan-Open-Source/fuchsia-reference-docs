@@ -203,7 +203,7 @@ channel is closed.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ProxyHostPublisher_PublishProxyHost_Result'>ProxyHostPublisher_PublishProxyHost_Result</a></code>
             </td>
@@ -364,7 +364,7 @@ publication will be closed.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Publisher_PublishServiceInstance_Result'>Publisher_PublishServiceInstance_Result</a></code>
             </td>
@@ -484,7 +484,7 @@ in the TXT resource.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ServiceInstancePublicationResponder_OnPublication_Result'>ServiceInstancePublicationResponder_OnPublication_Result</a></code>
             </td>
@@ -593,7 +593,7 @@ publication will be closed.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ServiceInstancePublisher_PublishServiceInstance_Result'>ServiceInstancePublisher_PublishServiceInstance_Result</a></code>
             </td>

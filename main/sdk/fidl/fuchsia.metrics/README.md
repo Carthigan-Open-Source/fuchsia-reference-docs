@@ -65,7 +65,7 @@ based on these parameters.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#MetricEventLogger_LogInteger_Result'>MetricEventLogger_LogInteger_Result</a></code>
             </td>
@@ -114,7 +114,7 @@ based on these parameters.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#MetricEventLogger_LogIntegerHistogram_Result'>MetricEventLogger_LogIntegerHistogram_Result</a></code>
             </td>
@@ -146,7 +146,7 @@ at once.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#MetricEventLogger_LogMetricEvents_Result'>MetricEventLogger_LogMetricEvents_Result</a></code>
             </td>
@@ -195,7 +195,7 @@ based on these parameters.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#MetricEventLogger_LogOccurrence_Result'>MetricEventLogger_LogOccurrence_Result</a></code>
             </td>
@@ -243,7 +243,7 @@ these parameters.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#MetricEventLogger_LogString_Result'>MetricEventLogger_LogString_Result</a></code>
             </td>
@@ -285,7 +285,7 @@ these parameters.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#MetricEventLoggerFactory_CreateMetricEventLogger_Result'>MetricEventLoggerFactory_CreateMetricEventLogger_Result</a></code>
             </td>
@@ -333,7 +333,7 @@ using this interface.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#MetricEventLoggerFactory_CreateMetricEventLoggerWithExperiments_Result'>MetricEventLoggerFactory_CreateMetricEventLoggerWithExperiments_Result</a></code>
             </td>

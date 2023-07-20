@@ -82,7 +82,7 @@ operation.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Player_AddSoundFromFile_Result'>Player_AddSoundFromFile_Result</a></code>
             </td>
@@ -124,7 +124,7 @@ be stopped using <code>StopPlayingSound</code>, in which case, this method retur
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Player_PlaySound_Result'>Player_PlaySound_Result</a></code>
             </td>

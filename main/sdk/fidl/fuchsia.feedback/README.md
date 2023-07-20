@@ -117,7 +117,7 @@ has been successfully or unsuccessfully filed.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#CrashReporter_File_Result'>CrashReporter_File_Result</a></code>
             </td>
@@ -154,7 +154,7 @@ this function in a synchronous manner is not recommended.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#CrashReporter_FileReport_Result'>CrashReporter_FileReport_Result</a></code>
             </td>

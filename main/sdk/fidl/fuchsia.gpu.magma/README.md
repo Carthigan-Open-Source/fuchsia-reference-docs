@@ -122,7 +122,7 @@ descending order of preference.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Device_Query_Result'>Device_Query_Result</a></code>
             </td>
@@ -222,7 +222,7 @@ direction, typically in response to client command completion.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Device_Query_Result'>Device_Query_Result</a></code>
             </td>
@@ -1039,7 +1039,7 @@ descending order of preference.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Device_Query_Result'>Device_Query_Result</a></code>
             </td>

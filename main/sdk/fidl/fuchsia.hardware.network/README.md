@@ -163,7 +163,7 @@ device.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Device_OpenSession_Result'>Device_OpenSession_Result</a></code>
             </td>
@@ -702,7 +702,7 @@ port's supported frames.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Session_Attach_Result'>Session_Attach_Result</a></code>
             </td>
@@ -760,7 +760,7 @@ the port.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Session_Detach_Result'>Session_Detach_Result</a></code>
             </td>

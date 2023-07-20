@@ -43,7 +43,7 @@ the DriverTestRealm.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Realm_Start_Result'>Realm_Start_Result</a></code>
             </td>

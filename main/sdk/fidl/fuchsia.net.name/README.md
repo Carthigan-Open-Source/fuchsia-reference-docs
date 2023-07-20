@@ -75,7 +75,7 @@ server end of the protocol to be closed.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Lookup_LookupHostname_Result'>Lookup_LookupHostname_Result</a></code>
             </td>
@@ -112,7 +112,7 @@ server end of the protocol to be closed.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Lookup_LookupIp_Result'>Lookup_LookupIp_Result</a></code>
             </td>
@@ -184,7 +184,7 @@ conditions above.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#LookupAdmin_SetDnsServers_Result'>LookupAdmin_SetDnsServers_Result</a></code>
             </td>

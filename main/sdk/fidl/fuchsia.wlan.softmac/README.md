@@ -46,7 +46,7 @@ ZX_ERR_NOT_SUPPORTED: The device does not support scan cancellation.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanSoftmac_CancelScan_Result'>WlanSoftmac_CancelScan_Result</a></code>
             </td>
@@ -77,7 +77,7 @@ ZX_ERR_NOT_SUPPORTED: The device does not support scan cancellation.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanSoftmac_ClearAssociation_Result'>WlanSoftmac_ClearAssociation_Result</a></code>
             </td>
@@ -100,7 +100,7 @@ ZX_ERR_NOT_SUPPORTED: The device does not support scan cancellation.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanSoftmac_DisableBeaconing_Result'>WlanSoftmac_DisableBeaconing_Result</a></code>
             </td>
@@ -137,7 +137,7 @@ ZX_ERR_BAD_STATE: The device is already beaconing.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanSoftmac_EnableBeaconing_Result'>WlanSoftmac_EnableBeaconing_Result</a></code>
             </td>
@@ -172,7 +172,7 @@ ZX_ERR_NOT_SUPPORTED: The device does not support the given cipher.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanSoftmac_InstallKey_Result'>WlanSoftmac_InstallKey_Result</a></code>
             </td>
@@ -210,7 +210,7 @@ ZX_ERR_NOT_SUPPORTED: The device does not support the given bss config.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanSoftmac_JoinBss_Result'>WlanSoftmac_JoinBss_Result</a></code>
             </td>
@@ -245,7 +245,7 @@ via WlanSoftmac.JoinBss().</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanSoftmacBridge_NotifyAssociationComplete_Result'>WlanSoftmacBridge_NotifyAssociationComplete_Result</a></code>
             </td>
@@ -269,7 +269,7 @@ Safe to call when the softmac is not started.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanSoftmac_Query_Result'>WlanSoftmac_Query_Result</a></code>
             </td>
@@ -294,7 +294,7 @@ started.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanSoftmac_QueryDiscoverySupport_Result'>WlanSoftmac_QueryDiscoverySupport_Result</a></code>
             </td>
@@ -318,7 +318,7 @@ MAC-level functionality. Safe to call when the softmac is not started.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanSoftmac_QueryMacSublayerSupport_Result'>WlanSoftmac_QueryMacSublayerSupport_Result</a></code>
             </td>
@@ -342,7 +342,7 @@ security modes. Safe to call when the softmac is not started.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanSoftmac_QuerySecuritySupport_Result'>WlanSoftmac_QuerySecuritySupport_Result</a></code>
             </td>
@@ -366,7 +366,7 @@ DFS. Safe to call when the softmac is not started.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanSoftmac_QuerySpectrumManagementSupport_Result'>WlanSoftmac_QuerySpectrumManagementSupport_Result</a></code>
             </td>
@@ -402,7 +402,7 @@ it was successfully transmitted.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanSoftmac_QueueTx_Result'>WlanSoftmac_QueueTx_Result</a></code>
             </td>
@@ -438,7 +438,7 @@ ZX_ERR_NOT_SUPPORTED: The device cannot switch to the requested channel.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanSoftmac_SetChannel_Result'>WlanSoftmac_SetChannel_Result</a></code>
             </td>
@@ -478,7 +478,7 @@ ZX_ERR_ALREADY_BOUND: <code>Start</code> was already called on this softmac.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanSoftmac_Start_Result'>WlanSoftmac_Start_Result</a></code>
             </td>
@@ -524,7 +524,7 @@ ZX_ERR_SHOULD_WAIT: Another scan is already in-progress.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanSoftmac_StartActiveScan_Result'>WlanSoftmac_StartActiveScan_Result</a></code>
             </td>
@@ -565,7 +565,7 @@ ZX_ERR_SHOULD_WAIT: Another scan is already in-progress.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanSoftmac_StartPassiveScan_Result'>WlanSoftmac_StartPassiveScan_Result</a></code>
             </td>
@@ -613,7 +613,7 @@ particular access category (AC).</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanSoftmac_UpdateWmmParameters_Result'>WlanSoftmac_UpdateWmmParameters_Result</a></code>
             </td>
@@ -665,7 +665,7 @@ via WlanSoftmac.JoinBss().</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanSoftmacBridge_NotifyAssociationComplete_Result'>WlanSoftmacBridge_NotifyAssociationComplete_Result</a></code>
             </td>

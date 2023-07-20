@@ -28,7 +28,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Device_GetNormalizedSample_Result'>Device_GetNormalizedSample_Result</a></code>
             </td>
@@ -51,7 +51,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Device_GetResolution_Result'>Device_GetResolution_Result</a></code>
             </td>
@@ -74,7 +74,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Device_GetSample_Result'>Device_GetSample_Result</a></code>
             </td>

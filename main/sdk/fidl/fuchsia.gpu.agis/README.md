@@ -42,7 +42,7 @@ that matches the client id |id|.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ComponentRegistry_GetVulkanSocket_Result'>ComponentRegistry_GetVulkanSocket_Result</a></code>
             </td>
@@ -85,7 +85,7 @@ that matches the client id |id|.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ComponentRegistry_Register_Result'>ComponentRegistry_Register_Result</a></code>
             </td>
@@ -115,7 +115,7 @@ that matches the client id |id|.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ComponentRegistry_Unregister_Result'>ComponentRegistry_Unregister_Result</a></code>
             </td>
@@ -151,7 +151,7 @@ that matches the client id |id|.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Connector_GetSocket_Result'>Connector_GetSocket_Result</a></code>
             </td>
@@ -181,7 +181,7 @@ For AGI, gapis will be the only client of this Vtcs interface.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Observer_Vtcs_Result'>Observer_Vtcs_Result</a></code>
             </td>

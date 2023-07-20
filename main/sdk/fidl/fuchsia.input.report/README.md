@@ -57,7 +57,7 @@ the device's features.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#InputDevice_GetFeatureReport_Result'>InputDevice_GetFeatureReport_Result</a></code>
             </td>
@@ -92,7 +92,7 @@ Does not block, and returns ZX_ERR_NOT_SUPPORTED if <code>GetInputReport</code> 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#InputDevice_GetInputReport_Result'>InputDevice_GetInputReport_Result</a></code>
             </td>
@@ -144,7 +144,7 @@ if the output report does not follow the OutputDescriptor.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#InputDevice_SendOutputReport_Result'>InputDevice_SendOutputReport_Result</a></code>
             </td>
@@ -176,7 +176,7 @@ the device's features.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#InputDevice_SetFeatureReport_Result'>InputDevice_SetFeatureReport_Result</a></code>
             </td>
@@ -211,7 +211,7 @@ again will return ZX_ERR_ALREADY_BOUND.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#InputReportsReader_ReadInputReports_Result'>InputReportsReader_ReadInputReports_Result</a></code>
             </td>

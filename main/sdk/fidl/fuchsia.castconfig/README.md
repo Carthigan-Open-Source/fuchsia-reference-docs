@@ -66,7 +66,7 @@ https://fuchsia.dev/fuchsia-src/concepts/api/fidl#hanging-get</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Provider_Watch_Result'>Provider_Watch_Result</a></code>
             </td>

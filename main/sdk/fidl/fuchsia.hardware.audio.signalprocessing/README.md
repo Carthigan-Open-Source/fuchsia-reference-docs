@@ -66,7 +66,7 @@ Must return one or more processing elements, or ZX_ERR_NOT_SUPPORTED.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Reader_GetElements_Result'>Reader_GetElements_Result</a></code>
             </td>
@@ -96,7 +96,7 @@ more topologies.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Reader_GetTopologies_Result'>Reader_GetTopologies_Result</a></code>
             </td>
@@ -161,7 +161,7 @@ Must return one or more processing elements, or ZX_ERR_NOT_SUPPORTED.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Reader_GetElements_Result'>Reader_GetElements_Result</a></code>
             </td>
@@ -191,7 +191,7 @@ more topologies.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Reader_GetTopologies_Result'>Reader_GetTopologies_Result</a></code>
             </td>
@@ -251,7 +251,7 @@ ZX_ERR_BAD_STATE before any non-<code>SignalProcessing</code> protocol calls.</p
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#SignalProcessing_SetElementState_Result'>SignalProcessing_SetElementState_Result</a></code>
             </td>
@@ -289,7 +289,7 @@ driver state. See <code>SetElementState</code> for further discussion.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#SignalProcessing_SetTopology_Result'>SignalProcessing_SetTopology_Result</a></code>
             </td>

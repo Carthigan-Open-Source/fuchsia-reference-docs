@@ -74,7 +74,7 @@ no more children.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Controller_IsStarted_Result'>Controller_IsStarted_Result</a></code>
             </td>
@@ -113,7 +113,7 @@ currently running.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Controller_Start_Result'>Controller_Start_Result</a></code>
             </td>
@@ -266,7 +266,7 @@ in a <code>SingleRun</code> collection.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Realm_CreateChild_Result'>Realm_CreateChild_Result</a></code>
             </td>
@@ -308,7 +308,7 @@ to a dynamic instance.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Realm_DestroyChild_Result'>Realm_DestroyChild_Result</a></code>
             </td>
@@ -357,7 +357,7 @@ return <code>ACCESS_DENIED</code> or component manager may close <code>iter</cod
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Realm_ListChildren_Result'>Realm_ListChildren_Result</a></code>
             </td>
@@ -408,7 +408,7 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Realm_OpenExposedDir_Result'>Realm_OpenExposedDir_Result</a></code>
             </td>

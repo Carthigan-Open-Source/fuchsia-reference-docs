@@ -49,7 +49,7 @@ times on this channel.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Builder_Build_Result'>Builder_Build_Result</a></code>
             </td>
@@ -130,7 +130,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Realm_AddChild_Result'>Realm_AddChild_Result</a></code>
             </td>
@@ -183,7 +183,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Realm_AddChildFromDecl_Result'>Realm_AddChildFromDecl_Result</a></code>
             </td>
@@ -234,7 +234,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Realm_AddChildRealm_Result'>Realm_AddChildRealm_Result</a></code>
             </td>
@@ -283,7 +283,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Realm_AddLocalChild_Result'>Realm_AddLocalChild_Result</a></code>
             </td>
@@ -341,7 +341,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Realm_AddRoute_Result'>Realm_AddRoute_Result</a></code>
             </td>
@@ -393,7 +393,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Realm_GetComponentDecl_Result'>Realm_GetComponentDecl_Result</a></code>
             </td>
@@ -421,7 +421,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Realm_GetRealmDecl_Result'>Realm_GetRealmDecl_Result</a></code>
             </td>
@@ -455,7 +455,7 @@ the builder.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Realm_InitMutableConfigFromPackage_Result'>Realm_InitMutableConfigFromPackage_Result</a></code>
             </td>
@@ -488,7 +488,7 @@ the builder.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Realm_InitMutableConfigToEmpty_Result'>Realm_InitMutableConfigToEmpty_Result</a></code>
             </td>
@@ -539,7 +539,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Realm_ReadOnlyDirectory_Result'>Realm_ReadOnlyDirectory_Result</a></code>
             </td>
@@ -600,7 +600,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Realm_ReplaceComponentDecl_Result'>Realm_ReplaceComponentDecl_Result</a></code>
             </td>
@@ -637,7 +637,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Realm_ReplaceRealmDecl_Result'>Realm_ReplaceRealmDecl_Result</a></code>
             </td>
@@ -691,7 +691,7 @@ The value must conform to all constraints as defined by the schema.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Realm_SetConfigValue_Result'>Realm_SetConfigValue_Result</a></code>
             </td>
@@ -747,7 +747,7 @@ bundles the <code>other-component</code> into the same package.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderFactory_Create_Result'>RealmBuilderFactory_Create_Result</a></code>
             </td>
@@ -800,7 +800,7 @@ https://fuchsia.dev/fuchsia-src/reference/components/url#relative-fragment-only)
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderFactory_CreateFromRelativeUrl_Result'>RealmBuilderFactory_CreateFromRelativeUrl_Result</a></code>
             </td>

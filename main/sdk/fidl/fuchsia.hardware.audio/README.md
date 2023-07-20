@@ -33,7 +33,7 @@ combinations of the parameters in DaiSupportedFormats may be supported.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Codec_GetDaiFormats_Result'>Codec_GetDaiFormats_Result</a></code>
             </td>
@@ -174,7 +174,7 @@ Returns an error if not supported at the time of the request (e.g. for removable
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Codec_SetDaiFormat_Result'>Codec_SetDaiFormat_Result</a></code>
             </td>
@@ -377,7 +377,7 @@ Returns <code>WRONG_TYPE</code> if the <code>ElementType</code> of the element r
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Composite_CreateRingBuffer_Result'>Composite_CreateRingBuffer_Result</a></code>
             </td>
@@ -418,7 +418,7 @@ the parameters in SupportedFormats may be supported.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Composite_GetDaiFormats_Result'>Composite_GetDaiFormats_Result</a></code>
             </td>
@@ -506,7 +506,7 @@ the parameters in <code>SupportedFormats</code> may be supported.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Composite_GetRingBufferFormats_Result'>Composite_GetRingBufferFormats_Result</a></code>
             </td>
@@ -535,7 +535,7 @@ the protocol channel, in this case the client may obtain a new protocol channel 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Composite_Reset_Result'>Composite_Reset_Result</a></code>
             </td>
@@ -579,7 +579,7 @@ Returns <code>WRONG_TYPE</code> if the <code>ElementType</code> of the element r
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Composite_SetDaiFormat_Result'>Composite_SetDaiFormat_Result</a></code>
             </td>
@@ -703,7 +703,7 @@ the parameters in SupportedFormats may be supported.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Dai_GetDaiFormats_Result'>Dai_GetDaiFormats_Result</a></code>
             </td>
@@ -776,7 +776,7 @@ the parameters in <code>SupportedFormats</code> may be supported.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Dai_GetRingBufferFormats_Result'>Dai_GetRingBufferFormats_Result</a></code>
             </td>
@@ -958,7 +958,7 @@ for clock recovery.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#RingBuffer_GetVmo_Result'>RingBuffer_GetVmo_Result</a></code>
             </td>
@@ -1012,7 +1012,7 @@ For input channels, it is not required that the driver zero-out inactive channel
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#RingBuffer_SetActiveChannels_Result'>RingBuffer_SetActiveChannels_Result</a></code>
             </td>

@@ -58,7 +58,7 @@ greater than a specified maximum volume.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#VolumePolicyController_AddPolicy_Result'>VolumePolicyController_AddPolicy_Result</a></code>
             </td>
@@ -114,7 +114,7 @@ and active policies for the property.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#VolumePolicyController_RemovePolicy_Result'>VolumePolicyController_RemovePolicy_Result</a></code>
             </td>

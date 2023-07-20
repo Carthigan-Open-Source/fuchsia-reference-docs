@@ -30,7 +30,7 @@ name is unspecified or the empty string.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Device_GetName_Result'>Device_GetName_Result</a></code>
             </td>
@@ -72,7 +72,7 @@ ZX_ERR_IO_REFUSED: The device issued a NACK before the end of a write transfer.<
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Device_Transfer_Result'>Device_Transfer_Result</a></code>
             </td>

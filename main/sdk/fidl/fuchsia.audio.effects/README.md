@@ -69,7 +69,7 @@ subdivided into multiple stages.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Processor_Process_Result'>Processor_Process_Result</a></code>
             </td>
@@ -115,7 +115,7 @@ name is up to the implementor.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ProcessorCreator_Create_Result'>ProcessorCreator_Create_Result</a></code>
             </td>
