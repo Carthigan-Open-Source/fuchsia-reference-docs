@@ -41,8 +41,6 @@ toc:
   path: /reference/tools/fx/cmd/jq5.md
 - title: "list-boards"
   path: /reference/tools/fx/cmd/list-boards.md
-- title: "list-packages"
-  path: /reference/tools/fx/cmd/list-packages.md
 - title: "list-products"
   path: /reference/tools/fx/cmd/list-products.md
 - title: "ninja"
@@ -67,6 +65,8 @@ toc:
   path: /reference/tools/fx/cmd/compdb.md
 - title: "goma"
   path: /reference/tools/fx/cmd/goma.md
+- title: "list-packages"
+  path: /reference/tools/fx/cmd/list-packages.md
 - title: "ls-buildid"
   path: /reference/tools/fx/cmd/ls-buildid.md
 - title: "symbol-index"

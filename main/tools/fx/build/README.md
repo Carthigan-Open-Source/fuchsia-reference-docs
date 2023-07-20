@@ -23,7 +23,6 @@ Command | Description
 [goma_ctl](../cmd/goma_ctl.md) | control the local Goma distributed compilation client
 [jq5](../cmd/jq5.md) | Extends the functionality of jq to json5 objects.
 [list-boards](../cmd/list-boards.md) | list boards available for building
-[list-packages](../cmd/list-packages.md) | list packages are built
 [list-products](../cmd/list-products.md) | list products available for building
 [ninja](../cmd/ninja.md) | directly run the build system. Don't use for regular workflows.
 [ninjatrace2json](../cmd/ninjatrace2json.md) | Collect Ninja trace information for analysis in chrome://tracing
@@ -36,6 +35,7 @@ Command | Description
 [check-deps](../cmd/check-deps.md) | checks dependency graph in areas
 [compdb](../cmd/compdb.md) | DEPRECATED
 [goma](../cmd/goma.md) | manage Goma distributed compilation client
+[list-packages](../cmd/list-packages.md) | List which packages are built.
 [ls-buildid](../cmd/ls-buildid.md) | Find binaries among build directories, the checkout, and cloud storage
 [symbol-index](../cmd/symbol-index.md) | (deprecated) manipulate the symbol-index file
 [validate-sdk](../cmd/validate-sdk.md) | Attempt to build a few known SDK-based OOT repos based on a core SDK

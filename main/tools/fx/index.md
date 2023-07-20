@@ -59,7 +59,6 @@ Command | Category | Description
 [list-boards](cmd/list-boards.md) | [Build](build/README.md) | list boards available for building
 [list-build-artifacts](cmd/list-build-artifacts.md) | [Internal api](internal_api/README.md) | Builds and returns a list of a desired set of build artifacts
 [list-devices](cmd/list-devices.md) | [Device discovery](device_discovery/README.md) | list all nearby devices (excluding those on zedboot)
-[list-packages](cmd/list-packages.md) | [Build](build/README.md) | list packages are built
 [list-products](cmd/list-products.md) | [Build](build/README.md) | list products available for building
 [list-usb-disks](cmd/list-usb-disks.md) | [Other](other/README.md) | list attached usb disks
 [log](cmd/log.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | listen for logs from the on-device log\_listener
@@ -167,6 +166,7 @@ Command | Category | Description
 [iquery](cmd/iquery.md) | [Other](other/README.md) | 
 [is-incremental-publisher-running](cmd/is-incremental-publisher-running.md) | [Software delivery](software_delivery/README.md) | check if the incremental publisher is running
 [lint](cmd/lint.md) | [Source tree](source_tree/README.md) | runs source linters on modified files
+[list-packages](cmd/list-packages.md) | [Build](build/README.md) | List which packages are built.
 [ls-buildid](cmd/ls-buildid.md) | [Build](build/README.md) | Find binaries among build directories, the checkout, and cloud storage
 [make-fuchsia-vol](cmd/make-fuchsia-vol.md) | [Other](other/README.md) | build a fuchsia persistent disk
 [mkinstaller](cmd/mkinstaller.md) | [Software delivery](software_delivery/README.md) | make a Fuchsia installer image
