@@ -29,7 +29,7 @@ __Options:__
                     code
   -t, --target      apply operations across single or multiple targets
   -T, --timeout     override default proxy timeout
-  -l, --log-level   sets the log level for ffx output (default = Debug). Other
+  -l, --log-level   sets the log level for ffx output (default = Info). Other
                     possible values are Info, Error, Warn, and Trace. Can be
                     persisted via log.level config setting.
   --isolate-dir     turn on isolation mode using the given directory to isolate
