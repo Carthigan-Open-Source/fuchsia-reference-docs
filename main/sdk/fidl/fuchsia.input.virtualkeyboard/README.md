@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=114)*
+*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=113)*
 <p>Provides the ability to control a virtual keyboard.</p>
 <h1>Abstract model</h1>
 <p>The virtual keyboard is &quot;owned&quot; by at most one Controller at a time.
@@ -175,7 +175,7 @@ does not guarantee that the keyboard is visible on screen)</li>
 </table>
 
 ## ControllerCreator {#ControllerCreator}
-*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=55)*
+*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=54)*
 <p>Provides the ability to acquire a <code>Controller</code>.</p>
 <p>This protocol exists to bind <code>Controller</code>s to <code>View</code>s (via <code>ViewRef</code>s).
 The binding allows the keyboard subsystem to use its knowledge of <code>View</code>
@@ -187,8 +187,7 @@ to text events. See the <code>Controller</code> documentation for details.</p>
 <h1>Roles</h1>
 <p>This protocol will typically be:</p>
 <ul>
-<li>Implemented by platform components which control UI policy.
-For example, Root Presenter, or the Workstation Session.</li>
+<li>Implemented by platform components which control UI policy.</li>
 <li>Consumed by application runtimes. For example, Flutter, Chromium.</li>
 </ul>
 
@@ -237,13 +236,12 @@ connection, without affecting their Controller(s).</p>
 
 
 ## Manager {#Manager}
-*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=185)*
+*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=183)*
 <p>Enables the virtual keyboard UI to synchronize state with the platform.</p>
 <h1>Roles</h1>
 <p>This protocol will typically be:</p>
 <ul>
-<li>Implemented by platform components which control UI policy.
-For example, Root Presenter, or the Workstation Session.</li>
+<li>Implemented by platform components which control UI policy.</li>
 <li>Consumed by components which provide a GUI affordance for text input.</li>
 </ul>
 
