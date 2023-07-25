@@ -1015,56 +1015,11 @@ drivers_documentation:
 - areas:
   - Board
   families: []
-  manufacturer: Synaptics
-  models: []
-  name: as370
-  path: //src/devices/board/drivers/as370
-  short_description: AS370 board driver
-  supported_system_configurations: []
-- areas:
-  - Board
-  families: []
   manufacturer: ''
   models: []
   name: astro
   path: //src/devices/board/drivers/astro
   short_description: Astro board driver
-  supported_system_configurations: []
-- areas:
-  - Board
-  families: []
-  manufacturer: ''
-  models: []
-  name: av400
-  path: //src/devices/board/drivers/av400
-  short_description: AV400 board driver
-  supported_system_configurations: []
-- areas:
-  - Board
-  families: []
-  manufacturer: ''
-  models: []
-  name: buckeye
-  path: //src/devices/board/drivers/buckeye
-  short_description: BUCKEYE board driver
-  supported_system_configurations: []
-- areas:
-  - Board
-  families: []
-  manufacturer: ''
-  models: []
-  name: clover
-  path: //src/devices/board/drivers/clover
-  short_description: clover board driver
-  supported_system_configurations: []
-- areas:
-  - Board
-  families: []
-  manufacturer: nxp
-  models: []
-  name: imx8mmevk
-  path: //src/devices/board/drivers/imx8mmevk
-  short_description: imx8mm-evk board driver
   supported_system_configurations: []
 - areas:
   - Board
@@ -1093,15 +1048,6 @@ drivers_documentation:
   name: nelson-module
   path: //src/devices/board/drivers/nelson
   short_description: Nelson board driver
-  supported_system_configurations: []
-- areas:
-  - Board
-  families: []
-  manufacturer: ''
-  models: []
-  name: pinecrest
-  path: //src/devices/board/drivers/pinecrest
-  short_description: Pinecrest board driver
   supported_system_configurations: []
 - areas:
   - Board
