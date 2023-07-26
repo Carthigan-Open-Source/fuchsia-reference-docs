@@ -66,7 +66,7 @@ Built-in Commands:
   overnet           Interact with the Overnet mesh
   package           Create and publish Fuchsia packages
   power             Control system power features
-  process           Query processes related information
+  process           Processes related commands
   product           Discover and access product bundle metadata and image data.
   product-bundle    Discover and access product bundle metadata and image data.
   profile           Profile run-time information from various subsystems
