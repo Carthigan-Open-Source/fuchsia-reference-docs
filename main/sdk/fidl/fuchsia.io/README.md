@@ -493,8 +493,12 @@ token.</p>
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p><code>dst</code> must be a resolved object name. Including &quot;/&quot; in the string will
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
-<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
-<code>ZX_ERR_BAD_HANDLE</code>.</p>
+<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code> and
+<code>OpenFlags.RIGHT_READABLE</code>, otherwise returns <code>ZX_ERR_BAD_HANDLE</code>.</p>
+<p>This will be atomic with respect to renaming or unlinking the source concurrently e.g. if
+there are two actors operating concurrently, and one actor performs a rename that affects
+the source within this directory, and the other does a link, each will appear to occur
+atomically in an unspecified order.</p>
 
 
 
@@ -862,18 +866,23 @@ directory contents by triggering name conflicts during file creation.</p>
 by <code>dst_parent_token</code>.</p>
 <p><code>src</code> and <code>dst</code> must be valid node names.
 See <a class='link' href='#Name'>Name</a> for what constitutes a valid name.</p>
-<p>This method requires the following rights on both the current
-connection, and the connection identified by <code>dst_parent_token</code>:</p>
+<p>This method requires the following rights on both the current connection, and the connection
+identified by <code>dst_parent_token</code>:</p>
 <ul>
-<li>
-<p><a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a></p>
-</li>
-<li>
-<p><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></p>
-</li>
-<li>
-<p>error <code>ZX_ERR_INVALID_ARGS</code> if <code>src</code> or <code>dst</code> is invalid.</p>
-</li>
+<li><a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a></li>
+<li><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></li>
+</ul>
+<p>The following requirements are necessary to avoid rights escalations.</p>
+<p>If the source and destination directory differ, the source directory must also have the
+maximal set of abilities supported for files, which would typically be
+<a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a>, <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a>, <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> and
+<a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a>. Some filesystems might also support the <a class='link' href='#Rights.EXECUTE'>Rights.EXECUTE</a>
+right.</p>
+<p>If <code>src</code> refers to a directory, and differs from the destination directory, then the source
+directory must have also have the <a class='link' href='#Rights.CONNECT'>Rights.CONNECT</a> and <a class='link' href='#Rights.TRAVERSE'>Rights.TRAVERSE</a> rights.</p>
+<ul>
+<li>error <code>ZX_ERR_INVALID_ARGS</code> if <code>src</code> or <code>dst</code> is invalid.</li>
+<li>error <code>ZX_ERR_ACCESS_DENIED</code> for insufficient rights.</li>
 </ul>
 
 
@@ -1403,8 +1412,12 @@ token.</p>
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p><code>dst</code> must be a resolved object name. Including &quot;/&quot; in the string will
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
-<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
-<code>ZX_ERR_BAD_HANDLE</code>.</p>
+<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code> and
+<code>OpenFlags.RIGHT_READABLE</code>, otherwise returns <code>ZX_ERR_BAD_HANDLE</code>.</p>
+<p>This will be atomic with respect to renaming or unlinking the source concurrently e.g. if
+there are two actors operating concurrently, and one actor performs a rename that affects
+the source within this directory, and the other does a link, each will appear to occur
+atomically in an unspecified order.</p>
 
 
 
@@ -2198,18 +2211,23 @@ what is allowed.</li>
 by <code>dst_parent_token</code>.</p>
 <p><code>src</code> and <code>dst</code> must be valid node names.
 See <a class='link' href='#Name'>Name</a> for what constitutes a valid name.</p>
-<p>This method requires the following rights on both the current
-connection, and the connection identified by <code>dst_parent_token</code>:</p>
+<p>This method requires the following rights on both the current connection, and the connection
+identified by <code>dst_parent_token</code>:</p>
 <ul>
-<li>
-<p><a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a></p>
-</li>
-<li>
-<p><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></p>
-</li>
-<li>
-<p>error <code>ZX_ERR_INVALID_ARGS</code> if <code>src</code> or <code>dst</code> is invalid.</p>
-</li>
+<li><a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a></li>
+<li><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></li>
+</ul>
+<p>The following requirements are necessary to avoid rights escalations.</p>
+<p>If the source and destination directory differ, the source directory must also have the
+maximal set of abilities supported for files, which would typically be
+<a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a>, <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a>, <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> and
+<a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a>. Some filesystems might also support the <a class='link' href='#Rights.EXECUTE'>Rights.EXECUTE</a>
+right.</p>
+<p>If <code>src</code> refers to a directory, and differs from the destination directory, then the source
+directory must have also have the <a class='link' href='#Rights.CONNECT'>Rights.CONNECT</a> and <a class='link' href='#Rights.TRAVERSE'>Rights.TRAVERSE</a> rights.</p>
+<ul>
+<li>error <code>ZX_ERR_INVALID_ARGS</code> if <code>src</code> or <code>dst</code> is invalid.</li>
+<li>error <code>ZX_ERR_ACCESS_DENIED</code> for insufficient rights.</li>
 </ul>
 
 
@@ -2897,6 +2915,55 @@ particular structure is imposed on them.</p>
         </tr>
 </table>
 
+### LinkInto {#File.LinkInto}
+
+<p>Creates a link to this this object with name <code>dst</code> in the directory represented by
+<code>dst_parent_token</code>.</p>
+<p><code>dst</code> must be a resolved object name. Including &quot;/&quot; in the string will return
+<code>ZX_ERR_INVALID_ARGS</code>.</p>
+<p>This method requires the maximal set of rights supported by the filesystem for this object.
+For files this would typically be <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a>, <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a>,
+<a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> and <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a>. Some filesystems might also
+support the <a class='link' href='#Rights.EXECUTE'>Rights.EXECUTE</a> right. Insufficient rights will result in
+<code>ZX_ERR_ACCESS_DENIED</code>.</p>
+<p>If this object has no links, it will fail with <code>ZX_ERR_NOT_FOUND</code>.</p>
+<p>This method does not have the same atomicity properties has the <code>Directory::Link</code> method,
+which means that calling <code>Open</code> then <code>LinkInto</code> is not equivalent to <code>Directory::Link</code>
+because <code>LinkInto</code> will not prevent the source from being renamed or unlinked.</p>
+
+
+
+#### Request {#File.LinkInto_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>dst_parent_token</code></td>
+            <td>
+                <code><a class='link' href='#Token'>Token</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>dst</code></td>
+            <td>
+                <code><a class='link' href='#Name'>Name</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#File.LinkInto_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Linkable_LinkInto_Result'>Linkable_LinkInto_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### ListExtendedAttributes {#File.ListExtendedAttributes}
 
 <p>Creates an iterator over all the extended attribute names associated
@@ -3568,6 +3635,60 @@ successful write of zero bytes.</li>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#File_WriteAt_Result'>File_WriteAt_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+## Linkable {#Linkable}
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=378)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### LinkInto {#Linkable.LinkInto}
+
+<p>Creates a link to this this object with name <code>dst</code> in the directory represented by
+<code>dst_parent_token</code>.</p>
+<p><code>dst</code> must be a resolved object name. Including &quot;/&quot; in the string will return
+<code>ZX_ERR_INVALID_ARGS</code>.</p>
+<p>This method requires the maximal set of rights supported by the filesystem for this object.
+For files this would typically be <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a>, <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a>,
+<a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> and <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a>. Some filesystems might also
+support the <a class='link' href='#Rights.EXECUTE'>Rights.EXECUTE</a> right. Insufficient rights will result in
+<code>ZX_ERR_ACCESS_DENIED</code>.</p>
+<p>If this object has no links, it will fail with <code>ZX_ERR_NOT_FOUND</code>.</p>
+<p>This method does not have the same atomicity properties has the <code>Directory::Link</code> method,
+which means that calling <code>Open</code> then <code>LinkInto</code> is not equivalent to <code>Directory::Link</code>
+because <code>LinkInto</code> will not prevent the source from being renamed or unlinked.</p>
+
+
+
+#### Request {#Linkable.LinkInto_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>dst_parent_token</code></td>
+            <td>
+                <code><a class='link' href='#Token'>Token</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>dst</code></td>
+            <td>
+                <code><a class='link' href='#Name'>Name</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Linkable.LinkInto_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Linkable_LinkInto_Result'>Linkable_LinkInto_Result</a></code>
             </td>
         </tr>
 </table>
@@ -4871,7 +4992,7 @@ Exceeding those rights causes an access denied error to be transmitted in the
 
 
 ## Readable {#Readable}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=220)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=222)*
 
 
 ### Read {#Readable.Read}
@@ -5175,6 +5296,55 @@ particular structure is imposed on them.</p>
             <td><code>flags</code></td>
             <td>
                 <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
+            </td>
+        </tr>
+</table>
+
+### LinkInto {#Symlink.LinkInto}
+
+<p>Creates a link to this this object with name <code>dst</code> in the directory represented by
+<code>dst_parent_token</code>.</p>
+<p><code>dst</code> must be a resolved object name. Including &quot;/&quot; in the string will return
+<code>ZX_ERR_INVALID_ARGS</code>.</p>
+<p>This method requires the maximal set of rights supported by the filesystem for this object.
+For files this would typically be <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a>, <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a>,
+<a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> and <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a>. Some filesystems might also
+support the <a class='link' href='#Rights.EXECUTE'>Rights.EXECUTE</a> right. Insufficient rights will result in
+<code>ZX_ERR_ACCESS_DENIED</code>.</p>
+<p>If this object has no links, it will fail with <code>ZX_ERR_NOT_FOUND</code>.</p>
+<p>This method does not have the same atomicity properties has the <code>Directory::Link</code> method,
+which means that calling <code>Open</code> then <code>LinkInto</code> is not equivalent to <code>Directory::Link</code>
+because <code>LinkInto</code> will not prevent the source from being renamed or unlinked.</p>
+
+
+
+#### Request {#Symlink.LinkInto_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>dst_parent_token</code></td>
+            <td>
+                <code><a class='link' href='#Token'>Token</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>dst</code></td>
+            <td>
+                <code><a class='link' href='#Name'>Name</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Symlink.LinkInto_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Linkable_LinkInto_Result'>Linkable_LinkInto_Result</a></code>
             </td>
         </tr>
 </table>
@@ -5563,7 +5733,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ## Writable {#Writable}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=247)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=249)*
 
 
 ### Write {#Writable.Write}
@@ -5669,12 +5839,12 @@ not extend beyond the beginning of the file.</p>
 &lt;EMPTY&gt;
 
 ### Directory2_CreateSymlink_Response  {#Directory2_CreateSymlink_Response data-text="Directory2_CreateSymlink_Response"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=380)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=392)*
 
 &lt;EMPTY&gt;
 
 ### Directory2_Rename_Response  {#Directory2_Rename_Response data-text="Directory2_Rename_Response"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=333)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=345)*
 
 &lt;EMPTY&gt;
 
@@ -5760,7 +5930,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### File_GetBackingMemory_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File_GetBackingMemory_Response data-text="File_GetBackingMemory_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=215)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=217)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5775,7 +5945,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### File_ReadAt_Response  {#File_ReadAt_Response data-text="File_ReadAt_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=105)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=107)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5790,12 +5960,12 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### File_Resize_Response  {#File_Resize_Response data-text="File_Resize_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=149)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=151)*
 
 &lt;EMPTY&gt;
 
 ### File_Seek_Response  {#File_Seek_Response data-text="File_Seek_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=80)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=82)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5810,7 +5980,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### File_WriteAt_Response  {#File_WriteAt_Response data-text="File_WriteAt_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=134)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=136)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5935,6 +6105,11 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
         </tr>
 </table>
 
+### Linkable_LinkInto_Response  {#Linkable_LinkInto_Response data-text="Linkable_LinkInto_Response"}
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=400)*
+
+&lt;EMPTY&gt;
+
 ### Node2_RemoveExtendedAttribute_Response  {#Node2_RemoveExtendedAttribute_Response data-text="Node2_RemoveExtendedAttribute_Response"}
 *Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=361)*
 
@@ -6050,7 +6225,7 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### Readable_Read_Response  {#Readable_Read_Response data-text="Readable_Read_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=242)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=244)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -6085,7 +6260,7 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### Writable_Write_Response  {#Writable_Write_Response data-text="Writable_Write_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=274)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=276)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -6211,7 +6386,7 @@ step.</p>
 ### SeekOrigin [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SeekOrigin data-text="SeekOrigin"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=282)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=284)*
 <p>The reference point for updating the seek offset. See <a class='link' href='#File.Seek'>File.Seek</a>.</p>
 <p>This enum matches the <code>zx_stream_seek_origin_t</code> enum.</p>
 
@@ -6980,7 +7155,7 @@ connection.</p>
 </table>
 
 ### Directory2_CreateSymlink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory2_CreateSymlink_Result data-text="Directory2_CreateSymlink_Result"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=380)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=392)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory2_CreateSymlink_Result.response">
@@ -7002,7 +7177,7 @@ connection.</p>
 </table>
 
 ### Directory2_Rename_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory2_Rename_Result data-text="Directory2_Rename_Result"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=333)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=345)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory2_Rename_Result.response">
@@ -7116,7 +7291,7 @@ into a vmo buffer.</p>
 </table>
 
 ### File_GetBackingMemory_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File_GetBackingMemory_Result data-text="File_GetBackingMemory_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=215)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=217)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File_GetBackingMemory_Result.response">
@@ -7138,7 +7313,7 @@ into a vmo buffer.</p>
 </table>
 
 ### File_ReadAt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File_ReadAt_Result data-text="File_ReadAt_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=105)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=107)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File_ReadAt_Result.response">
@@ -7160,7 +7335,7 @@ into a vmo buffer.</p>
 </table>
 
 ### File_Resize_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File_Resize_Result data-text="File_Resize_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=149)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=151)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File_Resize_Result.response">
@@ -7182,7 +7357,7 @@ into a vmo buffer.</p>
 </table>
 
 ### File_Seek_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File_Seek_Result data-text="File_Seek_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=80)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=82)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File_Seek_Result.response">
@@ -7204,7 +7379,7 @@ into a vmo buffer.</p>
 </table>
 
 ### File_WriteAt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File_WriteAt_Result data-text="File_WriteAt_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=134)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=136)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File_WriteAt_Result.response">
@@ -7217,6 +7392,28 @@ into a vmo buffer.</p>
         </tr>
         <tr id="File_WriteAt_Result.err">
 <td><h3 id="File_WriteAt_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Linkable_LinkInto_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Linkable_LinkInto_Result data-text="Linkable_LinkInto_Result"}
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=400)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Linkable_LinkInto_Result.response">
+<td><h3 id="Linkable_LinkInto_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Linkable_LinkInto_Response'>Linkable_LinkInto_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Linkable_LinkInto_Result.err">
+<td><h3 id="Linkable_LinkInto_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
@@ -7401,7 +7598,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Readable_Read_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Readable_Read_Result data-text="Readable_Read_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=242)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=244)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Readable_Read_Result.response">
@@ -7480,7 +7677,7 @@ connection speaks the <a class='link' href='#Symlink'>Symlink</a> protocol.</p>
 </table>
 
 ### Writable_Write_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Writable_Write_Result data-text="Writable_Write_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=274)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=276)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Writable_Write_Result.response">
@@ -7547,7 +7744,7 @@ result in a <code>ZX_ERR_NOT_SUPPORTED</code> epitaph.</p>
 ### FileSignal [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FileSignal}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=297)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=299)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -8020,7 +8217,7 @@ object is not a directory.</p>
 ### VmoFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VmoFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=173)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=175)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
