@@ -19,3 +19,5 @@ toc:
   path: /reference/tools/fx/cmd/ssh.md
 - title: "wait"
   path: /reference/tools/fx/cmd/wait.md
+- title: "fastboot"
+  path: /reference/tools/fx/cmd/fastboot.md

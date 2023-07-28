@@ -12,3 +12,4 @@ Command | Description
 [shell](../cmd/shell.md) | start a remote interactive shell in the target device
 [ssh](../cmd/ssh.md) | invoke ssh with the keys from $FUCHSIA\_BUILD\_DIR/ssh-keys
 [wait](../cmd/wait.md) | wait for a shell to become available
+[fastboot](../cmd/fastboot.md) | interact directly with a device's bootloader via the fastboot protocol
