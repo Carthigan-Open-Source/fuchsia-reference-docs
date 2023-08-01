@@ -54,6 +54,9 @@ Options
   --omit-module-lines
       Omit the "[[[ELF module ...]]]" lines from the output.
 
+  --prettify-backtrace
+      Try to prettify backtraces.
+
   --symbol-cache=<path>
       Directory where we can keep a symbol cache, which defaults to
       ~/.fuchsia/debug/symbol-cache. If a symbol server has been specified,
