@@ -625,7 +625,7 @@ PerCpuStats) over a time duration.</p>
 ## VmexResource {#VmexResource}
 *Defined in [fuchsia.kernel/vmex-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/vmex-resource.fidl;l=12)*
 <p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
-<code>ZX_SYS_RSRC_BASE_VMEX</code> to programs that should be able to mark VMOs as
+<code>ZX_RSRC_SYSTEM_VMEX_BASE</code> to programs that should be able to mark VMOs as
 executable.</p>
 
 
