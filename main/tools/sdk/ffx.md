@@ -76,7 +76,6 @@ Built-in Commands:
   self-test         Execute the ffx self-test (e2e) suite
   session           Control the session component.
   setui             Modify and query settings.
-  sl4f              Manage the sl4f server
   test              Run test suite
   trace             Tracing is a tool that allows you to collect, aggregate, and
                     visualize diagnostic
