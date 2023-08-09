@@ -62,6 +62,7 @@ it.</p>
 - Processes and Vmos have an initial entry that contains the names of the the fields in
 the rest of the entries.
 - The names of the VMOs are an index into the VMONames array.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 14</span></div>
 
 
 
@@ -78,8 +79,54 @@ the rest of the entries.
 </table>
 
 
+### CollectJsonStatsWithOptions {#Collector.CollectJsonStatsWithOptions}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
 
 
+
+#### Request {#Collector.CollectJsonStatsWithOptions_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#CollectorCollectJsonStatsWithOptionsRequest'>CollectorCollectJsonStatsWithOptionsRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+
+
+
+## **TABLES**
+
+### CollectorCollectJsonStatsWithOptionsRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CollectorCollectJsonStatsWithOptionsRequest data-text="CollectorCollectJsonStatsWithOptionsRequest"}
+
+
+*Defined in [fuchsia.memory.inspection/inspection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.inspection/inspection.fidl;l=69)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="CollectorCollectJsonStatsWithOptionsRequest.socket">
+<td><h3 id="CollectorCollectJsonStatsWithOptionsRequest.socket" class="add-link hide-from-toc">1</h3></td>
+            <td><code>socket</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CollectorCollectJsonStatsWithOptionsRequest.include_starnix_processes">
+<td><h3 id="CollectorCollectJsonStatsWithOptionsRequest.include_starnix_processes" class="add-link hide-from-toc">2</h3></td>
+            <td><code>include_starnix_processes</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 
 
