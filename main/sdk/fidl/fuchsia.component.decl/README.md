@@ -1468,7 +1468,7 @@ See <a class='link' href='#Availability'>Availability</a>.</p>
 ### OfferDirectory  {#OfferDirectory data-text="OfferDirectory"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=171)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=180)*
 <p>Declares a directory offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component
 itself, or one of its other children.</p>
@@ -1565,7 +1565,7 @@ availability set in the target.</p>
 ### OfferEventStream  {#OfferEventStream data-text="OfferEventStream"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=309)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=318)*
 <p>Declares an event stream offered by a component.</p>
 
 <table>
@@ -1651,7 +1651,7 @@ availability set in the target.</p>
 ### OfferProtocol  {#OfferProtocol data-text="OfferProtocol"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=138)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=147)*
 <p>Declares a protocol offered by a component to one of its children,
 which may have been offered by the component's containing realm, the
 component itself, or one of its other children.</p>
@@ -1729,7 +1729,7 @@ availability set in the target.</p>
 ### OfferResolver  {#OfferResolver data-text="OfferResolver"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=261)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=270)*
 <p>Declares a resolver capability offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
@@ -1779,7 +1779,7 @@ itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</
 ### OfferRunner  {#OfferRunner data-text="OfferRunner"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=242)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=251)*
 <p>Declares a runner offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
@@ -1883,7 +1883,7 @@ then the target must offer or use the capability with <code>OPTIONAL</code> or
             <td>
                 <code>vector&lt;string&gt;</code>
             </td>
-            <td><p>(Optional) The list of allow listed instances to be offered. Instances
+            <td><p>(Optional) The list of allowlisted instances to be offered. Instances
 of the service not in this list will not be accessible by the target
 component. If this is not set that means all instances from the source
 service are offered.</p>
@@ -1895,7 +1895,14 @@ service are offered.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#NameMapping'>NameMapping</a>&gt;</code>
             </td>
-            <td><p>(Optional) List of renamed service instances.</p>
+            <td><p>(Optional) The list of allowlisted instances to be offered, with
+renames.</p>
+<p>If this is provided, the set of instances in the target service will be
+restricted to the instances in this list, renaming <code>source_name</code> to
+<code>target_name</code>.</p>
+<p>If set, <code>source_instance_filter</code>, will further restrict the set of
+instances to those whose <code>target_name</code> appears in that list. There is
+generally no reason to set both, but we support it for compatibility.</p>
 </td>
         </tr>
         <tr id="OfferService.availability">
@@ -1917,7 +1924,7 @@ availability set in the target.</p>
 ### OfferStorage  {#OfferStorage data-text="OfferStorage"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=213)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=222)*
 <p>Declares a storage capability offered by a component to one of its children,
 such as meta storage offered by the component's containing realm or cache
 storage offered by the component itself.</p>
