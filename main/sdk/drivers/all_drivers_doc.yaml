@@ -2351,16 +2351,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: test-driver
-  path: //src/devices/tests/device-watcher
-  short_description: Driver Framework device watcher test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: inspect-test
   path: //src/devices/tests/driver-inspect-test
   short_description: Driver Framework inspect test driver
