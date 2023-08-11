@@ -1611,15 +1611,13 @@ event will carry the scope coming from the parent.</p>
             <td><p>(Required) Name under which the event stream is being offered.</p>
 </td>
         </tr>
-        <tr id="OfferEventStream.filter">
-<td><h3 id="OfferEventStream.filter" class="add-link hide-from-toc">6</h3></td>
-            <td><code>filter</code></td>
+        <tr id="OfferEventStream.">
+<td><h3 id="OfferEventStream." class="add-link hide-from-toc">6</h3></td>
+            <td><code>RESERVED</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
+                <code></code>
             </td>
-            <td><p>(Optional) Filter for the event stream. Only present for DirectoryReady
-events and CapabilityRequested events</p>
-</td>
+            <td></td>
         </tr>
         <tr id="OfferEventStream.availability">
 <td><h3 id="OfferEventStream.availability" class="add-link hide-from-toc">7</h3></td>
