@@ -1,9 +1,9 @@
 toc:
 - versioning:
     library_name: fidl
-    versions: ["7", "8", "9", "10", "11", "12", "13", "HEAD"]
+    versions: ["7", "8", "9", "10", "11", "12", "13", "14", "HEAD"]
     selector_label: API Level
-    default_version: "13"
+    default_version: "14"
 - title: Overview
   path: /reference/fidl/README.md
 - title: API
@@ -326,6 +326,9 @@ toc:
   - title: fuchsia.net.routes
     path: /reference/fidl/fuchsia.net.routes
     version_added: "7"
+  - title: fuchsia.net.stackmigrationdeprecated
+    path: /reference/fidl/fuchsia.net.stackmigrationdeprecated
+    version_added: "14"
   - title: fuchsia.posix
     path: /reference/fidl/fuchsia.posix
     version_added: "11"
