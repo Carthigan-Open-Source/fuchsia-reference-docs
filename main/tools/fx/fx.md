@@ -48,6 +48,9 @@ Global fx options: fx [OPTION]  ...
       legacy_fastboot
             (default=disabled, current=disabled)
             Device provisioning based on legacy fastboot instead of ffx.
+      legacy_fxtest
+            (default=enabled, current=enabled)
+            Use the old Dart implementation of fx test rather than the new Python one.
 ```
 
 [fx source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:scripts/fx)
