@@ -3599,6 +3599,7 @@ drivers_documentation:
   - g12
   manufacturer: AMLogic
   models:
+  - A311D
   - S905D2
   - T931
   - S905D3
