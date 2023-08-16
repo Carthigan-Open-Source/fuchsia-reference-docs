@@ -3615,6 +3615,18 @@ drivers_documentation:
   - g12
   manufacturer: AMLogic
   models:
+  - A311D
+  name: aml-g12-composite
+  path: //src/media/audio/drivers/aml-g12-tdm
+  short_description: AMLogic g12 audio subsystem Composite driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families:
+  - g12
+  manufacturer: AMLogic
+  models:
   - S905D2
   - T931
   - S905D3
