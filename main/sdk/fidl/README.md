@@ -517,11 +517,11 @@
 </tr>
 <tr>
     <td><a href="fuchsia.sys/index">fuchsia.sys</a></td>
-    <td></td>
+    <td> # Deprecation</td>
 </tr>
 <tr>
     <td><a href="fuchsia.sys.test/index">fuchsia.sys.test</a></td>
-    <td></td>
+    <td> # Deprecation</td>
 </tr>
 <tr>
     <td><a href="fuchsia.sysinfo/index">fuchsia.sysinfo</a></td>
