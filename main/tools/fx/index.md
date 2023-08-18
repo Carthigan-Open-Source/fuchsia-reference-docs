@@ -139,7 +139,6 @@ Command | Category | Description
 [core-tests](cmd/core-tests.md) | [Test](test/README.md) | run zircon core-tests
 [coverage](cmd/coverage.md) | [Test](test/README.md) | Runs test and exports coverage data.
 [cpu-stats](cmd/cpu-stats.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | generate a report of CPU stats from a snapshot
-[dart-remote-test](cmd/dart-remote-test.md) | [Test](test/README.md) | runs a single remote test target through //scripts/run-dart-action.py
 [dis](cmd/dis.md) | [Diagnostic](diagnostic/README.md) | Dumps disassembly for binaries from the build.
 [exec-host-tests](cmd/exec-host-tests.md) | [Test](test/README.md) | 
 [extract-pprof](cmd/extract-pprof.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Extract pprof data from inspect.json
@@ -182,7 +181,6 @@ Command | Category | Description
 [roll-compiler](cmd/roll-compiler.md) | [Other](other/README.md) | 
 [run-boot-test](cmd/run-boot-test.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Run a ZBI test
 [run-boot-test.py](cmd/run-boot-test.py.md) | [Other](other/README.md) | 
-[run-dart-action](cmd/run-dart-action.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Run Dart actions (analysis, test, target-test)
 [run-e2e-tests](cmd/run-e2e-tests.md) | [Test](test/README.md) | run e2e tests
 [run-in-build](cmd/run-in-build.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Run a command in the build directory
 [run-recovery](cmd/run-recovery.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | start Fuchsia System Recovery in qemu

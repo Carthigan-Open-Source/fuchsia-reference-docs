@@ -8,7 +8,6 @@ Command | Description
 [testgen](../cmd/testgen.md) | Component integration test auto-generator
 [core-tests](../cmd/core-tests.md) | run zircon core-tests
 [coverage](../cmd/coverage.md) | Runs test and exports coverage data.
-[dart-remote-test](../cmd/dart-remote-test.md) | runs a single remote test target through //scripts/run-dart-action.py
 [exec-host-tests](../cmd/exec-host-tests.md) | 
 [run-e2e-tests](../cmd/run-e2e-tests.md) | run e2e tests
 [smoke-test](../cmd/smoke-test.md) | Finds and runs tests affected by the current change.

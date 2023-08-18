@@ -11,8 +11,6 @@ toc:
   path: /reference/tools/fx/cmd/core-tests.md
 - title: "coverage"
   path: /reference/tools/fx/cmd/coverage.md
-- title: "dart-remote-test"
-  path: /reference/tools/fx/cmd/dart-remote-test.md
 - title: "exec-host-tests"
   path: /reference/tools/fx/cmd/exec-host-tests.md
 - title: "run-e2e-tests"

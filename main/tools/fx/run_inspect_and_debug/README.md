@@ -23,7 +23,6 @@ Command | Description
 [overnet](../cmd/overnet.md) | start an overnet host-pipe to target device
 [pprof](../cmd/pprof.md) | pprof wrapper that gives access to local files in symbol-index
 [run-boot-test](../cmd/run-boot-test.md) | Run a ZBI test
-[run-dart-action](../cmd/run-dart-action.md) | Run Dart actions (analysis, test, target-test)
 [run-in-build](../cmd/run-in-build.md) | Run a command in the build directory
 [run-recovery](../cmd/run-recovery.md) | start Fuchsia System Recovery in qemu
 [run-zbi-test-remote](../cmd/run-zbi-test-remote.md) | Remotely build a ZBI test, fetch and run it

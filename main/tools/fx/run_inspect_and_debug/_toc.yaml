@@ -41,8 +41,6 @@ toc:
   path: /reference/tools/fx/cmd/pprof.md
 - title: "run-boot-test"
   path: /reference/tools/fx/cmd/run-boot-test.md
-- title: "run-dart-action"
-  path: /reference/tools/fx/cmd/run-dart-action.md
 - title: "run-in-build"
   path: /reference/tools/fx/cmd/run-in-build.md
 - title: "run-recovery"
