@@ -475,6 +475,13 @@ the host's configuration.</p>
             <td><p>This button represents disabling the camera on the host.</p>
 </td>
         </tr>
+        <tr id="ConsumerControlButton.FUNCTION">
+<td><h3 id="ConsumerControlButton.FUNCTION" class="add-link hide-from-toc">FUNCTION</h3></td>
+            <td><code>8</code></td>
+            <td><p>This button represents a function.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### DeviceType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceType data-text="DeviceType"}
@@ -852,6 +859,12 @@ will be greater than 0xFFFF, which is the max HID ProductId.</p>
             <td><code>65540</code></td>
             <td></td>
         </tr>
+        <tr id="VendorGoogleProductId.ADC_BUTTONS">
+<td><h3 id="VendorGoogleProductId.ADC_BUTTONS" class="add-link hide-from-toc">ADC_BUTTONS</h3></td>
+            <td><code>65541</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
         <tr id="VendorGoogleProductId.GOLDFISH_ACCELERATION_SENSOR">
 <td><h3 id="VendorGoogleProductId.GOLDFISH_ACCELERATION_SENSOR" class="add-link hide-from-toc">GOLDFISH_ACCELERATION_SENSOR</h3></td>
             <td><code>2417819649</code></td>
@@ -894,7 +907,7 @@ will be greater than 0xFFFF, which is the max HID VendorId.</p>
 ### ConsumerControlDescriptor  {#ConsumerControlDescriptor data-text="ConsumerControlDescriptor"}
 
 
-*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=45)*
+*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=49)*
 <p>A Fuchsia ConsumerControl represents a device thats purpose is to change
 values on the host. Typical controls are Volume, Power, Media Playback.
 (Consider a TV remote to be a typical ConsumerControl).</p>
@@ -914,7 +927,7 @@ values on the host. Typical controls are Volume, Power, Media Playback.
 ### ConsumerControlInputDescriptor  {#ConsumerControlInputDescriptor data-text="ConsumerControlInputDescriptor"}
 
 
-*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=37)*
+*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=41)*
 <p>Describes the format of the input report that will be sent from the
 ConsumerControl device to the host.</p>
 
@@ -934,7 +947,7 @@ ConsumerControl device to the host.</p>
 ### ConsumerControlInputReport  {#ConsumerControlInputReport data-text="ConsumerControlInputReport"}
 
 
-*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=50)*
+*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=54)*
 <p>A single report created by a ConsumerControl device.</p>
 
 <table>
