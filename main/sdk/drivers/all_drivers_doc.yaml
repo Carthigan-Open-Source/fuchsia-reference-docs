@@ -3950,6 +3950,17 @@ drivers_documentation:
   - Input
   families:
   - generic
+  manufacturer: generic
+  models:
+  - generic
+  name: adc-buttons
+  path: //src/ui/input/drivers/adc-buttons
+  short_description: Adc buttons driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families:
+  - generic
   manufacturer: ''
   models:
   - generic
