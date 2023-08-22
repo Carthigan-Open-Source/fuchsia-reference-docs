@@ -532,6 +532,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.test/index">fuchsia.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.thermal/index">fuchsia.thermal</a></td>
     <td></td>
 </tr>

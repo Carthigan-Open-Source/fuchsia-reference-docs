@@ -386,6 +386,9 @@ toc:
   - title: fuchsia.sysmem
     path: /reference/fidl/fuchsia.sysmem
     version_added: "7"
+  - title: fuchsia.test
+    path: /reference/fidl/fuchsia.test
+    version_added: "7"
   - title: fuchsia.thermal
     path: /reference/fidl/fuchsia.thermal
     version_added: "7"
