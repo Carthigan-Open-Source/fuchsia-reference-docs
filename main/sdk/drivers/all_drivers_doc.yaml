@@ -3906,6 +3906,16 @@ drivers_documentation:
   short_description: Fake battery driver
   supported_system_configurations: []
 - areas:
+  - Power
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: power-manager-fake-driver
+  path: //src/power/power-manager/testing/fake_driver
+  short_description: Test root driver for power manager integration tests
+  supported_system_configurations: []
+- areas:
   - Storage
   families:
   - generic
