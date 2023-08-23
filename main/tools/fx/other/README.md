@@ -3,6 +3,7 @@
 Command | Description
 ------- | -----------
 [build-metrics](../cmd/build-metrics.md) | manage build metrics configuration
+[create-pb-zip](../cmd/create-pb-zip.md) | Create pb.zip based on product\_bundles.json file. The created zip file will
 [exec](../cmd/exec.md) | read the current build config, then exec
 [flash-remote](../cmd/flash-remote.md) | Remotely build, fetch and flash
 [jq](../cmd/jq.md) | jq is a utility for manipulating JSON on the command-line.

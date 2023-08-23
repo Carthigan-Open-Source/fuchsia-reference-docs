@@ -1,6 +1,8 @@
 toc:
 - title: "build-metrics"
   path: /reference/tools/fx/cmd/build-metrics.md
+- title: "create-pb-zip"
+  path: /reference/tools/fx/cmd/create-pb-zip.md
 - title: "exec"
   path: /reference/tools/fx/cmd/exec.md
 - title: "flash-remote"
