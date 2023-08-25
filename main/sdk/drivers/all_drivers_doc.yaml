@@ -2929,6 +2929,16 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: composite_replacement
+  path: //src/devices/tests/v2/replace-driver/composite-replacement
+  short_description: Driver Framework reload driver integration test composite driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: target_1_replacement
   path: //src/devices/tests/v2/replace-driver/target-1-replacement
   short_description: Driver Framework reload driver integration test target_1 driver
