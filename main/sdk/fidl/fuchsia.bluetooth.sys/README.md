@@ -456,7 +456,7 @@ no effect (the client may retry by obtaining another protocol handle).</p>
 </table>
 
 ## Configuration {#Configuration}
-*Defined in [fuchsia.bluetooth.sys/configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/configuration.fidl;l=43)*
+*Defined in [fuchsia.bluetooth.sys/configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/configuration.fidl;l=50)*
 <p>Protocol to configure parameters and features for the core Bluetooth system. These settings
 apply to all bt-host drivers known to the system.</p>
 <p>This protocol should only be exposed to highly privileged components (e.g. Bluetooth developer
@@ -1278,6 +1278,38 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### BrEdrSecurityMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BrEdrSecurityMode data-text="BrEdrSecurityMode"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.sys/security_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/security_mode.fidl;l=11)*
+<p>The BR/EDR Security Mode of a BT device determines the possible security properties of the
+device. The security mode does not make specific guarantees about the current security
+properties of a device's connections; it sets restrictions on the allowable security
+properties. See Core Spec v5.4 Vol. 3, Part C 5.2.2 for more details.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="BrEdrSecurityMode.MODE_4">
+<td><h3 id="BrEdrSecurityMode.MODE_4" class="add-link hide-from-toc">MODE_4</h3></td>
+            <td><code>1</code></td>
+            <td><p>In BR/EDR Security Mode 4, communication will be authenticated and encrypted using the
+lowest common denominator algorithm between the pairing devices. Note that this means key
+generation, authentication, and encryption algorithms used may be weaker than Secure
+Connections if SC is not supported.</p>
+</td>
+        </tr>
+        <tr id="BrEdrSecurityMode.SECURE_CONNECTIONS_ONLY">
+<td><h3 id="BrEdrSecurityMode.SECURE_CONNECTIONS_ONLY" class="add-link hide-from-toc">SECURE_CONNECTIONS_ONLY</h3></td>
+            <td><code>2</code></td>
+            <td><p>In Secure Connections Only mode, the device will reject connections that do not support
+Secure Connections, and longer key lengths will be enforced.</p>
+<p>SC Only mode also attempts to enforce user confirmation of the expected peer. Devices that
+do not have a display (e.g. headsets) do not typically support SC for this reason.</p>
+</td>
+        </tr>
+</table>
+
 ### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
 Type: <code>uint32</code>
 
@@ -1367,7 +1399,7 @@ and signal they have finished or cancel.</p>
 ### LeSecurityMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LeSecurityMode data-text="LeSecurityMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.sys/security_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/security_mode.fidl;l=10)*
+*Defined in [fuchsia.bluetooth.sys/security_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/security_mode.fidl;l=30)*
 <p>The LE Security Mode of a BLE device determines the possible security properties of the device.
 The security mode does not make specific guarantees about the current security properties of a
 device's connections; it sets restrictions on the allowable security properties. See Core Spec
@@ -2179,6 +2211,19 @@ mode and accept connections.</p>
 current value unchanged. See BT Core Spec v5.2 Vol. 3 Part C 10.2 for more details. If
 present and set to Secure Connections Only mode, any active connections not meeting the
 requirements of Secure Connections Only mode are disconnected.</p>
+</td>
+        </tr>
+        <tr id="Settings.bredr_security_mode">
+<td><h3 id="Settings.bredr_security_mode" class="add-link hide-from-toc">5</h3></td>
+            <td><code>bredr_security_mode</code></td>
+            <td>
+                <code><a class='link' href='#BrEdrSecurityMode'>BrEdrSecurityMode</a></code>
+            </td>
+            <td><p>If present then sets the BR/EDR Security mode of the Host Subsystem, if not present leaves
+the current value unchanged. See BT Core Spec v5.2 Vol. 3 Part C 5.2.2 for more details. If
+present and set to Secure Connections Only mode, any active connections not meeting the
+requirements of Secure Connections Only mode are disconnected.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
 </td>
         </tr>
 </table>
