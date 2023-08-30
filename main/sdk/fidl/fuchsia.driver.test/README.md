@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Realm {#Realm}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=107)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=130)*
 <p>This protocol is for the DriverTestRealm. It is an integration test
 framework for drivers.</p>
 
@@ -125,7 +125,7 @@ the DriverTestRealm.</p>
 </table>
 
 ### Realm_Start_Response  {#Realm_Start_Response data-text="Realm_Start_Response"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=115)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=138)*
 
 &lt;EMPTY&gt;
 
@@ -298,13 +298,44 @@ Default: empty</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
+        <tr id="RealmArgs.pkg">
+<td><h3 id="RealmArgs.pkg" class="add-link hide-from-toc">13</h3></td>
+            <td><code>pkg</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+            </td>
+            <td><p>The driver test realm can load drivers packaged with the test suite
+through this directory. Note that this directory must be readable
+and executable.</p>
+<p>This can be used if the test suite needs to use some drivers packaged
+with the DriverTestRealm in addition to drivers packaged with the test
+suite. In that case, the user can leave RealmArgs::boot unset and use
+RealmArgs::pkg and RealmArgs::driver_urls.</p>
+<p>Drivers in this directory can be registered using the <code>driver_urls</code>
+argument below.</p>
+<p>Default: DriverTestRealm's package directory.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="RealmArgs.driver_urls">
+<td><h3 id="RealmArgs.driver_urls" class="add-link hide-from-toc">14</h3></td>
+            <td><code>driver_urls</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>The driver URLs to be loaded from <code>pkg</code>.
+These URLs should use the prefix fuchsia-pkg://fuchsia.com/</p>
+<p>Default: empty</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 
 ## **UNIONS**
 
 ### Realm_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_Start_Result data-text="Realm_Start_Result"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=115)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=138)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_Start_Result.response">
