@@ -397,6 +397,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.memory.heapdump.client/index">fuchsia.memory.heapdump.client</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.memory.inspection/index">fuchsia.memory.inspection</a></td>
     <td></td>
 </tr>
