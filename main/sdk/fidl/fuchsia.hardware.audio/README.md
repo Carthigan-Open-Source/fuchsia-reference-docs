@@ -1894,6 +1894,40 @@ Type: <code>uint8</code>
         </tr>
 </table>
 
+### DeviceType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceType data-text="DeviceType"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.audio/device_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/device_type.fidl;l=7)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="DeviceType.STREAM_CONFIG">
+<td><h3 id="DeviceType.STREAM_CONFIG" class="add-link hide-from-toc">STREAM_CONFIG</h3></td>
+            <td><code>1</code></td>
+            <td><p>Device supports the fuchsia.hardware.audio/StreamConfig protocol.</p>
+</td>
+        </tr>
+        <tr id="DeviceType.DAI">
+<td><h3 id="DeviceType.DAI" class="add-link hide-from-toc">DAI</h3></td>
+            <td><code>2</code></td>
+            <td><p>Device supports the fuchsia.hardware.audio/Dai protocol.</p>
+</td>
+        </tr>
+        <tr id="DeviceType.CODEC">
+<td><h3 id="DeviceType.CODEC" class="add-link hide-from-toc">CODEC</h3></td>
+            <td><code>3</code></td>
+            <td><p>Device supports the fuchsia.hardware.audio/Codec protocol.</p>
+</td>
+        </tr>
+        <tr id="DeviceType.COMPOSITE">
+<td><h3 id="DeviceType.COMPOSITE" class="add-link hide-from-toc">COMPOSITE</h3></td>
+            <td><code>4</code></td>
+            <td><p>Device supports the fuchsia.hardware.audio/Composite protocol.</p>
+</td>
+        </tr>
+</table>
+
 ### DriverError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DriverError data-text="DriverError"}
 Type: <code>uint32</code>
 

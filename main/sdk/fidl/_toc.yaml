@@ -20,6 +20,9 @@ toc:
   - title: fuchsia.accessibility.virtualkeyboard
     path: /reference/fidl/fuchsia.accessibility.virtualkeyboard
     version_added: "7"
+  - title: fuchsia.audio.controller
+    path: /reference/fidl/fuchsia.audio.controller
+    version_added: "HEAD"
   - title: fuchsia.audio.effects
     path: /reference/fidl/fuchsia.audio.effects
     version_added: "7"
