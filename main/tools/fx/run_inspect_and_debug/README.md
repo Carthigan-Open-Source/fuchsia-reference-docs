@@ -5,7 +5,7 @@ Command | Description
 [bootfs-size-report](../cmd/bootfs-size-report.md) | produce an uncompressed size report from a ZBI
 [host-tool](../cmd/host-tool.md) | run a host tool produced by the build
 [klog](../cmd/klog.md) | listen for kernel logs
-[log](../cmd/log.md) | Display logs from a target device.
+[log](../cmd/log.md) | listen for logs from the on-device log\_listener
 [qemu](../cmd/qemu.md) | start fuchsia in qemu with a FVM disk
 [run-netboot](../cmd/run-netboot.md) | start fuchsia in qemu via netboot
 [symbolize](../cmd/symbolize.md) | Deprecated, please use "ffx debug symbolize"

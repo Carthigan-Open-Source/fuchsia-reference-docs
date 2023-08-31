@@ -1,18 +1,9 @@
 # fx log
 
-Display logs from a target device.
+listen for logs from the on-device log\_listener
 
 ```none
-usage: fx log FFX_LOG_FLAGS
-
-   FFX_LOG_FLAGS           flags to pass to ffx log, see `fx ffx log --help`.
-
-LEGACY MODE: listen for logs from the on-device log_listener
-
-usage: fx log --legacy [-h | --help] [--raw] LOG_LISTENER_FLAGS
-
-   --legacy                runs in legacy mode, i.e. listen for logs from
-                           the on-device log_listener
+usage: fx log [-h | --help] [--raw] [-r | --remote-symbols] LOG_LISTENER_FLAGS
 
    --raw                   do not attempt to symbolize the log
 
