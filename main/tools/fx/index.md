@@ -190,7 +190,6 @@ Command | Category | Description
 [rustdoc](cmd/rustdoc.md) | [Documentation](documentation/README.md) | generate documentation for Rust code
 [rustfmt](cmd/rustfmt.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment
 [rustfmt](cmd/rustfmt.md) | [Source tree](source_tree/README.md) | format Rust code
-[scrutiny](cmd/scrutiny.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | An extensible security auditing framework and toolkit for Fuchsia.
 [set-petal](cmd/set-petal.md) | [Source tree](source_tree/README.md) | configure jiri to manage a specific petal
 [set-relay](cmd/set-relay.md) | [Other](other/README.md) | Actuates the state of an external relay by writing a single byte to \|tty\|.
 [setup-go](cmd/setup-go.md) | [Other](other/README.md) | Set up the checkout for Go development.
