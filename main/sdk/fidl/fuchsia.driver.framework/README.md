@@ -47,6 +47,70 @@ of nodes in the system so that the driver bind rules are more generic and reusab
         </tr>
 </table>
 
+## Driver {#Driver}
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=17)*
+<p>This protocol is used by the Driver Framework's Driver Host to communicate various messages and
+lifecycle hooks to the driver. The connection for this protocol is established through the
+|DriverRegistration| defined in the <code>driver_symbols</code> library.</p>
+<p>Once the driver has closed its server end, the Driver Framework will initiate the shutdown
+of all dispatchers belonging to this driver.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### Start {#Driver.Start}
+
+<p>Starts the driver with the given |start_args|.</p>
+<p>Drivers should finish their initial setup and enumeration before returning from |Start|.
+In particular they should enumerate all currently available nodes by utilizing
+<code>fuchsia.driver.framework/Node.AddChild</code> and waiting for all calls to be completed.</p>
+<p>The Framework will not consider the driver to be started until this call has returned
+successfully. Therefore a driver will not have |Stop| called on it until after it has
+replied to |Start| successfully.</p>
+<p>If a driver returns an error, it will not have |Stop| called on it before the
+Driver Framework initiates shutdown of the driver's dispatchers. Therefore it should have
+performed all necessary cleanup before returning an error.</p>
+
+
+
+#### Request {#Driver.Start_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>start_args</code></td>
+            <td>
+                <code><a class='link' href='#DriverStartArgs'>DriverStartArgs</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Driver.Start_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Driver_Start_Result'>Driver_Start_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### Stop {#Driver.Stop}
+
+<p>Stops the driver. To stop, the driver should teardown any resources it set up in or after
+|Start|. This is a one-way FIDL method. When the driver has completed stopping, it should
+close its server end. Asynchronous operations should fully complete before closing
+the server end.</p>
+
+
+
+#### Request {#Driver.Stop_Request}
+
+&lt;EMPTY&gt;
+
+
 ## Node {#Node}
 *Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=152)*
 <p>Protocol through which a driver manages a node that it is bound to.</p>
@@ -206,6 +270,11 @@ values must be the same type.</p>
 
 ### CompositeNodeManager_AddSpec_Response  {#CompositeNodeManager_AddSpec_Response data-text="CompositeNodeManager_AddSpec_Response"}
 *Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=68)*
+
+&lt;EMPTY&gt;
+
+### Driver_Start_Response  {#Driver_Start_Response data-text="Driver_Start_Response"}
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=33)*
 
 &lt;EMPTY&gt;
 
@@ -713,6 +782,36 @@ a driver host.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#CompositeNodeSpecError'>CompositeNodeSpecError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Driver_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Driver_Start_Result data-text="Driver_Start_Result"}
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=33)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Driver_Start_Result.response">
+<td><h3 id="Driver_Start_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Driver_Start_Response'>Driver_Start_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Driver_Start_Result.err">
+<td><h3 id="Driver_Start_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Driver_Start_Result.transport_err">
+<td><h3 id="Driver_Start_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>transport_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
