@@ -63,7 +63,6 @@ Built-in Commands:
   fuzz              Start and manage fuzzers.
   inspect           Query component nodes exposed via the Inspect API.
   log               Display logs from a target device
-  overnet           Interact with the Overnet mesh
   package           Create and publish Fuchsia packages
   power             Control system power features
   process           Processes related commands
