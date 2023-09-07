@@ -49,7 +49,7 @@ For help with individual commands run "pm <command> --help"
   -subpackages string
     	metafile of subpackages
   -t string
-    	temporary directory (default "/b/s/w/ir/x/t")
+    	temporary directory (default "/tmp")
   -trace file
     	write runtime trace to file
 ```
