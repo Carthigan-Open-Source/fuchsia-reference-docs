@@ -72,7 +72,6 @@ Built-in Commands:
   repository        Inspect and manage package repositories
   scrutiny          Audit the security of Fuchsia
   sdk               Modify or query the installed SDKs
-  self-test         Execute the ffx self-test (e2e) suite
   session           Control the session component.
   setui             Modify and query settings.
   test              Run test suite
