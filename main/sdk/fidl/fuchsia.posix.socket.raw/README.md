@@ -600,6 +600,30 @@ Returns the last error if there is an error set on the socket.</p>
         </tr>
 </table>
 
+### GetIpReceiveOriginalDestinationAddress {#Socket.GetIpReceiveOriginalDestinationAddress}
+
+<p>Get <code>SOL_IP</code> -&gt; <code>IP_RECVORIGDSTADDR</code></p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
+
+
+
+#### Request {#Socket.GetIpReceiveOriginalDestinationAddress_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.GetIpReceiveOriginalDestinationAddress_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_GetIpReceiveOriginalDestinationAddress_Result'>BaseNetworkSocket_GetIpReceiveOriginalDestinationAddress_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetIpReceiveTtl {#Socket.GetIpReceiveTtl}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_RECVTTL</code>.</p>
@@ -642,6 +666,30 @@ Returns the last error if there is an error set on the socket.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_GetIpReceiveTypeOfService_Result'>BaseNetworkSocket_GetIpReceiveTypeOfService_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetIpTransparent {#Socket.GetIpTransparent}
+
+<p>Get <code>SOL_IP</code> -&gt; <code>IP_TRANSPARENT</code></p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
+
+
+
+#### Request {#Socket.GetIpTransparent_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.GetIpTransparent_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_GetIpTransparent_Result'>BaseNetworkSocket_GetIpTransparent_Result</a></code>
             </td>
         </tr>
 </table>
@@ -987,6 +1035,30 @@ Returns the last error if there is an error set on the socket.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_GetNoCheck_Result'>BaseSocket_GetNoCheck_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetOriginalDestination {#Socket.GetOriginalDestination}
+
+<p>Get <code>SOL_IP</code> -&gt; <code>SO_ORIGINAL_DST</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
+
+
+
+#### Request {#Socket.GetOriginalDestination_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.GetOriginalDestination_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_GetOriginalDestination_Result'>BaseNetworkSocket_GetOriginalDestination_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1572,6 +1644,38 @@ send to the connected peer.</li>
         </tr>
 </table>
 
+### SetIpReceiveOriginalDestinationAddress {#Socket.SetIpReceiveOriginalDestinationAddress}
+
+<p>Set <code>SOL_IP</code> -&gt; <code>IP_RECVORIGDSTADDR</code></p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
+
+
+
+#### Request {#Socket.SetIpReceiveOriginalDestinationAddress_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Socket.SetIpReceiveOriginalDestinationAddress_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_SetIpReceiveOriginalDestinationAddress_Result'>BaseNetworkSocket_SetIpReceiveOriginalDestinationAddress_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### SetIpReceiveTtl {#Socket.SetIpReceiveTtl}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_RECVTTL</code>.</p>
@@ -1630,6 +1734,38 @@ send to the connected peer.</li>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_SetIpReceiveTypeOfService_Result'>BaseNetworkSocket_SetIpReceiveTypeOfService_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### SetIpTransparent {#Socket.SetIpTransparent}
+
+<p>Set <code>SOL_IP</code> -&gt; <code>IP_TRANSPARENT</code></p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
+
+
+
+#### Request {#Socket.SetIpTransparent_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Socket.SetIpTransparent_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_SetIpTransparent_Result'>BaseNetworkSocket_SetIpTransparent_Result</a></code>
             </td>
         </tr>
 </table>
