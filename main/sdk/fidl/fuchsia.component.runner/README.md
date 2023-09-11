@@ -180,7 +180,7 @@ composed inside a vector.  See <code>ComponentStartInfo.ns</code> for more detai
 <td><h3 id="ComponentNamespaceEntry.path" class="add-link hide-from-toc">1</h3></td>
             <td><code>path</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string[4095]</code>
             </td>
             <td><p>The mount point for the directory, including a
 leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config/data&quot;.</p>

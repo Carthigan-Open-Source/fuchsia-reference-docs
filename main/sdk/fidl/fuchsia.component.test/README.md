@@ -1227,7 +1227,7 @@ This field is optional and defaults to <code>STRONG</code>.</p>
 <td><h3 id="Directory.subdir" class="add-link hide-from-toc">4</h3></td>
             <td><code>subdir</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string[4095]</code>
             </td>
             <td><p>The subdirectory of this directory to offer instead of the root. For
 example, if you set <code>bar/baz</code> as the subdir of <code>foo</code>, then <code>bar/baz</code>
@@ -1249,7 +1249,7 @@ otherwise, it is optional.</p>
 <td><h3 id="Directory.path" class="add-link hide-from-toc">6</h3></td>
             <td><code>path</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string[4095]</code>
             </td>
             <td><p>The path in which to install the directory. The path should have a
 leading slash but no trailing slash, e.g. <code>/config/data</code>. This field
@@ -1349,7 +1349,7 @@ component.</p>
 <td><h3 id="EventStream.path" class="add-link hide-from-toc">3</h3></td>
             <td><code>path</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string[4095]</code>
             </td>
             <td><p>Sets the path in which the event_stream is installed.</p>
 </td>
@@ -1420,7 +1420,7 @@ This field is optional and defaults to <code>STRONG</code>.</p>
 <td><h3 id="Protocol.path" class="add-link hide-from-toc">4</h3></td>
             <td><code>path</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string[4095]</code>
             </td>
             <td><p>Override the path in which the protocol is installed. Instead of
 <code>/svc/{name}</code>, this value will be used. Path should begin with a
@@ -1475,7 +1475,7 @@ component. This field is optional.</p>
 <td><h3 id="Service.path" class="add-link hide-from-toc">3</h3></td>
             <td><code>path</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string[4095]</code>
             </td>
             <td><p>Override the path in which the service is installed. Instead of
 <code>/svc/{name}</code>, this value will be used. Path should begin with a
