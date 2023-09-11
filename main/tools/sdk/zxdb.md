@@ -96,7 +96,7 @@ Options
 
   --symbol-index=<path>
       Populates --ids-txt and --build-id-dir using the given symbol-index file,
-      which defaults to ~/.fuchsia/debug/symbol-index. The file should be
+      which defaults to ~/.fuchsia/debug/symbol-index.json. The file should be
       created and maintained by the "symbol-index" host tool.
 
   --symbol-path=<path>
