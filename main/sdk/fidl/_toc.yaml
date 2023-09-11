@@ -194,6 +194,9 @@ toc:
   - title: fuchsia.hardware.radar
     path: /reference/fidl/fuchsia.hardware.radar
     version_added: "7"
+  - title: fuchsia.hardware.rtc
+    path: /reference/fidl/fuchsia.hardware.rtc
+    version_added: "15"
   - title: fuchsia.hardware.temperature
     path: /reference/fidl/fuchsia.hardware.temperature
     version_added: "11"
