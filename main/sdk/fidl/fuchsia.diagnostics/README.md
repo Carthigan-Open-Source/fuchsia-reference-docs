@@ -552,9 +552,9 @@ specifying:
 &lt;component_moniker&gt;:&lt;node_selector&gt;:&lt;property_selector&gt;
 Examples:
 Property selection:
-realm1/realm2/echo.cmx:root/active_users:user_count</p>
+realm1/realm2/echo:root/active_users:user_count</p>
 <pre><code>Subtree selection:
-     realm1/realm2/echo.cmx:root/active_users
+     realm1/realm2/echo:root/active_users
 </code></pre>
 
 <table>

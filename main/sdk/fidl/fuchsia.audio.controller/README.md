@@ -9,92 +9,92 @@
 
 ## **PROTOCOLS**
 
-## AudioDaemon {#AudioDaemon}
+## DeviceControl {#DeviceControl}
 *Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=65)*
-<p>The main entry point for ffx audio.</p>
+<p>Enumerate, query, and control audio devices from clients.</p>
 
 
-### DeviceInfo {#AudioDaemon.DeviceInfo}
-
-<p>Returns details about a specific audio device.</p>
-
-
-
-#### Request {#AudioDaemon.DeviceInfo_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#AudioDaemonDeviceInfoRequest'>AudioDaemonDeviceInfoRequest</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#AudioDaemon.DeviceInfo_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#AudioDaemon_DeviceInfo_Result'>AudioDaemon_DeviceInfo_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### DeviceSetGainState {#AudioDaemon.DeviceSetGainState}
+### DeviceSetGainState {#DeviceControl.DeviceSetGainState}
 
 <p>Sets the gain of the stream in decibels.</p>
 
 
 
-#### Request {#AudioDaemon.DeviceSetGainState_Request}
+#### Request {#DeviceControl.DeviceSetGainState_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#AudioDaemonDeviceSetGainStateRequest'>AudioDaemonDeviceSetGainStateRequest</a></code>
+                <code><a class='link' href='#DeviceControlDeviceSetGainStateRequest'>DeviceControlDeviceSetGainStateRequest</a></code>
             </td>
         </tr>
 </table>
 
 
-#### Response {#AudioDaemon.DeviceSetGainState_Response}
+#### Response {#DeviceControl.DeviceSetGainState_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#AudioDaemon_DeviceSetGainState_Result'>AudioDaemon_DeviceSetGainState_Result</a></code>
+                <code><a class='link' href='#DeviceControl_DeviceSetGainState_Result'>DeviceControl_DeviceSetGainState_Result</a></code>
             </td>
         </tr>
 </table>
 
-### ListDevices {#AudioDaemon.ListDevices}
+### GetDeviceInfo {#DeviceControl.GetDeviceInfo}
+
+<p>Returns details about a specific audio device.</p>
+
+
+
+#### Request {#DeviceControl.GetDeviceInfo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#DeviceControlGetDeviceInfoRequest'>DeviceControlGetDeviceInfoRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#DeviceControl.GetDeviceInfo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#DeviceControl_GetDeviceInfo_Result'>DeviceControl_GetDeviceInfo_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### ListDevices {#DeviceControl.ListDevices}
 
 <p>Lists all available audio devices on target.</p>
 
 
 
-#### Request {#AudioDaemon.ListDevices_Request}
+#### Request {#DeviceControl.ListDevices_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#AudioDaemon.ListDevices_Response}
+#### Response {#DeviceControl.ListDevices_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#AudioDaemon_ListDevices_Result'>AudioDaemon_ListDevices_Result</a></code>
+                <code><a class='link' href='#DeviceControl_ListDevices_Result'>DeviceControl_ListDevices_Result</a></code>
             </td>
         </tr>
 </table>
@@ -202,7 +202,7 @@ Returns sockets containing audio data and errors back to host.</p>
 
 ## **STRUCTS**
 
-### AudioDaemon_DeviceSetGainState_Response  {#AudioDaemon_DeviceSetGainState_Response data-text="AudioDaemon_DeviceSetGainState_Response"}
+### DeviceControl_DeviceSetGainState_Response  {#DeviceControl_DeviceSetGainState_Response data-text="DeviceControl_DeviceSetGainState_Response"}
 *Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=100)*
 
 &lt;EMPTY&gt;
@@ -217,13 +217,13 @@ Returns sockets containing audio data and errors back to host.</p>
 
 &lt;EMPTY&gt;
 
-### Monotonic  {#Monotonic data-text="Monotonic"}
-*Defined in [fuchsia.audio.controller/settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/settings.fidl;l=26)*
+### RecordCanceler_Cancel_Response  {#RecordCanceler_Cancel_Response data-text="RecordCanceler_Cancel_Response"}
+*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=48)*
 
 &lt;EMPTY&gt;
 
-### RecordCanceler_Cancel_Response  {#RecordCanceler_Cancel_Response data-text="RecordCanceler_Cancel_Response"}
-*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=48)*
+### SystemMonotonic  {#SystemMonotonic data-text="SystemMonotonic"}
+*Defined in [fuchsia.audio.controller/settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/settings.fidl;l=26)*
 
 &lt;EMPTY&gt;
 
@@ -235,93 +235,6 @@ Returns sockets containing audio data and errors back to host.</p>
 
 
 ## **TABLES**
-
-### AudioDaemonDeviceInfoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AudioDaemonDeviceInfoRequest data-text="AudioDaemonDeviceInfoRequest"}
-
-
-*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=76)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="AudioDaemonDeviceInfoRequest.device">
-<td><h3 id="AudioDaemonDeviceInfoRequest.device" class="add-link hide-from-toc">1</h3></td>
-            <td><code>device</code></td>
-            <td>
-                <code><a class='link' href='#DeviceSelector'>DeviceSelector</a></code>
-            </td>
-            <td><p>Id of device to retrieve information about, and
-whether it is an input or output device.</p>
-<p>Required.</p>
-</td>
-        </tr>
-</table>
-
-### AudioDaemonDeviceSetGainStateRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AudioDaemonDeviceSetGainStateRequest data-text="AudioDaemonDeviceSetGainStateRequest"}
-
-
-*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=90)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="AudioDaemonDeviceSetGainStateRequest.device">
-<td><h3 id="AudioDaemonDeviceSetGainStateRequest.device" class="add-link hide-from-toc">1</h3></td>
-            <td><code>device</code></td>
-            <td>
-                <code><a class='link' href='#DeviceSelector'>DeviceSelector</a></code>
-            </td>
-            <td><p>Id of the device to set the gain state.</p>
-<p>Required.</p>
-</td>
-        </tr>
-        <tr id="AudioDaemonDeviceSetGainStateRequest.gain_state">
-<td><h3 id="AudioDaemonDeviceSetGainStateRequest.gain_state" class="add-link hide-from-toc">2</h3></td>
-            <td><code>gain_state</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.hardware.audio/'>fuchsia.hardware.audio</a>/<a class='link' href='../fuchsia.hardware.audio/#GainState'>GainState</a></code>
-            </td>
-            <td><p>Desired gain state.</p>
-<p>Required.</p>
-</td>
-        </tr>
-</table>
-
-### AudioDaemon_DeviceInfo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AudioDaemon_DeviceInfo_Response data-text="AudioDaemon_DeviceInfo_Response"}
-
-
-*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=82)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="AudioDaemon_DeviceInfo_Response.device_info">
-<td><h3 id="AudioDaemon_DeviceInfo_Response.device_info" class="add-link hide-from-toc">1</h3></td>
-            <td><code>device_info</code></td>
-            <td>
-                <code><a class='link' href='#DeviceInfo'>DeviceInfo</a></code>
-            </td>
-            <td><p>Information about the device.</p>
-<p>Required.</p>
-</td>
-        </tr>
-</table>
-
-### AudioDaemon_ListDevices_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AudioDaemon_ListDevices_Response data-text="AudioDaemon_ListDevices_Response"}
-
-
-*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=68)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="AudioDaemon_ListDevices_Response.devices">
-<td><h3 id="AudioDaemon_ListDevices_Response.devices" class="add-link hide-from-toc">1</h3></td>
-            <td><code>devices</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#DeviceSelector'>DeviceSelector</a>&gt;[256]</code>
-            </td>
-            <td><p>List of available devices, sorted by name.</p>
-<p>Required.</p>
-</td>
-        </tr>
-</table>
 
 ### CustomClockConfig  {#CustomClockConfig data-text="CustomClockConfig"}
 
@@ -354,6 +267,93 @@ default rate.</p>
             <td><p>Starting delta between the reference clock passed to AudioRenderer or Capturer
 and the system monotonic clock. If not specified, do not adjust reference clock offset.</p>
 <p>Optional.</p>
+</td>
+        </tr>
+</table>
+
+### DeviceControlDeviceSetGainStateRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceControlDeviceSetGainStateRequest data-text="DeviceControlDeviceSetGainStateRequest"}
+
+
+*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=90)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DeviceControlDeviceSetGainStateRequest.device">
+<td><h3 id="DeviceControlDeviceSetGainStateRequest.device" class="add-link hide-from-toc">1</h3></td>
+            <td><code>device</code></td>
+            <td>
+                <code><a class='link' href='#DeviceSelector'>DeviceSelector</a></code>
+            </td>
+            <td><p>Id of the device to set the gain state.</p>
+<p>Required.</p>
+</td>
+        </tr>
+        <tr id="DeviceControlDeviceSetGainStateRequest.gain_state">
+<td><h3 id="DeviceControlDeviceSetGainStateRequest.gain_state" class="add-link hide-from-toc">2</h3></td>
+            <td><code>gain_state</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.audio/'>fuchsia.hardware.audio</a>/<a class='link' href='../fuchsia.hardware.audio/#GainState'>GainState</a></code>
+            </td>
+            <td><p>Desired gain state.</p>
+<p>Required.</p>
+</td>
+        </tr>
+</table>
+
+### DeviceControlGetDeviceInfoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceControlGetDeviceInfoRequest data-text="DeviceControlGetDeviceInfoRequest"}
+
+
+*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=76)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DeviceControlGetDeviceInfoRequest.device">
+<td><h3 id="DeviceControlGetDeviceInfoRequest.device" class="add-link hide-from-toc">1</h3></td>
+            <td><code>device</code></td>
+            <td>
+                <code><a class='link' href='#DeviceSelector'>DeviceSelector</a></code>
+            </td>
+            <td><p>Id of device to retrieve information about, and
+whether it is an input or output device.</p>
+<p>Required.</p>
+</td>
+        </tr>
+</table>
+
+### DeviceControl_GetDeviceInfo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceControl_GetDeviceInfo_Response data-text="DeviceControl_GetDeviceInfo_Response"}
+
+
+*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=82)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DeviceControl_GetDeviceInfo_Response.device_info">
+<td><h3 id="DeviceControl_GetDeviceInfo_Response.device_info" class="add-link hide-from-toc">1</h3></td>
+            <td><code>device_info</code></td>
+            <td>
+                <code><a class='link' href='#DeviceInfo'>DeviceInfo</a></code>
+            </td>
+            <td><p>Information about the device.</p>
+<p>Required.</p>
+</td>
+        </tr>
+</table>
+
+### DeviceControl_ListDevices_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceControl_ListDevices_Response data-text="DeviceControl_ListDevices_Response"}
+
+
+*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=68)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DeviceControl_ListDevices_Response.devices">
+<td><h3 id="DeviceControl_ListDevices_Response.devices" class="add-link hide-from-toc">1</h3></td>
+            <td><code>devices</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DeviceSelector'>DeviceSelector</a>&gt;[256]</code>
+            </td>
+            <td><p>List of available devices, sorted by name.</p>
+<p>Required.</p>
 </td>
         </tr>
 </table>
@@ -434,9 +434,9 @@ and the system monotonic clock. If not specified, do not adjust reference clock 
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="PlayerPlayRequest.socket">
-<td><h3 id="PlayerPlayRequest.socket" class="add-link hide-from-toc">1</h3></td>
-            <td><code>socket</code></td>
+        <tr id="PlayerPlayRequest.wav_socket">
+<td><h3 id="PlayerPlayRequest.wav_socket" class="add-link hide-from-toc">1</h3></td>
+            <td><code>wav_socket</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
             </td>
@@ -444,11 +444,11 @@ and the system monotonic clock. If not specified, do not adjust reference clock 
 <p>Required.</p>
 </td>
         </tr>
-        <tr id="PlayerPlayRequest.location">
-<td><h3 id="PlayerPlayRequest.location" class="add-link hide-from-toc">2</h3></td>
-            <td><code>location</code></td>
+        <tr id="PlayerPlayRequest.destination">
+<td><h3 id="PlayerPlayRequest.destination" class="add-link hide-from-toc">2</h3></td>
+            <td><code>destination</code></td>
             <td>
-                <code><a class='link' href='#PlayLocation'>PlayLocation</a></code>
+                <code><a class='link' href='#PlayDestination'>PlayDestination</a></code>
             </td>
             <td><p>Play on device ring buffer or AudioRenderer.</p>
 <p>Required.</p>
@@ -502,11 +502,11 @@ and the system monotonic clock. If not specified, do not adjust reference clock 
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="RecorderRecordRequest.location">
-<td><h3 id="RecorderRecordRequest.location" class="add-link hide-from-toc">1</h3></td>
-            <td><code>location</code></td>
+        <tr id="RecorderRecordRequest.source">
+<td><h3 id="RecorderRecordRequest.source" class="add-link hide-from-toc">1</h3></td>
+            <td><code>source</code></td>
             <td>
-                <code><a class='link' href='#RecordLocation'>RecordLocation</a></code>
+                <code><a class='link' href='#RecordSource'>RecordSource</a></code>
             </td>
             <td><p>Record from <code>AudioCapturer</code> or ring buffer.</p>
 <p>Required.</p>
@@ -573,9 +573,9 @@ If present, the record request is still cancelable via handle below.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="Recorder_Record_Response.stdout">
-<td><h3 id="Recorder_Record_Response.stdout" class="add-link hide-from-toc">1</h3></td>
-            <td><code>stdout</code></td>
+        <tr id="Recorder_Record_Response.wav_data">
+<td><h3 id="Recorder_Record_Response.wav_data" class="add-link hide-from-toc">1</h3></td>
+            <td><code>wav_data</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
             </td>
@@ -740,72 +740,6 @@ Optional. If not specified, AudioDaemon will use four packets.</p>
 
 ## **UNIONS**
 
-### AudioDaemon_DeviceInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AudioDaemon_DeviceInfo_Result data-text="AudioDaemon_DeviceInfo_Result"}
-*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=82)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="AudioDaemon_DeviceInfo_Result.response">
-<td><h3 id="AudioDaemon_DeviceInfo_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#AudioDaemon_DeviceInfo_Response'>AudioDaemon_DeviceInfo_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="AudioDaemon_DeviceInfo_Result.err">
-<td><h3 id="AudioDaemon_DeviceInfo_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### AudioDaemon_DeviceSetGainState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioDaemon_DeviceSetGainState_Result data-text="AudioDaemon_DeviceSetGainState_Result"}
-*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=100)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="AudioDaemon_DeviceSetGainState_Result.response">
-<td><h3 id="AudioDaemon_DeviceSetGainState_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#AudioDaemon_DeviceSetGainState_Response'>AudioDaemon_DeviceSetGainState_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="AudioDaemon_DeviceSetGainState_Result.err">
-<td><h3 id="AudioDaemon_DeviceSetGainState_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### AudioDaemon_ListDevices_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AudioDaemon_ListDevices_Result data-text="AudioDaemon_ListDevices_Result"}
-*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=68)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="AudioDaemon_ListDevices_Result.response">
-<td><h3 id="AudioDaemon_ListDevices_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#AudioDaemon_ListDevices_Response'>AudioDaemon_ListDevices_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="AudioDaemon_ListDevices_Result.err">
-<td><h3 id="AudioDaemon_ListDevices_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### CapturerConfig [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CapturerConfig data-text="CapturerConfig"}
 *Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=23)*
 <p>Selection of the frequency range than an <code>AudioCapturer</code> can read.</p>
@@ -845,11 +779,11 @@ Optional. If not specified, AudioDaemon will use four packets.</p>
             <td><p>Use a flexible clock.</p>
 </td>
         </tr>
-        <tr id="ClockType.monotonic">
-<td><h3 id="ClockType.monotonic" class="add-link hide-from-toc">2</h3></td>
-            <td><code>monotonic</code></td>
+        <tr id="ClockType.system_monotonic">
+<td><h3 id="ClockType.system_monotonic" class="add-link hide-from-toc">2</h3></td>
+            <td><code>system_monotonic</code></td>
             <td>
-                <code><a class='link' href='#Monotonic'>Monotonic</a></code>
+                <code><a class='link' href='#SystemMonotonic'>SystemMonotonic</a></code>
             </td>
             <td><p>Use the system monotonic clock.</p>
 </td>
@@ -863,6 +797,96 @@ Optional. If not specified, AudioDaemon will use four packets.</p>
             <td><p>Use a monotonic clock with possible rate adjustment and offset relative to the system
 monotonic clock.</p>
 </td>
+        </tr>
+</table>
+
+### DeviceControl_DeviceSetGainState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DeviceControl_DeviceSetGainState_Result data-text="DeviceControl_DeviceSetGainState_Result"}
+*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=100)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="DeviceControl_DeviceSetGainState_Result.response">
+<td><h3 id="DeviceControl_DeviceSetGainState_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#DeviceControl_DeviceSetGainState_Response'>DeviceControl_DeviceSetGainState_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DeviceControl_DeviceSetGainState_Result.err">
+<td><h3 id="DeviceControl_DeviceSetGainState_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DeviceControl_DeviceSetGainState_Result.transport_err">
+<td><h3 id="DeviceControl_DeviceSetGainState_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>transport_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### DeviceControl_GetDeviceInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceControl_GetDeviceInfo_Result data-text="DeviceControl_GetDeviceInfo_Result"}
+*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=82)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="DeviceControl_GetDeviceInfo_Result.response">
+<td><h3 id="DeviceControl_GetDeviceInfo_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#DeviceControl_GetDeviceInfo_Response'>DeviceControl_GetDeviceInfo_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DeviceControl_GetDeviceInfo_Result.err">
+<td><h3 id="DeviceControl_GetDeviceInfo_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DeviceControl_GetDeviceInfo_Result.transport_err">
+<td><h3 id="DeviceControl_GetDeviceInfo_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>transport_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### DeviceControl_ListDevices_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceControl_ListDevices_Result data-text="DeviceControl_ListDevices_Result"}
+*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=68)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="DeviceControl_ListDevices_Result.response">
+<td><h3 id="DeviceControl_ListDevices_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#DeviceControl_ListDevices_Response'>DeviceControl_ListDevices_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DeviceControl_ListDevices_Result.err">
+<td><h3 id="DeviceControl_ListDevices_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DeviceControl_ListDevices_Result.transport_err">
+<td><h3 id="DeviceControl_ListDevices_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>transport_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
@@ -882,13 +906,13 @@ monotonic clock.</p>
         </tr>
 </table>
 
-### PlayLocation [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PlayLocation data-text="PlayLocation"}
+### PlayDestination [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PlayDestination data-text="PlayDestination"}
 *Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=11)*
 <p>Where to output audio data supplied by an ffx client.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="PlayLocation.renderer">
-<td><h3 id="PlayLocation.renderer" class="add-link hide-from-toc">1</h3></td>
+        <tr id="PlayDestination.renderer">
+<td><h3 id="PlayDestination.renderer" class="add-link hide-from-toc">1</h3></td>
             <td><code>renderer</code></td>
             <td>
                 <code><a class='link' href='#RendererConfig'>RendererConfig</a></code>
@@ -896,8 +920,8 @@ monotonic clock.</p>
             <td><p>Create an <code>AudioRenderer</code> using the audio_core API and play audio through it.</p>
 </td>
         </tr>
-        <tr id="PlayLocation.device_ring_buffer">
-<td><h3 id="PlayLocation.device_ring_buffer" class="add-link hide-from-toc">2</h3></td>
+        <tr id="PlayDestination.device_ring_buffer">
+<td><h3 id="PlayDestination.device_ring_buffer" class="add-link hide-from-toc">2</h3></td>
             <td><code>device_ring_buffer</code></td>
             <td>
                 <code><a class='link' href='#DeviceSelector'>DeviceSelector</a></code>
@@ -959,13 +983,13 @@ monotonic clock.</p>
         </tr>
 </table>
 
-### RecordLocation [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RecordLocation data-text="RecordLocation"}
+### RecordSource [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RecordSource data-text="RecordSource"}
 *Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=11)*
 <p>Where to read audio data from to send back to an ffx client.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="RecordLocation.capturer">
-<td><h3 id="RecordLocation.capturer" class="add-link hide-from-toc">1</h3></td>
+        <tr id="RecordSource.capturer">
+<td><h3 id="RecordSource.capturer" class="add-link hide-from-toc">1</h3></td>
             <td><code>capturer</code></td>
             <td>
                 <code><a class='link' href='#CapturerConfig'>CapturerConfig</a></code>
@@ -973,8 +997,8 @@ monotonic clock.</p>
             <td><p>Create an audio_core <code>AudioCapturer</code> and record audio data from it.</p>
 </td>
         </tr>
-        <tr id="RecordLocation.loopback">
-<td><h3 id="RecordLocation.loopback" class="add-link hide-from-toc">2</h3></td>
+        <tr id="RecordSource.loopback">
+<td><h3 id="RecordSource.loopback" class="add-link hide-from-toc">2</h3></td>
             <td><code>loopback</code></td>
             <td>
                 <code><a class='link' href='#Loopback'>Loopback</a></code>
@@ -982,8 +1006,8 @@ monotonic clock.</p>
             <td><p>Create an audio_core <code>AudioCapturer</code> with loopback and record audio data from it.</p>
 </td>
         </tr>
-        <tr id="RecordLocation.device_ring_buffer">
-<td><h3 id="RecordLocation.device_ring_buffer" class="add-link hide-from-toc">3</h3></td>
+        <tr id="RecordSource.device_ring_buffer">
+<td><h3 id="RecordSource.device_ring_buffer" class="add-link hide-from-toc">3</h3></td>
             <td><code>device_ring_buffer</code></td>
             <td>
                 <code><a class='link' href='#DeviceSelector'>DeviceSelector</a></code>
