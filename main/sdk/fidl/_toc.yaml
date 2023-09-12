@@ -107,6 +107,9 @@ toc:
   - title: fuchsia.component.runner
     path: /reference/fidl/fuchsia.component.runner
     version_added: "7"
+  - title: fuchsia.component.sandbox
+    path: /reference/fidl/fuchsia.component.sandbox
+    version_added: "HEAD"
   - title: fuchsia.component.test
     path: /reference/fidl/fuchsia.component.test
     version_added: "7"

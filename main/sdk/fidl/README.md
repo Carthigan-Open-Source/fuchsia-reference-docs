@@ -144,6 +144,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.component.sandbox/index">fuchsia.component.sandbox</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.component.test/index">fuchsia.component.test</a></td>
     <td></td>
 </tr>
