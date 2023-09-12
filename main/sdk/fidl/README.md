@@ -545,6 +545,10 @@
     <td> # Deprecation</td>
 </tr>
 <tr>
+    <td><a href="fuchsia.sys2/index">fuchsia.sys2</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.sysinfo/index">fuchsia.sysinfo</a></td>
     <td></td>
 </tr>

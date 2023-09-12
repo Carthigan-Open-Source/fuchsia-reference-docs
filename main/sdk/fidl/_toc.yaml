@@ -395,6 +395,9 @@ toc:
   - title: fuchsia.sys.test
     path: /reference/fidl/fuchsia.sys.test
     version_added: "7"
+  - title: fuchsia.sys2
+    path: /reference/fidl/fuchsia.sys2
+    version_added: "7"
   - title: fuchsia.sysinfo
     path: /reference/fidl/fuchsia.sysinfo
     version_added: "7"
