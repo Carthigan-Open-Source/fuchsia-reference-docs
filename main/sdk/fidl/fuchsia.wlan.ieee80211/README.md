@@ -180,20 +180,16 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### ReasonCode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ReasonCode data-text="ReasonCode"}
+### ReasonCode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ReasonCode data-text="ReasonCode"}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.wlan.ieee80211/reason_code.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/reason_code.fidl;l=8)*
+*Defined in [fuchsia.wlan.ieee80211/reason_code.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/reason_code.fidl;l=9)*
 <p>802.11 reason codes.  These values are common throughout the standard.
 IEEE Std 802.11-2016, 9.4.1.7, Table 9-45</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="ReasonCode.RESERVED_0">
-<td><h3 id="ReasonCode.RESERVED_0" class="add-link hide-from-toc">RESERVED_0</h3></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr>
         <tr id="ReasonCode.UNSPECIFIED_REASON">
 <td><h3 id="ReasonCode.UNSPECIFIED_REASON" class="add-link hide-from-toc">UNSPECIFIED_REASON</h3></td>
             <td><code>1</code></td>
@@ -503,28 +499,26 @@ IEEE Std 802.11-2016, 9.4.1.7, Table 9-45</p>
             <td><code>66</code></td>
             <td></td>
         </tr>
-        <tr id="ReasonCode.RESERVED_67_TO_127">
-<td><h3 id="ReasonCode.RESERVED_67_TO_127" class="add-link hide-from-toc">RESERVED_67_TO_127</h3></td>
-            <td><code>67</code></td>
-            <td></td>
-        </tr>
         <tr id="ReasonCode.MLME_LINK_FAILED">
 <td><h3 id="ReasonCode.MLME_LINK_FAILED" class="add-link hide-from-toc">MLME_LINK_FAILED</h3></td>
             <td><code>128</code></td>
-            <td><h2>Reserved values we will use for our own purposes.</h2>
+            <td><hr />
+<h2>Values 67 to 127 are reserved by the IEEE protocol, and
+values 128 to 65535 are reserved for platform use.</h2>
 <p>MLME lost the link, usually caused by loss of signal with the AP.</p>
 </td>
         </tr>
         <tr id="ReasonCode.FW_RX_STALLED">
 <td><h3 id="ReasonCode.FW_RX_STALLED" class="add-link hide-from-toc">FW_RX_STALLED</h3></td>
             <td><code>129</code></td>
-            <td><p>Driver detected a lack of rx frames.</p>
+            <td><p>Driver detected a stalled Rx path in FW.</p>
 </td>
         </tr>
-        <tr id="ReasonCode.RESERVED_130_TO_65535">
-<td><h3 id="ReasonCode.RESERVED_130_TO_65535" class="add-link hide-from-toc">RESERVED_130_TO_65535</h3></td>
+        <tr id="ReasonCode.FW_HIGH_WME_RX_ERR_RATE">
+<td><h3 id="ReasonCode.FW_HIGH_WME_RX_ERR_RATE" class="add-link hide-from-toc">FW_HIGH_WME_RX_ERR_RATE</h3></td>
             <td><code>130</code></td>
-            <td></td>
+            <td><p>Driver detected high wme rx error rate in FW.</p>
+</td>
         </tr>
 </table>
 
