@@ -51,6 +51,10 @@ Global fx options: fx [OPTION]  ...
       legacy_fxtest
             (default=enabled, current=enabled)
             Use the old Dart implementation of fx test rather than the new Python one.
+      foreground_repo_server
+            (default=disabled, current=disabled)
+            Run repository server and device registration as a foreground process,
+            using 'ffx repository serve'
 ```
 
 [fx source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:scripts/fx)
