@@ -116,6 +116,73 @@ could not be cloned.</li>
         </tr>
 </table>
 
+## Factory {#Factory}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=83)*
+<p>Entrypoint for instantiation of sandbox types.</p>
+
+
+### CreateConnector {#Factory.CreateConnector}
+
+<p>Create a connector (pair of <code>Sender</code> and <code>Receiver</code>).</p>
+
+
+
+#### Request {#Factory.CreateConnector_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>sender</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Sender'>Sender</a>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>receiver</code></td>
+            <td>
+                <code><a class='link' href='#Receiver'>Receiver</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### CreateDict {#Factory.CreateDict}
+
+<p>Create a dictionary initialized with <code>items</code>.</p>
+
+
+
+#### Request {#Factory.CreateDict_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>items</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DictItem'>DictItem</a>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>server_end</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Dict'>Dict</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Factory.CreateDict_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Factory_CreateDict_Result'>Factory_CreateDict_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Receiver {#Receiver}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=74)*
 
@@ -236,6 +303,11 @@ could not be cloned.</li>
         </tr>
 </table>
 
+### Factory_CreateDict_Response  {#Factory_CreateDict_Response data-text="Factory_CreateDict_Response"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=94)*
+
+&lt;EMPTY&gt;
+
 ### Sender_Send_Response  {#Sender_Send_Response data-text="Sender_Send_Response"}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=71)*
 
@@ -355,6 +427,28 @@ Type: <code>uint32</code>
         </tr>
         <tr id="Dict_Remove_Result.err">
 <td><h3 id="Dict_Remove_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DictError'>DictError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Factory_CreateDict_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Factory_CreateDict_Result data-text="Factory_CreateDict_Result"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=94)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Factory_CreateDict_Result.response">
+<td><h3 id="Factory_CreateDict_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Factory_CreateDict_Response'>Factory_CreateDict_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Factory_CreateDict_Result.err">
+<td><h3 id="Factory_CreateDict_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DictError'>DictError</a></code>

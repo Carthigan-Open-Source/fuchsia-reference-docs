@@ -54,8 +54,28 @@ no more children.</p>
 </table>
 
 ## Controller {#Controller}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=13)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=14)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
+
+
+### GetExposedDict {#Controller.GetExposedDict}
+
+<p>Returns the dictionary containing the component's exposed capabilities.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Controller.GetExposedDict_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>dict</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#Dict'>Dict</a>&gt;</code>
+            </td>
+        </tr>
+</table>
 
 
 ### IsStarted {#Controller.IsStarted}
@@ -166,7 +186,7 @@ that subscribe has completed before components are started.</p>
 &lt;EMPTY&gt;
 
 ## ExecutionController {#ExecutionController}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=49)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=56)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
 
 
@@ -204,6 +224,42 @@ possible for <code>OnStop</code> to be received before <code>Stop</code> is call
 
 &lt;EMPTY&gt;
 
+
+## Namespace {#Namespace}
+*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=32)*
+<p>Protocol for performing namespace operations.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### CreateFromDicts {#Namespace.CreateFromDicts}
+
+
+
+
+#### Request {#Namespace.CreateFromDicts_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>entries</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NamespaceDictPair'>NamespaceDictPair</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Namespace.CreateFromDicts_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Namespace_CreateFromDicts_Result'>Namespace_CreateFromDicts_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ## Realm {#Realm}
 *Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=33)*
@@ -419,7 +475,7 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
 ## **STRUCTS**
 
 ### Controller_IsStarted_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Controller_IsStarted_Response data-text="Controller_IsStarted_Response"}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=23)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=24)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -434,9 +490,48 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
 </table>
 
 ### Controller_Start_Response  {#Controller_Start_Response data-text="Controller_Start_Response"}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=20)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=21)*
 
 &lt;EMPTY&gt;
+
+### NamespaceDictPair [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NamespaceDictPair data-text="NamespaceDictPair"}
+*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=8)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="NamespaceDictPair.path">
+            <td><code>path</code></td>
+            <td>
+                <code>string[4095]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="NamespaceDictPair.dict">
+            <td><code>dict</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#Dict'>Dict</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Namespace_CreateFromDicts_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Namespace_CreateFromDicts_Response data-text="Namespace_CreateFromDicts_Response"}
+*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=35)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Namespace_CreateFromDicts_Response.entries">
+            <td><code>entries</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NamespaceEntry'>NamespaceEntry</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Realm_CreateChild_Response  {#Realm_CreateChild_Response data-text="Realm_CreateChild_Response"}
 *Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=73)*
@@ -628,6 +723,41 @@ perform some setup before any processes are created.</p>
 <td><h3 id="EventType.UNRESOLVED" class="add-link hide-from-toc">UNRESOLVED</h3></td>
             <td><code>9</code></td>
             <td><p>An instance was unresolved successfully.</p>
+</td>
+        </tr>
+</table>
+
+### NamespaceError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NamespaceError data-text="NamespaceError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=15)*
+<p>Error returned from methods in <a class='link' href='#Namespace'>Namespace</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="NamespaceError.EMBEDDED_NUL">
+<td><h3 id="NamespaceError.EMBEDDED_NUL" class="add-link hide-from-toc">EMBEDDED_NUL</h3></td>
+            <td><code>1</code></td>
+            <td><p>Path has an embedded nul.</p>
+</td>
+        </tr>
+        <tr id="NamespaceError.SHADOW">
+<td><h3 id="NamespaceError.SHADOW" class="add-link hide-from-toc">SHADOW</h3></td>
+            <td><code>2</code></td>
+            <td><p>The parent of a parent shares a prefix with another namespace entry</p>
+</td>
+        </tr>
+        <tr id="NamespaceError.DUPLICATE">
+<td><h3 id="NamespaceError.DUPLICATE" class="add-link hide-from-toc">DUPLICATE</h3></td>
+            <td><code>3</code></td>
+            <td><p>Two entries have the same namespace path.</p>
+</td>
+        </tr>
+        <tr id="NamespaceError.CONVERSION">
+<td><h3 id="NamespaceError.CONVERSION" class="add-link hide-from-toc">CONVERSION</h3></td>
+            <td><code>4</code></td>
+            <td><p>Failed to convert a namespace dictionary to a directory.</p>
 </td>
         </tr>
 </table>
@@ -887,7 +1017,7 @@ be created. The other side is sent to the runner in ComponentStartInfo.</p>
 ### NamespaceEntry [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NamespaceEntry data-text="NamespaceEntry"}
 
 
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=69)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=76)*
 <p>A single component namespace entry, which describes a namespace mount point
 (<code>path</code>) and the directory backing it (<code>directory</code>). This type is usually
 composed inside a vector.  See <code>ComponentStartInfo.ns</code> for more details.</p>
@@ -941,7 +1071,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
 ### StartChildArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StartChildArgs data-text="StartChildArgs"}
 
 
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=29)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=36)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
 
 <table>
@@ -1023,7 +1153,7 @@ of the ComponentController protocol.</p>
 ## **UNIONS**
 
 ### Controller_IsStarted_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Controller_IsStarted_Result data-text="Controller_IsStarted_Result"}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=23)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=24)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Controller_IsStarted_Result.response">
@@ -1045,7 +1175,7 @@ of the ComponentController protocol.</p>
 </table>
 
 ### Controller_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_Start_Result data-text="Controller_Start_Result"}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=20)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=21)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Controller_Start_Result.response">
@@ -1161,6 +1291,28 @@ of the ComponentController protocol.</p>
             </td>
             <td><p>Payload for Unresolved events</p>
 </td>
+        </tr>
+</table>
+
+### Namespace_CreateFromDicts_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Namespace_CreateFromDicts_Result data-text="Namespace_CreateFromDicts_Result"}
+*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=35)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Namespace_CreateFromDicts_Result.response">
+<td><h3 id="Namespace_CreateFromDicts_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Namespace_CreateFromDicts_Response'>Namespace_CreateFromDicts_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Namespace_CreateFromDicts_Result.err">
+<td><h3 id="Namespace_CreateFromDicts_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#NamespaceError'>NamespaceError</a></code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
@@ -1327,7 +1479,7 @@ to a component. This is merely a limit for a single invocation of the
             <td></td>
         </tr>
         <tr id="MAX_NAMESPACE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=10">MAX_NAMESPACE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=11">MAX_NAMESPACE_COUNT</a></td>
                 <td>
                     <code>32</code>
                 </td>
