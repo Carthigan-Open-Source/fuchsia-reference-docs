@@ -1146,16 +1146,6 @@ drivers_documentation:
 - areas:
   - Bus
   - Platform
-  families: []
-  manufacturer: ''
-  models: []
-  name: platform-bus.proxy
-  path: //src/devices/bus/drivers/platform
-  short_description: Platform bus proxy driver
-  supported_system_configurations: []
-- areas:
-  - Bus
-  - Platform
   - Test
   families: []
   manufacturer: ''
