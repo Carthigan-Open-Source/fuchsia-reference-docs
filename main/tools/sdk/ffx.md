@@ -54,7 +54,6 @@ Built-in Commands:
   net-test-realm    Manage a running Network Test Realm
   agis              Agis Service
   assembly          Assemble images
-  audio             Interact with the audio subsystem.
   component         Discover and manage components
   coverage          Show coverage from test outputs
   driver            Support driver development workflows
