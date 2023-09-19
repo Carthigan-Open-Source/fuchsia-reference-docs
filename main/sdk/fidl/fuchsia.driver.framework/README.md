@@ -346,7 +346,7 @@ Keys must be unique.</p>
 
 ## **ENUMS**
 
-### CompositeNodeSpecError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CompositeNodeSpecError data-text="CompositeNodeSpecError"}
+### CompositeNodeSpecError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CompositeNodeSpecError data-text="CompositeNodeSpecError"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=50)*
@@ -400,7 +400,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### NodeError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NodeError data-text="NodeError"}
+### NodeError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NodeError data-text="NodeError"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=127)*
@@ -785,6 +785,14 @@ a driver host.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="CompositeNodeManager_AddSpec_Result.transport_err">
+<td><h3 id="CompositeNodeManager_AddSpec_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>transport_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### Driver_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Driver_Start_Result data-text="Driver_Start_Result"}
@@ -834,6 +842,14 @@ a driver host.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="NodeController_RequestBind_Result.transport_err">
+<td><h3 id="NodeController_RequestBind_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>transport_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
@@ -916,6 +932,14 @@ a driver host.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#NodeError'>NodeError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Node_AddChild_Result.transport_err">
+<td><h3 id="Node_AddChild_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>transport_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
