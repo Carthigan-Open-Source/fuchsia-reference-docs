@@ -526,7 +526,7 @@ output in things such as logging and trace events.</p>
 
 
 ## SessionListener {#SessionListener}
-*Defined in [fuchsia.ui.scenic/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=252)*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=251)*
 <p>Listens for events which occur within the session.</p>
 
 
