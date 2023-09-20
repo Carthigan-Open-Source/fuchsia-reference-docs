@@ -110,66 +110,6 @@ device based on value passed for the loopback flag.</p>
 </table>
 
 
-### SetSystemGain {#Audio.SetSystemGain}
-
-<p><b>DEPRECATED </b></p>
-
-
-#### Request {#Audio.SetSystemGain_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>gain_db</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-        </tr>
-</table>
-
-
-### SetSystemMute {#Audio.SetSystemMute}
-
-<p><b>DEPRECATED </b></p>
-
-
-#### Request {#Audio.SetSystemMute_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>muted</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr>
-</table>
-
-
-### SystemGainMuteChanged {#Audio.SystemGainMuteChanged}
-
-<p><b>DEPRECATED </b></p>
-
-
-
-#### Response {#Audio.SystemGainMuteChanged_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>gain_db</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>muted</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr>
-</table>
-
 ## AudioCapturer {#AudioCapturer}
 *Defined in [fuchsia.media/audio_capturer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_capturer.fidl;l=271)*
 <p>AudioCapturer</p>
@@ -1224,85 +1164,6 @@ render usages is set to Unity (0 db).</p>
         </tr>
 </table>
 
-
-### SetSystemGain {#AudioCore.SetSystemGain}
-
-<p>System Gain and Mute</p>
-<p>Fuchsia clients control the volume of individual audio streams via the
-fuchsia.media.audio.GainControl protocol. System Gain and Mute affect
-all audio output, and are controlled with methods that use the same
-concepts as GainControl, namely: independent gain and mute, with change
-notifications. Setting System Mute to true leads to the same outcome as
-setting System Gain to MUTED_GAIN_DB: all audio output across the system
-is silenced.</p>
-<p>Sets the systemwide gain in decibels. <code>gain_db</code> values are clamped to
-the range -160 db to 0 db, inclusive. This setting is applied to all
-audio output devices. Audio input devices are unaffected.
-Does not affect System Mute.</p>
-<p><b>DEPRECATED </b></p>
-
-
-#### Request {#AudioCore.SetSystemGain_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>gain_db</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-        </tr>
-</table>
-
-
-### SetSystemMute {#AudioCore.SetSystemMute}
-
-<p>Sets/clears the systemwide 'Mute' state for audio output devices.
-Audio input devices are unaffected. Changes to the System Mute state do
-not affect the value of System Gain.</p>
-<p><b>DEPRECATED </b></p>
-
-
-#### Request {#AudioCore.SetSystemMute_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>muted</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr>
-</table>
-
-
-### SystemGainMuteChanged {#AudioCore.SystemGainMuteChanged}
-
-<p>Provides current values for systemwide Gain and Mute. When a client
-connects to AudioCore, the system immediately sends that client a
-SystemGainMuteChanged event with the current system Gain|Mute settings.
-Subsequent events will be sent when these Gain|Mute values change.</p>
-<p><b>DEPRECATED </b></p>
-
-
-
-#### Response {#AudioCore.SystemGainMuteChanged_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>gain_db</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>muted</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr>
-</table>
 
 ## AudioDeviceEnumerator {#AudioDeviceEnumerator}
 *Defined in [fuchsia.media/audio_device_enumerator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_device_enumerator.fidl;l=39)*
@@ -5015,7 +4876,7 @@ Type: <code>uint32</code>
 ### AudioOutputRoutingPolicy [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioOutputRoutingPolicy data-text="AudioOutputRoutingPolicy"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=241)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=238)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -7543,7 +7404,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="MAX_PCM_CHANNEL_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=48">MAX_PCM_CHANNEL_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=44">MAX_PCM_CHANNEL_COUNT</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -7551,7 +7412,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="MAX_PCM_FRAMES_PER_SECOND">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=50">MAX_PCM_FRAMES_PER_SECOND</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=46">MAX_PCM_FRAMES_PER_SECOND</a></td>
                 <td>
                     <code>192000</code>
                 </td>
@@ -7639,7 +7500,7 @@ website.</p>
 </td>
         </tr>
         <tr id="MIN_PCM_CHANNEL_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=47">MIN_PCM_CHANNEL_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=43">MIN_PCM_CHANNEL_COUNT</a></td>
                 <td>
                     <code>1</code>
                 </td>
@@ -7648,7 +7509,7 @@ website.</p>
 </td>
         </tr>
         <tr id="MIN_PCM_FRAMES_PER_SECOND">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=49">MIN_PCM_FRAMES_PER_SECOND</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=45">MIN_PCM_FRAMES_PER_SECOND</a></td>
                 <td>
                     <code>1000</code>
                 </td>
