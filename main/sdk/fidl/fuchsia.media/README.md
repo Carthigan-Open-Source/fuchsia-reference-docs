@@ -1199,53 +1199,6 @@ render usages is set to Unity (0 db).</p>
 </table>
 
 
-### GetDefaultInputDevice {#AudioDeviceEnumerator.GetDefaultInputDevice}
-
-<p>Default Device</p>
-<p>Fetch the device ID of the current default input or output device, or
-<code>ZX_KOID_INVALID</code> if no such device exists.</p>
-<p><b>DEPRECATED </b></p>
-
-
-#### Request {#AudioDeviceEnumerator.GetDefaultInputDevice_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#AudioDeviceEnumerator.GetDefaultInputDevice_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>device_token</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-### GetDefaultOutputDevice {#AudioDeviceEnumerator.GetDefaultOutputDevice}
-
-<p><b>DEPRECATED </b></p>
-
-
-#### Request {#AudioDeviceEnumerator.GetDefaultOutputDevice_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#AudioDeviceEnumerator.GetDefaultOutputDevice_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>device_token</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
 ### GetDeviceGain {#AudioDeviceEnumerator.GetDeviceGain}
 
 <p>Gain/Mute/AGC control</p>
