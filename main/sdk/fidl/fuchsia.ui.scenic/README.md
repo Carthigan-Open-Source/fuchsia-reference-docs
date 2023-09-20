@@ -821,7 +821,7 @@ Optional.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="displayNotOwnedSignal">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=115">displayNotOwnedSignal</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=114">displayNotOwnedSignal</a></td>
                 <td>
                     <code>16777216</code>
                 </td>
@@ -829,7 +829,7 @@ Optional.</p>
             <td></td>
         </tr>
         <tr id="displayOwnedSignal">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=114">displayOwnedSignal</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=113">displayOwnedSignal</a></td>
                 <td>
                     <code>33554432</code>
                 </td>
