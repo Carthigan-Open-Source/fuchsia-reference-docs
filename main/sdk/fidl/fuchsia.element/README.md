@@ -130,7 +130,7 @@ previous request to complete, the connection will be closed.</p>
 </table>
 
 ## Controller {#Controller}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=84)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=80)*
 <p>An interface that gives clients of <code>Manager</code> (element proposers) control
 over the proposed element's lifecycle and annotations.</p>
 <h2>Lifecycle</h2>
@@ -578,7 +578,7 @@ Type: <code>uint32</code>
 ### ProposeElementError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ProposeElementError data-text="ProposeElementError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=67)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=63)*
 <p>Errors that can be returned when attempting to add elements to a session.</p>
 
 <table>
@@ -664,24 +664,6 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#Annotations'>Annotations</a></code>
             </td>
             <td><p>Initial annotations on the element. Required, but can be an empty vector.</p>
-</td>
-        </tr>
-        <tr id="Spec.">
-<td><h3 id="Spec." class="add-link hide-from-toc">3</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
-</td>
-        </tr>
-        <tr id="Spec.">
-<td><h3 id="Spec." class="add-link hide-from-toc">4</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 </td>
         </tr>
 </table>
