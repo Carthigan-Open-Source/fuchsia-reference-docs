@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## SysInfo {#SysInfo}
-*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=34)*
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=36)*
 
 
 ### GetBoardName {#SysInfo.GetBoardName}
@@ -128,11 +128,34 @@
         </tr>
 </table>
 
+### GetSerialNumber {#SysInfo.GetSerialNumber}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#SysInfo.GetSerialNumber_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#SysInfo.GetSerialNumber_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#SysInfo_GetSerialNumber_Result'>SysInfo_GetSerialNumber_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
 ### InterruptControllerInfo  {#InterruptControllerInfo data-text="InterruptControllerInfo"}
-*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=29)*
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=31)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -146,13 +169,28 @@
         </tr>
 </table>
 
+### SysInfo_GetSerialNumber_Response  {#SysInfo_GetSerialNumber_Response data-text="SysInfo_GetSerialNumber_Response"}
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=65)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="SysInfo_GetSerialNumber_Response.serial">
+            <td><code>serial</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 ## **ENUMS**
 
 ### InterruptControllerType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InterruptControllerType data-text="InterruptControllerType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=21)*
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=23)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
 <table>
@@ -186,6 +224,30 @@ Type: <code>uint32</code>
 
 
 
+## **UNIONS**
+
+### SysInfo_GetSerialNumber_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SysInfo_GetSerialNumber_Result data-text="SysInfo_GetSerialNumber_Result"}
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=65)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="SysInfo_GetSerialNumber_Result.response">
+<td><h3 id="SysInfo_GetSerialNumber_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#SysInfo_GetSerialNumber_Response'>SysInfo_GetSerialNumber_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SysInfo_GetSerialNumber_Result.err">
+<td><h3 id="SysInfo_GetSerialNumber_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 
 
 ## **CONSTANTS**
@@ -207,5 +269,14 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint8</code></td>
             <td></td>
+        </tr>
+        <tr id="SERIAL_NUMBER_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=12">SERIAL_NUMBER_LEN</a></td>
+                <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
 </table>
