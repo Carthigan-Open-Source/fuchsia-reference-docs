@@ -3668,28 +3668,6 @@ drivers_documentation:
   - Media
   - Audio
   families: []
-  manufacturer: Synaptics
-  models:
-  - AS370
-  name: as370-pdm-input
-  path: //src/media/audio/drivers/as370-pdm-input
-  short_description: Synaptics AS370 audio subsystem PDM input driver
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
-  families: []
-  manufacturer: Synaptics
-  models:
-  - AS370
-  name: as370-tdm-output
-  path: //src/media/audio/drivers/as370-tdm-output
-  short_description: Synaptics AS370 audio subsystem TDM output driver
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
-  families: []
   manufacturer: Realtek
   models:
   - Alc5514
