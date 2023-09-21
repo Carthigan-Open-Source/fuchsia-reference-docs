@@ -80,7 +80,6 @@ Built-in Commands:
                     visualize diagnostic
 tracing information from both userspace
                     processes and the Zircon kernel on a Fuchsia device.
-  triage            Analyze Logs and Inspect in snapshots to find problems.
   wlan              Developer tool for manipulating WLAN state.
   storage           Manage Fuchsia Filesystems
   guest             Manage guest operating systems
