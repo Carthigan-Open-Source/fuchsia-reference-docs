@@ -54,7 +54,7 @@ lifecycle hooks to the driver. The connection for this protocol is established t
 |DriverRegistration| defined in the <code>driver_symbols</code> library.</p>
 <p>Once the driver has closed its server end, the Driver Framework will initiate the shutdown
 of all dispatchers belonging to this driver.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
 
 
 ### Start {#Driver.Start}
