@@ -2959,16 +2959,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: crasher
-  path: //src/devices/tests/v2/restart-on-crash/driver
-  short_description: Driver Framework restart on crash integration test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: leaf
   path: //src/devices/tests/v2/runtime-dispatcher
   short_description: Driver Framework runtime dispatcher integration test leaf driver
