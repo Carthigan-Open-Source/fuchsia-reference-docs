@@ -10,7 +10,7 @@
 ## **STRUCTS**
 
 ### CapabilityRef  {#CapabilityRef data-text="CapabilityRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=48)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=50)*
 <p>A reference to a capability declared in this component.</p>
 
 <table>
@@ -26,7 +26,7 @@
 </table>
 
 ### ChildRef  {#ChildRef data-text="ChildRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=29)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=31)*
 <p>A reference to one of the component's child instances.</p>
 
 <table>
@@ -55,7 +55,7 @@ a component declaration. Optional.</p>
 </table>
 
 ### CollectionRef  {#CollectionRef data-text="CollectionRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=40)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=42)*
 <p>A reference to one of the component's collections.</p>
 
 <table>
@@ -102,13 +102,20 @@ a component declaration. Optional.</p>
 </table>
 
 ### DebugRef  {#DebugRef data-text="DebugRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=26)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=28)*
 <p>A reference to the environment's debug capabilities.</p>
 
 &lt;EMPTY&gt;
 
+### EnvironmentRef  {#EnvironmentRef data-text="EnvironmentRef"}
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=59)*
+<p>A reference to the environment.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+&lt;EMPTY&gt;
+
 ### FrameworkRef  {#FrameworkRef data-text="FrameworkRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=45)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=47)*
 <p>A reference to the component framework itself.</p>
 
 &lt;EMPTY&gt;
@@ -141,7 +148,7 @@ in FIDL declarations.</p>
 </table>
 
 ### ParentRef  {#ParentRef data-text="ParentRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=20)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=22)*
 <p>A reference to a component's parent instance.</p>
 
 &lt;EMPTY&gt;
@@ -196,13 +203,13 @@ in FIDL declarations.</p>
 </table>
 
 ### SelfRef  {#SelfRef data-text="SelfRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=23)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=25)*
 <p>A reference to the component itself.</p>
 
 &lt;EMPTY&gt;
 
 ### VoidRef  {#VoidRef data-text="VoidRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=53)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=55)*
 <p>A reference to an intentionally missing offer source.</p>
 
 &lt;EMPTY&gt;
@@ -1993,8 +2000,10 @@ https://fuchsia.dev/fuchsia-src/glossary#runner</p>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
-            <td><p>(Required) The name of the runner to use to run the component. Must
-match a <code>RunnerRegistration</code> in the component's environment.</p>
+            <td><p>The name of the runner to use to run the component. Must match a <code>RunnerRegistration</code> in the
+component's environment. If this value is not supplied, the component must 'use' a runner.
+If this value is supplied, the component may 'use' a runner, but it must be identical
+(matching name, from environment).</p>
 </td>
         </tr>
         <tr id="Program.info">
@@ -2290,7 +2299,7 @@ strategy.</p>
 ### UseDirectory  {#UseDirectory data-text="UseDirectory"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=97)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=99)*
 <p>Declares a directory used by a component, which was offered to it.</p>
 
 <table>
@@ -2378,7 +2387,7 @@ handle the capability's absence.</p>
 ### UseEventStream  {#UseEventStream data-text="UseEventStream"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=211)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=213)*
 <p>Declares an EventStream used by a component.</p>
 
 <table>
@@ -2455,7 +2464,7 @@ depends on the event stream type. Only supported for the
 ### UseProtocol  {#UseProtocol data-text="UseProtocol"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=63)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=65)*
 <p>Declares a protocol used by a component, which was offered to it.</p>
 <p>A protocol is a service with a single instance, provided by a single FIDL
 protocol.</p>
@@ -2523,10 +2532,41 @@ handle the capability's absence.</p>
         </tr>
 </table>
 
+### UseRunner  {#UseRunner data-text="UseRunner"}
+
+
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=248)*
+<p>Declares runner used by a component.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="UseRunner.source">
+<td><h3 id="UseRunner.source" class="add-link hide-from-toc">1</h3></td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>(Required) The provider of the runner relative to the component.
+Must be <code>parent</code>, <code>child</code>, <code>framework</code>, or <code>environment</code>.</p>
+</td>
+        </tr>
+        <tr id="UseRunner.source_name">
+<td><h3 id="UseRunner.source_name" class="add-link hide-from-toc">2</h3></td>
+            <td><code>source_name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>(Required) Name identifying the runner, by which it was presented to this
+component.</p>
+</td>
+        </tr>
+</table>
+
 ### UseService  {#UseService data-text="UseService"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=26)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=28)*
 <p>Declares a service used by a component, which was offered to it.</p>
 <p>To learn more about services, see:
 https://fuchsia.dev/fuchsia-src/glossary#service</p>
@@ -2597,7 +2637,7 @@ handle the capability's absence.</p>
 ### UseStorage  {#UseStorage data-text="UseStorage"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=138)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=140)*
 <p>Declares storage used by a component, which was offered to it.</p>
 
 <table>
@@ -3182,6 +3222,15 @@ component.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="Ref.environment">
+<td><h3 id="Ref.environment" class="add-link hide-from-toc">9</h3></td>
+            <td><code>environment</code></td>
+            <td>
+                <code><a class='link' href='#EnvironmentRef'>EnvironmentRef</a></code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### Use [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Use data-text="Use"}
@@ -3244,6 +3293,15 @@ component.</p>
                 <code><a class='link' href='#UseEventStream'>UseEventStream</a></code>
             </td>
             <td></td>
+        </tr>
+        <tr id="Use.runner">
+<td><h3 id="Use.runner" class="add-link hide-from-toc">8</h3></td>
+            <td><code>runner</code></td>
+            <td>
+                <code><a class='link' href='#UseRunner'>UseRunner</a></code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
 </table>
 
