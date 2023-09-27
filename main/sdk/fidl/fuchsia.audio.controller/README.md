@@ -106,7 +106,7 @@
 ### Play {#Player.Play}
 
 <p>Plays audio data from socket on either an <code>AudioRenderer</code> or on device ring buffer.
-Returns sockets for transmitting info back to stdout and stderr on host.</p>
+Return when all bytes have been read from the socket.</p>
 
 
 
@@ -232,6 +232,39 @@ Returns sockets containing audio data and errors back to host.</p>
 
 &lt;EMPTY&gt;
 
+
+## **ENUMS**
+
+### Error [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.audio.controller/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/types.fidl;l=8)*
+<p>Error Codes for fuchsia.audio.controller methods.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="Error.NOT_SUPPORTED">
+<td><h3 id="Error.NOT_SUPPORTED" class="add-link hide-from-toc">NOT_SUPPORTED</h3></td>
+            <td><code>1</code></td>
+            <td><p>The operation is not implemented, supported, or enabled.</p>
+</td>
+        </tr>
+        <tr id="Error.UNKNOWN_FATAL">
+<td><h3 id="Error.UNKNOWN_FATAL" class="add-link hide-from-toc">UNKNOWN_FATAL</h3></td>
+            <td><code>2</code></td>
+            <td><p>Some other problem occurred that cannot be classified using one of the
+more specific statuses. Future requests to this method will also fail.</p>
+</td>
+        </tr>
+        <tr id="Error.UNKNOWN_CAN_RETRY">
+<td><h3 id="Error.UNKNOWN_CAN_RETRY" class="add-link hide-from-toc">UNKNOWN_CAN_RETRY</h3></td>
+            <td><code>3</code></td>
+            <td><p>Some other problem occurred, but there is reason to
+believe this operation may succeed in the future.
+Client can retry this request.</p>
+</td>
+        </tr>
+</table>
 
 
 ## **TABLES**
@@ -434,13 +467,13 @@ whether it is an input or output device.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="PlayerPlayRequest.wav_socket">
-<td><h3 id="PlayerPlayRequest.wav_socket" class="add-link hide-from-toc">1</h3></td>
-            <td><code>wav_socket</code></td>
+        <tr id="PlayerPlayRequest.wav_source">
+<td><h3 id="PlayerPlayRequest.wav_source" class="add-link hide-from-toc">1</h3></td>
+            <td><code>wav_source</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
             </td>
-            <td><p>Socket for audio data. Should transmit entire file in WAV format.</p>
+            <td><p>Socket for the client to send audio data. Should transmit entire file in WAV format.</p>
 <p>Required.</p>
 </td>
         </tr>
@@ -461,7 +494,8 @@ whether it is an input or output device.</p>
                 <code><a class='link' href='#GainSettings'>GainSettings</a></code>
             </td>
             <td><p>Play settings.</p>
-<p>Required.</p>
+<p>Optional. If not specified, use unity gain unmuted, and no other gain
+processing enabled.</p>
 </td>
         </tr>
 </table>
@@ -469,28 +503,17 @@ whether it is an input or output device.</p>
 ### Player_Play_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Player_Play_Response data-text="Player_Play_Response"}
 
 
-*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=72)*
+*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=73)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="Player_Play_Response.stdout">
-<td><h3 id="Player_Play_Response.stdout" class="add-link hide-from-toc">1</h3></td>
-            <td><code>stdout</code></td>
+        <tr id="Player_Play_Response.bytes_processed">
+<td><h3 id="Player_Play_Response.bytes_processed" class="add-link hide-from-toc">1</h3></td>
+            <td><code>bytes_processed</code></td>
             <td>
-                <code>handle&lt;socket&gt;</code>
+                <code>uint64</code>
             </td>
-            <td><p>Information from daemon component for ffx plugin to display.</p>
-<p>Required.</p>
-</td>
-        </tr>
-        <tr id="Player_Play_Response.stderr">
-<td><h3 id="Player_Play_Response.stderr" class="add-link hide-from-toc">2</h3></td>
-            <td><code>stderr</code></td>
-            <td>
-                <code>handle&lt;socket&gt;</code>
-            </td>
-            <td><p>Errors from daemon component for ffx plugin to display.</p>
-<p>Required.</p>
+            <td><p>Total number of bytes sent to destination.</p>
 </td>
         </tr>
 </table>
@@ -932,7 +955,7 @@ monotonic clock.</p>
 </table>
 
 ### Player_Play_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Player_Play_Result data-text="Player_Play_Result"}
-*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=72)*
+*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=73)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Player_Play_Result.response">
@@ -947,7 +970,7 @@ monotonic clock.</p>
 <td><h3 id="Player_Play_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='#Error'>Error</a></code>
             </td>
             <td></td>
         </tr>
