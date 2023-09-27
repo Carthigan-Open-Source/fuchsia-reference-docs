@@ -832,8 +832,9 @@ Returns successfully even if some errors happen during the deletion progress.</p
 
 ### DeleteComponentStorage {#StorageAdmin.DeleteComponentStorage}
 
-<p>Deletes the contents of the storage for this component. Does not delete the component's
-subdirectory itself from the backing directory.</p>
+<p>Deletes the contents of the storage for this component. The moniker can be a regular
+moniker (ie, &quot;foo/bar&quot;) or a moniker with internal instance IDs (unusual, ie, &quot;foo:0/bar:0&quot;).
+Preserves the component's subdirectory itself within the storage backing directory.</p>
 
 
 
@@ -1002,7 +1003,7 @@ the storage if it hasn't been already.</p>
 </table>
 
 ## StorageIterator {#StorageIterator}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=90)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=91)*
 <p>An iterator protocol for returning a set of components using a storage capability. See
 |StorageAdmin.ListStorageInRealm| for more information.</p>
 
@@ -1279,12 +1280,12 @@ from it.</p>
 </table>
 
 ### StorageAdmin_DeleteAllStorageContents_Response  {#StorageAdmin_DeleteAllStorageContents_Response data-text="StorageAdmin_DeleteAllStorageContents_Response"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=85)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=86)*
 
 &lt;EMPTY&gt;
 
 ### StorageAdmin_DeleteComponentStorage_Response  {#StorageAdmin_DeleteComponentStorage_Response data-text="StorageAdmin_DeleteComponentStorage_Response"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=76)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=77)*
 
 &lt;EMPTY&gt;
 
@@ -2234,7 +2235,7 @@ including the collection name.</p>
 ### StorageStatus  {#StorageStatus data-text="StorageStatus"}
 
 
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=100)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=101)*
 <p>Metadata about status of the storage</p>
 
 <table>
@@ -2672,7 +2673,7 @@ including the collection name.</p>
 </table>
 
 ### StorageAdmin_DeleteAllStorageContents_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_DeleteAllStorageContents_Result data-text="StorageAdmin_DeleteAllStorageContents_Result"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=85)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=86)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StorageAdmin_DeleteAllStorageContents_Result.response">
@@ -2694,7 +2695,7 @@ including the collection name.</p>
 </table>
 
 ### StorageAdmin_DeleteComponentStorage_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_DeleteComponentStorage_Result data-text="StorageAdmin_DeleteComponentStorage_Result"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=76)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=77)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StorageAdmin_DeleteComponentStorage_Result.response">
@@ -2716,7 +2717,7 @@ including the collection name.</p>
 </table>
 
 ### StorageAdmin_GetStatus_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_GetStatus_Result data-text="StorageAdmin_GetStatus_Result"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=79)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=80)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StorageAdmin_GetStatus_Result.response">
