@@ -121,7 +121,7 @@ a component declaration. Optional.</p>
 &lt;EMPTY&gt;
 
 ### NameMapping  {#NameMapping data-text="NameMapping"}
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=40)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=42)*
 <p>Type used to create a mapping between 2 names. Used to rename service or component instances
 in FIDL declarations.</p>
 
@@ -248,7 +248,7 @@ that are passed to <code>CreateChild</code> at runtime.</p>
 ### Availability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Availability data-text="Availability"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=55)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=57)*
 <p>Describes the expected availability of the capability.</p>
 <p>Some capabilities may not be present on all system configurations. In those
 cases, the availability will be declared as <code>OPTIONAL</code> along the chains of
@@ -365,7 +365,7 @@ Type: <code>uint32</code>
 ### DependencyType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DependencyType data-text="DependencyType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=25)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=27)*
 <p>Describes the type of dependency implied by the capability.</p>
 
 <table>
@@ -485,7 +485,7 @@ started by binding to it.</p>
 ### StorageId [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StorageId data-text="StorageId"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=97)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=99)*
 <p>Declares which identifier to use to key a component's isolated storage
 directory.</p>
 
@@ -987,10 +987,52 @@ itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</
         </tr>
 </table>
 
+### Dictionary  {#Dictionary data-text="Dictionary"}
+
+
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=169)*
+<p>Declares a dictionary capability.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Dictionary.name">
+<td><h3 id="Dictionary.name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>(Required) The name of this dictionary.</p>
+<p>Must be unique among built-in capabilities.</p>
+</td>
+        </tr>
+        <tr id="Dictionary.source">
+<td><h3 id="Dictionary.source" class="add-link hide-from-toc">2</h3></td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>(Required) Source of the contents used to initialize the dictionary.
+Must be <code>void</code>, <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+</td>
+        </tr>
+        <tr id="Dictionary.source_dictionary">
+<td><h3 id="Dictionary.source_dictionary" class="add-link hide-from-toc">3</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code><a class='link' href='#dictionary_path'>dictionary_path</a></code>
+            </td>
+            <td><p>(Optional) Path in a dictionary provided by <code>ref</code> which contains the contents
+that will be used to initialize the dictionary.</p>
+<p>This must be set iff <code>source</code> is not <code>void</code>.</p>
+</td>
+        </tr>
+</table>
+
 ### Directory  {#Directory data-text="Directory"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=56)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=58)*
 <p>Declares a directory capability backed by this component.</p>
 <p>To learn more about directories, see:
 https://fuchsia.dev/fuchsia-src/glossary#directory</p>
@@ -1110,7 +1152,7 @@ stop before it is killed. Required if this environment <code>extends</code> from
 ### EventStream  {#EventStream data-text="EventStream"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=157)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=159)*
 <p>Declares an event_stream capability</p>
 <p>This type cannot be used in <code>fuchsia.component.decl.Component</code>. It is only
 used for the framework's built-in capabilities declared in
@@ -1150,10 +1192,92 @@ used for the framework's built-in capabilities declared in
         </tr>
 </table>
 
+### ExposeDictionary  {#ExposeDictionary data-text="ExposeDictionary"}
+
+
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=247)*
+<p>Declares a dictionary exposed to a component's containing realm, such as
+a dictionary exposed by the component or one of its children at runtime.</p>
+<p>To learn more about dictionarys, see:
+https://fuchsia.dev/fuchsia-src/glossary#dictionary</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ExposeDictionary.source">
+<td><h3 id="ExposeDictionary.source" class="add-link hide-from-toc">1</h3></td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>(Required) The provider of the capability relative to the component
+itself. Must be <code>self</code> or <code>child</code>, or <code>void</code>. If set to <code>void</code>, then the
+target must expose, offer, or use the capability with <code>OPTIONAL</code> or
+<code>TRANSITIONAL</code> availability.</p>
+</td>
+        </tr>
+        <tr id="ExposeDictionary.source_name">
+<td><h3 id="ExposeDictionary.source_name" class="add-link hide-from-toc">2</h3></td>
+            <td><code>source_name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>(Required) Name identifying the dictionary, by which it was presented to
+this component.</p>
+</td>
+        </tr>
+        <tr id="ExposeDictionary.target">
+<td><h3 id="ExposeDictionary.target" class="add-link hide-from-toc">3</h3></td>
+            <td><code>target</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>(Required) The destination to which the dictionary is exposed: either the
+component's realm or the framework.</p>
+</td>
+        </tr>
+        <tr id="ExposeDictionary.target_name">
+<td><h3 id="ExposeDictionary.target_name" class="add-link hide-from-toc">4</h3></td>
+            <td><code>target_name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>(Required) The name by which the capability is being exposed.</p>
+</td>
+        </tr>
+        <tr id="ExposeDictionary.availability">
+<td><h3 id="ExposeDictionary.availability" class="add-link hide-from-toc">5</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+See <a class='link' href='#Availability'>Availability</a>.</p>
+</td>
+        </tr>
+        <tr id="ExposeDictionary.source_dictionary">
+<td><h3 id="ExposeDictionary.source_dictionary" class="add-link hide-from-toc">6</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>(Optional) Path in a dictionary offered by <code>ref</code> which contains <code>source_name</code>.
+If this field is absent, <code>source_name</code> identifies a capability directly routed
+by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside a
+dictionary. The name of the top-level dictionary is given by the first path
+segment of <code>source_dictionary</code>, and <code>source</code> is expected to route a
+dictionary capability with this name. The rest of the path (possibly empty)
+represents the path to a dictionary nested in the top-level dictionary which
+is expected to contain <code>source_name</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+</table>
+
 ### ExposeDirectory  {#ExposeDirectory data-text="ExposeDirectory"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=81)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=101)*
 <p>Declares a directory exposed to a component's containing realm, such as a
 directory exposed by the component or one of its children at runtime.</p>
 
@@ -1231,12 +1355,29 @@ See <a class='link' href='#Availability'>Availability</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
         </tr>
+        <tr id="ExposeDirectory.source_dictionary">
+<td><h3 id="ExposeDirectory.source_dictionary" class="add-link hide-from-toc">8</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>(Optional) Path in a dictionary offered by <code>ref</code> which contains <code>source_name</code>.
+If this field is absent, <code>source_name</code> identifies a capability directly routed
+by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside a
+dictionary. The name of the top-level dictionary is given by the first path
+segment of <code>source_dictionary</code>, and <code>source</code> is expected to route a
+dictionary capability with this name. The rest of the path (possibly empty)
+represents the path to a dictionary nested in the top-level dictionary which
+is expected to contain <code>source_name</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### ExposeProtocol  {#ExposeProtocol data-text="ExposeProtocol"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=55)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=64)*
 <p>Declares a protocol exposed to a component's containing realm, such as
 a protocol exposed by the component or one of its children at runtime.</p>
 <p>To learn more about protocols, see:
@@ -1296,12 +1437,29 @@ See <a class='link' href='#Availability'>Availability</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
         </tr>
+        <tr id="ExposeProtocol.source_dictionary">
+<td><h3 id="ExposeProtocol.source_dictionary" class="add-link hide-from-toc">6</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>(Optional) Path in a dictionary offered by <code>ref</code> which contains <code>source_name</code>.
+If this field is absent, <code>source_name</code> identifies a capability directly routed
+by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside a
+dictionary. The name of the top-level dictionary is given by the first path
+segment of <code>source_dictionary</code>, and <code>source</code> is expected to route a
+dictionary capability with this name. The rest of the path (possibly empty)
+represents the path to a dictionary nested in the top-level dictionary which
+is expected to contain <code>source_name</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### ExposeResolver  {#ExposeResolver data-text="ExposeResolver"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=139)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=181)*
 <p>Declares a resolver exposed to a component's containing realm, such as a
 resolver exposed by the component or one of its children at runtime.</p>
 
@@ -1345,12 +1503,37 @@ component.</p>
             <td><p>(Required) The name by which the capability is being exposed.</p>
 </td>
         </tr>
+        <tr id="ExposeResolver.">
+<td><h3 id="ExposeResolver." class="add-link hide-from-toc">5</h3></td>
+            <td><code>RESERVED</code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ExposeResolver.source_dictionary">
+<td><h3 id="ExposeResolver.source_dictionary" class="add-link hide-from-toc">6</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>(Optional) Path in a dictionary offered by <code>ref</code> which contains <code>source_name</code>.
+If this field is absent, <code>source_name</code> identifies a capability directly routed
+by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside a
+dictionary. The name of the top-level dictionary is given by the first path
+segment of <code>source_dictionary</code>, and <code>source</code> is expected to route a
+dictionary capability with this name. The rest of the path (possibly empty)
+represents the path to a dictionary nested in the top-level dictionary which
+is expected to contain <code>source_name</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### ExposeRunner  {#ExposeRunner data-text="ExposeRunner"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=115)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=146)*
 <p>Declares a runner exposed to a component's containing realm, such as a
 runner exposed by the component or one of its children at runtime.</p>
 
@@ -1395,12 +1578,37 @@ component's realm or the framework.</p>
             <td><p>(Required) The name by which the capability is being exposed.</p>
 </td>
         </tr>
+        <tr id="ExposeRunner.">
+<td><h3 id="ExposeRunner." class="add-link hide-from-toc">5</h3></td>
+            <td><code>RESERVED</code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ExposeRunner.source_dictionary">
+<td><h3 id="ExposeRunner.source_dictionary" class="add-link hide-from-toc">6</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>(Optional) Path in a dictionary offered by <code>ref</code> which contains <code>source_name</code>.
+If this field is absent, <code>source_name</code> identifies a capability directly routed
+by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside a
+dictionary. The name of the top-level dictionary is given by the first path
+segment of <code>source_dictionary</code>, and <code>source</code> is expected to route a
+dictionary capability with this name. The rest of the path (possibly empty)
+represents the path to a dictionary nested in the top-level dictionary which
+is expected to contain <code>source_name</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### ExposeService  {#ExposeService data-text="ExposeService"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=26)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=28)*
 <p>Declares a service exposed to a component's containing realm, such as a
 service exposed by the component or one of its children at runtime.</p>
 <p>To learn more about services, see:
@@ -1460,12 +1668,118 @@ See <a class='link' href='#Availability'>Availability</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
         </tr>
+        <tr id="ExposeService.source_dictionary">
+<td><h3 id="ExposeService.source_dictionary" class="add-link hide-from-toc">6</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>(Optional) Path in a dictionary provided by <code>source</code> which contains <code>source_name</code>.
+If this field is absent, <code>source_name</code> identifies a capability directly routed
+by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
+dictionary.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+</table>
+
+### OfferDictionary  {#OfferDictionary data-text="OfferDictionary"}
+
+
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=400)*
+<p>Declares a dictionary offered by a component to one of its children,
+which may have been offered by the component's containing realm, the
+component itself, or one of its other children.</p>
+<p>To learn more about dictionaries, see:
+https://fuchsia.dev/fuchsia-src/glossary#dictionary</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="OfferDictionary.source">
+<td><h3 id="OfferDictionary.source" class="add-link hide-from-toc">1</h3></td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>(Required) The provider of the capability relative to the component
+itself. Must be <code>parent</code>, <code>self</code>, <code>child</code>, or <code>void</code>.
+If set to <code>void</code>, then the target must offer or use the capability with
+<code>OPTIONAL</code> or <code>TRANSITIONAL</code> availability.</p>
+</td>
+        </tr>
+        <tr id="OfferDictionary.source_name">
+<td><h3 id="OfferDictionary.source_name" class="add-link hide-from-toc">2</h3></td>
+            <td><code>source_name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>(Required) Name identifying the dictionary being offered.</p>
+</td>
+        </tr>
+        <tr id="OfferDictionary.target">
+<td><h3 id="OfferDictionary.target" class="add-link hide-from-toc">3</h3></td>
+            <td><code>target</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>(Required) Reference to the target. Must be <code>child</code>, <code>collection</code>, or
+a dictionary <code>capability</code>.</p>
+</td>
+        </tr>
+        <tr id="OfferDictionary.target_name">
+<td><h3 id="OfferDictionary.target_name" class="add-link hide-from-toc">4</h3></td>
+            <td><code>target_name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>(Required) The name by which the capability is being offered.</p>
+</td>
+        </tr>
+        <tr id="OfferDictionary.dependency_type">
+<td><h3 id="OfferDictionary.dependency_type" class="add-link hide-from-toc">5</h3></td>
+            <td><code>dependency_type</code></td>
+            <td>
+                <code><a class='link' href='#DependencyType'>DependencyType</a></code>
+            </td>
+            <td><p>(Required) The dependency type this offer represents. A component which
+receives a weak offer must support the offered capability being
+unavailable at any point.</p>
+</td>
+        </tr>
+        <tr id="OfferDictionary.availability">
+<td><h3 id="OfferDictionary.availability" class="add-link hide-from-toc">6</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+If set to <code>required</code>, the target may use or offer the capability with
+either <code>required</code> or <code>optional</code> availability. If set to <code>optional</code>, the
+target must use or offer the capability with <code>optional</code> availability.
+The <code>same_as_target</code> value causes this offer's availability to match the
+availability set in the target.</p>
+</td>
+        </tr>
+        <tr id="OfferDictionary.source_dictionary">
+<td><h3 id="OfferDictionary.source_dictionary" class="add-link hide-from-toc">7</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code><a class='link' href='#dictionary_path'>dictionary_path</a></code>
+            </td>
+            <td><p>(Optional) Path in a dictionary provided by <code>source</code> which contains <code>source_name</code>.
+If this field is absent, <code>source_name</code> identifies a capability directly routed
+by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
+dictionary.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### OfferDirectory  {#OfferDirectory data-text="OfferDirectory"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=174)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=193)*
 <p>Declares a directory offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component
 itself, or one of its other children.</p>
@@ -1479,8 +1793,8 @@ itself, or one of its other children.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>(Required) The provider of the capability relative to the component
-itself. Must be <code>parent</code>, <code>self</code>, <code>child</code>, <code>framework</code>, or <code>void</code>. If
-set to <code>void</code>, then the target must offer or use the capability with
+itself. Must be <code>parent</code>, <code>self</code>, <code>child</code>, or <code>void</code>.
+If set to <code>void</code>, then the target must offer or use the capability with
 <code>OPTIONAL</code> or <code>TRANSITIONAL</code> availability.</p>
 </td>
         </tr>
@@ -1499,8 +1813,8 @@ set to <code>void</code>, then the target must offer or use the capability with
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>(Required) Reference to the target of the capability. Must be <code>child</code> or
-<code>collection</code>.</p>
+            <td><p>(Required) Reference to the target. Must be <code>child</code>, <code>collection</code>, or
+a dictionary <code>capability</code>.</p>
 </td>
         </tr>
         <tr id="OfferDirectory.target_name">
@@ -1557,12 +1871,25 @@ The <code>same_as_target</code> value causes this offer's availability to match 
 availability set in the target.</p>
 </td>
         </tr>
+        <tr id="OfferDirectory.source_dictionary">
+<td><h3 id="OfferDirectory.source_dictionary" class="add-link hide-from-toc">9</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code><a class='link' href='#dictionary_path'>dictionary_path</a></code>
+            </td>
+            <td><p>(Optional) Path in a dictionary provided by <code>source</code> which contains <code>source_name</code>.
+If this field is absent, <code>source_name</code> identifies a capability directly routed
+by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
+dictionary.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### OfferEventStream  {#OfferEventStream data-text="OfferEventStream"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=312)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=356)*
 <p>Declares an event stream offered by a component.</p>
 
 <table>
@@ -1646,7 +1973,7 @@ availability set in the target.</p>
 ### OfferProtocol  {#OfferProtocol data-text="OfferProtocol"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=141)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=152)*
 <p>Declares a protocol offered by a component to one of its children,
 which may have been offered by the component's containing realm, the
 component itself, or one of its other children.</p>
@@ -1662,8 +1989,8 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>(Required) The provider of the capability relative to the component
-itself. Must be <code>parent</code>, <code>self</code>, <code>child</code>, <code>framework</code>, or <code>void</code>. If
-set to <code>void</code>, then the target must offer or use the capability with
+itself. Must be <code>parent</code>, <code>self</code>, <code>child</code>, or <code>void</code>.
+If set to <code>void</code>, then the target must offer or use the capability with
 <code>OPTIONAL</code> or <code>TRANSITIONAL</code> availability.</p>
 </td>
         </tr>
@@ -1682,7 +2009,8 @@ set to <code>void</code>, then the target must offer or use the capability with
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>(Required) Reference to the target. Must be <code>child</code> or <code>collection</code>.</p>
+            <td><p>(Required) Reference to the target. Must be <code>child</code>, <code>collection</code>, or
+a dictionary <code>capability</code>.</p>
 </td>
         </tr>
         <tr id="OfferProtocol.target_name">
@@ -1719,12 +2047,25 @@ The <code>same_as_target</code> value causes this offer's availability to match 
 availability set in the target.</p>
 </td>
         </tr>
+        <tr id="OfferProtocol.source_dictionary">
+<td><h3 id="OfferProtocol.source_dictionary" class="add-link hide-from-toc">7</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code><a class='link' href='#dictionary_path'>dictionary_path</a></code>
+            </td>
+            <td><p>(Optional) Path in a dictionary provided by <code>source</code> which contains <code>source_name</code>.
+If this field is absent, <code>source_name</code> identifies a capability directly routed
+by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
+dictionary.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### OfferResolver  {#OfferResolver data-text="OfferResolver"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=264)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=299)*
 <p>Declares a resolver capability offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
@@ -1738,7 +2079,9 @@ or one of its other children.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>(Required) The provider of the capability relative to the component
-itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+itself. Must be <code>parent</code>, <code>self</code>, <code>child</code>, or <code>void</code>.
+If set to <code>void</code>, then the target must offer or use the capability with
+<code>OPTIONAL</code> or <code>TRANSITIONAL</code> availability.</p>
 </td>
         </tr>
         <tr id="OfferResolver.source_name">
@@ -1756,8 +2099,8 @@ itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>(Required) Reference to the target of the capability. Must be <code>child</code> or
-<code>collection</code>.</p>
+            <td><p>(Required) Reference to the target. Must be <code>child</code>, <code>collection</code>, or
+a dictionary <code>capability</code>.</p>
 </td>
         </tr>
         <tr id="OfferResolver.target_name">
@@ -1769,12 +2112,25 @@ itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</
             <td><p>(Required) Name under which the capability is being offered.</p>
 </td>
         </tr>
+        <tr id="OfferResolver.source_dictionary">
+<td><h3 id="OfferResolver.source_dictionary" class="add-link hide-from-toc">5</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code><a class='link' href='#dictionary_path'>dictionary_path</a></code>
+            </td>
+            <td><p>(Optional) Path in a dictionary provided by <code>source</code> which contains <code>source_name</code>.
+If this field is absent, <code>source_name</code> identifies a capability directly routed
+by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
+dictionary.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### OfferRunner  {#OfferRunner data-text="OfferRunner"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=245)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=271)*
 <p>Declares a runner offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
@@ -1788,7 +2144,9 @@ or one of its other children.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>(Required) The provider of the capability relative to the component
-itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+itself. Must be <code>parent</code>, <code>self</code>, <code>child</code>, or <code>void</code>.
+If set to <code>void</code>, then the target must offer or use the capability with
+<code>OPTIONAL</code> or <code>TRANSITIONAL</code> availability.</p>
 </td>
         </tr>
         <tr id="OfferRunner.source_name">
@@ -1806,8 +2164,8 @@ itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>(Required) Reference to the target of the capability. Must be <code>child</code> or
-<code>collection</code>.</p>
+            <td><p>(Required) Reference to the target. Must be <code>child</code>, <code>collection</code>, or
+a dictionary <code>capability</code>.</p>
 </td>
         </tr>
         <tr id="OfferRunner.target_name">
@@ -1819,12 +2177,25 @@ itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</
             <td><p>(Required) Name under which the capability is being offered.</p>
 </td>
         </tr>
+        <tr id="OfferRunner.source_dictionary">
+<td><h3 id="OfferRunner.source_dictionary" class="add-link hide-from-toc">5</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code><a class='link' href='#dictionary_path'>dictionary_path</a></code>
+            </td>
+            <td><p>(Optional) Path in a dictionary provided by <code>source</code> which contains <code>source_name</code>.
+If this field is absent, <code>source_name</code> identifies a capability directly routed
+by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
+dictionary.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### OfferService  {#OfferService data-text="OfferService"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=92)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=94)*
 <p>Declares a service offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
@@ -1840,9 +2211,9 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>(Required) The provider of the capability relative to the component
-itself. Must be <code>parent</code>, <code>self</code>, <code>child</code>, or <code>void</code>. If set to <code>void</code>,
-then the target must offer or use the capability with <code>OPTIONAL</code> or
-<code>TRANSITIONAL</code> availability.</p>
+itself. Must be <code>parent</code>, <code>self</code>, <code>child</code>, or <code>void</code>.
+If set to <code>void</code>, then the target must offer or use the capability with
+<code>OPTIONAL</code> or <code>TRANSITIONAL</code> availability.</p>
 </td>
         </tr>
         <tr id="OfferService.source_name">
@@ -1860,7 +2231,8 @@ then the target must offer or use the capability with <code>OPTIONAL</code> or
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>(Required) Reference to the target. Must be <code>child</code> or <code>collection</code>.</p>
+            <td><p>(Required) Reference to the target. Must be <code>child</code>, <code>collection</code>, or
+a dictionary <code>capability</code>.</p>
 </td>
         </tr>
         <tr id="OfferService.target_name">
@@ -1892,12 +2264,13 @@ service are offered.</p>
             </td>
             <td><p>(Optional) The list of allowlisted instances to be offered, with
 renames.</p>
-<p>If this is provided, the set of instances in the target service will be
-restricted to the instances in this list, renaming <code>source_name</code> to
-<code>target_name</code>.</p>
-<p>If set, <code>source_instance_filter</code>, will further restrict the set of
-instances to those whose <code>target_name</code> appears in that list. There is
-generally no reason to set both, but we support it for compatibility.</p>
+<p>If this is set and nonempty, the set of instances in the target service
+will be restricted to the instances in this list, renaming <code>source_name</code>
+to <code>target_name</code>.</p>
+<p>If it is set and nonempty, <code>source_instance_filter</code> will further
+restrict the set of instances to those whose <code>target_name</code> appears in
+that list. There is generally no reason to set both, but we support it
+for compatibility.</p>
 </td>
         </tr>
         <tr id="OfferService.availability">
@@ -1914,12 +2287,25 @@ The <code>same_as_target</code> value causes this offer's availability to match 
 availability set in the target.</p>
 </td>
         </tr>
+        <tr id="OfferService.source_dictionary">
+<td><h3 id="OfferService.source_dictionary" class="add-link hide-from-toc">8</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code><a class='link' href='#dictionary_path'>dictionary_path</a></code>
+            </td>
+            <td><p>(Optional) Path in a dictionary provided by <code>source</code> which contains <code>source_name</code>.
+If this field is absent, <code>source_name</code> identifies a capability directly routed
+by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
+dictionary.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### OfferStorage  {#OfferStorage data-text="OfferStorage"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=216)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=242)*
 <p>Declares a storage capability offered by a component to one of its children,
 such as meta storage offered by the component's containing realm or cache
 storage offered by the component itself.</p>
@@ -1942,9 +2328,9 @@ storage offered by the component itself.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>(Required) The provider of the capability relative to the component
-itself. Must be <code>parent</code>, <code>storage</code>, or <code>void</code>. If set to <code>void</code>, then
-the target must offer or use the capability with <code>OPTIONAL</code> or
-<code>TRANSITIONAL</code> availability.</p>
+itself. Must be <code>parent</code>, <code>self</code>, <code>child</code>, or <code>void</code>.
+If set to <code>void</code>, then the target must offer or use the capability with
+<code>OPTIONAL</code> or <code>TRANSITIONAL</code> availability.</p>
 </td>
         </tr>
         <tr id="OfferStorage.target">
@@ -1953,8 +2339,8 @@ the target must offer or use the capability with <code>OPTIONAL</code> or
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>(Required) Reference to the target of the capability. Must be <code>child</code> or
-<code>collection</code>.</p>
+            <td><p>(Required) Reference to the target. Must be <code>child</code>, <code>collection</code>, or
+a dictionary <code>capability</code>.</p>
 </td>
         </tr>
         <tr id="OfferStorage.target_name">
@@ -2029,7 +2415,7 @@ vector.</li>
 ### Protocol  {#Protocol data-text="Protocol"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=41)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=43)*
 <p>Declares a protocol capability backed by this component.</p>
 <p>To learn more about protocols, see:
 https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
@@ -2061,7 +2447,7 @@ directory.</p>
 ### Resolver  {#Resolver data-text="Resolver"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=126)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=128)*
 <p>Declares a resolver which is responsible for resolving component URLs to
 actual components. See <code>fuchsia.component.resolution.Resolver</code> for the
 protocol resolvers are expected to implement.</p>
@@ -2135,7 +2521,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
 ### Runner  {#Runner data-text="Runner"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=110)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=112)*
 <p>Declares a runner capability backed by a service.</p>
 
 <table>
@@ -2206,7 +2592,7 @@ environment.</p>
 ### Service  {#Service data-text="Service"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=26)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=28)*
 <p>Declares a service capability backed by this component.</p>
 <p>To learn more about services, see:
 https://fuchsia.dev/fuchsia-src/glossary#service</p>
@@ -2238,7 +2624,7 @@ directory.</p>
 ### Storage  {#Storage data-text="Storage"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=73)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=75)*
 <p>Declares a storage capability backed by a directory from which data, cache,
 or meta storage can be offered.</p>
 
@@ -2299,7 +2685,7 @@ strategy.</p>
 ### UseDirectory  {#UseDirectory data-text="UseDirectory"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=99)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=111)*
 <p>Declares a directory used by a component, which was offered to it.</p>
 
 <table>
@@ -2311,8 +2697,7 @@ strategy.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>(Required) The provider of the directory relative to the component
-itself. Must be <code>parent</code>, <code>framework</code>, or <code>child</code>. If the availability
-is set to <code>optional</code>, then this must be set to <code>parent</code>.</p>
+itself. Must be <code>parent</code>, <code>framework</code>,  or <code>child</code>.</p>
 </td>
         </tr>
         <tr id="UseDirectory.source_name">
@@ -2382,12 +2767,25 @@ capability is not provided. If set to <code>optional</code>, the component can
 handle the capability's absence.</p>
 </td>
         </tr>
+        <tr id="UseDirectory.source_dictionary">
+<td><h3 id="UseDirectory.source_dictionary" class="add-link hide-from-toc">8</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code><a class='link' href='#dictionary_path'>dictionary_path</a></code>
+            </td>
+            <td><p>(Optional) Path in a dictionary provided by <code>source</code> which contains <code>source_name</code>.
+If this field is absent, <code>source_name</code> identifies a capability directly routed
+by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
+dictionary.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### UseEventStream  {#UseEventStream data-text="UseEventStream"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=213)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=230)*
 <p>Declares an EventStream used by a component.</p>
 
 <table>
@@ -2407,9 +2805,7 @@ handle the capability's absence.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>(Required) The provider of the event. Must be <code>parent</code>, <code>framework</code>, or <code>child</code>. If
-the availability is set to <code>optional</code>, then this must be set to
-<code>parent</code>.</p>
+            <td><p>(Required) The provider of the event. Must be <code>parent</code>, <code>framework</code>, or <code>child</code>.</p>
 </td>
         </tr>
         <tr id="UseEventStream.scope">
@@ -2464,7 +2860,7 @@ depends on the event stream type. Only supported for the
 ### UseProtocol  {#UseProtocol data-text="UseProtocol"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=65)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=71)*
 <p>Declares a protocol used by a component, which was offered to it.</p>
 <p>A protocol is a service with a single instance, provided by a single FIDL
 protocol.</p>
@@ -2477,9 +2873,8 @@ protocol.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>(Required) The provider of the protocol relative to the component itself.
-Must be <code>parent</code>, <code>framework</code>, <code>debug</code>, <code>capability</code>, or <code>child</code>. If the
-availability is set to <code>optional</code>, then this must be set to <code>parent</code>.</p>
+            <td><p>(Required) The provider of the protocol relative to the component
+itself. Must be <code>parent</code>, <code>framework</code>, <code>debug</code>, <code>capability</code> or <code>child</code>.</p>
 </td>
         </tr>
         <tr id="UseProtocol.source_name">
@@ -2530,12 +2925,25 @@ capability is not provided. If set to <code>optional</code>, the component can
 handle the capability's absence.</p>
 </td>
         </tr>
+        <tr id="UseProtocol.source_dictionary">
+<td><h3 id="UseProtocol.source_dictionary" class="add-link hide-from-toc">6</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code><a class='link' href='#dictionary_path'>dictionary_path</a></code>
+            </td>
+            <td><p>(Optional) Path in a dictionary provided by <code>source</code> which contains <code>source_name</code>.
+If this field is absent, <code>source_name</code> identifies a capability directly routed
+by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
+dictionary.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### UseRunner  {#UseRunner data-text="UseRunner"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=248)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=263)*
 <p>Declares runner used by a component.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -2561,6 +2969,19 @@ Must be <code>parent</code>, <code>child</code>, <code>framework</code>, or <cod
 component.</p>
 </td>
         </tr>
+        <tr id="UseRunner.source_dictionary">
+<td><h3 id="UseRunner.source_dictionary" class="add-link hide-from-toc">3</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code><a class='link' href='#dictionary_path'>dictionary_path</a></code>
+            </td>
+            <td><p>(Optional) Path in a dictionary provided by <code>source</code> which contains <code>source_name</code>.
+If this field is absent, <code>source_name</code> identifies a capability directly routed
+by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
+dictionary.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### UseService  {#UseService data-text="UseService"}
@@ -2579,9 +3000,8 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>(Required) The provider of the service relative to the component itself.
-Must be <code>parent</code> or <code>framework</code>. If the availability is set to
-<code>optional</code>, then this must be set to <code>parent</code>.</p>
+            <td><p>(Required) The provider of the protocol relative to the component
+itself. Must be <code>parent</code>, <code>framework</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
         </tr>
         <tr id="UseService.source_name">
@@ -2632,12 +3052,25 @@ capability is not provided. If set to <code>optional</code>, the component can
 handle the capability's absence.</p>
 </td>
         </tr>
+        <tr id="UseService.source_dictionary">
+<td><h3 id="UseService.source_dictionary" class="add-link hide-from-toc">6</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code><a class='link' href='#dictionary_path'>dictionary_path</a></code>
+            </td>
+            <td><p>(Optional) Path in a dictionary provided by <code>source</code> which contains <code>source_name</code>.
+If this field is absent, <code>source_name</code> identifies a capability directly routed
+by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
+dictionary.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### UseStorage  {#UseStorage data-text="UseStorage"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=140)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=158)*
 <p>Declares storage used by a component, which was offered to it.</p>
 
 <table>
@@ -2649,8 +3082,7 @@ handle the capability's absence.</p>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
             <td><p>(Required) Name identifying the storage, by which it was presented to
-this component. If the availability is set to <code>optional</code>, then this must
-be set to <code>parent</code>.</p>
+this component.</p>
 </td>
         </tr>
         <tr id="UseStorage.target_path">
@@ -2749,6 +3181,15 @@ handle the capability's absence.</p>
                 <code><a class='link' href='#EventStream'>EventStream</a></code>
             </td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
+</td>
+        </tr>
+        <tr id="Capability.dictionary">
+<td><h3 id="Capability.dictionary" class="add-link hide-from-toc">9</h3></td>
+            <td><code>dictionary</code></td>
+            <td>
+                <code><a class='link' href='#Dictionary'>Dictionary</a></code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
 </table>
@@ -3049,6 +3490,23 @@ runtime.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="Expose.">
+<td><h3 id="Expose." class="add-link hide-from-toc">6</h3></td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Expose.dictionary">
+<td><h3 id="Expose.dictionary" class="add-link hide-from-toc">7</h3></td>
+            <td><code>dictionary</code></td>
+            <td>
+                <code><a class='link' href='#ExposeDictionary'>ExposeDictionary</a></code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### LayoutConstraint [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LayoutConstraint data-text="LayoutConstraint"}
@@ -3134,13 +3592,14 @@ itself, or one of its other children.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="Offer.">
-<td><h3 id="Offer." class="add-link hide-from-toc">7</h3></td>
-            <td><code></code></td>
+        <tr id="Offer.dictionary">
+<td><h3 id="Offer.dictionary" class="add-link hide-from-toc">7</h3></td>
+            <td><code>dictionary</code></td>
             <td>
-                <code></code>
+                <code><a class='link' href='#OfferDictionary'>OfferDictionary</a></code>
             </td>
-            <td></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
         <tr id="Offer.event_stream">
 <td><h3 id="Offer.event_stream" class="add-link hide-from-toc">8</h3></td>
@@ -3406,6 +3865,19 @@ Type: <code>uint32</code>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_CHILD_NAME_LENGTH'>MAX_CHILD_NAME_LENGTH</a></code>]</td>
             <td></td>
+        </tr>
+        <tr id="dictionary_path">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/types.fidl;l=23">dictionary_path</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#MAX_PATH_LENGTH'>MAX_PATH_LENGTH</a></code>]</td>
+            <td><p>Path in a dictionary. The format is similar to a directory path, except no <code>.</code> or <code>..</code>.
+is allowed and each path segment must conform to the format of the <code>name</code> type.</p>
+<p>The &quot;dirname&quot; (first to the penultimate segment, or empty if there is one
+segment) represents a sequence of nested dictionaries.
+The &quot;basename&quot; (last segment) identifies a capability in the last nested
+dictionary.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
         <tr id="name">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/types.fidl;l=12">name</a></td>
