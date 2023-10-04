@@ -117,7 +117,7 @@ could not be cloned.</li>
 </table>
 
 ## Factory {#Factory}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=83)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=84)*
 <p>Entrypoint for instantiation of sandbox types.</p>
 
 
@@ -184,7 +184,7 @@ could not be cloned.</li>
 </table>
 
 ## Receiver {#Receiver}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=74)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=75)*
 
 
 ### Receive {#Receiver.Receive}
@@ -207,7 +207,27 @@ could not be cloned.</li>
 
 
 ## Sender {#Sender}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=67)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=62)*
+
+
+### Clone {#Sender.Clone}
+
+<p>Clones this Sender. Calls to the cloned Sender will
+go to the same Receiver.</p>
+
+
+
+#### Request {#Sender.Clone_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>server_end</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Sender'>Sender</a>&gt;</code>
+            </td>
+        </tr>
+</table>
 
 
 ### Send {#Sender.Send}
@@ -228,18 +248,6 @@ could not be cloned.</li>
         </tr>
 </table>
 
-
-#### Response {#Sender.Send_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#Sender_Send_Result'>Sender_Send_Result</a></code>
-            </td>
-        </tr>
-</table>
 
 
 ## **STRUCTS**
@@ -304,12 +312,7 @@ could not be cloned.</li>
 </table>
 
 ### Factory_CreateDict_Response  {#Factory_CreateDict_Response data-text="Factory_CreateDict_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=94)*
-
-&lt;EMPTY&gt;
-
-### Sender_Send_Response  {#Sender_Send_Response data-text="Sender_Send_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=71)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=95)*
 
 &lt;EMPTY&gt;
 
@@ -346,21 +349,6 @@ Type: <code>uint32</code>
 <td><h3 id="DictError.NOT_CLONEABLE" class="add-link hide-from-toc">NOT_CLONEABLE</h3></td>
             <td><code>4</code></td>
             <td><p>A capability could not be cloned.</p>
-</td>
-        </tr>
-</table>
-
-### SenderError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SenderError data-text="SenderError"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=62)*
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="SenderError.BAD_HANDLE">
-<td><h3 id="SenderError.BAD_HANDLE" class="add-link hide-from-toc">BAD_HANDLE</h3></td>
-            <td><code>1</code></td>
-            <td><p>The <code>Capability</code> handle was invalid.</p>
 </td>
         </tr>
 </table>
@@ -436,7 +424,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Factory_CreateDict_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Factory_CreateDict_Result data-text="Factory_CreateDict_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=94)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=95)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Factory_CreateDict_Result.response">
@@ -452,28 +440,6 @@ Type: <code>uint32</code>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DictError'>DictError</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### Sender_Send_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Sender_Send_Result data-text="Sender_Send_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=71)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Sender_Send_Result.response">
-<td><h3 id="Sender_Send_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Sender_Send_Response'>Sender_Send_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Sender_Send_Result.err">
-<td><h3 id="Sender_Send_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#SenderError'>SenderError</a></code>
             </td>
             <td></td>
         </tr>
