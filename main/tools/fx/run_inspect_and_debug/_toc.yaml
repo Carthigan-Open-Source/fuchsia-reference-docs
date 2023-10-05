@@ -35,8 +35,6 @@ toc:
   path: /reference/tools/fx/cmd/gdb.md
 - title: "gnu"
   path: /reference/tools/fx/cmd/gnu.md
-- title: "overnet"
-  path: /reference/tools/fx/cmd/overnet.md
 - title: "pprof"
   path: /reference/tools/fx/cmd/pprof.md
 - title: "run-boot-test"

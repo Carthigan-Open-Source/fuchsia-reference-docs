@@ -173,7 +173,6 @@ Command | Category | Description
 [mkinstaller](cmd/mkinstaller.md) | [Software delivery](software_delivery/README.md) | make a Fuchsia installer image
 [mkinstaller-remote](cmd/mkinstaller-remote.md) | [Software delivery](software_delivery/README.md) | make a Fuchsia installer image from a remote build host
 [move-docs](cmd/move-docs.md) | [Documentation](documentation/README.md) | Helper tool to batch move docs from one location to another
-[overnet](cmd/overnet.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | start an overnet host-pipe to target device
 [pending-commits](cmd/pending-commits.md) | [Source tree](source_tree/README.md) | view commits not yet published to global integration
 [pprof](cmd/pprof.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | pprof wrapper that gives access to local files in symbol-index
 [publish](cmd/publish.md) | [Software delivery](software_delivery/README.md) | publish a set of packages
