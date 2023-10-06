@@ -51,7 +51,6 @@ Built-in Commands:
   net               View and manage target network configuration
   debug             Start a debugging session.
   doctor            Run common checks for the ffx tool and host environment
-  net-test-realm    Manage a running Network Test Realm
   agis              Agis Service
   assembly          Assemble images
   component         Discover and manage components
