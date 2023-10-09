@@ -1144,7 +1144,7 @@ Type: <code>uint32</code>
                     <code>32</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
 </td>
         </tr>
         <tr id="MAX_MESH_ID_BYTE_LEN">
@@ -1239,7 +1239,7 @@ that assumes a channel number does not exceed one octet.</p>
                     <code>3</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
 </td>
         </tr>
         <tr id="SSID_LIST_MAX">

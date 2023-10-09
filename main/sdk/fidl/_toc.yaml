@@ -514,7 +514,7 @@ toc:
     version_added: "7"
   - title: fuchsia.wlan.phyimpl
     path: /reference/fidl/fuchsia.wlan.phyimpl
-    version_added: "HEAD"
+    version_added: "15"
   - title: fuchsia.wlan.policy
     path: /reference/fidl/fuchsia.wlan.policy
     version_added: "7"
@@ -526,7 +526,7 @@ toc:
     version_added: "7"
   - title: fuchsia.wlan.softmac
     path: /reference/fidl/fuchsia.wlan.softmac
-    version_added: "HEAD"
+    version_added: "15"
   - title: zx
     path: /reference/fidl/zx
     version_added: "7"
