@@ -73,8 +73,7 @@ Built-in Commands:
   setui             Modify and query settings.
   test              Run test suite
   trace             Tracing is a tool that allows you to collect, aggregate, and
-                    visualize diagnostic
-tracing information from both userspace
+                    visualize diagnostic tracing information from both userspace
                     processes and the Zircon kernel on a Fuchsia device.
   wlan              Developer tool for manipulating WLAN state.
   storage           Manage Fuchsia Filesystems
