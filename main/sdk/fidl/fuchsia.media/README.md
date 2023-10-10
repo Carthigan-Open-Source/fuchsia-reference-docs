@@ -2141,6 +2141,41 @@ may be zero to indicate not applicable.</p>
         </tr>
 </table>
 
+### RegisterMemoryRange {#ProfileProvider.RegisterMemoryRange}
+
+<p>Register a memory range as being used for media processing. This notifies the media
+subsystem that this memory should have an elevated memory profile applied to it in order to
+meet audio or video deadlines.</p>
+<p><code>name</code> is the name of a system memory role to apply to the memory given by
+<code>vmar_handle</code> -- different products may customize the underlying memory strategy based
+on the requested role.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
+
+
+
+#### Request {#ProfileProvider.RegisterMemoryRange_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>vmar_handle</code></td>
+            <td>
+                <code>handle&lt;vmar&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#ProfileProvider.RegisterMemoryRange_Response}
+
+&lt;EMPTY&gt;
+
 ### UnregisterHandler {#ProfileProvider.UnregisterHandler}
 
 <p>Reset a thread's scheduling profile to the default.</p>
@@ -2167,6 +2202,30 @@ may be zero to indicate not applicable.</p>
 
 
 #### Response {#ProfileProvider.UnregisterHandler_Response}
+
+&lt;EMPTY&gt;
+
+### UnregisterMemoryRange {#ProfileProvider.UnregisterMemoryRange}
+
+<p>Reset a memory range's memory profile.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
+
+
+
+#### Request {#ProfileProvider.UnregisterMemoryRange_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>vmar_handle</code></td>
+            <td>
+                <code>handle&lt;vmar&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#ProfileProvider.UnregisterMemoryRange_Response}
 
 &lt;EMPTY&gt;
 
