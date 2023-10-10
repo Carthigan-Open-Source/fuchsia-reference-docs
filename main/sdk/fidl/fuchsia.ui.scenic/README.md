@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.ui.scenic
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 16</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
 ## **PROTOCOLS**
