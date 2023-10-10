@@ -65,9 +65,6 @@ Built-in Commands:
   power             Control system power features
   process           Processes related commands
   product           Discover and access product bundle metadata and image data.
-  product-bundle    DEPRECATED. Please use `ffx product` instead. More
-                    information on how to map your usage of product-bundle to
-                    product can be found in each of the subcommands.
   profile           Profile run-time information from various subsystems
   repository        Inspect and manage package repositories
   scrutiny          Audit the security of Fuchsia
