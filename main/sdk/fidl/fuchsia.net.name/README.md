@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## DnsServerWatcher {#DnsServerWatcher}
-*Defined in [fuchsia.net.name/server_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/server_watcher.fidl;l=7)*
+*Defined in [fuchsia.net.name/server_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/server_watcher.fidl;l=8)*
 <p>Provides a hanging get interface to watch for DNS servers configuration.</p>
 
 
