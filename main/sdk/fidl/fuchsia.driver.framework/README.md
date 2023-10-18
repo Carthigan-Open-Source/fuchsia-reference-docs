@@ -400,6 +400,44 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### DriverPackageType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DriverPackageType data-text="DriverPackageType"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=12)*
+<p>The type of Fuchsia package that a driver component is inside of.
+More details about the various package categories are available at:
+https://fuchsia.dev/fuchsia-src/concepts/packages/package?hl=en#types_of_packages</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="DriverPackageType.BOOT">
+<td><h3 id="DriverPackageType.BOOT" class="add-link hide-from-toc">BOOT</h3></td>
+            <td><code>0</code></td>
+            <td><p>BOOT packages are inside the Zircon boot image.</p>
+</td>
+        </tr>
+        <tr id="DriverPackageType.BASE">
+<td><h3 id="DriverPackageType.BASE" class="add-link hide-from-toc">BASE</h3></td>
+            <td><code>1</code></td>
+            <td><p>BASE packages are included in the Fuchsia build as static local packages.</p>
+</td>
+        </tr>
+        <tr id="DriverPackageType.CACHED">
+<td><h3 id="DriverPackageType.CACHED" class="add-link hide-from-toc">CACHED</h3></td>
+            <td><code>2</code></td>
+            <td><p>CACHED packages are BASE packages that can be updated during a resolve if a full package
+resolver is available.</p>
+</td>
+        </tr>
+        <tr id="DriverPackageType.UNIVERSE">
+<td><h3 id="DriverPackageType.UNIVERSE" class="add-link hide-from-toc">UNIVERSE</h3></td>
+            <td><code>3</code></td>
+            <td><p>UNIVERSE packages get onto the device only when resolved by the full package resolver.</p>
+</td>
+        </tr>
+</table>
+
 ### NodeError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NodeError data-text="NodeError"}
 Type: <code>uint32</code>
 
@@ -471,6 +509,105 @@ in its name.</p>
 
 ## **TABLES**
 
+### CompositeDriverInfo  {#CompositeDriverInfo data-text="CompositeDriverInfo"}
+
+
+*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=70)*
+<p>Information for a composite driver.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="CompositeDriverInfo.composite_name">
+<td><h3 id="CompositeDriverInfo.composite_name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>composite_name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The name of the composite as specified in the driver's composite bind rules.</p>
+</td>
+        </tr>
+        <tr id="CompositeDriverInfo.driver_info">
+<td><h3 id="CompositeDriverInfo.driver_info" class="add-link hide-from-toc">2</h3></td>
+            <td><code>driver_info</code></td>
+            <td>
+                <code><a class='link' href='#DriverInfo'>DriverInfo</a></code>
+            </td>
+            <td><p>General information for the driver.</p>
+</td>
+        </tr>
+</table>
+
+### CompositeDriverMatch  {#CompositeDriverMatch data-text="CompositeDriverMatch"}
+
+
+*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=80)*
+<p>Information for a composite driver that has matched with a composite.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="CompositeDriverMatch.composite_driver">
+<td><h3 id="CompositeDriverMatch.composite_driver" class="add-link hide-from-toc">1</h3></td>
+            <td><code>composite_driver</code></td>
+            <td>
+                <code><a class='link' href='#CompositeDriverInfo'>CompositeDriverInfo</a></code>
+            </td>
+            <td><p>Information for the composite driver that has matched.</p>
+</td>
+        </tr>
+        <tr id="CompositeDriverMatch.parent_names">
+<td><h3 id="CompositeDriverMatch.parent_names" class="add-link hide-from-toc">2</h3></td>
+            <td><code>parent_names</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>A list of all the parent names, ordered by index.
+These names come from the node definitions in the driver's composite bind rules.</p>
+</td>
+        </tr>
+        <tr id="CompositeDriverMatch.primary_parent_index">
+<td><h3 id="CompositeDriverMatch.primary_parent_index" class="add-link hide-from-toc">3</h3></td>
+            <td><code>primary_parent_index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The primary node index. Identified by the primary node in the driver's
+composite bind rules.</p>
+</td>
+        </tr>
+</table>
+
+### CompositeInfo  {#CompositeInfo data-text="CompositeInfo"}
+
+
+*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=95)*
+<p>Information for a composite that is defined by a composite node spec.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="CompositeInfo.spec">
+<td><h3 id="CompositeInfo.spec" class="add-link hide-from-toc">1</h3></td>
+            <td><code>spec</code></td>
+            <td>
+                <code><a class='link' href='#CompositeNodeSpec'>CompositeNodeSpec</a></code>
+            </td>
+            <td><p>The spec information that this composite node spec was created with.</p>
+</td>
+        </tr>
+        <tr id="CompositeInfo.matched_driver">
+<td><h3 id="CompositeInfo.matched_driver" class="add-link hide-from-toc">2</h3></td>
+            <td><code>matched_driver</code></td>
+            <td>
+                <code><a class='link' href='#CompositeDriverMatch'>CompositeDriverMatch</a></code>
+            </td>
+            <td><p>Information for the node spec that is available only when a driver
+has matched to the properties in this spec's parents.</p>
+</td>
+        </tr>
+</table>
+
 ### CompositeNodeSpec  {#CompositeNodeSpec data-text="CompositeNodeSpec"}
 
 
@@ -496,6 +633,35 @@ in its name.</p>
             </td>
             <td><p>The nodes in the composite node spec. Must not be empty. The first node is
 the primary node.</p>
+</td>
+        </tr>
+</table>
+
+### CompositeParent  {#CompositeParent data-text="CompositeParent"}
+
+
+*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=106)*
+<p>A parent to a composite that is defined by a composite node spec.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="CompositeParent.composite">
+<td><h3 id="CompositeParent.composite" class="add-link hide-from-toc">1</h3></td>
+            <td><code>composite</code></td>
+            <td>
+                <code><a class='link' href='#CompositeInfo'>CompositeInfo</a></code>
+            </td>
+            <td><p>Information about the composite that this is a parent of.</p>
+</td>
+        </tr>
+        <tr id="CompositeParent.index">
+<td><h3 id="CompositeParent.index" class="add-link hide-from-toc">2</h3></td>
+            <td><code>index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The index of this parent in the spec's parents.</p>
 </td>
         </tr>
 </table>
@@ -538,6 +704,123 @@ Optional: If this is not provided then the node will only be added via topologic
             </td>
             <td><p>This is a vmo of inspect data that will be installed in devfs.
 Optional: If this is not provided then the devfs's inspect data will be empty.</p>
+</td>
+        </tr>
+</table>
+
+### DeviceCategory  {#DeviceCategory data-text="DeviceCategory"}
+
+
+*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=26)*
+<p>Device categories as provided in the driver's component manifest.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DeviceCategory.category">
+<td><h3 id="DeviceCategory.category" class="add-link hide-from-toc">1</h3></td>
+            <td><code>category</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DeviceCategory.subcategory">
+<td><h3 id="DeviceCategory.subcategory" class="add-link hide-from-toc">2</h3></td>
+            <td><code>subcategory</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### DriverInfo  {#DriverInfo data-text="DriverInfo"}
+
+
+*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=33)*
+<p>General information for a driver, used with both composite and normal drivers.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DriverInfo.url">
+<td><h3 id="DriverInfo.url" class="add-link hide-from-toc">1</h3></td>
+            <td><code>url</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td><p>URL of the driver component.</p>
+</td>
+        </tr>
+        <tr id="DriverInfo.name">
+<td><h3 id="DriverInfo.name" class="add-link hide-from-toc">2</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Name of the driver, taken from the first field of the <code>ZIRCON_DRIVER</code>
+macro in the driver.</p>
+</td>
+        </tr>
+        <tr id="DriverInfo.colocate">
+<td><h3 id="DriverInfo.colocate" class="add-link hide-from-toc">3</h3></td>
+            <td><code>colocate</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If this is true then the driver should be colocated in its parent's DriverHost.</p>
+</td>
+        </tr>
+        <tr id="DriverInfo.package_type">
+<td><h3 id="DriverInfo.package_type" class="add-link hide-from-toc">4</h3></td>
+            <td><code>package_type</code></td>
+            <td>
+                <code><a class='link' href='#DriverPackageType'>DriverPackageType</a></code>
+            </td>
+            <td><p>The type of package this driver is in.</p>
+</td>
+        </tr>
+        <tr id="DriverInfo.is_fallback">
+<td><h3 id="DriverInfo.is_fallback" class="add-link hide-from-toc">5</h3></td>
+            <td><code>is_fallback</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If this is true then the driver is a fallback driver. Fallback drivers have a
+lesser priority for binding, so they will only be chosen for binding if there
+is no non-fallback driver that has matched.</p>
+</td>
+        </tr>
+        <tr id="DriverInfo.device_categories">
+<td><h3 id="DriverInfo.device_categories" class="add-link hide-from-toc">6</h3></td>
+            <td><code>device_categories</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DeviceCategory'>DeviceCategory</a>&gt;</code>
+            </td>
+            <td><p>Device categories</p>
+</td>
+        </tr>
+        <tr id="DriverInfo.bind_rules_bytecode">
+<td><h3 id="DriverInfo.bind_rules_bytecode" class="add-link hide-from-toc">7</h3></td>
+            <td><code>bind_rules_bytecode</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td><p>Bind rules which declare set of constraints to evaluate in order to
+determine whether the driver indexer should bind this driver to a
+device.</p>
+</td>
+        </tr>
+        <tr id="DriverInfo.driver_framework_version">
+<td><h3 id="DriverInfo.driver_framework_version" class="add-link hide-from-toc">8</h3></td>
+            <td><code>driver_framework_version</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>The version of the driver framework that this driver is using.
+Supported values are 1 (DFv1) and 2 (DFv2).
+If not provided, 1 is the assumed version.</p>
 </td>
         </tr>
 </table>
