@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Connector {#Connector}
-*Defined in [fuchsia.device.fs/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.fs/connector.fidl;l=10)*
+*Defined in [fuchsia.device.fs/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.fs/connector.fidl;l=20)*
 <p>A connector lets a client forward the server end of a protocol.</p>
 
 
@@ -42,6 +42,36 @@ behaviors of other virtual filesystems.</li>
 
 
 
+
+## **BITS**
+
+### ConnectionType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConnectionType}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.device.fs/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.fs/connector.fidl;l=10)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="ConnectionType.NODE">
+<td><h3 id="ConnectionType.NODE" class="add-link hide-from-toc">NODE</h3></td>
+            <td>1</td>
+            <td><p>Represents the fuchsia.io/Node protocol.</p>
+</td>
+        </tr>
+        <tr id="ConnectionType.CONTROLLER">
+<td><h3 id="ConnectionType.CONTROLLER" class="add-link hide-from-toc">CONTROLLER</h3></td>
+            <td>2</td>
+            <td><p>Represents the fuchsia.device/Controller protocol.</p>
+</td>
+        </tr>
+        <tr id="ConnectionType.DEVICE">
+<td><h3 id="ConnectionType.DEVICE" class="add-link hide-from-toc">DEVICE</h3></td>
+            <td>4</td>
+            <td><p>Represents the device specific FIDL.</p>
+</td>
+        </tr>
+</table>
 
 
 ## **CONSTANTS**
