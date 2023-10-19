@@ -406,7 +406,7 @@ Type: <code>uint8</code>
 *Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=12)*
 <p>The type of Fuchsia package that a driver component is inside of.
 More details about the various package categories are available at:
-https://fuchsia.dev/fuchsia-src/concepts/packages/package?hl=en#types_of_packages</p>
+https://fuchsia.dev/fuchsia-src/concepts/packages/package#types_of_packages</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 
 <table>
