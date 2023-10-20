@@ -1943,16 +1943,6 @@ drivers_documentation:
 - areas:
   - RTC
   families: []
-  manufacturer: NXP
-  models:
-  - PCF8563
-  name: nxp
-  path: //src/devices/rtc/drivers/nxp
-  short_description: NXP PCF8563 real-time clock driver
-  supported_system_configurations: []
-- areas:
-  - RTC
-  families: []
   manufacturer: ''
   models:
   - PL031
