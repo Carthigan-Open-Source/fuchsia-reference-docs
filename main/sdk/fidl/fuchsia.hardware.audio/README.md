@@ -187,10 +187,10 @@ Returns an error if not supported at the time of the request (e.g. for removable
 Multiple connections may be supported, if a new connection request is not supported, i.e.
 the maximum number of connections have already been created, for instance one, then the
 <code>protocol</code> channel (not the channel upon which <code>SignalProcessingConnect</code> is being called)
-will be closed with an ZX_ERR_ALREADY_BOUND epitaph.
+will be closed with a <code>ZX_ERR_ALREADY_BOUND</code> epitaph.
 If signal processing is not supported at all, then the <code>protocol</code> channel (again, not the
 channel upon which <code>SignalProcessingConnect</code> is being called) will be closed with a
-ZX_ERR_NOT_SUPPORTED epitaph.
+<code>ZX_ERR_NOT_SUPPORTED</code> epitaph.
 This method is named <code>SignalProcessingConnect</code> instead of <code>Connect</code> because this protocol
 is intended to be composed, and hence the more verbose name allows differentiation and
 improved clarity.</p>
@@ -592,10 +592,10 @@ Returns <code>WRONG_TYPE</code> if the <code>ElementType</code> of the element r
 Multiple connections may be supported, if a new connection request is not supported, i.e.
 the maximum number of connections have already been created, for instance one, then the
 <code>protocol</code> channel (not the channel upon which <code>SignalProcessingConnect</code> is being called)
-will be closed with an ZX_ERR_ALREADY_BOUND epitaph.
+will be closed with a <code>ZX_ERR_ALREADY_BOUND</code> epitaph.
 If signal processing is not supported at all, then the <code>protocol</code> channel (again, not the
 channel upon which <code>SignalProcessingConnect</code> is being called) will be closed with a
-ZX_ERR_NOT_SUPPORTED epitaph.
+<code>ZX_ERR_NOT_SUPPORTED</code> epitaph.
 This method is named <code>SignalProcessingConnect</code> instead of <code>Connect</code> because this protocol
 is intended to be composed, and hence the more verbose name allows differentiation and
 improved clarity.</p>
@@ -808,10 +808,10 @@ protocol channel and retry.</p>
 Multiple connections may be supported, if a new connection request is not supported, i.e.
 the maximum number of connections have already been created, for instance one, then the
 <code>protocol</code> channel (not the channel upon which <code>SignalProcessingConnect</code> is being called)
-will be closed with an ZX_ERR_ALREADY_BOUND epitaph.
+will be closed with a <code>ZX_ERR_ALREADY_BOUND</code> epitaph.
 If signal processing is not supported at all, then the <code>protocol</code> channel (again, not the
 channel upon which <code>SignalProcessingConnect</code> is being called) will be closed with a
-ZX_ERR_NOT_SUPPORTED epitaph.
+<code>ZX_ERR_NOT_SUPPORTED</code> epitaph.
 This method is named <code>SignalProcessingConnect</code> instead of <code>Connect</code> because this protocol
 is intended to be composed, and hence the more verbose name allows differentiation and
 improved clarity.</p>
@@ -990,7 +990,9 @@ the hardware to activate or deactivate channels is completed. <code>set_time</co
 the potential <code>turn_on_delay</code>, the driver does not delay the reply waiting for the
 hardware to actually turn on, the driver replies with a <code>set_time</code> indicating when the
 hardware configuration was completed.
-For input channels, it is not required that the driver zero-out inactive channels.</p>
+For input channels, it is not required that the driver zero-out inactive channels.
+If <code>SetActiveChannels</code> is called for a second time before the first call has completed,
+the channel must be closed with an error <code>ZX_ERR_BAD_STATE</code> returned.</p>
 
 
 
@@ -1027,8 +1029,9 @@ i.e. the driver/HW has started to read or write from or to the ring buffer posit
 subject to the buffering described in <code>driver_transfer_bytes</code>.</p>
 <p>If <code>Start</code> is called before <code>SetActiveChannels</code>, then by default all channels are active.
 If <code>Start</code> is called before <code>GetVmo</code>, the channel must be closed with <code>ZX_ERR_BAD_STATE</code>.
-If <code>Start</code> is called while this RingBuffer is already started, the channel must be closed
-with an error <code>ZX_ERR_BAD_STATE</code> returned.</p>
+If <code>Start</code> is called while this RingBuffer is already started, or if <code>Start</code> is called for
+a second time before the first call has completed, then the channel must be closed with an
+error <code>ZX_ERR_BAD_STATE</code> returned.</p>
 
 
 
@@ -1053,7 +1056,8 @@ with an error <code>ZX_ERR_BAD_STATE</code> returned.</p>
 
 <p>Stop the ring buffer. Once this call's response is received, no further position
 notifications will be sent until <code>Start</code> is called again.
-If <code>Stop</code> is called before <code>GetVmo</code>, the channel must be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
+If <code>Stop</code> is called before <code>GetVmo</code>, or if <code>Stop</code> is called for a second time before the
+first call has completed, then the channel must be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 
 
@@ -1081,7 +1085,9 @@ estimated position to be used for clock recovery at most at
 <code>clock_recovery_notifications_per_ring</code> frequency.
 <code>WatchClockRecoveryPositionInfo</code> may only be called after <code>GetVmo</code> was called, hence a
 <code>clock_recovery_notifications_per_ring</code> was specified.
-Must be delivered with timestamps that are monotonically increasing.</p>
+Must be delivered with timestamps that are monotonically increasing.
+The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if there is
+already a pending <code>WatchClockRecoveryPositionInfo</code> for this client.</p>
 
 
 
@@ -1106,7 +1112,9 @@ Must be delivered with timestamps that are monotonically increasing.</p>
 
 <p>Get information about delays via a hanging get. The driver will immediately reply to the
 first <code>WatchDelayInfo</code> sent by the client. The driver will not respond to subsequent client
-<code>WatchDelayInfo</code> calls until the delay info changes from what was most recently reported.</p>
+<code>WatchDelayInfo</code> calls until the delay info changes from what was most recently reported.
+If <code>WatchDelayInfo</code> is called for a second time before the first call has completed, the
+channel must be closed with an error <code>ZX_ERR_BAD_STATE</code> returned.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -1267,10 +1275,10 @@ either 48 or 96KHz, the driver would reply with 1 <code>SupportedFormats</code>:
 Multiple connections may be supported, if a new connection request is not supported, i.e.
 the maximum number of connections have already been created, for instance one, then the
 <code>protocol</code> channel (not the channel upon which <code>SignalProcessingConnect</code> is being called)
-will be closed with an ZX_ERR_ALREADY_BOUND epitaph.
+will be closed with a <code>ZX_ERR_ALREADY_BOUND</code> epitaph.
 If signal processing is not supported at all, then the <code>protocol</code> channel (again, not the
 channel upon which <code>SignalProcessingConnect</code> is being called) will be closed with a
-ZX_ERR_NOT_SUPPORTED epitaph.
+<code>ZX_ERR_NOT_SUPPORTED</code> epitaph.
 This method is named <code>SignalProcessingConnect</code> instead of <code>Connect</code> because this protocol
 is intended to be composed, and hence the more verbose name allows differentiation and
 improved clarity.</p>
@@ -1295,7 +1303,9 @@ improved clarity.</p>
 <p>Get the gain state via a hanging get. The driver will reply to the first <code>WatchGainState</code>
 sent by the client and this reply must include a <code>gain_db</code> set to 0dB or lower. The driver
 will not respond to subsequent client <code>WatchGainState</code> calls until the gain state changes
-from what was most recently reported.</p>
+from what was most recently reported.
+If <code>WatchGainState</code> is called for a second time before the first call has completed, then
+the protocol channel must be closed with the error <code>ZX_ERR_BAD_STATE</code>.</p>
 
 
 
@@ -1320,7 +1330,9 @@ from what was most recently reported.</p>
 
 <p>Get the plug detect state via a hanging get. The driver will reply to the first
 <code>WatchPlugState</code> sent by the client. The driver will not respond to subsequent client
-<code>WatchPlugState</code> calls until the plug state changes from what was most recently reported.</p>
+<code>WatchPlugState</code> calls until the plug state changes from what was most recently reported.
+If <code>WatchPlugState</code> is called for a second time before the first call has completed, then
+the protocol channel must be closed with the error <code>ZX_ERR_BAD_STATE</code>.</p>
 
 
 
@@ -1756,7 +1768,7 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
 </table>
 
 ### RingBuffer_GetVmo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Response data-text="RingBuffer_GetVmo_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=388)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=390)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1779,7 +1791,7 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Response  {#RingBuffer_SetActiveChannels_Response data-text="RingBuffer_SetActiveChannels_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=438)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=444)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3220,7 +3232,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### RingBuffer_GetVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Result data-text="RingBuffer_GetVmo_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=388)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=390)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_GetVmo_Result.response">
@@ -3242,7 +3254,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_SetActiveChannels_Result data-text="RingBuffer_SetActiveChannels_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=438)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=444)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_SetActiveChannels_Result.response">
@@ -3538,11 +3550,11 @@ notification updates to recover the hardware's clock.</p>
 </table>
 ### StreamConfigService {#StreamConfigService data-text="StreamConfigService"}
 
-*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=166)*
+*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=170)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="stream_config">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=167">stream_config</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=171">stream_config</a></td>
             <td>
                 <code>fuchsia.hardware.audio/StreamConfig</code>
             </td>

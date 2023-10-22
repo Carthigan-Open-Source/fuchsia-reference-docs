@@ -20,10 +20,10 @@
 Multiple connections may be supported, if a new connection request is not supported, i.e.
 the maximum number of connections have already been created, for instance one, then the
 <code>protocol</code> channel (not the channel upon which <code>SignalProcessingConnect</code> is being called)
-will be closed with an ZX_ERR_ALREADY_BOUND epitaph.
+will be closed with a <code>ZX_ERR_ALREADY_BOUND</code> epitaph.
 If signal processing is not supported at all, then the <code>protocol</code> channel (again, not the
 channel upon which <code>SignalProcessingConnect</code> is being called) will be closed with a
-ZX_ERR_NOT_SUPPORTED epitaph.
+<code>ZX_ERR_NOT_SUPPORTED</code> epitaph.
 This method is named <code>SignalProcessingConnect</code> instead of <code>Connect</code> because this protocol
 is intended to be composed, and hence the more verbose name allows differentiation and
 improved clarity.</p>
@@ -44,7 +44,7 @@ improved clarity.</p>
 
 
 ## Reader {#Reader}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=250)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=252)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_signal_processing">[Signal Processing Interface]</a>.</p>
 
@@ -52,7 +52,7 @@ improved clarity.</p>
 ### GetElements {#Reader.GetElements}
 
 <p>Returns a vector of supported processing elements.
-Must return one or more processing elements, or ZX_ERR_NOT_SUPPORTED.</p>
+Must return one or more processing elements, or <code>ZX_ERR_NOT_SUPPORTED</code>.</p>
 
 
 
@@ -76,7 +76,7 @@ Must return one or more processing elements, or ZX_ERR_NOT_SUPPORTED.</p>
 ### GetTopologies {#Reader.GetTopologies}
 
 <p>Returns a vector of supported topologies.
-Must return one or more topologies, or ZX_ERR_NOT_SUPPORTED.
+Must return one or more topologies, or <code>ZX_ERR_NOT_SUPPORTED</code>.
 If more than one topology is returned, then the client may choose any of the topologies from
 the list with <code>SetTopology</code>.
 If only one topology is returned, then the topology definition is informational only since
@@ -106,10 +106,13 @@ more topologies.</p>
 ### WatchElementState {#Reader.WatchElementState}
 
 <p>Get the processing element state via a hanging get. For a given <code>processing_element_id</code>,
-the driver will reply to the first <code>WatchElement</code> sent by the client.
-The driver will not respond to subsequent client <code>WatchElement</code> calls for a
+the driver will reply to the first <code>WatchElementState</code> sent by the client.
+The driver will not respond to subsequent client <code>WatchElementState</code> calls for a
 given <code>processing_element_id</code> until any field of the <code>Element</code> table
-changes from what was most recently reported for that <code>processing_element_id</code>.</p>
+changes from what was most recently reported for that <code>processing_element_id</code>.
+The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
+method is called again while there is already a pending <code>WatchElementState</code> for this client
+and processing_element_id.</p>
 
 
 
@@ -138,6 +141,35 @@ changes from what was most recently reported for that <code>processing_element_i
         </tr>
 </table>
 
+### WatchTopology {#Reader.WatchTopology}
+
+<p>Get the current topology via a hanging get.
+The driver will immediately reply to the first <code>WatchTopology</code> sent by each client. The
+driver will not respond to subsequent <code>WatchTopology</code> calls from that client until the
+signal-processing topology changes, which occurs as a result of a <code>SetTopology</code> call.
+The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
+method is called again while there is already a pending <code>WatchTopology</code> for this client.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Reader.WatchTopology_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Reader.WatchTopology_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>topology_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
 ## SignalProcessing {#SignalProcessing}
 *Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=199)*
 <p>For an overview see
@@ -147,7 +179,7 @@ changes from what was most recently reported for that <code>processing_element_i
 ### GetElements {#SignalProcessing.GetElements}
 
 <p>Returns a vector of supported processing elements.
-Must return one or more processing elements, or ZX_ERR_NOT_SUPPORTED.</p>
+Must return one or more processing elements, or <code>ZX_ERR_NOT_SUPPORTED</code>.</p>
 
 
 
@@ -171,7 +203,7 @@ Must return one or more processing elements, or ZX_ERR_NOT_SUPPORTED.</p>
 ### GetTopologies {#SignalProcessing.GetTopologies}
 
 <p>Returns a vector of supported topologies.
-Must return one or more topologies, or ZX_ERR_NOT_SUPPORTED.
+Must return one or more topologies, or <code>ZX_ERR_NOT_SUPPORTED</code>.
 If more than one topology is returned, then the client may choose any of the topologies from
 the list with <code>SetTopology</code>.
 If only one topology is returned, then the topology definition is informational only since
@@ -220,10 +252,10 @@ By contrast, if <code>SetElementState</code> changes the parameters of a <code>C
 element, the change may require renegotiation because it may invalidate the set of
 supported formats returned in a previous <code>GetDaiFormats</code> <code>Dai</code> protocol call.</p>
 <p>It is the driver's job to determine when renegotiation is required. If renegotiation is
-required, then <code>SetElementState</code> must return ZX_ERR_BAD_STATE and the client must
+required, then <code>SetElementState</code> must return <code>ZX_ERR_BAD_STATE</code> and the client must
 close the protocol channel such that the protocol negotiations are started over.
 The client then must make the <code>SetElementState</code> call that returned
-ZX_ERR_BAD_STATE before any non-<code>SignalProcessing</code> protocol calls.</p>
+<code>ZX_ERR_BAD_STATE</code> before any non-<code>SignalProcessing</code> protocol calls.</p>
 
 
 
@@ -261,13 +293,15 @@ ZX_ERR_BAD_STATE before any non-<code>SignalProcessing</code> protocol calls.</p
 ### SetTopology {#SignalProcessing.SetTopology}
 
 <p>Sets the topology to be used using an id to the vector returned by <code>GetTopologies</code>.
-If <code>GetTopologies</code> returns more than one <code>Topology</code>, <code>SetTopology</code> must be called to put the
-driver in an initialized state. If <code>GetTopologies</code> returns only one <code>Topology</code>,
-<code>SetTopology</code> is optional and has no effect.</p>
+The current topology is communicated by <code>WatchTopology</code> responses. To change which topology
+is active, a client uses <code>SetTopology</code>.
+If the specified <code>topology_id</code> is not within the<code>topologies</code> returned by <code>GetTopologies</code>,
+this call will return <code>ZX_ERR_INVALID_ARGS</code>.
+If <code>GetTopologies</code> returns only one <code>Topology</code>, <code>SetTopology</code> is optional and has no effect.</p>
 <p><code>SetTopology</code> may be called before or after non-<code>SignalProcessing</code> protocol calls.
 If called after non-<code>SignalProcessing</code> protocol calls, then <code>SetTopology</code> may return
-ZX_ERR_BAD_STATE to indicate that the operation can not proceed without renegotiation of the
-driver state. See <code>SetElementState</code> for further discussion.</p>
+<code>ZX_ERR_BAD_STATE</code> to indicate that the operation can not proceed without renegotiation of
+the driver state. See <code>SetElementState</code> for further discussion.</p>
 
 
 
@@ -299,10 +333,13 @@ driver state. See <code>SetElementState</code> for further discussion.</p>
 ### WatchElementState {#SignalProcessing.WatchElementState}
 
 <p>Get the processing element state via a hanging get. For a given <code>processing_element_id</code>,
-the driver will reply to the first <code>WatchElement</code> sent by the client.
-The driver will not respond to subsequent client <code>WatchElement</code> calls for a
+the driver will reply to the first <code>WatchElementState</code> sent by the client.
+The driver will not respond to subsequent client <code>WatchElementState</code> calls for a
 given <code>processing_element_id</code> until any field of the <code>Element</code> table
-changes from what was most recently reported for that <code>processing_element_id</code>.</p>
+changes from what was most recently reported for that <code>processing_element_id</code>.
+The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
+method is called again while there is already a pending <code>WatchElementState</code> for this client
+and processing_element_id.</p>
 
 
 
@@ -327,6 +364,35 @@ changes from what was most recently reported for that <code>processing_element_i
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#ElementState'>ElementState</a></code>
+            </td>
+        </tr>
+</table>
+
+### WatchTopology {#SignalProcessing.WatchTopology}
+
+<p>Get the current topology via a hanging get.
+The driver will immediately reply to the first <code>WatchTopology</code> sent by each client. The
+driver will not respond to subsequent <code>WatchTopology</code> calls from that client until the
+signal-processing topology changes, which occurs as a result of a <code>SetTopology</code> call.
+The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
+method is called again while there is already a pending <code>WatchTopology</code> for this client.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#SignalProcessing.WatchTopology_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#SignalProcessing.WatchTopology_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>topology_id</code></td>
+            <td>
+                <code>uint64</code>
             </td>
         </tr>
 </table>
@@ -360,7 +426,7 @@ arrangements.</p>
 </table>
 
 ### Reader_GetElements_Response  {#Reader_GetElements_Response data-text="Reader_GetElements_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=253)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=255)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -375,7 +441,7 @@ arrangements.</p>
 </table>
 
 ### Reader_GetTopologies_Response  {#Reader_GetTopologies_Response data-text="Reader_GetTopologies_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=276)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=281)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -395,7 +461,7 @@ arrangements.</p>
 &lt;EMPTY&gt;
 
 ### SignalProcessing_SetTopology_Response  {#SignalProcessing_SetTopology_Response data-text="SignalProcessing_SetTopology_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=245)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=247)*
 
 &lt;EMPTY&gt;
 
@@ -1376,7 +1442,7 @@ If not included, the gain domain is unspecified.</p>
             </td>
             <td><p>Minimum gain step in <code>GainType</code> format, this value must not be negative, but may be zero to
 convey an effectively continuous range of values. Must not exceed <code>max_gain</code> - <code>min_gain</code>.
-The actual gain set may be queried by the client with a <code>WatchElement</code> call.</p>
+The actual gain set may be queried by the client with a <code>WatchElementState</code> call.</p>
 <p>Required.</p>
 </td>
         </tr>
@@ -1518,7 +1584,7 @@ To define multiple possible pipelines, return more <code>Topology</code> entries
 </table>
 
 ### Reader_GetElements_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reader_GetElements_Result data-text="Reader_GetElements_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=253)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=255)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Reader_GetElements_Result.response">
@@ -1540,7 +1606,7 @@ To define multiple possible pipelines, return more <code>Topology</code> entries
 </table>
 
 ### Reader_GetTopologies_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reader_GetTopologies_Result data-text="Reader_GetTopologies_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=276)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=281)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Reader_GetTopologies_Result.response">
@@ -1584,7 +1650,7 @@ To define multiple possible pipelines, return more <code>Topology</code> entries
 </table>
 
 ### SignalProcessing_SetTopology_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_SetTopology_Result data-text="SignalProcessing_SetTopology_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=245)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=247)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SignalProcessing_SetTopology_Result.response">
