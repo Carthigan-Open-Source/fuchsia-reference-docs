@@ -76,7 +76,6 @@ Built-in Commands:
                     visualize diagnostic tracing information from both userspace
                     processes and the Zircon kernel on a Fuchsia device.
   wlan              Developer tool for manipulating WLAN state.
-  guest             Manage guest operating systems
 
 Note: There may be more commands available, use `ffx commands` for a complete list.
 See 'ffx <command> help' for more information on a specific command.
