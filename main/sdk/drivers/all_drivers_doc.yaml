@@ -3820,7 +3820,7 @@ drivers_documentation:
   manufacturer: ''
   models: []
   name: audio-test-root
-  path: //src/media/audio/drivers/tests/realm
+  path: //src/media/audio/drivers/testing/realm
   short_description: Test root driver for audio integration tests
   supported_system_configurations: []
 - areas:
@@ -3831,7 +3831,7 @@ drivers_documentation:
   manufacturer: ''
   models: []
   name: test-codec
-  path: //src/media/audio/drivers/tests/realm
+  path: //src/media/audio/drivers/testing/realm
   short_description: Test driver with good Codec behavior for DriverTestRealm integration
     tests
   supported_system_configurations: []
@@ -3843,7 +3843,7 @@ drivers_documentation:
   manufacturer: ''
   models: []
   name: test-codec2
-  path: //src/media/audio/drivers/tests/realm
+  path: //src/media/audio/drivers/testing/realm
   short_description: Test driver with bad Codec bahavior for DriverTestRealm integration
     tests
   supported_system_configurations: []
@@ -3855,7 +3855,7 @@ drivers_documentation:
   manufacturer: ''
   models: []
   name: test-dai
-  path: //src/media/audio/drivers/tests/realm
+  path: //src/media/audio/drivers/testing/realm
   short_description: Test driver with DAI support for DriverTestRealm integration
     tests
   supported_system_configurations: []
