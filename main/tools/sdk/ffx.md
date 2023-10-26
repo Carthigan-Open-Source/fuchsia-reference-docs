@@ -62,7 +62,6 @@ Built-in Commands:
   inspect           Query component nodes exposed via the Inspect API.
   log               Display logs from a target device
   package           Create and publish Fuchsia packages
-  power             Control system power features
   process           Processes related commands
   product           Discover and access product bundle metadata and image data.
   profile           Profile run-time information from various subsystems
