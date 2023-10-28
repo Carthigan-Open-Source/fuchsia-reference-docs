@@ -10,7 +10,7 @@
 
 ## InspectSink {#InspectSink}
 *Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=11)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 
 
 ### Publish {#InspectSink.Publish}
@@ -215,7 +215,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
                     <code>4096</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 </td>
         </tr>
         <tr id="MAX_TREE_NAME_LENGTH">
