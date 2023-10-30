@@ -1,6 +1,0 @@
-# Diagnostic fx subcommands
-
-Command | Description
-------- | -----------
-[clippy](../cmd/clippy.md) | 
-[dis](../cmd/dis.md) | Dumps disassembly for binaries from the build.
