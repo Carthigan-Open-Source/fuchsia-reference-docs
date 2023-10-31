@@ -1,9 +1,9 @@
 toc:
 - versioning:
     library_name: fidl
-    versions: ["7", "8", "9", "10", "11", "12", "13", "14", "15", "HEAD"]
+    versions: ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "HEAD"]
     selector_label: API Level
-    default_version: "15"
+    default_version: "16"
 - title: Overview
   path: /reference/fidl/README.md
 - title: API
@@ -122,6 +122,9 @@ toc:
   - title: fuchsia.debugdata
     path: /reference/fidl/fuchsia.debugdata
     version_added: "11"
+  - title: fuchsia.debugger
+    path: /reference/fidl/fuchsia.debugger
+    version_added: "16"
   - title: fuchsia.developer.tiles
     path: /reference/fidl/fuchsia.developer.tiles
     version_added: "7"

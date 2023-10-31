@@ -164,6 +164,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.debugger/index">fuchsia.debugger</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.developer.tiles/index">fuchsia.developer.tiles</a></td>
     <td></td>
 </tr>
