@@ -8,7 +8,7 @@
 toc:
 
 - title: "Overview"
-  path: README.md
+  path: /reference/syscalls/README.md
 - title: "Handles"
   section:
   - title: "zx_handle_close"
