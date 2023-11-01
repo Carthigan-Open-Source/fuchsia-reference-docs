@@ -66,7 +66,6 @@ Built-in Commands:
   product           Discover and access product bundle metadata and image data.
   profile           Profile run-time information from various subsystems
   repository        Inspect and manage package repositories
-  scrutiny          Audit the security of Fuchsia
   sdk               Modify or query the installed SDKs
   session           Control the session component.
   setui             Modify and query settings.
