@@ -226,7 +226,7 @@ possible for <code>OnStop</code> to be received before <code>Stop</code> is call
 
 
 ## Namespace {#Namespace}
-*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=32)*
+*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=35)*
 <p>Protocol for performing namespace operations.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -519,7 +519,7 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
 </table>
 
 ### Namespace_CreateFromDicts_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Namespace_CreateFromDicts_Response data-text="Namespace_CreateFromDicts_Response"}
-*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=35)*
+*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=38)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -736,28 +736,34 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="NamespaceError.EMBEDDED_NUL">
-<td><h3 id="NamespaceError.EMBEDDED_NUL" class="add-link hide-from-toc">EMBEDDED_NUL</h3></td>
-            <td><code>1</code></td>
-            <td><p>Path has an embedded nul.</p>
-</td>
-        </tr>
         <tr id="NamespaceError.SHADOW">
 <td><h3 id="NamespaceError.SHADOW" class="add-link hide-from-toc">SHADOW</h3></td>
-            <td><code>2</code></td>
+            <td><code>1</code></td>
             <td><p>The parent of a parent shares a prefix with another namespace entry</p>
 </td>
         </tr>
         <tr id="NamespaceError.DUPLICATE">
 <td><h3 id="NamespaceError.DUPLICATE" class="add-link hide-from-toc">DUPLICATE</h3></td>
-            <td><code>3</code></td>
+            <td><code>2</code></td>
             <td><p>Two entries have the same namespace path.</p>
 </td>
         </tr>
         <tr id="NamespaceError.CONVERSION">
 <td><h3 id="NamespaceError.CONVERSION" class="add-link hide-from-toc">CONVERSION</h3></td>
-            <td><code>4</code></td>
+            <td><code>3</code></td>
             <td><p>Failed to convert a namespace dictionary to a directory.</p>
+</td>
+        </tr>
+        <tr id="NamespaceError.BAD_ENTRY">
+<td><h3 id="NamespaceError.BAD_ENTRY" class="add-link hide-from-toc">BAD_ENTRY</h3></td>
+            <td><code>4</code></td>
+            <td><p>A namespace entry was invalid.</p>
+</td>
+        </tr>
+        <tr id="NamespaceError.DICT_READ">
+<td><h3 id="NamespaceError.DICT_READ" class="add-link hide-from-toc">DICT_READ</h3></td>
+            <td><code>5</code></td>
+            <td><p>There was an error reading from one of the dictionaries.</p>
 </td>
         </tr>
 </table>
@@ -1295,7 +1301,7 @@ of the ComponentController protocol.</p>
 </table>
 
 ### Namespace_CreateFromDicts_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Namespace_CreateFromDicts_Result data-text="Namespace_CreateFromDicts_Result"}
-*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=35)*
+*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=38)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Namespace_CreateFromDicts_Result.response">

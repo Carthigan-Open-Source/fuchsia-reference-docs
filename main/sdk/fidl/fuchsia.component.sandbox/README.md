@@ -55,9 +55,9 @@ item with the same key.</li>
 
 ### Read {#Dict.Read}
 
-<p>Returns all items in this dict. Requires that all capabilities in the dict
-are cloneable. This will clone each capability in the dict and return handles
-to the cloned capabilities.</p>
+<p>Returns all items in this dict, sorted by key in natural order. Requires
+that all capabilities in the dict are cloneable. This will clone each
+capability in the dict and return handles to the cloned capabilities.</p>
 <ul>
 <li>error <code>DictError.NOT_CLONEABLE</code> if any of the capabilities in the dict
 could not be cloned.</li>
@@ -117,13 +117,13 @@ could not be cloned.</li>
 </table>
 
 ## Factory {#Factory}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=83)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=84)*
 <p>Entrypoint for instantiation of sandbox types.</p>
 
 
 ### CreateConnector {#Factory.CreateConnector}
 
-<p>Create a connector (pair of <code>Sender</code> and <code>Receiver</code>).</p>
+<p>Creates a connector (pair of <a class='link' href='#Sender'>Sender</a> and <a class='link' href='#Receiver'>Receiver</a>).</p>
 
 
 
@@ -148,7 +148,7 @@ could not be cloned.</li>
 
 ### CreateDict {#Factory.CreateDict}
 
-<p>Create a dictionary initialized with <code>items</code>.</p>
+<p>Creates a <a class='link' href='#Dict'>Dict</a> initialized with <code>items</code>.</p>
 
 
 
@@ -184,7 +184,7 @@ could not be cloned.</li>
 </table>
 
 ## Receiver {#Receiver}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=74)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=75)*
 
 
 ### Receive {#Receiver.Receive}
@@ -207,7 +207,7 @@ could not be cloned.</li>
 
 
 ## Sender {#Sender}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=64)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=65)*
 
 
 ### Clone2 {#Sender.Clone2}
@@ -361,7 +361,7 @@ Exceeding those rights causes an access denied error to be transmitted in the
 </table>
 
 ### Factory_CreateDict_Response  {#Factory_CreateDict_Response data-text="Factory_CreateDict_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=94)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=95)*
 
 &lt;EMPTY&gt;
 
@@ -473,7 +473,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Factory_CreateDict_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Factory_CreateDict_Result data-text="Factory_CreateDict_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=94)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=95)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Factory_CreateDict_Result.response">
