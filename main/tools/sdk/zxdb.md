@@ -86,6 +86,9 @@ Options
       commands as they would be input from the command line. They will be
       executed sequentially.
 
+  --signal-when-ready=<pid>
+      Send SIGUSR1 to pid when ready for interactive commands.
+
   --symbol-cache=<path>
       Directory where we can keep a symbol cache, which defaults to
       ~/.fuchsia/debug/symbol-cache. If a symbol server has been specified,
