@@ -264,6 +264,30 @@ believe this operation may succeed in the future.
 Client can retry this request.</p>
 </td>
         </tr>
+        <tr id="Error.ARGUMENTS_MISSING">
+<td><h3 id="Error.ARGUMENTS_MISSING" class="add-link hide-from-toc">ARGUMENTS_MISSING</h3></td>
+            <td><code>4</code></td>
+            <td><p>Necessary arguments missing on request.</p>
+</td>
+        </tr>
+        <tr id="Error.INVALID_ARGUMENTS">
+<td><h3 id="Error.INVALID_ARGUMENTS" class="add-link hide-from-toc">INVALID_ARGUMENTS</h3></td>
+            <td><code>5</code></td>
+            <td><p>Unsupported arguments on request.</p>
+</td>
+        </tr>
+        <tr id="Error.DEVICE_NOT_FOUND">
+<td><h3 id="Error.DEVICE_NOT_FOUND" class="add-link hide-from-toc">DEVICE_NOT_FOUND</h3></td>
+            <td><code>6</code></td>
+            <td><p>Could not find a device matching client request parameters.</p>
+</td>
+        </tr>
+        <tr id="Error.DEVICE_NOT_REACHABLE">
+<td><h3 id="Error.DEVICE_NOT_REACHABLE" class="add-link hide-from-toc">DEVICE_NOT_REACHABLE</h3></td>
+            <td><code>7</code></td>
+            <td><p>Could not connect to device at specified location.</p>
+</td>
+        </tr>
 </table>
 
 
@@ -587,33 +611,50 @@ If present, the record request is still cancelable via handle below.</p>
 <p>Optional.</p>
 </td>
         </tr>
+        <tr id="RecorderRecordRequest.wav_data">
+<td><h3 id="RecorderRecordRequest.wav_data" class="add-link hide-from-toc">7</h3></td>
+            <td><code>wav_data</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+            <td><p>Sink for audio data in the form of a complete WAV file.</p>
+<p>Required.</p>
+</td>
+        </tr>
 </table>
 
 ### Recorder_Record_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Recorder_Record_Response data-text="Recorder_Record_Response"}
 
 
-*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=87)*
+*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=92)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="Recorder_Record_Response.wav_data">
-<td><h3 id="Recorder_Record_Response.wav_data" class="add-link hide-from-toc">1</h3></td>
-            <td><code>wav_data</code></td>
+        <tr id="Recorder_Record_Response.bytes_processed">
+<td><h3 id="Recorder_Record_Response.bytes_processed" class="add-link hide-from-toc">1</h3></td>
+            <td><code>bytes_processed</code></td>
             <td>
-                <code>handle&lt;socket&gt;</code>
+                <code>uint64</code>
             </td>
-            <td><p>Contains audio data in the form of a complete WAV file.</p>
-<p>Required.</p>
+            <td><p>Total number of bytes read from source.</p>
 </td>
         </tr>
-        <tr id="Recorder_Record_Response.stderr">
-<td><h3 id="Recorder_Record_Response.stderr" class="add-link hide-from-toc">2</h3></td>
-            <td><code>stderr</code></td>
+        <tr id="Recorder_Record_Response.packets_processed">
+<td><h3 id="Recorder_Record_Response.packets_processed" class="add-link hide-from-toc">2</h3></td>
+            <td><code>packets_processed</code></td>
             <td>
-                <code>handle&lt;socket&gt;</code>
+                <code>uint64</code>
             </td>
-            <td><p>Errors from daemon component for ffx plugin to display.</p>
-<p>Required.</p>
+            <td><p>If applicable, number of packets read from an AudioCapturer.</p>
+</td>
+        </tr>
+        <tr id="Recorder_Record_Response.late_wakeups">
+<td><h3 id="Recorder_Record_Response.late_wakeups" class="add-link hide-from-toc">3</h3></td>
+            <td><code>late_wakeups</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>If applicable, number late wakeups.</p>
 </td>
         </tr>
 </table>
@@ -1041,7 +1082,7 @@ monotonic clock.</p>
 </table>
 
 ### Recorder_Record_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Recorder_Record_Result data-text="Recorder_Record_Result"}
-*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=87)*
+*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=92)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Recorder_Record_Result.response">
@@ -1056,7 +1097,7 @@ monotonic clock.</p>
 <td><h3 id="Recorder_Record_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='#Error'>Error</a></code>
             </td>
             <td></td>
         </tr>
