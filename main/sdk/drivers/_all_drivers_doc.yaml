@@ -2211,16 +2211,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: bind-test-v2-driver
-  path: //src/devices/tests/bind-test-v2
-  short_description: Driver Framework Bind test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: bindlib-codegen-child
   path: //src/devices/tests/bindlib-codegen-test
   short_description: Driver Framework bind test child driver
@@ -2584,26 +2574,6 @@ drivers_documentation:
   name: root-driver
   path: //src/devices/tests/runtime-composite-test/drivers
   short_description: Driver Framework runtime composite test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: string-bind-child
-  path: //src/devices/tests/string-bind-test
-  short_description: Driver Framework bind test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: string-bind-parent
-  path: //src/devices/tests/string-bind-test
-  short_description: Driver Framework bind test driver
   supported_system_configurations: []
 - areas:
   - DriverFramework
