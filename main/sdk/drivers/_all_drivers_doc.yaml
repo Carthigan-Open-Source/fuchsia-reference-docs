@@ -1431,15 +1431,6 @@ drivers_documentation:
 - areas:
   - GPIO
   families: []
-  manufacturer: NXP
-  models: []
-  name: imx8m-gpio
-  path: //src/devices/gpio/drivers/imx8m-gpio
-  short_description: NXP imx8m GPIO driver
-  supported_system_configurations: []
-- areas:
-  - GPIO
-  families: []
   manufacturer: Texas Instruments
   models:
   - TCA6408a
@@ -1481,15 +1472,6 @@ drivers_documentation:
   name: i2c
   path: //src/devices/i2c/drivers/i2c
   short_description: Core I2C driver
-  supported_system_configurations: []
-- areas:
-  - I2C
-  families: []
-  manufacturer: NXP
-  models: []
-  name: imx8m-i2c
-  path: //src/devices/i2c/drivers/imx8m-i2c
-  short_description: NXP imx8m I2C driver
   supported_system_configurations: []
 - areas:
   - I2C
