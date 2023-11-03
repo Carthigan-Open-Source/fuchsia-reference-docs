@@ -3979,16 +3979,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Input
-  families: []
-  manufacturer: Cypress Semiconductor
-  models:
-  - Cy8cmbr3108
-  name: cypress
-  path: //src/ui/input/drivers/cypress
-  short_description: Cypress Semiconductor Cy8cmbr3108 touch controller driver
-  supported_system_configurations: []
-- areas:
-  - Input
   families:
   - Ft
   manufacturer: Focaltech
