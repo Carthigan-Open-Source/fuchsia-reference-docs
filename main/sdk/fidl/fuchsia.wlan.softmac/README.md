@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## WlanSoftmac {#WlanSoftmac}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=497)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=563)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
 
 
@@ -506,23 +506,18 @@ ZX_ERR_ALREADY_BOUND: <code>Start</code> was already called on this softmac.</p>
 
 ### StartActiveScan {#WlanSoftmac.StartActiveScan}
 
-<p>Start an active scan in the device driver. Scan results will be delivered
-as Beacon or Probe Response frames via WlanSoftmacIfc.Recv(). When
-complete, WlanSoftmacIfc.ScanComplete() will be called with the
-corresponding unique <code>scan_id</code>.</p>
-<p>The IEs specified must not result in a Probe Request MMPDU that exceed the
-limits defined by IEEE Std 802.11-2016, 9.2.4.7. MMPDU limit constants can
-be found in fuchsia.wlan.ieee80211. These limits are very large and will
-likely not be exceeded by specifying the most common IEs found in
-Probe Request frames.</p>
+<p>Starts an active scan. The server will deliver scan results
+as Beacon or Probe Response frames using WlanSoftmacIfc.Recv().
+When complete, the server will call WlanSoftmacIfc.ScanComplete()
+with the same <code>scan_id</code> returned by StartActiveScan().</p>
 <p>A device driver indicates support for <code>StartActiveScan()</code> using
 <code>fuchsia.wlan.common/ProbeRequestOffloadExtension.supported</code>.</p>
-<p>Common errors include: <br />
+<p>Common errors include:
 ZX_ERR_INVALID_ARGS: The device is not capable of performing the
-requested scan, e.g. because an incompatible channel was requested. <br />
-ZX_ERR_UNAVAILABLE: The device cannot currently perform scans. <br />
+requested scan, e.g. because an incompatible channel was requested.
+ZX_ERR_UNAVAILABLE: The device cannot currently perform scans.
 ZX_ERR_SHOULD_WAIT: Another scan is already in-progress.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 
@@ -546,25 +541,25 @@ ZX_ERR_SHOULD_WAIT: Another scan is already in-progress.</p>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#WlanSoftmac_StartActiveScan_Result'>WlanSoftmac_StartActiveScan_Result</a></code>
+                <code><a class='link' href='#WlanSoftmacBridge_StartActiveScan_Result'>WlanSoftmacBridge_StartActiveScan_Result</a></code>
             </td>
         </tr>
 </table>
 
 ### StartPassiveScan {#WlanSoftmac.StartPassiveScan}
 
-<p>Start a passive scan in the device driver. Scan results will be delivered
-as Beacon frames via WlanSoftmacIfc.Recv(). When complete,
-WlanSoftmacIfc.ScanComplete() will be called with the corresponding
-unique <code>scan_id</code>.</p>
-<p>A device driver indicates support for <code>StartPassiveScan()</code> using
+<p>Starts a passive scan. The server will deliver scan results
+as Beacon frames using WlanSoftmacIfc.Recv(). When complete,
+the server will call WlanSoftmacIfc.ScanComplete() with the
+same <code>scan_id</code> returned by StartPassiveScan().</p>
+<p>The server indicates support for <code>StartPassiveScan()</code> using
 <code>fuchsia.wlan.common/ScanOffloadExtension.supported</code>.</p>
-<p>Common errors include: <br />
+<p>Common errors include:
 ZX_ERR_INVALID_ARGS: The device is not capable of performing the
-requested scan, e.g. because an incompatible channel was requested. <br />
-ZX_ERR_UNAVAILABLE: The device cannot currently perform scans. <br />
+requested scan, e.g. because an incompatible channel was requested.
+ZX_ERR_UNAVAILABLE: The device cannot currently perform scans.
 ZX_ERR_SHOULD_WAIT: Another scan is already in-progress.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 
@@ -575,7 +570,7 @@ ZX_ERR_SHOULD_WAIT: Another scan is already in-progress.</p>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#WlanSoftmacStartPassiveScanRequest'>WlanSoftmacStartPassiveScanRequest</a></code>
+                <code><a class='link' href='#WlanSoftmacBridgeStartPassiveScanRequest'>WlanSoftmacBridgeStartPassiveScanRequest</a></code>
             </td>
         </tr>
 </table>
@@ -588,7 +583,7 @@ ZX_ERR_SHOULD_WAIT: Another scan is already in-progress.</p>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#WlanSoftmac_StartPassiveScan_Result'>WlanSoftmac_StartPassiveScan_Result</a></code>
+                <code><a class='link' href='#WlanSoftmacBridge_StartPassiveScan_Result'>WlanSoftmacBridge_StartPassiveScan_Result</a></code>
             </td>
         </tr>
 </table>
@@ -644,7 +639,7 @@ particular access category (AC).</p>
 </table>
 
 ## WlanSoftmacBridge {#WlanSoftmacBridge}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=452)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=458)*
 <p>The <code>wlansoftmac</code> C++ driver establishes a FIDL channel serving the
 <code>WlanSoftmacBridge</code> protocol to the <code>wlan-mlme</code> Rust library. The
 <code>WlanSoftmacBridge</code> protocol is similar to <code>WlanSoftmac</code>, but may not
@@ -785,6 +780,90 @@ ZX_ERR_NOT_SUPPORTED: The device cannot switch to the requested channel.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanSoftmacBridge_SetChannel_Result'>WlanSoftmacBridge_SetChannel_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### StartActiveScan {#WlanSoftmacBridge.StartActiveScan}
+
+<p>Starts an active scan. The server will deliver scan results
+as Beacon or Probe Response frames using WlanSoftmacIfc.Recv().
+When complete, the server will call WlanSoftmacIfc.ScanComplete()
+with the same <code>scan_id</code> returned by StartActiveScan().</p>
+<p>A device driver indicates support for <code>StartActiveScan()</code> using
+<code>fuchsia.wlan.common/ProbeRequestOffloadExtension.supported</code>.</p>
+<p>Common errors include:
+ZX_ERR_INVALID_ARGS: The device is not capable of performing the
+requested scan, e.g. because an incompatible channel was requested.
+ZX_ERR_UNAVAILABLE: The device cannot currently perform scans.
+ZX_ERR_SHOULD_WAIT: Another scan is already in-progress.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#WlanSoftmacBridge.StartActiveScan_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanSoftmacStartActiveScanRequest'>WlanSoftmacStartActiveScanRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanSoftmacBridge.StartActiveScan_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanSoftmacBridge_StartActiveScan_Result'>WlanSoftmacBridge_StartActiveScan_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### StartPassiveScan {#WlanSoftmacBridge.StartPassiveScan}
+
+<p>Starts a passive scan. The server will deliver scan results
+as Beacon frames using WlanSoftmacIfc.Recv(). When complete,
+the server will call WlanSoftmacIfc.ScanComplete() with the
+same <code>scan_id</code> returned by StartPassiveScan().</p>
+<p>The server indicates support for <code>StartPassiveScan()</code> using
+<code>fuchsia.wlan.common/ScanOffloadExtension.supported</code>.</p>
+<p>Common errors include:
+ZX_ERR_INVALID_ARGS: The device is not capable of performing the
+requested scan, e.g. because an incompatible channel was requested.
+ZX_ERR_UNAVAILABLE: The device cannot currently perform scans.
+ZX_ERR_SHOULD_WAIT: Another scan is already in-progress.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#WlanSoftmacBridge.StartPassiveScan_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanSoftmacBridgeStartPassiveScanRequest'>WlanSoftmacBridgeStartPassiveScanRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanSoftmacBridge.StartPassiveScan_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanSoftmacBridge_StartPassiveScan_Result'>WlanSoftmacBridge_StartPassiveScan_Result</a></code>
             </td>
         </tr>
 </table>
@@ -985,47 +1064,47 @@ on the PHY format and channel width.</p>
 </table>
 
 ### WlanSoftmacBridge_ClearAssociation_Response  {#WlanSoftmacBridge_ClearAssociation_Response data-text="WlanSoftmacBridge_ClearAssociation_Response"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=491)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=497)*
 
 &lt;EMPTY&gt;
 
 ### WlanSoftmacBridge_NotifyAssociationComplete_Response  {#WlanSoftmacBridge_NotifyAssociationComplete_Response data-text="WlanSoftmacBridge_NotifyAssociationComplete_Response"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=484)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=490)*
 
 &lt;EMPTY&gt;
 
 ### WlanSoftmacBridge_SetChannel_Response  {#WlanSoftmacBridge_SetChannel_Response data-text="WlanSoftmacBridge_SetChannel_Response"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=470)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=476)*
 
 &lt;EMPTY&gt;
 
 ### WlanSoftmac_CancelScan_Response  {#WlanSoftmac_CancelScan_Response data-text="WlanSoftmac_CancelScan_Response"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=723)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=783)*
 
 &lt;EMPTY&gt;
 
 ### WlanSoftmac_DisableBeaconing_Response  {#WlanSoftmac_DisableBeaconing_Response data-text="WlanSoftmac_DisableBeaconing_Response"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=626)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=692)*
 
 &lt;EMPTY&gt;
 
 ### WlanSoftmac_EnableBeaconing_Response  {#WlanSoftmac_EnableBeaconing_Response data-text="WlanSoftmac_EnableBeaconing_Response"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=622)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=688)*
 
 &lt;EMPTY&gt;
 
 ### WlanSoftmac_InstallKey_Response  {#WlanSoftmac_InstallKey_Response data-text="WlanSoftmac_InstallKey_Response"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=635)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=701)*
 
 &lt;EMPTY&gt;
 
 ### WlanSoftmac_JoinBss_Response  {#WlanSoftmac_JoinBss_Response data-text="WlanSoftmac_JoinBss_Response"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=600)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=666)*
 
 &lt;EMPTY&gt;
 
 ### WlanSoftmac_QueryDiscoverySupport_Response  {#WlanSoftmac_QueryDiscoverySupport_Response data-text="WlanSoftmac_QueryDiscoverySupport_Response"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=514)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=580)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1040,7 +1119,7 @@ on the PHY format and channel width.</p>
 </table>
 
 ### WlanSoftmac_QueryMacSublayerSupport_Response  {#WlanSoftmac_QueryMacSublayerSupport_Response data-text="WlanSoftmac_QueryMacSublayerSupport_Response"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=521)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=587)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1055,7 +1134,7 @@ on the PHY format and channel width.</p>
 </table>
 
 ### WlanSoftmac_QuerySecuritySupport_Response  {#WlanSoftmac_QuerySecuritySupport_Response data-text="WlanSoftmac_QuerySecuritySupport_Response"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=528)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=594)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1070,7 +1149,7 @@ on the PHY format and channel width.</p>
 </table>
 
 ### WlanSoftmac_QuerySpectrumManagementSupport_Response  {#WlanSoftmac_QuerySpectrumManagementSupport_Response data-text="WlanSoftmac_QuerySpectrumManagementSupport_Response"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=535)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=601)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1085,12 +1164,12 @@ on the PHY format and channel width.</p>
 </table>
 
 ### WlanSoftmac_QueueTx_Response  {#WlanSoftmac_QueueTx_Response data-text="WlanSoftmac_QueueTx_Response"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=574)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=640)*
 
 &lt;EMPTY&gt;
 
 ### WlanSoftmac_Start_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WlanSoftmac_Start_Response data-text="WlanSoftmac_Start_Response"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=555)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=621)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1105,7 +1184,7 @@ on the PHY format and channel width.</p>
 </table>
 
 ### WlanSoftmac_UpdateWmmParameters_Response  {#WlanSoftmac_UpdateWmmParameters_Response data-text="WlanSoftmac_UpdateWmmParameters_Response"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=731)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=791)*
 
 &lt;EMPTY&gt;
 
@@ -1237,7 +1316,7 @@ Type: <code>uint8</code>
 ### WlanAssociationConfig  {#WlanAssociationConfig data-text="WlanAssociationConfig"}
 
 
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=396)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=402)*
 <p>Argument table to be passed as the single argument to
 WlanSoftmac.NotifyAssociationComplete.
 All information here is relevant only in the context of the association with
@@ -1626,7 +1705,7 @@ which operating channel to use when starting an AP.</p>
 ### WlanSoftmacBridgeClearAssociationRequest  {#WlanSoftmacBridgeClearAssociationRequest data-text="WlanSoftmacBridgeClearAssociationRequest"}
 
 
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=489)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=495)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1643,7 +1722,7 @@ which operating channel to use when starting an AP.</p>
 ### WlanSoftmacBridgeSetChannelRequest  {#WlanSoftmacBridgeSetChannelRequest data-text="WlanSoftmacBridgeSetChannelRequest"}
 
 
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=468)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=474)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1657,10 +1736,97 @@ which operating channel to use when starting an AP.</p>
         </tr>
 </table>
 
+### WlanSoftmacBridgeStartPassiveScanRequest  {#WlanSoftmacBridgeStartPassiveScanRequest data-text="WlanSoftmacBridgeStartPassiveScanRequest"}
+
+
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=514)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanSoftmacBridgeStartPassiveScanRequest.channels">
+<td><h3 id="WlanSoftmacBridgeStartPassiveScanRequest.channels" class="add-link hide-from-toc">1</h3></td>
+            <td><code>channels</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[256]</code>
+            </td>
+            <td><p>List of channels to scan on. An empty list of channels will cause a
+scan request to immediately return ZX_ERR_INVALID_ARGS.</p>
+<p>Invalid channel numbers will be silently ignored. The validity of a channel
+number depends on the current regulatory region, and a SoftMAC driver cannot
+always determine the region setting. This is especially the case when
+firmware changes the region setting dynamically.</p>
+<p>This is a required parameter.</p>
+</td>
+        </tr>
+        <tr id="WlanSoftmacBridgeStartPassiveScanRequest.min_channel_time">
+<td><h3 id="WlanSoftmacBridgeStartPassiveScanRequest.min_channel_time" class="add-link hide-from-toc">2</h3></td>
+            <td><code>min_channel_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>Minimum duration to spend on each channel during the scan.</p>
+</td>
+        </tr>
+        <tr id="WlanSoftmacBridgeStartPassiveScanRequest.max_channel_time">
+<td><h3 id="WlanSoftmacBridgeStartPassiveScanRequest.max_channel_time" class="add-link hide-from-toc">3</h3></td>
+            <td><code>max_channel_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>Maximum duration to spend on each channel during the scan.</p>
+</td>
+        </tr>
+        <tr id="WlanSoftmacBridgeStartPassiveScanRequest.min_home_time">
+<td><h3 id="WlanSoftmacBridgeStartPassiveScanRequest.min_home_time" class="add-link hide-from-toc">4</h3></td>
+            <td><code>min_home_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>Minimum duration to spend on the home channel(s) between the dwell time on
+each channel where a home channel corresponds to channels the device should
+otherwise be present on while not scanning.</p>
+</td>
+        </tr>
+</table>
+
+### WlanSoftmacBridge_StartActiveScan_Response  {#WlanSoftmacBridge_StartActiveScan_Response data-text="WlanSoftmacBridge_StartActiveScan_Response"}
+
+
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=555)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanSoftmacBridge_StartActiveScan_Response.scan_id">
+<td><h3 id="WlanSoftmacBridge_StartActiveScan_Response.scan_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>scan_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanSoftmacBridge_StartPassiveScan_Response  {#WlanSoftmacBridge_StartPassiveScan_Response data-text="WlanSoftmacBridge_StartPassiveScan_Response"}
+
+
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=536)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanSoftmacBridge_StartPassiveScan_Response.scan_id">
+<td><h3 id="WlanSoftmacBridge_StartPassiveScan_Response.scan_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>scan_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### WlanSoftmacCancelScanRequest  {#WlanSoftmacCancelScanRequest data-text="WlanSoftmacCancelScanRequest"}
 
 
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=721)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=781)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1677,7 +1843,7 @@ which operating channel to use when starting an AP.</p>
 ### WlanSoftmacEnableBeaconingRequest  {#WlanSoftmacEnableBeaconingRequest data-text="WlanSoftmacEnableBeaconingRequest"}
 
 
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=610)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=676)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1848,6 +2014,11 @@ include in each Probe Request frame.</p>
                 <code>vector&lt;uint8&gt;[11454]</code>
             </td>
             <td><p>Buffer containing IE bytes to include in each Probe Request frame.</p>
+<p>The IEs specified must not result in a Probe Request MMPDU that exceed the
+limits defined by IEEE Std 802.11-2016, 9.2.4.7. MMPDU limit constants can
+be found in fuchsia.wlan.ieee80211. These limits are very large and will
+likely not be exceeded by specifying the most common IEs found in
+Probe Request frames.</p>
 </td>
         </tr>
         <tr id="WlanSoftmacStartActiveScanRequest.min_channel_time">
@@ -1908,63 +2079,10 @@ transmitting frames, and thus increase the time spent receiving frames, while sc
         </tr>
 </table>
 
-### WlanSoftmacStartPassiveScanRequest  {#WlanSoftmacStartPassiveScanRequest data-text="WlanSoftmacStartPassiveScanRequest"}
-
-
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=657)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="WlanSoftmacStartPassiveScanRequest.channels">
-<td><h3 id="WlanSoftmacStartPassiveScanRequest.channels" class="add-link hide-from-toc">1</h3></td>
-            <td><code>channels</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[256]</code>
-            </td>
-            <td><p>List of channels to scan on. An empty list of channels will cause a
-scan request to immediately return ZX_ERR_INVALID_ARGS.</p>
-<p>Invalid channel numbers will be silently ignored. The validity of a channel
-number depends on the current regulatory region, and a SoftMAC driver cannot
-always determine the region setting. This is especially the case when
-firmware changes the region setting dynamically.</p>
-<p>This is a required parameter.</p>
-</td>
-        </tr>
-        <tr id="WlanSoftmacStartPassiveScanRequest.min_channel_time">
-<td><h3 id="WlanSoftmacStartPassiveScanRequest.min_channel_time" class="add-link hide-from-toc">2</h3></td>
-            <td><code>min_channel_time</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
-            </td>
-            <td><p>Minimum duration to spend on each channel during the scan.</p>
-</td>
-        </tr>
-        <tr id="WlanSoftmacStartPassiveScanRequest.max_channel_time">
-<td><h3 id="WlanSoftmacStartPassiveScanRequest.max_channel_time" class="add-link hide-from-toc">3</h3></td>
-            <td><code>max_channel_time</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
-            </td>
-            <td><p>Maximum duration to spend on each channel during the scan.</p>
-</td>
-        </tr>
-        <tr id="WlanSoftmacStartPassiveScanRequest.min_home_time">
-<td><h3 id="WlanSoftmacStartPassiveScanRequest.min_home_time" class="add-link hide-from-toc">4</h3></td>
-            <td><code>min_home_time</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
-            </td>
-            <td><p>Minimum duration to spend on the home channel(s) between the dwell time on
-each channel where a home channel corresponds to channels the device should
-otherwise be present on while not scanning.</p>
-</td>
-        </tr>
-</table>
-
 ### WlanSoftmacUpdateWmmParametersRequest  {#WlanSoftmacUpdateWmmParametersRequest data-text="WlanSoftmacUpdateWmmParametersRequest"}
 
 
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=728)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=788)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1986,45 +2104,11 @@ otherwise be present on while not scanning.</p>
         </tr>
 </table>
 
-### WlanSoftmac_StartActiveScan_Response  {#WlanSoftmac_StartActiveScan_Response data-text="WlanSoftmac_StartActiveScan_Response"}
-
-
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=703)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="WlanSoftmac_StartActiveScan_Response.scan_id">
-<td><h3 id="WlanSoftmac_StartActiveScan_Response.scan_id" class="add-link hide-from-toc">1</h3></td>
-            <td><code>scan_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### WlanSoftmac_StartPassiveScan_Response  {#WlanSoftmac_StartPassiveScan_Response data-text="WlanSoftmac_StartPassiveScan_Response"}
-
-
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=679)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="WlanSoftmac_StartPassiveScan_Response.scan_id">
-<td><h3 id="WlanSoftmac_StartPassiveScan_Response.scan_id" class="add-link hide-from-toc">1</h3></td>
-            <td><code>scan_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 
 ## **UNIONS**
 
 ### WlanSoftmacBridge_ClearAssociation_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmacBridge_ClearAssociation_Result data-text="WlanSoftmacBridge_ClearAssociation_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=491)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=497)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanSoftmacBridge_ClearAssociation_Result.response">
@@ -2046,7 +2130,7 @@ otherwise be present on while not scanning.</p>
 </table>
 
 ### WlanSoftmacBridge_NotifyAssociationComplete_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmacBridge_NotifyAssociationComplete_Result data-text="WlanSoftmacBridge_NotifyAssociationComplete_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=484)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=490)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanSoftmacBridge_NotifyAssociationComplete_Result.response">
@@ -2068,7 +2152,7 @@ otherwise be present on while not scanning.</p>
 </table>
 
 ### WlanSoftmacBridge_Query_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmacBridge_Query_Result data-text="WlanSoftmacBridge_Query_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=457)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=463)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanSoftmacBridge_Query_Result.response">
@@ -2090,7 +2174,7 @@ otherwise be present on while not scanning.</p>
 </table>
 
 ### WlanSoftmacBridge_SetChannel_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmacBridge_SetChannel_Result data-text="WlanSoftmacBridge_SetChannel_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=470)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=476)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanSoftmacBridge_SetChannel_Result.response">
@@ -2111,8 +2195,52 @@ otherwise be present on while not scanning.</p>
         </tr>
 </table>
 
+### WlanSoftmacBridge_StartActiveScan_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmacBridge_StartActiveScan_Result data-text="WlanSoftmacBridge_StartActiveScan_Result"}
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=555)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanSoftmacBridge_StartActiveScan_Result.response">
+<td><h3 id="WlanSoftmacBridge_StartActiveScan_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WlanSoftmacBridge_StartActiveScan_Response'>WlanSoftmacBridge_StartActiveScan_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanSoftmacBridge_StartActiveScan_Result.err">
+<td><h3 id="WlanSoftmacBridge_StartActiveScan_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanSoftmacBridge_StartPassiveScan_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmacBridge_StartPassiveScan_Result data-text="WlanSoftmacBridge_StartPassiveScan_Result"}
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=536)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanSoftmacBridge_StartPassiveScan_Result.response">
+<td><h3 id="WlanSoftmacBridge_StartPassiveScan_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WlanSoftmacBridge_StartPassiveScan_Response'>WlanSoftmacBridge_StartPassiveScan_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanSoftmacBridge_StartPassiveScan_Result.err">
+<td><h3 id="WlanSoftmacBridge_StartPassiveScan_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### WlanSoftmac_CancelScan_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmac_CancelScan_Result data-text="WlanSoftmac_CancelScan_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=723)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=783)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanSoftmac_CancelScan_Result.response">
@@ -2134,7 +2262,7 @@ otherwise be present on while not scanning.</p>
 </table>
 
 ### WlanSoftmac_DisableBeaconing_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmac_DisableBeaconing_Result data-text="WlanSoftmac_DisableBeaconing_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=626)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=692)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanSoftmac_DisableBeaconing_Result.response">
@@ -2156,7 +2284,7 @@ otherwise be present on while not scanning.</p>
 </table>
 
 ### WlanSoftmac_EnableBeaconing_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmac_EnableBeaconing_Result data-text="WlanSoftmac_EnableBeaconing_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=622)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=688)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanSoftmac_EnableBeaconing_Result.response">
@@ -2178,7 +2306,7 @@ otherwise be present on while not scanning.</p>
 </table>
 
 ### WlanSoftmac_InstallKey_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmac_InstallKey_Result data-text="WlanSoftmac_InstallKey_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=635)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=701)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanSoftmac_InstallKey_Result.response">
@@ -2200,7 +2328,7 @@ otherwise be present on while not scanning.</p>
 </table>
 
 ### WlanSoftmac_JoinBss_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmac_JoinBss_Result data-text="WlanSoftmac_JoinBss_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=600)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=666)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanSoftmac_JoinBss_Result.response">
@@ -2222,7 +2350,7 @@ otherwise be present on while not scanning.</p>
 </table>
 
 ### WlanSoftmac_QueryDiscoverySupport_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmac_QueryDiscoverySupport_Result data-text="WlanSoftmac_QueryDiscoverySupport_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=514)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=580)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanSoftmac_QueryDiscoverySupport_Result.response">
@@ -2244,7 +2372,7 @@ otherwise be present on while not scanning.</p>
 </table>
 
 ### WlanSoftmac_QueryMacSublayerSupport_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmac_QueryMacSublayerSupport_Result data-text="WlanSoftmac_QueryMacSublayerSupport_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=521)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=587)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanSoftmac_QueryMacSublayerSupport_Result.response">
@@ -2266,7 +2394,7 @@ otherwise be present on while not scanning.</p>
 </table>
 
 ### WlanSoftmac_QuerySecuritySupport_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmac_QuerySecuritySupport_Result data-text="WlanSoftmac_QuerySecuritySupport_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=528)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=594)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanSoftmac_QuerySecuritySupport_Result.response">
@@ -2288,7 +2416,7 @@ otherwise be present on while not scanning.</p>
 </table>
 
 ### WlanSoftmac_QuerySpectrumManagementSupport_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmac_QuerySpectrumManagementSupport_Result data-text="WlanSoftmac_QuerySpectrumManagementSupport_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=535)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=601)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanSoftmac_QuerySpectrumManagementSupport_Result.response">
@@ -2310,7 +2438,7 @@ otherwise be present on while not scanning.</p>
 </table>
 
 ### WlanSoftmac_QueueTx_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmac_QueueTx_Result data-text="WlanSoftmac_QueueTx_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=574)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=640)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanSoftmac_QueueTx_Result.response">
@@ -2331,52 +2459,8 @@ otherwise be present on while not scanning.</p>
         </tr>
 </table>
 
-### WlanSoftmac_StartActiveScan_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmac_StartActiveScan_Result data-text="WlanSoftmac_StartActiveScan_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=703)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="WlanSoftmac_StartActiveScan_Result.response">
-<td><h3 id="WlanSoftmac_StartActiveScan_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#WlanSoftmac_StartActiveScan_Response'>WlanSoftmac_StartActiveScan_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="WlanSoftmac_StartActiveScan_Result.err">
-<td><h3 id="WlanSoftmac_StartActiveScan_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### WlanSoftmac_StartPassiveScan_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmac_StartPassiveScan_Result data-text="WlanSoftmac_StartPassiveScan_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=679)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="WlanSoftmac_StartPassiveScan_Result.response">
-<td><h3 id="WlanSoftmac_StartPassiveScan_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#WlanSoftmac_StartPassiveScan_Response'>WlanSoftmac_StartPassiveScan_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="WlanSoftmac_StartPassiveScan_Result.err">
-<td><h3 id="WlanSoftmac_StartPassiveScan_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### WlanSoftmac_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WlanSoftmac_Start_Result data-text="WlanSoftmac_Start_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=555)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=621)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanSoftmac_Start_Result.response">
@@ -2398,7 +2482,7 @@ otherwise be present on while not scanning.</p>
 </table>
 
 ### WlanSoftmac_UpdateWmmParameters_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmac_UpdateWmmParameters_Result data-text="WlanSoftmac_UpdateWmmParameters_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=731)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=791)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanSoftmac_UpdateWmmParameters_Result.response">
@@ -2554,7 +2638,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="WLAN_MAC_MAX_RATES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=388">WLAN_MAC_MAX_RATES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=394">WLAN_MAC_MAX_RATES</a></td>
                 <td>
                     <code>263</code>
                 </td>
@@ -2568,11 +2652,11 @@ Type: <code>uint32</code>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=735)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=795)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="wlan_softmac">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=736">wlan_softmac</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=796">wlan_softmac</a></td>
             <td>
                 <code>fuchsia.wlan.softmac/WlanSoftmac</code>
             </td>
