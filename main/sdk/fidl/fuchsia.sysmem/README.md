@@ -4774,7 +4774,7 @@ may ZX_PANIC().</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=78">FORMAT_MODIFIER_ARM_AFBC_16X16</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=81">FORMAT_MODIFIER_ARM_AFBC_16X16</a></td>
                 <td>
                     <code>576460752303423489</code>
                 </td>
@@ -4782,7 +4782,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=87">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=90">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV</a></td>
                 <td>
                     <code>576460752303423601</code>
                 </td>
@@ -4790,7 +4790,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=88">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=91">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE</a></td>
                 <td>
                     <code>576460752303427697</code>
                 </td>
@@ -4798,7 +4798,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=92">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=95">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER</a></td>
                 <td>
                     <code>576460752303435889</code>
                 </td>
@@ -4806,7 +4806,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=90">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=93">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER</a></td>
                 <td>
                     <code>576460752303431793</code>
                 </td>
@@ -4814,7 +4814,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_TE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=82">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=85">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
                 <td>
                     <code>576460752303427585</code>
                 </td>
@@ -4822,7 +4822,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=85">FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=88">FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER</a></td>
                 <td>
                     <code>576460752303431697</code>
                 </td>
@@ -4830,7 +4830,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=79">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=82">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
                 <td>
                     <code>576460752303423490</code>
                 </td>
@@ -4838,7 +4838,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8_TE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=83">FORMAT_MODIFIER_ARM_AFBC_32X8_TE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=86">FORMAT_MODIFIER_ARM_AFBC_32X8_TE</a></td>
                 <td>
                     <code>576460752303427586</code>
                 </td>
@@ -4846,7 +4846,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_BCH_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=70">FORMAT_MODIFIER_ARM_BCH_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=73">FORMAT_MODIFIER_ARM_BCH_BIT</a></td>
                 <td>
                     <code>2048</code>
                 </td>
@@ -4854,7 +4854,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_LINEAR_TE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=81">FORMAT_MODIFIER_ARM_LINEAR_TE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=84">FORMAT_MODIFIER_ARM_LINEAR_TE</a></td>
                 <td>
                     <code>576460752303427584</code>
                 </td>
@@ -4862,7 +4862,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_SPARSE_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=68">FORMAT_MODIFIER_ARM_SPARSE_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=71">FORMAT_MODIFIER_ARM_SPARSE_BIT</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -4870,7 +4870,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=66">FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=69">FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT</a></td>
                 <td>
                     <code>32</code>
                 </td>
@@ -4878,7 +4878,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_TE_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=72">FORMAT_MODIFIER_ARM_TE_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=75">FORMAT_MODIFIER_ARM_TE_BIT</a></td>
                 <td>
                     <code>4096</code>
                 </td>
@@ -4886,7 +4886,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_TILED_HEADER_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=74">FORMAT_MODIFIER_ARM_TILED_HEADER_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=77">FORMAT_MODIFIER_ARM_TILED_HEADER_BIT</a></td>
                 <td>
                     <code>8192</code>
                 </td>
@@ -4894,15 +4894,24 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_YUV_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=64">FORMAT_MODIFIER_ARM_YUV_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=67">FORMAT_MODIFIER_ARM_YUV_BIT</a></td>
                 <td>
                     <code>16</code>
                 </td>
                 <td><code>uint64</code></td>
             <td></td>
         </tr>
+        <tr id="FORMAT_MODIFIER_DO_NOT_CARE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=33">FORMAT_MODIFIER_DO_NOT_CARE</a></td>
+                <td>
+                    <code>72057594037927934</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
         <tr id="FORMAT_MODIFIER_GOOGLE_GOLDFISH_OPTIMAL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=96">FORMAT_MODIFIER_GOOGLE_GOLDFISH_OPTIMAL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=99">FORMAT_MODIFIER_GOOGLE_GOLDFISH_OPTIMAL</a></td>
                 <td>
                     <code>648518346341351425</code>
                 </td>
@@ -4910,7 +4919,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_INTEL_CCS_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=41">FORMAT_MODIFIER_INTEL_CCS_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=44">FORMAT_MODIFIER_INTEL_CCS_BIT</a></td>
                 <td>
                     <code>16777216</code>
                 </td>
@@ -4918,7 +4927,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_INTEL_I915_X_TILED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=42">FORMAT_MODIFIER_INTEL_I915_X_TILED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=45">FORMAT_MODIFIER_INTEL_I915_X_TILED</a></td>
                 <td>
                     <code>72057594037927937</code>
                 </td>
@@ -4926,7 +4935,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_INTEL_I915_YF_TILED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=44">FORMAT_MODIFIER_INTEL_I915_YF_TILED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=47">FORMAT_MODIFIER_INTEL_I915_YF_TILED</a></td>
                 <td>
                     <code>72057594037927939</code>
                 </td>
@@ -4934,7 +4943,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_INTEL_I915_YF_TILED_CCS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=47">FORMAT_MODIFIER_INTEL_I915_YF_TILED_CCS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=50">FORMAT_MODIFIER_INTEL_I915_YF_TILED_CCS</a></td>
                 <td>
                     <code>72057594054705155</code>
                 </td>
@@ -4942,7 +4951,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_INTEL_I915_Y_TILED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=43">FORMAT_MODIFIER_INTEL_I915_Y_TILED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=46">FORMAT_MODIFIER_INTEL_I915_Y_TILED</a></td>
                 <td>
                     <code>72057594037927938</code>
                 </td>
@@ -4950,7 +4959,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_INTEL_I915_Y_TILED_CCS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=46">FORMAT_MODIFIER_INTEL_I915_Y_TILED_CCS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=49">FORMAT_MODIFIER_INTEL_I915_Y_TILED_CCS</a></td>
                 <td>
                     <code>72057594054705154</code>
                 </td>
@@ -4966,7 +4975,7 @@ may ZX_PANIC().</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_LINEAR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=32">FORMAT_MODIFIER_LINEAR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=35">FORMAT_MODIFIER_LINEAR</a></td>
                 <td>
                     <code>0</code>
                 </td>
