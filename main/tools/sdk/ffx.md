@@ -54,7 +54,6 @@ Built-in Commands:
   agis              Agis Service
   assembly          Assemble images
   component         Discover and manage components
-  coverage          Show coverage from test outputs
   driver            Support driver development workflows
   efi               Manipulate efi partition
   emu               Start and manage Fuchsia emulators.
