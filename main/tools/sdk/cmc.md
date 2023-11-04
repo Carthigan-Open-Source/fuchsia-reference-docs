@@ -42,6 +42,7 @@ __SUBCOMMANDS:__
 
     check-includes         check if given includes are present in a given component manifest
     compile                compile a CML file
+    debug-print-cm         print pretty rust-debug-format-string representation of .cm file
     format                 format a json file
     help                   Prints this message or the help of the given subcommand(s)
     include                recursively process contents from includes, and optionally validate the result
@@ -164,6 +165,24 @@ ARGS:
     <FILE>    
             file to format
 
+```
+
+## debug-print-cm
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+cmc-debug-print-cm 
+print pretty rust-debug-format-string representation of .cm file
+
+USAGE:
+    cmc debug-print-cm <FILE>
+
+FLAGS:
+    -h, --help       Prints help information
+    -V, --version    Prints version information
+
+ARGS:
+    <FILE>    file to process
 ```
 
 ## format
