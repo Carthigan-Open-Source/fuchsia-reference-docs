@@ -95,9 +95,9 @@ specifies how to configure the stream.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="ArchiveAccessor_StreamDiagnostics_Result.transport_err">
-<td><h3 id="ArchiveAccessor_StreamDiagnostics_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>transport_err</code></td>
+        <tr id="ArchiveAccessor_StreamDiagnostics_Result.framework_err">
+<td><h3 id="ArchiveAccessor_StreamDiagnostics_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
             </td>

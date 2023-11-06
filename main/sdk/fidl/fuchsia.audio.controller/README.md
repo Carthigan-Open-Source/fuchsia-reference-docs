@@ -884,9 +884,9 @@ monotonic clock.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="DeviceControl_DeviceSetGainState_Result.transport_err">
-<td><h3 id="DeviceControl_DeviceSetGainState_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>transport_err</code></td>
+        <tr id="DeviceControl_DeviceSetGainState_Result.framework_err">
+<td><h3 id="DeviceControl_DeviceSetGainState_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
             </td>
@@ -914,9 +914,9 @@ monotonic clock.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="DeviceControl_GetDeviceInfo_Result.transport_err">
-<td><h3 id="DeviceControl_GetDeviceInfo_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>transport_err</code></td>
+        <tr id="DeviceControl_GetDeviceInfo_Result.framework_err">
+<td><h3 id="DeviceControl_GetDeviceInfo_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
             </td>
@@ -944,9 +944,9 @@ monotonic clock.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="DeviceControl_ListDevices_Result.transport_err">
-<td><h3 id="DeviceControl_ListDevices_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>transport_err</code></td>
+        <tr id="DeviceControl_ListDevices_Result.framework_err">
+<td><h3 id="DeviceControl_ListDevices_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
             </td>
@@ -1015,9 +1015,9 @@ monotonic clock.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="Player_Play_Result.transport_err">
-<td><h3 id="Player_Play_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>transport_err</code></td>
+        <tr id="Player_Play_Result.framework_err">
+<td><h3 id="Player_Play_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
             </td>
@@ -1101,9 +1101,9 @@ monotonic clock.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="Recorder_Record_Result.transport_err">
-<td><h3 id="Recorder_Record_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>transport_err</code></td>
+        <tr id="Recorder_Record_Result.framework_err">
+<td><h3 id="Recorder_Record_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
             </td>

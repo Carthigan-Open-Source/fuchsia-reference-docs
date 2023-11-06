@@ -1081,9 +1081,9 @@ a driver host.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="CompositeNodeManager_AddSpec_Result.transport_err">
-<td><h3 id="CompositeNodeManager_AddSpec_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>transport_err</code></td>
+        <tr id="CompositeNodeManager_AddSpec_Result.framework_err">
+<td><h3 id="CompositeNodeManager_AddSpec_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
             </td>
@@ -1111,9 +1111,9 @@ a driver host.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="Driver_Start_Result.transport_err">
-<td><h3 id="Driver_Start_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>transport_err</code></td>
+        <tr id="Driver_Start_Result.framework_err">
+<td><h3 id="Driver_Start_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
             </td>
@@ -1141,9 +1141,9 @@ a driver host.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="NodeController_RequestBind_Result.transport_err">
-<td><h3 id="NodeController_RequestBind_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>transport_err</code></td>
+        <tr id="NodeController_RequestBind_Result.framework_err">
+<td><h3 id="NodeController_RequestBind_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
             </td>
@@ -1231,9 +1231,9 @@ a driver host.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="Node_AddChild_Result.transport_err">
-<td><h3 id="Node_AddChild_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>transport_err</code></td>
+        <tr id="Node_AddChild_Result.framework_err">
+<td><h3 id="Node_AddChild_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
             </td>

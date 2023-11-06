@@ -77,9 +77,9 @@ will return ZX_ERR_ALREADY_BOUND if a connection already exists.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="DebugAgent_Connect_Result.transport_err">
-<td><h3 id="DebugAgent_Connect_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>transport_err</code></td>
+        <tr id="DebugAgent_Connect_Result.framework_err">
+<td><h3 id="DebugAgent_Connect_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
             </td>

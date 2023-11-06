@@ -354,9 +354,9 @@ These URLs should use the prefix fuchsia-pkg://fuchsia.com/</p>
             </td>
             <td></td>
         </tr>
-        <tr id="Realm_Start_Result.transport_err">
-<td><h3 id="Realm_Start_Result.transport_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>transport_err</code></td>
+        <tr id="Realm_Start_Result.framework_err">
+<td><h3 id="Realm_Start_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
             </td>
