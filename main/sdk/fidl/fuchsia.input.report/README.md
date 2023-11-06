@@ -865,6 +865,12 @@ will be greater than 0xFFFF, which is the max HID ProductId.</p>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
+        <tr id="VendorGoogleProductId.GOODIX_TOUCHSCREEN">
+<td><h3 id="VendorGoogleProductId.GOODIX_TOUCHSCREEN" class="add-link hide-from-toc">GOODIX_TOUCHSCREEN</h3></td>
+            <td><code>65542</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
         <tr id="VendorGoogleProductId.GOLDFISH_ACCELERATION_SENSOR">
 <td><h3 id="VendorGoogleProductId.GOLDFISH_ACCELERATION_SENSOR" class="add-link hide-from-toc">GOLDFISH_ACCELERATION_SENSOR</h3></td>
             <td><code>2417819649</code></td>
