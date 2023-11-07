@@ -8,8 +8,46 @@
 
 ## **PROTOCOLS**
 
-## ColorAdjustmentHandler {#ColorAdjustmentHandler}
+## ColorAdjustment {#ColorAdjustment}
 *Defined in [fuchsia.ui.brightness/color_adjustment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/color_adjustment.fidl;l=10)*
+<p>Allows clients to request changes to the screen's color adjustment matrix.
+This protocol should be implemented and served by the owner of screen presentation.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+
+
+### SetDiscreteColorAdjustment {#ColorAdjustment.SetDiscreteColorAdjustment}
+
+<p>Called to change the color adjustment to a discrete value.</p>
+
+
+
+#### Request {#ColorAdjustment.SetDiscreteColorAdjustment_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>color_adjustment</code></td>
+            <td>
+                <code><a class='link' href='#ColorAdjustmentTable'>ColorAdjustmentTable</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#ColorAdjustment.SetDiscreteColorAdjustment_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ColorAdjustment_SetDiscreteColorAdjustment_Result'>ColorAdjustment_SetDiscreteColorAdjustment_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+## ColorAdjustmentHandler {#ColorAdjustmentHandler}
+*Defined in [fuchsia.ui.brightness/color_adjustment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/color_adjustment.fidl;l=21)*
 <p>Handler implemented by the owner of the presentation.
 The UI component that controls brightness and screen tint uses this protocol to request changes
 to the screen's color adjustment matrix.</p>
@@ -284,6 +322,11 @@ The ambient_lux values must be monotonically increasing.</p>
         </tr>
 </table>
 
+### ColorAdjustment_SetDiscreteColorAdjustment_Response  {#ColorAdjustment_SetDiscreteColorAdjustment_Response data-text="ColorAdjustment_SetDiscreteColorAdjustment_Response"}
+*Defined in [fuchsia.ui.brightness/color_adjustment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/color_adjustment.fidl;l=14)*
+
+&lt;EMPTY&gt;
+
 ### Control_GetMaxAbsoluteBrightness_Response  {#Control_GetMaxAbsoluteBrightness_Response data-text="Control_GetMaxAbsoluteBrightness_Response"}
 *Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=70)*
 
@@ -306,7 +349,7 @@ The ambient_lux values must be monotonically increasing.</p>
 ### ColorAdjustmentTable  {#ColorAdjustmentTable data-text="ColorAdjustmentTable"}
 
 
-*Defined in [fuchsia.ui.brightness/color_adjustment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/color_adjustment.fidl;l=18)*
+*Defined in [fuchsia.ui.brightness/color_adjustment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/color_adjustment.fidl;l=29)*
 <p>The table for screen color tint adjustments.</p>
 
 <table>
@@ -326,6 +369,36 @@ This field may be omitted to disable color adjustment.</p>
 
 
 ## **UNIONS**
+
+### ColorAdjustment_SetDiscreteColorAdjustment_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ColorAdjustment_SetDiscreteColorAdjustment_Result data-text="ColorAdjustment_SetDiscreteColorAdjustment_Result"}
+*Defined in [fuchsia.ui.brightness/color_adjustment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/color_adjustment.fidl;l=14)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ColorAdjustment_SetDiscreteColorAdjustment_Result.response">
+<td><h3 id="ColorAdjustment_SetDiscreteColorAdjustment_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ColorAdjustment_SetDiscreteColorAdjustment_Response'>ColorAdjustment_SetDiscreteColorAdjustment_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ColorAdjustment_SetDiscreteColorAdjustment_Result.">
+<td><h3 id="ColorAdjustment_SetDiscreteColorAdjustment_Result." class="add-link hide-from-toc">2</h3></td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ColorAdjustment_SetDiscreteColorAdjustment_Result.framework_err">
+<td><h3 id="ColorAdjustment_SetDiscreteColorAdjustment_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### Control_GetMaxAbsoluteBrightness_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Control_GetMaxAbsoluteBrightness_Result data-text="Control_GetMaxAbsoluteBrightness_Result"}
 *Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=70)*
