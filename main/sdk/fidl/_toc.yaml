@@ -116,6 +116,9 @@ toc:
   - title: fuchsia.component.types
     path: /reference/fidl/fuchsia.component.types
     version_added: "7"
+  - title: fuchsia.dash
+    path: /reference/fidl/fuchsia.dash
+    version_added: "16"
   - title: fuchsia.data
     path: /reference/fidl/fuchsia.data
     version_added: "7"

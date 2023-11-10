@@ -156,6 +156,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.dash/index">fuchsia.dash</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.data/index">fuchsia.data</a></td>
     <td></td>
 </tr>
