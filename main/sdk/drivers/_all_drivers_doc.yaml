@@ -781,16 +781,6 @@ drivers_documentation:
 - areas:
   - Block
   - Storage
-  families: []
-  manufacturer: Synaptics
-  models: []
-  name: as370-sdhci
-  path: //src/devices/block/drivers/as370-sdhci
-  short_description: AS370 SDMMC block driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
   families:
   - generic
   manufacturer: ''
@@ -1338,16 +1328,6 @@ drivers_documentation:
 - areas:
   - Clock
   families:
-  - as370
-  manufacturer: Synaptics
-  models: []
-  name: as370-clk
-  path: //src/devices/clock/drivers/as370-clk
-  short_description: Synaptics clock subsystem driver
-  supported_system_configurations: []
-- areas:
-  - Clock
-  families:
   - generic
   manufacturer: ''
   models:
@@ -1654,16 +1634,6 @@ drivers_documentation:
 - areas:
   - ML
   families: []
-  manufacturer: Verisilicon
-  models:
-  - AS370
-  name: as370-nna
-  path: //src/devices/ml/drivers/as370-nna
-  short_description: Verisilicon NNA driver
-  supported_system_configurations: []
-- areas:
-  - ML
-  families: []
   manufacturer: Harriet
   models: []
   name: usb-harriet
@@ -1701,16 +1671,6 @@ drivers_documentation:
   name: nand-broker
   path: //src/devices/nand/drivers/broker
   short_description: NAND broker serializer driver
-  supported_system_configurations: []
-- areas:
-  - NAND
-  - Storage
-  families: []
-  manufacturer: Synaptics
-  models: []
-  name: cadence-hpnfc
-  path: //src/devices/nand/drivers/cadence-hpnfc
-  short_description: AS370 raw NAND device driver
   supported_system_configurations: []
 - areas:
   - NAND
@@ -1790,15 +1750,6 @@ drivers_documentation:
   name: aml-pwm-regulator
   path: //src/devices/power/drivers/aml-pwm-regulator
   short_description: AMLogic PWM regulator driver
-  supported_system_configurations: []
-- areas:
-  - Power
-  families: []
-  manufacturer: Synaptics
-  models: []
-  name: as370-power
-  path: //src/devices/power/drivers/as370-power
-  short_description: Synaptics power driver
   supported_system_configurations: []
 - areas:
   - Power
@@ -2035,16 +1986,6 @@ drivers_documentation:
   name: virtio_console
   path: //src/devices/serial/drivers/virtio-console
   short_description: Virtio emulation console driver
-  supported_system_configurations: []
-- areas:
-  - Misc
-  families: []
-  manufacturer: Synaptics
-  models:
-  - AS370
-  name: syn-dma
-  path: //src/devices/shareddma/drivers/syn-dma
-  short_description: Synaptics AS370 DMA engine driver
   supported_system_configurations: []
 - areas:
   - SPI
@@ -2974,15 +2915,6 @@ drivers_documentation:
   short_description: AMLogic thermistor driver
   supported_system_configurations: []
 - areas:
-  - Thermal
-  families: []
-  manufacturer: Synaptics
-  models: []
-  name: aml-thermal
-  path: //src/devices/thermal/drivers/as370-thermal
-  short_description: Synaptics thermal driver
-  supported_system_configurations: []
-- areas:
   - Misc
   families: []
   manufacturer: Google
@@ -3039,15 +2971,6 @@ drivers_documentation:
   name: aml-usb-phy-v2
   path: //src/devices/usb/drivers/aml-usb-phy-v2
   short_description: AMLogic USB PHY driver
-  supported_system_configurations: []
-- areas:
-  - USB
-  families: []
-  manufacturer: Synaptics
-  models: []
-  name: as370-usb-phy
-  path: //src/devices/usb/drivers/as370-usb-phy
-  short_description: Synaptics USB PHY driver
   supported_system_configurations: []
 - areas:
   - USB
@@ -4112,20 +4035,6 @@ drivers_documentation:
   name: aml-light
   path: //src/ui/light/drivers/aml-light
   short_description: AMLogic GPIO light driver
-  supported_system_configurations: []
-- areas:
-  - Light
-  families:
-  - Lp
-  manufacturer: Texas Instruments
-  models:
-  - Lp5018
-  - Lp5024
-  - Lp5030
-  - Lp5036
-  name: lp50xx-light
-  path: //src/ui/light/drivers/lp50xx-light
-  short_description: Texas Instruments Lp LED driver
   supported_system_configurations: []
 - areas:
   - Connectivity
