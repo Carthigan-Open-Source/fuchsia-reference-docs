@@ -1436,15 +1436,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - I2C
-  families: []
-  manufacturer: Designware
-  models: []
-  name: dw-i2c
-  path: //src/devices/i2c/drivers/dw-i2c
-  short_description: Designware I2C driver
-  supported_system_configurations: []
-- areas:
-  - I2C
   families:
   - generic
   manufacturer: ''
