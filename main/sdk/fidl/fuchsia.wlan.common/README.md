@@ -902,6 +902,36 @@ Supports rates of up to 9.6 Gbps (whew!)</p>
         </tr>
 </table>
 
+### WlanProtection [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanProtection data-text="WlanProtection"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=238)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="WlanProtection.NONE">
+<td><h3 id="WlanProtection.NONE" class="add-link hide-from-toc">NONE</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanProtection.RX">
+<td><h3 id="WlanProtection.RX" class="add-link hide-from-toc">RX</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanProtection.TX">
+<td><h3 id="WlanProtection.TX" class="add-link hide-from-toc">TX</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanProtection.RX_TX">
+<td><h3 id="WlanProtection.RX_TX" class="add-link hide-from-toc">RX_TX</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+</table>
+
 ### WlanSoftmacHardwareCapabilityBit [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanSoftmacHardwareCapabilityBit data-text="WlanSoftmacHardwareCapabilityBit"}
 Type: <code>uint32</code>
 
@@ -1010,6 +1040,99 @@ Type: <code>uint8</code>
                 <code>uint16</code>
             </td>
             <td></td>
+        </tr>
+</table>
+
+### WlanKeyConfig  {#WlanKeyConfig data-text="WlanKeyConfig"}
+
+
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=246)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanKeyConfig.protection">
+<td><h3 id="WlanKeyConfig.protection" class="add-link hide-from-toc">1</h3></td>
+            <td><code>protection</code></td>
+            <td>
+                <code><a class='link' href='#WlanProtection'>WlanProtection</a></code>
+            </td>
+            <td><p>Which path to protect: None, TX, RX, or TX and RX.</p>
+</td>
+        </tr>
+        <tr id="WlanKeyConfig.cipher_oui">
+<td><h3 id="WlanKeyConfig.cipher_oui" class="add-link hide-from-toc">2</h3></td>
+            <td><code>cipher_oui</code></td>
+            <td>
+                <code>uint8[3]</code>
+            </td>
+            <td><p>IEEE Cipher suite selector.
+See IEEE Std 802.11-2016, 9.4.2.25.2, Table 9-131
+Optional. If not specified, it's assumed that this is the IEEE OUI.</p>
+</td>
+        </tr>
+        <tr id="WlanKeyConfig.cipher_type">
+<td><h3 id="WlanKeyConfig.cipher_type" class="add-link hide-from-toc">3</h3></td>
+            <td><code>cipher_type</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#CipherSuiteType'>CipherSuiteType</a></code>
+            </td>
+            <td><p>The cipher type.
+Required.</p>
+</td>
+        </tr>
+        <tr id="WlanKeyConfig.key_type">
+<td><h3 id="WlanKeyConfig.key_type" class="add-link hide-from-toc">4</h3></td>
+            <td><code>key_type</code></td>
+            <td>
+                <code><a class='link' href='#WlanKeyType'>WlanKeyType</a></code>
+            </td>
+            <td><p>Whether this key is a pairwise, group or peer key.
+Required.</p>
+</td>
+        </tr>
+        <tr id="WlanKeyConfig.peer_addr">
+<td><h3 id="WlanKeyConfig.peer_addr" class="add-link hide-from-toc">5</h3></td>
+            <td><code>peer_addr</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td><p>The peer MAC address for pairwise and peer keys.
+For group keys this value is always the broadcast address.
+Required.</p>
+</td>
+        </tr>
+        <tr id="WlanKeyConfig.key_idx">
+<td><h3 id="WlanKeyConfig.key_idx" class="add-link hide-from-toc">6</h3></td>
+            <td><code>key_idx</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Index for rotating keys, e.g. group keys.
+This value is always 0 for key types which aren't rotating, e.g. pairwise keys.
+Required.</p>
+</td>
+        </tr>
+        <tr id="WlanKeyConfig.key">
+<td><h3 id="WlanKeyConfig.key" class="add-link hide-from-toc">7</h3></td>
+            <td><code>key</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[32]</code>
+            </td>
+            <td><p>They key's actual bytes.
+Required.</p>
+</td>
+        </tr>
+        <tr id="WlanKeyConfig.rsc">
+<td><h3 id="WlanKeyConfig.rsc" class="add-link hide-from-toc">8</h3></td>
+            <td><code>rsc</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Receive Sequence Counter for group keys only.
+In all other cases the RSC will be 0.
+Optional.</p>
+</td>
         </tr>
 </table>
 
