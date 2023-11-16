@@ -2219,8 +2219,8 @@ This field is not present if routing succeeded.</p>
             <td>
                 <code>string</code>
             </td>
-            <td><p>The name of the child component that serves the service instance,
-including the collection name.</p>
+            <td><p>The name of the component that serves the service instance,
+including the collection name if the component is a child.</p>
 </td>
         </tr>
         <tr id="ServiceInstance.child_instance_name">
