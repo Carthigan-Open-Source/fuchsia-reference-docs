@@ -980,7 +980,7 @@ generated per second.</p>
 </table>
 
 ### Display_Set_Response  {#Display_Set_Response data-text="Display_Set_Response"}
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=47)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=44)*
 
 &lt;EMPTY&gt;
 
@@ -1351,7 +1351,7 @@ Type: <code>uint32</code>
 ### LowLightMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LowLightMode data-text="LowLightMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=100)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=97)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1409,7 +1409,7 @@ Type: <code>uint32</code>
 ### ThemeType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ThemeType data-text="ThemeType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=113)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=110)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1687,7 +1687,7 @@ SetAccessibilityInfo to fail with INVALID_VALUE.</p>
 ### DisplaySettings  {#DisplaySettings data-text="DisplaySettings"}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=60)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=57)*
 <p>DisplaySettings are used to determine the output state of the display.
 The display can be toggled between two modes, auto-brightness on and
 auto-brightness off.</p>
@@ -2167,7 +2167,7 @@ over during setup.</p>
 ### Theme  {#Theme data-text="Theme"}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=92)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=89)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2267,7 +2267,7 @@ regardless of <code>level</code>.</p>
 </table>
 
 ### Display_Set_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Display_Set_Result data-text="Display_Set_Result"}
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=47)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=44)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Display_Set_Result.response">
@@ -2552,7 +2552,7 @@ Type: <code>uint32</code>
 ### ThemeMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ThemeMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=125)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=122)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
