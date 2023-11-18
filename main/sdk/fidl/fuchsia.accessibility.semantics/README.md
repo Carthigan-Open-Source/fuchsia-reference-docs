@@ -350,7 +350,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=287)*
 <p>Represents the enabled/disabled state of an element.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1154,7 +1154,7 @@ undetermined if more than one node sets this value to 'true'.</p>
                 <code><a class='link' href='#EnabledState'>EnabledState</a></code>
             </td>
             <td><p>State of an element with enabled/disabled state.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
 </td>
         </tr>
 </table>
