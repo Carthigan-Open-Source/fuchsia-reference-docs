@@ -128,6 +128,9 @@ toc:
   - title: fuchsia.debugger
     path: /reference/fidl/fuchsia.debugger
     version_added: "16"
+  - title: fuchsia.developer.ffxdaemonlifecycle
+    path: /reference/fidl/fuchsia.developer.ffxdaemonlifecycle
+    version_added: "16"
   - title: fuchsia.developer.tiles
     path: /reference/fidl/fuchsia.developer.tiles
     version_added: "7"
