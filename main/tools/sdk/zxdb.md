@@ -75,6 +75,14 @@ Options
       "ids.txt", serves as a mapping from build ID to symbol file path and
       should contain multiple lines in the format of "<build ID> <file path>".
 
+  --local
+  -l
+      Runs the built-in local debug_agent for debugging the local system. Only
+      supported on x64 Linux.
+
+      In this mode, any non-switch parameters (or anything after '--') will be
+      treated as the program to debug and its parameters.
+
   --no-auto-attach-limbo
   -n
       Disables automatically attaching to all processes found in Process Limbo
