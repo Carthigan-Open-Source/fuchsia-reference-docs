@@ -485,7 +485,7 @@ started by binding to it.</p>
 ### StorageId [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StorageId data-text="StorageId"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=99)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=101)*
 <p>Declares which identifier to use to key a component's isolated storage
 directory.</p>
 
@@ -945,6 +945,35 @@ manifest and config parser library used to resolve the final configuration.</p>
         </tr>
 </table>
 
+### Configuration  {#Configuration data-text="Configuration"}
+
+
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=190)*
+<p>Declares a configuration capability.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Configuration.name">
+<td><h3 id="Configuration.name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>(Required) The name of this configuration</p>
+</td>
+        </tr>
+        <tr id="Configuration.value">
+<td><h3 id="Configuration.value" class="add-link hide-from-toc">2</h3></td>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#ConfigValue'>ConfigValue</a></code>
+            </td>
+            <td><p>(Required) The value of this Configuration.</p>
+</td>
+        </tr>
+</table>
+
 ### DebugProtocolRegistration  {#DebugProtocolRegistration data-text="DebugProtocolRegistration"}
 
 
@@ -990,7 +1019,7 @@ itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</
 ### Dictionary  {#Dictionary data-text="Dictionary"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=169)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=171)*
 <p>Declares a dictionary capability.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1032,7 +1061,7 @@ that will be used to initialize the dictionary.</p>
 ### Directory  {#Directory data-text="Directory"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=58)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=60)*
 <p>Declares a directory capability backed by this component.</p>
 <p>To learn more about directories, see:
 https://fuchsia.dev/fuchsia-src/glossary#directory</p>
@@ -1152,7 +1181,7 @@ stop before it is killed. Required if this environment <code>extends</code> from
 ### EventStream  {#EventStream data-text="EventStream"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=159)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=161)*
 <p>Declares an event_stream capability</p>
 <p>This type cannot be used in <code>fuchsia.component.decl.Component</code>. It is only
 used for the framework's built-in capabilities declared in
@@ -2415,7 +2444,7 @@ vector.</li>
 ### Protocol  {#Protocol data-text="Protocol"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=43)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=45)*
 <p>Declares a protocol capability backed by this component.</p>
 <p>To learn more about protocols, see:
 https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
@@ -2447,7 +2476,7 @@ directory.</p>
 ### Resolver  {#Resolver data-text="Resolver"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=128)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=130)*
 <p>Declares a resolver which is responsible for resolving component URLs to
 actual components. See <code>fuchsia.component.resolution.Resolver</code> for the
 protocol resolvers are expected to implement.</p>
@@ -2521,7 +2550,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
 ### Runner  {#Runner data-text="Runner"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=112)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=114)*
 <p>Declares a runner capability backed by a service.</p>
 
 <table>
@@ -2592,7 +2621,7 @@ environment.</p>
 ### Service  {#Service data-text="Service"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=28)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=30)*
 <p>Declares a service capability backed by this component.</p>
 <p>To learn more about services, see:
 https://fuchsia.dev/fuchsia-src/glossary#service</p>
@@ -2624,7 +2653,7 @@ directory.</p>
 ### Storage  {#Storage data-text="Storage"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=75)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=77)*
 <p>Declares a storage capability backed by a directory from which data, cache,
 or meta storage can be offered.</p>
 
@@ -2682,10 +2711,63 @@ strategy.</p>
         </tr>
 </table>
 
+### UseConfiguration  {#UseConfiguration data-text="UseConfiguration"}
+
+
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=283)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="UseConfiguration.source">
+<td><h3 id="UseConfiguration.source" class="add-link hide-from-toc">1</h3></td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>(Required) The provider of the configuration relative to the component
+itself. Must be <code>parent</code>, <code>self</code>, <code>child</code>.</p>
+</td>
+        </tr>
+        <tr id="UseConfiguration.source_name">
+<td><h3 id="UseConfiguration.source_name" class="add-link hide-from-toc">2</h3></td>
+            <td><code>source_name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>(Required) Name identifying the configuration, by which it was presented to this
+component.</p>
+</td>
+        </tr>
+        <tr id="UseConfiguration.target_name">
+<td><h3 id="UseConfiguration.target_name" class="add-link hide-from-toc">3</h3></td>
+            <td><code>target_name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>(Required) The name that the component sees for this configuration.
+This must match a key in the 'config' schema for this component. The
+matching config field's type must match this configuration type.</p>
+</td>
+        </tr>
+        <tr id="UseConfiguration.availability">
+<td><h3 id="UseConfiguration.availability" class="add-link hide-from-toc">4</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+If set to <code>required</code>, the component is likely to malfunction if this
+capability is not provided. If set to <code>optional</code>, the component can
+handle the capability's absence.</p>
+</td>
+        </tr>
+</table>
+
 ### UseDirectory  {#UseDirectory data-text="UseDirectory"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=111)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=113)*
 <p>Declares a directory used by a component, which was offered to it.</p>
 
 <table>
@@ -2785,7 +2867,7 @@ dictionary.</p>
 ### UseEventStream  {#UseEventStream data-text="UseEventStream"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=230)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=232)*
 <p>Declares an EventStream used by a component.</p>
 
 <table>
@@ -2860,7 +2942,7 @@ depends on the event stream type. Only supported for the
 ### UseProtocol  {#UseProtocol data-text="UseProtocol"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=71)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=73)*
 <p>Declares a protocol used by a component, which was offered to it.</p>
 <p>A protocol is a service with a single instance, provided by a single FIDL
 protocol.</p>
@@ -2943,7 +3025,7 @@ dictionary.</p>
 ### UseRunner  {#UseRunner data-text="UseRunner"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=263)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=265)*
 <p>Declares runner used by a component.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -2987,7 +3069,7 @@ dictionary.</p>
 ### UseService  {#UseService data-text="UseService"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=28)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=30)*
 <p>Declares a service used by a component, which was offered to it.</p>
 <p>To learn more about services, see:
 https://fuchsia.dev/fuchsia-src/glossary#service</p>
@@ -3070,7 +3152,7 @@ dictionary.</p>
 ### UseStorage  {#UseStorage data-text="UseStorage"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=158)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=160)*
 <p>Declares storage used by a component, which was offered to it.</p>
 
 <table>
@@ -3188,6 +3270,15 @@ handle the capability's absence.</p>
             <td><code>dictionary</code></td>
             <td>
                 <code><a class='link' href='#Dictionary'>Dictionary</a></code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="Capability.config">
+<td><h3 id="Capability.config" class="add-link hide-from-toc">10</h3></td>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#Configuration'>Configuration</a></code>
             </td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
@@ -3758,6 +3849,15 @@ component.</p>
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#UseRunner'>UseRunner</a></code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="Use.config">
+<td><h3 id="Use.config" class="add-link hide-from-toc">9</h3></td>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#UseConfiguration'>UseConfiguration</a></code>
             </td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
