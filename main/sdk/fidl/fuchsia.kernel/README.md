@@ -513,7 +513,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 </table>
 
 ## Stats {#Stats}
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=76)*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=96)*
 <p>Protocol for providing kernel stats. This is roughly a wrapper around zx_object_get_info for
 the ZX_INFO_KMEM_STATS, ZX_INFO_KMEM_STATS_EXTENDED and ZX_INFO_CPU_STATS topics, which today
 require the very powerful 'Root Resource' capability to obtain. Instead of vending out that
@@ -600,6 +600,29 @@ PerCpuStats) over a time duration.</p>
         </tr>
 </table>
 
+### GetMemoryStatsCompression {#Stats.GetMemoryStatsCompression}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+
+
+
+#### Request {#Stats.GetMemoryStatsCompression_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Stats.GetMemoryStatsCompression_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#MemoryStatsCompression'>MemoryStatsCompression</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetMemoryStatsExtended {#Stats.GetMemoryStatsExtended}
 
 
@@ -656,7 +679,7 @@ executable.</p>
 ## **STRUCTS**
 
 ### CpuStats  {#CpuStats data-text="CpuStats"}
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=61)*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=81)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -761,6 +784,128 @@ for all CPUs.</p>
             <td><code>other_bytes</code></td>
             <td>
                 <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### MemoryStatsCompression  {#MemoryStatsCompression data-text="MemoryStatsCompression"}
+
+
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=44)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="MemoryStatsCompression.uncompressed_storage_bytes">
+<td><h3 id="MemoryStatsCompression.uncompressed_storage_bytes" class="add-link hide-from-toc">1</h3></td>
+            <td><code>uncompressed_storage_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="MemoryStatsCompression.compressed_storage_bytes">
+<td><h3 id="MemoryStatsCompression.compressed_storage_bytes" class="add-link hide-from-toc">2</h3></td>
+            <td><code>compressed_storage_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="MemoryStatsCompression.compressed_fragmentation_bytes">
+<td><h3 id="MemoryStatsCompression.compressed_fragmentation_bytes" class="add-link hide-from-toc">3</h3></td>
+            <td><code>compressed_fragmentation_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="MemoryStatsCompression.compression_time">
+<td><h3 id="MemoryStatsCompression.compression_time" class="add-link hide-from-toc">4</h3></td>
+            <td><code>compression_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="MemoryStatsCompression.decompression_time">
+<td><h3 id="MemoryStatsCompression.decompression_time" class="add-link hide-from-toc">5</h3></td>
+            <td><code>decompression_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="MemoryStatsCompression.total_page_compression_attempts">
+<td><h3 id="MemoryStatsCompression.total_page_compression_attempts" class="add-link hide-from-toc">6</h3></td>
+            <td><code>total_page_compression_attempts</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="MemoryStatsCompression.failed_page_compression_attempts">
+<td><h3 id="MemoryStatsCompression.failed_page_compression_attempts" class="add-link hide-from-toc">7</h3></td>
+            <td><code>failed_page_compression_attempts</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="MemoryStatsCompression.total_page_decompressions">
+<td><h3 id="MemoryStatsCompression.total_page_decompressions" class="add-link hide-from-toc">8</h3></td>
+            <td><code>total_page_decompressions</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="MemoryStatsCompression.compressed_page_evictions">
+<td><h3 id="MemoryStatsCompression.compressed_page_evictions" class="add-link hide-from-toc">9</h3></td>
+            <td><code>compressed_page_evictions</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="MemoryStatsCompression.eager_page_compressions">
+<td><h3 id="MemoryStatsCompression.eager_page_compressions" class="add-link hide-from-toc">10</h3></td>
+            <td><code>eager_page_compressions</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="MemoryStatsCompression.memory_pressure_page_compressions">
+<td><h3 id="MemoryStatsCompression.memory_pressure_page_compressions" class="add-link hide-from-toc">11</h3></td>
+            <td><code>memory_pressure_page_compressions</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="MemoryStatsCompression.critical_memory_page_compressions">
+<td><h3 id="MemoryStatsCompression.critical_memory_page_compressions" class="add-link hide-from-toc">12</h3></td>
+            <td><code>critical_memory_page_compressions</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="MemoryStatsCompression.pages_decompressed_unit_ns">
+<td><h3 id="MemoryStatsCompression.pages_decompressed_unit_ns" class="add-link hide-from-toc">13</h3></td>
+            <td><code>pages_decompressed_unit_ns</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="MemoryStatsCompression.pages_decompressed_within_log_time">
+<td><h3 id="MemoryStatsCompression.pages_decompressed_within_log_time" class="add-link hide-from-toc">14</h3></td>
+            <td><code>pages_decompressed_within_log_time</code></td>
+            <td>
+                <code>uint64[8]</code>
             </td>
             <td></td>
         </tr>
@@ -890,7 +1035,7 @@ for all CPUs.</p>
 ### PerCpuStats  {#PerCpuStats data-text="PerCpuStats"}
 
 
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=43)*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=63)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
