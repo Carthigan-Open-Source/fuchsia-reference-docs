@@ -3255,7 +3255,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: virtio_gpu_v1
+  name: virtio_gpu
   path: //src/graphics/display/drivers/virtio-guest/v1
   short_description: Virtio emulation GPU driver
   supported_system_configurations: []
