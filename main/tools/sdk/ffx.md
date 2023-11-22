@@ -49,11 +49,11 @@ Built-in Commands:
   version           Print out ffx tool and daemon versions
   platform          Manage platform build prerequisites
   net               View and manage target network configuration
-  debug             Start a debugging session.
   doctor            Run common checks for the ffx tool and host environment
   agis              Agis Service
   assembly          Assemble images
   component         Discover and manage components
+  debug             Start a debugging session.
   driver            Support driver development workflows
   efi               Manipulate efi partition
   emu               Start and manage Fuchsia emulators.
