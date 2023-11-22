@@ -1885,6 +1885,15 @@ drivers_documentation:
   short_description: AMLogic serial driver
   supported_system_configurations: []
 - areas:
+  - UART
+  families: []
+  manufacturer: AMLogic
+  models: []
+  name: aml-uart-dfv2
+  path: //src/devices/serial/drivers/aml-uart
+  short_description: AMLogic serial driver
+  supported_system_configurations: []
+- areas:
   - Misc
   families: []
   manufacturer: ''
