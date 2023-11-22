@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Info {#Info}
-*Defined in [fuchsia.ui.display.singleton/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/info.fidl;l=28)*
+*Defined in [fuchsia.ui.display.singleton/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/info.fidl;l=32)*
 <p>Get information about Scenic's primary display.</p>
 
 
@@ -79,6 +79,17 @@ in <code>fuchsia.hardware.display.Info</code>.</p>
 of the size of image buffers that should be allocated.  This value would typically
 be used by a component near the root of the scene graph to set a scale for the rest
 of the scene beneath.</p>
+</td>
+        </tr>
+        <tr id="Metrics.maximum_refresh_rate_in_millihertz">
+<td><h3 id="Metrics.maximum_refresh_rate_in_millihertz" class="add-link hide-from-toc">4</h3></td>
+            <td><code>maximum_refresh_rate_in_millihertz</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The maximum mumber of images transmitted to the display in 1000 seconds.
+This is the display's maximum vertical refresh rate, in millihertz (0.001 Hz).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 </td>
         </tr>
 </table>
