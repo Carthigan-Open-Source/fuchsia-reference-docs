@@ -176,6 +176,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.developer.remotecontrol/index">fuchsia.developer.remotecontrol</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.developer.tiles/index">fuchsia.developer.tiles</a></td>
     <td></td>
 </tr>
