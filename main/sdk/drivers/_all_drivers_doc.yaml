@@ -3135,16 +3135,6 @@ drivers_documentation:
   families: []
   manufacturer: AMLogic
   models:
-  - A311D
-  name: aml-hdmi
-  path: //src/graphics/display/drivers/aml-hdmi
-  short_description: AMLogic HDMI display driver
-  supported_system_configurations: []
-- areas:
-  - Display
-  families: []
-  manufacturer: AMLogic
-  models:
   - T931
   - S905D3
   - S905D2
