@@ -282,6 +282,37 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
         </tr>
 </table>
 
+## IommuResource {#IommuResource}
+*Defined in [fuchsia.kernel/iommu-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/iommu-resource.fidl;l=12)*
+<p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
+<code>ZX_RSRC_SYSTEM_IOMMU_BASE</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### Get {#IommuResource.Get}
+
+<p>Get an iommu resource handle.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#IommuResource.Get_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#IommuResource.Get_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr>
+</table>
+
 ## IoportResource {#IoportResource}
 *Defined in [fuchsia.kernel/ioport-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/ioport-resource.fidl;l=10)*
 <p>Protocol for providing an IO Port resource with access to all valid ranges.</p>
