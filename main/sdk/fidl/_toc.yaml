@@ -356,6 +356,9 @@ toc:
   - title: fuchsia.net.stackmigrationdeprecated
     path: /reference/fidl/fuchsia.net.stackmigrationdeprecated
     version_added: "14"
+  - title: fuchsia.overnet.protocol
+    path: /reference/fidl/fuchsia.overnet.protocol
+    version_added: "16"
   - title: fuchsia.posix
     path: /reference/fidl/fuchsia.posix
     version_added: "11"
