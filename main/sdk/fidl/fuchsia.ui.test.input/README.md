@@ -9,10 +9,37 @@
 ## **PROTOCOLS**
 
 ## Keyboard {#Keyboard}
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=10)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=12)*
 <p>A tool to inject keyboard events into Input Pipeline.</p>
 <p>Please extend as necessary.</p>
 
+
+### SimulateKeyEvent {#Keyboard.SimulateKeyEvent}
+
+<p>Simulate a key event by a keyboard input report.</p>
+<p>KeyboardInputReport includes a list of keys that are currently pressing
+down. The report can represent key down / up by comparing with previous
+reports received.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+
+
+
+#### Request {#Keyboard.SimulateKeyEvent_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#KeyboardSimulateKeyEventRequest'>KeyboardSimulateKeyEventRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Keyboard.SimulateKeyEvent_Response}
+
+&lt;EMPTY&gt;
 
 ### SimulateUsAsciiTextEntry {#Keyboard.SimulateUsAsciiTextEntry}
 
@@ -46,7 +73,7 @@ keys respectively.</p>
 &lt;EMPTY&gt;
 
 ## KeyboardInputListener {#KeyboardInputListener}
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=39)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=51)*
 <p>A tool for client applications to report text input to interested parties
 (e.g. a test fixture).</p>
 <p>NOTE: The reporter is the <em>client</em> of this service.</p>
@@ -563,7 +590,7 @@ event.</p>
 ### KeyboardInputListenerReportTextInputRequest  {#KeyboardInputListenerReportTextInputRequest data-text="KeyboardInputListenerReportTextInputRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=56)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=68)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -578,10 +605,27 @@ event.</p>
         </tr>
 </table>
 
+### KeyboardSimulateKeyEventRequest  {#KeyboardSimulateKeyEventRequest data-text="KeyboardSimulateKeyEventRequest"}
+
+
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=34)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="KeyboardSimulateKeyEventRequest.report">
+<td><h3 id="KeyboardSimulateKeyEventRequest.report" class="add-link hide-from-toc">1</h3></td>
+            <td><code>report</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#KeyboardInputReport'>KeyboardInputReport</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### KeyboardSimulateUsAsciiTextEntryRequest  {#KeyboardSimulateUsAsciiTextEntryRequest data-text="KeyboardSimulateUsAsciiTextEntryRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=22)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=24)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
