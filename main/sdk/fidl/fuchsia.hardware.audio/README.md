@@ -1625,7 +1625,7 @@ For more detailed information see
             <td>
                 <code>vector&lt;uint32&gt;[64]</code>
             </td>
-            <td><p>Rates supported.</p>
+            <td><p>Rates supported. Values must be listed in ascending order.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -1634,7 +1634,7 @@ For more detailed information see
             <td>
                 <code>vector&lt;uint8&gt;[8]</code>
             </td>
-            <td><p>The bits per slot supported.</p>
+            <td><p>The bits per slot supported. Values must be listed in ascending order.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -1643,7 +1643,7 @@ For more detailed information see
             <td>
                 <code>vector&lt;uint8&gt;[8]</code>
             </td>
-            <td><p>Bits per sample supported.</p>
+            <td><p>Bits per sample supported. Values must be listed in ascending order.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -1680,10 +1680,10 @@ For more detailed information see
 </table>
 
 ### PcmFormat  {#PcmFormat data-text="PcmFormat"}
-*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=111)*
+*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=119)*
 <p>Format supporting non-compressed PCM audio. Frames are made up of <code>number_of_channels</code> samples
-which have <code>valid_bits_per_sample</code> bits of left-justified data within <code>bytes_per_sample</code>.
-bytes. For more detailed information see
+which have <code>valid_bits_per_sample</code> bits of most-significant (left-justified) data within
+<code>bytes_per_sample</code>. bytes. For more detailed information see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a>.</p>
 
 <table>
@@ -1889,19 +1889,19 @@ Type: <code>uint8</code>
         <tr id="DaiSampleFormat.PCM_SIGNED">
 <td><h3 id="DaiSampleFormat.PCM_SIGNED" class="add-link hide-from-toc">PCM_SIGNED</h3></td>
             <td><code>2</code></td>
-            <td><p>Signed Linear Pulse Code Modulation samples at the host endianness.</p>
+            <td><p>Signed integer Linear Pulse Code Modulation samples, at the host endianness.</p>
 </td>
         </tr>
         <tr id="DaiSampleFormat.PCM_UNSIGNED">
 <td><h3 id="DaiSampleFormat.PCM_UNSIGNED" class="add-link hide-from-toc">PCM_UNSIGNED</h3></td>
             <td><code>3</code></td>
-            <td><p>Unsigned Linear Pulse Code Modulation samples at the host endianness.</p>
+            <td><p>Unsigned integer Linear Pulse Code Modulation samples, at the host endianness.</p>
 </td>
         </tr>
         <tr id="DaiSampleFormat.PCM_FLOAT">
 <td><h3 id="DaiSampleFormat.PCM_FLOAT" class="add-link hide-from-toc">PCM_FLOAT</h3></td>
             <td><code>4</code></td>
-            <td><p>Floating point samples IEEE-754 encoded.</p>
+            <td><p>Floating point samples, encoded per the IEEE-754 standard.</p>
 </td>
         </tr>
 </table>
@@ -2033,19 +2033,19 @@ Type: <code>uint8</code>
         <tr id="SampleFormat.PCM_SIGNED">
 <td><h3 id="SampleFormat.PCM_SIGNED" class="add-link hide-from-toc">PCM_SIGNED</h3></td>
             <td><code>1</code></td>
-            <td><p>Signed Linear Pulse Code Modulation samples at the host endianness.</p>
+            <td><p>Signed integer Linear Pulse Code Modulation samples, at the host endianness.</p>
 </td>
         </tr>
         <tr id="SampleFormat.PCM_UNSIGNED">
 <td><h3 id="SampleFormat.PCM_UNSIGNED" class="add-link hide-from-toc">PCM_UNSIGNED</h3></td>
             <td><code>2</code></td>
-            <td><p>Unsigned Linear Pulse Code Modulation samples at the host endianness.</p>
+            <td><p>Unsigned integer Linear Pulse Code Modulation samples, at the host endianness.</p>
 </td>
         </tr>
         <tr id="SampleFormat.PCM_FLOAT">
 <td><h3 id="SampleFormat.PCM_FLOAT" class="add-link hide-from-toc">PCM_FLOAT</h3></td>
             <td><code>3</code></td>
-            <td><p>Floating point samples IEEE-754 encoded.</p>
+            <td><p>Floating point samples, encoded per the IEEE-754 standard.</p>
 </td>
         </tr>
 </table>
@@ -2056,7 +2056,8 @@ Type: <code>uint8</code>
 ### ChannelAttributes  {#ChannelAttributes data-text="ChannelAttributes"}
 
 
-*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=25)*
+*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=26)*
+<p>The specification of a single channel, within the overall channel configuration.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2067,8 +2068,8 @@ Type: <code>uint8</code>
                 <code>uint32</code>
             </td>
             <td><p>Minimum frequency guaranteed to be emitted by (or captured in) this channel, in Hz.
-If both <code>min_frequency</code> and <code>max_frequency</code> are not included, then this channel is assumed
-to cover the full frequency range of this device.</p>
+If <code>min_frequency</code> is not included, then this channel is assumed to cover the entire
+low-frequency range of this device.</p>
 <p>Optional.</p>
 </td>
         </tr>
@@ -2079,8 +2080,8 @@ to cover the full frequency range of this device.</p>
                 <code>uint32</code>
             </td>
             <td><p>Maximum frequency guaranteed to be emitted by (or captured in) this channel, in Hz.
-If both <code>min_frequency</code> and <code>max_frequency</code> are not included, then this channel is assumed
-to cover the full frequency range of this device.</p>
+If <code>max_frequency</code> is not included, then this channel is assumed to cover the entire
+high-frequency range of this device.</p>
 <p>Optional.</p>
 </td>
         </tr>
@@ -2089,7 +2090,8 @@ to cover the full frequency range of this device.</p>
 ### ChannelSet  {#ChannelSet data-text="ChannelSet"}
 
 
-*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=45)*
+*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=47)*
+<p>The specification of a channel configuration.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2101,7 +2103,7 @@ to cover the full frequency range of this device.</p>
             </td>
             <td><p>Describes attributes for this channel set.
 The size of this vector defines the number of channels supported by this <code>ChannelSet</code>.
-Each element of the vector defines attributes of a single channel.</p>
+Each element of the <code>attributes</code> vector defines attributes of a single channel.</p>
 <p>Required.</p>
 </td>
         </tr>
@@ -2444,7 +2446,7 @@ buffering needed to copy data in and out of the ring buffer, which is contained 
 ### Format  {#Format data-text="Format"}
 
 
-*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=100)*
+*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=108)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2526,11 +2528,13 @@ hardware via a GPIO or control over the power subsystem.</p>
 ### PcmSupportedFormats  {#PcmSupportedFormats data-text="PcmSupportedFormats"}
 
 
-*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=67)*
-<p>Format supporting non-compressed PCM audio. Frames are made up of number of channels samples
-which have <code>valid_bits_per_sample</code> bits of left-justified data within <code>bytes_per_sample</code>
-bytes. All values listed in each vector are supported. When not all combinations supported by
-the driver can be described with one <code>SupportedFormats</code> (and hence one <code>PcmSupportedFormats</code>),
+*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=72)*
+<p>Format supporting non-compressed PCM audio. Each frame consists of one or more
+(number_of_channels) samples, stored contiguously. Within the <code>bytes_per_sample</code> allocated for
+each sample, <code>valid_bits_per_sample</code> bits of data are stored in the most-significant
+(left-justified) portion.
+All values listed in each vector are supported. When not all combinations supported by
+the driver can be described with one <code>SupportedFormats</code> or <code>PcmSupportedFormats</code>,
 <code>GetSupportedFormats</code> returns more than one <code>SupportedFormats</code> in the returned vector.
 For more detailed information see <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a>.</p>
 
@@ -2543,9 +2547,10 @@ For more detailed information see <a href="https://fuchsia.dev/fuchsia-src/conce
                 <code>vector&lt;<a class='link' href='#ChannelSet'>ChannelSet</a>&gt;[64]</code>
             </td>
             <td><p>Vector of possible <code>ChannelSets</code> supported.
-A <code>ChannelSet</code> defines a number of channels supported plus a number of optional
-attributes for these channels.
-Only one <code>ChannelSet</code> is allowed for each unique number of channels.</p>
+A <code>ChannelSet</code> specifies a channel configuration (including a channel-count), plus a number
+of optional attributes.
+Only one <code>ChannelSet</code> is allowed for each unique channel-count. As a result, no two entries
+in <code>channel_sets</code> can contain <code>attributes</code> vectors with the same length.</p>
 <p>Required.</p>
 </td>
         </tr>
@@ -2565,8 +2570,9 @@ Only one <code>ChannelSet</code> is allowed for each unique number of channels.<
             <td>
                 <code>vector&lt;uint8&gt;[8]</code>
             </td>
-            <td><p>Vector of possible number of bits allocated to hold a sample,
-equal or bigger than the actual sample size in <code>valid_bits_per_sample</code> in ascending order.</p>
+            <td><p>Vector of possible bytes allocated for each sample. Values must be listed in ascending
+order. All values listed in <code>valid_bits_per_sample</code> must fit into at least the largest
+<code>bytes_per_sample</code> value.</p>
 <p>Required.</p>
 </td>
         </tr>
@@ -2576,9 +2582,10 @@ equal or bigger than the actual sample size in <code>valid_bits_per_sample</code
             <td>
                 <code>vector&lt;uint8&gt;[8]</code>
             </td>
-            <td><p>Vector of possible number of bits in a sample in ascending order, must be equal or smaller
-than <code>bytes_per_sample</code> for samples to fit. If smaller, bits are left justified, and any
-additional bits will be ignored.</p>
+            <td><p>Vector of possible number of bits containing valid data, within the sample container defined
+by <code>bytes_per_sample</code>. Values must be listed in ascending order. All values listed must fit
+into the largest <code>bytes_per_sample</code> value. The valid data bits must be most-significant
+(left-justified) within the sample container, and any additional bits will be ignored.</p>
 <p>Required.</p>
 </td>
         </tr>
@@ -2588,7 +2595,7 @@ additional bits will be ignored.</p>
             <td>
                 <code>vector&lt;uint32&gt;[64]</code>
             </td>
-            <td><p>Vector of possible frame rates supported in ascending order.</p>
+            <td><p>Vector of possible frame rates supported. Values must be listed in ascending order.</p>
 <p>Required.</p>
 </td>
         </tr>
@@ -2984,7 +2991,8 @@ notification updates to recover the hardware's clock.</p>
 ### SupportedFormats  {#SupportedFormats data-text="SupportedFormats"}
 
 
-*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=54)*
+*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=57)*
+<p>All the possible formats supported by this device.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2994,7 +3002,7 @@ notification updates to recover the hardware's clock.</p>
             <td>
                 <code><a class='link' href='#PcmSupportedFormats'>PcmSupportedFormats</a></code>
             </td>
-            <td><p>Supported formats for non-compressed PCM samples with attributes.</p>
+            <td><p>Supported formats for non-compressed PCM samples, with attributes.</p>
 <p>Required.</p>
 </td>
         </tr>
