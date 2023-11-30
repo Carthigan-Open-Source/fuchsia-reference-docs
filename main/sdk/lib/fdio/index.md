@@ -258,9 +258,6 @@ other processes:
 
 ## Macros
 
-  - [ATTR_ATIME](vfs.h.md#ATTR_ATIME)
-  - [ATTR_CTIME](vfs.h.md#ATTR_CTIME)
-  - [ATTR_MTIME](vfs.h.md#ATTR_MTIME)
   - [DTYPE_TO_VTYPE](vfs.h.md#DTYPE_TO_VTYPE)
   - [FDIO_EVT_ALL](io.h.md#FDIO_EVT_READABLE)
   - [FDIO_EVT_ERROR](io.h.md#FDIO_EVT_READABLE)
@@ -282,8 +279,6 @@ other processes:
   - [FDIO_SPAWN_CLONE_UTC_CLOCK](spawn.h.md#FDIO_SPAWN_CLONE_JOB)
   - [FDIO_SPAWN_DEFAULT_LDSVC](spawn.h.md#FDIO_SPAWN_CLONE_JOB)
   - [FDIO_SPAWN_ERR_MSG_MAX_LENGTH](spawn.h.md#FDIO_SPAWN_ERR_MSG_MAX_LENGTH)
-  - [FS_HANDLE_BLOCK_DEVICE_ID](vfs.h.md#FS_HANDLE_BLOCK_DEVICE_ID)
-  - [FS_HANDLE_ROOT_ID](vfs.h.md#FS_HANDLE_ROOT_ID)
   - [V_IRGRP](vfs.h.md#V_IRGRP)
   - [V_IROTH](vfs.h.md#V_IROTH)
   - [V_IRUSR](vfs.h.md#V_IRUSR)
