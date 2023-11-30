@@ -785,6 +785,484 @@ Assistant Key.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 </td>
         </tr>
+        <tr id="Key.UNKNOWN_0055">
+<td><h3 id="Key.UNKNOWN_0055" class="add-link hide-from-toc">UNKNOWN_0055</h3></td>
+            <td><code>4294901845</code></td>
+            <td><p>Warning: following keycodes maybe changed in the future, please don't use!!!
+We use following keycodes in starnix tests. Most of them are keycodes in non-US keyboard
+layouts, we may move them to meaning enum once we support those keyboard layouts.
+See b/311425670 for details.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0056">
+<td><h3 id="Key.UNKNOWN_0056" class="add-link hide-from-toc">UNKNOWN_0056</h3></td>
+            <td><code>4294901846</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0059">
+<td><h3 id="Key.UNKNOWN_0059" class="add-link hide-from-toc">UNKNOWN_0059</h3></td>
+            <td><code>4294901849</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_005C">
+<td><h3 id="Key.UNKNOWN_005C" class="add-link hide-from-toc">UNKNOWN_005C</h3></td>
+            <td><code>4294901852</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_005D">
+<td><h3 id="Key.UNKNOWN_005D" class="add-link hide-from-toc">UNKNOWN_005D</h3></td>
+            <td><code>4294901853</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_005E">
+<td><h3 id="Key.UNKNOWN_005E" class="add-link hide-from-toc">UNKNOWN_005E</h3></td>
+            <td><code>4294901854</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0079">
+<td><h3 id="Key.UNKNOWN_0079" class="add-link hide-from-toc">UNKNOWN_0079</h3></td>
+            <td><code>4294901881</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_007A">
+<td><h3 id="Key.UNKNOWN_007A" class="add-link hide-from-toc">UNKNOWN_007A</h3></td>
+            <td><code>4294901882</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_007B">
+<td><h3 id="Key.UNKNOWN_007B" class="add-link hide-from-toc">UNKNOWN_007B</h3></td>
+            <td><code>4294901883</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_007C">
+<td><h3 id="Key.UNKNOWN_007C" class="add-link hide-from-toc">UNKNOWN_007C</h3></td>
+            <td><code>4294901884</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0085">
+<td><h3 id="Key.UNKNOWN_0085" class="add-link hide-from-toc">UNKNOWN_0085</h3></td>
+            <td><code>4294901893</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0087">
+<td><h3 id="Key.UNKNOWN_0087" class="add-link hide-from-toc">UNKNOWN_0087</h3></td>
+            <td><code>4294901895</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0089">
+<td><h3 id="Key.UNKNOWN_0089" class="add-link hide-from-toc">UNKNOWN_0089</h3></td>
+            <td><code>4294901897</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_009C">
+<td><h3 id="Key.UNKNOWN_009C" class="add-link hide-from-toc">UNKNOWN_009C</h3></td>
+            <td><code>4294901916</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_009F">
+<td><h3 id="Key.UNKNOWN_009F" class="add-link hide-from-toc">UNKNOWN_009F</h3></td>
+            <td><code>4294901919</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_00A0">
+<td><h3 id="Key.UNKNOWN_00A0" class="add-link hide-from-toc">UNKNOWN_00A0</h3></td>
+            <td><code>4294901920</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_00A2">
+<td><h3 id="Key.UNKNOWN_00A2" class="add-link hide-from-toc">UNKNOWN_00A2</h3></td>
+            <td><code>4294901922</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_00A3">
+<td><h3 id="Key.UNKNOWN_00A3" class="add-link hide-from-toc">UNKNOWN_00A3</h3></td>
+            <td><code>4294901923</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_00A5">
+<td><h3 id="Key.UNKNOWN_00A5" class="add-link hide-from-toc">UNKNOWN_00A5</h3></td>
+            <td><code>4294901925</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_00A6">
+<td><h3 id="Key.UNKNOWN_00A6" class="add-link hide-from-toc">UNKNOWN_00A6</h3></td>
+            <td><code>4294901926</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_00A7">
+<td><h3 id="Key.UNKNOWN_00A7" class="add-link hide-from-toc">UNKNOWN_00A7</h3></td>
+            <td><code>4294901927</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_00A8">
+<td><h3 id="Key.UNKNOWN_00A8" class="add-link hide-from-toc">UNKNOWN_00A8</h3></td>
+            <td><code>4294901928</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_00A9">
+<td><h3 id="Key.UNKNOWN_00A9" class="add-link hide-from-toc">UNKNOWN_00A9</h3></td>
+            <td><code>4294901929</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_00AD">
+<td><h3 id="Key.UNKNOWN_00AD" class="add-link hide-from-toc">UNKNOWN_00AD</h3></td>
+            <td><code>4294901933</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_00B1">
+<td><h3 id="Key.UNKNOWN_00B1" class="add-link hide-from-toc">UNKNOWN_00B1</h3></td>
+            <td><code>4294901937</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_00B2">
+<td><h3 id="Key.UNKNOWN_00B2" class="add-link hide-from-toc">UNKNOWN_00B2</h3></td>
+            <td><code>4294901938</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_00B3">
+<td><h3 id="Key.UNKNOWN_00B3" class="add-link hide-from-toc">UNKNOWN_00B3</h3></td>
+            <td><code>4294901939</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_00B4">
+<td><h3 id="Key.UNKNOWN_00B4" class="add-link hide-from-toc">UNKNOWN_00B4</h3></td>
+            <td><code>4294901940</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_00C9">
+<td><h3 id="Key.UNKNOWN_00C9" class="add-link hide-from-toc">UNKNOWN_00C9</h3></td>
+            <td><code>4294901961</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_00CF">
+<td><h3 id="Key.UNKNOWN_00CF" class="add-link hide-from-toc">UNKNOWN_00CF</h3></td>
+            <td><code>4294901967</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_00D0">
+<td><h3 id="Key.UNKNOWN_00D0" class="add-link hide-from-toc">UNKNOWN_00D0</h3></td>
+            <td><code>4294901968</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_00D4">
+<td><h3 id="Key.UNKNOWN_00D4" class="add-link hide-from-toc">UNKNOWN_00D4</h3></td>
+            <td><code>4294901972</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_00E2">
+<td><h3 id="Key.UNKNOWN_00E2" class="add-link hide-from-toc">UNKNOWN_00E2</h3></td>
+            <td><code>4294901986</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0120">
+<td><h3 id="Key.UNKNOWN_0120" class="add-link hide-from-toc">UNKNOWN_0120</h3></td>
+            <td><code>4294902048</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0121">
+<td><h3 id="Key.UNKNOWN_0121" class="add-link hide-from-toc">UNKNOWN_0121</h3></td>
+            <td><code>4294902049</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0122">
+<td><h3 id="Key.UNKNOWN_0122" class="add-link hide-from-toc">UNKNOWN_0122</h3></td>
+            <td><code>4294902050</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0123">
+<td><h3 id="Key.UNKNOWN_0123" class="add-link hide-from-toc">UNKNOWN_0123</h3></td>
+            <td><code>4294902051</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0124">
+<td><h3 id="Key.UNKNOWN_0124" class="add-link hide-from-toc">UNKNOWN_0124</h3></td>
+            <td><code>4294902052</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0125">
+<td><h3 id="Key.UNKNOWN_0125" class="add-link hide-from-toc">UNKNOWN_0125</h3></td>
+            <td><code>4294902053</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0126">
+<td><h3 id="Key.UNKNOWN_0126" class="add-link hide-from-toc">UNKNOWN_0126</h3></td>
+            <td><code>4294902054</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0127">
+<td><h3 id="Key.UNKNOWN_0127" class="add-link hide-from-toc">UNKNOWN_0127</h3></td>
+            <td><code>4294902055</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0128">
+<td><h3 id="Key.UNKNOWN_0128" class="add-link hide-from-toc">UNKNOWN_0128</h3></td>
+            <td><code>4294902056</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0129">
+<td><h3 id="Key.UNKNOWN_0129" class="add-link hide-from-toc">UNKNOWN_0129</h3></td>
+            <td><code>4294902057</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_012A">
+<td><h3 id="Key.UNKNOWN_012A" class="add-link hide-from-toc">UNKNOWN_012A</h3></td>
+            <td><code>4294902058</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_012B">
+<td><h3 id="Key.UNKNOWN_012B" class="add-link hide-from-toc">UNKNOWN_012B</h3></td>
+            <td><code>4294902059</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_012C">
+<td><h3 id="Key.UNKNOWN_012C" class="add-link hide-from-toc">UNKNOWN_012C</h3></td>
+            <td><code>4294902060</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_012D">
+<td><h3 id="Key.UNKNOWN_012D" class="add-link hide-from-toc">UNKNOWN_012D</h3></td>
+            <td><code>4294902061</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_012E">
+<td><h3 id="Key.UNKNOWN_012E" class="add-link hide-from-toc">UNKNOWN_012E</h3></td>
+            <td><code>4294902062</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_012F">
+<td><h3 id="Key.UNKNOWN_012F" class="add-link hide-from-toc">UNKNOWN_012F</h3></td>
+            <td><code>4294902063</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0130">
+<td><h3 id="Key.UNKNOWN_0130" class="add-link hide-from-toc">UNKNOWN_0130</h3></td>
+            <td><code>4294902064</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0131">
+<td><h3 id="Key.UNKNOWN_0131" class="add-link hide-from-toc">UNKNOWN_0131</h3></td>
+            <td><code>4294902065</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0132">
+<td><h3 id="Key.UNKNOWN_0132" class="add-link hide-from-toc">UNKNOWN_0132</h3></td>
+            <td><code>4294902066</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0133">
+<td><h3 id="Key.UNKNOWN_0133" class="add-link hide-from-toc">UNKNOWN_0133</h3></td>
+            <td><code>4294902067</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0134">
+<td><h3 id="Key.UNKNOWN_0134" class="add-link hide-from-toc">UNKNOWN_0134</h3></td>
+            <td><code>4294902068</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0135">
+<td><h3 id="Key.UNKNOWN_0135" class="add-link hide-from-toc">UNKNOWN_0135</h3></td>
+            <td><code>4294902069</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0136">
+<td><h3 id="Key.UNKNOWN_0136" class="add-link hide-from-toc">UNKNOWN_0136</h3></td>
+            <td><code>4294902070</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0137">
+<td><h3 id="Key.UNKNOWN_0137" class="add-link hide-from-toc">UNKNOWN_0137</h3></td>
+            <td><code>4294902071</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0138">
+<td><h3 id="Key.UNKNOWN_0138" class="add-link hide-from-toc">UNKNOWN_0138</h3></td>
+            <td><code>4294902072</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0139">
+<td><h3 id="Key.UNKNOWN_0139" class="add-link hide-from-toc">UNKNOWN_0139</h3></td>
+            <td><code>4294902073</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_013A">
+<td><h3 id="Key.UNKNOWN_013A" class="add-link hide-from-toc">UNKNOWN_013A</h3></td>
+            <td><code>4294902074</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_013B">
+<td><h3 id="Key.UNKNOWN_013B" class="add-link hide-from-toc">UNKNOWN_013B</h3></td>
+            <td><code>4294902075</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_013C">
+<td><h3 id="Key.UNKNOWN_013C" class="add-link hide-from-toc">UNKNOWN_013C</h3></td>
+            <td><code>4294902076</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_013D">
+<td><h3 id="Key.UNKNOWN_013D" class="add-link hide-from-toc">UNKNOWN_013D</h3></td>
+            <td><code>4294902077</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_013E">
+<td><h3 id="Key.UNKNOWN_013E" class="add-link hide-from-toc">UNKNOWN_013E</h3></td>
+            <td><code>4294902078</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0161">
+<td><h3 id="Key.UNKNOWN_0161" class="add-link hide-from-toc">UNKNOWN_0161</h3></td>
+            <td><code>4294902113</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_016A">
+<td><h3 id="Key.UNKNOWN_016A" class="add-link hide-from-toc">UNKNOWN_016A</h3></td>
+            <td><code>4294902122</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_016E">
+<td><h3 id="Key.UNKNOWN_016E" class="add-link hide-from-toc">UNKNOWN_016E</h3></td>
+            <td><code>4294902126</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0172">
+<td><h3 id="Key.UNKNOWN_0172" class="add-link hide-from-toc">UNKNOWN_0172</h3></td>
+            <td><code>4294902130</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0179">
+<td><h3 id="Key.UNKNOWN_0179" class="add-link hide-from-toc">UNKNOWN_0179</h3></td>
+            <td><code>4294902137</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_018E">
+<td><h3 id="Key.UNKNOWN_018E" class="add-link hide-from-toc">UNKNOWN_018E</h3></td>
+            <td><code>4294902158</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_018F">
+<td><h3 id="Key.UNKNOWN_018F" class="add-link hide-from-toc">UNKNOWN_018F</h3></td>
+            <td><code>4294902159</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0190">
+<td><h3 id="Key.UNKNOWN_0190" class="add-link hide-from-toc">UNKNOWN_0190</h3></td>
+            <td><code>4294902160</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0191">
+<td><h3 id="Key.UNKNOWN_0191" class="add-link hide-from-toc">UNKNOWN_0191</h3></td>
+            <td><code>4294902161</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0192">
+<td><h3 id="Key.UNKNOWN_0192" class="add-link hide-from-toc">UNKNOWN_0192</h3></td>
+            <td><code>4294902162</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0193">
+<td><h3 id="Key.UNKNOWN_0193" class="add-link hide-from-toc">UNKNOWN_0193</h3></td>
+            <td><code>4294902163</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_0195">
+<td><h3 id="Key.UNKNOWN_0195" class="add-link hide-from-toc">UNKNOWN_0195</h3></td>
+            <td><code>4294902165</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_01D0">
+<td><h3 id="Key.UNKNOWN_01D0" class="add-link hide-from-toc">UNKNOWN_01D0</h3></td>
+            <td><code>4294902224</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_020A">
+<td><h3 id="Key.UNKNOWN_020A" class="add-link hide-from-toc">UNKNOWN_020A</h3></td>
+            <td><code>4294902282</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
+        <tr id="Key.UNKNOWN_020B">
+<td><h3 id="Key.UNKNOWN_020B" class="add-link hide-from-toc">UNKNOWN_020B</h3></td>
+            <td><code>4294902283</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+</td>
+        </tr>
 </table>
 
 ### KeymapId [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#KeymapId data-text="KeymapId"}
