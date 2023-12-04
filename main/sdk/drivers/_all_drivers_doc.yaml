@@ -1,5 +1,6 @@
 drivers_areas:
 - ACPI
+- ADC
 - Audio
 - Block
 - Bluetooth
@@ -635,6 +636,15 @@ drivers_documentation:
   name: intel-thermal
   path: //src/devices/acpi/drivers/intel-thermal
   short_description: ACPI Intel thermal driver
+  supported_system_configurations: []
+- areas:
+  - ADC
+  families: []
+  manufacturer: AMLogic
+  models: []
+  name: aml-saradc
+  path: //src/devices/adc/drivers/aml-saradc
+  short_description: AMLogic SarAdc
   supported_system_configurations: []
 - areas:
   - DriverFramework
