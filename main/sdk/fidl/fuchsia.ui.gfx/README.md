@@ -10,7 +10,7 @@
 
 ## SnapshotCallbackDEPRECATED {#SnapshotCallbackDEPRECATED}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=429)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 
 ### OnData {#SnapshotCallbackDEPRECATED.OnData}
@@ -45,7 +45,7 @@
 <p>Discussion:
 The child node is first removed from its existing parent, as if DetachCmd
 was applied first.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -77,7 +77,7 @@ Constraints:</p>
 <li>The layer must not already belong to a different stack; it must first be
 detached.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -103,7 +103,7 @@ detached.</li>
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=612)*
 <p>Adds the light specified by <code>light_id</code> specified by <code>light_id</code> to the scene
 identified by <code>scene_id</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -142,7 +142,7 @@ of that element.</p>
 <p>Discussion:
 The part node is first removed from its existing parent, as if DetachCmd
 was applied first.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -172,7 +172,7 @@ in all directions.</p>
 <ul>
 <li>SetLightColor</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -188,7 +188,7 @@ in all directions.</p>
 
 ### BindMeshBuffersCmd  {#BindMeshBuffersCmd data-text="BindMeshBuffersCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=697)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -307,7 +307,7 @@ Note that a zero-volume, zero-area bounding box (e.g., a point like
 ### BufferArgs  {#BufferArgs data-text="BufferArgs"}
 *Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=138)*
 <p>A buffer mapped to a range of <code>Memory</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -347,7 +347,7 @@ achieved by setting a Renderer to use the camera.</p>
 <li>SetCameraProjection</li>
 <li>SetCameraPoseBuffer</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -364,7 +364,7 @@ achieved by setting a Renderer to use the camera.</p>
 
 ### CircleArgs  {#CircleArgs data-text="CircleArgs"}
 *Defined in [fuchsia.ui.gfx/shapes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/shapes.fidl;l=34)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -386,7 +386,7 @@ achieved by setting a Renderer to use the camera.</p>
 <li>is_clip</li>
 <li>has_parts</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -402,7 +402,7 @@ achieved by setting a Renderer to use the camera.</p>
 
 ### ColorRgb  {#ColorRgb data-text="ColorRgb"}
 *Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=41)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -438,7 +438,7 @@ achieved by setting a Renderer to use the camera.</p>
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
 an animation or expression.  In the latter case, the value produced by the
 resource must be a ColorRgb, and <code>value</code> is ignored.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -463,7 +463,7 @@ resource must be a ColorRgb, and <code>value</code> is ignored.</p>
 ### ColorRgba  {#ColorRgba data-text="ColorRgba"}
 *Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=33)*
 <p>sRGB color space and nonlinear transfer function.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -507,7 +507,7 @@ resource must be a ColorRgb, and <code>value</code> is ignored.</p>
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
 an animation or expression.  In the latter case, the value produced by the
 resource must be a ColorRgba, and <code>value</code> is ignored.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -533,7 +533,7 @@ resource must be a ColorRgba, and <code>value</code> is ignored.</p>
 *Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=208)*
 <p>A Compositor draws its <code>LayerStack</code> into a framebuffer provided by its
 attached <code>Display</code>, if any.  If no display is attached, nothing is rendered.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -551,7 +551,7 @@ attached <code>Display</code>, if any.  If no display is attached, nothing is re
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=107)*
 <p>Instructs the compositor to create the specified <code>Resource</code>, and to register
 it in a table so that it can be referenced by subsequent commands.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -577,7 +577,7 @@ it in a table so that it can be referenced by subsequent commands.</p>
 ### DetachChildrenCmd  {#DetachChildrenCmd data-text="DetachChildrenCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=324)*
 <p>Detaches all of a node's children (but not its parts).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -603,7 +603,7 @@ non-parentable object.  No-op if the target object currently has no parent.</p>
 <p>Discussion:
 For nodes, this command will detach a node from its parent, regardless of
 whether it is a part or a child of its parent.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -621,7 +621,7 @@ whether it is a part or a child of its parent.</p>
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=620)*
 <p>Detach the light specified by <code>light_id</code> from the scene that it is attached
 to, if any.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -638,7 +638,7 @@ to, if any.</p>
 ### DetachLightsCmd  {#DetachLightsCmd data-text="DetachLightsCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=626)*
 <p>Detach all lights from the scene specified by <code>scene_id</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -664,7 +664,7 @@ primary direction.</p>
 <li>SetLightColor</li>
 <li>SetLightDirection</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -682,7 +682,7 @@ primary direction.</p>
 *Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=216)*
 <p>A DisplayCompositor draws its attached <code>LayerStack</code> into an image that is
 presented on a display.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -732,7 +732,7 @@ presented on a display.</p>
 <li>has_parts</li>
 <li>has_clip</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -755,7 +755,7 @@ ImportResourceCmd; see that comment for more details.</p>
 No specific mechanism is provided for transferring a token from an exporter
 to an importer; collaborators may choose any out-of-band API they wish to do
 so.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -789,7 +789,7 @@ create a correspondingly typed resource using the corresponding
 resources created from the tokens.  For example, creating a <code>View</code>
 resource from this token allows everything attached to the <code>View</code> to be
 embedded in another clients <code>ViewHolder</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -805,7 +805,7 @@ embedded in another clients <code>ViewHolder</code>.</p>
 
 ### FactoredTransform  {#FactoredTransform data-text="FactoredTransform"}
 *Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=64)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -850,7 +850,7 @@ embedded in another clients <code>ViewHolder</code>.</p>
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
 an animation or expression.  In the latter case, the value produced by the
 resource must be a float32, and <code>value</code> is ignored.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -875,7 +875,7 @@ resource must be a float32, and <code>value</code> is ignored.</p>
 ### ImageArgs  {#ImageArgs data-text="ImageArgs"}
 *Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=96)*
 <p>An image mapped to a range of a <code>Memory</code> resource.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -908,7 +908,7 @@ resource must be a float32, and <code>value</code> is ignored.</p>
 ### ImageArgs2  {#ImageArgs2 data-text="ImageArgs2"}
 *Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=105)*
 <p>An image mapped to a range of a <code>Memory</code> resource.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -956,7 +956,7 @@ the image resource.</p>
 ### ImageArgs3 [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ImageArgs3 data-text="ImageArgs3"}
 *Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=122)*
 <p>An image that is backed by a <code>BufferCollection</code> registered with <code>Allocator</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1002,7 +1002,7 @@ their constraints and buffers should be allocated before calling.</p>
 ### ImagePipe2Args [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ImagePipe2Args data-text="ImagePipe2Args"}
 *Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=73)*
 <p><code>ImagePipe2</code> is a <code>Resource</code> that can be used as a <code>Texture</code> for a <code>Material</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1034,7 +1034,7 @@ expectation that the exported resource will become available in a short
 amount of time.  TODO: this needs elaboration... e.g. we might notify via the
 SessionListener when we know that the link will never be made (e.g. if the
 peer of the import token is destroyed).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1075,7 +1075,7 @@ correspondingly typed resource using the corresponding <code>ExportToken</code>.
 <p>The exact nature of the inter-client reference depends on the specific
 resources created from the tokens.  For example, creating a <code>ViewHolder</code>
 resource from this token allows a client to embed another client's <code>View</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1094,7 +1094,7 @@ resource from this token allows a client to embed another client's <code>View</c
 <p>Delivered when the imported resource with the given ID is no longer bound to
 its host resource, or if the imported resource can not be bound because
 the host resource is not available.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1125,7 +1125,7 @@ A layer is not drawn unless it has a camera, texture, or color.</p>
 <li>SetRotation (must rotate around Z-axis)</li>
 <li>SetScale</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1149,7 +1149,7 @@ affect the output).</p>
 <ul>
 <li>AddLayer</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1172,7 +1172,7 @@ affect the output).</p>
 The texture can be an Image or ImagePipe2.</li>
 <li>SetColorCmd: sets the color.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1192,7 +1192,7 @@ The texture can be an Image or ImagePipe2.</li>
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
 an animation or expression.  In the latter case, the value produced by the
 resource must be a vec4, and <code>value</code> is ignored.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1218,7 +1218,7 @@ resource must be a vec4, and <code>value</code> is ignored.</p>
 *Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=81)*
 <p><code>Memory</code> is a <code>Resource</code> that wraps a client-provided Zircon vmo to register
 it with Scenic.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1256,13 +1256,13 @@ host memory.</p>
 *Defined in [fuchsia.ui.gfx/shapes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/shapes.fidl;l=41)*
 <p>A Mesh cannot be rendered until it has been bound to vertex/index buffers;
 see BindMeshBuffersCmd.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 &lt;EMPTY&gt;
 
 ### MeshVertexFormat  {#MeshVertexFormat data-text="MeshVertexFormat"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=687)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1299,7 +1299,7 @@ see BindMeshBuffersCmd.</p>
 *Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=197)*
 <p>Rendering target metrics associated with a node.
 See also <code>MetricsEvent</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1357,7 +1357,7 @@ area of physical pixels (half the size in each dimension) will be rendered.</p>
 </ul>
 <p>Subscribe to this event to receive information about the scale factors you
 should apply when generating textures for your nodes.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1389,7 +1389,7 @@ should apply when generating textures for your nodes.</p>
 <li>has_parts</li>
 <li>has_opacity</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1407,7 +1407,7 @@ should apply when generating textures for your nodes.</p>
 *Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=58)*
 <p>Oriented plane described by a normal vector and a distance
 from the origin along that vector.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1441,7 +1441,7 @@ values for artistic effect.</p>
 <li>SetPointLightPosition</li>
 <li>SetPointLightFalloff</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1457,7 +1457,7 @@ values for artistic effect.</p>
 
 ### Quaternion  {#Quaternion data-text="Quaternion"}
 *Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=48)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1501,7 +1501,7 @@ values for artistic effect.</p>
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
 an animation or expression.  In the latter case, the value produced by the
 resource must be a Quaternion, and <code>value</code> is ignored.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1526,7 +1526,7 @@ resource must be a Quaternion, and <code>value</code> is ignored.</p>
 ### RectangleArgs  {#RectangleArgs data-text="RectangleArgs"}
 *Defined in [fuchsia.ui.gfx/shapes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/shapes.fidl;l=11)*
 <p>Rectangle centered at (0,0).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1557,7 +1557,7 @@ only destroyed once the last reference is released.  For example, the
 resource may be required to render an in-progress frame, or it may be
 referred to by another resource).  However, the ID will be immediately
 unregistered, and may be reused to create a new resource.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1579,7 +1579,7 @@ Constraints</p>
 <ul>
 <li><code>layer_stack_id</code> refs a <code>LayerStack</code>.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1602,7 +1602,7 @@ Constraints:</p>
 <li><code>layer_id</code> refs a <code>Layer</code>.</li>
 <li>The layer must belong to this stack.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1632,7 +1632,7 @@ Constraints:</p>
 <li>SetCamera</li>
 <li>SetRendererParam</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1657,7 +1657,7 @@ In other words, the following constraints must hold:</p>
 <li>top_left_radius + bottom_left_radius &lt;= height</li>
 <li>top_right_radius + bottom_right_radius &lt;= height</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1715,7 +1715,7 @@ In other words, the following constraints must hold:</p>
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=860)*
 <p>Adds the light specified by <code>light_id</code> specified by <code>light_id</code> to the scene
 identified by <code>scene_id</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1741,7 +1741,7 @@ identified by <code>scene_id</code>.</p>
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=868)*
 <p>Adds the light specified by <code>light_id</code> specified by <code>light_id</code> to the scene
 identified by <code>scene_id</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1767,7 +1767,7 @@ identified by <code>scene_id</code>.</p>
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=876)*
 <p>Adds the light specified by <code>light_id</code> specified by <code>light_id</code> to the scene
 identified by <code>scene_id</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1798,7 +1798,7 @@ identified by <code>scene_id</code>.</p>
 <li>Add/RemoveLight</li>
 <li>AddChild</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1819,7 +1819,7 @@ below. This is generally sent before an animation.</p>
 <p><code>width_change_factor</code> and <code>height_change_factor</code> is how much bigger or smaller
 the item is expected to be in the near future. This one number encapsulate
 both changes in scale, as well as changes to layout width and height.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1856,7 +1856,7 @@ both changes in scale, as well as changes to layout width and height.</p>
 <ul>
 <li><code>id</code> refs a Resource with the has_transform characteristic.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1887,7 +1887,7 @@ both changes in scale, as well as changes to layout width and height.</p>
 <li><code>translation</code> is the desired translation, in Vulkan NDC.</li>
 <li><code>scale</code> is the scale factor to apply on the x/y plane before translation.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1926,7 +1926,7 @@ both changes in scale, as well as changes to layout width and height.</p>
 <li><code>camera_id</code> refs a <code>Camera</code>, or stops rendering by passing zero.</li>
 <li><code>matrix</code> is a value or variable of type kMatrix4x4.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2013,7 +2013,7 @@ see https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation</p>
 </ol>
 <p>This commanderation is intended for late latching camera pose to support
 low-latency motion-tracked rendering.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2070,7 +2070,7 @@ This operation cannot be applied to a StereoCamera.</p>
 </ul>
 <p>NOTE: A default orthographic projection is specified by setting <code>fovy</code> to
 zero.  In this case, the camera transform is ignored.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2103,7 +2103,7 @@ This operation can be applied to both Cameras and StereoCameras.</p>
 <li><code>eye_look_at</code> is the point is the scene the that eye is pointed at.</li>
 <li><code>eye_up</code> defines the camera's &quot;up&quot; vector.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2159,7 +2159,7 @@ If a node has a clip, it will be applied to both the parts and the children
 of the node.  Under some circumstances (TBD), a clip will not be applicable
 to a node; in such cases it will be as though no clip has been specified for
 the node.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2197,7 +2197,7 @@ the list set by any previous SetClipPlanesCmd.</p>
 <li><code>node_id</code> refs a <code>Node</code> with the has_clip characteristic.</li>
 <li><code>clip_planes</code> is the new list of oriented clip planes.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2228,7 +2228,7 @@ the list set by any previous SetClipPlanesCmd.</p>
 </ul>
 <p>If a texture is set on the material, then the value sampled from the texture
 is multiplied by the color.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2259,7 +2259,7 @@ enabled).</p>
 purposes of hit-testing.</p>
 <p><code>renderer_id</code> refs the target renderer.
 <code>disable_clipping</code> specifies whether the clipping should be disabled.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2294,7 +2294,7 @@ Default Values:
 preoffsets = [0 0 0]
 matrix = [1 0 0 0 1 0 0 0 1]
 postoffsets = [0 0 0]</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2334,7 +2334,7 @@ postoffsets = [0 0 0]</p>
 
 ### SetDisplayMinimumRgbCmdHACK  {#SetDisplayMinimumRgbCmdHACK data-text="SetDisplayMinimumRgbCmdHACK"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=940)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2361,7 +2361,7 @@ they have information about how the higher-level display
 is orienting the screen. The only legal values for the
 rotation are 0, 90, 180, and 270, which are each
 applied counterclockwise.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2385,7 +2385,7 @@ applied counterclockwise.</p>
 
 ### SetEnableDebugViewBoundsCmd  {#SetEnableDebugViewBoundsCmd data-text="SetEnableDebugViewBoundsCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=924)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2418,7 +2418,7 @@ reported.</p>
 <li><code>resource_id</code> is a valid resource id</li>
 <li><code>event_mask</code> is zero or a combination of <code>k*EventMask</code> bits OR'ed together.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2446,7 +2446,7 @@ reported.</p>
 <p>Discussion:
 By default, hit testing is performed on the node's content, its parts,
 and its children.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2470,7 +2470,7 @@ and its children.</p>
 
 ### SetImportFocusCmdDEPRECATED  {#SetImportFocusCmdDEPRECATED data-text="SetImportFocusCmdDEPRECATED"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=822)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 &lt;EMPTY&gt;
 
@@ -2486,7 +2486,7 @@ or discard labels at will.</p>
 <li>The label's maximum length is <code>kLabelMaxLength</code> characters.</li>
 <li>Setting the label to an empty string clears it.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2516,7 +2516,7 @@ Constraints:</p>
 <li><code>compositor_id</code> refs a <code>DisplayCompositor</code>.</li>
 <li><code>layer_stack_id</code> refs a <code>LayerStack</code>.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2541,7 +2541,7 @@ Constraints:</p>
 ### SetLightColorCmd  {#SetLightColorCmd data-text="SetLightColorCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=597)*
 <p>Sets the color of the Light identified by <code>light_id</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2566,7 +2566,7 @@ Constraints:</p>
 ### SetLightDirectionCmd  {#SetLightDirectionCmd data-text="SetLightDirectionCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=604)*
 <p>Sets the direction of the DirectionalLight identified by <code>light_id</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2603,7 +2603,7 @@ then these must be compatible with each other (see README.md regarding
 In order to be painted, a node requires both a <code>Shape</code> and a <code>Material</code>.
 Without a material, a node can still participate in hit-testing and clipping.
 Without a shape, a node cannot do any of the above.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2633,7 +2633,7 @@ Without a shape, a node cannot do any of the above.</p>
 <li><code>node_id</code> refs a <code>Node</code> with the has_opacity characteristic.</li>
 <li><code>opacity</code> is in the range [0, 1].</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2662,7 +2662,7 @@ A value of 1.0 corresponds to the physically-based &quot;inverse-square law&quot
 (see Wikipedia).  Other values can be used for artistic effect, e.g. a
 value of 0.0 means that the radiance of a surface is not dependant on
 its distance from the light.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2687,7 +2687,7 @@ its distance from the light.</p>
 ### SetPointLightPositionCmd  {#SetPointLightPositionCmd data-text="SetPointLightPositionCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=837)*
 <p>Sets the position of the PointLight identified by <code>light_id</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2717,7 +2717,7 @@ Constraints:</p>
 <li><code>layer_id</code> refs a <code>Layer</code>.</li>
 <li><code>renderer_id</code> refs a <code>Renderer</code>.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2744,7 +2744,7 @@ Constraints:</p>
 <p>Sets a parameter that affects how a renderer renders a scene.</p>
 <p><code>renderer_id</code> refs the Renderer that is being modified.
 <code>param</code> describes the parameter that should be set, and to what.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2778,7 +2778,7 @@ Quaternions represent any rotation in a 3D coordinate system. Consisting of
 [a,b,c,d], [a] represents the amount of rotation that should be applied and
 [b,c,d] represents the vector around which the rotation is applied. This
 conforms to the semantics of glm::quat.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2807,7 +2807,7 @@ conforms to the semantics of glm::quat.</p>
 <ul>
 <li><code>id</code> refs a Resource with the has_transform characteristic.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2835,7 +2835,7 @@ conforms to the semantics of glm::quat.</p>
 <p>Discussion:
 By default, all nodes are semantically visible. Semantically invisible nodes and their children
 are ignored by hit tests performed for accessibility.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2872,7 +2872,7 @@ then these must be compatible with each other (see README.md regarding
 In order to be painted, a node requires both a <code>Shape</code> and a <code>Material</code>.
 Without a material, a node can still participate in hit-testing and clipping.
 Without a shape, a node cannot do any of the above.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2903,7 +2903,7 @@ Without a shape, a node cannot do any of the above.</p>
 <li>some objects that support this command may have additional constraints
 (e.g. in some cases <code>depth</code> must be zero).</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2937,7 +2937,7 @@ This operation can only be applied to a StereoCamera.</p>
 </ul>
 <p>These projection matrices may also contain a transform in camera space for
 their eye if needed.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2982,7 +2982,7 @@ associate nodes with their functional purpose when picked.</p>
 <li><code>node_id</code> refs a <code>Node</code>.</li>
 <li><code>tag_value</code> is the tag value to assign, or 0 to remove the tag.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3015,7 +3015,7 @@ associate nodes with their functional purpose when picked.</p>
 <p>If no texture is provided (i.e. <code>texture_id</code> is zero), a solid color is used.
 If a texture is provided, then the value sampled from the texture is
 multiplied by the color.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3044,7 +3044,7 @@ multiplied by the color.</p>
 <ul>
 <li><code>id</code> refs a Resource with the has_transform characteristic.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3068,7 +3068,7 @@ multiplied by the color.</p>
 
 ### SetViewHolderBoundsColorCmd  {#SetViewHolderBoundsColorCmd data-text="SetViewHolderBoundsColorCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=932)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3097,7 +3097,7 @@ multiplied by the color.</p>
 <ul>
 <li><code>view_holder_id</code> refs a <code>ViewHolder</code>.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3127,7 +3127,7 @@ multiplied by the color.</p>
 <li>has_shape</li>
 <li>has_material</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3153,7 +3153,7 @@ multiplied by the color.</p>
 <p>Subscribe to this event to receive information about how large textures you
 will need in the near future for your nodes. The canonical use case is to
 pre-allocate memory to avoid repeated re-allocations.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3192,7 +3192,7 @@ Additional supported commands:</p>
 <ul>
 <li>SetStereoCameraProjection</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3209,7 +3209,7 @@ Additional supported commands:</p>
 
 ### TakeSnapshotCmdDEPRECATED [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TakeSnapshotCmdDEPRECATED data-text="TakeSnapshotCmdDEPRECATED"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=436)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3234,7 +3234,7 @@ Additional supported commands:</p>
 ### VariableArgs  {#VariableArgs data-text="VariableArgs"}
 *Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=358)*
 <p>Describes a typed, client-modifiable value.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3262,7 +3262,7 @@ Additional supported commands:</p>
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
 an animation or expression.  In the latter case, the value produced by the
 resource must be a vec2, and <code>value</code> is ignored.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3290,7 +3290,7 @@ resource must be a vec2, and <code>value</code> is ignored.</p>
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
 an animation or expression.  In the latter case, the value produced by the
 resource must be a vec3, and <code>value</code> is ignored.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3318,7 +3318,7 @@ resource must be a vec3, and <code>value</code> is ignored.</p>
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
 an animation or expression.  In the latter case, the value produced by the
 resource must be a vec4, and <code>value</code> is ignored.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3351,7 +3351,7 @@ See <code>ViewProperties</code>.</p>
 <p>Usually the <code>View</code> and its associated <code>ViewHolder</code> exist in separate
 processes.  By combining them, the UI for an entire system can be built
 using content contributed from many different processes.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3389,7 +3389,7 @@ identifier that may be cloned and passed to other components in a
 feed-forward style. It is accompanied by a <code>ViewRefControl</code>, which Scenic
 uses to signal <code>View</code> destruction across the system; the <code>ViewRefControl</code>
 must be unique - do not clone it.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3437,7 +3437,7 @@ becomes a part of a Scene.</p>
 <p>A ViewHolder is considered to be part of a Scene if there is an unbroken
 chain of parent-child relationships between the Scene node and the
 ViewHolder node.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3462,7 +3462,7 @@ ViewHolder node.</p>
 ### ViewConnectedEvent  {#ViewConnectedEvent data-text="ViewConnectedEvent"}
 *Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=77)*
 <p>Delivered to a ViewHolder's Session when its peer View is connected.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3485,7 +3485,7 @@ if one of its parent nodes is.</p>
 <p>A ViewHolder is considered to be part of a Scene if there is an unbroken
 chain of parent-child relationships between the Scene node and the
 ViewHolder node.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3505,7 +3505,7 @@ ViewHolder node.</p>
 destroyed.</p>
 <p>If the View is destroyed before the connection is established, then this
 event will be delivered immediately when the ViewHolder attempts to connect.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3528,7 +3528,7 @@ the linked <code>View</code> will become a child of the Node as well.</p>
 <p>Usually the <code>ViewHolder</code> and its associated <code>View</code> exist in separate
 processes.  By combining them, the UI for an entire system can be built
 using content contributed from many different processes.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3555,7 +3555,7 @@ using content contributed from many different processes.</p>
 <p>Delivered to a View's Session when its peer ViewHolder is connected.</p>
 <p>If the ViewHolder is destroyed before the connection is established, then
 this event will not be delivered.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3575,7 +3575,7 @@ this event will not be delivered.</p>
 destroyed.</p>
 <p>If the ViewHolder is destroyed before the connection is established, then
 this event will be delivered immediately when the View attempts to connect.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3592,7 +3592,7 @@ this event will be delivered immediately when the View attempts to connect.</p>
 ### ViewProperties  {#ViewProperties data-text="ViewProperties"}
 *Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=238)*
 <p>Represents the properties for a View.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3659,7 +3659,7 @@ underlying Views.</p>
 *Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=139)*
 <p>Delivered when the parent ViewHolder for the given View makes a change to
 the View's properties.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3684,7 +3684,7 @@ the View's properties.</p>
 ### ViewState  {#ViewState data-text="ViewState"}
 *Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=275)*
 <p>Represents the state of a View in Scenic.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3703,7 +3703,7 @@ corresponding ViewHolder after the View's first frame render request.</p>
 ### ViewStateChangedEvent  {#ViewStateChangedEvent data-text="ViewStateChangedEvent"}
 *Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=146)*
 <p>Delivered to a ViewHolder's Session when its peer View's state has changed.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3797,7 +3797,7 @@ corresponding ViewHolder after the View's first frame render request.</p>
 
 ### vec4  {#vec4 data-text="vec4"}
 *Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=18)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3843,7 +3843,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=186)*
 <p>Describes how nodes interact with hit testings.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -3869,7 +3869,7 @@ Type: <code>uint32</code>
 ImportResourceCmd.</p>
 <p>NOTE: Currently just an enum of importable resource types, but may later be
 expanded to express concepts like &quot;meshes with a particular vertex format&quot;.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -3905,7 +3905,7 @@ kVector3, kNone and kVector2, then:</p>
 <li>the 3D position occupies bytes 0-11 (3 dimensions * 4 bytes per float32).</li>
 <li>the UV coords occupy bytes 12-19, since no surface normal is provided.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -3925,7 +3925,7 @@ kVector3, kNone and kVector2, then:</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.gfx/renderer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/renderer.fidl;l=34)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -3947,7 +3947,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.ui.gfx/renderer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/renderer.fidl;l=20)*
 <p>Represents the shadow algorithm that the <code>Renderer</code> should use when lighting
 the scene.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -3987,7 +3987,7 @@ the scene.</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=171)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -4050,7 +4050,7 @@ Type: <code>uint32</code>
 ### Command [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Command data-text="Command"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=11)*
 <p>Commands that are used to modify the state of a <code>Session</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Command.create_resource">
@@ -4534,7 +4534,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=16)*
 <p>These are all of the types of events which can be reported by a <code>Session</code>.
 Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Event.metrics">
@@ -4633,7 +4633,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 *Defined in [fuchsia.ui.gfx/renderer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/renderer.fidl;l=9)*
 <p>These are all of the types of parameters that can be set to configure a
 <code>Renderer</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RendererParam.shadow_technique">
@@ -4666,7 +4666,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 *Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=14)*
 <p>These are all of the types of resources that can be created within a
 <code>Session</code>. Add new fields only to the bottom of the list.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ResourceArgs.memory">
@@ -4945,7 +4945,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 
 ### Value [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
 *Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=73)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Value.vector1">
@@ -5054,7 +5054,7 @@ The type of this value matches the type produced by the named resource.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum length for a resource label.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 </td>
         </tr>
         <tr id="kMetricsEventMask">
@@ -5065,7 +5065,7 @@ The type of this value matches the type produced by the named resource.</p>
                 <td><code>uint32</code></td>
             <td><p>Reports metrics information.
 This event type is only reported for node resources.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 </td>
         </tr>
         <tr id="kSizeChangeHintEventMask">
@@ -5074,7 +5074,7 @@ This event type is only reported for node resources.</p>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 </td>
         </tr>
 </table>
