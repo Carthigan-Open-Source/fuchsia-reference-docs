@@ -1041,8 +1041,8 @@ itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>(Required) Source of the contents used to initialize the dictionary.
-Must be <code>void</code>, <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+            <td><p>(Optional) Source of the contents used to initialize the dictionary.
+Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
         </tr>
         <tr id="Dictionary.source_dictionary">
@@ -1053,7 +1053,7 @@ Must be <code>void</code>, <code>parent</code>, <code>self</code>, or <code>chil
             </td>
             <td><p>(Optional) Path in a dictionary provided by <code>ref</code> which contains the contents
 that will be used to initialize the dictionary.</p>
-<p>This must be set iff <code>source</code> is not <code>void</code>.</p>
+<p>This must be set iff <code>source</code> is set.</p>
 </td>
         </tr>
 </table>
