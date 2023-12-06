@@ -131,8 +131,8 @@ codec protocol channel and retry.</p>
 
 ### SetBridgedMode {#Codec.SetBridgedMode}
 
-<p>Sets a codec's bridged mode.  Only required if the codec supports bridged mode as specified
-by IsBridgeable's reply.</p>
+<p>Sets a codec's bridged mode. This method is required, but it only needs to take action if
+the codec supports bridged mode as specified by its reply to <code>IsBridgeable</code>.</p>
 
 
 
@@ -213,13 +213,13 @@ improved clarity.</p>
 ### Start {#Codec.Start}
 
 <p>Start/Re-start the codec operation.
-<code>Start</code> returns when configuring the codec to start is completed but it does not wait for
-the hardware to actually start playback/capture, i.e. <code>turn_on_delay</code> impact is not
-taken into account to return from <code>Start</code>.
-The <code>start_time</code> value (in the CLOCK_MONOTONIC timeline) indicates when when configuring
-the codec to start is completed.
-If the driver can't successfully start the codec it will close the codec protocol channel,
-in this case the client may obtain a new codec protocol channel and retry.</p>
+<code>Start</code> returns when configuring the codec to start is completed. This method does not wait
+for the hardware to actually start playback/capture (i.e. <code>turn_on_delay</code> impact is not taken
+into account), nor is any such delay reflected in the returned <code>start_time</code>.
+<code>start_time</code> indicates when the driver finished configuring the codec to start, as measured
+in the CLOCK_MONOTONIC timeline.
+If the driver can't successfully start the codec, it will close the codec protocol channel,
+in which case the client may obtain a new codec protocol channel and retry.</p>
 
 
 
@@ -243,13 +243,13 @@ in this case the client may obtain a new codec protocol channel and retry.</p>
 ### Stop {#Codec.Stop}
 
 <p>Stops the codec operation.
-<code>Stop</code> returns when configuring the codec to stop is completed but it does not wait for
-the hardware to actually stop playback/capture, i.e. <code>turn_off_delay</code> impact is not
-taken into account to return from <code>Stop</code>.
-The <code>stop_time</code> value (in the CLOCK_MONOTONIC timeline) indicates when when configuring
-the codec to stop is completed.
-If the driver can't successfully configure the codec to stop it will close the codec
-protocol channel, in this case the client may obtain a new codec protocol channel and retry.</p>
+<code>Stop</code> returns when configuring the codec to stop is completed. This method does not wait
+for the hardware to actually stop playback/capture (i.e. <code>turn_off_delay</code> impact is not
+taken into account), nor is any such delay reflected in the returned <code>stop_time</code>.
+<code>stop_time</code> indicates when the driver finished configuring the codec to stop, as measured
+in the CLOCK_MONOTONIC timeline.
+If the driver cannot successfully configure the codec to stop, it will close the codec
+protocol channel, in which case the client may obtain a new codec protocol channel and retry.</p>
 
 
 
@@ -264,6 +264,12 @@ protocol channel, in this case the client may obtain a new codec protocol channe
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>start_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>stop_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
@@ -1383,7 +1389,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 ## **STRUCTS**
 
 ### Codec_GetDaiFormats_Response  {#Codec_GetDaiFormats_Response data-text="Codec_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=206)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=210)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1398,7 +1404,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### Codec_SetDaiFormat_Response  {#Codec_SetDaiFormat_Response data-text="Codec_SetDaiFormat_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=214)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=218)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3020,7 +3026,7 @@ notification updates to recover the hardware's clock.</p>
 ## **UNIONS**
 
 ### Codec_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Codec_GetDaiFormats_Result data-text="Codec_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=206)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=210)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Codec_GetDaiFormats_Result.response">
@@ -3042,7 +3048,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Codec_SetDaiFormat_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Codec_SetDaiFormat_Result data-text="Codec_SetDaiFormat_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=214)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=218)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Codec_SetDaiFormat_Result.response">
@@ -3483,11 +3489,11 @@ notification updates to recover the hardware's clock.</p>
 </table>
 ### CodecService {#CodecService data-text="CodecService"}
 
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=271)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=275)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="codec">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=272">codec</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=276">codec</a></td>
             <td>
                 <code>fuchsia.hardware.audio/Codec</code>
             </td>
