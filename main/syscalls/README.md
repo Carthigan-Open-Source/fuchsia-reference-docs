@@ -227,6 +227,7 @@
 * [system_mexec_payload_get](system_mexec_payload_get.md) - Return a ZBI containing ZBI entries necessary to boot this system.
 * [system_powerctl](system_powerctl.md) - TODO(fxbug.dev/32938)
 * [system_set_performance_info](system_set_performance_info.md) - Set CPU performance parameters.
+* [system_suspend_enter](system_suspend_enter.md) - 
 
 ## DDK
 

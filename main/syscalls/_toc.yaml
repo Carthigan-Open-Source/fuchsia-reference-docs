@@ -343,6 +343,8 @@ toc:
     path: /reference/syscalls/system_powerctl.md
   - title: "zx_system_set_performance_info"
     path: /reference/syscalls/system_set_performance_info.md
+  - title: "zx_system_suspend_enter"
+    path: /reference/syscalls/system_suspend_enter.md
 - title: "DDK"
   section:
   - title: "zx_bti_create"
