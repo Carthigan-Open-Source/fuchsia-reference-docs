@@ -640,6 +640,15 @@ drivers_documentation:
 - areas:
   - ADC
   families: []
+  manufacturer: ''
+  models: []
+  name: adc
+  path: //src/devices/adc/drivers/adc
+  short_description: Generic ADC Driver
+  supported_system_configurations: []
+- areas:
+  - ADC
+  families: []
   manufacturer: AMLogic
   models: []
   name: aml-saradc
