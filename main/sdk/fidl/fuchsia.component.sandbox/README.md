@@ -9,8 +9,124 @@
 ## **PROTOCOLS**
 
 ## Dict {#Dict}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=37)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=77)*
 
+
+### Clone2 {#Dict.Clone2}
+
+
+
+
+#### Request {#Dict.Clone2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>request</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Cloneable'>Cloneable</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+### Copy {#Dict.Copy}
+
+<p>Create a new dictionary that contains a clone of all the entries in
+this dictionary.</p>
+<p>For example, if this dictionary contains nested dictionaries, the newly
+created dictionary will contain references to those same nested
+dictionaries because the entries are cloned rather than copied.</p>
+
+
+
+#### Request {#Dict.Copy_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>request</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Dict'>Dict</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+### Drain {#Dict.Drain}
+
+<p>Removes all the entries in this dictionary.</p>
+<p>If <code>contents</code> is not provided, all the items are discarded without
+enumerating them.</p>
+
+
+
+#### Request {#Dict.Drain_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>contents</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#DictIterator'>DictIterator</a>&gt;?</code>
+            </td>
+        </tr>
+</table>
+
+
+### Enumerate {#Dict.Enumerate}
+
+<p>Enumerates the entries in this dictionary.</p>
+<p>Creates a clone of each item during enumeration.</p>
+
+
+
+#### Request {#Dict.Enumerate_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>contents</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#DictIterator'>DictIterator</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+### Get {#Dict.Get}
+
+<p>Get a clone of a capability from this dictionary.</p>
+<ul>
+<li>error <code>DictError.NOT_FOUND</code> if the dict does not contain the key.</li>
+</ul>
+
+
+
+#### Request {#Dict.Get_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>key</code></td>
+            <td>
+                <code><a class='link' href='#DictKey'>DictKey</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Dict.Get_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Dict_Get_Result'>Dict_Get_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ### Insert {#Dict.Insert}
 
@@ -55,13 +171,8 @@ item with the same key.</li>
 
 ### Read {#Dict.Read}
 
-<p>Returns all items in this dict, sorted by key in natural order. Requires
-that all capabilities in the dict are cloneable. This will clone each
-capability in the dict and return handles to the cloned capabilities.</p>
-<ul>
-<li>error <code>DictError.NOT_CLONEABLE</code> if any of the capabilities in the dict
-could not be cloned.</li>
-</ul>
+<p>Returns all items in this dict, sorted by key in natural order.</p>
+<p>This operation creates shallow clones of values.</p>
 
 
 
@@ -116,8 +227,34 @@ could not be cloned.</li>
         </tr>
 </table>
 
+## DictIterator {#DictIterator}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=141)*
+
+
+### GetNext {#DictIterator.GetNext}
+
+
+
+
+#### Request {#DictIterator.GetNext_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#DictIterator.GetNext_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#DictIterator_GetNext_Result'>DictIterator_GetNext_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Factory {#Factory}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=84)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=170)*
 <p>Entrypoint for instantiation of sandbox types.</p>
 
 
@@ -183,13 +320,75 @@ could not be cloned.</li>
         </tr>
 </table>
 
+## HandleCapability {#HandleCapability}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=16)*
+
+
+### Clone2 {#HandleCapability.Clone2}
+
+
+
+
+#### Request {#HandleCapability.Clone2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>request</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Cloneable'>Cloneable</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+### GetHandle {#HandleCapability.GetHandle}
+
+
+
+
+#### Request {#HandleCapability.GetHandle_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#HandleCapability.GetHandle_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#HandleCapability_GetHandle_Result'>HandleCapability_GetHandle_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Receiver {#Receiver}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=75)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=159)*
+
+
+### Clone2 {#Receiver.Clone2}
+
+
+
+
+#### Request {#Receiver.Clone2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>request</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Cloneable'>Cloneable</a>&gt;</code>
+            </td>
+        </tr>
+</table>
 
 
 ### Receive {#Receiver.Receive}
 
-<p>Receives a single Capability handle.</p>
+<p>Receives a Capability.</p>
 
 
 
@@ -207,7 +406,7 @@ could not be cloned.</li>
 
 
 ## Sender {#Sender}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=65)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=148)*
 
 
 ### Clone2 {#Sender.Clone2}
@@ -281,7 +480,7 @@ Exceeding those rights causes an access denied error to be transmitted in the
 
 ### Send {#Sender.Send}
 
-<p>Sends a single Capability handle over this sender.</p>
+<p>Sends a Capability over this sender.</p>
 
 
 
@@ -302,7 +501,7 @@ Exceeding those rights causes an access denied error to be transmitted in the
 ## **STRUCTS**
 
 ### DictItem [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DictItem data-text="DictItem"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=17)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=55)*
 <p>A key-value pair in a <a class='link' href='#Dict'>Dict</a>.</p>
 
 <table>
@@ -325,13 +524,43 @@ Exceeding those rights causes an access denied error to be transmitted in the
         </tr>
 </table>
 
+### DictIterator_GetNext_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DictIterator_GetNext_Response data-text="DictIterator_GetNext_Response"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=142)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="DictIterator_GetNext_Response.items">
+            <td><code>items</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DictItem'>DictItem</a>&gt;[128]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Dict_Get_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dict_Get_Response data-text="Dict_Get_Response"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=94)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Dict_Get_Response.capability">
+            <td><code>capability</code></td>
+            <td>
+                <code><a class='link' href='#Capability'>Capability</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Dict_Insert_Response  {#Dict_Insert_Response data-text="Dict_Insert_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=42)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=87)*
 
 &lt;EMPTY&gt;
 
 ### Dict_Read_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dict_Read_Response data-text="Dict_Read_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=59)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=111)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -346,7 +575,7 @@ Exceeding those rights causes an access denied error to be transmitted in the
 </table>
 
 ### Dict_Remove_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dict_Remove_Response data-text="Dict_Remove_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=49)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=103)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -361,7 +590,42 @@ Exceeding those rights causes an access denied error to be transmitted in the
 </table>
 
 ### Factory_CreateDict_Response  {#Factory_CreateDict_Response data-text="Factory_CreateDict_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=95)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=182)*
+
+&lt;EMPTY&gt;
+
+### HandleCapability_GetHandle_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#HandleCapability_GetHandle_Response data-text="HandleCapability_GetHandle_Response"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=19)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="HandleCapability_GetHandle_Response.handle">
+            <td><code>handle</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### OptionalCapability [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#OptionalCapability data-text="OptionalCapability"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=33)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="OptionalCapability.value">
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#Capability'>Capability</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### UnitCapability  {#UnitCapability data-text="UnitCapability"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=38)*
 
 &lt;EMPTY&gt;
 
@@ -371,7 +635,7 @@ Exceeding those rights causes an access denied error to be transmitted in the
 ### DictError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DictError data-text="DictError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=23)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=61)*
 <p>Error returned from methods in <a class='link' href='#Dict'>Dict</a>.</p>
 
 <table>
@@ -388,17 +652,28 @@ Type: <code>uint32</code>
             <td><p>The Dict already contains an item with the given key.</p>
 </td>
         </tr>
-        <tr id="DictError.BAD_HANDLE">
-<td><h3 id="DictError.BAD_HANDLE" class="add-link hide-from-toc">BAD_HANDLE</h3></td>
+        <tr id="DictError.BAD_CAPABILITY">
+<td><h3 id="DictError.BAD_CAPABILITY" class="add-link hide-from-toc">BAD_CAPABILITY</h3></td>
             <td><code>3</code></td>
-            <td><p>The <code>Capability</code> handle was invalid.</p>
+            <td><p>The Capability is invalid.</p>
+<p>Capabilites must be created by sandbox, via
+<code>fuchsia.component.sandbox.Factory</code> or returned from other
+Component Framework APIs.</p>
 </td>
         </tr>
-        <tr id="DictError.NOT_CLONEABLE">
-<td><h3 id="DictError.NOT_CLONEABLE" class="add-link hide-from-toc">NOT_CLONEABLE</h3></td>
-            <td><code>4</code></td>
-            <td><p>A capability could not be cloned.</p>
-</td>
+</table>
+
+### HandleCapabilityError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HandleCapabilityError data-text="HandleCapabilityError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=21)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="HandleCapabilityError.UNAVAILABLE">
+<td><h3 id="HandleCapabilityError.UNAVAILABLE" class="add-link hide-from-toc">UNAVAILABLE</h3></td>
+            <td><code>1</code></td>
+            <td></td>
         </tr>
 </table>
 
@@ -406,8 +681,200 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
+### Capability [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Capability data-text="Capability"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=37)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Capability.unit">
+<td><h3 id="Capability.unit" class="add-link hide-from-toc">1</h3></td>
+            <td><code>unit</code></td>
+            <td>
+                <code><a class='link' href='#UnitCapability'>UnitCapability</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Capability.opaque">
+<td><h3 id="Capability.opaque" class="add-link hide-from-toc">2</h3></td>
+            <td><code>opaque</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Capability.handle">
+<td><h3 id="Capability.handle" class="add-link hide-from-toc">3</h3></td>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#HandleCapability'>HandleCapability</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Capability.data">
+<td><h3 id="Capability.data" class="add-link hide-from-toc">4</h3></td>
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='#DataCapability'>DataCapability</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Capability.cloneable">
+<td><h3 id="Capability.cloneable" class="add-link hide-from-toc">5</h3></td>
+            <td><code>cloneable</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Cloneable'>Cloneable</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Capability.dict">
+<td><h3 id="Capability.dict" class="add-link hide-from-toc">6</h3></td>
+            <td><code>dict</code></td>
+            <td>
+                <code><a class='link' href='#Dict'>Dict</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Capability.sender">
+<td><h3 id="Capability.sender" class="add-link hide-from-toc">7</h3></td>
+            <td><code>sender</code></td>
+            <td>
+                <code><a class='link' href='#Sender'>Sender</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Capability.receiver">
+<td><h3 id="Capability.receiver" class="add-link hide-from-toc">8</h3></td>
+            <td><code>receiver</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Receiver'>Receiver</a>&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Capability.open">
+<td><h3 id="Capability.open" class="add-link hide-from-toc">9</h3></td>
+            <td><code>open</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Openable'>Openable</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Capability.directory">
+<td><h3 id="Capability.directory" class="add-link hide-from-toc">10</h3></td>
+            <td><code>directory</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Capability.optional">
+<td><h3 id="Capability.optional" class="add-link hide-from-toc">11</h3></td>
+            <td><code>optional</code></td>
+            <td>
+                <code><a class='link' href='#OptionalCapability'>OptionalCapability</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### DataCapability [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DataCapability data-text="DataCapability"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=26)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="DataCapability.bytes">
+<td><h3 id="DataCapability.bytes" class="add-link hide-from-toc">1</h3></td>
+            <td><code>bytes</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8192]</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DataCapability.string">
+<td><h3 id="DataCapability.string" class="add-link hide-from-toc">2</h3></td>
+            <td><code>string</code></td>
+            <td>
+                <code>string[8192]</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DataCapability.int64">
+<td><h3 id="DataCapability.int64" class="add-link hide-from-toc">3</h3></td>
+            <td><code>int64</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DataCapability.uint64">
+<td><h3 id="DataCapability.uint64" class="add-link hide-from-toc">4</h3></td>
+            <td><code>uint64</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### DictIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DictIterator_GetNext_Result data-text="DictIterator_GetNext_Result"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=142)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="DictIterator_GetNext_Result.response">
+<td><h3 id="DictIterator_GetNext_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#DictIterator_GetNext_Response'>DictIterator_GetNext_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DictIterator_GetNext_Result.">
+<td><h3 id="DictIterator_GetNext_Result." class="add-link hide-from-toc">2</h3></td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DictIterator_GetNext_Result.framework_err">
+<td><h3 id="DictIterator_GetNext_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Dict_Get_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dict_Get_Result data-text="Dict_Get_Result"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=94)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Dict_Get_Result.response">
+<td><h3 id="Dict_Get_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Dict_Get_Response'>Dict_Get_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Dict_Get_Result.err">
+<td><h3 id="Dict_Get_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DictError'>DictError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Dict_Get_Result.framework_err">
+<td><h3 id="Dict_Get_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Dict_Insert_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Dict_Insert_Result data-text="Dict_Insert_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=42)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=87)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Dict_Insert_Result.response">
@@ -426,10 +893,18 @@ Type: <code>uint32</code>
             </td>
             <td></td>
         </tr>
+        <tr id="Dict_Insert_Result.framework_err">
+<td><h3 id="Dict_Insert_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### Dict_Read_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dict_Read_Result data-text="Dict_Read_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=59)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=111)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Dict_Read_Result.response">
@@ -440,18 +915,26 @@ Type: <code>uint32</code>
             </td>
             <td></td>
         </tr>
-        <tr id="Dict_Read_Result.err">
-<td><h3 id="Dict_Read_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
+        <tr id="Dict_Read_Result.">
+<td><h3 id="Dict_Read_Result." class="add-link hide-from-toc">2</h3></td>
+            <td><code></code></td>
             <td>
-                <code><a class='link' href='#DictError'>DictError</a></code>
+                <code></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Dict_Read_Result.framework_err">
+<td><h3 id="Dict_Read_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
 </table>
 
 ### Dict_Remove_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dict_Remove_Result data-text="Dict_Remove_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=49)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=103)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Dict_Remove_Result.response">
@@ -470,10 +953,18 @@ Type: <code>uint32</code>
             </td>
             <td></td>
         </tr>
+        <tr id="Dict_Remove_Result.framework_err">
+<td><h3 id="Dict_Remove_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### Factory_CreateDict_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Factory_CreateDict_Result data-text="Factory_CreateDict_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=95)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=182)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Factory_CreateDict_Result.response">
@@ -494,22 +985,60 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### HandleCapability_GetHandle_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#HandleCapability_GetHandle_Result data-text="HandleCapability_GetHandle_Result"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=19)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="HandleCapability_GetHandle_Result.response">
+<td><h3 id="HandleCapability_GetHandle_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#HandleCapability_GetHandle_Response'>HandleCapability_GetHandle_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="HandleCapability_GetHandle_Result.err">
+<td><h3 id="HandleCapability_GetHandle_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#HandleCapabilityError'>HandleCapabilityError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_DATA_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=11">MAX_DATA_LENGTH</a></td>
+                <td>
+                    <code>8192</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Maximum number of bytes in a [DataCapability].</p>
+</td>
+        </tr>
+        <tr id="MAX_DICT_ITEMS_CHUNK">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=14">MAX_DICT_ITEMS_CHUNK</a></td>
+                <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Maximum number of items returned by [DictIterator].</p>
+</td>
+        </tr>
+</table>
 
 ## **ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="Capability">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=11">Capability</a></td>
-            <td>
-                <code>zx/Handle</code></td>
-            <td><p>A capability of unknown type.</p>
-</td>
-        </tr>
         <tr id="DictKey">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=14">DictKey</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=52">DictKey</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='../fidl/'>fidl</a>/<a class='link' href='../fidl/#MAX'>MAX</a></code>]</td>
             <td><p>The key of a <a class='link' href='#DictItem'>DictItem</a>.</p>
