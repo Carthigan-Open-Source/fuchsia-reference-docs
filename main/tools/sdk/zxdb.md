@@ -97,6 +97,9 @@ Options
   --signal-when-ready=<pid>
       Send SIGUSR1 to pid when ready for interactive commands.
 
+  --stream-file=<path>
+      Stream the contents of the given file, usually a pipe, to the console.
+
   --symbol-cache=<path>
       Directory where we can keep a symbol cache, which defaults to
       ~/.fuchsia/debug/symbol-cache. If a symbol server has been specified,
