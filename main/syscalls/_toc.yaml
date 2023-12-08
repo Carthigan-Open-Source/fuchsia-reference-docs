@@ -205,6 +205,8 @@ toc:
     path: /reference/syscalls/vmo_set_cache_policy.md
   - title: "zx_vmo_set_size"
     path: /reference/syscalls/vmo_set_size.md
+  - title: "zx_vmo_transfer_data"
+    path: /reference/syscalls/vmo_transfer_data.md
   - title: "zx_vmo_write"
     path: /reference/syscalls/vmo_write.md
 - title: "Virtual Memory Address Regions (VMARs)"
