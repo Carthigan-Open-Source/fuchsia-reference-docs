@@ -66,7 +66,7 @@ __Options:__
   --fidl-library-name
                     name for the internal FIDL library
   --clang-format    path to clang-format binary
-  --flavor          runner flavor to use ('elf' or 'driver')
+  --flavor          runner flavor to use ('elf')
   --help            display usage information
 
 ```
