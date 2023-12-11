@@ -3773,6 +3773,16 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: fake-cpu-ctrl
+  path: //src/power/power-manager/testing/fake_driver
+  short_description: Test drivers for power manager integration tests
+  supported_system_configurations: []
+- areas:
+  - Power
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: power-manager-nelson-fake-driver
   path: //src/power/power-manager/testing/fake_driver
   short_description: Test drivers for power manager integration tests
