@@ -1061,6 +1061,15 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: nelson-post-init
+  path: //src/devices/board/drivers/nelson/post-init
+  short_description: Nelson board driver, post-init
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
+  manufacturer: ''
+  models: []
   name: qemu-arm64
   path: //src/devices/board/drivers/qemu-arm64
   short_description: QEMU ARM64 board driver
