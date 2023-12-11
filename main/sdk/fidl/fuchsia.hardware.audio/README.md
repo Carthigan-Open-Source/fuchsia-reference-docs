@@ -263,12 +263,6 @@ protocol channel, in which case the client may obtain a new codec protocol chann
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>start_time</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
-            </td>
-        </tr>
-        <tr>
             <td><code>stop_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
