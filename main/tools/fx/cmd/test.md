@@ -11,6 +11,8 @@ Options:
     --test-filter                     Runs specific test cases in v2 suite. Can be specified multiple
                                       times to pass in multiple patterns.
                                       example: --test-filter glob1 --test-filter glob2
+--restrict-logs, --no-restrict-logs   If false, do not limit maximum log severity regardless of the
+                                      test's configuration. Default is true.
 ```
 
 [test source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/test)
