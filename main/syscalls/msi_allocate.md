@@ -41,20 +41,20 @@ intended for use only by the platform bus and Zircon coretests.
 
 ## Rights
 
-*handle* must have resource kind **ZX_RSRC_KIND_ROOT**.
+*handle* must have resource kind `ZX_RSRC_KIND_ROOT`.
 
 ## Return value
 
-`zx_msi_allocate()` returns **ZX_OK** on success. In the event of failure, a
+`zx_msi_allocate()` returns `ZX_OK` on success. In the event of failure, a
 negative error value is returned.
 
 ## Errors
 
-**ZX_ERR_INVALID_ARGS** *count* is not a valid value.
+`ZX_ERR_INVALID_ARGS` *count* is not a valid value.
 
-**ZX_ERR_ACCESS_DENIED** *handle* is not a Root Resource handle.
+`ZX_ERR_ACCESS_DENIED` *handle* is not a Root Resource handle.
 
-**ZX_ERR_NOT_SUPPORTED** MSIs are not supported by the platform.
+`ZX_ERR_NOT_SUPPORTED` MSIs are not supported by the platform.
 
 ## See also
 

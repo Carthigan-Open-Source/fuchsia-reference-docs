@@ -39,19 +39,19 @@ TODO(fxbug.dev/32253)
 
 ## Return value
 
-`zx_vmar_destroy()` returns **ZX_OK** on success.
+`zx_vmar_destroy()` returns `ZX_OK` on success.
 
 ## Errors
 
-**ZX_ERR_ACCESS_DENIED** *handle* does not have **ZX_RIGHT_OP_CHILDREN**.
+`ZX_ERR_ACCESS_DENIED` *handle* does not have `ZX_RIGHT_OP_CHILDREN`.
 
-**ZX_ERR_BAD_HANDLE**  *handle* is not a valid handle.
+`ZX_ERR_BAD_HANDLE`  *handle* is not a valid handle.
 
-**ZX_ERR_WRONG_TYPE**  *handle* is not a VMAR handle.
+`ZX_ERR_WRONG_TYPE`  *handle* is not a VMAR handle.
 
-**ZX_ERR_BAD_STATE**  This region is already destroyed.
+`ZX_ERR_BAD_STATE`  This region is already destroyed.
 
-**ZX_ERR_NOT_SUPPORTED** *handle* is a root VMAR.
+`ZX_ERR_NOT_SUPPORTED` *handle* is a root VMAR.
 
 ## Notes
 

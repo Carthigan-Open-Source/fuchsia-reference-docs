@@ -38,7 +38,7 @@ is started.  All other registers are zero upon start.
 When the last handle to a thread is closed, the thread is destroyed.
 
 Thread handles may be waited on and will assert the signal
-**ZX_THREAD_TERMINATED** when the thread stops executing (due to
+`ZX_THREAD_TERMINATED` when the thread stops executing (due to
 [`zx_thread_exit()`] being called).
 
 *thread_entry* shall point to a function that must call [`zx_thread_exit()`] or
@@ -59,25 +59,25 @@ the function will cause an architecture / toolchain specific exception.
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_THREAD** and have **ZX_RIGHT_MANAGE_THREAD**.
+*handle* must be of type `ZX_OBJ_TYPE_THREAD` and have `ZX_RIGHT_MANAGE_THREAD`.
 
 ## Return value
 
-`zx_thread_start()` returns **ZX_OK** on success.
+`zx_thread_start()` returns `ZX_OK` on success.
 In the event of failure, a negative error value is returned.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE**  *thread* is not a valid handle.
+`ZX_ERR_BAD_HANDLE`  *thread* is not a valid handle.
 
-**ZX_ERR_WRONG_TYPE**  *thread* is not a thread handle.
+`ZX_ERR_WRONG_TYPE`  *thread* is not a thread handle.
 
-**ZX_ERR_ACCESS_DENIED**  The handle *thread* lacks **ZX_RIGHT_WRITE**.
+`ZX_ERR_ACCESS_DENIED`  The handle *thread* lacks `ZX_RIGHT_WRITE`.
 
-**ZX_ERR_BAD_STATE**  *thread* is not ready to run or the process *thread*
+`ZX_ERR_BAD_STATE`  *thread* is not ready to run or the process *thread*
 is part of is no longer alive.
 
-**ZX_ERR_INVALID_ARGS** *thread_entry* is not a userspace address, is not a
+`ZX_ERR_INVALID_ARGS` *thread_entry* is not a userspace address, is not a
 [canonical address], or is not `0`.
 
 ## See also

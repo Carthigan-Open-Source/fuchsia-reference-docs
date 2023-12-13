@@ -35,7 +35,7 @@ TODO(fxbug.dev/32938)
 
 ## Rights
 
-*resource* must have resource kind **ZX_RSRC_KIND_ROOT**.
+*resource* must have resource kind `ZX_RSRC_KIND_ROOT`.
 
 ## Return value
 

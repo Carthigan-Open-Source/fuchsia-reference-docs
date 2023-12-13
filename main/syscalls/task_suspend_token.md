@@ -48,22 +48,22 @@ are open.
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_THREAD** or **ZX_OBJ_TYPE_PROCESS** and have **ZX_RIGHT_WRITE**.
+*handle* must be of type `ZX_OBJ_TYPE_THREAD` or `ZX_OBJ_TYPE_PROCESS` and have `ZX_RIGHT_WRITE`.
 
 ## Return value
 
-[`zx_task_suspend()`] returns **ZX_OK** on success.
+[`zx_task_suspend()`] returns `ZX_OK` on success.
 In the event of failure, a negative error value is returned.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE** *handle* is not a valid handle.
+`ZX_ERR_BAD_HANDLE` *handle* is not a valid handle.
 
-**ZX_ERR_WRONG_TYPE** *handle* is not a thread handle.
+`ZX_ERR_WRONG_TYPE` *handle* is not a thread handle.
 
-**ZX_ERR_INVALID_ARGS**  *token*  was an invalid pointer.
+`ZX_ERR_INVALID_ARGS`  *token*  was an invalid pointer.
 
-**ZX_ERR_BAD_STATE**  The task is not in a state where suspending is possible.
+`ZX_ERR_BAD_STATE`  The task is not in a state where suspending is possible.
 
 ## LIMITATIONS
 

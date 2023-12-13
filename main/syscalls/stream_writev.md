@@ -33,7 +33,7 @@ zx_status_t zx_stream_writev(zx_handle_t handle,
 current seek offset, from the buffers specified by *vectors* and *num_vectors*.
 If successful, the number of bytes actually written are return via *actual*.
 
-If *options* contains **ZX_STREAM_APPEND** or the stream is in append mode, the
+If *options* contains `ZX_STREAM_APPEND` or the stream is in append mode, the
 seek offset of the stream is atomically set to the content size of the stream
 prior to writing the data.
 
@@ -43,7 +43,7 @@ given data, filling any new, unwritten content with zero bytes.
 
 If the resize operation fails after some amount of data was written to the
 stream, the function will return successfully.  If no bytes were written to
-stream, the operation will return **ZX_ERR_FILE_BIG** or **ZX_ERR_NO_SPACE**,
+stream, the operation will return `ZX_ERR_FILE_BIG` or `ZX_ERR_NO_SPACE`,
 as appropriate.
 
 If a NULL *actual* is passed in, it will be ignored.
@@ -57,32 +57,32 @@ overlap, or if any of the buffers overlap *vectors*, the behavior is unspecified
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_STREAM** and have **ZX_RIGHT_WRITE**.
+*handle* must be of type `ZX_OBJ_TYPE_STREAM` and have `ZX_RIGHT_WRITE`.
 
 ## Return value
 
-`zx_stream_writev()` returns **ZX_OK** on success, and writes into
+`zx_stream_writev()` returns `ZX_OK` on success, and writes into
 *actual* (if non-NULL) the exact number of bytes written.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE**  *handle* is not a valid handle.
+`ZX_ERR_BAD_HANDLE`  *handle* is not a valid handle.
 
-**ZX_ERR_WRONG_TYPE**  *handle* is not a stream handle.
+`ZX_ERR_WRONG_TYPE`  *handle* is not a stream handle.
 
-**ZX_ERR_ACCESS_DENIED**  *handle* does not have the **ZX_RIGHT_WRITE** right.
+`ZX_ERR_ACCESS_DENIED`  *handle* does not have the `ZX_RIGHT_WRITE` right.
 
-**ZX_ERR_INVALID_ARGS**   *vectors* is an invalid `zx_iovec_t` or *options* has an
+`ZX_ERR_INVALID_ARGS`   *vectors* is an invalid `zx_iovec_t` or *options* has an
 unsupported bit set to 1.
 
-**ZX_ERR_NOT_FOUND**  the *vectors* address, or an address specified within
+`ZX_ERR_NOT_FOUND`  the *vectors* address, or an address specified within
 *vectors* does not map to address in address space.
 
-**ZX_ERR_BAD_STATE**  the underlying data source cannot be written.
+`ZX_ERR_BAD_STATE`  the underlying data source cannot be written.
 
-**ZX_ERR_FILE_BIG**  the stream has exceeded a predefined maximum size limit.
+`ZX_ERR_FILE_BIG`  the stream has exceeded a predefined maximum size limit.
 
-**ZX_ERR_NO_SPACE**  the underlying storage medium does not have sufficient space.
+`ZX_ERR_NO_SPACE`  the underlying storage medium does not have sufficient space.
 
 ## See also
 

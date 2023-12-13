@@ -59,20 +59,20 @@ mode, the thread's restricted state will be saved at offset 0 of VMO.
 
 Note: If a handle to the newly created VMO cannot be returned because `out_vmo`
 is an invalid pointer, the VMO may still be bound to the thread even when the
-call returns **ZX_ERR_INVALID_ARGS**.  A caller can recover from this state by
+call returns `ZX_ERR_INVALID_ARGS`.  A caller can recover from this state by
 calling [`zx_restricted_unbind_state()`] or calling
 [zx_restricted_bind_state()`] again with a valid `out_vmo`.
 
 ## Rights
 
-Caller's job policy must allow **ZX_POL_NEW_VMO**.
+Caller's job policy must allow `ZX_POL_NEW_VMO`.
 
 ## Errors
 
-**ZX_ERR_INVALID_ARGS**  *out_vmo* is an invalid pointer or NULL, or *options*
+`ZX_ERR_INVALID_ARGS`  *out_vmo* is an invalid pointer or NULL, or *options*
 is any value other than 0.
 
-**ZX_ERR_NO_MEMORY**  Failure due to lack of memory.
+`ZX_ERR_NO_MEMORY`  Failure due to lack of memory.
 There is no good way for userspace to handle this (unlikely) error.
 In a future build this error will no longer occur.
 

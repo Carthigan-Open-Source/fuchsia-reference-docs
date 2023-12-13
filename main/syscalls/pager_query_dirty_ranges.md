@@ -99,28 +99,28 @@ Sample user code that wants to query all dirty ranges in a VMO might look like t
 
 ## Rights
 
-*pager* must be of type **ZX_OBJ_TYPE_PAGER** and have **ZX_RIGHT_MANAGE_VMO**.
+*pager* must be of type `ZX_OBJ_TYPE_PAGER` and have `ZX_RIGHT_MANAGE_VMO`.
 
-*pager_vmo* must be of type **ZX_OBJ_TYPE_VMO** and have **ZX_RIGHT_READ**.
+*pager_vmo* must be of type `ZX_OBJ_TYPE_VMO` and have `ZX_RIGHT_READ`.
 
 ## Return value
 
-`zx_pager_query_dirty_ranges()` returns **ZX_OK** on success. In the event of failure, a negative
+`zx_pager_query_dirty_ranges()` returns `ZX_OK` on success. In the event of failure, a negative
 error value is returned.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE** *pager* or *pager_vmo* is not a valid handle.
+`ZX_ERR_BAD_HANDLE` *pager* or *pager_vmo* is not a valid handle.
 
-**ZX_ERR_WRONG_TYPE** *pager* is not a pager handle, or *pager_vmo* is not a VMO handle.
+`ZX_ERR_WRONG_TYPE` *pager* is not a pager handle, or *pager_vmo* is not a VMO handle.
 
-**ZX_ERR_ACCESS_DENIED** *pager* does not have **ZX_RIGHT_MANAGE_VMO** or *pager_vmo* does not have
-**ZX_RIGHT_READ**.
+`ZX_ERR_ACCESS_DENIED` *pager* does not have `ZX_RIGHT_MANAGE_VMO` or *pager_vmo* does not have
+`ZX_RIGHT_READ`.
 
-**ZX_ERR_INVALID_ARGS**  *pager_vmo* is not a VMO created from *pager*, or *buffer* is an invalid
+`ZX_ERR_INVALID_ARGS`  *pager_vmo* is not a VMO created from *pager*, or *buffer* is an invalid
 pointer.
 
-**ZX_ERR_OUT_OF_RANGE** The specified range in *pager_vmo* is invalid.
+`ZX_ERR_OUT_OF_RANGE` The specified range in *pager_vmo* is invalid.
 
 ## See also
 

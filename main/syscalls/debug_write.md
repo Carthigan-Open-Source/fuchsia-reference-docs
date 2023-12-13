@@ -30,7 +30,7 @@ zx_status_t zx_debug_write(const char* buffer, size_t buffer_size);
 To use the `zx_debug_write()` function, you must specify
 `kernel.enable-serial-syscalls=true` or
 `kernel.enable-serial-syscalls=output-only` on the kernel command line.
-Otherwise, the function returns **ZX_ERR_NOT_SUPPORTED**.
+Otherwise, the function returns `ZX_ERR_NOT_SUPPORTED`.
 
 `zx_debug_write` is intended for diagnostic use.  Data may be dropped or
 truncated, but the data from two different `zx_debug_write` calls will not be
@@ -42,14 +42,14 @@ None.
 
 ## Return value
 
-Returns **ZX_OK** on success.
+Returns `ZX_OK` on success.
 
 ## Errors
 
-**ZX_ERR_NOT_SUPPORTED**  `kernel.enable-serial-syscalls` is not set to `true`
+`ZX_ERR_NOT_SUPPORTED`  `kernel.enable-serial-syscalls` is not set to `true`
 or `output-only` on the kernel command line.
 
-**ZX_ERR_INVALID_ARGS** *buffer* is NULL.
+`ZX_ERR_INVALID_ARGS` *buffer* is NULL.
 
 ## See also
 

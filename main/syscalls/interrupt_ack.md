@@ -41,24 +41,24 @@ call -- it happens automatically when [`zx_interrupt_wait()`] is called.
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_INTERRUPT** and have **ZX_RIGHT_WRITE**.
+*handle* must be of type `ZX_OBJ_TYPE_INTERRUPT` and have `ZX_RIGHT_WRITE`.
 
 ## Return value
 
-`zx_interrupt_ack()` returns **ZX_OK** on success. In the event
+`zx_interrupt_ack()` returns `ZX_OK` on success. In the event
 of failure, a negative error value is returned.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE** *handle* is an invalid handle.
+`ZX_ERR_BAD_HANDLE` *handle* is an invalid handle.
 
-**ZX_ERR_WRONG_TYPE** *handle* is not an interrupt object.
+`ZX_ERR_WRONG_TYPE` *handle* is not an interrupt object.
 
-**ZX_ERR_BAD_STATE** *handle* is not bound to a port.
+`ZX_ERR_BAD_STATE` *handle* is not bound to a port.
 
-**ZX_ERR_CANCELED**  [`zx_interrupt_destroy()`] was called on *handle*.
+`ZX_ERR_CANCELED`  [`zx_interrupt_destroy()`] was called on *handle*.
 
-**ZX_ERR_ACCESS_DENIED** *handle* lacks **ZX_RIGHT_WRITE**.
+`ZX_ERR_ACCESS_DENIED` *handle* lacks `ZX_RIGHT_WRITE`.
 
 ## See also
 

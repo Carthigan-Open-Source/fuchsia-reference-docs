@@ -48,28 +48,28 @@ overlap, or if any of the buffers overlap *vectors*, the behavior is unspecified
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_STREAM** and have **ZX_RIGHT_READ**.
+*handle* must be of type `ZX_OBJ_TYPE_STREAM` and have `ZX_RIGHT_READ`.
 
 ## Return value
 
-`zx_stream_readv_at()` returns **ZX_OK** on success, and writes into
+`zx_stream_readv_at()` returns `ZX_OK` on success, and writes into
 *actual* (if non-NULL) the exact number of bytes read.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE**  *handle* is not a valid handle.
+`ZX_ERR_BAD_HANDLE`  *handle* is not a valid handle.
 
-**ZX_ERR_WRONG_TYPE**   *handle* is not a stream handle.
+`ZX_ERR_WRONG_TYPE`   *handle* is not a stream handle.
 
-**ZX_ERR_ACCESS_DENIED**  *handle* does not have the **ZX_RIGHT_READ** right.
+`ZX_ERR_ACCESS_DENIED`  *handle* does not have the `ZX_RIGHT_READ` right.
 
-**ZX_ERR_INVALID_ARGS**  vectors is an invalid `zx_iovec_t` or *options* is
+`ZX_ERR_INVALID_ARGS`  vectors is an invalid `zx_iovec_t` or *options* is
 nonzero.
 
-**ZX_ERR_NOT_FOUND**  the *vectors* address, or an address specified within
+`ZX_ERR_NOT_FOUND`  the *vectors* address, or an address specified within
 *vectors* does not map to address in address space.
 
-**ZX_ERR_BAD_STATE**  the underlying data source cannot be read.
+`ZX_ERR_BAD_STATE`  the underlying data source cannot be read.
 
 ## See also
 

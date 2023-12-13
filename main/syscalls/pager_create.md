@@ -33,16 +33,16 @@ will make an effort to ensure that the faults happen as quickly as possible (e.g
 present pages), but the precise behavior is implementation dependent.
 
 The returned handle will have the following rights:
- - **ZX_RIGHT_TRANSFER** - The handle may be transferred to another process.
- - **ZX_RIGHT_INSPECT** - May be inspected with [`zx_object_get_info()`].
- - **ZX_RIGHT_ATTACH_VMO** - May attach VMOs with [`zx_pager_create_vmo()`] and detach VMOs with
+ - `ZX_RIGHT_TRANSFER` - The handle may be transferred to another process.
+ - `ZX_RIGHT_INSPECT` - May be inspected with [`zx_object_get_info()`].
+ - `ZX_RIGHT_ATTACH_VMO` - May attach VMOs with [`zx_pager_create_vmo()`] and detach VMOs with
    [`zx_pager_detach_vmo()`].
- - **ZX_RIGHT_MANAGE_VMO** - May alter the contents or pager-related metadata of an owned VMO, e.g.
+ - `ZX_RIGHT_MANAGE_VMO` - May alter the contents or pager-related metadata of an owned VMO, e.g.
    with [`zx_pager_supply_pages()`] or [`zx_pager_op_range()`].
 
 ## Rights
 
-Caller job policy must allow **ZX_POL_NEW_PAGER**.
+Caller job policy must allow `ZX_POL_NEW_PAGER`.
 
 ## Return value
 
@@ -50,10 +50,10 @@ Caller job policy must allow **ZX_POL_NEW_PAGER**.
 
 ## Errors
 
-**ZX_ERR_INVALID_ARGS** *out* is an invalid pointer or NULL or *options* is
+`ZX_ERR_INVALID_ARGS` *out* is an invalid pointer or NULL or *options* is
 any value other than 0.
 
-**ZX_ERR_NO_MEMORY** Failure due to lack of memory.
+`ZX_ERR_NO_MEMORY` Failure due to lack of memory.
 
 ## See also
 

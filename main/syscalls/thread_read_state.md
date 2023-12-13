@@ -64,35 +64,35 @@ may contain either 0 (normal running), or 1 (single stepping enabled).
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_THREAD** and have **ZX_RIGHT_READ**.
+*handle* must be of type `ZX_OBJ_TYPE_THREAD` and have `ZX_RIGHT_READ`.
 
 ## Return value
 
-`zx_thread_read_state()` returns **ZX_OK** on success.
+`zx_thread_read_state()` returns `ZX_OK` on success.
 In the event of failure, a negative error value is returned.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE**  *handle* is not a valid handle.
+`ZX_ERR_BAD_HANDLE`  *handle* is not a valid handle.
 
-**ZX_ERR_WRONG_TYPE**  *handle* is not that of a thread.
+`ZX_ERR_WRONG_TYPE`  *handle* is not that of a thread.
 
-**ZX_ERR_ACCESS_DENIED**  *handle* lacks **ZX_RIGHT_READ**.
+`ZX_ERR_ACCESS_DENIED`  *handle* lacks `ZX_RIGHT_READ`.
 
-**ZX_ERR_INVALID_ARGS**  *kind* is not valid or *buffer* is an invalid pointer.
+`ZX_ERR_INVALID_ARGS`  *kind* is not valid or *buffer* is an invalid pointer.
 
-**ZX_ERR_NO_MEMORY**  Failure due to lack of memory.
+`ZX_ERR_NO_MEMORY`  Failure due to lack of memory.
 There is no good way for userspace to handle this (unlikely) error.
 In a future build this error will no longer occur.
 
-**ZX_ERR_BUFFER_TOO_SMALL**  The buffer length *buffer_size* is too small to
+`ZX_ERR_BUFFER_TOO_SMALL`  The buffer length *buffer_size* is too small to
 hold the data required by *kind*.
 
-**ZX_ERR_BAD_STATE**  The thread is not stopped at a point where state
+`ZX_ERR_BAD_STATE`  The thread is not stopped at a point where state
 is available. The thread state may only be read when the thread is stopped due
 to an exception.
 
-**ZX_ERR_NOT_SUPPORTED**  *kind* is not supported.
+`ZX_ERR_NOT_SUPPORTED`  *kind* is not supported.
 This can happen, for example, when trying to read a register set that
 is not supported by the hardware the program is currently running on.
 

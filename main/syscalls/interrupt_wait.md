@@ -36,28 +36,28 @@ The wait may be aborted with [`zx_interrupt_destroy()`] or by closing the handle
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_INTERRUPT** and have **ZX_RIGHT_WAIT**.
+*handle* must be of type `ZX_OBJ_TYPE_INTERRUPT` and have `ZX_RIGHT_WAIT`.
 
 ## Return value
 
-`zx_interrupt_wait()` returns **ZX_OK** on success, and *out_timestamp*, if
+`zx_interrupt_wait()` returns `ZX_OK` on success, and *out_timestamp*, if
 non-NULL, returns the timestamp of when the interrupt was triggered (relative
-to **ZX_CLOCK_MONOTONIC**)
+to `ZX_CLOCK_MONOTONIC`)
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE** *handle* is an invalid handle.
+`ZX_ERR_BAD_HANDLE` *handle* is an invalid handle.
 
-**ZX_ERR_WRONG_TYPE** *handle* is not a handle to an interrupt object.
+`ZX_ERR_WRONG_TYPE` *handle* is not a handle to an interrupt object.
 
-**ZX_ERR_BAD_STATE** the interrupt object is bound to a port.
+`ZX_ERR_BAD_STATE` the interrupt object is bound to a port.
 
-**ZX_ERR_ACCESS_DENIED** *handle* lacks **ZX_RIGHT_WAIT**.
+`ZX_ERR_ACCESS_DENIED` *handle* lacks `ZX_RIGHT_WAIT`.
 
-**ZX_ERR_CANCELED**  *handle* was closed while waiting or [`zx_interrupt_destroy()`] was called
+`ZX_ERR_CANCELED`  *handle* was closed while waiting or [`zx_interrupt_destroy()`] was called
 on it.
 
-**ZX_ERR_INVALID_ARGS** the *out_timestamp* parameter is an invalid pointer.
+`ZX_ERR_INVALID_ARGS` the *out_timestamp* parameter is an invalid pointer.
 
 ## See also
 

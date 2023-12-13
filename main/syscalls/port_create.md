@@ -28,8 +28,8 @@ zx_status_t zx_port_create(uint32_t options, zx_handle_t* out);
 `zx_port_create()` creates a port: a waitable object that can be used to read
 packets queued by kernel or by user-mode.
 
-If you need this port to be bound to an interrupt, pass **ZX_PORT_BIND_TO_INTERRUPT** to *options*,
-otherwise it should be **0**.
+If you need this port to be bound to an interrupt, pass `ZX_PORT_BIND_TO_INTERRUPT` to *options*,
+otherwise it should be `0`.
 
 In the case where a port is bound to an interrupt, the interrupt packets are delivered via a
 dedicated queue on ports and are higher priority than other non-interrupt packets.
@@ -43,19 +43,19 @@ The returned handle will have:
 
 ## Rights
 
-Caller job policy must allow **ZX_POL_NEW_PORT**.
+Caller job policy must allow `ZX_POL_NEW_PORT`.
 
 ## Return value
 
-`zx_port_create()` returns **ZX_OK** and a valid IO port handle via *out* on
+`zx_port_create()` returns `ZX_OK` and a valid IO port handle via *out* on
 success. In the event of failure, an error value is returned.
 
 ## Errors
 
-**ZX_ERR_INVALID_ARGS** *options* has an invalid value, or *out* is an
+`ZX_ERR_INVALID_ARGS` *options* has an invalid value, or *out* is an
 invalid pointer or NULL.
 
-**ZX_ERR_NO_MEMORY** Failure due to lack of memory.
+`ZX_ERR_NO_MEMORY` Failure due to lack of memory.
 There is no good way for userspace to handle this (unlikely) error.
 In a future builds this error will no longer occur.
 

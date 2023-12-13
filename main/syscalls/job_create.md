@@ -41,32 +41,32 @@ Job handles may be waited on (TODO(cpu): expand this)
 
 ## Rights
 
-*parent_job* must be of type **ZX_OBJ_TYPE_JOB** and have **ZX_RIGHT_MANAGE_JOB**.
+*parent_job* must be of type `ZX_OBJ_TYPE_JOB` and have `ZX_RIGHT_MANAGE_JOB`.
 
 ## Return value
 
-`zx_job_create()` returns **ZX_OK** and a handle to the new job
+`zx_job_create()` returns `ZX_OK` and a handle to the new job
 (via *out*) on success.  In the event of failure, a negative error value
 is returned.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE**  *parent_job* is not a valid handle.
+`ZX_ERR_BAD_HANDLE`  *parent_job* is not a valid handle.
 
-**ZX_ERR_WRONG_TYPE**  *parent_job* is not a job handle.
+`ZX_ERR_WRONG_TYPE`  *parent_job* is not a job handle.
 
-**ZX_ERR_INVALID_ARGS**  *options* is nonzero, or *out* is an invalid pointer.
+`ZX_ERR_INVALID_ARGS`  *options* is nonzero, or *out* is an invalid pointer.
 
-**ZX_ERR_ACCESS_DENIED**  *parent_job* does not have the **ZX_RIGHT_WRITE** or
-**ZX_RIGHT_MANAGE_JOB** right.
+`ZX_ERR_ACCESS_DENIED`  *parent_job* does not have the `ZX_RIGHT_WRITE` or
+`ZX_RIGHT_MANAGE_JOB` right.
 
-**ZX_ERR_OUT_OF_RANGE**  The height of *parent_job* is too large to create a child job.
+`ZX_ERR_OUT_OF_RANGE`  The height of *parent_job* is too large to create a child job.
 
-**ZX_ERR_NO_MEMORY**  Failure due to lack of memory.
+`ZX_ERR_NO_MEMORY`  Failure due to lack of memory.
 There is no good way for userspace to handle this (unlikely) error.
 In a future build this error will no longer occur.
 
-**ZX_ERR_BAD_STATE**  The parent job object is in the dead state.
+`ZX_ERR_BAD_STATE`  The parent job object is in the dead state.
 
 ## See also
 

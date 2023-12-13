@@ -72,26 +72,26 @@ for further details.
 
 ## Rights
 
-*resource* must have resource kind **ZX_RSRC_KIND_SYSTEM**.
+*resource* must have resource kind `ZX_RSRC_KIND_SYSTEM`.
 
 ## Return value
 
-`zx_system_get_performance_info()` returns **ZX_OK** on success. In the event of a failure, a
+`zx_system_get_performance_info()` returns `ZX_OK` on success. In the event of a failure, a
 negative error value is returned.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE** *resource* is not a valid handle.
+`ZX_ERR_BAD_HANDLE` *resource* is not a valid handle.
 
-**ZX_ERR_WRONG_TYPE** *resource* is not resource kind **ZX_RSRC_KIND_SYSTEM**.
+`ZX_ERR_WRONG_TYPE` *resource* is not resource kind `ZX_RSRC_KIND_SYSTEM`.
 
-**ZX_ERR_ACCESS_DENIED** *resource* is not in the range [**ZX_RSRC_SYSTEM_CPU_BASE**, **ZX_RSRC_SYSTEM_CPU_BASE**+1).
+`ZX_ERR_ACCESS_DENIED` *resource* is not in the range [`ZX_RSRC_SYSTEM_CPU_BASE`, `ZX_RSRC_SYSTEM_CPU_BASE`+1).
 
-**ZX_ERR_INVALID_ARGS** *topic*, *info*, or *output_count* have invalid values.
+`ZX_ERR_INVALID_ARGS` *topic*, *info*, or *output_count* have invalid values.
 
-**ZX_ERR_OUT_OF_RANGE** *count* does not meet the requirements of the topic.
+`ZX_ERR_OUT_OF_RANGE` *count* does not meet the requirements of the topic.
 
-**ZX_ERR_NO_MEMORY** Failure due to lack of memory. There is no good way for userspace to handle this (unlikely) error. In a future build this error will no longer occur.
+`ZX_ERR_NO_MEMORY` Failure due to lack of memory. There is no good way for userspace to handle this (unlikely) error. In a future build this error will no longer occur.
 
 ## See also
 

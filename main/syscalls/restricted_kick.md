@@ -47,11 +47,11 @@ restricted mode.
 
 ## Rights
 
-**ZX_RIGHT_MANAGE_THREAD** is required on *thread*.
+`ZX_RIGHT_MANAGE_THREAD` is required on *thread*.
 
 ## Errors
 
-**ZX_ERR_INVALID_ARGS** *options* is any value other than 0.
-**ZX_ERR_WRONG_TYPE** *thread* is not a thread.
-**ZX_ERR_ACCESS_DENIED** *thread* does not have ZX_RIGHT_MANAGE_THREAD.
-**ZX_ERR_BAD_STATE** *thread* is dead.
+`ZX_ERR_INVALID_ARGS` *options* is any value other than 0.
+`ZX_ERR_WRONG_TYPE` *thread* is not a thread.
+`ZX_ERR_ACCESS_DENIED` *thread* does not have ZX_RIGHT_MANAGE_THREAD.
+`ZX_ERR_BAD_STATE` *thread* is dead.

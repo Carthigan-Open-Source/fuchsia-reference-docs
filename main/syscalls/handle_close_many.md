@@ -36,7 +36,7 @@ If a handle was used in a pending [`zx_object_wait_one()`] or a
 This operation closes all handles presented to it, even if one or more
 of the handles is duplicate or invalid.
 
-It is not an error to close the special "never a valid handle" **ZX_HANDLE_INVALID**,
+It is not an error to close the special "never a valid handle" `ZX_HANDLE_INVALID`,
 similar to `free(NULL)` being a valid call.
 
 Closing the last handle to a peered object using `zx_handle_close_many()` can
@@ -49,11 +49,11 @@ None.
 
 ## Return value
 
-`zx_handle_close_many()` returns **ZX_OK** on success.
+`zx_handle_close_many()` returns `ZX_OK` on success.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE**  One of the *handles* isn't a valid handle, or the same handle is
+`ZX_ERR_BAD_HANDLE`  One of the *handles* isn't a valid handle, or the same handle is
 present multiple times.
 
 ## See also

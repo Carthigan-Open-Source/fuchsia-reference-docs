@@ -54,40 +54,40 @@ are open.
 
 There are two relevant signals that a thread can assert:
 
-- **ZX_THREAD_RUNNING**
-- **ZX_THREAD_SUSPENDED**
+- `ZX_THREAD_RUNNING`
+- `ZX_THREAD_SUSPENDED`
 
 Neither of these will be asserted until the thread is started via
 [`zx_process_start()`] or [`zx_thread_start()`]. When
-a thread starts, it will assert **ZX_THREAD_RUNNING** whether it is suspended
-or not, but if it is suspended will then switch to **ZX_THREAD_SUSPENDED**
+a thread starts, it will assert `ZX_THREAD_RUNNING` whether it is suspended
+or not, but if it is suspended will then switch to `ZX_THREAD_SUSPENDED`
 before executing any code.
 
-The **ZX_EXCP_PROCESS_STARTING** and **ZX_EXCP_THREAD_STARTING** debug
+The `ZX_EXCP_PROCESS_STARTING` and `ZX_EXCP_THREAD_STARTING` debug
 exceptions will also be sent on start whether the task is suspended or not.
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_THREAD** or **ZX_OBJ_TYPE_PROCESS** and have **ZX_RIGHT_WRITE**.
+*handle* must be of type `ZX_OBJ_TYPE_THREAD` or `ZX_OBJ_TYPE_PROCESS` and have `ZX_RIGHT_WRITE`.
 
 ## Return value
 
-`zx_task_suspend()` returns **ZX_OK** on success.
+`zx_task_suspend()` returns `ZX_OK` on success.
 In the event of failure, a negative error value is returned.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE** *handle* is not a valid handle.
+`ZX_ERR_BAD_HANDLE` *handle* is not a valid handle.
 
-**ZX_ERR_WRONG_TYPE** *handle* is not a thread or process handle.
+`ZX_ERR_WRONG_TYPE` *handle* is not a thread or process handle.
 
-**ZX_ERR_INVALID_ARGS**  *token*  was an invalid pointer.
+`ZX_ERR_INVALID_ARGS`  *token*  was an invalid pointer.
 
-**ZX_ERR_BAD_STATE**  The task is already dying or dead and cannot be suspended.
+`ZX_ERR_BAD_STATE`  The task is already dying or dead and cannot be suspended.
 
-**ZX_ERR_NO_MEMORY**  Failed to allocate memory.
+`ZX_ERR_NO_MEMORY`  Failed to allocate memory.
 
-**ZX_ERR_NOT_SUPPORTED**  The calling thread is attempting to suspend itself or
+`ZX_ERR_NOT_SUPPORTED`  The calling thread is attempting to suspend itself or
                           one of its parent tasks.
 
 ## LIMITATIONS

@@ -50,11 +50,11 @@ None.
 
 ## Return value
 
-`zx_futex_wake()` returns **ZX_OK** on success.
+`zx_futex_wake()` returns `ZX_OK` on success.
 
 ## Errors
 
-**ZX_ERR_INVALID_ARGS**  *value_ptr* is not aligned.
+`ZX_ERR_INVALID_ARGS`  *value_ptr* is not aligned.
 
 ## See also
 

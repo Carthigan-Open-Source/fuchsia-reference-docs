@@ -44,15 +44,15 @@ The *options* field must currently be set to 0.
 
 ## Rights
 
-*dst_vmo* must be of type **ZX_OBJ_TYPE_VMO**. This handle must have
-**ZX_RIGHT_WRITE**.
+*dst_vmo* must be of type `ZX_OBJ_TYPE_VMO`. This handle must have
+`ZX_RIGHT_WRITE`.
 
-*src_vmo* must be of type **ZX_OBJ_TYPE_VMO**. This handle must have
-**ZX_RIGHT_READ** and **ZX_RIGHT_WRITE**.
+*src_vmo* must be of type `ZX_OBJ_TYPE_VMO`. This handle must have
+`ZX_RIGHT_READ` and `ZX_RIGHT_WRITE`.
 
 ## Return value
 
-`zx_vmo_transfer_data()` returns **ZX_OK** on success. In the event of
+`zx_vmo_transfer_data()` returns `ZX_OK` on success. In the event of
 failure, a negative error value is returned (as described below). If the
 transfer fails, then any number of pages in *src_vmo* may have been
 moved to *dst_vmo*. We make no guarantees as to exactly how much data
@@ -77,24 +77,24 @@ been copy-on-written.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE**  *dst_vmo* or *src_vmo* is not a valid VMO handle.
+`ZX_ERR_BAD_HANDLE`  *dst_vmo* or *src_vmo* is not a valid VMO handle.
 
-**ZX_ERR_INVALID_ARGS** *offset*, *length*, or *src_offset* is not page
+`ZX_ERR_INVALID_ARGS` *offset*, *length*, or *src_offset* is not page
 aligned, or *options* is nonzero.
 
-**ZX_ERR_ACCESS_DENIED** *src_vmo* does not have **ZX_RIGHT_WRITE** or
-**ZX_RIGHT_READ**, or *dst_vmo* does not have **ZX_RIGHT_WRITE**.
+`ZX_ERR_ACCESS_DENIED` *src_vmo* does not have `ZX_RIGHT_WRITE` or
+`ZX_RIGHT_READ`, or *dst_vmo* does not have `ZX_RIGHT_WRITE`.
 
-**ZX_ERR_BAD_STATE** Pages in the specified range in `src_vmo` or
+`ZX_ERR_BAD_STATE` Pages in the specified range in `src_vmo` or
 `dst_vmo` are pinned.
 
-**ZX_ERR_NOT_SUPPORTED** Either *src_vmo* or *dst_vmo* is physical,
+`ZX_ERR_NOT_SUPPORTED` Either *src_vmo* or *dst_vmo* is physical,
 contiguous, or pager-backed.
 
-**ZX_ERR_OUT_OF_RANGE** The specified range in *dst_vmo* or *src_vmo* is
+`ZX_ERR_OUT_OF_RANGE` The specified range in *dst_vmo* or *src_vmo* is
 invalid.
 
-**ZX_ERR_NO_MEMORY** Failure due to lack of memory.
+`ZX_ERR_NO_MEMORY` Failure due to lack of memory.
 
 ## See also
 

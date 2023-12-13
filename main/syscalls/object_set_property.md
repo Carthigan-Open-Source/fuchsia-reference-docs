@@ -29,13 +29,13 @@ zx_status_t zx_object_set_property(zx_handle_t handle,
 ## Description
 
 `zx_object_set_property()` modifies the value of a kernel object's property.
-Setting a property requires **ZX_RIGHT_SET_PROPERTY** rights on the handle.
+Setting a property requires `ZX_RIGHT_SET_PROPERTY` rights on the handle.
 
 See [`zx_object_get_property()`] for a full description.
 
 ## Rights
 
-*handle* must have **ZX_RIGHT_SET_PROPERTY**, and must be of a supported **ZX_OBJ_TYPE_**
+*handle* must have `ZX_RIGHT_SET_PROPERTY`, and must be of a supported `ZX_OBJ_TYPE_`
 for the *property*, as documented in [`zx_object_get_property()`].
 
 ## See also

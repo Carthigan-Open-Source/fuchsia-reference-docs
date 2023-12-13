@@ -39,7 +39,7 @@ None.
 
 ## Errors
 
-**ZX_ERR_INVALID_ARGS**  *options* is any value other than 0.
+`ZX_ERR_INVALID_ARGS`  *options* is any value other than 0.
 
 ## See also
 

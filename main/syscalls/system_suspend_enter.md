@@ -32,15 +32,15 @@ processor states are not affected.
 
 ## Return value
 
-**ZX_OK** when *resume_deadline* expires and the system resumes.
+`ZX_OK` when *resume_deadline* expires and the system resumes.
 
 ## Errors
 
-**ZX_ERR_TIMED_OUT** when *resume_deadline* is in the past.
+`ZX_ERR_TIMED_OUT` when *resume_deadline* is in the past.
 
-**ZX_ERR_BAD_HANDLE** *resource* is not a valid handle.
+`ZX_ERR_BAD_HANDLE` *resource* is not a valid handle.
 
-**ZX_ERR_WRONG_TYPE** *resource* is not resource kind **ZX_RSRC_KIND_SYSTEM**.
+`ZX_ERR_WRONG_TYPE` *resource* is not resource kind `ZX_RSRC_KIND_SYSTEM`.
 
-**ZX_ERR_OUT_OF_RANGE** *resource* is not in the range [**ZX_RSRC_SYSTEM_CPU_BASE**,
-**ZX_RSRC_SYSTEM_CPU_BASE**+1).
+`ZX_ERR_OUT_OF_RANGE` *resource* is not in the range [`ZX_RSRC_SYSTEM_CPU_BASE`,
+`ZX_RSRC_SYSTEM_CPU_BASE`+1).

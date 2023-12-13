@@ -27,7 +27,7 @@ zx_status_t zx_clock_get_details(zx_handle_t handle,
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_CLOCK** and have **ZX_RIGHT_READ**.
+*handle* must be of type `ZX_OBJ_TYPE_CLOCK` and have `ZX_RIGHT_READ`.
 
 ## Description
 
@@ -56,15 +56,15 @@ void GetSomeDetails(zx_handle_t the_clock) {
 
 ## Return value
 
-On success, returns **ZX_OK** along with clock details stored in the *details*
+On success, returns `ZX_OK` along with clock details stored in the *details*
 out parameter.
 
 ## Errors
 
- - **ZX_ERR_BAD_HANDLE** : *handle* is either an invalid handle, or a handle to
-   an object type that is not **ZX_OBJ_TYPE_CLOCK**.
- - **ZX_ERR_ACCESS_DENIED** : *handle* lacks the **ZX_RIGHT_READ** right.
- - **ZX_ERR_INVALID_ARGS** : The version of the details structure signaled by
+ - `ZX_ERR_BAD_HANDLE` : *handle* is either an invalid handle, or a handle to
+   an object type that is not `ZX_OBJ_TYPE_CLOCK`.
+ - `ZX_ERR_ACCESS_DENIED` : *handle* lacks the `ZX_RIGHT_READ` right.
+ - `ZX_ERR_INVALID_ARGS` : The version of the details structure signaled by
    `options` is invalid, or the pointer of the structure passed via `details` is bad.
 
 ## See also

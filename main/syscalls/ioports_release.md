@@ -31,7 +31,7 @@ TODO(fxbug.dev/32938)
 
 ## Rights
 
-*resource* must have resource kind **ZX_RSRC_KIND_IOPORT**.
+*resource* must have resource kind `ZX_RSRC_KIND_IOPORT`.
 
 ## Return value
 

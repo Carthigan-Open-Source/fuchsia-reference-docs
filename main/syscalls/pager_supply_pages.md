@@ -40,11 +40,11 @@ decommitted.
 
 ## Rights
 
-*pager* must be of type **ZX_OBJ_TYPE_PAGER** and have **ZX_RIGHT_MANAGE_VMO**.
+*pager* must be of type `ZX_OBJ_TYPE_PAGER` and have `ZX_RIGHT_MANAGE_VMO`.
 
-*pager_vmo* must be of type **ZX_OBJ_TYPE_VMO** and have **ZX_RIGHT_WRITE**.
+*pager_vmo* must be of type `ZX_OBJ_TYPE_VMO` and have `ZX_RIGHT_WRITE`.
 
-*aux_vmo* must be of type **ZX_OBJ_TYPE_VMO** and have **ZX_RIGHT_READ** and **ZX_RIGHT_WRITE**.
+*aux_vmo* must be of type `ZX_OBJ_TYPE_VMO` and have `ZX_RIGHT_READ` and `ZX_RIGHT_WRITE`.
 
 ## Return value
 
@@ -55,25 +55,25 @@ populated.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE** *pager*, *pager_vmo*, or *aux_vmo* is not a valid handle.
+`ZX_ERR_BAD_HANDLE` *pager*, *pager_vmo*, or *aux_vmo* is not a valid handle.
 
-**ZX_ERR_WRONG_TYPE** *pager* is not a pager handle, *pager_vmo* is not a VMO handle, or
+`ZX_ERR_WRONG_TYPE` *pager* is not a pager handle, *pager_vmo* is not a VMO handle, or
 *aux_vmo* is not a VMO handle.
 
-**ZX_ERR_INVALID_ARGS**  *pager_vmo* is not a VMO created from *pager*, or *offset*, *size*,
+`ZX_ERR_INVALID_ARGS`  *pager_vmo* is not a VMO created from *pager*, or *offset*, *size*,
 or *aux_offset* is not page aligned.
 
-**ZX_ERR_ACCESS_DENIED** *pager* does not have **ZX_RIGHT_MANAGE_VMO**, or *aux_vmo* does not have
-**ZX_RIGHT_READ** or **ZX_RIGHT_WRITE**, or *pager_vmo* does not have **ZX_RIGHT_WRITE**.
+`ZX_ERR_ACCESS_DENIED` *pager* does not have `ZX_RIGHT_MANAGE_VMO`, or *aux_vmo* does not have
+`ZX_RIGHT_READ` or `ZX_RIGHT_WRITE`, or *pager_vmo* does not have `ZX_RIGHT_WRITE`.
 
-**ZX_ERR_BAD_STATE** *aux_vmo* is not in a state where it can supply the required pages, or
+`ZX_ERR_BAD_STATE` *aux_vmo* is not in a state where it can supply the required pages, or
 *pager_vmo* has been detached from the *pager*.
 
-**ZX_ERR_NOT_SUPPORTED** *aux_vmo* is a physical, contiguous, or pager-backed VMO.
+`ZX_ERR_NOT_SUPPORTED` *aux_vmo* is a physical, contiguous, or pager-backed VMO.
 
-**ZX_ERR_OUT_OF_RANGE** The specified range in *pager_vmo* or *aux_vmo* is invalid.
+`ZX_ERR_OUT_OF_RANGE` The specified range in *pager_vmo* or *aux_vmo* is invalid.
 
-**ZX_ERR_NO_MEMORY** Failure due to lack of memory.
+`ZX_ERR_NO_MEMORY` Failure due to lack of memory.
 
 ## See also
 

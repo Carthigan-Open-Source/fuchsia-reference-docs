@@ -45,7 +45,7 @@ typedef struct zx_port_packet {
 
 ```
 
-In *packet* *type* should be **ZX_PKT_TYPE_USER** and only the **user**
+In *packet* *type* should be `ZX_PKT_TYPE_USER` and only the `user`
 union element is considered valid:
 
 ```
@@ -60,21 +60,21 @@ typedef union zx_packet_user {
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_PORT** and have **ZX_RIGHT_WRITE**.
+*handle* must be of type `ZX_OBJ_TYPE_PORT` and have `ZX_RIGHT_WRITE`.
 
 ## Return value
 
-`zx_port_queue()` returns **ZX_OK** on successful queue of a packet.
+`zx_port_queue()` returns `ZX_OK` on successful queue of a packet.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE** *handle* isn't a valid handle
+`ZX_ERR_BAD_HANDLE` *handle* isn't a valid handle
 
-**ZX_ERR_INVALID_ARGS** *packet* is an invalid pointer.
+`ZX_ERR_INVALID_ARGS` *packet* is an invalid pointer.
 
-**ZX_ERR_WRONG_TYPE** *handle* is not a port handle.
+`ZX_ERR_WRONG_TYPE` *handle* is not a port handle.
 
-**ZX_ERR_ACCESS_DENIED** *handle* does not have **ZX_RIGHT_WRITE**.
+`ZX_ERR_ACCESS_DENIED` *handle* does not have `ZX_RIGHT_WRITE`.
 
 ## See also
 

@@ -31,7 +31,7 @@ reclaimed by the kernel if no other handles to it exist.
 If the *handle* was used in a pending [`zx_object_wait_one()`] or a
 [`zx_object_wait_many()`] call, the wait will be aborted.
 
-It is not an error to close the special "never a valid handle" **ZX_HANDLE_INVALID**,
+It is not an error to close the special "never a valid handle" `ZX_HANDLE_INVALID`,
 similar to `free(NULL)` being a valid call.
 
 Closing the last handle to a peered object using `zx_handle_close()` can affect
@@ -44,11 +44,11 @@ None.
 
 ## Return value
 
-`zx_handle_close()` returns **ZX_OK** on success.
+`zx_handle_close()` returns `ZX_OK` on success.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE**  *handle* isn't a valid handle.
+`ZX_ERR_BAD_HANDLE`  *handle* isn't a valid handle.
 
 ## See also
 

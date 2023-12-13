@@ -57,39 +57,39 @@ and rights are validated against the expected values.
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_CHANNEL** and have **ZX_RIGHT_READ**.
+*handle* must be of type `ZX_OBJ_TYPE_CHANNEL` and have `ZX_RIGHT_READ`.
 
 ## Return value
 
-Returns **ZX_OK** on success. If non-NULL, the locations pointed to by
+Returns `ZX_OK` on success. If non-NULL, the locations pointed to by
 *actual_bytes* and *actual_handles* contain the exact number of bytes and count
 of handles read.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE**  *handle* is not a valid handle.
+`ZX_ERR_BAD_HANDLE`  *handle* is not a valid handle.
 
-**ZX_ERR_WRONG_TYPE**  *handle* is not a channel handle.
+`ZX_ERR_WRONG_TYPE`  *handle* is not a channel handle.
 
-**ZX_ERR_INVALID_ARGS**  If any of *bytes*, *handles*, *actual_bytes*, or
+`ZX_ERR_INVALID_ARGS`  If any of *bytes*, *handles*, *actual_bytes*, or
 *actual_handles* are non-NULL and an invalid pointer.
 
-**ZX_ERR_ACCESS_DENIED**  *handle* does not have **ZX_RIGHT_READ**.
+`ZX_ERR_ACCESS_DENIED`  *handle* does not have `ZX_RIGHT_READ`.
 
-**ZX_ERR_SHOULD_WAIT**  The channel contained no messages to read and the other side of the
+`ZX_ERR_SHOULD_WAIT`  The channel contained no messages to read and the other side of the
 channel is open.
 
-**ZX_ERR_PEER_CLOSED**  The channel contained no messages to read and the other side of the
+`ZX_ERR_PEER_CLOSED`  The channel contained no messages to read and the other side of the
 channel is closed.
 
-**ZX_ERR_NO_MEMORY**  Failure due to lack of memory.
+`ZX_ERR_NO_MEMORY`  Failure due to lack of memory.
 There is no good way for userspace to handle this (unlikely) error.
 In a future build this error will no longer occur.
 
-**ZX_ERR_BUFFER_TOO_SMALL**  The provided *bytes* or *handles* buffers
+`ZX_ERR_BUFFER_TOO_SMALL`  The provided *bytes* or *handles* buffers
 are too small (in which case, the minimum sizes necessary to receive
 the message will be written to *actual_bytes* and *actual_handles*,
-provided they are non-NULL). If *options* has **ZX_CHANNEL_READ_MAY_DISCARD**
+provided they are non-NULL). If *options* has `ZX_CHANNEL_READ_MAY_DISCARD`
 set, then the message is discarded.
 
 ## See also

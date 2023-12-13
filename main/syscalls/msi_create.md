@@ -56,24 +56,24 @@ Specification v3.0, section 6.8.
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_MSI**.
+*handle* must be of type `ZX_OBJ_TYPE_MSI`.
 
-*vmo* must be of type **ZX_OBJ_TYPE_VMO**.
+*vmo* must be of type `ZX_OBJ_TYPE_VMO`.
 
-*vmo* must have **ZX_RIGHT_MAP**.
+*vmo* must have `ZX_RIGHT_MAP`.
 
 ## Return value
 
-`zx_msi_create()` returns **ZX_OK** on success. In the event of failure, a
+`zx_msi_create()` returns `ZX_OK` on success. In the event of failure, a
 negative error value is returned.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE** the *handle* is invalid.
+`ZX_ERR_BAD_HANDLE` the *handle* is invalid.
 
-**ZX_ERR_WRONG_TYPE** *handle* is not the appropriate type.
+`ZX_ERR_WRONG_TYPE` *handle* is not the appropriate type.
 
-**ZX_ERR_INVALID_ARGS** *msi_id* is not a valid MSI id within the allocation
+`ZX_ERR_INVALID_ARGS` *msi_id* is not a valid MSI id within the allocation
 referred to by *handle*, *vmo* is not the size of a ZX_PAGE_SIZE, *vmo* is
 not physical or contiguous, *vmo* does not have cache policy set to
 ZX_CACHE_POLICY_UNCACHED_DEVICE, *vmo* does not appear to contain a supported
@@ -81,7 +81,7 @@ MSI/MSI-X capability, *vmo_offset* is out of bounds of *vmo*, *vmo_offset* is
 invalid for the type of capability structure found, *options* is not 0, or
 *out_interrupt* is NULL.
 
-**ZX_ERR_ALREADY_BOUND** An Interrupt object corresponding to *msi_id* already
+`ZX_ERR_ALREADY_BOUND` An Interrupt object corresponding to *msi_id* already
 *exists.
 
 ## See also

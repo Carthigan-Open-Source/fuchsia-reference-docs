@@ -60,18 +60,18 @@ inbound message queue, it is delivered directly to the thread waiting in
 `zx_channel_call()`.
 
 If such a reply arrives after the slack-adjusted *deadline* has passed, it will
-arrive in the general inbound message queue, cause **ZX_CHANNEL_READABLE** to be
+arrive in the general inbound message queue, cause `ZX_CHANNEL_READABLE` to be
 signaled, etc.
 
 Inbound messages that are too large to fit in *rd_num_bytes* and *rd_num_handles*
-are discarded and **ZX_ERR_BUFFER_TOO_SMALL** is returned in that case.
+are discarded and `ZX_ERR_BUFFER_TOO_SMALL` is returned in that case.
 
 As with [`zx_channel_write()`], the handles in *handles* are always consumed by
 `zx_channel_call()` and no longer exist in the calling process.
 
 ### ZX_CHANNEL_WRITE_USE_IOVEC option
 
-When the **ZX_CHANNEL_WRITE_USE_IOVEC** option is specified, `wr_bytes` is
+When the `ZX_CHANNEL_WRITE_USE_IOVEC` option is specified, `wr_bytes` is
 interpreted as an array of `zx_channel_iovec_t`, specifying slices of bytes to
 sequentially copy to the message in order. `num_wr_bytes` specifies the number
 of `zx_channel_iovec_t` array elements in `wr_bytes`.
@@ -84,10 +84,10 @@ typedef struct zx_channel_iovec {
 } zx_channel_iovec_t;
 ```
 
-There can be at most **ZX_CHANNEL_MAX_MSG_IOVEC** or `8192`
+There can be at most `ZX_CHANNEL_MAX_MSG_IOVEC` or `8192`
 `zx_channel_iovec_t` elements of the `wr_bytes` array with the sum of
 `capacity` across all `zx_channel_iovec_t` not exceeding
-**ZX_CHANNEL_MAX_MSG_BYTES** or `65536` bytes. `buffer` need not be aligned and
+`ZX_CHANNEL_MAX_MSG_BYTES` or `65536` bytes. `buffer` need not be aligned and
 it may only be `NULL` if `capacity` is zero. `reserved` must be set to zero.
 
 Either all `zx_channel_iovec_t` are copied and the message is sent, or none
@@ -95,53 +95,53 @@ are copied and the message is not sent. Usage for sending handles is unchanged.
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_CHANNEL** and have **ZX_RIGHT_READ** and have **ZX_RIGHT_WRITE**.
+*handle* must be of type `ZX_OBJ_TYPE_CHANNEL` and have `ZX_RIGHT_READ` and have `ZX_RIGHT_WRITE`.
 
-All wr_handles of *args* must have **ZX_RIGHT_TRANSFER**.
+All wr_handles of *args* must have `ZX_RIGHT_TRANSFER`.
 
 ## Return value
 
-`zx_channel_call()` returns **ZX_OK** on success and the number of bytes and
+`zx_channel_call()` returns `ZX_OK` on success and the number of bytes and
 count of handles in the reply message are returned via *actual_bytes* and
 *actual_handles*, respectively.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE**  *handle* is not a valid handle, any element in
+`ZX_ERR_BAD_HANDLE`  *handle* is not a valid handle, any element in
 *handles* is not a valid handle, or there are duplicates among the handles
 in the *handles* array.
 
-**ZX_ERR_WRONG_TYPE**  *handle* is not a channel handle.
+`ZX_ERR_WRONG_TYPE`  *handle* is not a channel handle.
 
-**ZX_ERR_INVALID_ARGS**  any of the provided pointers are invalid or null,
+`ZX_ERR_INVALID_ARGS`  any of the provided pointers are invalid or null,
 or *wr_num_bytes* is less than four, or *options* is nonzero.
-If the **ZX_CHANNEL_WRITE_USE_IOVEC** option is specified,
-**ZX_ERR_INVALID_ARGS** will be produced if the *buffer* field contains an
+If the `ZX_CHANNEL_WRITE_USE_IOVEC` option is specified,
+`ZX_ERR_INVALID_ARGS` will be produced if the *buffer* field contains an
 invalid pointer or if the reserved field is non-zero.
 
-**ZX_ERR_ACCESS_DENIED**  *handle* does not have **ZX_RIGHT_WRITE** or
-any element in *handles* does not have **ZX_RIGHT_TRANSFER**.
+`ZX_ERR_ACCESS_DENIED`  *handle* does not have `ZX_RIGHT_WRITE` or
+any element in *handles* does not have `ZX_RIGHT_TRANSFER`.
 
-**ZX_ERR_PEER_CLOSED**  The other side of the channel was closed or became
+`ZX_ERR_PEER_CLOSED`  The other side of the channel was closed or became
 closed while waiting for the reply.
 
-**ZX_ERR_CANCELED**  *handle* was invalidated (e.g., closed) while waiting for a reply.
+`ZX_ERR_CANCELED`  *handle* was invalidated (e.g., closed) while waiting for a reply.
 
-**ZX_ERR_NO_MEMORY**  Failure due to lack of memory.
+`ZX_ERR_NO_MEMORY`  Failure due to lack of memory.
 There is no good way for userspace to handle this (unlikely) error.
 In a future build this error will no longer occur.
 
-**ZX_ERR_OUT_OF_RANGE**  *wr_num_bytes* or *wr_num_handles* are larger than the
+`ZX_ERR_OUT_OF_RANGE`  *wr_num_bytes* or *wr_num_handles* are larger than the
 largest allowable size for channel messages.
-If the **ZX_CHANNEL_WRITE_USE_IOVEC** option is specified,
-**ZX_ERR_OUT_OF_RANGE** will be produced if *num_bytes* is larger than
-**ZX_CHANNEL_MAX_MSG_IOVEC** or the sum of the iovec capacities exceeds
-**ZX_CHANNEL_MAX_MSG_BYTES**.
+If the `ZX_CHANNEL_WRITE_USE_IOVEC` option is specified,
+`ZX_ERR_OUT_OF_RANGE` will be produced if *num_bytes* is larger than
+`ZX_CHANNEL_MAX_MSG_IOVEC` or the sum of the iovec capacities exceeds
+`ZX_CHANNEL_MAX_MSG_BYTES`.
 
-**ZX_ERR_BUFFER_TOO_SMALL**  *rd_num_bytes* or *rd_num_handles* are too small
+`ZX_ERR_BUFFER_TOO_SMALL`  *rd_num_bytes* or *rd_num_handles* are too small
 to contain the reply message.
 
-**ZX_ERR_NOT_SUPPORTED**  one of the handles in *handles* was *handle*
+`ZX_ERR_NOT_SUPPORTED`  one of the handles in *handles* was *handle*
 (the handle to the channel being written to).
 
 ## Notes
@@ -158,7 +158,7 @@ so that clients using `zx_channel_call()` can correctly route the replies.
 that it uses txids between 0 and 0x7FFFFFFF only, to avoid colliding with other threads
 communicating via `zx_channel_call()`.
 
-If a `zx_channel_call()` returns due to **ZX_ERR_TIMED_OUT**, if the server eventually replies,
+If a `zx_channel_call()` returns due to `ZX_ERR_TIMED_OUT`, if the server eventually replies,
 at some point in the future, the reply *could* match another outbound request (provided about
 2^31 `zx_channel_call()`s have happened since the original request.  This syscall is designed
 around the expectation that timeouts are generally fatal and clients do not expect to continue

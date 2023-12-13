@@ -34,7 +34,7 @@ interface](/docs/development/drivers/concepts/driver_development/bar.md);
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_PCI_DEVICE** and have **ZX_RIGHT_READ** and have **ZX_RIGHT_WRITE**.
+*handle* must be of type `ZX_OBJ_TYPE_PCI_DEVICE` and have `ZX_RIGHT_READ` and have `ZX_RIGHT_WRITE`.
 
 ## Return value
 

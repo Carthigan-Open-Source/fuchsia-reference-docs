@@ -26,11 +26,11 @@ zx_status_t zx_pci_reset_device(zx_handle_t handle);
 ## Description
 
 This function is obsolete and should not be used. Drivers should instead use the PCI protocol
-Typically, you obtain this in your **bind()** function through **device_get_protocol()**.
+Typically, you obtain this in your `bind()` function through `device_get_protocol()`.
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_PCI_DEVICE** and have **ZX_RIGHT_WRITE**.
+*handle* must be of type `ZX_OBJ_TYPE_PCI_DEVICE` and have `ZX_RIGHT_WRITE`.
 
 ## Return value
 

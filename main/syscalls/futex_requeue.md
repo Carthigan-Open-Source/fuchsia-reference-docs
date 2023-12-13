@@ -32,7 +32,7 @@ zx_status_t zx_futex_requeue(const zx_futex_t* value_ptr,
 
 Requeuing is a generalization of waking. First, the kernel verifies
 that the value in *current_value* matches the value of the futex at
-*value_ptr*, and if not reports **ZX_ERR_BAD_STATE**. After waking *wake_count*
+*value_ptr*, and if not reports `ZX_ERR_BAD_STATE`. After waking *wake_count*
 threads, *requeue_count* threads are moved from the original futex's
 wait queue to the wait queue corresponding to *requeue_ptr*, another
 futex.
@@ -64,7 +64,7 @@ will have no owner.
 A successful call to `zx_futex_requeue()` or [`zx_futex_requeue_single_owner()`]
 results in the owner of the futex being set to the thread referenced by the
 *new_requeue_owner* handle, or to nothing if *new_requeue_owner* is
-**ZX_HANDLE_INVALID**.
+`ZX_HANDLE_INVALID`.
 
 ## Rights
 
@@ -72,11 +72,11 @@ None.
 
 ## Return value
 
-`zx_futex_requeue()` returns **ZX_OK** on success.
+`zx_futex_requeue()` returns `ZX_OK` on success.
 
 ## Errors
 
-**ZX_ERR_INVALID_ARGS**  One of the following is true:
+`ZX_ERR_INVALID_ARGS`  One of the following is true:
 
 + Either *value_ptr* or *requeue_ptr* is not a valid userspace pointer
 + Either *value_ptr* or *requeue_ptr* is not aligned to a `sizeof(zx_futex_t)` boundary.
@@ -84,12 +84,12 @@ None.
 + *new_requeue_owner* is currently a member of the waiters for either *value_ptr* or *requeue_ptr*
 + *new_requeue_owner* has not been started yet.
 
-**ZX_ERR_BAD_HANDLE**  *new_requeue_owner* is not **ZX_HANDLE_INVALID**, and not a valid handle AND
+`ZX_ERR_BAD_HANDLE`  *new_requeue_owner* is not `ZX_HANDLE_INVALID`, and not a valid handle AND
 *current_value* matches the value at *value_ptr*
 
-**ZX_ERR_WRONG_TYPE**  *new_requeue_owner* is a valid handle, but is not a handle to a thread.
+`ZX_ERR_WRONG_TYPE`  *new_requeue_owner* is a valid handle, but is not a handle to a thread.
 
-**ZX_ERR_BAD_STATE**  *current_value* does not match the value at *value_ptr*.
+`ZX_ERR_BAD_STATE`  *current_value* does not match the value at *value_ptr*.
 
 ## See also
 

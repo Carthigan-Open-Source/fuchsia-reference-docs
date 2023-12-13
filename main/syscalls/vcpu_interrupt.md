@@ -30,23 +30,23 @@ called from any thread.
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_VCPU** and have **ZX_RIGHT_SIGNAL**.
+*handle* must be of type `ZX_OBJ_TYPE_VCPU` and have `ZX_RIGHT_SIGNAL`.
 
 ## Return value
 
-`zx_vcpu_interrupt()` returns **ZX_OK** on success. On failure, an error value is
+`zx_vcpu_interrupt()` returns `ZX_OK` on success. On failure, an error value is
 returned.
 
 ## Errors
 
-**ZX_ERR_ACCESS_DENIED** *handle* does not have the **ZX_RIGHT_SIGNAL** right.
+`ZX_ERR_ACCESS_DENIED` *handle* does not have the `ZX_RIGHT_SIGNAL` right.
 
-**ZX_ERR_BAD_HANDLE** *handle* is an invalid handle.
+`ZX_ERR_BAD_HANDLE` *handle* is an invalid handle.
 
-**ZX_ERR_OUT_OF_RANGE** *vector* is outside of the range interrupts supported by
+`ZX_ERR_OUT_OF_RANGE` *vector* is outside of the range interrupts supported by
 the current architecture.
 
-**ZX_ERR_WRONG_TYPE** *handle* is not a handle to a VCPU.
+`ZX_ERR_WRONG_TYPE` *handle* is not a handle to a VCPU.
 
 ## See also
 

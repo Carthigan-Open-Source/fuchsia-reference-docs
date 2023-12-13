@@ -45,8 +45,8 @@ appropriate handle value will be placed in arg1 for the newly started
 thread. If `zx_process_start()` returns an error, *arg1* is closed rather
 than transferred to the process being started.
 
-Alternatively, *arg1* can be **ZX_HANDLE_INVALID** instead of a handle.
-In this case the process starts with **ZX_HANDLE_INVALID** (i.e. zero)
+Alternatively, *arg1* can be `ZX_HANDLE_INVALID` instead of a handle.
+In this case the process starts with `ZX_HANDLE_INVALID` (i.e. zero)
 in its first argument register instead of a handle.  This means there
 are *no* handles in the process and *can never* be any handles to any
 objects shared outside the process.  `zx_process_start()` is the only
@@ -63,31 +63,31 @@ address space by others.
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_PROCESS** and have **ZX_RIGHT_WRITE**.
+*handle* must be of type `ZX_OBJ_TYPE_PROCESS` and have `ZX_RIGHT_WRITE`.
 
-*thread* must be of type **ZX_OBJ_TYPE_THREAD** and have **ZX_RIGHT_WRITE**.
+*thread* must be of type `ZX_OBJ_TYPE_THREAD` and have `ZX_RIGHT_WRITE`.
 
-*arg1* must have **ZX_RIGHT_TRANSFER**.
+*arg1* must have `ZX_RIGHT_TRANSFER`.
 
 ## Return value
 
-`zx_process_start()` returns **ZX_OK** on success.
+`zx_process_start()` returns `ZX_OK` on success.
 In the event of failure, a negative error value is returned.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE**  *process* or *thread* or *arg1* is not a valid handle.
+`ZX_ERR_BAD_HANDLE`  *process* or *thread* or *arg1* is not a valid handle.
 
-**ZX_ERR_WRONG_TYPE**  *process* is not a process handle or *thread* is
+`ZX_ERR_WRONG_TYPE`  *process* is not a process handle or *thread* is
 not a thread handle.
 
-**ZX_ERR_ACCESS_DENIED**  The handle *thread* lacks **ZX_RIGHT_WRITE** or *thread*
-does not belong to *process*, or the handle *process* lacks **ZX_RIGHT_WRITE** or
-*arg1* lacks **ZX_RIGHT_TRANSFER**.
+`ZX_ERR_ACCESS_DENIED`  The handle *thread* lacks `ZX_RIGHT_WRITE` or *thread*
+does not belong to *process*, or the handle *process* lacks `ZX_RIGHT_WRITE` or
+*arg1* lacks `ZX_RIGHT_TRANSFER`.
 
-**ZX_ERR_BAD_STATE**  *process* is already running or has exited.
+`ZX_ERR_BAD_STATE`  *process* is already running or has exited.
 
-**ZX_ERR_INVALID_ARGS** *entry* is not a userspace address, is not a
+`ZX_ERR_INVALID_ARGS` *entry* is not a userspace address, is not a
 canonical address, or is not `0`.
 
 ## See also

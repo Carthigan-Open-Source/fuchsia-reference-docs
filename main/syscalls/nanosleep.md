@@ -26,11 +26,11 @@ zx_status_t zx_nanosleep(zx_time_t deadline);
 ## Description
 
 `zx_nanosleep()` suspends the calling thread execution until *deadline* passes
-on **ZX_CLOCK_MONOTONIC**. *deadline* will be automatically adjusted according to the job's
+on `ZX_CLOCK_MONOTONIC`. *deadline* will be automatically adjusted according to the job's
 [timer slack] policy.
 
 To sleep for a duration, use [`zx_deadline_after()`] and the
-**ZX_\<time-unit\>** helpers:
+`ZX_\<time-unit\>` helpers:
 
 ```
 #include <zircon/syscalls.h> // zx_deadline_after, zx_nanosleep
@@ -46,7 +46,7 @@ None.
 
 ## Return value
 
-`zx_nanosleep()` always returns **ZX_OK**.
+`zx_nanosleep()` always returns `ZX_OK`.
 
 ## See also
 

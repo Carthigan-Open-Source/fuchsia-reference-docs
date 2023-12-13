@@ -37,7 +37,7 @@ mode when returning from restricted mode.
 
 *options* is a bit vector that contains zero more of the following:
 
-- **ZX_RESTRICTED_OPT_EXCEPTION_CHANNEL** indicates that any exceptions
+- `ZX_RESTRICTED_OPT_EXCEPTION_CHANNEL` indicates that any exceptions
   encountered while in restricted mode should be delivered using exception
   channels. If this option is not present then any exceptions not handled by a
   process debugger will cause control to vector to `vector_table_ptr` in normal
@@ -81,12 +81,12 @@ No return value on success, since the current thread indirectly returns via
 
 ## Errors
 
-**ZX_ERR_INVALID_ARGS** *vector_table_ptr* is not a valid user address or *options*
+`ZX_ERR_INVALID_ARGS` *vector_table_ptr* is not a valid user address or *options*
 is non-zero.
 
-**ZX_ERR_BAD_STATE** restricted mode register state is invalid.
+`ZX_ERR_BAD_STATE` restricted mode register state is invalid.
 
-**ZX_ERR_NOT_SUPPORTED** `ZX_RESTRICTED_OPT_EXCEPTION_CHANNEL` is _not_ provided and
+`ZX_ERR_NOT_SUPPORTED` `ZX_RESTRICTED_OPT_EXCEPTION_CHANNEL` is _not_ provided and
 vectored exceptions are not implemented for the current architecture.
 
 ## See also

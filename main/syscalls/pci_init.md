@@ -28,11 +28,11 @@ zx_status_t zx_pci_init(zx_handle_t handle,
 ## Description
 
 This function is obsolete and should not be used. Drivers should instead use the PCI protocol
-Typically, you obtain this in your **bind()** function through **device_get_protocol()**.
+Typically, you obtain this in your `bind()` function through `device_get_protocol()`.
 
 ## Rights
 
-*handle* must have resource kind **ZX_RSRC_KIND_ROOT**.
+*handle* must have resource kind `ZX_RSRC_KIND_ROOT`.
 
 ## Return value
 

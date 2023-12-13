@@ -34,7 +34,7 @@ object exists, and the requested *rights* are not greater than those provided
 by the *handle* to the parent, a new handle to the specified child object is
 returned.
 
-*rights* may be **ZX_RIGHT_SAME_RIGHTS** which will result in rights equivalent
+*rights* may be `ZX_RIGHT_SAME_RIGHTS` which will result in rights equivalent
 to the those on the *handle*.
 
 If the object is a *Process*, the *Threads* it contains may be obtained by
@@ -45,28 +45,28 @@ it contains may be obtained by this call.
 
 ## Rights
 
-*handle* must have **ZX_RIGHT_ENUMERATE**.
+*handle* must have `ZX_RIGHT_ENUMERATE`.
 
 ## Return value
 
-On success, **ZX_OK** is returned and a handle to the desired child object is returned via *out*.
+On success, `ZX_OK` is returned and a handle to the desired child object is returned via *out*.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE**  *handle* is not a valid handle.
+`ZX_ERR_BAD_HANDLE`  *handle* is not a valid handle.
 
-**ZX_ERR_WRONG_TYPE**  *handle* is not a *Process*, *Job*, or *Resource*.
+`ZX_ERR_WRONG_TYPE`  *handle* is not a *Process*, *Job*, or *Resource*.
 
-**ZX_ERR_ACCESS_DENIED**   *handle* lacks the right **ZX_RIGHT_ENUMERATE** or *rights* specifies
+`ZX_ERR_ACCESS_DENIED`   *handle* lacks the right `ZX_RIGHT_ENUMERATE` or *rights* specifies
 rights that are not present on *handle*.
 
-**ZX_ERR_NOT_FOUND**  *handle* does not have a child with the kernel object id *koid*.
+`ZX_ERR_NOT_FOUND`  *handle* does not have a child with the kernel object id *koid*.
 
-**ZX_ERR_NO_MEMORY**  Failure due to lack of memory.
+`ZX_ERR_NO_MEMORY`  Failure due to lack of memory.
 There is no good way for userspace to handle this (unlikely) error.
 In a future build this error will no longer occur.
 
-**ZX_ERR_INVALID_ARGS**  *out* is an invalid pointer.
+`ZX_ERR_INVALID_ARGS`  *out* is an invalid pointer.
 
 ## See also
 

@@ -32,7 +32,7 @@ TODO(fxbug.dev/32938)
 
 ## Rights
 
-*bti* must be of type **ZX_OBJ_TYPE_BTI** and have **ZX_RIGHT_MAP**.
+*bti* must be of type `ZX_OBJ_TYPE_BTI` and have `ZX_RIGHT_MAP`.
 
 ## Return value
 

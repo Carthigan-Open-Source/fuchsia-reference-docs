@@ -42,23 +42,23 @@ ZX_LOG_RECORD_MAX so that it may fit in the `data` field of `zx_log_record_t`.
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_LOG** and have **ZX_RIGHT_WRITE**.
+*handle* must be of type `ZX_OBJ_TYPE_LOG` and have `ZX_RIGHT_WRITE`.
 
 ## Return value
 
-`zx_debuglog_read()` returns **ZX_OK** on success. In the event of failure,
+`zx_debuglog_read()` returns `ZX_OK` on success. In the event of failure,
 a negative error value is returned.
 
 ## Errors
 
-**ZX_ERR_ACCESS_DENIED**  *handle* does not have **ZX_RIGHT_WRITE**.
+`ZX_ERR_ACCESS_DENIED`  *handle* does not have `ZX_RIGHT_WRITE`.
 
-**ZX_ERR_BAD_HANDLE**  *handle* is not a valid handle.
+`ZX_ERR_BAD_HANDLE`  *handle* is not a valid handle.
 
-**ZX_ERR_INVALID_ARGS**  An invalid value to *options* was given, or *buffer*
+`ZX_ERR_INVALID_ARGS`  An invalid value to *options* was given, or *buffer*
 was an invalid pointer.
 
-**ZX_ERR_WRONG_TYPE**  *handle* is not a debuglog handle.
+`ZX_ERR_WRONG_TYPE`  *handle* is not a debuglog handle.
 
 ## See also
 

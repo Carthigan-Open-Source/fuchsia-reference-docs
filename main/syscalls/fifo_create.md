@@ -45,22 +45,22 @@ The *options* argument must be 0.
 
 ## Rights
 
-Caller job policy must allow **ZX_POL_NEW_FIFO**.
+Caller job policy must allow `ZX_POL_NEW_FIFO`.
 
 ## Return value
 
-`zx_fifo_create()` returns **ZX_OK** on success. In the event of
+`zx_fifo_create()` returns `ZX_OK` on success. In the event of
 failure, one of the following values is returned.
 
 ## Errors
 
-**ZX_ERR_INVALID_ARGS**  *out0* or *out1* is an invalid pointer or NULL or
+`ZX_ERR_INVALID_ARGS`  *out0* or *out1* is an invalid pointer or NULL or
 *options* is any value other than 0.
 
-**ZX_ERR_OUT_OF_RANGE**  *elem_count* or *elem_size* is zero, or
+`ZX_ERR_OUT_OF_RANGE`  *elem_count* or *elem_size* is zero, or
 *elem_count* * *elem_size* is greater than 4096.
 
-**ZX_ERR_NO_MEMORY**  Failure due to lack of memory.
+`ZX_ERR_NO_MEMORY`  Failure due to lack of memory.
 There is no good way for userspace to handle this (unlikely) error.
 In a future build this error will no longer occur.
 

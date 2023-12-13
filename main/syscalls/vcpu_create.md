@@ -47,45 +47,45 @@ N.B. VCPU is an abbreviation of virtual CPU.
 
 The following rights will be set on the handle *out* by default:
 
-**ZX_RIGHT_DUPLICATE** &mdash; *out* may be duplicated.
+`ZX_RIGHT_DUPLICATE` &mdash; *out* may be duplicated.
 
-**ZX_RIGHT_TRANSFER** &mdash; *out* may be transferred over a channel.
+`ZX_RIGHT_TRANSFER` &mdash; *out* may be transferred over a channel.
 
-**ZX_RIGHT_EXECUTE** &mdash; *out* may have its execution resumed (or begun)
+`ZX_RIGHT_EXECUTE` &mdash; *out* may have its execution resumed (or begun)
 
-**ZX_RIGHT_SIGNAL** &mdash; *out* may be interrupted
+`ZX_RIGHT_SIGNAL` &mdash; *out* may be interrupted
 
-**ZX_RIGHT_READ** &mdash; *out* may have its state read
+`ZX_RIGHT_READ` &mdash; *out* may have its state read
 
-**ZX_RIGHT_WRITE** &mdash; may have its state written
+`ZX_RIGHT_WRITE` &mdash; may have its state written
 
 ## Rights
 
-*guest* must be of type **ZX_OBJ_TYPE_GUEST** and have **ZX_RIGHT_MANAGE_THREAD**.
+*guest* must be of type `ZX_OBJ_TYPE_GUEST` and have `ZX_RIGHT_MANAGE_THREAD`.
 
 ## Return value
 
-`zx_vcpu_create()` returns **ZX_OK** on success. On failure, an error value is
+`zx_vcpu_create()` returns `ZX_OK` on success. On failure, an error value is
 returned.
 
 ## Errors
 
-**ZX_ERR_ACCESS_DENIED** *guest* does not have the **ZX_RIGHT_MANAGE_THREAD**
+`ZX_ERR_ACCESS_DENIED` *guest* does not have the `ZX_RIGHT_MANAGE_THREAD`
 right.
 
-**ZX_ERR_BAD_HANDLE** *guest* is an invalid handle.
+`ZX_ERR_BAD_HANDLE` *guest* is an invalid handle.
 
-**ZX_ERR_BAD_STATE** The thread currently has a VCPU. Only one VCPU can be
+`ZX_ERR_BAD_STATE` The thread currently has a VCPU. Only one VCPU can be
 active on a thread at a time.
 
-**ZX_ERR_INVALID_ARGS** *args* contains an invalid argument, or *out* is an
+`ZX_ERR_INVALID_ARGS` *args* contains an invalid argument, or *out* is an
 invalid pointer, or *options* is nonzero.
 
-**ZX_ERR_NO_MEMORY** Failure due to lack of memory.
+`ZX_ERR_NO_MEMORY` Failure due to lack of memory.
 There is no good way for userspace to handle this (unlikely) error.
 In a future build this error will no longer occur.
 
-**ZX_ERR_WRONG_TYPE** *guest* is not a handle to a guest.
+`ZX_ERR_WRONG_TYPE` *guest* is not a handle to a guest.
 
 ## See also
 

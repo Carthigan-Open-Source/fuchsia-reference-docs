@@ -39,7 +39,7 @@ size.
 *options* must contain exactly one of the following flags to specify the
 child type:
 
-- **ZX_VMO_CHILD_SNAPSHOT** -  Create a child that behaves as if an eager copy is performed. When a
+- `ZX_VMO_CHILD_SNAPSHOT` -  Create a child that behaves as if an eager copy is performed. When a
 write occurs, both the parent and child perform a lazy copy. Lazy copying allows both the child and
 the parent to diverge from each other. Any reads from ranges outside of the parent VMO's size
 contain zeros, and writes allocate new zero filled pages.
@@ -53,7 +53,7 @@ For information on VMO syscall interactions with children, see [Notes](#notes).
 ZX_VMO_CHILD_SNAPSHOT creates an immutable VMO when the ZX_VMO_CHILD_NO_WRITE
 option is enabled and the ZX_VMO_CHILD_RESIZABLE option is disabled.
 
-- **ZX_VMO_CHILD_SNAPSHOT_AT_LEAST_ON_WRITE** -  Create a child that behaves with at least copy on
+- `ZX_VMO_CHILD_SNAPSHOT_AT_LEAST_ON_WRITE` -  Create a child that behaves with at least copy on
 write semantics. Any write operation on the child brings in a copy of the page from the parent,
 after which its contents may diverge from the parent. Until a page is written to, and copied, reads
 are permitted, although not guaranteed, to return changing values if the parent performs writes.
@@ -61,17 +61,17 @@ This flag may not be used for VMOs created with [`zx_vmo_create_physical()`],
 [`zx_vmo_create_contiguous()`] or descendants of such VMOs.
 For information on VMO syscall interactions with children, see [Notes](#notes).
 
-- **ZX_VMO_CHILD_SLICE** - Create a slice that has direct read/write access into
+- `ZX_VMO_CHILD_SLICE` - Create a slice that has direct read/write access into
 a section of the parent. All operations on the slice VMO behave as if they were done on the parent.
 A slice differs from a duplicate handle to the parent by allowing access to only a subrange of the
-parent VMO, and allowing for the **ZX_VMO_ZERO_CHILDREN** signal to be used. This flag may be used
+parent VMO, and allowing for the `ZX_VMO_ZERO_CHILDREN` signal to be used. This flag may be used
 with VMOs created with [`zx_vmo_create_physical()`] or [`zx_vmo_create_contiguous()`] and their
-descendants. This flag may not be used with VMOs created with the **ZX_VMO_RESIZABLE** option.
+descendants. This flag may not be used with VMOs created with the `ZX_VMO_RESIZABLE` option.
 
-- **ZX_VMO_CHILD_REFERENCE** - Create a reference to the VMO. All operations on the reference VMO
+- `ZX_VMO_CHILD_REFERENCE` - Create a reference to the VMO. All operations on the reference VMO
 behave as if they were done on the parent. A reference always spans the entirety of the parent, and
 *offset* and *size* are required to be 0. This is useful for cases where the user wants to keep
-track of outstanding references to a VMO, by using the **ZX_VMO_ZERO_CHILDREN** signal. Refer to
+track of outstanding references to a VMO, by using the `ZX_VMO_ZERO_CHILDREN` signal. Refer to
 [Notes](#notes) for more details on this signal.
 This flag may not be used for VMOs created with [`zx_vmo_create_physical()`],
 [`zx_vmo_create_contiguous()`] or descendants of such VMOs.
@@ -79,11 +79,11 @@ This flag may not be used for VMOs created with [`zx_vmo_create_physical()`],
 In addition, *options* can contain zero or more of the following flags to
 further specify the child's behavior:
 
-- **ZX_VMO_CHILD_RESIZABLE** - Create a resizable child VMO. This is incompatible with
-                               **ZX_VMO_CHILD_SLICE**.
+- `ZX_VMO_CHILD_RESIZABLE` - Create a resizable child VMO. This is incompatible with
+                               `ZX_VMO_CHILD_SLICE`.
 
-- **ZX_VMO_CHILD_NO_WRITE** - Create a child that cannot be written to. This is incompatible with
-                              **ZX_VMO_CHILD_RESIZABLE**.
+- `ZX_VMO_CHILD_NO_WRITE` - Create a child that cannot be written to. This is incompatible with
+                              `ZX_VMO_CHILD_RESIZABLE`.
 
 *offset* must be page aligned.
 
@@ -94,34 +94,34 @@ Both offset and size may start or extend beyond the original VMO's size.
 The size of the VMO will be rounded up to the next page size boundary.
 
 The content size of the VMO will be initialized to the given (unrounded) size.
-Use [`zx_object_get_property()`] with **ZX_PROP_VMO_CONTENT_SIZE** to read the
+Use [`zx_object_get_property()`] with `ZX_PROP_VMO_CONTENT_SIZE` to read the
 content size of the VMO. Use [`zx_object_set_property()`] with
-**ZX_PROP_VMO_CONTENT_SIZE** to set the content size of the VMO without
+`ZX_PROP_VMO_CONTENT_SIZE` to set the content size of the VMO without
 actually resizing the VMO.
 
 By default the rights of the child handle will be the same as the
 original with a few exceptions. See [`zx_vmo_create()`] for a
 discussion of the details of each right.
 
-If *options* includes **ZX_VMO_CHILD_RESIZABLE** then **ZX_RIGHT_RESIZE** will be added.
+If *options* includes `ZX_VMO_CHILD_RESIZABLE` then `ZX_RIGHT_RESIZE` will be added.
 
-For **ZX_VMO_CHILD_REFERENCE**, the **ZX_VMO_CHILD_RESIZABLE** option controls whether the parent
+For `ZX_VMO_CHILD_REFERENCE`, the `ZX_VMO_CHILD_RESIZABLE` option controls whether the parent
 VMO may be resized using the reference handle returned in *out*. The reference will see a resize on
 the parent VMO if the parent VMO was resizable, regardless of the presence of
-**ZX_VMO_CHILD_RESIZABLE**. However **ZX_VMO_CHILD_RESIZABLE** is only supported if the parent VMO
+`ZX_VMO_CHILD_RESIZABLE`. However `ZX_VMO_CHILD_RESIZABLE` is only supported if the parent VMO
 was resizable, i.e. it is not possible to create a resizable reference of a non-resizable VMO.
 
-In all cases if **ZX_VMO_NO_WRITE** is set then **ZX_RIGHT_WRITE** will be removed.
+In all cases if `ZX_VMO_NO_WRITE` is set then `ZX_RIGHT_WRITE` will be removed.
 
-If *options* is **ZX_VMO_CHILD_SNAPSHOT** or **ZX_VMO_CHILD_SNAPSHOT_AT_LEAST_ON_WRITE** and
-**ZX_VMO_CHILD_NO_WRITE** is not set then **ZX_RIGHT_WRITE** will be added and **ZX_RIGHT_EXECUTE**
+If *options* is `ZX_VMO_CHILD_SNAPSHOT` or `ZX_VMO_CHILD_SNAPSHOT_AT_LEAST_ON_WRITE` and
+`ZX_VMO_CHILD_NO_WRITE` is not set then `ZX_RIGHT_WRITE` will be added and `ZX_RIGHT_EXECUTE`
 will be removed.
 
 ## Notes
 
-Creating a child VMO causes the existing (source) VMO **ZX_VMO_ZERO_CHILDREN** signal
+Creating a child VMO causes the existing (source) VMO `ZX_VMO_ZERO_CHILDREN` signal
 to become inactive. Only when the last child is destroyed and no mappings
-of those child into address spaces exist, will **ZX_VMO_ZERO_CHILDREN** become
+of those child into address spaces exist, will `ZX_VMO_ZERO_CHILDREN` become
 active again.
 
 Non-slice child vmos will interact with the VMO syscalls in the following ways:
@@ -135,33 +135,33 @@ Non-slice child vmos will interact with the VMO syscalls in the following ways:
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_VMO** and have **ZX_RIGHT_DUPLICATE** and have **ZX_RIGHT_READ**.
+*handle* must be of type `ZX_OBJ_TYPE_VMO` and have `ZX_RIGHT_DUPLICATE` and have `ZX_RIGHT_READ`.
 
 ## Return value
 
-`zx_vmo_create_child()` returns **ZX_OK** on success. In the event
+`zx_vmo_create_child()` returns `ZX_OK` on success. In the event
 of failure, a negative error value is returned.
 
 ## Errors
 
-**ZX_ERR_BAD_TYPE**  Input handle is not a VMO.
+`ZX_ERR_BAD_TYPE`  Input handle is not a VMO.
 
-**ZX_ERR_ACCESS_DENIED**  Input handle does not have sufficient rights.
+`ZX_ERR_ACCESS_DENIED`  Input handle does not have sufficient rights.
 
-**ZX_ERR_INVALID_ARGS**  *out* is an invalid pointer or NULL
+`ZX_ERR_INVALID_ARGS`  *out* is an invalid pointer or NULL
 or the offset is not page aligned, or an incompatible combination of *options* was given.
 
-**ZX_ERR_OUT_OF_RANGE**  *offset* + *size* is too large.
+`ZX_ERR_OUT_OF_RANGE`  *offset* + *size* is too large.
 
-**ZX_ERR_NO_MEMORY**  Failure due to lack of memory.
+`ZX_ERR_NO_MEMORY`  Failure due to lack of memory.
 There is no good way for userspace to handle this (unlikely) error.
 In a future build this error will no longer occur.
 
-**ZX_ERR_BAD_STATE**  A COW child could not be created because the vmo has some
+`ZX_ERR_BAD_STATE`  A COW child could not be created because the vmo has some
 pinned pages.
 
-**ZX_ERR_NOT_SUPPORTED**  Input handle is a discardable VMO, or input handle is
-a resizable VMO and *options* contains **ZX_VMO_CHILD_SLICE**.
+`ZX_ERR_NOT_SUPPORTED`  Input handle is a discardable VMO, or input handle is
+a resizable VMO and *options* contains `ZX_VMO_CHILD_SLICE`.
 
 ## See also
 

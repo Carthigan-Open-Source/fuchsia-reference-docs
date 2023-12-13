@@ -35,26 +35,26 @@ to a port, or [`zx_interrupt_wait()`] to return if it is waiting on this interru
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_INTERRUPT** and have **ZX_RIGHT_SIGNAL**.
+*handle* must be of type `ZX_OBJ_TYPE_INTERRUPT` and have `ZX_RIGHT_SIGNAL`.
 
 ## Return value
 
-`zx_interrupt_trigger()` returns **ZX_OK** on success. In the event
+`zx_interrupt_trigger()` returns `ZX_OK` on success. In the event
 of failure, a negative error value is returned.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE** *handle* is an invalid handle.
+`ZX_ERR_BAD_HANDLE` *handle* is an invalid handle.
 
-**ZX_ERR_WRONG_TYPE** *handle* is not an interrupt object.
+`ZX_ERR_WRONG_TYPE` *handle* is not an interrupt object.
 
-**ZX_ERR_BAD_STATE** *handle* is not a virtual interrupt.
+`ZX_ERR_BAD_STATE` *handle* is not a virtual interrupt.
 
-**ZX_ERR_CANCELED**  [`zx_interrupt_destroy()`] was called on *handle*.
+`ZX_ERR_CANCELED`  [`zx_interrupt_destroy()`] was called on *handle*.
 
-**ZX_ERR_ACCESS_DENIED** *handle* lacks **ZX_RIGHT_SIGNAL**.
+`ZX_ERR_ACCESS_DENIED` *handle* lacks `ZX_RIGHT_SIGNAL`.
 
-**ZX_ERR_INVALID_ARGS** *options* is non-zero.
+`ZX_ERR_INVALID_ARGS` *options* is non-zero.
 
 ## See also
 

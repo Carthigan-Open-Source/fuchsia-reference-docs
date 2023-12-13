@@ -37,7 +37,7 @@ zircon/syscalls/debug.h for the contents of the structures on each platform.
 
 To use the `zx_thread_write_state()` function with the `ZX_THREAD_STATE_DEBUG_REGS`
 flag, you must specify `kernel.enable-serial-syscalls=true` on the kernel command line.
-Otherwise, the function returns **ZX_ERR_NOT_SUPPORTED**.
+Otherwise, the function returns `ZX_ERR_NOT_SUPPORTED`.
 
 ## STATES
 
@@ -75,34 +75,34 @@ needed is to set the correct address in DBGBVR and write 1 to DBGBCR.
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_THREAD** and have **ZX_RIGHT_WRITE**.
+*handle* must be of type `ZX_OBJ_TYPE_THREAD` and have `ZX_RIGHT_WRITE`.
 
 ## Return value
 
-`zx_thread_write_state()` returns **ZX_OK** on success.
+`zx_thread_write_state()` returns `ZX_OK` on success.
 In the event of failure, a negative error value is returned.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE**  *handle* is not a valid handle.
+`ZX_ERR_BAD_HANDLE`  *handle* is not a valid handle.
 
-**ZX_ERR_WRONG_TYPE**  *handle* is not that of a thread.
+`ZX_ERR_WRONG_TYPE`  *handle* is not that of a thread.
 
-**ZX_ERR_ACCESS_DENIED**  *handle* lacks **ZX_RIGHT_WRITE**.
+`ZX_ERR_ACCESS_DENIED`  *handle* lacks `ZX_RIGHT_WRITE`.
 
-**ZX_ERR_INVALID_ARGS**  *kind* is not valid, *buffer* is an invalid pointer,
+`ZX_ERR_INVALID_ARGS`  *kind* is not valid, *buffer* is an invalid pointer,
 *buffer_size* doesn't match the size of the structure expected for *kind* or
 the given values to set are not valid.
 
-**ZX_ERR_NO_MEMORY**  Failure due to lack of memory.
+`ZX_ERR_NO_MEMORY`  Failure due to lack of memory.
 There is no good way for userspace to handle this (unlikely) error.
 In a future build this error will no longer occur.
 
-**ZX_ERR_BAD_STATE**  The thread is not stopped at a point where state
+`ZX_ERR_BAD_STATE`  The thread is not stopped at a point where state
 is available. The thread state may only be read when the thread is stopped due
 to an exception.
 
-**ZX_ERR_NOT_SUPPORTED**  *kind* is not supported.
+`ZX_ERR_NOT_SUPPORTED`  *kind* is not supported.
 This can happen, for example, when trying to read a register set that
 is not supported by the hardware the program is currently running on,
 or when using the `ZX_THREAD_STATE_DEBUG_REGS` kind without specifying
@@ -110,7 +110,7 @@ or when using the `ZX_THREAD_STATE_DEBUG_REGS` kind without specifying
 
 #### ARM
 
-**ZX_ERR_INVALID_ARGS**   If the address provided to a DBGBVR register is not
+`ZX_ERR_INVALID_ARGS`   If the address provided to a DBGBVR register is not
 valid (ie. not addressable from userspace). Also if any value is set for a HW
 breakpoint beyond the number provided by the platform (see above for
 information about retrieving that number).

@@ -51,16 +51,16 @@ If the buffer is insufficiently large, *avail* will be larger than *actual*.
 
 ### ZX_INFO_HANDLE_VALID
 
-*handle* type: **Any**
+*handle* type: `Any`
 
-*buffer* type: **n/a**
+*buffer* type: `n/a`
 
-Returns **ZX_OK** if *handle* is valid, or **ZX_ERR_BAD_HANDLE** otherwise. No
+Returns `ZX_OK` if *handle* is valid, or `ZX_ERR_BAD_HANDLE` otherwise. No
 records are returned and *buffer* may be NULL.
 
 ### ZX_INFO_HANDLE_BASIC
 
-*handle* type: **Any**
+*handle* type: `Any`
 
 *buffer* type: `zx_info_handle_basic_t[1]`
 
@@ -89,7 +89,7 @@ typedef struct zx_info_handle_basic {
 
 ### ZX_INFO_HANDLE_COUNT
 
-*handle* type: **Any**
+*handle* type: `Any`
 
 *buffer* type: `zx_info_handle_count_t[1]`
 
@@ -108,7 +108,7 @@ even as the last handle is transferred from one process to another.
 
 ### ZX_INFO_PROCESS_HANDLE_STATS
 
-*handle* type: **Process**
+*handle* type: `Process`
 
 *buffer* type: `zx_info_process_handle_stats_t[1]`
 
@@ -121,7 +121,7 @@ typedef struct zx_info_process_handle_stats {
 
 ### ZX_INFO_HANDLE_TABLE
 
-*handle* type: **Process**
+*handle* type: `Process`
 
 *buffer* type: `zx_info_handle_extended_t[n]`
 
@@ -169,7 +169,7 @@ have been closed.
 
 ### ZX_INFO_JOB
 
-*handle* type: **Job**
+*handle* type: `Job`
 
 *buffer* type: `zx_info_job_t[1]`
 
@@ -196,7 +196,7 @@ may still be in the process of exiting.
 
 ### ZX_INFO_PROCESS
 
-*handle* type: **Process**
+*handle* type: `Process`
 
 *buffer* type: `zx_info_process_t[1]`
 
@@ -222,7 +222,7 @@ threads may still be in the process of exiting.
 
 ### ZX_INFO_PROCESS_THREADS
 
-*handle* type: **Process**
+*handle* type: `Process`
 
 *buffer* type: `zx_koid_t[n]`
 
@@ -237,7 +237,7 @@ time the list of threads was obtained, it could be larger than *actual*.
 
 ### ZX_INFO_THREAD
 
-*handle* type: **Thread**
+*handle* type: `Thread`
 
 *buffer* type: `zx_info_thread_t[1]`
 
@@ -265,58 +265,58 @@ typedef struct zx_info_thread {
 The values in this struct are mainly for informational and debugging purposes at
 the moment.
 
-The various **ZX_THREAD_STATE_** values are defined by
+The various `ZX_THREAD_STATE_` values are defined by
 
 ```
 #include <zircon/syscalls/object.h>
 ```
 
-*   **ZX_THREAD_STATE_NEW**: The thread has been created but it has not started
+*   `ZX_THREAD_STATE_NEW`: The thread has been created but it has not started
     running yet.
-*   **ZX_THREAD_STATE_RUNNING**: The thread is running user code normally.
-*   **ZX_THREAD_STATE_SUSPENDED**: Stopped due to [`zx_task_suspend()`].
-*   **ZX_THREAD_STATE_BLOCKED**: In a syscall or handling an exception. This
-    value is never returned by itself. See **ZX_THREAD_STATE_BLOCKED_\*** below.
-*   **ZX_THREAD_STATE_DYING**: The thread is in the process of being terminated,
+*   `ZX_THREAD_STATE_RUNNING`: The thread is running user code normally.
+*   `ZX_THREAD_STATE_SUSPENDED`: Stopped due to [`zx_task_suspend()`].
+*   `ZX_THREAD_STATE_BLOCKED`: In a syscall or handling an exception. This
+    value is never returned by itself. See `ZX_THREAD_STATE_BLOCKED_\`* below.
+*   `ZX_THREAD_STATE_DYING`: The thread is in the process of being terminated,
     but it has not been stopped yet.
-*   **ZX_THREAD_STATE_DEAD**: The thread has stopped running.
+*   `ZX_THREAD_STATE_DEAD`: The thread has stopped running.
 
 When a thread is stopped inside a blocking syscall, or stopped in an exception,
-the value returned in **state** is one of the following:
+the value returned in `state` is one of the following:
 
-*   **ZX_THREAD_STATE_BLOCKED_EXCEPTION**: The thread is stopped in an
+*   `ZX_THREAD_STATE_BLOCKED_EXCEPTION`: The thread is stopped in an
     exception.
-*   **ZX_THREAD_STATE_BLOCKED_SLEEPING**: The thread is stopped in
+*   `ZX_THREAD_STATE_BLOCKED_SLEEPING`: The thread is stopped in
     [`zx_nanosleep()`].
-*   **ZX_THREAD_STATE_BLOCKED_FUTEX**: The thread is stopped in
+*   `ZX_THREAD_STATE_BLOCKED_FUTEX`: The thread is stopped in
     [`zx_futex_wait()`].
-*   **ZX_THREAD_STATE_BLOCKED_PORT**: The thread is stopped in
+*   `ZX_THREAD_STATE_BLOCKED_PORT`: The thread is stopped in
     [`zx_port_wait()`].
-*   **ZX_THREAD_STATE_BLOCKED_CHANNEL**: The thread is stopped in
+*   `ZX_THREAD_STATE_BLOCKED_CHANNEL`: The thread is stopped in
     [`zx_channel_call()`].
-*   **ZX_THREAD_STATE_BLOCKED_WAIT_ONE**: The thread is stopped in
+*   `ZX_THREAD_STATE_BLOCKED_WAIT_ONE`: The thread is stopped in
     [`zx_object_wait_one()`].
-*   **ZX_THREAD_STATE_BLOCKED_WAIT_MANY**: The thread is stopped in
+*   `ZX_THREAD_STATE_BLOCKED_WAIT_MANY`: The thread is stopped in
     [`zx_object_wait_many()`].
-*   **ZX_THREAD_STATE_BLOCKED_INTERRUPT**: The thread is stopped in
+*   `ZX_THREAD_STATE_BLOCKED_INTERRUPT`: The thread is stopped in
     [`zx_interrupt_wait()`].
 
-The various **ZX_EXCEPTION_CHANNEL_TYPE_** values are defined by
+The various `ZX_EXCEPTION_CHANNEL_TYPE_` values are defined by
 
 ```
 #include <zircon/syscalls/exception.h>
 ```
 
-*   **ZX_EXCEPTION_CHANNEL_TYPE_NONE**
-*   **ZX_EXCEPTION_CHANNEL_TYPE_DEBUGGER**
-*   **ZX_EXCEPTION_CHANNEL_TYPE_THREAD**
-*   **ZX_EXCEPTION_CHANNEL_TYPE_PROCESS**
-*   **ZX_EXCEPTION_CHANNEL_TYPE_JOB**
-*   **ZX_EXCEPTION_CHANNEL_TYPE_JOB_DEBUGGER**
+*   `ZX_EXCEPTION_CHANNEL_TYPE_NONE`
+*   `ZX_EXCEPTION_CHANNEL_TYPE_DEBUGGER`
+*   `ZX_EXCEPTION_CHANNEL_TYPE_THREAD`
+*   `ZX_EXCEPTION_CHANNEL_TYPE_PROCESS`
+*   `ZX_EXCEPTION_CHANNEL_TYPE_JOB`
+*   `ZX_EXCEPTION_CHANNEL_TYPE_JOB_DEBUGGER`
 
 ### ZX_INFO_THREAD_EXCEPTION_REPORT
 
-*handle* type: **Thread**
+*handle* type: `Thread`
 
 *buffer* type: `zx_exception_report_t[1]`
 
@@ -326,14 +326,14 @@ The various **ZX_EXCEPTION_CHANNEL_TYPE_** values are defined by
 
 If the thread is currently in an exception and is waiting for an exception
 response, then this returns the exception report as a single
-`zx_exception_report_t`, with status **ZX_OK**.
+`zx_exception_report_t`, with status `ZX_OK`.
 
-Returns **ZX_ERR_BAD_STATE** if the thread is not in an exception and waiting
+Returns `ZX_ERR_BAD_STATE` if the thread is not in an exception and waiting
 for an exception response.
 
 ### ZX_INFO_THREAD_STATS {#zx-info-thread-stats}
 
-*handle* type: **Thread**
+*handle* type: `Thread`
 
 *buffer* type: `zx_info_thread_stats[1]`
 
@@ -352,11 +352,11 @@ typedef struct zx_info_thread_stats {
 } zx_info_thread_stats_t;
 ```
 
-Returns **ZX_ERR_BAD_STATE** if the thread has exited.
+Returns `ZX_ERR_BAD_STATE` if the thread has exited.
 
 ### ZX_INFO_GUEST_STATS
 
-*handle* type: **Resource** (Specifically, the info resource)
+*handle* type: `Resource` (Specifically, the info resource)
 
 *buffer* type: `zx_info_guest_stats_t[1]`
 
@@ -403,7 +403,7 @@ typedef struct zx_x86_64_info_guest_stats {
 Note: many values of this topic are being retired in favor of a different
 mechanism.
 
-*handle* type: **Resource** (Specifically, the info resource)
+*handle* type: `Resource` (Specifically, the info resource)
 
 *buffer* type: `zx_info_cpu_stats_t[1]`
 
@@ -438,7 +438,7 @@ typedef struct zx_info_cpu_stats {
 
 ### ZX_INFO_VMAR
 
-*handle* type: **VM Address Region**
+*handle* type: `VM Address Region`
 
 *buffer* type: `zx_info_vmar_t[1]`
 
@@ -457,7 +457,7 @@ that the VMAR occupies.
 
 ### ZX_INFO_VMO
 
-*handle* type: **VM Object**
+*handle* type: `VM Object`
 
 *buffer* type: `zx_info_vmo_t[1]`
 
@@ -524,7 +524,7 @@ VMO.
 
 ### ZX_INFO_SOCKET
 
-*handle* type: **Socket**
+*handle* type: `Socket`
 
 *buffer* type: `zx_info_socket_t[1]`
 
@@ -567,7 +567,7 @@ typedef struct zx_info_socket {
 
 ### ZX_INFO_TIMER
 
-*handle* type: **Timer**
+*handle* type: `Timer`
 
 *buffer* type: `zx_info_timer_t[1]`
 
@@ -596,7 +596,7 @@ typedef struct zx_info_timer {
 
 ### ZX_INFO_JOB_CHILDREN
 
-*handle* type: **Job**
+*handle* type: `Job`
 
 *buffer* type: `zx_koid_t[n]`
 
@@ -605,7 +605,7 @@ Job handle.
 
 ### ZX_INFO_JOB_PROCESSES
 
-*handle* type: **Job**
+*handle* type: `Job`
 
 *buffer* type: `zx_koid_t[n]`
 
@@ -614,7 +614,7 @@ provided Job handle.
 
 ### ZX_INFO_TASK_STATS
 
-*handle* type: **Process**
+*handle* type: `Process`
 
 *buffer* type: `zx_info_task_stats_t[1]`
 
@@ -650,11 +650,11 @@ typedef struct zx_info_task_stats {
 
 Additional errors:
 
-*   **ZX_ERR_BAD_STATE**: If the target process has terminated
+*   `ZX_ERR_BAD_STATE`: If the target process has terminated
 
 ### ZX_INFO_TASK_RUNTIME
 
-*handle* type: **Job**, **Process**, or **Thread**
+*handle* type: `Job`, `Process`, or `Thread`
 
 *buffer* type: `zx_info_task_runtime_t[1]`
 
@@ -708,7 +708,7 @@ waiting on events or I/O. These stats may be used to:
 
 ### ZX_INFO_PROCESS_MAPS
 
-*handle* type: **Process**, with **ZX_RIGHT_READ**
+*handle* type: `Process`, with `ZX_RIGHT_READ`
 
 *buffer* type: `zx_info_maps_t[n]`
 
@@ -765,13 +765,13 @@ the maps of arbitrary processes by koid.
 
 Additional errors:
 
-*   **ZX_ERR_ACCESS_DENIED**: If the appropriate rights are missing.
-*   **ZX_ERR_BAD_STATE**: If the target process has terminated, or if its
+*   `ZX_ERR_ACCESS_DENIED`: If the appropriate rights are missing.
+*   `ZX_ERR_BAD_STATE`: If the target process has terminated, or if its
     address space has been destroyed
 
 ### ZX_INFO_PROCESS_VMOS
 
-*handle* type: **Process**, with **ZX_RIGHT_READ**
+*handle* type: `Process`, with `ZX_RIGHT_READ`
 
 *buffer* type: `zx_info_vmo_t[n]`
 
@@ -865,7 +865,7 @@ the VMOs of arbitrary processes by koid.
 
 ### ZX_INFO_KMEM_STATS
 
-*handle* type: **Resource** (Specifically, the info resource)
+*handle* type: `Resource` (Specifically, the info resource)
 
 *buffer* type: `zx_info_kmem_stats_t[1]`
 
@@ -907,7 +907,7 @@ typedef struct zx_info_kmem_stats {
 
 ### ZX_INFO_KMEM_STATS_EXTENDED
 
-*handle* type: **Resource** (Specifically, the info resource)
+*handle* type: `Resource` (Specifically, the info resource)
 
 *buffer* type: `zx_info_kmem_stats_extended_t[1]`
 
@@ -978,7 +978,7 @@ typedef struct zx_info_kmem_stats_extended {
 
 ### ZX_INFO_KMEM_STATS_COMPRESSION
 
-*handle* type: **Resource** (Specifically, the info resource)
+*handle* type: `Resource` (Specifically, the info resource)
 
 *buffer* type: `zx_info_kmem_stats_compression_t[1]`
 
@@ -1058,7 +1058,7 @@ typedef struct zx_info_kmem_stats_compression {
 
 ### ZX_INFO_RESOURCE
 
-*handle* type: **Resource**
+*handle* type: `Resource`
 
 *buffer* type: `zx_info_resource_t[1]`
 
@@ -1080,16 +1080,16 @@ typedef struct zx_info_resource {
 
 The resource kind is one of
 
-*   **ZX_RSRC_KIND_ROOT**
-*   **ZX_RSRC_KIND_MMIO**
-*   **ZX_RSRC_KIND_IOPORT**
-*   **ZX_RSRC_KIND_IRQ**
-*   **ZX_RSRC_KIND_SMC**
-*   **ZX_RSRC_KIND_SYSTEM**
+*   `ZX_RSRC_KIND_ROOT`
+*   `ZX_RSRC_KIND_MMIO`
+*   `ZX_RSRC_KIND_IOPORT`
+*   `ZX_RSRC_KIND_IRQ`
+*   `ZX_RSRC_KIND_SMC`
+*   `ZX_RSRC_KIND_SYSTEM`
 
 ### ZX_INFO_BTI
 
-*handle* type: **Bus Transaction Initiator**
+*handle* type: `Bus Transaction Initiator`
 
 *buffer* type: `zx_info_bti_t[1]`
 
@@ -1116,7 +1116,7 @@ typedef struct zx_info_bti {
 
 ### ZX_INFO_MEMORY_ATTRIBUTION
 
-*handle* type: **Job**, or **Process**
+*handle* type: `Job`, or `Process`
 
 *buffer* type: `zx_info_memory_attribution_t[n]`
 
@@ -1138,7 +1138,7 @@ typedef struct zx_info_memory_attribution {
 
 ### Topic ZX_INFO_IOB
 
-*handle* type: **IOBuffer**
+*handle* type: `IOBuffer`
 
 *buffer* type: `zx_info_iob_t[1]`
 
@@ -1159,7 +1159,7 @@ typedef struct zx_info_iob {
 
 Returns information about each region of an IOB as an array of `zx_iob_region_info_t`
 
-*handle* type: **IOBuffer**
+*handle* type: `IOBuffer`
 
 *buffer* type: `zx_iob_region_info_t[n]`
 
@@ -1178,80 +1178,80 @@ and Ep1 when created.
 
 ## Rights
 
-If *topic* is **ZX_INFO_PROCESS**, *handle* must be of type **ZX_OBJ_TYPE_PROCESS** and have **ZX_RIGHT_INSPECT**.
+If *topic* is `ZX_INFO_PROCESS`, *handle* must be of type `ZX_OBJ_TYPE_PROCESS` and have `ZX_RIGHT_INSPECT`.
 
-If *topic* is **ZX_INFO_JOB**, *handle* must be of type **ZX_OBJ_TYPE_JOB** and have **ZX_RIGHT_INSPECT**.
+If *topic* is `ZX_INFO_JOB`, *handle* must be of type `ZX_OBJ_TYPE_JOB` and have `ZX_RIGHT_INSPECT`.
 
-If *topic* is **ZX_INFO_PROCESS_THREADS**, *handle* must be of type **ZX_OBJ_TYPE_PROCESS** and have **ZX_RIGHT_ENUMERATE**.
+If *topic* is `ZX_INFO_PROCESS_THREADS`, *handle* must be of type `ZX_OBJ_TYPE_PROCESS` and have `ZX_RIGHT_ENUMERATE`.
 
-If *topic* is **ZX_INFO_JOB_CHILDREN**, *handle* must be of type **ZX_OBJ_TYPE_JOB** and have **ZX_RIGHT_ENUMERATE**.
+If *topic* is `ZX_INFO_JOB_CHILDREN`, *handle* must be of type `ZX_OBJ_TYPE_JOB` and have `ZX_RIGHT_ENUMERATE`.
 
-If *topic* is **ZX_INFO_JOB_PROCESSES**, *handle* must be of type **ZX_OBJ_TYPE_JOB** and have **ZX_RIGHT_ENUMERATE**.
+If *topic* is `ZX_INFO_JOB_PROCESSES`, *handle* must be of type `ZX_OBJ_TYPE_JOB` and have `ZX_RIGHT_ENUMERATE`.
 
-If *topic* is **ZX_INFO_THREAD**, *handle* must be of type **ZX_OBJ_TYPE_THREAD** and have **ZX_RIGHT_INSPECT**.
+If *topic* is `ZX_INFO_THREAD`, *handle* must be of type `ZX_OBJ_TYPE_THREAD` and have `ZX_RIGHT_INSPECT`.
 
-If *topic* is **ZX_INFO_THREAD_EXCEPTION_REPORT**, *handle* must be of type **ZX_OBJ_TYPE_THREAD** and have **ZX_RIGHT_INSPECT**.
+If *topic* is `ZX_INFO_THREAD_EXCEPTION_REPORT`, *handle* must be of type `ZX_OBJ_TYPE_THREAD` and have `ZX_RIGHT_INSPECT`.
 
-If *topic* is **ZX_INFO_THREAD_STATS**, *handle* must be of type **ZX_OBJ_TYPE_THREAD** and have **ZX_RIGHT_INSPECT**.
+If *topic* is `ZX_INFO_THREAD_STATS`, *handle* must be of type `ZX_OBJ_TYPE_THREAD` and have `ZX_RIGHT_INSPECT`.
 
-If *topic* is **ZX_INFO_TASK_STATS**, *handle* must be of type **ZX_OBJ_TYPE_PROCESS** and have **ZX_RIGHT_INSPECT**.
+If *topic* is `ZX_INFO_TASK_STATS`, *handle* must be of type `ZX_OBJ_TYPE_PROCESS` and have `ZX_RIGHT_INSPECT`.
 
-If *topic* is **ZX_INFO_PROCESS_MAPS**, *handle* must be of type **ZX_OBJ_TYPE_PROCESS** and have **ZX_RIGHT_INSPECT**.
+If *topic* is `ZX_INFO_PROCESS_MAPS`, *handle* must be of type `ZX_OBJ_TYPE_PROCESS` and have `ZX_RIGHT_INSPECT`.
 
-If *topic* is **ZX_INFO_PROCESS_VMOS**, *handle* must be of type **ZX_OBJ_TYPE_PROCESS** and have **ZX_RIGHT_INSPECT**.
+If *topic* is `ZX_INFO_PROCESS_VMOS`, *handle* must be of type `ZX_OBJ_TYPE_PROCESS` and have `ZX_RIGHT_INSPECT`.
 
-If *topic* is **ZX_INFO_VMO**, *handle* must be of type **ZX_OBJ_TYPE_VMO**.
+If *topic* is `ZX_INFO_VMO`, *handle* must be of type `ZX_OBJ_TYPE_VMO`.
 
-If *topic* is **ZX_INFO_VMAR**, *handle* must be of type **ZX_OBJ_TYPE_VMAR** and have **ZX_RIGHT_INSPECT**.
+If *topic* is `ZX_INFO_VMAR`, *handle* must be of type `ZX_OBJ_TYPE_VMAR` and have `ZX_RIGHT_INSPECT`.
 
-If *topic* is **ZX_INFO_GUEST_STATS**, *handle* must have resource kind **ZX_RSRC_KIND_SYSTEM** with base **ZX_RSRC_SYSTEM_INFO_BASE**.
+If *topic* is `ZX_INFO_GUEST_STATS`, *handle* must have resource kind `ZX_RSRC_KIND_SYSTEM` with base `ZX_RSRC_SYSTEM_INFO_BASE`.
 
-If *topic* is **ZX_INFO_CPU_STATS**, *handle* must have resource kind **ZX_RSRC_KIND_SYSTEM** with base **ZX_RSRC_SYSTEM_INFO_BASE**.
+If *topic* is `ZX_INFO_CPU_STATS`, *handle* must have resource kind `ZX_RSRC_KIND_SYSTEM` with base `ZX_RSRC_SYSTEM_INFO_BASE`.
 
-If *topic* is **ZX_INFO_KMEM_STATS**, *handle* must have resource kind **ZX_RSRC_KIND_SYSTEM** with base **ZX_RSRC_SYSTEM_INFO_BASE**.
+If *topic* is `ZX_INFO_KMEM_STATS`, *handle* must have resource kind `ZX_RSRC_KIND_SYSTEM` with base `ZX_RSRC_SYSTEM_INFO_BASE`.
 
-If *topic* is **ZX_INFO_KMEM_STATS_EXTENDED**, *handle* must have resource kind **ZX_RSRC_KIND_SYSTEM** with base **ZX_RSRC_SYSTEM_INFO_BASE**.
+If *topic* is `ZX_INFO_KMEM_STATS_EXTENDED`, *handle* must have resource kind `ZX_RSRC_KIND_SYSTEM` with base `ZX_RSRC_SYSTEM_INFO_BASE`.
 
-If *topic* is **ZX_INFO_RESOURCE**, *handle* must be of type **ZX_OBJ_TYPE_RESOURCE** and have **ZX_RIGHT_INSPECT**.
+If *topic* is `ZX_INFO_RESOURCE`, *handle* must be of type `ZX_OBJ_TYPE_RESOURCE` and have `ZX_RIGHT_INSPECT`.
 
-If *topic* is **ZX_INFO_HANDLE_COUNT**, *handle* must have **ZX_RIGHT_INSPECT**.
+If *topic* is `ZX_INFO_HANDLE_COUNT`, *handle* must have `ZX_RIGHT_INSPECT`.
 
-If *topic* is **ZX_INFO_BTI**, *handle* must be of type **ZX_OBJ_TYPE_BTI** and have **ZX_RIGHT_INSPECT**.
+If *topic* is `ZX_INFO_BTI`, *handle* must be of type `ZX_OBJ_TYPE_BTI` and have `ZX_RIGHT_INSPECT`.
 
-If *topic* is **ZX_INFO_PROCESS_HANDLE_STATS**, *handle* must be of type **ZX_OBJ_TYPE_PROCESS** and have **ZX_RIGHT_INSPECT**.
+If *topic* is `ZX_INFO_PROCESS_HANDLE_STATS`, *handle* must be of type `ZX_OBJ_TYPE_PROCESS` and have `ZX_RIGHT_INSPECT`.
 
-If *topic* is **ZX_INFO_SOCKET**, *handle* must be of type **ZX_OBJ_TYPE_SOCKET** and have **ZX_RIGHT_INSPECT**.
+If *topic* is `ZX_INFO_SOCKET`, *handle* must be of type `ZX_OBJ_TYPE_SOCKET` and have `ZX_RIGHT_INSPECT`.
 
-If *topic* is **ZX_INFO_MSI**, *handle* must be of type **ZX_OBJ_TYPE_MSI** and have **ZX_RIGHT_INSPECT**.
+If *topic* is `ZX_INFO_MSI`, *handle* must be of type `ZX_OBJ_TYPE_MSI` and have `ZX_RIGHT_INSPECT`.
 
-If *topic* is **ZX_INFO_TASK_RUNTIME**, *handle* must be of type **ZX_OBJ_TYPE_THREAD**, **ZX_OBJ_TYPE_PROCESS**, or **ZX_OBJ_TYPE_JOB**, and have **ZX_RIGHT_INSPECT**.
+If *topic* is `ZX_INFO_TASK_RUNTIME`, *handle* must be of type `ZX_OBJ_TYPE_THREAD`, `ZX_OBJ_TYPE_PROCESS`, or `ZX_OBJ_TYPE_JOB`, and have `ZX_RIGHT_INSPECT`.
 
-If *topic* is **ZX_INFO_MEMORY_ATTRIBUTION**, *handle* must have **ZX_RIGHT_INSPECT**.
+If *topic* is `ZX_INFO_MEMORY_ATTRIBUTION`, *handle* must have `ZX_RIGHT_INSPECT`.
 
 ## Return value
 
-`zx_object_get_info()` returns **ZX_OK** on success. In the event of failure, a
+`zx_object_get_info()` returns `ZX_OK` on success. In the event of failure, a
 negative error value is returned.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE** *handle* is not a valid handle.
+`ZX_ERR_BAD_HANDLE` *handle* is not a valid handle.
 
-**ZX_ERR_WRONG_TYPE** *handle* is not an appropriate type for *topic*
+`ZX_ERR_WRONG_TYPE` *handle* is not an appropriate type for *topic*
 
-**ZX_ERR_ACCESS_DENIED**: If *handle* does not have the necessary rights for the
+`ZX_ERR_ACCESS_DENIED`: If *handle* does not have the necessary rights for the
 operation.
 
-**ZX_ERR_INVALID_ARGS** *buffer*, *actual*, or *avail* are invalid pointers.
+`ZX_ERR_INVALID_ARGS` *buffer*, *actual*, or *avail* are invalid pointers.
 
-**ZX_ERR_NO_MEMORY** Failure due to lack of memory. There is no good way for
+`ZX_ERR_NO_MEMORY` Failure due to lack of memory. There is no good way for
 userspace to handle this (unlikely) error. In a future build this error will no
 longer occur.
 
-**ZX_ERR_BUFFER_TOO_SMALL** The *topic* returns a fixed number of records, but
+`ZX_ERR_BUFFER_TOO_SMALL` The *topic* returns a fixed number of records, but
 the provided buffer is not large enough for these records.
 
-**ZX_ERR_NOT_SUPPORTED** *topic* does not exist.
+`ZX_ERR_NOT_SUPPORTED` *topic* does not exist.
 
 ## EXAMPLES
 

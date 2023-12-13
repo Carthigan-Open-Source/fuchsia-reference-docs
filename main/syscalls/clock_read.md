@@ -25,7 +25,7 @@ zx_status_t zx_clock_read(zx_handle_t handle, zx_time_t* now);
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_CLOCK** and have **ZX_RIGHT_READ**.
+*handle* must be of type `ZX_OBJ_TYPE_CLOCK` and have `ZX_RIGHT_READ`.
 
 ## Description
 
@@ -34,13 +34,13 @@ Perform a basic read of the clock object and return its current time in the
 
 ## Return value
 
-On success, returns **ZX_OK** along with the clock's current time in the *now* output parameter.
+On success, returns `ZX_OK` along with the clock's current time in the *now* output parameter.
 
 ## Errors
 
- - **ZX_ERR_BAD_HANDLE** : *handle* is either an invalid handle, or a handle to
-   an object type that is not **ZX_OBJ_TYPE_CLOCK**.
- - **ZX_ERR_ACCESS_DENIED** : *handle* lacks the **ZX_RIGHT_READ** right.
+ - `ZX_ERR_BAD_HANDLE` : *handle* is either an invalid handle, or a handle to
+   an object type that is not `ZX_OBJ_TYPE_CLOCK`.
+ - `ZX_ERR_ACCESS_DENIED` : *handle* lacks the `ZX_RIGHT_READ` right.
 
 ## See also
 

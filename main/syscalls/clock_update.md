@@ -27,7 +27,7 @@ zx_status_t zx_clock_update(zx_handle_t handle,
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_CLOCK** and have **ZX_RIGHT_WRITE**.
+*handle* must be of type `ZX_OBJ_TYPE_CLOCK` and have `ZX_RIGHT_WRITE`.
 
 ## Description
 
@@ -44,7 +44,7 @@ an atomic operation from the perspective of all other users in the system.
 
 The first update operation performed by a clock maintainer must include a valid
 value. This update is the update that starts the clock and defines its initial
-value. Before this update operation has succeeded, the **ZX_CLOCK_STARTED**
+value. Before this update operation has succeeded, the `ZX_CLOCK_STARTED`
 signal will be de-asserted, and afterwards it will be asserted and remain so for
 the lifetime of the clock.
 
@@ -54,10 +54,10 @@ structure to the update call, setting the bits in `options` which indicate both
 the explicit version of the structure (version 2), and which of these fields are
 valid and should be set. Defined `options` bits are
 
-+ **ZX_CLOCK_UPDATE_OPTION_SYNTHETIC_VALUE_VALID**
-+ **ZX_CLOCK_UPDATE_OPTION_REFERENCE_VALUE_VALID**
-+ **ZX_CLOCK_UPDATE_OPTION_RATE_ADJUST_VALID**
-+ **ZX_CLOCK_UPDATE_OPTION_ERROR_BOUND_VALID**
++ `ZX_CLOCK_UPDATE_OPTION_SYNTHETIC_VALUE_VALID`
++ `ZX_CLOCK_UPDATE_OPTION_REFERENCE_VALUE_VALID`
++ `ZX_CLOCK_UPDATE_OPTION_RATE_ADJUST_VALID`
++ `ZX_CLOCK_UPDATE_OPTION_ERROR_BOUND_VALID`
 
 The version of the structure is passed using the `ZX_CLOCK_ARGS_VERSION(...)`
 macro, specifically `ZX_CLOCK_ARGS_VERSION(2)` for the version 2 structure.
@@ -209,15 +209,15 @@ may help to understand the reasoning behind some of these rules and limitations.
 
 ## Return value
 
-On success, returns **ZX_OK**.
+On success, returns `ZX_OK`.
 
 ## Errors
 
- - **ZX_ERR_BAD_HANDLE** : *handle* is either an invalid handle, or a handle to
-   an object type that is not **ZX_OBJ_TYPE_CLOCK**.
- - **ZX_ERR_ACCESS_DENIED** : *handle* lacks the **ZX_RIGHT_WRITE** right.
- - **ZX_ERR_INVALID_ARGS** : The update request made is incompatible with the
-   properties of the clock. See the **DESCRIPTION** section for details of
+ - `ZX_ERR_BAD_HANDLE` : *handle* is either an invalid handle, or a handle to
+   an object type that is not `ZX_OBJ_TYPE_CLOCK`.
+ - `ZX_ERR_ACCESS_DENIED` : *handle* lacks the `ZX_RIGHT_WRITE` right.
+ - `ZX_ERR_INVALID_ARGS` : The update request made is incompatible with the
+   properties of the clock. See the `DESCRIPTION` section for details of
    permissible clock update operations. Otherwise, the version/pointer of
    the arguments structure is incorrect.
 

@@ -32,20 +32,20 @@ afterwards.
 
 ## Rights
 
-*handle* must be of type **ZX_OBJ_TYPE_BTI** and have **ZX_RIGHT_WRITE**.
+*handle* must be of type `ZX_OBJ_TYPE_BTI` and have `ZX_RIGHT_WRITE`.
 
 ## Return value
 
-`zx_bti_release_quarantine()` returns **ZX_OK** on success.
+`zx_bti_release_quarantine()` returns `ZX_OK` on success.
 In the event of failure, a negative error value is returned.
 
 ## Errors
 
-**ZX_ERR_BAD_HANDLE**  *handle* is not a valid handle.
+`ZX_ERR_BAD_HANDLE`  *handle* is not a valid handle.
 
-**ZX_ERR_WRONG_TYPE**  *handle* is not a BTI handle.
+`ZX_ERR_WRONG_TYPE`  *handle* is not a BTI handle.
 
-**ZX_ERR_ACCESS_DENIED** *handle* does not have the **ZX_RIGHT_WRITE** right.
+`ZX_ERR_ACCESS_DENIED` *handle* does not have the `ZX_RIGHT_WRITE` right.
 
 ## See also
 

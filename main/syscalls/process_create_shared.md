@@ -44,13 +44,13 @@ For more detail, see [`zx_process_create()`].
 
 ## Rights
 
-*shared_proc* must be of type **ZX_OBJ_TYPE_PROCESS** and have **ZX_RIGHT_MANAGE_PROCESS**.
+*shared_proc* must be of type `ZX_OBJ_TYPE_PROCESS` and have `ZX_RIGHT_MANAGE_PROCESS`.
 
 See [`zx_process_create()`].
 
 ## Return value
 
-On success, `zx_process_create_shared()` returns **ZX_OK**, a handle to the new process
+On success, `zx_process_create_shared()` returns `ZX_OK`, a handle to the new process
 (via *proc_handle*), and a handle to the root of its restricted address space (via
 *restricted_vmar_handle*).  In the event of failure, a negative error value is returned.
 
@@ -58,19 +58,19 @@ For more detail, see [`zx_process_create()`].
 
 ## Errors
 
-**ZX_ERR_INVALID_ARGS**  *shared_proc* is a valid handle, but pointed to a process that
+`ZX_ERR_INVALID_ARGS`  *shared_proc* is a valid handle, but pointed to a process that
 was not created via `zx_process_create_shared()`, or `zx_process_create()` with
 `ZX_PROCESS_SHARED`.
 
-**ZX_ERR_BAD_HANDLE**  *shared_proc* is not a valid handle.
+`ZX_ERR_BAD_HANDLE`  *shared_proc* is not a valid handle.
 
-**ZX_ERR_WRONG_TYPE**  *shared_proc* is not a process handle.
+`ZX_ERR_WRONG_TYPE`  *shared_proc* is not a process handle.
 
-**ZX_ERR_BAD_STATE** *shared_proc* is a valid handle but the shared state is no longer valid
+`ZX_ERR_BAD_STATE` *shared_proc* is a valid handle but the shared state is no longer valid
 (likely due to all processes sharing the state terminating).
 
-**ZX_ERR_ACCESS_DENIED**  *shared_proc* does not have the **ZX_RIGHT_MANAGE_PROCESS** right
-(only when not **ZX_HANDLE_INVALID**).
+`ZX_ERR_ACCESS_DENIED`  *shared_proc* does not have the `ZX_RIGHT_MANAGE_PROCESS` right
+(only when not `ZX_HANDLE_INVALID`).
 
 For other errors, see [`zx_process_create()`].
 

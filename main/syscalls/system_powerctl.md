@@ -40,13 +40,13 @@ about the command to be executed.
 
 Sets all processor cores as active.
 
-*arg* type: **n/a**
+*arg* type: `n/a`
 
 ### ZX_SYSTEM_POWERCTL_DISABLE_ALL_CPUS_BUT_PRIMARY
 
 Set only the primary CPU as active.
 
-*arg* type: **n/a**
+*arg* type: `n/a`
 
 ### ZX_SYSTEM_POWERCTL_ACPI_TRANSITION_S_STATE
 
@@ -74,18 +74,18 @@ struct {
 } acpi_transition_s_state;
 ```
 
-Returns **ZX_ERR_INVALID_ARGS** if the target S state is not in the range 1-5.
+Returns `ZX_ERR_INVALID_ARGS` if the target S state is not in the range 1-5.
 
-Returns **ZX_ERR_NOT_SUPPORTED** if transitioning to the target S state is not
+Returns `ZX_ERR_NOT_SUPPORTED` if transitioning to the target S state is not
 supported.
 
-Returns **ZX_ERR_BAD_STATE** if the target S state is not 5 and the secondary
+Returns `ZX_ERR_BAD_STATE` if the target S state is not 5 and the secondary
 CPUs have not been shut down.
 
-Returns **ZX_ERR_NO_MEMORY** if there are not enough resources to run the
+Returns `ZX_ERR_NO_MEMORY` if there are not enough resources to run the
 thread.
 
-Returns **ZX_ERR_INTERNAL** if the S state transition fails.
+Returns `ZX_ERR_INTERNAL` if the S state transition fails.
 
 ### ZX_SYSTEM_POWERCTL_X86_SET_PKG_PL1
 
@@ -111,49 +111,49 @@ struct {
 Restart the system, control should go through any relevant firmware and
 bootloaders.
 
-*arg* type: **n/a**
+*arg* type: `n/a`
 
 ### ZX_SYSTEM_POWERCTL_REBOOT_BOOTLOADER
 
 Restart the system, but stop in the bootloader instead of loading the operating
 system.
 
-*arg* type: **n/a**
+*arg* type: `n/a`
 
 ### ZX_SYSTEM_POWERCTL_REBOOT_RECOVERY
 
 Restart the system, but load the recovery operating system instead of the
 primary OS.
 
-*arg* type: **n/a**
+*arg* type: `n/a`
 
 ### ZX_SYSTEM_POWERCTL_SHUTDOWN
 
 Turn the system off.
 
-*arg* type: **n/a**
+*arg* type: `n/a`
 
 ### ZX_SYSTEM_POWERCTL_ACK_KERNEL_INITIATED_REBOOT
 
 Used by userspace when it is ready for a reboot in response to a previous signal
 from the kernel that the kernel wanted to reboot the system.
 
-*arg* type: **n/a**
+*arg* type: `n/a`
 
-Returns **ZX_ERR_BAD_STATE** if the kernel has not previously signaled a desire
+Returns `ZX_ERR_BAD_STATE` if the kernel has not previously signaled a desire
 to reboot.
 
 ## Rights
 
-*resource* must have resource kind **ZX_RSRC_KIND_SYSTEM** with base **ZX_RSRC_SYSTEM_POWER_BASE**.
+*resource* must have resource kind `ZX_RSRC_KIND_SYSTEM` with base `ZX_RSRC_SYSTEM_POWER_BASE`.
 
 ## Return value
 
-**ZX_OK**
+`ZX_OK`
 
 ## Errors
 
-Returns **ZX_ERR_INVALID_ARGS** when an unrecognized `cmd` value is supplied.
+Returns `ZX_ERR_INVALID_ARGS` when an unrecognized `cmd` value is supplied.
 
 ## See also
 

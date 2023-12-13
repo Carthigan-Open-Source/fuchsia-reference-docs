@@ -31,14 +31,14 @@ zx_status_t zx_ktrace_read(zx_handle_t handle,
 
 To use the `zx_ktrace_read()` function, you must specify
 `kernel.enable-debugging-syscalls=true` on the kernel command line. Otherwise,
-the function returns **ZX_ERR_NOT_SUPPORTED**.
+the function returns `ZX_ERR_NOT_SUPPORTED`.
 
 TODO(fxbug.dev/32938)
 
 ## Rights
 
-*handle* must have resource kind **ZX_RSRC_KIND_SYSTEM** with base
-**ZX_RSRC_SYSTEM_DEBUG_BASE**.
+*handle* must have resource kind `ZX_RSRC_KIND_SYSTEM` with base
+`ZX_RSRC_SYSTEM_DEBUG_BASE`.
 
 ## Return value
 
