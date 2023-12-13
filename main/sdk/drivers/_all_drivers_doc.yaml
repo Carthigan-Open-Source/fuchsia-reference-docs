@@ -1430,7 +1430,7 @@ drivers_documentation:
   - A5
   name: aml-i2c
   path: //src/devices/i2c/drivers/aml-i2c
-  short_description: AMLogic I2C driver
+  short_description: AMLogic I2C DFv1 driver
   supported_system_configurations: []
 - areas:
   - I2C
