@@ -78,6 +78,18 @@ no more children.</p>
 </table>
 
 
+#### Response {#Controller.GetExposedDict_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Controller_GetExposedDict_Result'>Controller_GetExposedDict_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### IsStarted {#Controller.IsStarted}
 
 <p>Returns true if this instance is currently running.</p>
@@ -473,6 +485,11 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
 
 
 ## **STRUCTS**
+
+### Controller_GetExposedDict_Response  {#Controller_GetExposedDict_Response data-text="Controller_GetExposedDict_Response"}
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=32)*
+
+&lt;EMPTY&gt;
 
 ### Controller_IsStarted_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Controller_IsStarted_Response data-text="Controller_IsStarted_Response"}
 *Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=24)*
@@ -1157,6 +1174,28 @@ of the ComponentController protocol.</p>
 
 
 ## **UNIONS**
+
+### Controller_GetExposedDict_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_GetExposedDict_Result data-text="Controller_GetExposedDict_Result"}
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=32)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Controller_GetExposedDict_Result.response">
+<td><h3 id="Controller_GetExposedDict_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_GetExposedDict_Response'>Controller_GetExposedDict_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Controller_GetExposedDict_Result.err">
+<td><h3 id="Controller_GetExposedDict_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### Controller_IsStarted_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Controller_IsStarted_Result data-text="Controller_IsStarted_Result"}
 *Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=24)*
