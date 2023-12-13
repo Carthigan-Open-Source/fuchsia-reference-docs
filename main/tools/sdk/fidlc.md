@@ -10,8 +10,7 @@
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-usage: fidlc [--tables TABLES_PATH]
-             [--json JSON_PATH]
+usage: fidlc [--json JSON_PATH]
              [--available PLATFORM:VERSION]
              [--name LIBRARY_NAME]
              [--experimental FLAG_NAME]
@@ -21,10 +20,6 @@ usage: fidlc [--tables TABLES_PATH]
              [--depfile DEPFILE_PATH]
              [--files [FIDL_FILE...]...]
              [--help]
-
- * `--tables TABLES_PATH`. If present, this flag instructs `fidlc` to output
-   coding tables at the given path. The coding tables are required to encode and
-   decode messages from the C and C++ bindings.
 
  * `--json JSON_PATH`. If present, this flag instructs `fidlc` to output the
    library's intermediate representation at the given path. The intermediate
