@@ -37,7 +37,7 @@ Command | Category | Description
 [fargo](cmd/fargo.md) | [Build](build/README.md) | Fargo is a prototype Fuchsia-specific wrapper around Cargo
 [fetch-build-artifacts](cmd/fetch-build-artifacts.md) | [Build](build/README.md) | TODO(fxbug.dev/60881): under construction.
 [flash](cmd/flash.md) | [Device management](device_management/README.md) | flash and, optionally, pave a connected device
-[flash-remote](cmd/flash-remote.md) | [Other](other/README.md) | Remotely build, fetch and flash
+[flash-remote](cmd/flash-remote.md) | [Other](other/README.md) | Remotely build, fetch and flash a Fuchsia image onto a device, see https://fuchsia.dev/fuchsia-src/development/sdk/ffx/flash-a-device
 [gen](cmd/gen.md) | [Build](build/README.md) | run `gn gen` against the Fuchsia build directories.
 [get-build-artifacts](cmd/get-build-artifacts.md) | [Internal api](internal_api/README.md) | DEPRECATED! Renamed to `list-build-artifacts`
 [get-build-dir](cmd/get-build-dir.md) | [Build](build/README.md) | print the current fuchsia build directory

@@ -5,7 +5,7 @@ Command | Description
 [build-metrics](../cmd/build-metrics.md) | manage build metrics configuration
 [create-pb-zip](../cmd/create-pb-zip.md) | Create pb.zip based on product\_bundles.json file. The created zip file will
 [exec](../cmd/exec.md) | read the current build config, then exec
-[flash-remote](../cmd/flash-remote.md) | Remotely build, fetch and flash
+[flash-remote](../cmd/flash-remote.md) | Remotely build, fetch and flash a Fuchsia image onto a device, see https://fuchsia.dev/fuchsia-src/development/sdk/ffx/flash-a-device
 [jq](../cmd/jq.md) | jq is a utility for manipulating JSON on the command-line.
 [list-usb-disks](../cmd/list-usb-disks.md) | list attached usb disks
 [merge-package-config](../cmd/merge-package-config.md) | 

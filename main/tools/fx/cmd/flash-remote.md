@@ -1,6 +1,6 @@
 # fx flash-remote
 
-Remotely build, fetch and flash
+Remotely build, fetch and flash a Fuchsia image onto a device, see https://fuchsia.dev/fuchsia-src/development/sdk/ffx/flash-a-device
 
 ```none
 usage: fx flash-remote HOST [DIR] [--no-flash] [--no-build]
