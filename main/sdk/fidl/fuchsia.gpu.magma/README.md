@@ -722,37 +722,6 @@ observed, but not necessarily completed.</p>
 </table>
 
 
-### ImportObject2 {#Primary.ImportObject2}
-
-<p>DEPRECATED: use ImportObject.</p>
-
-
-
-#### Request {#Primary.ImportObject2_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>object</code></td>
-            <td>
-                <code>handle&lt;handle&gt;</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>object_type</code></td>
-            <td>
-                <code><a class='link' href='#ObjectType'>ObjectType</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>object_id</code></td>
-            <td>
-                <code><a class='link' href='#ObjectId'>ObjectId</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ### IsPerformanceCounterAccessAllowed {#Primary.IsPerformanceCounterAccessAllowed}
 
 <p>Returns true if any EnablePerformanceCounterAccess message has succeeded.</p>
@@ -1168,12 +1137,6 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="ObjectType.EVENT">
-<td><h3 id="ObjectType.EVENT" class="add-link hide-from-toc">EVENT</h3></td>
-            <td><code>10</code></td>
-            <td><p>Deprecated, use SEMAPHORE.</p>
-</td>
-        </tr>
         <tr id="ObjectType.BUFFER">
 <td><h3 id="ObjectType.BUFFER" class="add-link hide-from-toc">BUFFER</h3></td>
             <td><code>11</code></td>
