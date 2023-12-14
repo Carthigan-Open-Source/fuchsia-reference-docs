@@ -3,6 +3,8 @@ toc:
   path: /reference/tools/fx/cmd/cipd.md
 - title: "create"
   path: /reference/tools/fx/cmd/create.md
+- title: "format-code"
+  path: /reference/tools/fx/cmd/format-code.md
 - title: "jiri"
   path: /reference/tools/fx/cmd/jiri.md
 - title: "rfc"
@@ -13,8 +15,6 @@ toc:
   path: /reference/tools/fx/cmd/check-goldens.md
 - title: "clang-tidy"
   path: /reference/tools/fx/cmd/clang-tidy.md
-- title: "format-code"
-  path: /reference/tools/fx/cmd/format-code.md
 - title: "gen-cargo"
   path: /reference/tools/fx/cmd/gen-cargo.md
 - title: "grep"

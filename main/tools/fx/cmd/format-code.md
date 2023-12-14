@@ -47,4 +47,4 @@ Usage: fx format-code
 Supported Languages: C, C++, cml, Dart, FIDL, GN, Go, Python, Rust, JSON
 ```
 
-[format-code source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/format-code)
+[format-code source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/format-code)
