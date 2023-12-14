@@ -250,8 +250,6 @@ logical allocation has completed.</p>
 AttachToken()), the server_end will close during that failure regardless
 of the number of buffers potenitally allocated in the overall logical
 buffer collection.</p>
-<p>Multiple eventpair endpoints can be attached, with an enforced limit of
-SYSMEM_LIFETIME_TRACKING_EVENTPAIR_PER_BUFFER_COLLECTION_CHANNEL_MAX.</p>
 <p>The lifetime signalled by this event includes asynchronous cleanup of
 allocated buffers, and this asynchronous cleanup cannot occur until all
 holders of VMO handles to the buffers have closed those VMO handles.
@@ -274,10 +272,6 @@ same event can be sent to more than one AttachLifetimeTracking(), and
 the ZX_EVENTPAIR_PEER_CLOSED will be signalled when all the lifetime
 over conditions are met (all holders of duplicates have closed their
 handle(s)).</p>
-<p>A maximum of
-SYSMEM_LIFETIME_TRACKING_EVENTPAIR_PER_BUFFER_COLLECTION_CHANNEL_MAX
-AttachLifetimeTracking() messages are allowed per BufferCollection
-channel.</p>
 <p>There is no way to cancel an attach.  Closing the client end of the
 eventpair doesn't subtract from the number of pending attach(es).</p>
 <p>Closing the client's end doesn't result in any action by the server.
@@ -1603,7 +1597,7 @@ validity first if the token isn't already known to be (is/was) valid.</p>
 &lt;EMPTY&gt;
 
 ## BufferCollectionTokenGroup {#BufferCollectionTokenGroup}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=912)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=904)*
 <p>The sysmem implementation is guaranteed to be consistent with a logical /
 conceptual model as follows:</p>
 <p>As usual, a logical allocation considers either the root and all nodes with
@@ -4374,7 +4368,7 @@ the sysmem client must not set format_modifier_value.</p>
 ### BufferCollectionTokenGroupCreateChildRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenGroupCreateChildRequest data-text="BufferCollectionTokenGroupCreateChildRequest"}
 
 
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=925)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=917)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
