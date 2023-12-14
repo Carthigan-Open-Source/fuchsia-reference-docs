@@ -1434,6 +1434,21 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - I2C
+  families: []
+  manufacturer: AMLogic
+  models:
+  - A113
+  - S905D2
+  - T931
+  - S905D3
+  - A311D
+  - A5
+  name: aml-i2c-dfv2
+  path: //src/devices/i2c/drivers/aml-i2c
+  short_description: AMLogic I2C driver - DFv2 version
+  supported_system_configurations: []
+- areas:
+  - I2C
   families:
   - generic
   manufacturer: ''
@@ -3772,6 +3787,16 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: fake-temperature2
+  path: //src/power/power-manager/testing/fake_driver
+  short_description: Test drivers for power manager integration tests
+  supported_system_configurations: []
+- areas:
+  - Power
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: fake-cpu-ctrl
   path: //src/power/power-manager/testing/fake_driver
   short_description: Test drivers for power manager integration tests
@@ -3782,7 +3807,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: power-manager-nelson-fake-driver
+  name: nelson-fake-driver
   path: //src/power/power-manager/testing/fake_driver
   short_description: Test drivers for power manager integration tests
   supported_system_configurations: []
