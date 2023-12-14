@@ -20,7 +20,7 @@ Create a scheduler profile.
 ```c
 #include <zircon/syscalls.h>
 
-zx_status_t zx_profile_create(zx_handle_t root_job,
+zx_status_t zx_profile_create(zx_handle_t profile_rsrc,
                               uint32_t options,
                               const zx_profile_info_t* profile,
                               zx_handle_t* out);
@@ -100,7 +100,8 @@ Upon success a handle for the new profile is returned.
 
 ## Rights
 
-*root_job* must be of type `ZX_OBJ_TYPE_JOB` and have `ZX_RIGHT_MANAGE_PROCESS`.
+*profile_rsrc* must have resource kind `ZX_RESOURCE_KIND_SYSTEM` with base
+`ZX_RSRC_SYSTEM_PROFILE_BASE`.
 
 Caller job policy must allow `ZX_POL_NEW_PROFILE`.
 
@@ -111,12 +112,9 @@ event of failure, a negative error value is returned.
 
 ## Errors
 
-`ZX_ERR_BAD_HANDLE`  *root_job* is not a valid handle.
+`ZX_ERR_BAD_HANDLE`  *profile_rsrc* is not a valid handle.
 
-`ZX_ERR_WRONG_TYPE`  *root_job* is not a job handle.
-
-`ZX_ERR_ACCESS_DENIED`  *root_job* does not have `ZX_RIGHT_MANAGE_PROCESS`
-right, or *root_job* is not a handle to the root job.
+`ZX_ERR_ACCESS_DENIED`  *profile_rsrc* is not the profile resource.
 
 `ZX_ERR_INVALID_ARGS`  One or more of the arguments provided were invalid:
 
