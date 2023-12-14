@@ -488,6 +488,37 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
         </tr>
 </table>
 
+## ProfileResource {#ProfileResource}
+*Defined in [fuchsia.kernel/profile-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/profile-resource.fidl;l=13)*
+<p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
+<code>ZX_RSRC_SYSTEM_PROFILE_BASE</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### Get {#ProfileResource.Get}
+
+<p>Get a profile resource handle.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#ProfileResource.Get_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#ProfileResource.Get_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr>
+</table>
+
 ## RootJob {#RootJob}
 *Defined in [fuchsia.kernel/root-job.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/root-job.fidl;l=12)*
 <p>Protocol for providing the root job.</p>
