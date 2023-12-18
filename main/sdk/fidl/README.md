@@ -204,6 +204,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.driver.registrar/index">fuchsia.driver.registrar</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.driver.test/index">fuchsia.driver.test</a></td>
     <td></td>
 </tr>
