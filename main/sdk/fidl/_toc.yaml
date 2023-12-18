@@ -152,6 +152,9 @@ toc:
   - title: fuchsia.driver.framework
     path: /reference/fidl/fuchsia.driver.framework
     version_added: "13"
+  - title: fuchsia.driver.legacy
+    path: /reference/fidl/fuchsia.driver.legacy
+    version_added: "17"
   - title: fuchsia.driver.registrar
     path: /reference/fidl/fuchsia.driver.registrar
     version_added: "17"
