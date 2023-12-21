@@ -8,8 +8,62 @@
 
 ## **PROTOCOLS**
 
+## AgentIterator {#AgentIterator}
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=42)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### GetNext {#AgentIterator.GetNext}
+
+
+
+
+#### Request {#AgentIterator.GetNext_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#AgentIterator.GetNext_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>agents</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Agent'>Agent</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+## AttachedProcessIterator {#AttachedProcessIterator}
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=11)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### GetNext {#AttachedProcessIterator.GetNext}
+
+
+
+
+#### Request {#AttachedProcessIterator.GetNext_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#AttachedProcessIterator.GetNext_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>process_names</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+        </tr>
+</table>
+
 ## DebugAgent {#DebugAgent}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=10)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=18)*
 
 
 ### Connect {#DebugAgent.Connect}
@@ -45,9 +99,50 @@ the socket is closed, the DebugAgent will exit.</p>
         </tr>
 </table>
 
-## Launcher {#Launcher}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=21)*
+### GetAttachedProcesses {#DebugAgent.GetAttachedProcesses}
+
+<p>Iterator over all processes that this agent is attached to. Note this is
+not the same as the set of installed filters, but rather the set of
+filters that matched and were later successfully attached.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#DebugAgent.GetAttachedProcesses_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>iterator</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#AttachedProcessIterator'>AttachedProcessIterator</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+## Launcher {#Launcher}
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=50)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### GetAgents {#Launcher.GetAgents}
+
+<p>Iterator over all DebugAgent instances.</p>
+
+
+
+#### Request {#Launcher.GetAgents_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>iterator</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#AgentIterator'>AgentIterator</a>&gt;</code>
+            </td>
+        </tr>
+</table>
 
 
 ### Launch {#Launcher.Launch}
@@ -87,13 +182,37 @@ completed.</p>
 
 ## **STRUCTS**
 
+### Agent [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Agent data-text="Agent"}
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=36)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Agent.name">
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#child_name'>child_name</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="Agent.client_end">
+            <td><code>client_end</code></td>
+            <td>
+                <code><a class='link' href='#DebugAgent'>DebugAgent</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### DebugAgent_Connect_Response  {#DebugAgent_Connect_Response data-text="DebugAgent_Connect_Response"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=16)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=24)*
 
 &lt;EMPTY&gt;
 
 ### Launcher_Launch_Response  {#Launcher_Launch_Response data-text="Launcher_Launch_Response"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=28)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=57)*
 
 &lt;EMPTY&gt;
 
@@ -103,7 +222,7 @@ completed.</p>
 ## **UNIONS**
 
 ### DebugAgent_Connect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DebugAgent_Connect_Result data-text="DebugAgent_Connect_Result"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=16)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=24)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DebugAgent_Connect_Result.response">
@@ -133,7 +252,7 @@ completed.</p>
 </table>
 
 ### Launcher_Launch_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Launcher_Launch_Result data-text="Launcher_Launch_Result"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=28)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=57)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Launcher_Launch_Result.response">
