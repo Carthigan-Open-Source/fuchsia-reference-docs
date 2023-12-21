@@ -380,7 +380,7 @@ label to be empty.</p>
 assistive technology have special modes to deal with tables, a runtime
 should mark its label with this type of origin so that users know what
 the table is about when they navigate in the table mode. For example,
-a <caption> html tag sets the label.</p>
+a &lt;caption&gt; html tag sets the label.</p>
 </td>
         </tr>
         <tr id="LabelOrigin.CONTENTS">
@@ -409,7 +409,7 @@ aria-labeledby.</p>
 <td><h3 id="LabelOrigin.TITLE" class="add-link hide-from-toc">TITLE</h3></td>
             <td><code>8</code></td>
             <td><p>This element's label is represented by a visual tooltip. For example,
-as if from a <title> html tag.</p>
+as if from a &lt;title&gt; html tag.</p>
 </td>
         </tr>
         <tr id="LabelOrigin.VALUE">
@@ -443,7 +443,7 @@ Type: <code>uint32</code>
         <tr id="Role.HEADER">
 <td><h3 id="Role.HEADER" class="add-link hide-from-toc">HEADER</h3></td>
             <td><code>3</code></td>
-            <td><p>Header text, e.g. something tagged <h1> in HTML.</p>
+            <td><p>Header text, e.g. something tagged &lt;h1&gt; in HTML.</p>
 </td>
         </tr>
         <tr id="Role.IMAGE">
@@ -492,7 +492,7 @@ Type: <code>uint32</code>
 <td><h3 id="Role.LIST_ELEMENT" class="add-link hide-from-toc">LIST_ELEMENT</h3></td>
             <td><code>11</code></td>
             <td><p>Role used to represent an element in a list, including its marker and
-its content. For example, a element tagged <li>, or an element with the
+its content. For example, a element tagged &lt;li&gt;, or an element with the
 ARIA listitem role.</p>
 </td>
         </tr>
@@ -544,7 +544,7 @@ aria-grid role.</p>
 <td><h3 id="Role.COLUMN_HEADER" class="add-link hide-from-toc">COLUMN_HEADER</h3></td>
             <td><code>19</code></td>
             <td><p>Role used to represent a column header. For example, an element with
-the html tag <th>.</p>
+the html tag &lt;th&gt;.</p>
 </td>
         </tr>
         <tr id="Role.ROW_GROUP">
