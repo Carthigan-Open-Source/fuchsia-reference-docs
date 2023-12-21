@@ -680,56 +680,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: driver-host-restart-driver
-  path: //src/devices/bin/driver_host/tests
-  short_description: Driver Framework driver-host test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: driver-host-test-child-driver
-  path: //src/devices/bin/driver_host/tests
-  short_description: Driver Framework driver-host test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: driver-host-test-driver
-  path: //src/devices/bin/driver_host/tests
-  short_description: Driver Framework driver-host test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: unit-test-fail
-  path: //src/devices/bin/driver_host/tests
-  short_description: Driver Framework driver-host test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: unit-test-pass
-  path: //src/devices/bin/driver_host/tests
-  short_description: Driver Framework driver-host test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: test_driver
   path: //src/devices/bin/driver_host2
   short_description: Driver Framework driver-host test driver
@@ -1466,24 +1416,6 @@ drivers_documentation:
   short_description: Intel I2C driver
   supported_system_configurations: []
 - areas:
-  - DriverFramework
-  families: []
-  manufacturer: ''
-  models: []
-  name: fragment
-  path: //src/devices/internal/drivers/fragment
-  short_description: Driver Framework fragment driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  families: []
-  manufacturer: ''
-  models: []
-  name: fragment.proxy
-  path: //src/devices/internal/drivers/fragment
-  short_description: Driver Framework fragment proxy driver
-  supported_system_configurations: []
-- areas:
   - Light
   families: []
   manufacturer: AMS
@@ -2078,26 +2010,6 @@ drivers_documentation:
   name: test-autobind
   path: //src/devices/tests/autobind
   short_description: Driver Framework autobind test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: child
-  path: //src/devices/tests/banjo-proxy
-  short_description: Driver Framework banjo proxy child driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: parent
-  path: //src/devices/tests/banjo-proxy
-  short_description: Driver Framework banjo proxy parent driver
   supported_system_configurations: []
 - areas:
   - DriverFramework
