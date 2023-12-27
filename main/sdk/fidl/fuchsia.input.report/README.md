@@ -877,6 +877,24 @@ will be greater than 0xFFFF, which is the max HID ProductId.</p>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
+        <tr id="VendorGoogleProductId.VIRTIO_MOUSE">
+<td><h3 id="VendorGoogleProductId.VIRTIO_MOUSE" class="add-link hide-from-toc">VIRTIO_MOUSE</h3></td>
+            <td><code>65544</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="VendorGoogleProductId.VIRTIO_KEYBOARD">
+<td><h3 id="VendorGoogleProductId.VIRTIO_KEYBOARD" class="add-link hide-from-toc">VIRTIO_KEYBOARD</h3></td>
+            <td><code>65545</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="VendorGoogleProductId.VIRTIO_TOUCHSCREEN">
+<td><h3 id="VendorGoogleProductId.VIRTIO_TOUCHSCREEN" class="add-link hide-from-toc">VIRTIO_TOUCHSCREEN</h3></td>
+            <td><code>65546</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
         <tr id="VendorGoogleProductId.GOLDFISH_ACCELERATION_SENSOR">
 <td><h3 id="VendorGoogleProductId.GOLDFISH_ACCELERATION_SENSOR" class="add-link hide-from-toc">GOLDFISH_ACCELERATION_SENSOR</h3></td>
             <td><code>2417819649</code></td>
