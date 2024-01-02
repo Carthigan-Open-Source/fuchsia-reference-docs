@@ -1358,22 +1358,7 @@ drivers_documentation:
   - A5
   name: aml-i2c
   path: //src/devices/i2c/drivers/aml-i2c
-  short_description: AMLogic I2C DFv1 driver
-  supported_system_configurations: []
-- areas:
-  - I2C
-  families: []
-  manufacturer: AMLogic
-  models:
-  - A113
-  - S905D2
-  - T931
-  - S905D3
-  - A311D
-  - A5
-  name: aml-i2c-dfv2
-  path: //src/devices/i2c/drivers/aml-i2c
-  short_description: AMLogic I2C driver - DFv2 version
+  short_description: AMLogic I2C driver
   supported_system_configurations: []
 - areas:
   - I2C
