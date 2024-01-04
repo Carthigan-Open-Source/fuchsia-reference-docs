@@ -118,6 +118,30 @@ FormattedDataHierarchies.</li>
         </tr>
 </table>
 
+### WaitForReady {#BatchIterator.WaitForReady}
+
+<p>Indiciates that the BatchIterator has been connected. If the
+BatchIterator hasn't been connected, this method will hang until it is.</p>
+
+
+
+#### Request {#BatchIterator.WaitForReady_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#BatchIterator.WaitForReady_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#BatchIterator_WaitForReady_Result'>BatchIterator_WaitForReady_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## LogSettings {#LogSettings}
 *Defined in [fuchsia.diagnostics/log_settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_settings.fidl;l=22)*
 <p>This protocol allows clients to modify the logging behavior of components
@@ -194,6 +218,11 @@ new minimum interest in the set.</p>
             <td>No default</td>
         </tr>
 </table>
+
+### BatchIterator_WaitForReady_Response  {#BatchIterator_WaitForReady_Response data-text="BatchIterator_WaitForReady_Response"}
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=217)*
+
+&lt;EMPTY&gt;
 
 ### LogInterestSelector  {#LogInterestSelector data-text="LogInterestSelector"}
 *Defined in [fuchsia.diagnostics/log_settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_settings.fidl;l=11)*
@@ -690,6 +719,36 @@ NOTE: OPTIONAL</p>
         </tr>
         <tr id="BatchIterator_GetNext_Result.framework_err">
 <td><h3 id="BatchIterator_GetNext_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### BatchIterator_WaitForReady_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BatchIterator_WaitForReady_Result data-text="BatchIterator_WaitForReady_Result"}
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=217)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="BatchIterator_WaitForReady_Result.response">
+<td><h3 id="BatchIterator_WaitForReady_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#BatchIterator_WaitForReady_Response'>BatchIterator_WaitForReady_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="BatchIterator_WaitForReady_Result.">
+<td><h3 id="BatchIterator_WaitForReady_Result." class="add-link hide-from-toc">2</h3></td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="BatchIterator_WaitForReady_Result.framework_err">
+<td><h3 id="BatchIterator_WaitForReady_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
