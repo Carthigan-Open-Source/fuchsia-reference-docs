@@ -196,10 +196,10 @@ USAGE:
     cmc format [FLAGS] [OPTIONS] <FILE>
 
 FLAGS:
-        --cml         deprecated and ignored. Please do not use (fxbug.dev/109014).
+        --cml         deprecated and ignored. Please do not use (https://fxbug.dev/109014).
     -h, --help        Prints help information
     -i, --in-place    replace the input file with the formatted output (implies `--output <inputfile>`)
-    -p, --pretty      deprecated and ignored. Please do not use (fxbug.dev/109014).
+    -p, --pretty      deprecated and ignored. Please do not use (https://fxbug.dev/109014).
     -V, --version     Prints version information
 
 ```
