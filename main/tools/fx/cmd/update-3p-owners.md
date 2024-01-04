@@ -3,8 +3,7 @@
 updates OWNERS files for third\_party dependencies
 
 ```none
-usage: fx update-3p-owners  [--num-threads N]
-                            [--rust-metadata FILE]
+usage: fx update-3p-owners  [--rust-metadata FILE]
                             [--integration-manifest FILE]
                             [--path PROJECT_PATH]
                             [--skip-rustc-3p-update]
@@ -17,8 +16,6 @@ on that project.
 
 
 Arguments:
---num-threads N:               run on N threads.
-
 --rust-metadata FILE:          update OWNERS for the projects specified in
                                the rust metadata JSON FILE.
 
