@@ -31,7 +31,7 @@ maximum value for `zx_time_t`, the output is clamped to `ZX_TIME_INFINITE`.
 
 ## Rights
 
-TODO(fxbug.dev/32253)
+TODO(https://fxbug.dev/32253)
 
 ## Return value
 

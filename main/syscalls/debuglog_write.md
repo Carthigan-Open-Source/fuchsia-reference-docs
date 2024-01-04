@@ -36,7 +36,7 @@ tooling assumes the contents will be a valid UTF-8 string without any
 NUL-termination. *buffer* will be truncated to some size less than
 ZX_LOG_RECORD_MAX so that it may fit in the `data` field of `zx_log_record_t`.
 
-<!-- TODO(fxbug.dev/72345): Consider documenting ZX_LOG_LOCAL -->
+<!-- TODO(https://fxbug.dev/72345): Consider documenting ZX_LOG_LOCAL -->
 
 *options* must be set to `0`.
 

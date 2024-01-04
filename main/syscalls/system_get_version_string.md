@@ -43,7 +43,7 @@ returned is "git-8a07d52603404521038d8866b297f99de36f9162".
 
 ## Rights
 
-TODO(fxbug.dev/32253)
+TODO(https://fxbug.dev/32253)
 
 ## Return value
 

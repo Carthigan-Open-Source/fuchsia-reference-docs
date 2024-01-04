@@ -13,7 +13,7 @@ regeneration instructions.
 
 ## Summary
 
-TODO(fxbug.dev/32938)
+TODO(https://fxbug.dev/32938)
 
 ## Declaration
 
@@ -27,7 +27,7 @@ zx_status_t zx_pc_firmware_tables(zx_handle_t handle,
 
 ## Description
 
-TODO(fxbug.dev/32938)
+TODO(https://fxbug.dev/32938)
 
 ## Rights
 
@@ -35,12 +35,12 @@ TODO(fxbug.dev/32938)
 
 ## Return value
 
-TODO(fxbug.dev/32938)
+TODO(https://fxbug.dev/32938)
 
 ## Errors
 
-TODO(fxbug.dev/32938)
+TODO(https://fxbug.dev/32938)
 
 ## See also
 
-TODO(fxbug.dev/32938)
+TODO(https://fxbug.dev/32938)

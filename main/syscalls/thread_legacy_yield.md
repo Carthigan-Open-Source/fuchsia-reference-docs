@@ -34,7 +34,7 @@ zx_status_t zx_thread_legacy_yield(uint32_t options);
 
 ## Rights
 
-TODO(fxbug.dev/32253)
+TODO(https://fxbug.dev/32253)
 
 ## Return value
 

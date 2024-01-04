@@ -13,7 +13,7 @@ regeneration instructions.
 
 ## Summary
 
-TODO(fxbug.dev/32938)
+TODO(https://fxbug.dev/32938)
 
 ## Declaration
 
@@ -157,4 +157,4 @@ Returns `ZX_ERR_INVALID_ARGS` when an unrecognized `cmd` value is supplied.
 
 ## See also
 
-TODO(fxbug.dev/32938)
+TODO(https://fxbug.dev/32938)

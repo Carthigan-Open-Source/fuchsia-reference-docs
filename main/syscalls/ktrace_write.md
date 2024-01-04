@@ -13,7 +13,7 @@ regeneration instructions.
 
 ## Summary
 
-TODO(fxbug.dev/32938)
+TODO(https://fxbug.dev/32938)
 
 ## Declaration
 
@@ -32,7 +32,7 @@ To use the `zx_ktrace_write()` function, you must specify
 `kernel.enable-debugging-syscalls=true` on the kernel command line. Otherwise,
 the function returns `ZX_ERR_NOT_SUPPORTED`.
 
-TODO(fxbug.dev/32938)
+TODO(https://fxbug.dev/32938)
 
 ## Rights
 
@@ -41,12 +41,12 @@ TODO(fxbug.dev/32938)
 
 ## Return value
 
-TODO(fxbug.dev/32938)
+TODO(https://fxbug.dev/32938)
 
 ## Errors
 
-TODO(fxbug.dev/32938)
+TODO(https://fxbug.dev/32938)
 
 ## See also
 
-TODO(fxbug.dev/32938)
+TODO(https://fxbug.dev/32938)

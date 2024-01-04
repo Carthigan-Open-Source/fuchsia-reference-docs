@@ -35,7 +35,7 @@ The root VMAR, as obtained by `zx_process_create()`, cannot be destroyed.
 
 ## Rights
 
-TODO(fxbug.dev/32253)
+TODO(https://fxbug.dev/32253)
 
 ## Return value
 

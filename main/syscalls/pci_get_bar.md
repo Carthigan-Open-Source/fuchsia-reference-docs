@@ -38,12 +38,12 @@ interface](/docs/development/drivers/concepts/driver_development/bar.md);
 
 ## Return value
 
-TODO(fxbug.dev/32938)
+TODO(https://fxbug.dev/32938)
 
 ## Errors
 
-TODO(fxbug.dev/32938)
+TODO(https://fxbug.dev/32938)
 
 ## See also
 
-TODO(fxbug.dev/32938)
+TODO(https://fxbug.dev/32938)
