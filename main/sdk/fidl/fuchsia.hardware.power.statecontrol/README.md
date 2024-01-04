@@ -11,7 +11,7 @@
 ## Admin {#Admin}
 *Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=43)*
 <p>Provides methods to request that the system be transitioned into a supported power state.</p>
-<p>Note (see fxbug.dev/58348):
+<p>Note (see https://fxbug.dev/58348):
 These methods do not return until after the state transition has been completed. In most cases
 (e.g. Reboot), a successful transition means that the caller does not actually observe the
 completion because the system will be rebooted before the call is completed. The implication is

@@ -19,7 +19,7 @@
 bucket definition, as a well-formed UTF-8 string.
 The socket is closed by the server after all the data is written into
 it.</p>
-<p>TODO(fxbug.dev/122104): Document the schema of the JSON.</p>
+<p>TODO(https://fxbug.dev/122104): Document the schema of the JSON.</p>
 <p>Sample output:
 {&quot;Capture&quot;:
 {

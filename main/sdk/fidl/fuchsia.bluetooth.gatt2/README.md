@@ -1859,7 +1859,7 @@ Required for local services. Never present for remote services.</p>
             </td>
             <td><p>Handles of other services that are included by this service.
 Optional for local services. Never present for remote services.
-TODO(fxbug.dev/685): This is not currently supported for local services.</p>
+TODO(https://fxbug.dev/685): This is not currently supported for local services.</p>
 </td>
         </tr>
 </table>

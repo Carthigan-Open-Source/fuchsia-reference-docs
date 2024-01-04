@@ -342,7 +342,7 @@ events in the view's local coordinate system.</p>
 <p>Inter-protocol redundancy. Some of these parameters may also be sent over an
 independent channel dedicated to view control; the client is responsible for
 correct use of asynchronously received parameters.</p>
-<p>TODO(fxbug.dev/81798): Rename viewport, it is used in Flatland.</p>
+<p>TODO(https://fxbug.dev/81798): Rename viewport, it is used in Flatland.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>

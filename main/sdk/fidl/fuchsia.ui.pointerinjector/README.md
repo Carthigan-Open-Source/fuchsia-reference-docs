@@ -567,7 +567,7 @@ below).</li>
 coordinate system, along with a matrix to convert coordinates from the
 viewport coordinate system to the dispatch client's coordinate system.</p>
 <p>All fields required.</p>
-<p>TODO(fxbug.dev/81800): Rename Viewport, it is used in Flatland.</p>
+<p>TODO(https://fxbug.dev/81800): Rename Viewport, it is used in Flatland.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>

@@ -204,7 +204,7 @@ indicate an error.</p>
 
 ### GetPeripheral {#Central.GetPeripheral}
 
-<p><strong>This method is not implemented by the Fuchsia core stack- TODO(fxbug.dev/1424)</strong></p>
+<p><strong>This method is not implemented by the Fuchsia core stack- TODO(https://fxbug.dev/1424)</strong></p>
 <p>Returns information about a single peripheral that is known to the system from previous scan,
 connection, and/or bonding procedures based on its unique identifier. Returns null if
 <code>identifier</code> is not recognized.</p>
@@ -481,7 +481,7 @@ advertising will be stopped. If the handle is closed before the request
 is fulfilled, advertising may be briefly enabled before it is
 terminated. AdvertisedPeripheral lifetime is bounded by the lifetime of
 the Peripheral protocol, but this may be changed in the future
-(fxbug.dev/77644).</p>
+(https://fxbug.dev/77644).</p>
 <ul>
 <li>request <code>parameters</code> Parameters used while configuring the advertising
 instance.</li>
