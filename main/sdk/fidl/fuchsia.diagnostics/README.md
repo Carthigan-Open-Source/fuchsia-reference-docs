@@ -9,8 +9,9 @@
 ## **PROTOCOLS**
 
 ## ArchiveAccessor {#ArchiveAccessor}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=158)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=159)*
 <p>Outer protocol for interacting with the different diagnostics data sources.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 ### StreamDiagnostics {#ArchiveAccessor.StreamDiagnostics}
@@ -66,9 +67,10 @@ specifies how to configure the stream.</p>
 
 
 ## BatchIterator {#BatchIterator}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=184)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=186)*
 <p>Conceptually, a directory iterator, where each element in the iterator is a single
 complete file that can be concatenated with other results.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 ### GetNext {#BatchIterator.GetNext}
@@ -179,7 +181,7 @@ new minimum interest in the set.</p>
 ## **STRUCTS**
 
 ### BatchIterator_GetNext_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BatchIterator_GetNext_Response data-text="BatchIterator_GetNext_Response"}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=209)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=211)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -667,7 +669,7 @@ NOTE: OPTIONAL</p>
 ## **UNIONS**
 
 ### BatchIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BatchIterator_GetNext_Result data-text="BatchIterator_GetNext_Result"}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=209)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=211)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BatchIterator_GetNext_Result.response">
@@ -683,6 +685,14 @@ NOTE: OPTIONAL</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ReaderError'>ReaderError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="BatchIterator_GetNext_Result.framework_err">
+<td><h3 id="BatchIterator_GetNext_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
