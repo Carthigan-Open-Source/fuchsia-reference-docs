@@ -52,7 +52,6 @@ __Subcommands__ | &nbsp;
 | [product](#product) | Discover and access product bundle metadata and image data.
 | [profile](#profile) | Profile run-time information from various subsystems
 | [repository](#repository) | Inspect and manage package repositories
-| [schema](#schema) | Print out ffx schema
 | [sdk](#sdk) | Modify or query the installed SDKs
 | [session](#session) | Control the session component.
 | [setui](#setui) | Modify and query settings.
@@ -12367,29 +12366,6 @@ Stops the repository server
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 Usage:  ffx repository server stop
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-
-
-
-
-
-
-
-
-## schema
-
-Print out ffx schema
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx schema
 
 ```
 
