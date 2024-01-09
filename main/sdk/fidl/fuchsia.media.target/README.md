@@ -909,7 +909,7 @@ notified.</p>
 
 ## **BITS**
 
-### CapabilityFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CapabilityFlags}
+### CapabilityFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CapabilityFlags data-text="CapabilityFlags"}
 Type: <code>uint64</code>
 
 *Defined in [fuchsia.media.target/target_discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.target/target_discovery.fidl;l=156)*

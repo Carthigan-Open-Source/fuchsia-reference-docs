@@ -1520,7 +1520,7 @@ session is not active.</p>
 
 ## **BITS**
 
-### PlayerCapabilityFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PlayerCapabilityFlags}
+### PlayerCapabilityFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PlayerCapabilityFlags data-text="PlayerCapabilityFlags"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=200)*

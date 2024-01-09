@@ -1672,7 +1672,7 @@ in the range [0, <code>descriptor_count</code>).</p>
 
 ## **BITS**
 
-### EthernetFeatures [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EthernetFeatures}
+### EthernetFeatures [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EthernetFeatures data-text="EthernetFeatures"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=23)*
@@ -1716,7 +1716,7 @@ or parse outbound traffic.</p>
         </tr>
 </table>
 
-### RxFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RxFlags}
+### RxFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RxFlags data-text="RxFlags"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=116)*
@@ -1841,7 +1841,7 @@ session.</p>
         </tr>
 </table>
 
-### SessionFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SessionFlags}
+### SessionFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SessionFlags data-text="SessionFlags"}
 Type: <code>uint16</code>
 
 *Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=76)*
@@ -1892,7 +1892,7 @@ receive an rx frame with the <code>RX_VALIDATION_ERROR</code> flag set.</p>
         </tr>
 </table>
 
-### StatusFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StatusFlags}
+### StatusFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StatusFlags data-text="StatusFlags"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=60)*
@@ -1910,7 +1910,7 @@ send and receive frames.</p>
         </tr>
 </table>
 
-### TxFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TxFlags}
+### TxFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TxFlags data-text="TxFlags"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=167)*
@@ -2006,7 +2006,7 @@ to the <code>TX_ACCEL_n</code> <code>TxFlag</code>.</p>
         </tr>
 </table>
 
-### TxReturnFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TxReturnFlags}
+### TxReturnFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TxReturnFlags data-text="TxReturnFlags"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=195)*

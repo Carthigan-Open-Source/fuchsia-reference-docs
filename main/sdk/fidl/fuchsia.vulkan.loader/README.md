@@ -127,7 +127,7 @@ success, a null handle on failure.</p>
 
 ## **BITS**
 
-### ConnectToManifestOptions [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConnectToManifestOptions}
+### ConnectToManifestOptions [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConnectToManifestOptions data-text="ConnectToManifestOptions"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=18)*
@@ -143,7 +143,7 @@ operations before completing the connection.</p>
         </tr>
 </table>
 
-### Features [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Features}
+### Features [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Features data-text="Features"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=9)*

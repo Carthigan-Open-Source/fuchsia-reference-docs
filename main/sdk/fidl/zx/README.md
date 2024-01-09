@@ -169,7 +169,7 @@ Type: <code>uint32</code>
 
 ## **BITS**
 
-### Rights [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Rights}
+### Rights [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Rights data-text="Rights"}
 Type: <code>uint32</code>
 
 *Defined in [zx/rights.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=7)*

@@ -2764,7 +2764,7 @@ transmitting frames, and thus increase the time spent receiving frames, while sc
 
 ## **BITS**
 
-### WlanRxInfoFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanRxInfoFlags}
+### WlanRxInfoFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanRxInfoFlags data-text="WlanRxInfoFlags"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=171)*
@@ -2786,7 +2786,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### WlanRxInfoValid [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanRxInfoValid}
+### WlanRxInfoValid [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanRxInfoValid data-text="WlanRxInfoValid"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=160)*
@@ -2826,7 +2826,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### WlanTxInfoFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanTxInfoFlags}
+### WlanTxInfoFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanTxInfoFlags data-text="WlanTxInfoFlags"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=206)*
@@ -2855,7 +2855,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### WlanTxInfoValid [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanTxInfoValid}
+### WlanTxInfoValid [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanTxInfoValid data-text="WlanTxInfoValid"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=218)*

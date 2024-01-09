@@ -45,7 +45,7 @@ behaviors of other virtual filesystems.</li>
 
 ## **BITS**
 
-### ConnectionType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConnectionType}
+### ConnectionType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConnectionType data-text="ConnectionType"}
 Type: <code>uint8</code>
 
 *Defined in [fuchsia.device.fs/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.fs/connector.fidl;l=10)*

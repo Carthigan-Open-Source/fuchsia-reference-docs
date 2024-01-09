@@ -715,7 +715,7 @@ If unspecified, the first stream format will be used.</p>
 
 ## **BITS**
 
-### CameraStreamType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CameraStreamType}
+### CameraStreamType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CameraStreamType data-text="CameraStreamType"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=53)*

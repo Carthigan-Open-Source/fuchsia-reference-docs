@@ -4013,7 +4013,7 @@ component.</p>
 
 ## **BITS**
 
-### ConfigMutability [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConfigMutability}
+### ConfigMutability [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConfigMutability data-text="ConfigMutability"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=93)*

@@ -1898,7 +1898,7 @@ is both IPv4 and IPv6.</p>
 
 ## **BITS**
 
-### IpVersions [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#IpVersions}
+### IpVersions [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#IpVersions data-text="IpVersions"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.net.mdns/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/common.fidl;l=49)*
@@ -1920,7 +1920,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### Media [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Media}
+### Media [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Media data-text="Media"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.net.mdns/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/common.fidl;l=40)*

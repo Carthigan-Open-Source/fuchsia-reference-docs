@@ -631,7 +631,7 @@ Not all Zircon types are supported.</p>
 
 ## **BITS**
 
-### ChannelRights [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ChannelRights}
+### ChannelRights [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ChannelRights data-text="ChannelRights"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=72)*
@@ -653,7 +653,7 @@ over its wire format. Transfer rights are always assumed present.</p>
         </tr>
 </table>
 
-### EventPairRights [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EventPairRights}
+### EventPairRights [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EventPairRights data-text="EventPairRights"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=88)*
@@ -670,7 +670,7 @@ over its wire format. Transfer rights are always assumed present.</p>
         </tr>
 </table>
 
-### Signals [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Signals}
+### Signals [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Signals data-text="Signals"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=95)*
@@ -722,7 +722,7 @@ to exist, and minimize the chance that Zircon ABI accidentally becomes Overnet p
         </tr>
 </table>
 
-### SocketRights [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SocketRights}
+### SocketRights [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SocketRights data-text="SocketRights"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=80)*

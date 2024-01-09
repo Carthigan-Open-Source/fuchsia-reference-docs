@@ -279,7 +279,7 @@ is the primary fragment.</p>
 
 ## **BITS**
 
-### DeviceFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceFlags}
+### DeviceFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceFlags data-text="DeviceFlags"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.driver.legacy/legacy_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.legacy/legacy_types.fidl;l=58)*

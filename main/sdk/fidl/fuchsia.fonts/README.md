@@ -944,7 +944,7 @@ contain more than one typeface per file, e.g. TTC (TrueType Collection).</p>
 
 ## **BITS**
 
-### TypefaceRequestFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TypefaceRequestFlags}
+### TypefaceRequestFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TypefaceRequestFlags data-text="TypefaceRequestFlags"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=37)*
