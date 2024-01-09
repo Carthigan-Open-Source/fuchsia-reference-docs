@@ -1026,18 +1026,9 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: sherlock
+  name: sherlock-component
   path: //src/devices/board/drivers/sherlock
   short_description: Sherlock board driver
-  supported_system_configurations: []
-- areas:
-  - Board
-  families: []
-  manufacturer: ''
-  models: []
-  name: sherlock-factory
-  path: //src/devices/board/drivers/sherlock
-  short_description: Sherlock factory board driver
   supported_system_configurations: []
 - areas:
   - Board
@@ -1047,6 +1038,15 @@ drivers_documentation:
   name: sherlock-post-init
   path: //src/devices/board/drivers/sherlock/post-init
   short_description: Sherlock board driver, post-init
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
+  manufacturer: ''
+  models: []
+  name: sherlock-factory-component
+  path: //src/devices/board/drivers/sherlock
+  short_description: Sherlock factory board driver
   supported_system_configurations: []
 - areas:
   - Board
