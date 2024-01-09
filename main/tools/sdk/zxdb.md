@@ -33,6 +33,10 @@ Options
       "attach" command in the console. Multiple attaches can be specified to
       match more than one process.
 
+  --auto-attach-limbo
+      Enables automatically attaching to all processes found in Process Limbo
+      upon successful connection.
+
   --build-id-dir=<path>
       Adds the given directory to the symbol search path. Multiple
       --build-id-dir switches can be passed to add multiple directories.
@@ -82,11 +86,6 @@ Options
 
       In this mode, any non-switch parameters (or anything after '--') will be
       treated as the program to debug and its parameters.
-
-  --no-auto-attach-limbo
-  -n
-      Disables automatically attaching to all processes found in Process Limbo
-      upon successful connection.
 
   --script-file=<file>
   -S <file>
