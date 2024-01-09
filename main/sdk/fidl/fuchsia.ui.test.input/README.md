@@ -333,7 +333,7 @@ if the <code>Registry</code> connection closes.</p>
 &lt;EMPTY&gt;
 
 ## TouchInputListener {#TouchInputListener}
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=96)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=101)*
 <p>A tool for applications to report touch input to interested parties (e.g. a test
 fixture).</p>
 
@@ -936,7 +936,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### TouchInputListenerReportTouchInputRequest  {#TouchInputListenerReportTouchInputRequest data-text="TouchInputListenerReportTouchInputRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=98)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=103)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1047,6 +1047,17 @@ registration.</p>
                 <code>uint32</code>
             </td>
             <td><p>Number of move events in the pinch.</p>
+</td>
+        </tr>
+        <tr id="TouchScreenSimulateMultiFingerGestureRequest.finger_count">
+<td><h3 id="TouchScreenSimulateMultiFingerGestureRequest.finger_count" class="add-link hide-from-toc">4</h3></td>
+            <td><code>finger_count</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Number of fingers, because <code>array&lt;fuchsia.math.Vec, MAX_FINGERS&gt;</code> is
+fixed length, we use this field to know how many fingers in gesture.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
 </table>
