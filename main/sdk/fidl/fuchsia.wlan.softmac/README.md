@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## WlanSoftmac {#WlanSoftmac}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=677)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=686)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
 
 
@@ -616,7 +616,7 @@ Safe to call when the softmac is not running.</p>
 
 <p>Indicate the device of modified WiFi Multimedia (WMM) parameters for a
 particular access category (AC).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 
@@ -627,7 +627,7 @@ particular access category (AC).</p>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#WlanSoftmacUpdateWmmParametersRequest'>WlanSoftmacUpdateWmmParametersRequest</a></code>
+                <code><a class='link' href='#WlanSoftmacBridgeUpdateWmmParametersRequest'>WlanSoftmacBridgeUpdateWmmParametersRequest</a></code>
             </td>
         </tr>
 </table>
@@ -640,7 +640,7 @@ particular access category (AC).</p>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#WlanSoftmac_UpdateWmmParameters_Result'>WlanSoftmac_UpdateWmmParameters_Result</a></code>
+                <code><a class='link' href='#WlanSoftmacBridge_UpdateWmmParameters_Result'>WlanSoftmacBridge_UpdateWmmParameters_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1162,6 +1162,39 @@ ZX_ERR_SHOULD_WAIT: Another scan is already in-progress.</p>
         </tr>
 </table>
 
+### UpdateWmmParameters {#WlanSoftmacBridge.UpdateWmmParameters}
+
+<p>Indicate the device of modified WiFi Multimedia (WMM) parameters for a
+particular access category (AC).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#WlanSoftmacBridge.UpdateWmmParameters_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanSoftmacBridgeUpdateWmmParametersRequest'>WlanSoftmacBridgeUpdateWmmParametersRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanSoftmacBridge.UpdateWmmParameters_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanSoftmacBridge_UpdateWmmParameters_Result'>WlanSoftmacBridge_UpdateWmmParameters_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## WlanSoftmacIfc {#WlanSoftmacIfc}
 *Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=301)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
@@ -1457,13 +1490,18 @@ on the PHY format and channel width.</p>
 
 &lt;EMPTY&gt;
 
+### WlanSoftmacBridge_UpdateWmmParameters_Response  {#WlanSoftmacBridge_UpdateWmmParameters_Response data-text="WlanSoftmacBridge_UpdateWmmParameters_Response"}
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=680)*
+
+&lt;EMPTY&gt;
+
 ### WlanSoftmac_QueueTx_Response  {#WlanSoftmac_QueueTx_Response data-text="WlanSoftmac_QueueTx_Response"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=755)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=764)*
 
 &lt;EMPTY&gt;
 
 ### WlanSoftmac_Start_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WlanSoftmac_Start_Response data-text="WlanSoftmac_Start_Response"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=736)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=745)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1476,11 +1514,6 @@ on the PHY format and channel width.</p>
             <td>No default</td>
         </tr>
 </table>
-
-### WlanSoftmac_UpdateWmmParameters_Response  {#WlanSoftmac_UpdateWmmParameters_Response data-text="WlanSoftmac_UpdateWmmParameters_Response"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=913)*
-
-&lt;EMPTY&gt;
 
 ### WlanTxInfo  {#WlanTxInfo data-text="WlanTxInfo"}
 *Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=227)*
@@ -2139,6 +2172,31 @@ otherwise be present on while not scanning.</p>
         </tr>
 </table>
 
+### WlanSoftmacBridgeUpdateWmmParametersRequest  {#WlanSoftmacBridgeUpdateWmmParametersRequest data-text="WlanSoftmacBridgeUpdateWmmParametersRequest"}
+
+
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=677)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanSoftmacBridgeUpdateWmmParametersRequest.ac">
+<td><h3 id="WlanSoftmacBridgeUpdateWmmParametersRequest.ac" class="add-link hide-from-toc">1</h3></td>
+            <td><code>ac</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#WlanAccessCategory'>WlanAccessCategory</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanSoftmacBridgeUpdateWmmParametersRequest.params">
+<td><h3 id="WlanSoftmacBridgeUpdateWmmParametersRequest.params" class="add-link hide-from-toc">2</h3></td>
+            <td><code>params</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanWmmParameters'>WlanWmmParameters</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### WlanSoftmacBridge_StartActiveScan_Response  {#WlanSoftmacBridge_StartActiveScan_Response data-text="WlanSoftmacBridge_StartActiveScan_Response"}
 
 
@@ -2370,31 +2428,6 @@ since at least one Probe Request frame must be transmitted for an active scan.</
 <p>Limiting the number of Probe Request frames sent on a channel reduces the time spent
 transmitting frames, and thus increase the time spent receiving frames, while scanning.</p>
 </td>
-        </tr>
-</table>
-
-### WlanSoftmacUpdateWmmParametersRequest  {#WlanSoftmacUpdateWmmParametersRequest data-text="WlanSoftmacUpdateWmmParametersRequest"}
-
-
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=910)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="WlanSoftmacUpdateWmmParametersRequest.ac">
-<td><h3 id="WlanSoftmacUpdateWmmParametersRequest.ac" class="add-link hide-from-toc">1</h3></td>
-            <td><code>ac</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#WlanAccessCategory'>WlanAccessCategory</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="WlanSoftmacUpdateWmmParametersRequest.params">
-<td><h3 id="WlanSoftmacUpdateWmmParametersRequest.params" class="add-link hide-from-toc">2</h3></td>
-            <td><code>params</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanWmmParameters'>WlanWmmParameters</a></code>
-            </td>
-            <td></td>
         </tr>
 </table>
 
@@ -2731,8 +2764,30 @@ transmitting frames, and thus increase the time spent receiving frames, while sc
         </tr>
 </table>
 
+### WlanSoftmacBridge_UpdateWmmParameters_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmacBridge_UpdateWmmParameters_Result data-text="WlanSoftmacBridge_UpdateWmmParameters_Result"}
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=680)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanSoftmacBridge_UpdateWmmParameters_Result.response">
+<td><h3 id="WlanSoftmacBridge_UpdateWmmParameters_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WlanSoftmacBridge_UpdateWmmParameters_Response'>WlanSoftmacBridge_UpdateWmmParameters_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanSoftmacBridge_UpdateWmmParameters_Result.err">
+<td><h3 id="WlanSoftmacBridge_UpdateWmmParameters_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### WlanSoftmac_QueueTx_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmac_QueueTx_Result data-text="WlanSoftmac_QueueTx_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=755)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=764)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanSoftmac_QueueTx_Result.response">
@@ -2754,7 +2809,7 @@ transmitting frames, and thus increase the time spent receiving frames, while sc
 </table>
 
 ### WlanSoftmac_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WlanSoftmac_Start_Result data-text="WlanSoftmac_Start_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=736)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=745)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanSoftmac_Start_Result.response">
@@ -2767,28 +2822,6 @@ transmitting frames, and thus increase the time spent receiving frames, while sc
         </tr>
         <tr id="WlanSoftmac_Start_Result.err">
 <td><h3 id="WlanSoftmac_Start_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### WlanSoftmac_UpdateWmmParameters_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmac_UpdateWmmParameters_Result data-text="WlanSoftmac_UpdateWmmParameters_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=913)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="WlanSoftmac_UpdateWmmParameters_Result.response">
-<td><h3 id="WlanSoftmac_UpdateWmmParameters_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#WlanSoftmac_UpdateWmmParameters_Response'>WlanSoftmac_UpdateWmmParameters_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="WlanSoftmac_UpdateWmmParameters_Result.err">
-<td><h3 id="WlanSoftmac_UpdateWmmParameters_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
@@ -2946,11 +2979,11 @@ Type: <code>uint32</code>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=917)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=926)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="wlan_softmac">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=918">wlan_softmac</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=927">wlan_softmac</a></td>
             <td>
                 <code>fuchsia.wlan.softmac/WlanSoftmac</code>
             </td>
