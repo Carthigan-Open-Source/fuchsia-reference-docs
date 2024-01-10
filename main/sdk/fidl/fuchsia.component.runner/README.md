@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=183)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=195)*
 <p>A protocol for binding and controlling the lifetime of a component instance
 started using <code>ComponentRunner.Start()</code>. The component manager is the
 intended direct client of this protocol.</p>
@@ -312,6 +312,21 @@ ensure that runtime_dir is served before waiting on this eventpair.
 ELF debuggers can query the runtime_dir to decide whether to attach before
 they drop the other side of the eventpair, which is sent in the payload of
 the DebugStarted event in fuchsia.component.events.</p>
+</td>
+        </tr>
+        <tr id="ComponentStartInfo.component_instance">
+<td><h3 id="ComponentStartInfo.component_instance" class="add-link hide-from-toc">9</h3></td>
+            <td><code>component_instance</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+            <td><p>An opaque token that represents the component instance.</p>
+<p>The <code>fuchsia.component/Introspector</code> protocol may be used to get the
+string moniker of the instance from this token.</p>
+<p>Runners may publish this token as part of diagnostics information, to
+identify the running component without knowing its moniker.</p>
+<p>The token is invalidated when the component instance is destroyed.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
 </table>

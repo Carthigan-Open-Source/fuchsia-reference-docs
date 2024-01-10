@@ -237,6 +237,52 @@ possible for <code>OnStop</code> to be received before <code>Stop</code> is call
 &lt;EMPTY&gt;
 
 
+## Introspector {#Introspector}
+*Defined in [fuchsia.component/introspector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/introspector.fidl;l=18)*
+<p>A protocol used by a component instance to obtain information about
+components in its own realm.</p>
+<p>This protocol only supports getting the moniker at the moment but could
+expand to other privileged information such as the URL of a component.</p>
+<p>The component framework provides this capability to components that use
+<code>fuchsia.component.Introspector</code> from framework.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### GetMoniker {#Introspector.GetMoniker}
+
+<p>Obtains the moniker relative to this realm of the component
+corresponding to the provided token. Runners may obtain the token via
+<code>fuchsia.component.runner/ComponentStartInfo.component_instance</code>.</p>
+<p>Returns <code>Error.INSTANCE_NOT_FOUND</code> if the token is invalid, or
+does not correspond to a component under this realm.</p>
+
+
+
+#### Request {#Introspector.GetMoniker_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>component_instance</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Introspector.GetMoniker_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Introspector_GetMoniker_Result'>Introspector_GetMoniker_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Namespace {#Namespace}
 *Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=35)*
 <p>Protocol for performing namespace operations.</p>
@@ -510,6 +556,21 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
 *Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=21)*
 
 &lt;EMPTY&gt;
+
+### Introspector_GetMoniker_Response  {#Introspector_GetMoniker_Response data-text="Introspector_GetMoniker_Response"}
+*Defined in [fuchsia.component/introspector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/introspector.fidl;l=27)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Introspector_GetMoniker_Response.moniker">
+            <td><code>moniker</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### NamespaceDictPair [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NamespaceDictPair data-text="NamespaceDictPair"}
 *Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=8)*
@@ -1336,6 +1397,36 @@ of the ComponentController protocol.</p>
             </td>
             <td><p>Payload for Unresolved events</p>
 </td>
+        </tr>
+</table>
+
+### Introspector_GetMoniker_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Introspector_GetMoniker_Result data-text="Introspector_GetMoniker_Result"}
+*Defined in [fuchsia.component/introspector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/introspector.fidl;l=27)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Introspector_GetMoniker_Result.response">
+<td><h3 id="Introspector_GetMoniker_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Introspector_GetMoniker_Response'>Introspector_GetMoniker_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Introspector_GetMoniker_Result.err">
+<td><h3 id="Introspector_GetMoniker_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Introspector_GetMoniker_Result.framework_err">
+<td><h3 id="Introspector_GetMoniker_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
