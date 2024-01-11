@@ -1975,6 +1975,7 @@ __Subcommands__ | &nbsp;
 ----------- | ------
 | [connect](#connect) | start the debugger and connect to the target
 | [core](#core) | start the debugger and open a minidump
+| [crash](#crash) | catch a crashing process on the target
 | [fidl](#fidl) | monitor FIDL traffic on the target
 | [limbo](#limbo) | control the process limbo on the target
 | [symbol-index](#symbol-index) | manage symbol sources used by other debug commands
@@ -2029,6 +2030,29 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--zxdb-args</nobr> | extra arguments passed to zxdb.
+
+
+
+
+
+
+
+
+
+
+### crash
+
+catch a crashing process on the target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx debug crash
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
 
 
 
