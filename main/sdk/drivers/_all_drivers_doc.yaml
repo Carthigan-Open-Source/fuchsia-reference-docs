@@ -2039,6 +2039,16 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: basic-driver
+  path: //src/devices/tests/ctf/basic_driver
+  short_description: Driver Framework CTF basic driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: ddk-environment-test
   path: //src/devices/tests/ddk-environment-test
   short_description: Driver Framework environment test driver
