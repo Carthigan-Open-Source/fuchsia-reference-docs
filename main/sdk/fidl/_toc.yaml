@@ -149,6 +149,9 @@ toc:
   - title: fuchsia.diagnostics.types
     path: /reference/fidl/fuchsia.diagnostics.types
     version_added: "7"
+  - title: fuchsia.driver.development
+    path: /reference/fidl/fuchsia.driver.development
+    version_added: "17"
   - title: fuchsia.driver.framework
     path: /reference/fidl/fuchsia.driver.framework
     version_added: "13"
