@@ -482,6 +482,13 @@ the host's configuration.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
+        <tr id="ConsumerControlButton.POWER">
+<td><h3 id="ConsumerControlButton.POWER" class="add-link hide-from-toc">POWER</h3></td>
+            <td><code>9</code></td>
+            <td><p>This button represents a power button.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### DeviceType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceType data-text="DeviceType"}
@@ -937,7 +944,7 @@ will be greater than 0xFFFF, which is the max HID VendorId.</p>
 ### ConsumerControlDescriptor  {#ConsumerControlDescriptor data-text="ConsumerControlDescriptor"}
 
 
-*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=49)*
+*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=53)*
 <p>A Fuchsia ConsumerControl represents a device thats purpose is to change
 values on the host. Typical controls are Volume, Power, Media Playback.
 (Consider a TV remote to be a typical ConsumerControl).</p>
@@ -957,7 +964,7 @@ values on the host. Typical controls are Volume, Power, Media Playback.
 ### ConsumerControlInputDescriptor  {#ConsumerControlInputDescriptor data-text="ConsumerControlInputDescriptor"}
 
 
-*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=41)*
+*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=45)*
 <p>Describes the format of the input report that will be sent from the
 ConsumerControl device to the host.</p>
 
@@ -977,7 +984,7 @@ ConsumerControl device to the host.</p>
 ### ConsumerControlInputReport  {#ConsumerControlInputReport data-text="ConsumerControlInputReport"}
 
 
-*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=54)*
+*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=58)*
 <p>A single report created by a ConsumerControl device.</p>
 
 <table>
