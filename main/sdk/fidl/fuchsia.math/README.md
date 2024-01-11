@@ -522,7 +522,7 @@ space, with unsigned location and distance fields.</p>
 <p>This type does not specify units. Protocols that use this type should
 specify the characteristics of the vector space, including orientation and
 units.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
