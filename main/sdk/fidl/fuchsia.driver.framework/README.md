@@ -518,7 +518,7 @@ in its name.</p>
 ### CompositeDriverInfo  {#CompositeDriverInfo data-text="CompositeDriverInfo"}
 
 
-*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=70)*
+*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=74)*
 <p>Information for a composite driver.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 
@@ -547,7 +547,7 @@ in its name.</p>
 ### CompositeDriverMatch  {#CompositeDriverMatch data-text="CompositeDriverMatch"}
 
 
-*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=80)*
+*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=84)*
 <p>Information for a composite driver that has matched with a composite.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 
@@ -587,7 +587,7 @@ composite bind rules.</p>
 ### CompositeInfo  {#CompositeInfo data-text="CompositeInfo"}
 
 
-*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=95)*
+*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=99)*
 <p>Information for a composite that is defined by a composite node spec.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 
@@ -646,7 +646,7 @@ the primary node.</p>
 ### CompositeParent  {#CompositeParent data-text="CompositeParent"}
 
 
-*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=106)*
+*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=110)*
 <p>A parent to a composite that is defined by a composite node spec.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 
@@ -840,6 +840,16 @@ device.</p>
             <td><p>The version of the driver framework that this driver is using.
 Supported values are 1 (DFv1) and 2 (DFv2).
 If not provided, 1 is the assumed version.</p>
+</td>
+        </tr>
+        <tr id="DriverInfo.is_disabled">
+<td><h3 id="DriverInfo.is_disabled" class="add-link hide-from-toc">9</h3></td>
+            <td><code>is_disabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the driver is disabled. If true, this driver is not chosen to bind to nodes.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 17</span></div>
 </td>
         </tr>
 </table>

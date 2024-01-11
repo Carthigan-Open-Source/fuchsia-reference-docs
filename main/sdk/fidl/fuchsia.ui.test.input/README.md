@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Keyboard {#Keyboard}
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=12)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=13)*
 <p>A tool to inject keyboard events into Input Pipeline.</p>
 <p>Please extend as necessary.</p>
 
@@ -73,7 +73,7 @@ keys respectively.</p>
 &lt;EMPTY&gt;
 
 ## KeyboardInputListener {#KeyboardInputListener}
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=51)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=52)*
 <p>A tool for client applications to report text input to interested parties
 (e.g. a test fixture).</p>
 <p>NOTE: The reporter is the <em>client</em> of this service.</p>
@@ -617,7 +617,7 @@ event.</p>
 ### KeyboardInputListenerReportTextInputRequest  {#KeyboardInputListenerReportTextInputRequest data-text="KeyboardInputListenerReportTextInputRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=68)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=69)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -630,12 +630,22 @@ event.</p>
             <td><p>The content of the text input received by the reporter.</p>
 </td>
         </tr>
+        <tr id="KeyboardInputListenerReportTextInputRequest.non_printable">
+<td><h3 id="KeyboardInputListenerReportTextInputRequest.non_printable" class="add-link hide-from-toc">2</h3></td>
+            <td><code>non_printable</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.input3/'>fuchsia.ui.input3</a>/<a class='link' href='../fuchsia.ui.input3/#NonPrintableKey'>NonPrintableKey</a></code>
+            </td>
+            <td><p>The non printable key received by the reporter.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
+</td>
+        </tr>
 </table>
 
 ### KeyboardSimulateKeyEventRequest  {#KeyboardSimulateKeyEventRequest data-text="KeyboardSimulateKeyEventRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=34)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=35)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -652,7 +662,7 @@ event.</p>
 ### KeyboardSimulateUsAsciiTextEntryRequest  {#KeyboardSimulateUsAsciiTextEntryRequest data-text="KeyboardSimulateUsAsciiTextEntryRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=24)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=25)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
