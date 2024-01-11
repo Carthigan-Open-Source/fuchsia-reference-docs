@@ -524,6 +524,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.power.metrics/index">fuchsia.power.metrics</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.power.profile/index">fuchsia.power.profile</a></td>
     <td></td>
 </tr>

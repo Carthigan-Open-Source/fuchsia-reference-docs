@@ -380,6 +380,9 @@ toc:
   - title: fuchsia.power.clientlevel
     path: /reference/fidl/fuchsia.power.clientlevel
     version_added: "7"
+  - title: fuchsia.power.metrics
+    path: /reference/fidl/fuchsia.power.metrics
+    version_added: "17"
   - title: fuchsia.power.profile
     path: /reference/fidl/fuchsia.power.profile
     version_added: "7"
