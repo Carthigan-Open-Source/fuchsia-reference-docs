@@ -3,7 +3,7 @@
 run the cipd command line tool
 
 ```none
-See usage and detailed help by running `fx cipd help`
+See usage and detailed help by running `fx cipd -h`
 
 Or check https://github.com/luci/luci-go/tree/HEAD/cipd for more information
 ```
