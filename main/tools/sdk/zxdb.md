@@ -56,6 +56,10 @@ __OPTIONS:__
   -c <host>:<port>
       Attempts to connect to a debug_agent running on the given host/port.
 
+  --console-mode
+      The style in which zxdb interacts with the console. Valid values are
+      "shell" (default) and "shell-after-break".
+
   --core=<filename>
       Attempts to open a core file for analysis.
 
