@@ -5,7 +5,7 @@
  to this file.
 
  -->
- 
+
 # fidlgen_rust
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -15,7 +15,14 @@ Usage: fidlgen_rust [flags]
 Rust FIDL backend, used to generate Rust bindings from JSON IR input (the
 intermediate representation of a FIDL library).
 
-Flags:
+
+```
+
+__OPTIONS:__
+
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   -json string
     	relative path to the FIDL intermediate representation.
   -output-filename string
@@ -24,5 +31,6 @@ Flags:
     	path to the rustfmt tool.
   -rustfmt-config string
     	path to rustfmt.toml.
+
 ```
 

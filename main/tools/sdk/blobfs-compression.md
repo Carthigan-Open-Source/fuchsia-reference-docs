@@ -5,20 +5,22 @@
  to this file.
 
  -->
- 
+
 # blobfs-compression
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 Usage: blobfs-compression [--option1=value --option2 ...]
 
-The tool will output the maximum possible compressed file size using the exact same 
-compression implementation in blobfs. The merkle tree used here is a non-compact merkle 
+The tool will output the maximum possible compressed file size using the exact same
+compression implementation in blobfs. The merkle tree used here is a non-compact merkle
 tree as it contributes to a bigger size than a compact merkle tree.
+
 
 ```
 
-__Options:__
+__OPTIONS:__
+
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -37,5 +39,6 @@ __Options:__
     print this usage message.
 --verbose
     show debugging information.
+
 ```
 

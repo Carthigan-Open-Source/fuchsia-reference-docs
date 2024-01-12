@@ -5,7 +5,7 @@
  to this file.
 
  -->
- 
+
 # fidlgen_cpp
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -17,5 +17,6 @@ Usage of fidlgen_cpp:
     	path to the FIDL intermediate representation.
   -root string
     	where to generate the bindings.
+
 ```
 

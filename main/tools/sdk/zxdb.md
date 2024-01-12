@@ -5,7 +5,7 @@
  to this file.
 
  -->
- 
+
 # zxdb
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -14,7 +14,14 @@ zxdb [ <options> ]
 
   For information on using the debugger, type "help" at the interactive prompt.
 
-Options
+
+```
+
+__OPTIONS:__
+
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
 
   --analytics-show
       Show the opt-in/out status for collection of analytics and what we collect when opt-in.
@@ -131,6 +138,7 @@ Options
   --version
   -v
       Prints the version.
+
 
 ```
 

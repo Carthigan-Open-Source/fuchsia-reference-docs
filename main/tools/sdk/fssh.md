@@ -5,21 +5,20 @@
  to this file.
 
  -->
- 
+
 # fssh
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 fssh [-device-name device-name -device-ip device-ip -private-key private-key -sshconfig sshconfig -data-path data-path -verbose -level log-level] [ssh_command]
 
+
 ```
 
-__Subcommands:__
+__OPTIONS:__
+
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-sync-keys        Sync SSH key files associated with Fuchsia between a local and remote workstation.
-tunnel           Creates a tunnel between a local Fuchsia device and a remote host
 
   -data-path string
     	Specifies the data path for SDK tools. Defaults to $HOME/.fuchsia
@@ -37,6 +36,17 @@ tunnel           Creates a tunnel between a local Fuchsia device and a remote ho
     	Use the specified sshconfig file instead of fssh's version.
   -verbose
     	Runs ssh in verbose mode.
+
+```
+
+__SUBCOMMANDS:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+sync-keys        Sync SSH key files associated with Fuchsia between a local and remote workstation.
+tunnel           Creates a tunnel between a local Fuchsia device and a remote host
+
+
 ```
 
 ## sync-keys
@@ -46,10 +56,19 @@ tunnel           Creates a tunnel between a local Fuchsia device and a remote ho
 fssh sync-keys [-remote-host remote-host]
 Sync SSH key files associated with Fuchsia between a local and remote workstation. If no SSH key files associated with Fuchsia are found Fuchsia key files are generated locally and copied to the remote.
 Inspects the SSH private/public key pair and authorized keys file in $HOME/.ssh/fuchsia_*. These files are used by all Fuchsia development tools to access target devices.
+
+```
+
+__OPTIONS:__
+
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   -level value
     	Output verbosity, can be fatal, error, warning, info, debug or trace. (default info)
   -remote-host string
     	The remote host where development is taking place.
+
 ```
 
 ## tunnel
@@ -58,6 +77,14 @@ Inspects the SSH private/public key pair and authorized keys file in $HOME/.ssh/
 
 fssh tunnel [-remote-host remote-host -device-ip device-ip -device-name -device-name -sshconfig path-to-ssh-config -tunnel-ports=NNNN,NNNN -s]:
 Creates tunnel between the specified remote host and local Fuchsia device. Either the device-ip or device-name flag must be set. If both are set the device-ip flag will take precedence.
+
+```
+
+__OPTIONS:__
+
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   -data-path string
     	Specifies the data path for SDK tools. Defaults to $HOME/.fuchsia
   -device-ip string
@@ -79,5 +106,6 @@ Creates tunnel between the specified remote host and local Fuchsia device. Eithe
     	If using the default SSH config, the following ports which are already in use will be ignored: 2345, 5554, 8007, 8008, 8022, 8443, 8888, 9080.
   -verbose
     	Add debugging to the SSH config.
+
 ```
 

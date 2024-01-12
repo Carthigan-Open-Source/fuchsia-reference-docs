@@ -5,7 +5,7 @@
  to this file.
 
  -->
- 
+
 # funnel
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -14,9 +14,11 @@ Usage: funnel -h <host> [-t <target-name>] [-r <repository-port>] [-l <log-level
 
 ffx Remote forwarding.
 
+
 ```
 
-__Options:__
+__OPTIONS:__
+
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -31,6 +33,7 @@ __Options:__
   -w, --wait-for-target-time
                     time to wait to discover targets.
   --help            display usage information
+
 
 ```
 

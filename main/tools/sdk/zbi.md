@@ -5,7 +5,7 @@
  to this file.
 
  -->
- 
+
 # zbi
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -62,7 +62,7 @@ directory in subsequent FILE, DIRECTORY, or TEXT arguments.
 All files are packed into a single item in BOOTFS format, regardless of
 position.  The `--files-type` switch controls the type field for this item,
 by default `BOOTFS`.  Any input items of that same type will be combined
-along with any other files into the single output item. When extracting, 
+along with any other files into the single output item. When extracting,
 --files-type controls which item type to extract files from.
 
 With `--type` or `-T`, input files are treated as TYPE instead of manifest
@@ -162,5 +162,6 @@ Extracted items use the file names shown below:
     DEVICETREE           001.devicetree.zbi         001.devicetree.dtb
     ENTROPY              001.entropy.zbi            001.entropy.bin
     EFI_MEMORY_ATTRIBUTES_TABLE 001.efi_memory_attributes_table.zbi 001.efi_memory_attributes_table.bin
+
 ```
 

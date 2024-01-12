@@ -5,7 +5,7 @@
  to this file.
 
  -->
- 
+
 # fidlcat
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -21,9 +21,11 @@ fidlcat [ <options> ] [ command [args] ]
   fidlcat expects a debug agent to be running on the target device.  It will
   return the code 2 if it cannot connect to the debug agent.
 
+
 ```
 
-__Options:__
+__OPTIONS:__
+
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 

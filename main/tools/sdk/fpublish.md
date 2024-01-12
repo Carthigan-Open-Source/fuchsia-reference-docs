@@ -5,7 +5,7 @@
  to this file.
 
  -->
- 
+
 # fpublish
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -21,5 +21,6 @@ Usage: fpublish <far-file>
     	Specify the path to the package repository. If not specified, the default device configured using ffx is used.
   -verbose
     	Print informational messages.
+
 ```
 

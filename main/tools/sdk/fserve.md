@@ -5,7 +5,7 @@
  to this file.
 
  -->
- 
+
 # fserve
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -51,5 +51,6 @@ Usage: fserve [options]
     	Use the specified sshconfig file instead of fssh's version.
   -version string
     	SDK Version to use for prebuilt packages.
+
 ```
 

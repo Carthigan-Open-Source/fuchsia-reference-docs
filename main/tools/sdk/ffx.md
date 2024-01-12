@@ -5,7 +5,7 @@
  to this file.
 
  -->
- 
+
 # ffx
 
 Fuchsia's developer tool

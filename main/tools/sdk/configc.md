@@ -5,7 +5,7 @@
  to this file.
 
  -->
- 
+
 # configc
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -14,17 +14,20 @@ Usage: configc <command> [<args>]
 
 Tool for compiling structured configuration artifacts
 
+
 ```
 
-__Options:__
+__OPTIONS:__
+
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --help            display usage information
 
+
 ```
 
-__Commands:__
+__SUBCOMMANDS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -43,6 +46,7 @@ __Commands:__
   dump-values       dump configuration values for a component in a
                     human-readable format
 
+
 ```
 
 ## cpp
@@ -53,9 +57,11 @@ Usage: configc cpp --cm <cm> --h-output <h-output> --cc-output <cc-output> --nam
 
 Generates a C++ client library from a given manifest. This also requires a FIDL client library to be generated for the given manifest.
 
+
 ```
 
-__Options:__
+__OPTIONS:__
+
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -69,6 +75,7 @@ __Options:__
   --flavor          runner flavor to use ('elf')
   --help            display usage information
 
+
 ```
 
 ## cvf
@@ -79,9 +86,11 @@ Usage: configc cvf --cm <cm> --values <values> --output <output>
 
 Generates a Configuration Value File (cvf) from a given manifest and JSON value file.
 
+
 ```
 
-__Options:__
+__OPTIONS:__
+
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -90,6 +99,7 @@ __Options:__
                     as a top level key in an object.
   --output          path to which to write configuration value file
   --help            display usage information
+
 
 ```
 
@@ -101,9 +111,11 @@ Usage: configc dump-values --cm <cm> --cvf <cvf> [--output <output>]
 
 dump configuration values for a component in a human-readable format
 
+
 ```
 
-__Options:__
+__OPTIONS:__
+
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -111,6 +123,7 @@ __Options:__
   --cvf             path to the configuration value file
   --output          path to the JSON output, print to stdout if not provided
   --help            display usage information
+
 
 ```
 
@@ -122,9 +135,11 @@ Usage: configc fidl --cm <cm> --output <output> --library-name <library-name> --
 
 Generates a FIDL client library from a given manifest.
 
+
 ```
 
-__Options:__
+__OPTIONS:__
+
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -133,6 +148,7 @@ __Options:__
   --library-name    name for the internal FIDL library
   --fidl-format     path to fidl-format binary
   --help            display usage information
+
 
 ```
 
@@ -144,9 +160,11 @@ Usage: configc rust --cm <cm> --output <output> --fidl-library-name <fidl-librar
 
 Generates a Rust client library from a given manifest. This also requires a FIDL client library to be generated for the given manifest.
 
+
 ```
 
-__Options:__
+__OPTIONS:__
+
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -157,6 +175,7 @@ __Options:__
   --rustfmt         path to rustfmt binary
   --rustfmt-config  path to rustfmt.toml configuration file
   --help            display usage information
+
 
 ```
 
@@ -171,14 +190,17 @@ validate that any components in the package which declare structured config are 
 Positional Arguments:
   package           path to the package manifest to validate
 
+
 ```
 
-__Options:__
+__OPTIONS:__
+
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --stamp           path to the stamp file to write when done validating
   --help            display usage information
+
 
 ```
 

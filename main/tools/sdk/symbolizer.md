@@ -5,7 +5,7 @@
  to this file.
 
  -->
- 
+
 # symbolizer
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -15,7 +15,14 @@ symbolizer [<options>]
   Parses log from stdin and converts symbolizer markups into human readable
   stack traces using local or remote debug symbols.
 
-Options
+
+```
+
+__OPTIONS:__
+
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
 
   --analytics-show
       Show the opt-in/out status for collection of analytics and what we collect when opt-in.
@@ -85,5 +92,6 @@ Options
   --version
   -v
       Prints the version.
+
 ```
 

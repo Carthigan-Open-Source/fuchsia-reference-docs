@@ -5,10 +5,12 @@
  to this file.
 
  -->
- 
+
 # fidlc
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+The FIDL compiler
 
 usage: fidlc [--json JSON_PATH]
              [--available PLATFORM:VERSION]
@@ -20,6 +22,18 @@ usage: fidlc [--json JSON_PATH]
              [--depfile DEPFILE_PATH]
              [--files [FIDL_FILE...]...]
              [--help]
+
+All of the arguments can also be provided via a response file, denoted as
+`@responsefile`. The contents of the file at `responsefile` will be interpreted
+as a whitespace-delimited list of arguments. Response files cannot be nested.
+
+See <https://fuchsia.dev/fuchsia-src/development/languages/fidl/reference/compiler>
+for more information.
+
+```
+
+__OPTIONS:__
+
 
  * `--json JSON_PATH`. If present, this flag instructs `fidlc` to output the
    library's intermediate representation at the given path. The intermediate
@@ -61,12 +75,4 @@ usage: fidlc [--json JSON_PATH]
  * `--werror`. Treats warnings as errors.
 
  * `--help`. Prints this help, and exit immediately.
-
-All of the arguments can also be provided via a response file, denoted as
-`@responsefile`. The contents of the file at `responsefile` will be interpreted
-as a whitespace-delimited list of arguments. Response files cannot be nested.
-
-See <https://fuchsia.dev/fuchsia-src/development/languages/fidl/reference/compiler>
-for more information.
-```
 

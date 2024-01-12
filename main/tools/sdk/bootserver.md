@@ -5,16 +5,18 @@
  to this file.
 
  -->
- 
+
 # bootserver
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 usage:   bootserver [ <option> ]* [<zbi>] -- [ <kerneloption> ]* ]
 
+
 ```
 
-__options:__
+__OPTIONS:__
+
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -50,5 +52,6 @@ __options:__
   --fail-fast-if-version-mismatch  error if zedboot version does not match
   --no-bind    do not bind to bootserver port. Should be used with -a <IPV6>
   --reuseport  allow other programs to bind the listen port
+
 ```
 

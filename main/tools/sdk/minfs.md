@@ -5,7 +5,7 @@
  to this file.
 
  -->
- 
+
 # minfs
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -42,5 +42,6 @@ The format of the manifest must be as follows:
 with one dst/src pair on each line.
 
 Prefix all minfs paths with '::' (unless they are included in a manifest).
+
 ```
 
