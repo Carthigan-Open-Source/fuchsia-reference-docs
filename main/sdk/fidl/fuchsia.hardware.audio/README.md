@@ -989,7 +989,10 @@ The <code>set_time</code> value (in the CLOCK_MONOTONIC timeline) indicates when
 the hardware to activate or deactivate channels is completed. <code>set_time</code> does not include
 the potential <code>turn_on_delay</code>, the driver does not delay the reply waiting for the
 hardware to actually turn on, the driver replies with a <code>set_time</code> indicating when the
-hardware configuration was completed.
+hardware configuration was completed. If the requested channel configuration is already
+active, the returned <code>set_time</code> can be before <code>SetActiveChannels</code> was called but must be
+before the reply is sent. If called again with the same configuration, the reply must
+include the same <code>set_time</code> value as was previously returned.
 For input channels, it is not required that the driver zero-out inactive channels.
 If <code>SetActiveChannels</code> is called for a second time before the first call has completed,
 the channel must be closed with an error <code>ZX_ERR_BAD_STATE</code> returned.</p>
@@ -1791,7 +1794,7 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Response  {#RingBuffer_SetActiveChannels_Response data-text="RingBuffer_SetActiveChannels_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=454)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=457)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3265,7 +3268,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_SetActiveChannels_Result data-text="RingBuffer_SetActiveChannels_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=454)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=457)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_SetActiveChannels_Result.response">
