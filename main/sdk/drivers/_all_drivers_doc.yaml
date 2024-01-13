@@ -3752,6 +3752,17 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
+  name: buttons
+  path: //src/ui/input/drivers/buttons
+  short_description: Generic buttons driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
   name: ctaphid
   path: //src/ui/input/drivers/ctaphid
   short_description: CTAP HID driver
@@ -3819,17 +3830,6 @@ drivers_documentation:
   name: hid
   path: //src/ui/input/drivers/hid
   short_description: HID core driver
-  supported_system_configurations: []
-- areas:
-  - Input
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: hid-buttons
-  path: //src/ui/input/drivers/hid-buttons
-  short_description: Generic HID buttons driver
   supported_system_configurations: []
 - areas:
   - Input
