@@ -91,6 +91,7 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 ### IsBridgeable {#Codec.IsBridgeable}
 
 <p>Returns whether a codec is bridgeable.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 17</span></div>
 
 
 
@@ -133,6 +134,7 @@ codec protocol channel and retry.</p>
 
 <p>Sets a codec's bridged mode. This method is required, but it only needs to take action if
 the codec supports bridged mode as specified by its reply to <code>IsBridgeable</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 17</span></div>
 
 
 
@@ -1386,7 +1388,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 ## **STRUCTS**
 
 ### Codec_GetDaiFormats_Response  {#Codec_GetDaiFormats_Response data-text="Codec_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=210)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=222)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1401,7 +1403,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### Codec_SetDaiFormat_Response  {#Codec_SetDaiFormat_Response data-text="Codec_SetDaiFormat_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=218)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=230)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3023,7 +3025,7 @@ notification updates to recover the hardware's clock.</p>
 ## **UNIONS**
 
 ### Codec_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Codec_GetDaiFormats_Result data-text="Codec_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=210)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=222)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Codec_GetDaiFormats_Result.response">
@@ -3045,7 +3047,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Codec_SetDaiFormat_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Codec_SetDaiFormat_Result data-text="Codec_SetDaiFormat_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=218)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=230)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Codec_SetDaiFormat_Result.response">
@@ -3486,11 +3488,11 @@ notification updates to recover the hardware's clock.</p>
 </table>
 ### CodecService {#CodecService data-text="CodecService"}
 
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=275)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=287)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="codec">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=276">codec</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=288">codec</a></td>
             <td>
                 <code>fuchsia.hardware.audio/Codec</code>
             </td>
