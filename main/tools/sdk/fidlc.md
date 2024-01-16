@@ -12,7 +12,7 @@
 
 The FIDL compiler
 
-usage: fidlc [--json JSON_PATH]
+Usage: fidlc [--json JSON_PATH]
              [--available PLATFORM:VERSION]
              [--name LIBRARY_NAME]
              [--experimental FLAG_NAME]
@@ -30,9 +30,11 @@ as a whitespace-delimited list of arguments. Response files cannot be nested.
 See <https://fuchsia.dev/fuchsia-src/development/languages/fidl/reference/compiler>
 for more information.
 
+
 ```
 
 __OPTIONS:__
+
 
 
  * `--json JSON_PATH`. If present, this flag instructs `fidlc` to output the
@@ -42,7 +44,7 @@ __OPTIONS:__
 
  * `--available PLATFORM:VERSION`. If present, this flag instructs `fidlc` to compile
     libraries versioned under PLATFORM at VERSION, based on `@available` attributes.
-    PLATFORM corresponds to a library's `@available(platform="PLATFORM")` attribute,
+    PLATFORM corresponds to a library's `@available(platform=\"PLATFORM\")` attribute,
     or to the library name's first component if the `platform` argument is omitted.
 
  * `--name LIBRARY_NAME`. If present, this flag instructs `fidlc` to validate
@@ -75,4 +77,3 @@ __OPTIONS:__
  * `--werror`. Treats warnings as errors.
 
  * `--help`. Prints this help, and exit immediately.
-
