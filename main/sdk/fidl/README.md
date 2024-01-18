@@ -304,6 +304,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.trippoint/index">fuchsia.hardware.trippoint</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hwinfo/index">fuchsia.hwinfo</a></td>
     <td></td>
 </tr>

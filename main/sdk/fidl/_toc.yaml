@@ -1,9 +1,9 @@
 toc:
 - versioning:
     library_name: fidl
-    versions: ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "HEAD"]
+    versions: ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "HEAD"]
     selector_label: API Level
-    default_version: "17"
+    default_version: "18"
 - title: Overview
   path: /reference/fidl/README.md
 - title: API
@@ -224,6 +224,9 @@ toc:
   - title: fuchsia.hardware.temperature
     path: /reference/fidl/fuchsia.hardware.temperature
     version_added: "11"
+  - title: fuchsia.hardware.trippoint
+    path: /reference/fidl/fuchsia.hardware.trippoint
+    version_added: "18"
   - title: fuchsia.hwinfo
     path: /reference/fidl/fuchsia.hwinfo
     version_added: "7"
