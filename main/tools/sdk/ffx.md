@@ -1994,7 +1994,7 @@ start the debugger and connect to the target
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx debug connect [--debugger <debugger>] [--agent-only] [-a <attach...>] [-e <execute...>] [zxdb_args...]
+Usage:  ffx debug connect [--debugger <debugger>] [--agent-only] [-a <attach...>] [-e <execute...>] [--new-agent] [zxdb_args...]
 
 ```
 
@@ -2005,6 +2005,7 @@ __Options__ | &nbsp;
 | <nobr>--agent-only</nobr> | only start the debug agent but not the zxdb. The path to the UNIX socket will be printed and can be connected via "connect -u" in zxdb shell.
 | <nobr>-a, --attach</nobr> | attaches to given processes. The argument will be parsed in the same way as the "attach" command in the console.
 | <nobr>-e, --execute</nobr> | execute one zxdb command. Multiple commands will be executed sequentially.
+| <nobr>--new-agent</nobr> | always spawn a new DebugAgent instance for this zxdb invocation.
 
 
 
