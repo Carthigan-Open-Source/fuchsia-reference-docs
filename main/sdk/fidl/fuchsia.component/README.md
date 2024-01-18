@@ -24,7 +24,7 @@ by the framework.</p>
 
 
 ## ChildIterator {#ChildIterator}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=148)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=169)*
 <p>A protocol to iterate over the list of children in a realm.</p>
 
 
@@ -320,7 +320,7 @@ does not correspond to a component under this realm.</p>
 </table>
 
 ## Realm {#Realm}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=33)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=37)*
 <p>A protocol used by a component instance to manage its own realm, such as for
 binding to its children.</p>
 <p>Requests to this protocol are processed in the order they are received.
@@ -612,22 +612,22 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
 </table>
 
 ### Realm_CreateChild_Response  {#Realm_CreateChild_Response data-text="Realm_CreateChild_Response"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=73)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=77)*
 
 &lt;EMPTY&gt;
 
 ### Realm_DestroyChild_Response  {#Realm_DestroyChild_Response data-text="Realm_DestroyChild_Response"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=88)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=92)*
 
 &lt;EMPTY&gt;
 
 ### Realm_ListChildren_Response  {#Realm_ListChildren_Response data-text="Realm_ListChildren_Response"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=106)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=110)*
 
 &lt;EMPTY&gt;
 
 ### Realm_OpenExposedDir_Response  {#Realm_OpenExposedDir_Response data-text="Realm_OpenExposedDir_Response"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=52)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=56)*
 
 &lt;EMPTY&gt;
 
@@ -882,7 +882,7 @@ capability.</p>
 ### CreateChildArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateChildArgs data-text="CreateChildArgs"}
 
 
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=109)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=113)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -932,6 +932,25 @@ the child component is being created must specify
             <td><p>The controller for this component, which may be used to influence the
 component's lifecycle.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
+</td>
+        </tr>
+        <tr id="CreateChildArgs.config_capabilities">
+<td><h3 id="CreateChildArgs.config_capabilities" class="add-link hide-from-toc">4</h3></td>
+            <td><code>config_capabilities</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Configuration'>Configuration</a>&gt;[128]</code>
+            </td>
+            <td><p>Configuration Capabilities that will target the component instance.</p>
+<p>Including a Configuration in this list will add the Configuration Capability
+as a dynamic capability in the current realm. It will also create a dynamic
+offer for this capability to the child.</p>
+<p>The dynamic offer that is created is from <code>self</code> to the newly created child.</p>
+<p>If the newly created child is destroyed, both the configuration capability and
+its resulting dynamic offer will be destroyed.</p>
+<p>In order to set this field to a non-empty value, the collection in which
+the child component is being created must specify
+<code>ComponentDecl.allowed_offers = STATIC_AND_DYNAMIC</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
 </table>
@@ -1453,7 +1472,7 @@ of the ComponentController protocol.</p>
 </table>
 
 ### Realm_CreateChild_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_CreateChild_Result data-text="Realm_CreateChild_Result"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=73)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=77)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_CreateChild_Result.response">
@@ -1475,7 +1494,7 @@ of the ComponentController protocol.</p>
 </table>
 
 ### Realm_DestroyChild_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_DestroyChild_Result data-text="Realm_DestroyChild_Result"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=88)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=92)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_DestroyChild_Result.response">
@@ -1497,7 +1516,7 @@ of the ComponentController protocol.</p>
 </table>
 
 ### Realm_ListChildren_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_ListChildren_Result data-text="Realm_ListChildren_Result"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=106)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=110)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_ListChildren_Result.response">
@@ -1519,7 +1538,7 @@ of the ComponentController protocol.</p>
 </table>
 
 ### Realm_OpenExposedDir_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_OpenExposedDir_Result data-text="Realm_OpenExposedDir_Result"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=52)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=56)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_OpenExposedDir_Result.response">
@@ -1558,7 +1577,7 @@ This value is currently set arbitrarily.</p>
 </td>
         </tr>
         <tr id="MAX_CHILD_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=21">MAX_CHILD_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=25">MAX_CHILD_COUNT</a></td>
                 <td>
                     <code>128</code>
                 </td>
@@ -1577,6 +1596,15 @@ to a component. This is merely a limit for a single invocation of the
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
+        </tr>
+        <tr id="MAX_CONFIG_COUNT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=18">MAX_CONFIG_COUNT</a></td>
+                <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
         <tr id="MAX_DYNAMIC_OFFER_COUNT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=14">MAX_DYNAMIC_OFFER_COUNT</a></td>
