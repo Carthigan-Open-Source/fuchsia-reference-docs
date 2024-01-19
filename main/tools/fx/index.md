@@ -185,6 +185,8 @@ Command | Category | Description
 [run-in-build](cmd/run-in-build.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Run a command in the build directory
 [run-recovery](cmd/run-recovery.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | start Fuchsia System Recovery in qemu
 [run-zbi-test-remote](cmd/run-zbi-test-remote.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Remotely build a ZBI test, fetch and run it
+[rust-3p-outdated](cmd/rust-3p-outdated.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment under the lock
+[rust-3p-outdated](cmd/rust-3p-outdated.md) | [Diagnostic](diagnostic/README.md) | 
 [rustdoc](cmd/rustdoc.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment
 [rustdoc](cmd/rustdoc.md) | [Documentation](documentation/README.md) | generate documentation for Rust code
 [rustfmt](cmd/rustfmt.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment

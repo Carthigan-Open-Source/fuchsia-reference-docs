@@ -3,3 +3,5 @@ toc:
   path: /reference/tools/fx/cmd/clippy.md
 - title: "dis"
   path: /reference/tools/fx/cmd/dis.md
+- title: "rust-3p-outdated"
+  path: /reference/tools/fx/cmd/rust-3p-outdated.md

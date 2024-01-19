@@ -63,6 +63,8 @@ toc:
   path: /reference/tools/fx/cmd/roll-compiler.md
 - title: "run-boot-test.py"
   path: /reference/tools/fx/cmd/run-boot-test.py.md
+- title: "rust-3p-outdated"
+  path: /reference/tools/fx/cmd/rust-3p-outdated.md
 - title: "rustdoc"
   path: /reference/tools/fx/cmd/rustdoc.md
 - title: "rustfmt"
