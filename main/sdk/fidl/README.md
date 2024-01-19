@@ -577,6 +577,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.starnix.container/index">fuchsia.starnix.container</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.sys/index">fuchsia.sys</a></td>
     <td> # Deprecation</td>
 </tr>
