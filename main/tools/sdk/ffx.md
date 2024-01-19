@@ -14799,7 +14799,7 @@ Execute test suites on a target device
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx test run [--test-file <test-file>] [-t <timeout>] [--test-filter <test-filter...>] [--realm <realm>] [--run-disabled] [--parallel <parallel>] [--max-severity-logs <max-severity-logs>] [--continue-on-timeout] [--stop-after-failures <stop-after-failures>] [--count <count>] [--experimental-parallel-execution <experimental-parallel-execution>] [--filter-ansi] [--min-severity-logs <min-severity-logs...>] [--show-full-moniker-in-logs] [--output-directory <output-directory>] [--disable-output-directory] [test_args...]
+Usage:  ffx test run [--test-file <test-file>] [-t <timeout>] [--test-filter <test-filter...>] [--realm <realm>] [--run-disabled] [--parallel <parallel>] [--max-severity-logs <max-severity-logs>] [--continue-on-timeout] [--stop-after-failures <stop-after-failures>] [--count <count>] [--experimental-parallel-execution <experimental-parallel-execution>] [--break-on-failure] [--filter-ansi] [--min-severity-logs <min-severity-logs...>] [--show-full-moniker-in-logs] [--output-directory <output-directory>] [--disable-output-directory] [test_args...]
 
 ```
 
@@ -14817,6 +14817,7 @@ __Options__ | &nbsp;
 | <nobr>--stop-after-failures</nobr> | stop running unfinished suites after the number of provided failures has occurred. This option is only relevant when multiple suites are run.
 | <nobr>--count</nobr> | number of times to run the test suite. By default run the suite 1 time.
 | <nobr>--experimental-parallel-execution</nobr> | enables experimental parallel test scheduler. The provided number specifies the max number of test suites to run in parallel. If the value provided is 0, a default value will be chosen by the server implementation.
+| <nobr>--break-on-failure</nobr> | enable break_on_failure for supported test runners. Any test case failure causes the test execution to stop and wait for zxdb to attach to debug the failure. When the debugger exits, the process will be released and the suite will be continued. Note: test runners may or may not have the ability to halt a test suite after it has started executing. If there isn't a way to raise an exception for a debugger to catch, the test will run and exit as normal, and will not wait for any debugger interaction.
 | <nobr>--filter-ansi</nobr> | filter ANSI escape sequences from output.
 | <nobr>--min-severity-logs</nobr> | set the minimum log severity printed. This modifies the minimum log severity level emitted by components during the test execution. Specify using the format <component-selector>#<log-level>, or just <log-level> (in which case the severity will apply to all components under the test, including the test component itself) with level as one of FATAL|ERROR|WARN|INFO|DEBUG|TRACE. May be repeated.
 | <nobr>--show-full-moniker-in-logs</nobr> | show the full moniker in unstructured log output.
