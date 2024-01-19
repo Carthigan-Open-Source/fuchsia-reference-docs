@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## CaseIterator {#CaseIterator}
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=123)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=130)*
 <p>Iterator for listing available test cases.</p>
 
 
@@ -37,7 +37,7 @@
 </table>
 
 ## CaseListener {#CaseListener}
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=92)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=99)*
 <p>Listens to updates from an individual test case run.</p>
 
 
@@ -62,7 +62,7 @@ available.</p>
 
 
 ## RunListener {#RunListener}
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=110)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=117)*
 <p>Listens to updates from test runs.</p>
 
 
@@ -109,7 +109,7 @@ available.</p>
 
 
 ## Suite {#Suite}
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=131)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=138)*
 
 
 ### GetTests {#Suite.GetTests}
@@ -270,7 +270,7 @@ back as is by <code>OnTestCaseStarted</code>.</p>
 ### Result  {#Result data-text="Result"}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=86)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=93)*
 <p>Result of invoking a single test case.</p>
 
 <table>
@@ -324,12 +324,25 @@ implementation.</p>
             <td><p>Optional arguments to pass to the test.</p>
 </td>
         </tr>
+        <tr id="RunOptions.break_on_failure">
+<td><h3 id="RunOptions.break_on_failure" class="add-link hide-from-toc">4</h3></td>
+            <td><code>break_on_failure</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Indicate to the test runner that the suite should be halted if a failure
+is encountered if possible to allow a debugger to attach. Runners may
+ignore this flag if they do not support optionally halting a running
+suite.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### StdHandles [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StdHandles data-text="StdHandles"}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=101)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=108)*
 <p>Standard out/err handles from test case.</p>
 
 <table>
