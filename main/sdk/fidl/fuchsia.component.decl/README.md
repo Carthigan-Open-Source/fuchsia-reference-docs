@@ -948,8 +948,12 @@ manifest and config parser library used to resolve the final configuration.</p>
 ### Configuration  {#Configuration data-text="Configuration"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=190)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=195)*
 <p>Declares a configuration capability.</p>
+<p>To learn more about configuration capabilities, see:
+https://fuchsia.dev/fuchsia-src/glossary#configuration-capability
+or:
+https://fuchsia.dev/fuchsia-src/docs/concepts/components/v2/capabilities/configuration</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
