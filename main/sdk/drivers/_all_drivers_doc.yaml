@@ -1977,6 +1977,15 @@ drivers_documentation:
 - areas:
   - Thermal
   families: []
+  manufacturer: Amlogic
+  models: []
+  name: aml-trip
+  path: //src/devices/temperature/drivers/aml-trip
+  short_description: Manage Temperature Sensor and Trip Point interfaces
+  supported_system_configurations: []
+- areas:
+  - Thermal
+  families: []
   manufacturer: Sensirion
   models: []
   name: shtv3
