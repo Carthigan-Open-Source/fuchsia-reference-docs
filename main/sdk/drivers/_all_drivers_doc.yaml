@@ -712,17 +712,7 @@ drivers_documentation:
   families: []
   manufacturer: AMLogic
   models: []
-  name: aml-sdmmc-dfv1
-  path: //src/devices/block/drivers/aml-sdmmc
-  short_description: AMLogic SDMMC block driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
-  families: []
-  manufacturer: AMLogic
-  models: []
-  name: aml-sdmmc-dfv2
+  name: aml-sdmmc
   path: //src/devices/block/drivers/aml-sdmmc
   short_description: AMLogic SDMMC block driver
   supported_system_configurations: []
