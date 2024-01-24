@@ -277,6 +277,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.power/index">fuchsia.hardware.power</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.power.sensor/index">fuchsia.hardware.power.sensor</a></td>
     <td></td>
 </tr>

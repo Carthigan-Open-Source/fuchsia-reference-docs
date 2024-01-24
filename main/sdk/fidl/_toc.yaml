@@ -206,6 +206,9 @@ toc:
   - title: fuchsia.hardware.network
     path: /reference/fidl/fuchsia.hardware.network
     version_added: "7"
+  - title: fuchsia.hardware.power
+    path: /reference/fidl/fuchsia.hardware.power
+    version_added: "HEAD"
   - title: fuchsia.hardware.power.sensor
     path: /reference/fidl/fuchsia.hardware.power.sensor
     version_added: "11"
