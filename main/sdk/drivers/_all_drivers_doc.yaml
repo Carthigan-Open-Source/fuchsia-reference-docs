@@ -863,18 +863,6 @@ drivers_documentation:
   - Storage
   families:
   - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: sdmmc-dfv1
-  path: //src/devices/block/drivers/sdmmc-dfv1
-  short_description: SDMMC driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
-  families:
-  - generic
   manufacturer: Unknown
   models:
   - generic
