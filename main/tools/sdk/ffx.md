@@ -4694,7 +4694,7 @@ __Subcommands__ | &nbsp;
 | [dhcp](#dhcp) | commands for an interfaces dhcp client
 | [dhcpd](#dhcpd) | commands to control a dhcp server
 | [dns](#dns) | commands to control the dns resolver
-| [filter](#filter) | commands for packet filter
+| [filter-deprecated](#filter-deprecated) | commands for configuring packet filtering with the deprecated API
 | [if](#if) | commands for network interfaces
 | [log](#log) | commands for logging
 | [migration](#migration) | controls netstack selection for migration from netstack2 to netstack3
@@ -9034,13 +9034,13 @@ __Options__ | &nbsp;
 
 
 
-### filter
+### filter-deprecated
 
-commands for packet filter
+commands for configuring packet filtering with the deprecated API
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx net filter [subcommand...]
+Usage:  ffx net filter-deprecated [subcommand...]
 
 ```
 
@@ -9071,7 +9071,7 @@ gets nat rules
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx net filter get-nat-rules
+Usage:  ffx net filter-deprecated get-nat-rules
 
 ```
 
@@ -9094,7 +9094,7 @@ gets rdr rules
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx net filter get-rdr-rules
+Usage:  ffx net filter-deprecated get-rdr-rules
 
 ```
 
@@ -9117,7 +9117,7 @@ gets filter rules
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx net filter get-rules
+Usage:  ffx net filter-deprecated get-rules
 
 ```
 
@@ -9140,7 +9140,7 @@ sets nat rules (see the netfilter::parser library for the NAT rules format)
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx net filter set-nat-rules rules
+Usage:  ffx net filter-deprecated set-nat-rules rules
 
 ```
 
@@ -9163,7 +9163,7 @@ sets rdr rules (see the netfilter::parser library for the RDR rules format)
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx net filter set-rdr-rules rules
+Usage:  ffx net filter-deprecated set-rdr-rules rules
 
 ```
 
@@ -9186,7 +9186,7 @@ sets filter rules (see the netfilter::parser library for the rules format)
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx net filter set-rules rules
+Usage:  ffx net filter-deprecated set-rules rules
 
 ```
 
