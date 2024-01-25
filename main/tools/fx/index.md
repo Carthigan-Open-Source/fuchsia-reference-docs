@@ -35,7 +35,7 @@ Command | Category | Description
 [doc-checker](cmd/doc-checker.md) | [Code submission and review](code_submission_and_review/README.md) | Check the markdown documentation using a variety of checks.
 [exec](cmd/exec.md) | [Other](other/README.md) | read the current build config, then exec
 [fargo](cmd/fargo.md) | [Build](build/README.md) | Fargo is a prototype Fuchsia-specific wrapper around Cargo
-[fetch-build-artifacts](cmd/fetch-build-artifacts.md) | [Build](build/README.md) | TODO(https://fxbug.dev/60881): under construction.
+[fetch-build-artifacts](cmd/fetch-build-artifacts.md) | [Build](build/README.md) | TODO(https://fxbug.dev/42139110): under construction.
 [flash](cmd/flash.md) | [Device management](device_management/README.md) | flash and, optionally, pave a connected device
 [flash-remote](cmd/flash-remote.md) | [Other](other/README.md) | Remotely build, fetch and flash a Fuchsia image onto a device, see https://fuchsia.dev/fuchsia-src/development/sdk/ffx/flash-a-device
 [format-code](cmd/format-code.md) | [Source tree](source_tree/README.md) | runs source formatters on modified files

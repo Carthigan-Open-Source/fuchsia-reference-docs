@@ -1,6 +1,6 @@
 # fx fetch-build-artifacts
 
-TODO(https://fxbug.dev/60881): under construction.
+TODO(https://fxbug.dev/42139110): under construction.
 
 ```none
 No help found. Try `fx fetch-build-artifacts -h`

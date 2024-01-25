@@ -12,7 +12,7 @@ Command | Description
 [cleandead-build](../cmd/cleandead-build.md) | Delete stale generated files and then perform a full build.
 [cmc](../cmd/cmc.md) | Component manifest compiler
 [fargo](../cmd/fargo.md) | Fargo is a prototype Fuchsia-specific wrapper around Cargo
-[fetch-build-artifacts](../cmd/fetch-build-artifacts.md) | TODO(https://fxbug.dev/60881): under construction.
+[fetch-build-artifacts](../cmd/fetch-build-artifacts.md) | TODO(https://fxbug.dev/42139110): under construction.
 [gen](../cmd/gen.md) | run `gn gen` against the Fuchsia build directories.
 [get-build-dir](../cmd/get-build-dir.md) | print the current fuchsia build directory
 [get-src-dir](../cmd/get-src-dir.md) | print the Fuchsia source directory (checkout root, aka "//")
