@@ -13,7 +13,7 @@ regeneration instructions.
 
 ## Summary
 
-TODO(https://fxbug.dev/32938)
+TODO(https://fxbug.dev/42108078)
 
 ## Declaration
 
@@ -29,7 +29,7 @@ zx_status_t zx_framebuffer_get_info(zx_handle_t resource,
 
 ## Description
 
-TODO(https://fxbug.dev/32938)
+TODO(https://fxbug.dev/42108078)
 
 ## Rights
 
@@ -37,12 +37,12 @@ TODO(https://fxbug.dev/32938)
 
 ## Return value
 
-TODO(https://fxbug.dev/32938)
+TODO(https://fxbug.dev/42108078)
 
 ## Errors
 
-TODO(https://fxbug.dev/32938)
+TODO(https://fxbug.dev/42108078)
 
 ## See also
 
-TODO(https://fxbug.dev/32938)
+TODO(https://fxbug.dev/42108078)

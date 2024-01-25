@@ -201,7 +201,7 @@
 
 ## Global system information
 
-* [system_get_dcache_line_size](system_get_dcache_line_size.md) - TODO(https://fxbug.dev/32938)
+* [system_get_dcache_line_size](system_get_dcache_line_size.md) - TODO(https://fxbug.dev/42108078)
 * [system_get_features](system_get_features.md) - Get supported hardware capabilities.
 * [system_get_num_cpus](system_get_num_cpus.md) - Get number of logical processors on the system.
 * [system_get_page_size](system_get_page_size.md) - Get the page size for the system.
@@ -211,7 +211,7 @@
 ## Debug Logging
 
 * [debug_read](debug_read.md) - Read a message from the debug serial port.
-* [debug_send_command](debug_send_command.md) - TODO(https://fxbug.dev/32938)
+* [debug_send_command](debug_send_command.md) - TODO(https://fxbug.dev/42108078)
 * [debug_write](debug_write.md) - Write a message to the debug serial port.
 * [debuglog_create](debuglog_create.md) - Create an object allowing access to the kernel debuglog.
 * [debuglog_read](debuglog_read.md) - Read a single log record from the kernel debuglog.
@@ -226,7 +226,7 @@
 * [system_get_performance_info](system_get_performance_info.md) - Get CPU performance parameters.
 * [system_mexec](system_mexec.md) - Soft reboot the system with a new kernel and bootimage.
 * [system_mexec_payload_get](system_mexec_payload_get.md) - Return a ZBI containing ZBI entries necessary to boot this system.
-* [system_powerctl](system_powerctl.md) - TODO(https://fxbug.dev/32938)
+* [system_powerctl](system_powerctl.md) - TODO(https://fxbug.dev/42108078)
 * [system_set_performance_info](system_set_performance_info.md) - Set CPU performance parameters.
 * [system_suspend_enter](system_suspend_enter.md) - 
 
@@ -249,15 +249,15 @@
 
 ## Display drivers
 
-* [framebuffer_get_info](framebuffer_get_info.md) - TODO(https://fxbug.dev/32938)
-* [framebuffer_set_range](framebuffer_set_range.md) - TODO(https://fxbug.dev/32938)
+* [framebuffer_get_info](framebuffer_get_info.md) - TODO(https://fxbug.dev/42108078)
+* [framebuffer_set_range](framebuffer_set_range.md) - TODO(https://fxbug.dev/42108078)
 
 ## Tracing
 
-* [ktrace_control](ktrace_control.md) - TODO(https://fxbug.dev/32938)
-* [ktrace_read](ktrace_read.md) - TODO(https://fxbug.dev/32938)
-* [ktrace_write](ktrace_write.md) - TODO(https://fxbug.dev/32938)
-* [mtrace_control](mtrace_control.md) - TODO(https://fxbug.dev/32938)
+* [ktrace_control](ktrace_control.md) - TODO(https://fxbug.dev/42108078)
+* [ktrace_read](ktrace_read.md) - TODO(https://fxbug.dev/42108078)
+* [ktrace_write](ktrace_write.md) - TODO(https://fxbug.dev/42108078)
+* [mtrace_control](mtrace_control.md) - TODO(https://fxbug.dev/42108078)
 
 ## Restricted Mode (Work in progress)
 
@@ -268,9 +268,9 @@
 
 ## Others/Work in progress
 
-* [ioports_release](ioports_release.md) - TODO(https://fxbug.dev/32938)
-* [ioports_request](ioports_request.md) - TODO(https://fxbug.dev/32938)
-* [pc_firmware_tables](pc_firmware_tables.md) - TODO(https://fxbug.dev/32938)
+* [ioports_release](ioports_release.md) - TODO(https://fxbug.dev/42108078)
+* [ioports_request](ioports_request.md) - TODO(https://fxbug.dev/42108078)
+* [pc_firmware_tables](pc_firmware_tables.md) - TODO(https://fxbug.dev/42108078)
 * [pci_add_subtract_io_range](pci_add_subtract_io_range.md) - This function is obsolete and should not be used.
 * [pci_cfg_pio_rw](pci_cfg_pio_rw.md) - This function is obsolete and should not be used.
 * [pci_config_read](pci_config_read.md) - This function is obsolete and should not be used.

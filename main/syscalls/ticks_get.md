@@ -32,7 +32,7 @@ They are not guaranteed to continue advancing when the system is asleep.
 
 ## Rights
 
-TODO(https://fxbug.dev/32253)
+TODO(https://fxbug.dev/42107318)
 
 ## Return value
 

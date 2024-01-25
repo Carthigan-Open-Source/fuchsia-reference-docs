@@ -42,7 +42,7 @@ that the packet has been read but the interrupt has not been re-armed by calling
 
 ## Rights
 
-TODO(https://fxbug.dev/32253)
+TODO(https://fxbug.dev/42107318)
 
 ## Return value
 

@@ -33,7 +33,7 @@ to call [`zx_handle_close()`] on it.
 
 ## Rights
 
-TODO(https://fxbug.dev/32253)
+TODO(https://fxbug.dev/42107318)
 
 ## Return value
 

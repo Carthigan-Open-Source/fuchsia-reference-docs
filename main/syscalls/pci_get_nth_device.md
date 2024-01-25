@@ -37,12 +37,12 @@ Typically, you obtain this in your `bind()` function through `device_get_protoco
 
 ## Return value
 
-TODO(https://fxbug.dev/32938)
+TODO(https://fxbug.dev/42108078)
 
 ## Errors
 
-TODO(https://fxbug.dev/32938)
+TODO(https://fxbug.dev/42108078)
 
 ## See also
 
-TODO(https://fxbug.dev/32938)
+TODO(https://fxbug.dev/42108078)

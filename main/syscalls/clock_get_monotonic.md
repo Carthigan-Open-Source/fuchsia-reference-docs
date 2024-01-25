@@ -32,7 +32,7 @@ sleep, and thus should not be used as a reliable source of uptime.
 
 ## Rights
 
-TODO(https://fxbug.dev/32253)
+TODO(https://fxbug.dev/42107318)
 
 ## Return value
 

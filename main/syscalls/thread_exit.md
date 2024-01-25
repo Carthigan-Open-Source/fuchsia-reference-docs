@@ -34,7 +34,7 @@ or [`zx_object_wait_many()`] on a handle to the thread.
 
 ## Rights
 
-TODO(https://fxbug.dev/32253)
+TODO(https://fxbug.dev/42107318)
 
 ## Return value
 

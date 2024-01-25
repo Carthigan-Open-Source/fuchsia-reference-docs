@@ -36,7 +36,7 @@ this value is guaranteed not to change.
 
 ## Rights
 
-TODO(https://fxbug.dev/32253)
+TODO(https://fxbug.dev/42107318)
 
 ## Return value
 

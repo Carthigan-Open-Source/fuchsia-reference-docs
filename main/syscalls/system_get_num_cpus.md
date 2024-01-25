@@ -31,7 +31,7 @@ during a run of the system, only at boot time.
 
 ## Rights
 
-TODO(https://fxbug.dev/32253)
+TODO(https://fxbug.dev/42107318)
 
 ## Return value
 

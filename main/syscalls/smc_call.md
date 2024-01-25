@@ -44,7 +44,7 @@ http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.den0028b/index.html)
 
 ## Rights
 
-TODO(https://fxbug.dev/32253)
+TODO(https://fxbug.dev/42107318)
 
 ## Return value
 

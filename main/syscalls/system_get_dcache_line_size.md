@@ -13,7 +13,7 @@ regeneration instructions.
 
 ## Summary
 
-TODO(https://fxbug.dev/32938)
+TODO(https://fxbug.dev/42108078)
 
 ## Declaration
 
@@ -25,20 +25,20 @@ uint32_t zx_system_get_dcache_line_size(void);
 
 ## Description
 
-TODO(https://fxbug.dev/32938)
+TODO(https://fxbug.dev/42108078)
 
 ## Rights
 
-TODO(https://fxbug.dev/32253)
+TODO(https://fxbug.dev/42107318)
 
 ## Return value
 
-TODO(https://fxbug.dev/32938)
+TODO(https://fxbug.dev/42108078)
 
 ## Errors
 
-TODO(https://fxbug.dev/32938)
+TODO(https://fxbug.dev/42108078)
 
 ## See also
 
-TODO(https://fxbug.dev/32938)
+TODO(https://fxbug.dev/42108078)

@@ -51,7 +51,7 @@ size of the stream prior to writing data in `zx_stream_writev()`.
 
 ## Rights
 
-TODO(https://fxbug.dev/32253)
+TODO(https://fxbug.dev/42107318)
 
 ## Return value
 

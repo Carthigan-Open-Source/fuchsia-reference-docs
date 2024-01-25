@@ -45,7 +45,7 @@ If any of the operations fail, then the thread takes a trap (as if by `__builtin
 
 ## Rights
 
-TODO(https://fxbug.dev/32253)
+TODO(https://fxbug.dev/42107318)
 
 ## Return value
 
