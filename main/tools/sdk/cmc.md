@@ -212,10 +212,10 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-        --cml         deprecated and ignored. Please do not use (https://fxbug.dev/109014).
+        --cml         deprecated and ignored. Please do not use (https://fxbug.dev/42060365).
     -h, --help        Prints help information
     -i, --in-place    replace the input file with the formatted output (implies `--output <inputfile>`)
-    -p, --pretty      deprecated and ignored. Please do not use (https://fxbug.dev/109014).
+    -p, --pretty      deprecated and ignored. Please do not use (https://fxbug.dev/42060365).
     -V, --version     Prints version information
 
     -o, --output <output>    file to write the formatted results to, will print to stdout if not provided
