@@ -830,7 +830,7 @@ rejects the write with a reason.</li>
 </table>
 
 ## Server {#Server}
-*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=171)*
+*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=172)*
 
 
 ### PublishService {#Server.PublishService}
@@ -986,7 +986,7 @@ of a <code>LocalService</code>.</li>
 &lt;EMPTY&gt;
 
 ### Server_PublishService_Response  {#Server_PublishService_Response data-text="Server_PublishService_Response"}
-*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=190)*
+*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=191)*
 
 &lt;EMPTY&gt;
 
@@ -1859,7 +1859,7 @@ Required for local services. Never present for remote services.</p>
             </td>
             <td><p>Handles of other services that are included by this service.
 Optional for local services. Never present for remote services.
-TODO(https://fxbug.dev/685): This is not currently supported for local services.</p>
+TODO(https://fxbug.dev/42147529): This is not currently supported for local services.</p>
 </td>
         </tr>
 </table>
@@ -2156,7 +2156,7 @@ Default: A short read will be performed.</p>
 </table>
 
 ### Server_PublishService_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Server_PublishService_Result data-text="Server_PublishService_Result"}
-*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=190)*
+*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=191)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Server_PublishService_Result.response">

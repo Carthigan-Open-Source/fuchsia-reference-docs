@@ -370,7 +370,7 @@ Only one provider can be set at a time.</p>
 <p>Attempts to set a new provider while there is an active provider
 will close the channel to active provider and will be replaced
 by the new provider.</p>
-<p>TODO(https://fxbug.dev/62322): This interface may be deprecated when current
+<p>TODO(https://fxbug.dev/42140705): This interface may be deprecated when current
 WLAN network configuration  can be shared amongst multiple components.</p>
 
 

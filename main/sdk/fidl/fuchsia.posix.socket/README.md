@@ -7122,7 +7122,7 @@ directly to this protocol will make those changes more difficult.</p>
 ### DatagramSocketDeprecated {#Provider.DatagramSocketDeprecated}
 
 <p>Requests a datagram socket with the specified parameters.
-TODO(https://fxbug.dev/85027): Remove this method once no more callers rely on it.</p>
+TODO(https://fxbug.dev/42165881): Remove this method once no more callers rely on it.</p>
 
 
 

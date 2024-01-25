@@ -522,7 +522,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 ## RootJob {#RootJob}
 *Defined in [fuchsia.kernel/root-job.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/root-job.fidl;l=12)*
 <p>Protocol for providing the root job.</p>
-<p>TODO(https://fxbug.dev/33856): Do not use this without first consulting the Zircon team.</p>
+<p>TODO(https://fxbug.dev/42109098): Do not use this without first consulting the Zircon team.</p>
 
 
 ### Get {#RootJob.Get}

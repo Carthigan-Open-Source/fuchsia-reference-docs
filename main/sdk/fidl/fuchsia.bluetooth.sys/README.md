@@ -289,7 +289,7 @@ previously assigned for this Access instance.</p>
 <li>request <code>delegate</code> The client end of a PairingDelegate channel.</li>
 </ul>
 <h1>Deprecation - This method is folded into the fuchsia.bluetooth.sys/Pairing protocol. See</h1>
-<p>https://fxbug.dev/98413 for more details on the migration.</p>
+<p>https://fxbug.dev/42180744 for more details on the migration.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 

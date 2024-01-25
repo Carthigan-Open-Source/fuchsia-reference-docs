@@ -55,7 +55,7 @@ override it and apply additional customizations.</p>
 ## TimeZones {#TimeZones}
 *Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=65)*
 <p>Provides information about time zones and offers date-time conversion methods.</p>
-<p>TODO(https://fxbug.dev/81902): Add time zone info methods, including offsets from UTC.</p>
+<p>TODO(https://fxbug.dev/42162409): Add time zone info methods, including offsets from UTC.</p>
 
 
 ### AbsoluteToCivilTime {#TimeZones.AbsoluteToCivilTime}
@@ -414,7 +414,7 @@ Type: <code>int32</code>
 <p>During a transition from daylight savings to standard time (when the clock is turned back), a
 civil time can correspond to two possible absolute times. This setting determines which of those
 times should be assumed during the conversion to absolute time.</p>
-<p>TODO(https://fxbug.dev/82309): Implement <code>AFTER_TRANSITION</code>.</p>
+<p>TODO(https://fxbug.dev/42162861): Implement <code>AFTER_TRANSITION</code>.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -435,7 +435,7 @@ Type: <code>int32</code>
 <p>During a transition from standard time to daylight savings time (when the clock is turned
 forward), a span of civil times is skipped (usually one hour). This setting determines how
 invalid civil times within this span should be treated.</p>
-<p>TODO(https://fxbug.dev/82309): Implement <code>BEFORE_TRANSITION</code> and <code>AFTER_TRANSITION</code>.</p>
+<p>TODO(https://fxbug.dev/42162861): Implement <code>BEFORE_TRANSITION</code> and <code>AFTER_TRANSITION</code>.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -733,7 +733,7 @@ used.</p>
 
 *Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=136)*
 <p>Describes a Time Zone's properties at a particular moment in time.</p>
-<p>TODO(https://fxbug.dev/81902): Additional fields with a breakdown of offsets and DST status.</p>
+<p>TODO(https://fxbug.dev/42162409): Additional fields with a breakdown of offsets and DST status.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>

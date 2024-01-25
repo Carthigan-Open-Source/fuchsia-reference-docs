@@ -451,7 +451,7 @@ the scene graph, and are globally visible.</p>
 <p>Clients do NOT have to implement a handler for this event for basic frame scheduling, unless
 they explicitly want feedback on prior frame presentation. All future frame information is
 given in the <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a> event.</p>
-<p>TODO(https://fxbug.dev/63305): remove <code>num_presents_allowed</code> from this event.</p>
+<p>TODO(https://fxbug.dev/42141795): remove <code>num_presents_allowed</code> from this event.</p>
 
 
 
@@ -1559,7 +1559,7 @@ with a ZX_ERR_INTERNAL epitaph.</p>
 sRGB color space. Note that the sRGB color space is non-linear, meaning that unit tests
 doing pixel equality checks making use of non-fully saturated colors should convert to a
 linear color space.</p>
-<p>TODO(https://fxbug.dev/114595): Link to fuchsia.dev documentation when it's up.</p>
+<p>TODO(https://fxbug.dev/42065844): Link to fuchsia.dev documentation when it's up.</p>
 <p>Screenshot is taken immediately, populated with the display's content from the most recent
 VSYNC.</p>
 <p>If the client calls <a class='link' href='#TakeFile'>TakeFile</a> a second time before a first <a class='link' href='#TakeFile'>TakeFile</a> call returns,

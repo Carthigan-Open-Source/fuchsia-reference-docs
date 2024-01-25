@@ -2157,7 +2157,7 @@ channel width.</p>
                 <code><a class='link' href='#WlanTxInfo'>WlanTxInfo</a></code>
             </td>
             <td><p>Additional data needed to transmit the packet.
-TODO(https://fxbug.dev/105579): This field is ignored by iwlwifi.</p>
+TODO(https://fxbug.dev/42056823): This field is ignored by iwlwifi.</p>
 </td>
             <td>No default</td>
         </tr>

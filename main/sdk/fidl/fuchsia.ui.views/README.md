@@ -134,7 +134,7 @@ newly-created View resource using a <code>fuchsia.ui.gfx.AddChildCmd</code>.</p>
 <p>If the implementation already owns a View resource (because <code>Present()</code>
 had already been called before), then it should terminate the connection
 with an error.</p>
-<p>TODO(https://fxbug.dev/24470): Allow re-parenting <code>View</code>s with a new <code>Present()</code> call.</p>
+<p>TODO(https://fxbug.dev/42098670): Allow re-parenting <code>View</code>s with a new <code>Present()</code> call.</p>
 
 
 

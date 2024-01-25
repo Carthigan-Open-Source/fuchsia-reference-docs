@@ -43,7 +43,7 @@ events such as touches, key presses, and <code>fuchsia.ui.view.ViewProperty</cod
 changes using other Scenic interfaces such as <code>fuchsia.ui.Scenic</code>
 and <code>fuchsia.ui.SessionListener</code>.</li>
 </ul>
-<p>TODO(https://fxbug.dev/24402): Migrate all implementations of <code>ViewProvider</code> to use <code>View</code>.</p>
+<p>TODO(https://fxbug.dev/42098595): Migrate all implementations of <code>ViewProvider</code> to use <code>View</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 
