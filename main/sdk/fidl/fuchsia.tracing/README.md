@@ -10,7 +10,7 @@
 ## **STRUCTS**
 
 ### KnownCategory  {#KnownCategory data-text="KnownCategory"}
-*Defined in [fuchsia.tracing/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing/tracing.fidl;l=23)*
+*Defined in [fuchsia.tracing/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing/tracing.fidl;l=35)*
 <p>The value returned by <code>GetKnownCategories</code>.</p>
 
 <table>
@@ -18,17 +18,19 @@
         <tr id="KnownCategory.name">
             <td><code>name</code></td>
             <td>
-                <code>string[100]</code>
+                <code><a class='link' href='#CategoryName'>CategoryName</a></code>
             </td>
-            <td></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
+</td>
             <td>No default</td>
         </tr>
         <tr id="KnownCategory.description">
             <td><code>description</code></td>
             <td>
-                <code>string[400]</code>
+                <code><a class='link' href='#CategoryDescription'>CategoryDescription</a></code>
             </td>
-            <td></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -39,7 +41,7 @@
 ### BufferDisposition [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BufferDisposition data-text="BufferDisposition"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.tracing/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing/tracing.fidl;l=38)*
+*Defined in [fuchsia.tracing/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing/tracing.fidl;l=56)*
 <p>Choices for clearing/retaining trace buffer contents at Start.
 A brief summary of buffer contents:
 The trace buffer is divided into two main pieces: durable and non-durable.
@@ -85,7 +87,7 @@ preceding Stop and the current contents are to be retained.</p>
 ### BufferingMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BufferingMode data-text="BufferingMode"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.tracing/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing/tracing.fidl;l=64)*
+*Defined in [fuchsia.tracing/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing/tracing.fidl;l=82)*
 <p>The trace buffering mode.</p>
 
 <table>
@@ -171,6 +173,48 @@ until space becomes available.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum length of a provider's name.</p>
+</td>
+        </tr>
+</table>
+
+## **ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="CategoryDescription">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing/tracing.fidl;l=26">CategoryDescription</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#MAX_CATEGORY_DESCRIPTION_LENGTH'>MAX_CATEGORY_DESCRIPTION_LENGTH</a></code>]</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
+</td>
+        </tr>
+        <tr id="CategoryName">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing/tracing.fidl;l=24">CategoryName</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#MAX_CATEGORY_NAME_LENGTH'>MAX_CATEGORY_NAME_LENGTH</a></code>]</td>
+            <td><p>aliases</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
+</td>
+        </tr>
+        <tr id="EnabledCategoryList">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing/tracing.fidl;l=28">EnabledCategoryList</a></td>
+            <td>
+                <code>vector</code>[<code><a class='link' href='#MAX_NUM_ENABLED_CATEGORIES'>MAX_NUM_ENABLED_CATEGORIES</a></code>]</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
+</td>
+        </tr>
+        <tr id="ProviderId">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing/tracing.fidl;l=32">ProviderId</a></td>
+            <td>
+                <code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
+</td>
+        </tr>
+        <tr id="ProviderName">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing/tracing.fidl;l=30">ProviderName</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#MAX_PROVIDER_NAME_LENGTH'>MAX_PROVIDER_NAME_LENGTH</a></code>]</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
 </table>
