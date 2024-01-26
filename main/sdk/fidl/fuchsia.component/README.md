@@ -58,34 +58,34 @@ no more children.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
 
 
-### GetExposedDict {#Controller.GetExposedDict}
+### GetExposedDictionary {#Controller.GetExposedDictionary}
 
 <p>Returns the dictionary containing the component's exposed capabilities.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 
-#### Request {#Controller.GetExposedDict_Request}
+#### Request {#Controller.GetExposedDictionary_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>dict</code></td>
+            <td><code>dictionary</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#Dict'>Dict</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#Dictionary'>Dictionary</a>&gt;</code>
             </td>
         </tr>
 </table>
 
 
-#### Response {#Controller.GetExposedDict_Response}
+#### Response {#Controller.GetExposedDictionary_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#Controller_GetExposedDict_Result'>Controller_GetExposedDict_Result</a></code>
+                <code><a class='link' href='#Controller_GetExposedDictionary_Result'>Controller_GetExposedDictionary_Result</a></code>
             </td>
         </tr>
 </table>
@@ -289,32 +289,32 @@ does not correspond to a component under this realm.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
-### CreateFromDicts {#Namespace.CreateFromDicts}
+### Create {#Namespace.Create}
 
 
 
 
-#### Request {#Namespace.CreateFromDicts_Request}
+#### Request {#Namespace.Create_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>entries</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#NamespaceDictPair'>NamespaceDictPair</a>&gt;</code>
+                <code>vector&lt;<a class='link' href='#NamespaceInputEntry'>NamespaceInputEntry</a>&gt;</code>
             </td>
         </tr>
 </table>
 
 
-#### Response {#Namespace.CreateFromDicts_Response}
+#### Response {#Namespace.Create_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#Namespace_CreateFromDicts_Result'>Namespace_CreateFromDicts_Result</a></code>
+                <code><a class='link' href='#Namespace_Create_Result'>Namespace_Create_Result</a></code>
             </td>
         </tr>
 </table>
@@ -532,7 +532,7 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
 
 ## **STRUCTS**
 
-### Controller_GetExposedDict_Response  {#Controller_GetExposedDict_Response data-text="Controller_GetExposedDict_Response"}
+### Controller_GetExposedDictionary_Response  {#Controller_GetExposedDictionary_Response data-text="Controller_GetExposedDictionary_Response"}
 *Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=32)*
 
 &lt;EMPTY&gt;
@@ -572,13 +572,13 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
         </tr>
 </table>
 
-### NamespaceDictPair [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NamespaceDictPair data-text="NamespaceDictPair"}
+### NamespaceInputEntry [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NamespaceInputEntry data-text="NamespaceInputEntry"}
 *Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=8)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="NamespaceDictPair.path">
+        <tr id="NamespaceInputEntry.path">
             <td><code>path</code></td>
             <td>
                 <code>string[4095]</code>
@@ -586,22 +586,22 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
             <td></td>
             <td>No default</td>
         </tr>
-        <tr id="NamespaceDictPair.dict">
-            <td><code>dict</code></td>
+        <tr id="NamespaceInputEntry.dictionary">
+            <td><code>dictionary</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#Dict'>Dict</a></code>
+                <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#Dictionary'>Dictionary</a></code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
 </table>
 
-### Namespace_CreateFromDicts_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Namespace_CreateFromDicts_Response data-text="Namespace_CreateFromDicts_Response"}
+### Namespace_Create_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Namespace_Create_Response data-text="Namespace_Create_Response"}
 *Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=38)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Namespace_CreateFromDicts_Response.entries">
+        <tr id="Namespace_Create_Response.entries">
             <td><code>entries</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#NamespaceEntry'>NamespaceEntry</a>&gt;</code>
@@ -838,8 +838,8 @@ Type: <code>uint32</code>
             <td><p>A namespace entry was invalid.</p>
 </td>
         </tr>
-        <tr id="NamespaceError.DICT_READ">
-<td><h3 id="NamespaceError.DICT_READ" class="add-link hide-from-toc">DICT_READ</h3></td>
+        <tr id="NamespaceError.DICTIONARY_READ">
+<td><h3 id="NamespaceError.DICTIONARY_READ" class="add-link hide-from-toc">DICTIONARY_READ</h3></td>
             <td><code>5</code></td>
             <td><p>There was an error reading from one of the dictionaries.</p>
 </td>
@@ -1255,20 +1255,20 @@ of the ComponentController protocol.</p>
 
 ## **UNIONS**
 
-### Controller_GetExposedDict_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_GetExposedDict_Result data-text="Controller_GetExposedDict_Result"}
+### Controller_GetExposedDictionary_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_GetExposedDictionary_Result data-text="Controller_GetExposedDictionary_Result"}
 *Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=32)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Controller_GetExposedDict_Result.response">
-<td><h3 id="Controller_GetExposedDict_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="Controller_GetExposedDictionary_Result.response">
+<td><h3 id="Controller_GetExposedDictionary_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Controller_GetExposedDict_Response'>Controller_GetExposedDict_Response</a></code>
+                <code><a class='link' href='#Controller_GetExposedDictionary_Response'>Controller_GetExposedDictionary_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Controller_GetExposedDict_Result.err">
-<td><h3 id="Controller_GetExposedDict_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="Controller_GetExposedDictionary_Result.err">
+<td><h3 id="Controller_GetExposedDictionary_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1449,23 +1449,31 @@ of the ComponentController protocol.</p>
         </tr>
 </table>
 
-### Namespace_CreateFromDicts_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Namespace_CreateFromDicts_Result data-text="Namespace_CreateFromDicts_Result"}
+### Namespace_Create_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Namespace_Create_Result data-text="Namespace_Create_Result"}
 *Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=38)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Namespace_CreateFromDicts_Result.response">
-<td><h3 id="Namespace_CreateFromDicts_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="Namespace_Create_Result.response">
+<td><h3 id="Namespace_Create_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Namespace_CreateFromDicts_Response'>Namespace_CreateFromDicts_Response</a></code>
+                <code><a class='link' href='#Namespace_Create_Response'>Namespace_Create_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Namespace_CreateFromDicts_Result.err">
-<td><h3 id="Namespace_CreateFromDicts_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="Namespace_Create_Result.err">
+<td><h3 id="Namespace_Create_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#NamespaceError'>NamespaceError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Namespace_Create_Result.framework_err">
+<td><h3 id="Namespace_Create_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>

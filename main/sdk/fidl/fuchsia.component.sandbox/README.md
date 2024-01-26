@@ -8,16 +8,16 @@
 
 ## **PROTOCOLS**
 
-## Dict {#Dict}
+## Dictionary {#Dictionary}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=76)*
 
 
-### Clone2 {#Dict.Clone2}
+### Clone2 {#Dictionary.Clone2}
 
 
 
 
-#### Request {#Dict.Clone2_Request}
+#### Request {#Dictionary.Clone2_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -30,7 +30,7 @@
 </table>
 
 
-### Copy {#Dict.Copy}
+### Copy {#Dictionary.Copy}
 
 <p>Create a new dictionary that contains a clone of all the entries in
 this dictionary.</p>
@@ -40,20 +40,20 @@ dictionaries because the entries are cloned rather than copied.</p>
 
 
 
-#### Request {#Dict.Copy_Request}
+#### Request {#Dictionary.Copy_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Dict'>Dict</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Dictionary'>Dictionary</a>&gt;</code>
             </td>
         </tr>
 </table>
 
 
-### Drain {#Dict.Drain}
+### Drain {#Dictionary.Drain}
 
 <p>Removes all the entries in this dictionary.</p>
 <p>If <code>contents</code> is not provided, all the items are discarded without
@@ -61,91 +61,91 @@ enumerating them.</p>
 
 
 
-#### Request {#Dict.Drain_Request}
+#### Request {#Dictionary.Drain_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>contents</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#DictIterator'>DictIterator</a>&gt;?</code>
+                <code>server_end&lt;<a class='link' href='#DictionaryIterator'>DictionaryIterator</a>&gt;?</code>
             </td>
         </tr>
 </table>
 
 
-### Enumerate {#Dict.Enumerate}
+### Enumerate {#Dictionary.Enumerate}
 
 <p>Enumerates the entries in this dictionary.</p>
 <p>Creates a clone of each item during enumeration.</p>
 
 
 
-#### Request {#Dict.Enumerate_Request}
+#### Request {#Dictionary.Enumerate_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>contents</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#DictIterator'>DictIterator</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#DictionaryIterator'>DictionaryIterator</a>&gt;</code>
             </td>
         </tr>
 </table>
 
 
-### Get {#Dict.Get}
+### Get {#Dictionary.Get}
 
 <p>Get a clone of a capability from this dictionary.</p>
 <ul>
-<li>error <code>DictError.NOT_FOUND</code> if the dict does not contain the key.</li>
+<li>error <code>DictionaryError.NOT_FOUND</code> if the dictionary does not contain the key.</li>
 </ul>
 
 
 
-#### Request {#Dict.Get_Request}
+#### Request {#Dictionary.Get_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>key</code></td>
             <td>
-                <code><a class='link' href='#DictKey'>DictKey</a></code>
+                <code><a class='link' href='#DictionaryKey'>DictionaryKey</a></code>
             </td>
         </tr>
 </table>
 
 
-#### Response {#Dict.Get_Response}
+#### Response {#Dictionary.Get_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#Dict_Get_Result'>Dict_Get_Result</a></code>
+                <code><a class='link' href='#Dictionary_Get_Result'>Dictionary_Get_Result</a></code>
             </td>
         </tr>
 </table>
 
-### Insert {#Dict.Insert}
+### Insert {#Dictionary.Insert}
 
-<p>Inserts a key-value pair into the dict.</p>
+<p>Inserts a key-value pair into the dictionary.</p>
 <ul>
-<li>error <code>DictError.ALREADY_EXISTS</code> if the dict already contains an
+<li>error <code>DictionaryError.ALREADY_EXISTS</code> if the dictionary already contains an
 item with the same key.</li>
 </ul>
 
 
 
-#### Request {#Dict.Insert_Request}
+#### Request {#Dictionary.Insert_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>key</code></td>
             <td>
-                <code><a class='link' href='#DictKey'>DictKey</a></code>
+                <code><a class='link' href='#DictionaryKey'>DictionaryKey</a></code>
             </td>
         </tr>
         <tr>
@@ -157,98 +157,98 @@ item with the same key.</li>
 </table>
 
 
-#### Response {#Dict.Insert_Response}
+#### Response {#Dictionary.Insert_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#Dict_Insert_Result'>Dict_Insert_Result</a></code>
+                <code><a class='link' href='#Dictionary_Insert_Result'>Dictionary_Insert_Result</a></code>
             </td>
         </tr>
 </table>
 
-### Read {#Dict.Read}
+### Read {#Dictionary.Read}
 
-<p>Returns all items in this dict, sorted by key in natural order.</p>
+<p>Returns all items in this dictionary, sorted by key in natural order.</p>
 <p>This operation creates shallow clones of values.</p>
 
 
 
-#### Request {#Dict.Read_Request}
+#### Request {#Dictionary.Read_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#Dict.Read_Response}
+#### Response {#Dictionary.Read_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#Dict_Read_Result'>Dict_Read_Result</a></code>
+                <code><a class='link' href='#Dictionary_Read_Result'>Dictionary_Read_Result</a></code>
             </td>
         </tr>
 </table>
 
-### Remove {#Dict.Remove}
+### Remove {#Dictionary.Remove}
 
-<p>Removes a key from the dict, returning the <a class='link' href='#Capability'>Capability</a> value.</p>
+<p>Removes a key from the dictionary, returning the <a class='link' href='#Capability'>Capability</a> value.</p>
 <ul>
-<li>error <code>DictError.NOT_FOUND</code> if the dict does not contain the key.</li>
+<li>error <code>DictionaryError.NOT_FOUND</code> if the dictionary does not contain the key.</li>
 </ul>
 
 
 
-#### Request {#Dict.Remove_Request}
+#### Request {#Dictionary.Remove_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>key</code></td>
             <td>
-                <code><a class='link' href='#DictKey'>DictKey</a></code>
+                <code><a class='link' href='#DictionaryKey'>DictionaryKey</a></code>
             </td>
         </tr>
 </table>
 
 
-#### Response {#Dict.Remove_Response}
+#### Response {#Dictionary.Remove_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#Dict_Remove_Result'>Dict_Remove_Result</a></code>
+                <code><a class='link' href='#Dictionary_Remove_Result'>Dictionary_Remove_Result</a></code>
             </td>
         </tr>
 </table>
 
-## DictIterator {#DictIterator}
+## DictionaryIterator {#DictionaryIterator}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=140)*
 
 
-### GetNext {#DictIterator.GetNext}
+### GetNext {#DictionaryIterator.GetNext}
 
 
 
 
-#### Request {#DictIterator.GetNext_Request}
+#### Request {#DictionaryIterator.GetNext_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#DictIterator.GetNext_Response}
+#### Response {#DictionaryIterator.GetNext_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#DictIterator_GetNext_Result'>DictIterator_GetNext_Result</a></code>
+                <code><a class='link' href='#DictionaryIterator_GetNext_Result'>DictionaryIterator_GetNext_Result</a></code>
             </td>
         </tr>
 </table>
@@ -283,39 +283,39 @@ item with the same key.</li>
 </table>
 
 
-### CreateDict {#Factory.CreateDict}
+### CreateDictionary {#Factory.CreateDictionary}
 
-<p>Creates a <a class='link' href='#Dict'>Dict</a> initialized with <code>items</code>.</p>
+<p>Creates a <a class='link' href='#Dictionary'>Dictionary</a> initialized with <code>items</code>.</p>
 
 
 
-#### Request {#Factory.CreateDict_Request}
+#### Request {#Factory.CreateDictionary_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>items</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DictItem'>DictItem</a>&gt;</code>
+                <code>vector&lt;<a class='link' href='#DictionaryItem'>DictionaryItem</a>&gt;</code>
             </td>
         </tr>
         <tr>
             <td><code>server_end</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Dict'>Dict</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Dictionary'>Dictionary</a>&gt;</code>
             </td>
         </tr>
 </table>
 
 
-#### Response {#Factory.CreateDict_Response}
+#### Response {#Factory.CreateDictionary_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#Factory_CreateDict_Result'>Factory_CreateDict_Result</a></code>
+                <code><a class='link' href='#Factory_CreateDictionary_Result'>Factory_CreateDictionary_Result</a></code>
             </td>
         </tr>
 </table>
@@ -461,21 +461,21 @@ item with the same key.</li>
 
 ## **STRUCTS**
 
-### DictItem [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DictItem data-text="DictItem"}
+### DictionaryItem [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DictionaryItem data-text="DictionaryItem"}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=54)*
-<p>A key-value pair in a <a class='link' href='#Dict'>Dict</a>.</p>
+<p>A key-value pair in a <a class='link' href='#Dictionary'>Dictionary</a>.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="DictItem.key">
+        <tr id="DictionaryItem.key">
             <td><code>key</code></td>
             <td>
-                <code><a class='link' href='#DictKey'>DictKey</a></code>
+                <code><a class='link' href='#DictionaryKey'>DictionaryKey</a></code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
-        <tr id="DictItem.value">
+        <tr id="DictionaryItem.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Capability'>Capability</a></code>
@@ -485,27 +485,27 @@ item with the same key.</li>
         </tr>
 </table>
 
-### DictIterator_GetNext_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DictIterator_GetNext_Response data-text="DictIterator_GetNext_Response"}
+### DictionaryIterator_GetNext_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DictionaryIterator_GetNext_Response data-text="DictionaryIterator_GetNext_Response"}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=141)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="DictIterator_GetNext_Response.items">
+        <tr id="DictionaryIterator_GetNext_Response.items">
             <td><code>items</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DictItem'>DictItem</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='#DictionaryItem'>DictionaryItem</a>&gt;[128]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
 </table>
 
-### Dict_Get_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dict_Get_Response data-text="Dict_Get_Response"}
+### Dictionary_Get_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dictionary_Get_Response data-text="Dictionary_Get_Response"}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=93)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Dict_Get_Response.capability">
+        <tr id="Dictionary_Get_Response.capability">
             <td><code>capability</code></td>
             <td>
                 <code><a class='link' href='#Capability'>Capability</a></code>
@@ -515,32 +515,32 @@ item with the same key.</li>
         </tr>
 </table>
 
-### Dict_Insert_Response  {#Dict_Insert_Response data-text="Dict_Insert_Response"}
+### Dictionary_Insert_Response  {#Dictionary_Insert_Response data-text="Dictionary_Insert_Response"}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=86)*
 
 &lt;EMPTY&gt;
 
-### Dict_Read_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dict_Read_Response data-text="Dict_Read_Response"}
+### Dictionary_Read_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dictionary_Read_Response data-text="Dictionary_Read_Response"}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=110)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Dict_Read_Response.items">
+        <tr id="Dictionary_Read_Response.items">
             <td><code>items</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DictItem'>DictItem</a>&gt;</code>
+                <code>vector&lt;<a class='link' href='#DictionaryItem'>DictionaryItem</a>&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
 </table>
 
-### Dict_Remove_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dict_Remove_Response data-text="Dict_Remove_Response"}
+### Dictionary_Remove_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dictionary_Remove_Response data-text="Dictionary_Remove_Response"}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=102)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Dict_Remove_Response.capability">
+        <tr id="Dictionary_Remove_Response.capability">
             <td><code>capability</code></td>
             <td>
                 <code><a class='link' href='#Capability'>Capability</a></code>
@@ -550,7 +550,7 @@ item with the same key.</li>
         </tr>
 </table>
 
-### Factory_CreateDict_Response  {#Factory_CreateDict_Response data-text="Factory_CreateDict_Response"}
+### Factory_CreateDictionary_Response  {#Factory_CreateDictionary_Response data-text="Factory_CreateDictionary_Response"}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=183)*
 
 &lt;EMPTY&gt;
@@ -617,28 +617,28 @@ item with the same key.</li>
 
 ## **ENUMS**
 
-### DictError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DictError data-text="DictError"}
+### DictionaryError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DictionaryError data-text="DictionaryError"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=60)*
-<p>Error returned from methods in <a class='link' href='#Dict'>Dict</a>.</p>
+<p>Error returned from methods in <a class='link' href='#Dictionary'>Dictionary</a>.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="DictError.NOT_FOUND">
-<td><h3 id="DictError.NOT_FOUND" class="add-link hide-from-toc">NOT_FOUND</h3></td>
+        <tr id="DictionaryError.NOT_FOUND">
+<td><h3 id="DictionaryError.NOT_FOUND" class="add-link hide-from-toc">NOT_FOUND</h3></td>
             <td><code>1</code></td>
-            <td><p>The Dict does not contain an item with the given key.</p>
+            <td><p>The Dictionary does not contain an item with the given key.</p>
 </td>
         </tr>
-        <tr id="DictError.ALREADY_EXISTS">
-<td><h3 id="DictError.ALREADY_EXISTS" class="add-link hide-from-toc">ALREADY_EXISTS</h3></td>
+        <tr id="DictionaryError.ALREADY_EXISTS">
+<td><h3 id="DictionaryError.ALREADY_EXISTS" class="add-link hide-from-toc">ALREADY_EXISTS</h3></td>
             <td><code>2</code></td>
-            <td><p>The Dict already contains an item with the given key.</p>
+            <td><p>The Dictionary already contains an item with the given key.</p>
 </td>
         </tr>
-        <tr id="DictError.BAD_CAPABILITY">
-<td><h3 id="DictError.BAD_CAPABILITY" class="add-link hide-from-toc">BAD_CAPABILITY</h3></td>
+        <tr id="DictionaryError.BAD_CAPABILITY">
+<td><h3 id="DictionaryError.BAD_CAPABILITY" class="add-link hide-from-toc">BAD_CAPABILITY</h3></td>
             <td><code>3</code></td>
             <td><p>The Capability is invalid.</p>
 <p>Capabilites must be created by sandbox, via
@@ -710,11 +710,11 @@ Type: <code>uint32</code>
             </td>
             <td></td>
         </tr>
-        <tr id="Capability.dict">
-<td><h3 id="Capability.dict" class="add-link hide-from-toc">6</h3></td>
-            <td><code>dict</code></td>
+        <tr id="Capability.dictionary">
+<td><h3 id="Capability.dictionary" class="add-link hide-from-toc">6</h3></td>
+            <td><code>dictionary</code></td>
             <td>
-                <code><a class='link' href='#Dict'>Dict</a></code>
+                <code><a class='link' href='#Dictionary'>Dictionary</a></code>
             </td>
             <td></td>
         </tr>
@@ -798,28 +798,28 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### DictIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DictIterator_GetNext_Result data-text="DictIterator_GetNext_Result"}
+### DictionaryIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DictionaryIterator_GetNext_Result data-text="DictionaryIterator_GetNext_Result"}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=141)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="DictIterator_GetNext_Result.response">
-<td><h3 id="DictIterator_GetNext_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="DictionaryIterator_GetNext_Result.response">
+<td><h3 id="DictionaryIterator_GetNext_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#DictIterator_GetNext_Response'>DictIterator_GetNext_Response</a></code>
+                <code><a class='link' href='#DictionaryIterator_GetNext_Response'>DictionaryIterator_GetNext_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="DictIterator_GetNext_Result.">
-<td><h3 id="DictIterator_GetNext_Result." class="add-link hide-from-toc">2</h3></td>
+        <tr id="DictionaryIterator_GetNext_Result.">
+<td><h3 id="DictionaryIterator_GetNext_Result." class="add-link hide-from-toc">2</h3></td>
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
         </tr>
-        <tr id="DictIterator_GetNext_Result.framework_err">
-<td><h3 id="DictIterator_GetNext_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+        <tr id="DictionaryIterator_GetNext_Result.framework_err">
+<td><h3 id="DictionaryIterator_GetNext_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
@@ -828,28 +828,28 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### Dict_Get_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dict_Get_Result data-text="Dict_Get_Result"}
+### Dictionary_Get_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dictionary_Get_Result data-text="Dictionary_Get_Result"}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=93)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Dict_Get_Result.response">
-<td><h3 id="Dict_Get_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="Dictionary_Get_Result.response">
+<td><h3 id="Dictionary_Get_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Dict_Get_Response'>Dict_Get_Response</a></code>
+                <code><a class='link' href='#Dictionary_Get_Response'>Dictionary_Get_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Dict_Get_Result.err">
-<td><h3 id="Dict_Get_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="Dictionary_Get_Result.err">
+<td><h3 id="Dictionary_Get_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#DictError'>DictError</a></code>
+                <code><a class='link' href='#DictionaryError'>DictionaryError</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Dict_Get_Result.framework_err">
-<td><h3 id="Dict_Get_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+        <tr id="Dictionary_Get_Result.framework_err">
+<td><h3 id="Dictionary_Get_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
@@ -858,28 +858,28 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### Dict_Insert_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Dict_Insert_Result data-text="Dict_Insert_Result"}
+### Dictionary_Insert_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Dictionary_Insert_Result data-text="Dictionary_Insert_Result"}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=86)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Dict_Insert_Result.response">
-<td><h3 id="Dict_Insert_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="Dictionary_Insert_Result.response">
+<td><h3 id="Dictionary_Insert_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Dict_Insert_Response'>Dict_Insert_Response</a></code>
+                <code><a class='link' href='#Dictionary_Insert_Response'>Dictionary_Insert_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Dict_Insert_Result.err">
-<td><h3 id="Dict_Insert_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="Dictionary_Insert_Result.err">
+<td><h3 id="Dictionary_Insert_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#DictError'>DictError</a></code>
+                <code><a class='link' href='#DictionaryError'>DictionaryError</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Dict_Insert_Result.framework_err">
-<td><h3 id="Dict_Insert_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+        <tr id="Dictionary_Insert_Result.framework_err">
+<td><h3 id="Dictionary_Insert_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
@@ -888,28 +888,28 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### Dict_Read_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dict_Read_Result data-text="Dict_Read_Result"}
+### Dictionary_Read_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dictionary_Read_Result data-text="Dictionary_Read_Result"}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=110)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Dict_Read_Result.response">
-<td><h3 id="Dict_Read_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="Dictionary_Read_Result.response">
+<td><h3 id="Dictionary_Read_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Dict_Read_Response'>Dict_Read_Response</a></code>
+                <code><a class='link' href='#Dictionary_Read_Response'>Dictionary_Read_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Dict_Read_Result.">
-<td><h3 id="Dict_Read_Result." class="add-link hide-from-toc">2</h3></td>
+        <tr id="Dictionary_Read_Result.">
+<td><h3 id="Dictionary_Read_Result." class="add-link hide-from-toc">2</h3></td>
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Dict_Read_Result.framework_err">
-<td><h3 id="Dict_Read_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+        <tr id="Dictionary_Read_Result.framework_err">
+<td><h3 id="Dictionary_Read_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
@@ -918,28 +918,28 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### Dict_Remove_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dict_Remove_Result data-text="Dict_Remove_Result"}
+### Dictionary_Remove_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dictionary_Remove_Result data-text="Dictionary_Remove_Result"}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=102)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Dict_Remove_Result.response">
-<td><h3 id="Dict_Remove_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="Dictionary_Remove_Result.response">
+<td><h3 id="Dictionary_Remove_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Dict_Remove_Response'>Dict_Remove_Response</a></code>
+                <code><a class='link' href='#Dictionary_Remove_Response'>Dictionary_Remove_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Dict_Remove_Result.err">
-<td><h3 id="Dict_Remove_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="Dictionary_Remove_Result.err">
+<td><h3 id="Dictionary_Remove_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#DictError'>DictError</a></code>
+                <code><a class='link' href='#DictionaryError'>DictionaryError</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Dict_Remove_Result.framework_err">
-<td><h3 id="Dict_Remove_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+        <tr id="Dictionary_Remove_Result.framework_err">
+<td><h3 id="Dictionary_Remove_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
@@ -948,23 +948,31 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### Factory_CreateDict_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Factory_CreateDict_Result data-text="Factory_CreateDict_Result"}
+### Factory_CreateDictionary_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Factory_CreateDictionary_Result data-text="Factory_CreateDictionary_Result"}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=183)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Factory_CreateDict_Result.response">
-<td><h3 id="Factory_CreateDict_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="Factory_CreateDictionary_Result.response">
+<td><h3 id="Factory_CreateDictionary_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Factory_CreateDict_Response'>Factory_CreateDict_Response</a></code>
+                <code><a class='link' href='#Factory_CreateDictionary_Response'>Factory_CreateDictionary_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Factory_CreateDict_Result.err">
-<td><h3 id="Factory_CreateDict_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="Factory_CreateDictionary_Result.err">
+<td><h3 id="Factory_CreateDictionary_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#DictError'>DictError</a></code>
+                <code><a class='link' href='#DictionaryError'>DictionaryError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Factory_CreateDictionary_Result.framework_err">
+<td><h3 id="Factory_CreateDictionary_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
@@ -1007,13 +1015,13 @@ Type: <code>uint32</code>
             <td><p>Maximum number of bytes in a [DataCapability].</p>
 </td>
         </tr>
-        <tr id="MAX_DICT_ITEMS_CHUNK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=14">MAX_DICT_ITEMS_CHUNK</a></td>
+        <tr id="MAX_DICTIONARY_ITEMS_CHUNK">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=14">MAX_DICTIONARY_ITEMS_CHUNK</a></td>
                 <td>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>Maximum number of items returned by [DictIterator].</p>
+            <td><p>Maximum number of items returned by [DictionaryIterator].</p>
 </td>
         </tr>
 </table>
@@ -1022,11 +1030,11 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="DictKey">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=51">DictKey</a></td>
+        <tr id="DictionaryKey">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=51">DictionaryKey</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='../fidl/'>fidl</a>/<a class='link' href='../fidl/#MAX'>MAX</a></code>]</td>
-            <td><p>The key of a <a class='link' href='#DictItem'>DictItem</a>.</p>
+            <td><p>The key of a <a class='link' href='#DictionaryItem'>DictionaryItem</a>.</p>
 </td>
         </tr>
 </table>
