@@ -320,6 +320,38 @@ item with the same key.</li>
         </tr>
 </table>
 
+### CreateOpen {#Factory.CreateOpen}
+
+<p>Creates an <a class='link' href='#Open'>Open</a> capability that issues Open calls on
+an another <a class='link' href='#Openable'>Openable</a>.</p>
+<p>This registers the <code>Openable</code> as a sandbox capability,
+represented by the client end peer of <code>server_end</code>.</p>
+
+
+
+#### Request {#Factory.CreateOpen_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>client_end</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Openable'>Openable</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>server_end</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Openable'>Openable</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Factory.CreateOpen_Response}
+
+&lt;EMPTY&gt;
+
 ## HandleCapability {#HandleCapability}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=16)*
 
