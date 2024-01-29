@@ -58,7 +58,7 @@ __OPTIONS:__
 
   --console-mode
       The style in which zxdb interacts with the console. Valid values are
-      "shell" (default) and "shell-after-break".
+      "shell" (default), "embedded", and "embedded-interactive".
 
   --core=<filename>
       Attempts to open a core file for analysis.
