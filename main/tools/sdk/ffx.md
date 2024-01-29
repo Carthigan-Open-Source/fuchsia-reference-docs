@@ -225,7 +225,7 @@ Arguments for creating a Board Input Bundle for use by Assembly.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx assembly board-input-bundle --outdir <outdir> [--depfile <depfile>] [--drivers <drivers>] [--base-packages <base-packages...>] [--bootfs-packages <bootfs-packages...>] [--kernel-boot-args <kernel-boot-args...>] [--power-manager-config <power-manager-config>] [--thermal-config <thermal-config>]
+Usage:  ffx assembly board-input-bundle --outdir <outdir> [--depfile <depfile>] [--drivers <drivers>] [--base-packages <base-packages...>] [--bootfs-packages <bootfs-packages...>] [--kernel-boot-args <kernel-boot-args...>] [--power-manager-config <power-manager-config>] [--thermal-config <thermal-config>] [--power-metrics-recorder-config <power-metrics-recorder-config>]
 
 ```
 
@@ -240,6 +240,7 @@ __Options__ | &nbsp;
 | <nobr>--kernel-boot-args</nobr> | arguments to pass to the kernel on boot
 | <nobr>--power-manager-config</nobr> | power-manager configuration
 | <nobr>--thermal-config</nobr> | thermal management configuration
+| <nobr>--power-metrics-recorder-config</nobr> | power metrics recorder configuration
 
 
 
