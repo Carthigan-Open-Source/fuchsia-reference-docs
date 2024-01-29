@@ -153,16 +153,6 @@ drivers_documentation:
   - Bluetooth
   - Connectivity
   families: []
-  manufacturer: Atheros
-  models: []
-  name: bt-hci-atheros
-  path: //src/connectivity/bluetooth/hci/vendor/atheros
-  short_description: Atheros Bluetooth USB HCI driver
-  supported_system_configurations: []
-- areas:
-  - Bluetooth
-  - Connectivity
-  families: []
   manufacturer: Broadcom
   models: []
   name: bt-hci-broadcom
@@ -178,17 +168,6 @@ drivers_documentation:
   name: bt-hci-intel
   path: //src/connectivity/bluetooth/hci/vendor/intel
   short_description: Intel Bluetooth USB HCI driver
-  supported_system_configurations: []
-- areas:
-  - Bluetooth
-  - Connectivity
-  families: []
-  manufacturer: Marvell
-  models:
-  - 88W8987
-  name: bt-hci-marvell
-  path: //src/connectivity/bluetooth/hci/vendor/marvell
-  short_description: Marvell Bluetooth HCI driver
   supported_system_configurations: []
 - areas:
   - Bluetooth
