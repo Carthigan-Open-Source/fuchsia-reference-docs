@@ -23,6 +23,8 @@ toc:
   path: /reference/tools/fx/cmd/pave-remote.md
 - title: "pave-zedboot-remote"
   path: /reference/tools/fx/cmd/pave-zedboot-remote.md
+- title: "sdk-deps"
+  path: /reference/tools/fx/cmd/sdk-deps.md
 - title: "serve-remote"
   path: /reference/tools/fx/cmd/serve-remote.md
 - title: "setup-macos"

@@ -90,6 +90,7 @@ Command | Category | Description
 [run-in-build-dir](cmd/run-in-build-dir.md) | [Build](build/README.md) | Run the given command at the root of the current build directory
 [run-netboot](cmd/run-netboot.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | start fuchsia in qemu via netboot
 [scp](cmd/scp.md) | [Device management](device_management/README.md) | invoke scp with the build ssh config
+[sdk-deps](cmd/sdk-deps.md) | [Other](other/README.md) | List the dependencies of a target, and if dependencies are in SDK
 [self-build](cmd/self-build.md) | [Build](build/README.md) | build the minimal host dependencies to run fx main workflows
 [self-test](cmd/self-test.md) | [Test](test/README.md) | run tests of fx and subcommands
 [serial](cmd/serial.md) | [Device management](device_management/README.md) | attach to a serial console
