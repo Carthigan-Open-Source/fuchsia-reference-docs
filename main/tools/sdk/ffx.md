@@ -4695,6 +4695,7 @@ __Subcommands__ | &nbsp;
 | [dhcp](#dhcp) | commands for an interfaces dhcp client
 | [dhcpd](#dhcpd) | commands to control a dhcp server
 | [dns](#dns) | commands to control the dns resolver
+| [filter](#filter) | commands for configuring packet filtering
 | [filter-deprecated](#filter-deprecated) | commands for configuring packet filtering with the deprecated API
 | [if](#if) | commands for network interfaces
 | [log](#log) | commands for logging
@@ -9025,6 +9026,55 @@ __Options__ | &nbsp;
 | <nobr>--ipv4</nobr> | include ipv4 results (defaults to true)
 | <nobr>--ipv6</nobr> | include ipv6 results (defaults to true)
 | <nobr>--sort</nobr> | sort addresses in order of preference (defaults to true)
+
+
+
+
+
+
+
+
+
+
+### filter
+
+commands for configuring packet filtering
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net filter [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [list](#list) | A command to list filtering configuration.
+
+
+
+
+
+
+
+
+#### list
+
+A command to list filtering configuration.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net filter list
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
 
 
 
