@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
-*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=26)*
+*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=36)*
 <p>Service to provide Vulkan libraries to the loader.</p>
 
 
@@ -120,9 +120,100 @@ success, a null handle on failure.</p>
         </tr>
 </table>
 
+### GetVmexResource {#Loader.GetVmexResource}
+
+<p>Returns a VmexResource that can be used by Lavapipe to JIT-compile code in the client
+process, or an error.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 
+#### Request {#Loader.GetVmexResource_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Loader.GetVmexResource_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Loader_GetVmexResource_Result'>Loader_GetVmexResource_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+
+## **STRUCTS**
+
+### Loader_GetVmexResource_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Loader_GetVmexResource_Response data-text="Loader_GetVmexResource_Response"}
+*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=72)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Loader_GetVmexResource_Response.resource">
+            <td><code>resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+## **ENUMS**
+
+### GetVmexResourceError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GetVmexResourceError data-text="GetVmexResourceError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=26)*
+<p>Error type returned by <a class='link' href='#Loader.GetVmexResource'>Loader.GetVmexResource</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="GetVmexResourceError.LAVAPIPE_ICD_NOT_ALLOWED">
+<td><h3 id="GetVmexResourceError.LAVAPIPE_ICD_NOT_ALLOWED" class="add-link hide-from-toc">LAVAPIPE_ICD_NOT_ALLOWED</h3></td>
+            <td><code>1</code></td>
+            <td><p>The structured config value <code>allow_lavapipe_icd</code> is false.</p>
+</td>
+        </tr>
+        <tr id="GetVmexResourceError.FAILED_TO_OBTAIN_RESOURCE">
+<td><h3 id="GetVmexResourceError.FAILED_TO_OBTAIN_RESOURCE" class="add-link hide-from-toc">FAILED_TO_OBTAIN_RESOURCE</h3></td>
+            <td><code>2</code></td>
+            <td><p>The loader was unable to obtain a <code>VmexResource</code> handle.</p>
+</td>
+        </tr>
+</table>
+
+
+
+## **UNIONS**
+
+### Loader_GetVmexResource_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Loader_GetVmexResource_Result data-text="Loader_GetVmexResource_Result"}
+*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=72)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Loader_GetVmexResource_Result.response">
+<td><h3 id="Loader_GetVmexResource_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Loader_GetVmexResource_Response'>Loader_GetVmexResource_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Loader_GetVmexResource_Result.err">
+<td><h3 id="Loader_GetVmexResource_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#GetVmexResourceError'>GetVmexResourceError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 
 ## **BITS**
