@@ -54,8 +54,8 @@ no more children.</p>
 </table>
 
 ## Controller {#Controller}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=14)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=29)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 ### GetExposedDictionary {#Controller.GetExposedDictionary}
@@ -198,8 +198,8 @@ that subscribe has completed before components are started.</p>
 &lt;EMPTY&gt;
 
 ## ExecutionController {#ExecutionController}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=60)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=91)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 ### OnStop {#ExecutionController.OnStop}
@@ -533,12 +533,12 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
 ## **STRUCTS**
 
 ### Controller_GetExposedDictionary_Response  {#Controller_GetExposedDictionary_Response data-text="Controller_GetExposedDictionary_Response"}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=32)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=47)*
 
 &lt;EMPTY&gt;
 
 ### Controller_IsStarted_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Controller_IsStarted_Response data-text="Controller_IsStarted_Response"}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=24)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=39)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -553,7 +553,7 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
 </table>
 
 ### Controller_Start_Response  {#Controller_Start_Response data-text="Controller_Start_Response"}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=21)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=36)*
 
 &lt;EMPTY&gt;
 
@@ -1130,7 +1130,7 @@ be created. The other side is sent to the runner in ComponentStartInfo.</p>
 ### NamespaceEntry [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NamespaceEntry data-text="NamespaceEntry"}
 
 
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=80)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=111)*
 <p>A single component namespace entry, which describes a namespace mount point
 (<code>path</code>) and the directory backing it (<code>directory</code>). This type is usually
 composed inside a vector.  See <code>ComponentStartInfo.ns</code> for more details.</p>
@@ -1184,7 +1184,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
 ### StartChildArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StartChildArgs data-text="StartChildArgs"}
 
 
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=36)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=51)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
 
 <table>
@@ -1276,7 +1276,7 @@ of the ComponentController protocol.</p>
 ## **UNIONS**
 
 ### Controller_GetExposedDictionary_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_GetExposedDictionary_Result data-text="Controller_GetExposedDictionary_Result"}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=32)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=47)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Controller_GetExposedDictionary_Result.response">
@@ -1295,10 +1295,18 @@ of the ComponentController protocol.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="Controller_GetExposedDictionary_Result.framework_err">
+<td><h3 id="Controller_GetExposedDictionary_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### Controller_IsStarted_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Controller_IsStarted_Result data-text="Controller_IsStarted_Result"}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=24)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=39)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Controller_IsStarted_Result.response">
@@ -1317,10 +1325,18 @@ of the ComponentController protocol.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="Controller_IsStarted_Result.framework_err">
+<td><h3 id="Controller_IsStarted_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### Controller_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_Start_Result data-text="Controller_Start_Result"}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=21)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=36)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Controller_Start_Result.response">
@@ -1336,6 +1352,14 @@ of the ComponentController protocol.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Controller_Start_Result.framework_err">
+<td><h3 id="Controller_Start_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
