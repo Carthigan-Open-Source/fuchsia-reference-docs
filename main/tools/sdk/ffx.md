@@ -12248,7 +12248,7 @@ Inspect content of a package
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx repository package show [-r <repository>] [--full-hash] package
+Usage:  ffx repository package show [-r <repository>] [--full-hash] [--include-subpackages <include-subpackages>] package
 
 ```
 
@@ -12257,6 +12257,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-r, --repository</nobr> | list package contents from this repository.
 | <nobr>--full-hash</nobr> | if true, package hashes will be displayed in full (i.e. not truncated).
+| <nobr>--include-subpackages</nobr> | if true, show contents of subpackages contained in the package.
 
 
 
