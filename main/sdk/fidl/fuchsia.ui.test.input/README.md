@@ -129,6 +129,31 @@ received by the application.</p>
 <p>Please extend as necessary.</p>
 
 
+### SendButtonsState {#MediaButtonsDevice.SendButtonsState}
+
+<p>Send a vector of pressing button on the requested button on the
+device. Passing empty vector will release all pressing buttons.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
+
+
+
+#### Request {#MediaButtonsDevice.SendButtonsState_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#MediaButtonsDeviceSendButtonsStateRequest'>MediaButtonsDeviceSendButtonsStateRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#MediaButtonsDevice.SendButtonsState_Response}
+
+&lt;EMPTY&gt;
+
 ### SimulateButtonPress {#MediaButtonsDevice.SimulateButtonPress}
 
 <p>Simulates a button press and release on the requested button on the
@@ -673,6 +698,24 @@ event.</p>
                 <code>string[1024]</code>
             </td>
             <td></td>
+        </tr>
+</table>
+
+### MediaButtonsDeviceSendButtonsStateRequest  {#MediaButtonsDeviceSendButtonsStateRequest data-text="MediaButtonsDeviceSendButtonsStateRequest"}
+
+
+*Defined in [fuchsia.ui.test.input/media_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/media_buttons.fidl;l=23)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="MediaButtonsDeviceSendButtonsStateRequest.buttons">
+<td><h3 id="MediaButtonsDeviceSendButtonsStateRequest.buttons" class="add-link hide-from-toc">1</h3></td>
+            <td><code>buttons</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#ConsumerControlButton'>ConsumerControlButton</a>&gt;[255]</code>
+            </td>
+            <td><p>The button receiving the button press.</p>
+</td>
         </tr>
 </table>
 
