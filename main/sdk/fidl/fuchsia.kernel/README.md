@@ -234,7 +234,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 ### Get {#FramebufferResource.Get}
 
-<p>Get an framebuffer resource handle.</p>
+<p>Get a framebuffer resource handle.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -448,6 +448,37 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 
 #### Response {#MmioResource.Get_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr>
+</table>
+
+## MsiResource {#MsiResource}
+*Defined in [fuchsia.kernel/msi-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/msi-resource.fidl;l=12)*
+<p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
+<code>ZX_RSRC_SYSTEM_MSI_BASE</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### Get {#MsiResource.Get}
+
+<p>Get an msi resource handle.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#MsiResource.Get_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#MsiResource.Get_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
