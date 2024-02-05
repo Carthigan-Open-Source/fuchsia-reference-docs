@@ -88,30 +88,6 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
         </tr>
 </table>
 
-### IsBridgeable {#Codec.IsBridgeable}
-
-<p>Returns whether a codec is bridgeable.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 17</span></div>
-
-
-
-#### Request {#Codec.IsBridgeable_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Codec.IsBridgeable_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>supports_bridged_mode</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr>
-</table>
-
 ### Reset {#Codec.Reset}
 
 <p>Resets the codec.
@@ -129,27 +105,6 @@ codec protocol channel and retry.</p>
 #### Response {#Codec.Reset_Response}
 
 &lt;EMPTY&gt;
-
-### SetBridgedMode {#Codec.SetBridgedMode}
-
-<p>Sets a codec's bridged mode. This method is required, but it only needs to take action if
-the codec supports bridged mode as specified by its reply to <code>IsBridgeable</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 17</span></div>
-
-
-
-#### Request {#Codec.SetBridgedMode_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>enable_bridged_mode</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr>
-</table>
-
 
 ### SetDaiFormat {#Codec.SetDaiFormat}
 
