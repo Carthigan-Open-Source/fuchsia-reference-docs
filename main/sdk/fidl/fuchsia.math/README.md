@@ -10,7 +10,7 @@
 ## **STRUCTS**
 
 ### Inset  {#Inset data-text="Inset"}
-*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=317)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=356)*
 <p>An integer offset to apply to each edge of a rectangle.</p>
 <p>This type does not specify units. Protocols that use this type should
 specify the characteristics of the vector space, including orientation and
@@ -61,7 +61,7 @@ the rectangle.</p>
 </table>
 
 ### InsetF  {#InsetF data-text="InsetF"}
-*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=340)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=379)*
 <p>A floating point offset to apply to each edge of a rectangle.</p>
 <p>This type does not specify units. Protocols that use this type should
 specify the characteristics of the vector space, including orientation and
@@ -208,7 +208,7 @@ units.</p>
 </table>
 
 ### RRectF  {#RRectF data-text="RRectF"}
-*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=219)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=258)*
 <p>A floating point rounded rectangle with the custom radii for all four
 corners.</p>
 <p>A region in a 2D cartesian space consisting of linear, axis-aligned sides
@@ -354,7 +354,7 @@ y-axis.</p>
 </table>
 
 ### RatioU32  {#RatioU32 data-text="RatioU32"}
-*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=360)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=399)*
 <p>A ratio of unsigned 32-bit numbers.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
 
@@ -381,7 +381,7 @@ y-axis.</p>
 </table>
 
 ### RatioU64  {#RatioU64 data-text="RatioU64"}
-*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=370)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=409)*
 <p>A ratio of unsigned 64-bit numbers.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
 
@@ -408,7 +408,7 @@ y-axis.</p>
 </table>
 
 ### Rect  {#Rect data-text="Rect"}
-*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=130)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=169)*
 <p>An integral, rectangular, axis-aligned region in a 2D cartesian
 space.</p>
 <p>This type does not specify units. Protocols that use this type should
@@ -462,7 +462,7 @@ includes y values starting at <code>y</code> and decreasing along the y-axis.</p
 </table>
 
 ### RectF  {#RectF data-text="RectF"}
-*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=158)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=197)*
 <p>A floating point, rectangular, axis-aligned region in a 2D cartesian
 space.</p>
 <p>This type does not specify units. Protocols that use this type should
@@ -516,7 +516,7 @@ includes y values starting at <code>y</code> and decreasing along the y-axis.</p
 </table>
 
 ### RectU  {#RectU data-text="RectU"}
-*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=187)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=226)*
 <p>An integral, rectangular, axis-aligned region in a 2D cartesian
 space, with unsigned location and distance fields.</p>
 <p>This type does not specify units. Protocols that use this type should
@@ -664,7 +664,7 @@ units.</p>
 </table>
 
 ### Transform  {#Transform data-text="Transform"}
-*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=295)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=334)*
 <p>A projective transformation of a 3D cartesian space.</p>
 <p>A transform consists of a 4x4 matrix that operates in homogeneous
 coordinates. For example, a point located at (x, y, z) in the cartesian
@@ -719,6 +719,86 @@ units.</p>
         </tr>
 </table>
 
+### Vec3F  {#Vec3F data-text="Vec3F"}
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=130)*
+<p>Represents a 3D vector with floating point coordinates.</p>
+<p>This type does not specify units. Protocols that use this type should
+specify the characteristics of the vector space, including orientation and
+units.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Vec3F.x">
+            <td><code>x</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="Vec3F.y">
+            <td><code>y</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="Vec3F.z">
+            <td><code>z</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Vec4F  {#Vec4F data-text="Vec4F"}
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=147)*
+<p>Represents a 4D vector with floating point coordinates.</p>
+<p>This type does not specify units. Protocols that use this type should
+specify the characteristics of the vector space, including orientation and
+units.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Vec4F.x">
+            <td><code>x</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="Vec4F.y">
+            <td><code>y</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="Vec4F.z">
+            <td><code>z</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="Vec4F.w">
+            <td><code>w</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### VecF  {#VecF data-text="VecF"}
 *Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=116)*
 <p>Represents a 2D vector with floating point coordinates.</p>
@@ -751,3 +831,16 @@ units.</p>
 
 
 
+
+## **ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="QuaternionF">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=161">QuaternionF</a></td>
+            <td>
+                <code>fuchsia.math/Vec4F</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
+</td>
+        </tr>
+</table>
