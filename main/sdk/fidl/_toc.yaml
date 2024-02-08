@@ -53,6 +53,9 @@ toc:
   - title: fuchsia.bluetooth.le
     path: /reference/fidl/fuchsia.bluetooth.le
     version_added: "7"
+  - title: fuchsia.bluetooth.pandora
+    path: /reference/fidl/fuchsia.bluetooth.pandora
+    version_added: "HEAD"
   - title: fuchsia.bluetooth.sys
     path: /reference/fidl/fuchsia.bluetooth.sys
     version_added: "7"

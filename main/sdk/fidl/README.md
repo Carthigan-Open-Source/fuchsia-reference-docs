@@ -70,6 +70,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.bluetooth.pandora/index">fuchsia.bluetooth.pandora</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.bluetooth.sys/index">fuchsia.bluetooth.sys</a></td>
     <td></td>
 </tr>
