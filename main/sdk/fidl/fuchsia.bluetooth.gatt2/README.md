@@ -108,7 +108,9 @@ WatchServices() was last called. The returned ServiceInfo tables will
 contain only basic information about each service and the
 <code>characteristics</code> and <code>includes</code> fields will be null. If a service has
 been added/modified and then removed since the last call, it will only
-be present in <code>removed</code>, not <code>updated</code>.</li>
+be present in <code>removed</code>, not <code>updated</code>.
+If concluded due to a new call with a new <code>uuids</code> value, <code>updated</code>
+will be empty.</li>
 <li>response <code>removed</code> the handles of the services that have been removed
 since the last call to WatchServices().</li>
 </ul>
