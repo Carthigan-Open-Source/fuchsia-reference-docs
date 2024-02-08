@@ -409,7 +409,7 @@ __Options__ | &nbsp;
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx assembly size-check product [--auth <auth>] --assembly-manifest <assembly-manifest> [--base-assembly-manifest <base-assembly-manifest>] [-v] [--visualization-dir <visualization-dir>] [--gerrit-output <gerrit-output>] [--size-breakdown-output <size-breakdown-output>] [--blobfs-creep-budget <blobfs-creep-budget>]
+Usage:  ffx assembly size-check product [--auth <auth>] --assembly-manifest <assembly-manifest> [--base-assembly-manifest <base-assembly-manifest>] [-v] [--visualization-dir <visualization-dir>] [--gerrit-output <gerrit-output>] [--size-breakdown-output <size-breakdown-output>] [--blobfs-creep-budget <blobfs-creep-budget>] [--platform-resources-budget <platform-resources-budget>]
 
 ```
 
@@ -424,6 +424,7 @@ __Options__ | &nbsp;
 | <nobr>--gerrit-output</nobr> | path where to write the gerrit size report.
 | <nobr>--size-breakdown-output</nobr> | path where to write the size breakdown.
 | <nobr>--blobfs-creep-budget</nobr> | maximum amount that the size of blobfs can increase in one CL. This value is propagated to the gerrit size report.
+| <nobr>--platform-resources-budget</nobr> | maximum amount of bytes the platform resources can consume.
 
 
 
