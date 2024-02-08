@@ -2666,7 +2666,6 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [bind](#bind) | Binds the driver specified to the specified device.
-| [log-level](#log-level) | Sets or prints the log level for the specified device. If log_level is not specified, will print current log level.
 | [rebind](#rebind) | Unbinds the driver bound to a device and then attempts to bind a new driver.
 | [unbind](#unbind) | Unbinds the driver bound to the specified device.
 
@@ -2694,29 +2693,6 @@ Binds the driver specified to the specified device.
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 Usage:  ffx driver device bind driver_url_suffix device_path
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-
-
-
-
-
-
-
-
-#### log-level
-
-Sets or prints the log level for the specified device. If log_level is not specified, will print current log level.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx driver device log-level device_path [log_level]
 
 ```
 
