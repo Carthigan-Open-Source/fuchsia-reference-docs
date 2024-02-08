@@ -128,6 +128,17 @@ network.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
         </tr>
+        <tr id="Snapshot.http_active">
+<td><h3 id="Snapshot.http_active" class="add-link hide-from-toc">4</h3></td>
+            <td><code>http_active</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Indicates whether HTTP fetching is functional via any configured
+network.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 
