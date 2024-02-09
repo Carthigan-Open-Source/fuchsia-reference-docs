@@ -33,6 +33,8 @@ Command | Description
 [iquery](../cmd/iquery.md) | 
 [make-fuchsia-vol](../cmd/make-fuchsia-vol.md) | build a fuchsia persistent disk
 [qemu-cipd-ensure](../cmd/qemu-cipd-ensure.md) | Generate CIPD files to download the current QEMU package.
+[refresh-bazel-compdb](../cmd/refresh-bazel-compdb.md) | 
+[refresh-bazel-compdb-bin.py](../cmd/refresh-bazel-compdb-bin.py.md) | 
 [roll-compiler](../cmd/roll-compiler.md) | 
 [run-boot-test.py](../cmd/run-boot-test.py.md) | 
 [rust-3p-outdated](../cmd/rust-3p-outdated.md) | Runs a Rust helper script inside the fx environment under the lock

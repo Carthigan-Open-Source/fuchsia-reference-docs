@@ -61,6 +61,10 @@ toc:
   path: /reference/tools/fx/cmd/make-fuchsia-vol.md
 - title: "qemu-cipd-ensure"
   path: /reference/tools/fx/cmd/qemu-cipd-ensure.md
+- title: "refresh-bazel-compdb"
+  path: /reference/tools/fx/cmd/refresh-bazel-compdb.md
+- title: "refresh-bazel-compdb-bin.py"
+  path: /reference/tools/fx/cmd/refresh-bazel-compdb-bin.py.md
 - title: "roll-compiler"
   path: /reference/tools/fx/cmd/roll-compiler.md
 - title: "run-boot-test.py"
