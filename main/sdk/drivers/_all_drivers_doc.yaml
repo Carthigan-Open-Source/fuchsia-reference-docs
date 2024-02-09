@@ -3607,7 +3607,7 @@ drivers_documentation:
   manufacturer: ''
   models: []
   name: fake_battery
-  path: //src/power/fake-battery
+  path: //src/power/fake-powersource
   short_description: Fake battery driver
   supported_system_configurations: []
 - areas:
