@@ -72,6 +72,12 @@ __OPTIONS:__
       Output debug information about zxdb.
       Should only be useful for people developing zxdb.
 
+  --embedded-mode-context
+      A short contextual string shown to the user when zxdb breaks out of
+      Embedded mode. This is typically something that the user would expect
+      to need to debug e.g. "test failure" or "crash". If unspecified, the
+      exception that caused the debugger to appear will be shown.
+
   --enable-debug-adapter
       Starts the debug adapter that serves debug adapter protocol.
       This is useful for connecting the debugger with an IDE.
