@@ -554,6 +554,19 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Connectivity
+  - Test
+  - Wlan
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: testcontroller_driver
+  path: //src/connectivity/wlan/tests/helpers/testcontroller-driver
+  short_description: TestController for WLAN integration tests
+  supported_system_configurations: []
+- areas:
+  - Connectivity
   - Ethernet
   families: []
   manufacturer: Intel
