@@ -2812,7 +2812,7 @@ drivers_documentation:
   - g12
   manufacturer: AMLogic
   models: []
-  name: astro-thermistor
+  name: aml-thermistor
   path: //src/devices/thermal/drivers/aml-thermistor
   short_description: AMLogic thermistor driver
   supported_system_configurations: []
