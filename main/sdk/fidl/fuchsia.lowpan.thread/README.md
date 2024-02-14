@@ -8,6 +8,51 @@
 
 ## **PROTOCOLS**
 
+## CapabilitiesConnector {#CapabilitiesConnector}
+*Defined in [fuchsia.lowpan.thread/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/capabilities.fidl;l=31)*
+<p>Protocol for connecting to <a class='link' href='#Capabilities'>Capabilities</a> on a LoWPAN device.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
+
+
+### Connect {#CapabilitiesConnector.Connect}
+
+<p>Connects to the <a class='link' href='#ThreadCapabilities'>ThreadCapabilities</a> protocol on the
+named LoWPAN device.</p>
+<p>The name of the interface can be learned by calling
+<a class='link' href='../fuchsia.lowpan/'>fuchsia.lowpan</a>/<a class='link' href='../fuchsia.lowpan/#Lookup.GetDevices'>Lookup.GetDevices</a>.</p>
+<p>If there is an error in processing this request
+the given channel is closed and an epitaph code used
+to describe the reason for the failure:</p>
+<ul>
+<li><code>ZX_ERR_INVALID_ARGUMENT</code>: The given interface name
+was not formatted correctly or otherwise invalid.</li>
+<li><code>ZX_ERR_NOT_FOUND</code>: No interface was found with the
+given name.</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code>: The interface exists but
+does not support this protocol.</li>
+</ul>
+
+
+
+#### Request {#CapabilitiesConnector.Connect_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.lowpan/'>fuchsia.lowpan</a>/<a class='link' href='../fuchsia.lowpan/#InterfaceName'>InterfaceName</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>server_end</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#ThreadCapabilities'>ThreadCapabilities</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
 ## Dataset {#Dataset}
 *Defined in [fuchsia.lowpan.thread/dataset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/dataset.fidl;l=51)*
 <p>Thread Operational Dataset Protocol.</p>
@@ -351,6 +396,37 @@ does not support this protocol.</li>
 </table>
 
 
+## ThreadCapabilities {#ThreadCapabilities}
+*Defined in [fuchsia.lowpan.thread/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/capabilities.fidl;l=56)*
+<p>Protocol for retrieving supported capabilities of the thread stack.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
+
+
+### GetCapabilities {#ThreadCapabilities.GetCapabilities}
+
+<p>Returns the current capabilities of Openthread for this interface.</p>
+<p>capabilities is not expected to change for the lifetime of the
+interface.</p>
+
+
+
+#### Request {#ThreadCapabilities.GetCapabilities_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#ThreadCapabilities.GetCapabilities_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>capabilities</code></td>
+            <td>
+                <code><a class='link' href='#Capabilities'>Capabilities</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
@@ -444,6 +520,44 @@ Type: <code>uint32</code>
 
 
 ## **TABLES**
+
+### Capabilities  {#Capabilities data-text="Capabilities"}
+
+
+*Defined in [fuchsia.lowpan.thread/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/capabilities.fidl;l=17)*
+<p>Openthread capabilities.</p>
+<p>Capabilities refers to features supported by openthread. For
+instance, nat64 refers to, if openthread has the required
+software support for nat64, which is determined by macros defined in openthread.
+It doesn't refer to if the feature is enabled or disabled.
+The table describes the capabilities of openthread that are supported/not-supported.
+For every new feature that's added, the table below should be updated.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Capabilities.nat64">
+<td><h3 id="Capabilities.nat64" class="add-link hide-from-toc">1</h3></td>
+            <td><code>nat64</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>The fields cannot be absent. They are set to true or false.
+Describes if nat64 is supported.
+If nat64 is true, Openthread supports nat64, false otherwise.</p>
+</td>
+        </tr>
+        <tr id="Capabilities.dhcpv6_pd">
+<td><h3 id="Capabilities.dhcpv6_pd" class="add-link hide-from-toc">2</h3></td>
+            <td><code>dhcpv6_pd</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Describes if dhcpv6 prefix delegation is supported.
+If dhcpv6_pd is true, Openthread supports dhcpv6pd, false otherwise.</p>
+</td>
+        </tr>
+</table>
 
 ### FeatureConfig  {#FeatureConfig data-text="FeatureConfig"}
 
