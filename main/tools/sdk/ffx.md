@@ -12183,8 +12183,34 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [extract-archive](#extract-archive) | Extract a package archive from the repository
 | [list](#list) | Inspect and manage package repositories
 | [show](#show) | Inspect content of a package
+
+
+
+
+
+
+
+
+#### extract-archive
+
+Extract a package archive from the repository
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx repository package extract-archive -o <out> [-r <repository>] package
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-o, --out</nobr> | output path for the extracted archive.
+| <nobr>-r, --repository</nobr> | extract package from this repository.
+
+
 
 
 
