@@ -12314,7 +12314,7 @@ __Options__ | &nbsp;
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx repository serve [-r <repository>] [--address <address>] [--repo-path <repo-path>] [--alias <alias...>] [--storage-type <storage-type>] [--alias-conflict-mode <alias-conflict-mode>] [--port-path <port-path>]
+Usage:  ffx repository serve [-r <repository>] [--address <address>] [--repo-path <repo-path>] [--alias <alias...>] [--storage-type <storage-type>] [--alias-conflict-mode <alias-conflict-mode>] [--port-path <port-path>] [--no-device]
 
 ```
 
@@ -12328,6 +12328,7 @@ __Options__ | &nbsp;
 | <nobr>--storage-type</nobr> | enable persisting this repository across reboots. Default is `Ephemeral`.
 | <nobr>--alias-conflict-mode</nobr> | resolution mechanism when alias registrations conflict. Must be either `error-out` or `replace`. Default is `replace`.
 | <nobr>--port-path</nobr> | location to write server port information to, in case port dynamically instantiated.
+| <nobr>--no-device</nobr> | if true, will not register repositories to device. Default is `false`.
 
 
 
