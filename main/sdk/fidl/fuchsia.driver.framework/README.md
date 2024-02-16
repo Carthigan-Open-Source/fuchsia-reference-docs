@@ -1337,7 +1337,7 @@ a driver host.</p>
                     <code>128</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="MAX_SYMBOL_COUNT">

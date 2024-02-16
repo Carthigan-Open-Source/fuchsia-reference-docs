@@ -281,6 +281,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.platform.device/index">fuchsia.hardware.platform.device</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.power/index">fuchsia.hardware.power</a></td>
     <td></td>
 </tr>
