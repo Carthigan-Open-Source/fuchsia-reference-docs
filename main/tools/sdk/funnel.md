@@ -10,7 +10,7 @@
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: funnel -h <host> [-t <target-name>] [-r <repository-port>] [-l <log-level>] [-p <additional-port-forwards...>] [-w <wait-for-target-time>]
+Usage: funnel [-l <log-level>] <command> [<args>]
 
 ffx Remote forwarding.
 
@@ -22,16 +22,75 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -h, --host        the remote host to forward to
+  -l, --log-level   the level to log at.
+  --help            display usage information
+
+
+```
+
+__SUBCOMMANDS:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  host              Remotely forwards a target from your local host to a remote
+                    one.
+  self-update       Perform a self-update. This assumes that your machine both
+                    has the cipd binary available in your $PATH and that there
+                    is a file named funnel-cipd-manifest in the same directory
+                    that the `funnel` tool resides in, which is a valid
+                    cipd-manifest
+
+
+```
+
+## host
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: funnel host <host> [-t <target-name>] [-r <repository-port>] [-p <additional-port-forwards...>] [-w <wait-for-target-time>]
+
+Remotely forwards a target from your local host to a remote one.
+
+Positional Arguments:
+  host              the remote host to forward to
+
+
+```
+
+__OPTIONS:__
+
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   -t, --target-name the name of the target to forward
   -r, --repository-port
                     the repository port to forward to the remote host
-  -l, --log-level   the level to log at.
   -p, --additional-port-forwards
                     additional ports to forward from the remote host to the
-                    target
+                    target.
   -w, --wait-for-target-time
                     time to wait to discover targets.
+  --help            display usage information
+
+
+```
+
+## self-update
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: funnel self-update
+
+Perform a self-update. This assumes that your machine both has the cipd binary available in your $PATH and that there is a file named funnel-cipd-manifest in the same directory that the `funnel` tool resides in, which is a valid cipd-manifest
+
+
+```
+
+__OPTIONS:__
+
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 
