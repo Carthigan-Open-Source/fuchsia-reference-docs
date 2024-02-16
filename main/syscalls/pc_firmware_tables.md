@@ -31,7 +31,7 @@ TODO(https://fxbug.dev/42108078)
 
 ## Rights
 
-*handle* must have resource kind `ZX_RSRC_KIND_ROOT`.
+*handle* must have resource kind `ZX_RSRC_KIND_MMIO`.
 
 ## Return value
 

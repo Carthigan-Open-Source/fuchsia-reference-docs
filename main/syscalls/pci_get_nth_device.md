@@ -33,7 +33,7 @@ Typically, you obtain this in your `bind()` function through `device_get_protoco
 
 ## Rights
 
-*handle* must have resource kind `ZX_RSRC_KIND_ROOT`.
+*handle* must have resource kind `ZX_RSRC_KIND_IRQ`.
 
 ## Return value
 

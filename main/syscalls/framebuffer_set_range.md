@@ -35,7 +35,8 @@ TODO(https://fxbug.dev/42108078)
 
 ## Rights
 
-*resource* must have resource kind `ZX_RSRC_KIND_ROOT`.
+*resource* must have resource kind `ZX_RSRC_KIND_SYSTEM` and resource
+base `ZX_RSRC_SYSTEM_FRAMEBUFFER_BASE`.
 
 ## Return value
 
