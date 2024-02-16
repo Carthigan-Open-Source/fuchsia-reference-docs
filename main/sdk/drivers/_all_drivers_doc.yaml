@@ -673,7 +673,7 @@ drivers_documentation:
   manufacturer: ''
   models: []
   name: test_driver
-  path: //src/devices/bin/driver_host2
+  path: //src/devices/bin/driver_host
   short_description: Driver Framework driver-host test driver
   supported_system_configurations: []
 - areas:
@@ -683,7 +683,7 @@ drivers_documentation:
   manufacturer: ''
   models: []
   name: test_not_driver
-  path: //src/devices/bin/driver_host2
+  path: //src/devices/bin/driver_host
   short_description: Driver Framework driver-host test driver
   supported_system_configurations: []
 - areas:
