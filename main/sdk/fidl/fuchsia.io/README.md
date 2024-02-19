@@ -221,7 +221,7 @@ on the successfully created node.</p>
 <p>error <code>ZX_ERR_NOT_SUPPORTED</code> if creating symbolic links is not supported by the server.</p>
 </li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -393,7 +393,7 @@ should not return more than necessary.</li>
 <p>Attribute names have a maximum length of MAX_ATTRIBUTE_NAME. No
 particular structure is imposed on them.</p>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -547,7 +547,7 @@ iterator request channel, and then the channel is closed.</p>
 <p>GetExtendedAttributes can be used with any of these names to retrieve
 the associated value.</p>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -831,7 +831,7 @@ directory contents by triggering name conflicts during file creation.</p>
 <p>Remove the specified extended attribute.</p>
 <p>If the attribute doesn't exist, ZX_ERR_NOT_FOUND is returned.</p>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -1019,7 +1019,7 @@ directory must have also have the <a class='link' href='#Rights.CONNECT'>Rights.
 If the attribute doesn't exist, it is created. The name should have no
 null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -1879,7 +1879,7 @@ on the successfully created node.</p>
 <p>error <code>ZX_ERR_NOT_SUPPORTED</code> if creating symbolic links is not supported by the server.</p>
 </li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -2021,7 +2021,7 @@ should not return more than necessary.</li>
 <p>Attribute names have a maximum length of MAX_ATTRIBUTE_NAME. No
 particular structure is imposed on them.</p>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -2058,7 +2058,7 @@ iterator request channel, and then the channel is closed.</p>
 <p>GetExtendedAttributes can be used with any of these names to retrieve
 the associated value.</p>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -2176,7 +2176,7 @@ what is allowed.</li>
 <p>Remove the specified extended attribute.</p>
 <p>If the attribute doesn't exist, ZX_ERR_NOT_FOUND is returned.</p>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -2301,7 +2301,7 @@ directory must have also have the <a class='link' href='#Rights.CONNECT'>Rights.
 If the attribute doesn't exist, it is created. The name should have no
 null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -2523,7 +2523,7 @@ the event isn't referencing a particular entry (e.g. for the
 
 ## ExtendedAttributeIterator {#ExtendedAttributeIterator}
 *Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=398)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 ### GetNext {#ExtendedAttributeIterator.GetNext}
@@ -2941,7 +2941,7 @@ implementation is free to choose the semantics of the returned VMO.</p>
 <p>Attribute names have a maximum length of MAX_ATTRIBUTE_NAME. No
 particular structure is imposed on them.</p>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -3057,7 +3057,7 @@ iterator request channel, and then the channel is closed.</p>
 <p>GetExtendedAttributes can be used with any of these names to retrieve
 the associated value.</p>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -3287,7 +3287,7 @@ read access without actually reading anything, and return an empty
 <p>Remove the specified extended attribute.</p>
 <p>If the attribute doesn't exist, ZX_ERR_NOT_FOUND is returned.</p>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -3470,7 +3470,7 @@ of the file.</li>
 If the attribute doesn't exist, it is created. The name should have no
 null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -3726,7 +3726,7 @@ successful write of zero bytes.</li>
 
 ## Linkable {#Linkable}
 *Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=411)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 ### LinkInto {#Linkable.LinkInto}
@@ -3954,7 +3954,7 @@ should not return more than necessary.</li>
 <p>Attribute names have a maximum length of MAX_ATTRIBUTE_NAME. No
 particular structure is imposed on them.</p>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -4021,7 +4021,7 @@ iterator request channel, and then the channel is closed.</p>
 <p>GetExtendedAttributes can be used with any of these names to retrieve
 the associated value.</p>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -4154,7 +4154,7 @@ an optimization to avoid an additional round trip.</p>
 <p>Remove the specified extended attribute.</p>
 <p>If the attribute doesn't exist, ZX_ERR_NOT_FOUND is returned.</p>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -4254,7 +4254,7 @@ an optimization to avoid an additional round trip.</p>
 If the attribute doesn't exist, it is created. The name should have no
 null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -4741,7 +4741,7 @@ should not return more than necessary.</li>
 <p>Attribute names have a maximum length of MAX_ATTRIBUTE_NAME. No
 particular structure is imposed on them.</p>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -4778,7 +4778,7 @@ iterator request channel, and then the channel is closed.</p>
 <p>GetExtendedAttributes can be used with any of these names to retrieve
 the associated value.</p>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -4854,7 +4854,7 @@ an optimization to avoid an additional round trip.</p>
 <p>Remove the specified extended attribute.</p>
 <p>If the attribute doesn't exist, ZX_ERR_NOT_FOUND is returned.</p>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -4915,7 +4915,7 @@ an optimization to avoid an additional round trip.</p>
 If the attribute doesn't exist, it is created. The name should have no
 null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -5127,9 +5127,9 @@ read access without actually read anything, and return an empty
 </table>
 
 ## Symlink {#Symlink}
-*Defined in [fuchsia.io/symlink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/symlink.fidl;l=26)*
+*Defined in [fuchsia.io/symlink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/symlink.fidl;l=25)*
 <p>A ['Node'] which contains a symbolic link.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 ### Clone {#Symlink.Clone}
@@ -5218,7 +5218,7 @@ status.</p>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#SymlinkInfo'>SymlinkInfo</a></code>
+                <code><a class='link' href='#Symlink_Describe_Result'>Symlink_Describe_Result</a></code>
             </td>
         </tr>
 </table>
@@ -5326,7 +5326,7 @@ should not return more than necessary.</li>
 <p>Attribute names have a maximum length of MAX_ATTRIBUTE_NAME. No
 particular structure is imposed on them.</p>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -5442,7 +5442,7 @@ iterator request channel, and then the channel is closed.</p>
 <p>GetExtendedAttributes can be used with any of these names to retrieve
 the associated value.</p>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -5575,7 +5575,7 @@ an optimization to avoid an additional round trip.</p>
 <p>Remove the specified extended attribute.</p>
 <p>If the attribute doesn't exist, ZX_ERR_NOT_FOUND is returned.</p>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -5675,7 +5675,7 @@ an optimization to avoid an additional round trip.</p>
 If the attribute doesn't exist, it is created. The name should have no
 null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
 
@@ -5924,17 +5924,17 @@ not extend beyond the beginning of the file.</p>
 &lt;EMPTY&gt;
 
 ### Directory2_CreateSymlink_Response  {#Directory2_CreateSymlink_Response data-text="Directory2_CreateSymlink_Response"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=392)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=394)*
 
 &lt;EMPTY&gt;
 
 ### Directory2_Rename_Response  {#Directory2_Rename_Response data-text="Directory2_Rename_Response"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=345)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=347)*
 
 &lt;EMPTY&gt;
 
 ### Directory2_Unlink_Response  {#Directory2_Unlink_Response data-text="Directory2_Unlink_Response"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=302)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=304)*
 
 &lt;EMPTY&gt;
 
@@ -6436,7 +6436,7 @@ Type: <code>uint8</code>
 <td><h3 id="DirentType.SYMLINK" class="add-link hide-from-toc">SYMLINK</h3></td>
             <td><code>10</code></td>
             <td><p>A symbolic link.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="DirentType.SERVICE">
@@ -6472,7 +6472,7 @@ fsverity-enabled files.</p>
 ### OpenMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OpenMode data-text="OpenMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=188)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=190)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6686,7 +6686,7 @@ right on a file connection, but the file itself does not have the
                 <code><a class='link' href='#NodeAttributes2'>NodeAttributes2</a></code>
             </td>
             <td><p>Requested attributes for the object. This is only populated if requested.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
 </table>
@@ -6740,7 +6740,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 ### DirectoryEnumerateOptions  {#DirectoryEnumerateOptions data-text="DirectoryEnumerateOptions"}
 
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=311)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=313)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6760,7 +6760,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
                 <code><a class='link' href='#NodeAttributes2'>NodeAttributes2</a></code>
             </td>
             <td><p>Requested attributes for the directory. This is only populated if requested.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
 </table>
@@ -6858,7 +6858,7 @@ operations in the <a class='link' href='#File'>File</a> protocol.</p>
                 <code><a class='link' href='#NodeAttributes2'>NodeAttributes2</a></code>
             </td>
             <td><p>Requested attributes for the file. This is only populated if requested.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
 </table>
@@ -7005,7 +7005,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 these. Those that do must simply store and retrieve them (e.g. as
 extended attributes) and not attempt to interpret them (e.g. by doing
 permission checks or handling device opens specially).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="MutableNodeAttributes.uid">
@@ -7014,7 +7014,7 @@ permission checks or handling device opens specially).</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="MutableNodeAttributes.gid">
@@ -7023,7 +7023,7 @@ permission checks or handling device opens specially).</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="MutableNodeAttributes.rdev">
@@ -7032,7 +7032,7 @@ permission checks or handling device opens specially).</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="MutableNodeAttributes.access_time">
@@ -7043,7 +7043,7 @@ permission checks or handling device opens specially).</p>
             </td>
             <td><p>Time of last access in nanoseconds since the Unix epoch, UTC. Note that servers might not
 always update this if this is the only attribute being updated.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
 </table>
@@ -7135,7 +7135,7 @@ the GET_ATTRIBUTES right is inherited.</p>
 returned in <a class='link' href='#Node.OnRepresentation'>Node.OnRepresentation</a>. This requires the
 GET_ATTRIBUTES right on the parent connection, but this is
 not required on the resulting connection.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="NodeOptions.create_attributes">
@@ -7148,7 +7148,7 @@ not required on the resulting connection.</p>
 that should be stored with the object at creation time.
 Servers might not support setting any or all attributes in
 which case they will return <code>ZX_ERR_NOT_SUPPORTED</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
 </table>
@@ -7182,7 +7182,7 @@ which case they will return <code>ZX_ERR_NOT_SUPPORTED</code>.</p>
             <td>
                 <code><a class='link' href='#SymlinkProtocolFlags'>SymlinkProtocolFlags</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="NodeProtocols.node">
@@ -7197,7 +7197,7 @@ connection will result in <code>ZX_ERR_BAD_HANDLE</code>. If
 <a class='link' href='#NodeFlags.GET_REPRESENTATION'>NodeFlags.GET_REPRESENTATION</a> is specified, the
 <code>connector</code> variant will be returned (even if the object
 supports a different representation).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
 </table>
@@ -7228,7 +7228,7 @@ then <a class='link' href='#object_request'>object_request</a> will be closed wi
 
 
 *Defined in [fuchsia.io/symlink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/symlink.fidl;l=14)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -7249,7 +7249,6 @@ target however it chooses.</p>
                 <code><a class='link' href='#NodeAttributes2'>NodeAttributes2</a></code>
             </td>
             <td><p>Requested attributes for the symbolic link. This is only populated if requested.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
 </table>
@@ -7257,7 +7256,7 @@ target however it chooses.</p>
 ### UnlinkOptions  {#UnlinkOptions data-text="UnlinkOptions"}
 
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=295)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=297)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -7351,7 +7350,7 @@ connection.</p>
 </table>
 
 ### Directory2_CreateSymlink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory2_CreateSymlink_Result data-text="Directory2_CreateSymlink_Result"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=392)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=394)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory2_CreateSymlink_Result.response">
@@ -7373,7 +7372,7 @@ connection.</p>
 </table>
 
 ### Directory2_Rename_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory2_Rename_Result data-text="Directory2_Rename_Result"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=345)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=347)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory2_Rename_Result.response">
@@ -7395,7 +7394,7 @@ connection.</p>
 </table>
 
 ### Directory2_Unlink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory2_Unlink_Result data-text="Directory2_Unlink_Result"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=302)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=304)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory2_Unlink_Result.response">
@@ -7465,7 +7464,7 @@ connection.</p>
 <p>The value type for an extended attribute. If the value is less than 32768
 bytes, then it is included inline. Values larger than this size are written
 into a vmo buffer.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ExtendedAttributeValue.bytes">
@@ -7832,7 +7831,7 @@ into a vmo buffer.</p>
                 <code><a class='link' href='#SymlinkObject'>SymlinkObject</a></code>
             </td>
             <td><p>The connection composes ['Symlink'].</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
 </table>
@@ -7911,8 +7910,38 @@ connection speaks the <a class='link' href='#File'>File</a> protocol.</p>
 selection of this variant in <a class='link' href='#Representation'>Representation</a> implies that the
 connection speaks the <a class='link' href='#Symlink'>Symlink</a> protocol.</p>
 <p>See <a class='link' href='#NodeProtocolKinds.SYMLINK'>NodeProtocolKinds.SYMLINK</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
+        </tr>
+</table>
+
+### Symlink_Describe_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Symlink_Describe_Result data-text="Symlink_Describe_Result"}
+*Defined in [fuchsia.io/symlink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/symlink.fidl;l=30)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Symlink_Describe_Result.response">
+<td><h3 id="Symlink_Describe_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#SymlinkInfo'>SymlinkInfo</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Symlink_Describe_Result.">
+<td><h3 id="Symlink_Describe_Result." class="add-link hide-from-toc">2</h3></td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Symlink_Describe_Result.framework_err">
+<td><h3 id="Symlink_Describe_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
@@ -7992,7 +8021,7 @@ Type: <code>uint64</code>
 ### FileProtocolFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FileProtocolFlags data-text="FileProtocolFlags"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=146)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=147)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -8135,37 +8164,37 @@ Type: <code>uint64</code>
 <td><h3 id="NodeAttributesQuery.MODE" class="add-link hide-from-toc">MODE</h3></td>
             <td>256</td>
             <td><p>Posix attributes.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="NodeAttributesQuery.UID">
 <td><h3 id="NodeAttributesQuery.UID" class="add-link hide-from-toc">UID</h3></td>
             <td>512</td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="NodeAttributesQuery.GID">
 <td><h3 id="NodeAttributesQuery.GID" class="add-link hide-from-toc">GID</h3></td>
             <td>1024</td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="NodeAttributesQuery.RDEV">
 <td><h3 id="NodeAttributesQuery.RDEV" class="add-link hide-from-toc">RDEV</h3></td>
             <td>2048</td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="NodeAttributesQuery.ACCESS_TIME">
 <td><h3 id="NodeAttributesQuery.ACCESS_TIME" class="add-link hide-from-toc">ACCESS_TIME</h3></td>
             <td>4096</td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="NodeAttributesQuery.CHANGE_TIME">
 <td><h3 id="NodeAttributesQuery.CHANGE_TIME" class="add-link hide-from-toc">CHANGE_TIME</h3></td>
             <td>8192</td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="NodeAttributesQuery.OPTIONS">
@@ -8212,7 +8241,7 @@ as an optimization to avoid an additional round trip.</p>
 ### NodeProtocolFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NodeProtocolFlags data-text="NodeProtocolFlags"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=174)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=176)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -8502,7 +8531,7 @@ contents by triggering name conflicts during node creation.</p>
 ### SymlinkProtocolFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SymlinkProtocolFlags data-text="SymlinkProtocolFlags"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=166)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=167)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -8511,7 +8540,7 @@ Type: <code>uint64</code>
 ### UnlinkFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UnlinkFlags data-text="UnlinkFlags"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=296)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=298)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -8659,7 +8688,7 @@ from Readdir and GetAttr.</p>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>The maximum size for an extended attribute name.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="MAX_BUF">
@@ -8697,7 +8726,7 @@ This capacity is currently set somewhat arbitrarily.</p>
                 <td><code>uint64</code></td>
             <td><p>The maximum size for an extended attribute value to be included inline.
 Values larger than this size are passed in a vmo.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="MAX_LIST_ATTRIBUTES_CHUNK">
@@ -8707,7 +8736,7 @@ Values larger than this size are passed in a vmo.</p>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>The maximum size of a chunk in the ListExtendedAttributes iterator.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="MAX_NAME_LENGTH">
@@ -8837,7 +8866,7 @@ for a node type is to take 'mode', bitwise AND it with the
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/symlink.fidl;l=11">SYMLINK_PROTOCOL_NAME</a></td>
                     <td><code>fuchsia.io/Symlink</code></td>
                     <td><code>String</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="W_STAR_DIR">
@@ -8875,7 +8904,7 @@ apply, the access denied case takes precedence.</p>
             <td><p>The name of an extended attribute. It can not contain any null bytes. Other
 than that and the maximum size, no particular structure is imposed on the
 name.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="Id">
