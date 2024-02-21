@@ -205,7 +205,7 @@ does not support this protocol.</li>
 
 
 ## Feature {#Feature}
-*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=77)*
+*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=81)*
 <p>Protocol for fetching and updating the OpenThread feature configuration
 for a specific LoWPAN interface.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
@@ -263,7 +263,7 @@ interface.</p>
 &lt;EMPTY&gt;
 
 ## FeatureConnector {#FeatureConnector}
-*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=51)*
+*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=55)*
 <p>Protocol for connecting to <a class='link' href='#Feature'>Feature</a> on a LoWPAN device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -618,6 +618,16 @@ be used in lowpan-ot-driver.</p>
             <td><p>Set target log level. The value will be used only if
 <code>detailed_logging_enabled</code> is set to true.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+</td>
+        </tr>
+        <tr id="FeatureConfig.dhcpv6_pd_enabled">
+<td><h3 id="FeatureConfig.dhcpv6_pd_enabled" class="add-link hide-from-toc">6</h3></td>
+            <td><code>dhcpv6_pd_enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Determines if DHCPv6-PD is enabled or disabled.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
 </table>
