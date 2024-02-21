@@ -1025,7 +1025,7 @@ generated per second.</p>
 &lt;EMPTY&gt;
 
 ### Setup_Set_Response  {#Setup_Set_Response data-text="Setup_Set_Response"}
-*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=29)*
+*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=28)*
 
 &lt;EMPTY&gt;
 
@@ -2122,7 +2122,7 @@ metrics collection and crash reporting.</p>
 ### SetupSettings  {#SetupSettings data-text="SetupSettings"}
 
 
-*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=32)*
+*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=31)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2506,7 +2506,7 @@ INVALID_VALUE.</p>
 </table>
 
 ### Setup_Set_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Setup_Set_Result data-text="Setup_Set_Result"}
-*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=29)*
+*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=28)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Setup_Set_Result.response">
@@ -2533,7 +2533,7 @@ INVALID_VALUE.</p>
 ### ConfigurationInterfaces [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConfigurationInterfaces data-text="ConfigurationInterfaces"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=38)*
+*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=37)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
