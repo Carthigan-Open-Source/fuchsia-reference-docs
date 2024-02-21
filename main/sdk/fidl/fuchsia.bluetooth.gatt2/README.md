@@ -301,6 +301,7 @@ first invocation if they are not interested in any PeerUpdate fields.</p>
 <p>A PeerUpdate will be made before propagating any other interaction from the peer to the
 LocalService (Write/ReadValue, CharacteristicConfiguration) on a best-effort basis, as long
 as all preceding PeerUpdates were acknowledged.</p>
+<p>Not currently sent. Comment on https://fxbug.dev/42178509 to request support</p>
 <ul>
 <li>request <code>peer_id</code> The PeerId the update pertains to. Always present.</li>
 <li>request <code>mtu</code> The maximum number of bytes that fit in a notification/indication to this
@@ -392,7 +393,7 @@ guaranteed that the peer satisfies the permssions associated with this attribute
 INITIAL_VALUE_CHANGED_CREDITS credits before this method is called. Implementors must keep
 track of the available credit they have. The implementor can send exactly one OnNotifyValue
 or OnIndicateValue event for each credit. Note that <code>ValueChangedCredit</code> will only be called
-if at least one indication/notification has been sent since the prior call. </p>
+if at least one indication/notification has been sent since the prior call.</p>
 
 
 
@@ -832,7 +833,7 @@ rejects the write with a reason.</li>
 </table>
 
 ## Server {#Server}
-*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=172)*
+*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=171)*
 
 
 ### PublishService {#Server.PublishService}
@@ -988,7 +989,7 @@ of a <code>LocalService</code>.</li>
 &lt;EMPTY&gt;
 
 ### Server_PublishService_Response  {#Server_PublishService_Response data-text="Server_PublishService_Response"}
-*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=191)*
+*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=189)*
 
 &lt;EMPTY&gt;
 
@@ -1584,7 +1585,7 @@ discovered via read and write requests.</p>
 ### LocalServicePeerUpdateRequest  {#LocalServicePeerUpdateRequest data-text="LocalServicePeerUpdateRequest"}
 
 
-*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=109)*
+*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=110)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1904,9 +1905,9 @@ Mandatory.</p>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a>&gt;</code>
             </td>
-            <td><p>Only signal a subset of peers.<br />
+            <td><p>Only signal a subset of peers.
 If not present or empty, all peers that can be updated are signaled.
-If included, only the set of peers in this list will be signaled.<br />
+If included, only the set of peers in this list will be signaled.
 Peers are only signaled if they have configured updates or notifications per <code>LocalService.</code>
 <code>CharacteristicConfiguration</code>; other peers in <code>peer_ids</code> will be ignored.</p>
 </td>
@@ -2158,7 +2159,7 @@ Default: A short read will be performed.</p>
 </table>
 
 ### Server_PublishService_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Server_PublishService_Result data-text="Server_PublishService_Result"}
-*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=191)*
+*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=189)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Server_PublishService_Result.response">
