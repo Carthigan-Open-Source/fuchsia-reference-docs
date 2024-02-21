@@ -207,7 +207,7 @@ or if the sound is not currently playing, this method does nothing. If more than
 ### PlaySoundError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PlaySoundError data-text="PlaySoundError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=75)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=74)*
 <p>Error type for <code>Player.PlaySound</code>.</p>
 
 <table>

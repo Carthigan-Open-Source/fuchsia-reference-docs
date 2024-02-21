@@ -913,7 +913,6 @@ in order to produce the requested stream type.</p>
 See <code>AudioCaptureUsage</code> for more details.</p>
 <p><code>configuration</code> must be initialized to a variant, or no capturer
 can be created.</p>
-<p>TODO(https://fxbug.dev/42121743): Implement</p>
 
 
 
@@ -4888,7 +4887,7 @@ Type: <code>uint32</code>
 ### AudioOutputRoutingPolicy [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioOutputRoutingPolicy data-text="AudioOutputRoutingPolicy"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=238)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=233)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
