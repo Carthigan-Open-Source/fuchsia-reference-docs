@@ -896,7 +896,7 @@ each corresponding to the field being set to true, set to false, or not set resp
 ### CrashReportingProduct  {#CrashReportingProduct data-text="CrashReportingProduct"}
 
 
-*Defined in [fuchsia.feedback/crash_register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_register.fidl;l=41)*
+*Defined in [fuchsia.feedback/crash_register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_register.fidl;l=40)*
 <p>Product information to report to the crash server.</p>
 
 <table>
