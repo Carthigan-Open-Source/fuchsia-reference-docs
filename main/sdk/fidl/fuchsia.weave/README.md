@@ -51,7 +51,7 @@ completion of this call.</p>
 </table>
 
 ## FactoryDataManager {#FactoryDataManager}
-*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=74)*
+*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=73)*
 <p>This protocol is used to retrieve factory data that may be encrypted at
 rest.</p>
 
@@ -465,7 +465,7 @@ and sends another request.</p>
 &lt;EMPTY&gt;
 
 ### FactoryDataManager_GetPairingCode_Response  {#FactoryDataManager_GetPairingCode_Response data-text="FactoryDataManager_GetPairingCode_Response"}
-*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=76)*
+*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=75)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -480,7 +480,7 @@ and sends another request.</p>
 </table>
 
 ### FactoryDataManager_GetWeaveCertificate_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FactoryDataManager_GetWeaveCertificate_Response data-text="FactoryDataManager_GetWeaveCertificate_Response"}
-*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=81)*
+*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=80)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -560,7 +560,7 @@ code should be sufficient for pairing.</p>
 </table>
 
 ### Signer_SignHashWithPrivateKey_Response  {#Signer_SignHashWithPrivateKey_Response data-text="Signer_SignHashWithPrivateKey_Response"}
-*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=66)*
+*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=65)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -739,7 +739,7 @@ has been completed as expected as specified in the configuration.</p>
 </table>
 
 ### FactoryDataManager_GetPairingCode_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FactoryDataManager_GetPairingCode_Result data-text="FactoryDataManager_GetPairingCode_Result"}
-*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=76)*
+*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=75)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FactoryDataManager_GetPairingCode_Result.response">
@@ -761,7 +761,7 @@ has been completed as expected as specified in the configuration.</p>
 </table>
 
 ### FactoryDataManager_GetWeaveCertificate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FactoryDataManager_GetWeaveCertificate_Result data-text="FactoryDataManager_GetWeaveCertificate_Result"}
-*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=81)*
+*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=80)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FactoryDataManager_GetWeaveCertificate_Result.response">
@@ -828,7 +828,7 @@ has been completed as expected as specified in the configuration.</p>
 </table>
 
 ### Signer_SignHashWithPrivateKey_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Signer_SignHashWithPrivateKey_Result data-text="Signer_SignHashWithPrivateKey_Result"}
-*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=66)*
+*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=65)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Signer_SignHashWithPrivateKey_Result.response">
