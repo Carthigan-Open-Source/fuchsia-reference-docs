@@ -3155,16 +3155,6 @@ drivers_documentation:
   short_description: Simple PCI Vmware display driver
   supported_system_configurations: []
 - areas:
-  - Display
-  families: []
-  manufacturer: Solomon Systech Semiconductor
-  models:
-  - Ssd1306
-  name: ssd1306_driver
-  path: //src/graphics/display/drivers/ssd1306
-  short_description: Solomon Systech Semiconductor dotmatrix display driver
-  supported_system_configurations: []
-- areas:
   - Graphics
   families: []
   manufacturer: ''
