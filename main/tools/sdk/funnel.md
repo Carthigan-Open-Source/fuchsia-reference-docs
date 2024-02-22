@@ -45,6 +45,9 @@ __SUBCOMMANDS:__
                     actively listening to port 8022. If there are any, then it
                     will kill them. This needs to be run from an interactive
                     shell as it will prompt the user for their password (sudo).
+  close-local-tunnel
+                    Closes the local tunnel if it exists. Instructs the
+                    ControlMaster running for funnel to exit
 
 
 ```
@@ -56,6 +59,30 @@ __SUBCOMMANDS:__
 Usage: funnel cleanup-remote-host <host>
 
 Cleans up a remote host's connections. This will ssh to the provided remote host and look for sshd processes that are actively listening to port 8022. If there are any, then it will kill them. This needs to be run from an interactive shell as it will prompt the user for their password (sudo).
+
+Positional Arguments:
+  host              the remote host to cleanup
+
+
+```
+
+__OPTIONS:__
+
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+
+```
+
+## close-local-tunnel
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: funnel close-local-tunnel <host>
+
+Closes the local tunnel if it exists. Instructs the ControlMaster running for funnel to exit
 
 Positional Arguments:
   host              the remote host to cleanup
