@@ -13752,13 +13752,14 @@ run echo test against the target
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target echo [text]
+Usage:  ffx target echo [--repeat] [text]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+| <nobr>--repeat</nobr> | run the echo test repeatedly until the command is killed
 
 
 
