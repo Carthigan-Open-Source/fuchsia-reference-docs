@@ -39,6 +39,36 @@ __SUBCOMMANDS:__
                     is a file named funnel-cipd-manifest in the same directory
                     that the `funnel` tool resides in, which is a valid
                     cipd-manifest
+  cleanup-remote-host
+                    Cleans up a remote host's connections. This will ssh to the
+                    provided remote host and look for sshd processes that are
+                    actively listening to port 8022. If there are any, then it
+                    will kill them. This needs to be run from an interactive
+                    shell as it will prompt the user for their password (sudo).
+
+
+```
+
+## cleanup-remote-host
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: funnel cleanup-remote-host <host>
+
+Cleans up a remote host's connections. This will ssh to the provided remote host and look for sshd processes that are actively listening to port 8022. If there are any, then it will kill them. This needs to be run from an interactive shell as it will prompt the user for their password (sudo).
+
+Positional Arguments:
+  host              the remote host to cleanup
+
+
+```
+
+__OPTIONS:__
+
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
 
 
 ```
