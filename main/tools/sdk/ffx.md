@@ -226,7 +226,7 @@ Arguments for creating a Board Input Bundle for use by Assembly.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx assembly board-input-bundle --outdir <outdir> [--depfile <depfile>] [--drivers <drivers>] [--base-packages <base-packages...>] [--bootfs-packages <bootfs-packages...>] [--kernel-boot-args <kernel-boot-args...>] [--power-manager-config <power-manager-config>] [--thermal-config <thermal-config>] [--power-metrics-recorder-config <power-metrics-recorder-config>]
+Usage:  ffx assembly board-input-bundle --outdir <outdir> [--depfile <depfile>] [--drivers <drivers>] [--base-packages <base-packages...>] [--bootfs-packages <bootfs-packages...>] [--cpu-manager-config <cpu-manager-config>] [--kernel-boot-args <kernel-boot-args...>] [--power-manager-config <power-manager-config>] [--power-metrics-recorder-config <power-metrics-recorder-config>] [--thermal-config <thermal-config>]
 
 ```
 
@@ -238,10 +238,11 @@ __Options__ | &nbsp;
 | <nobr>--drivers</nobr> | the path to the file that describes all the drivers to add to the bundle. The format of this file is a json list of dictionaries that specify the following fields: 1) 'package': The path to the package manifest 2) 'set': The package set that it belongs to ("bootfs" or "base") 3) 'components': A list of the driver components in this pacakge.
 | <nobr>--base-packages</nobr> | the paths to package manifests for all packages to add to the base package set.
 | <nobr>--bootfs-packages</nobr> | the paths to package manifests for all packages to add to the bootfs package set.
+| <nobr>--cpu-manager-config</nobr> | cpu-manager configuration
 | <nobr>--kernel-boot-args</nobr> | arguments to pass to the kernel on boot
 | <nobr>--power-manager-config</nobr> | power-manager configuration
-| <nobr>--thermal-config</nobr> | thermal management configuration
 | <nobr>--power-metrics-recorder-config</nobr> | power metrics recorder configuration
+| <nobr>--thermal-config</nobr> | thermal management configuration
 
 
 
