@@ -2028,16 +2028,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: ddk-environment-test
-  path: //src/devices/tests/ddk-environment-test
-  short_description: Driver Framework environment test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: ddk-fallback-test
   path: //src/devices/tests/ddk-fallback-test
   short_description: Driver Framework fallback test driver
