@@ -12,7 +12,7 @@ Fuchsia's developer tool
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [--stamp <stamp>] [-t <target>] [-T <timeout>] [-l <log-level>] [--isolate-dir <isolate-dir>] [-v] [subcommand...]
+Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [--schema] [--stamp <stamp>] [-t <target>] [-T <timeout>] [-l <log-level>] [--isolate-dir <isolate-dir>] [-v] [subcommand...]
 
 ```
 
@@ -22,6 +22,7 @@ __Options__ | &nbsp;
 | <nobr>-c, --config</nobr> | override configuration values (key=value or json)
 | <nobr>-e, --env</nobr> | override the path to the environment configuration file (file path)
 | <nobr>--machine</nobr> | produce output for a machine in the specified format; available formats: "json", "json-pretty"
+| <nobr>--schema</nobr> | produce the schema for the MachineWriter output. If `--machine` is also provided, produce a machine-comparable schema instead of human-readable one.
 | <nobr>--stamp</nobr> | create a stamp file at the given path containing the exit code
 | <nobr>-t, --target</nobr> | apply operations across single or multiple targets
 | <nobr>-T, --timeout</nobr> | override default proxy timeout
