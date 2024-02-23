@@ -3,6 +3,12 @@
 [TOC]
 # fuchsia.hardware.power
 
+<p><code>PowerElementConfiguration</code> and types contained in that struct define
+the configuration that drivers can expect from board drivers. This
+configuration information is intended to be reflected into the
+power management system by the receivers of that configuration.</p>
+<p><code>PowerTokenService</code> is what drivers should implement to provide their
+children with access to the driver's power elements.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -256,7 +262,7 @@ a dependent of this power domain.</p>
 </table>
 
 ## PowerTokenProvider {#PowerTokenProvider}
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=73)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=87)*
 
 
 ### GetToken {#PowerTokenProvider.GetToken}
@@ -386,14 +392,22 @@ power element this token is associated with.</p>
 &lt;EMPTY&gt;
 
 ### PowerTokenProvider_GetToken_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerTokenProvider_GetToken_Response data-text="PowerTokenProvider_GetToken_Response"}
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=77)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=91)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="PowerTokenProvider_GetToken_Response.handle">
             <td><code>handle</code></td>
             <td>
-                <code>handle&lt;eventpair&gt;</code>
+                <code>handle&lt;event&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="PowerTokenProvider_GetToken_Response.name">
+            <td><code>name</code></td>
+            <td>
+                <code>string[63]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -422,13 +436,32 @@ Type: <code>uint8</code>
         </tr>
 </table>
 
+### RequirementType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RequirementType data-text="RequirementType"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=61)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="RequirementType.ACTIVE">
+<td><h3 id="RequirementType.ACTIVE" class="add-link hide-from-toc">ACTIVE</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="RequirementType.PASSIVE">
+<td><h3 id="RequirementType.PASSIVE" class="add-link hide-from-toc">PASSIVE</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+</table>
+
 
 ## **TABLES**
 
 ### LevelTuple  {#LevelTuple data-text="LevelTuple"}
 
 
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=48)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=56)*
 <p>Represents a dependency between two power levels of two different
 <code>PowerElement</code>s.</p>
 
@@ -455,7 +488,7 @@ Type: <code>uint8</code>
 ### PowerDependency  {#PowerDependency data-text="PowerDependency"}
 
 
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=59)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=72)*
 <p>Describes the relationship between the <code>PowerLevel</code>s of two
 <code>PowerElement</code>s. <code>child</code> is the name of the <code>PowerElement</code> which has
 <code>PowerLevel</code>s that depend on <code>parent</code>.
@@ -489,12 +522,20 @@ Type: <code>uint8</code>
             </td>
             <td></td>
         </tr>
+        <tr id="PowerDependency.strength">
+<td><h3 id="PowerDependency.strength" class="add-link hide-from-toc">4</h3></td>
+            <td><code>strength</code></td>
+            <td>
+                <code><a class='link' href='#RequirementType'>RequirementType</a></code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### PowerElement  {#PowerElement data-text="PowerElement"}
 
 
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=41)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=49)*
 <p>Set of <code>PowerLevel</code>s and a human-readable identifier. A <code>PowerLevel</code> itself
 contains information about valid transitions out of that level.</p>
 
@@ -521,7 +562,7 @@ contains information about valid transitions out of that level.</p>
 ### PowerElementConfiguration  {#PowerElementConfiguration data-text="PowerElementConfiguration"}
 
 
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=67)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=81)*
 <p>Contains the <code>PowerElement</code> description and any dependencies it has on
 other <code>PowerElement</code>s.</p>
 
@@ -548,7 +589,7 @@ other <code>PowerElement</code>s.</p>
 ### PowerLevel  {#PowerLevel data-text="PowerLevel"}
 
 
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=33)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=41)*
 <p>A zero-indexed set of levels that a device can assume.
 + <code>level</code> is the zero-indexed level of this <code>PowerLevel</code>.
 + <code>name</code> is a human-readable label for this <code>PowerLevel</code>, used only for
@@ -587,7 +628,7 @@ debugging.
 ### Transition  {#Transition data-text="Transition"}
 
 
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=22)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=30)*
 <p>The length of time it takes to move to a power level.
 + <code>target_level</code> is the power level we're moving to.
 + <code>latency_us</code> is the time it takes to move to the level in microseconds.</p>
@@ -792,7 +833,7 @@ debugging.
 </table>
 
 ### PowerTokenProvider_GetToken_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerTokenProvider_GetToken_Result data-text="PowerTokenProvider_GetToken_Result"}
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=77)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=91)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PowerTokenProvider_GetToken_Result.response">
@@ -828,7 +869,7 @@ debugging.
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_DEPENDENCIES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=17">MAX_DEPENDENCIES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=25">MAX_DEPENDENCIES</a></td>
                 <td>
                     <code>128</code>
                 </td>
@@ -836,7 +877,7 @@ debugging.
             <td></td>
         </tr>
         <tr id="MAX_LEVELS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=15">MAX_LEVELS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=23">MAX_LEVELS</a></td>
                 <td>
                     <code>128</code>
                 </td>
@@ -845,7 +886,7 @@ debugging.
 </td>
         </tr>
         <tr id="MAX_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=8">MAX_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=16">MAX_NAME_LENGTH</a></td>
                 <td>
                     <code>63</code>
                 </td>
@@ -853,7 +894,7 @@ debugging.
             <td></td>
         </tr>
         <tr id="MAX_TRANSITIONS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=12">MAX_TRANSITIONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=20">MAX_TRANSITIONS</a></td>
                 <td>
                     <code>127</code>
                 </td>
@@ -866,6 +907,19 @@ enough.</p>
 
 ## **SERVICES**
 
+### PowerTokenService {#PowerTokenService data-text="PowerTokenService"}
+
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=98)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="token_provider">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=99">token_provider</a></td>
+            <td>
+                <code>fuchsia.hardware.power/PowerTokenProvider</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
 ### Service {#Service data-text="Service"}
 
 *Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=63)*
