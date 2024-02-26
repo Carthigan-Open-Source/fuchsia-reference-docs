@@ -1878,29 +1878,6 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### StartResult [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StartResult data-text="StartResult"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=263)*
-<p>Describes the result of the Start command.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 12</span> <span class="fidl-attribute fidl-version">Deprecated: 11</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="StartResult.STARTED">
-<td><h3 id="StartResult.STARTED" class="add-link hide-from-toc">STARTED</h3></td>
-            <td><code>0</code></td>
-            <td><p>The instance was started.</p>
-</td>
-        </tr>
-        <tr id="StartResult.ALREADY_STARTED">
-<td><h3 id="StartResult.ALREADY_STARTED" class="add-link hide-from-toc">ALREADY_STARTED</h3></td>
-            <td><code>1</code></td>
-            <td><p>The instance was already running.</p>
-</td>
-        </tr>
-</table>
-
 ### StatusError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StatusError data-text="StatusError"}
 Type: <code>uint32</code>
 
