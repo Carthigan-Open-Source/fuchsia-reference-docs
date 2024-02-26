@@ -441,6 +441,35 @@ services and establish L2CAP channels.</p>
 channel results in a disconnection if no other clients hold a Connection to the same peer.</p>
 
 
+### AcceptCis {#Connection.AcceptCis}
+
+<p>Accept a future CIS request from the peer with the specified CIG/CIS values. All
+CIS requests that have not explicitly been allowed will be rejected.</p>
+<p>The provided IsochronousStream will be used for future notification of established
+connections.</p>
+<p>The host may wait for multiple incoming connections simultaneously, although each
+must have a combination of CIG/CIS values that is unique to this connection.</p>
+<p>If we are not operating in the peripheral role in this connection, connection_stream
+will be closed with a ZX_ERR_NOT_SUPPORTED epitaph.</p>
+<p>If we are already waiting for another connection with the same combination of CIG/CIS
+values, connection_stream will be closed with a ZX_ERR_INVALID_ARGS epitaph.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Connection.AcceptCis_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ConnectionAcceptCisRequest'>ConnectionAcceptCisRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ### RequestGattClient {#Connection.RequestGattClient}
 
 <p>The following epitaphs may be sent by the server on error:
@@ -462,6 +491,31 @@ protocol. The existing Client should be used.</p>
         </tr>
 </table>
 
+
+## IsochronousStream {#IsochronousStream}
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=66)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### OnEstablished {#IsochronousStream.OnEstablished}
+
+<p>Provide notification when a CIS is established, as initiated by a Central
+(from CigServer::CreateCis()), or a Peripheral (from CisRequestManager::Accept()).</p>
+
+
+
+
+#### Response {#IsochronousStream.OnEstablished_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#IsochronousStreamOnEstablishedRequest'>IsochronousStreamOnEstablishedRequest</a></code>
+            </td>
+        </tr>
+</table>
 
 ## Peripheral {#Peripheral}
 *Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=114)*
@@ -1250,6 +1304,162 @@ advertising.</p>
         </tr>
 </table>
 
+### CisEstablishedParameters  {#CisEstablishedParameters data-text="CisEstablishedParameters"}
+
+
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=29)*
+<p>Established configuration for a single CIS.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="CisEstablishedParameters.cig_sync_delay">
+<td><h3 id="CisEstablishedParameters.cig_sync_delay" class="add-link hide-from-toc">1</h3></td>
+            <td><code>cig_sync_delay</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>Maximum time, in microseconds, for transmission of PDUs of all CISes in a CIG event.
+In the range [234, 8388607] microseconds.</p>
+<p>This field is always present.</p>
+</td>
+        </tr>
+        <tr id="CisEstablishedParameters.cis_sync_delay">
+<td><h3 id="CisEstablishedParameters.cis_sync_delay" class="add-link hide-from-toc">2</h3></td>
+            <td><code>cis_sync_delay</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>The maximum time, in microseconds, for transmission of PDUs of the specified CIS in a CIG
+event. In the range [234, 8388607] microseconds.</p>
+<p>This field is always present.</p>
+</td>
+        </tr>
+        <tr id="CisEstablishedParameters.max_subevents">
+<td><h3 id="CisEstablishedParameters.max_subevents" class="add-link hide-from-toc">3</h3></td>
+            <td><code>max_subevents</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Maximum number of subevents in each CIS event.</p>
+<p>This field is always present.</p>
+</td>
+        </tr>
+        <tr id="CisEstablishedParameters.iso_interval">
+<td><h3 id="CisEstablishedParameters.iso_interval" class="add-link hide-from-toc">4</h3></td>
+            <td><code>iso_interval</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>Time between two consecutive CIS anchor points, in the range [5ms, 4s]</p>
+<p>This field is always present.</p>
+</td>
+        </tr>
+        <tr id="CisEstablishedParameters.central_to_peripheral_params">
+<td><h3 id="CisEstablishedParameters.central_to_peripheral_params" class="add-link hide-from-toc">5</h3></td>
+            <td><code>central_to_peripheral_params</code></td>
+            <td>
+                <code><a class='link' href='#CisUnidirectionalParams'>CisUnidirectionalParams</a></code>
+            </td>
+            <td><p>Parameters for Central =&gt; Peripheral transmissions, if applicable.</p>
+<p>This field is present if the stream includes isochronous data transmission from the
+Central to the Peripheral.</p>
+</td>
+        </tr>
+        <tr id="CisEstablishedParameters.peripheral_to_central_params">
+<td><h3 id="CisEstablishedParameters.peripheral_to_central_params" class="add-link hide-from-toc">6</h3></td>
+            <td><code>peripheral_to_central_params</code></td>
+            <td>
+                <code><a class='link' href='#CisUnidirectionalParams'>CisUnidirectionalParams</a></code>
+            </td>
+            <td><p>Parameters for Peripheral =&gt; Central transmissions, if applicable.</p>
+<p>This field is present if the stream includes isochronous data transmission from the
+Peripheral to the Central.</p>
+</td>
+        </tr>
+</table>
+
+### CisUnidirectionalParams  {#CisUnidirectionalParams data-text="CisUnidirectionalParams"}
+
+
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=10)*
+<p>Parameters related to a single direction of transmission in an established CIS.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="CisUnidirectionalParams.transport_latency">
+<td><h3 id="CisUnidirectionalParams.transport_latency" class="add-link hide-from-toc">1</h3></td>
+            <td><code>transport_latency</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>Transport latency, in the range [234, 8388607] microseconds</p>
+<p>This field is always present.</p>
+</td>
+        </tr>
+        <tr id="CisUnidirectionalParams.burst_number">
+<td><h3 id="CisUnidirectionalParams.burst_number" class="add-link hide-from-toc">2</h3></td>
+            <td><code>burst_number</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Burst number for transmissions in this direction.</p>
+<p>This field is always present.</p>
+</td>
+        </tr>
+        <tr id="CisUnidirectionalParams.flush_timeout">
+<td><h3 id="CisUnidirectionalParams.flush_timeout" class="add-link hide-from-toc">3</h3></td>
+            <td><code>flush_timeout</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Flush timeout for each payload, in multiples of the ISO interval.</p>
+<p>This field is always present.</p>
+</td>
+        </tr>
+</table>
+
+### ConnectionAcceptCisRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ConnectionAcceptCisRequest data-text="ConnectionAcceptCisRequest"}
+
+
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=118)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ConnectionAcceptCisRequest.cig_id">
+<td><h3 id="ConnectionAcceptCisRequest.cig_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>cig_id</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Identifier of the CIG that contains the requested CIS. Required.</p>
+</td>
+        </tr>
+        <tr id="ConnectionAcceptCisRequest.cis_id">
+<td><h3 id="ConnectionAcceptCisRequest.cis_id" class="add-link hide-from-toc">2</h3></td>
+            <td><code>cis_id</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Identifier of the requested CIS. Required.</p>
+</td>
+        </tr>
+        <tr id="ConnectionAcceptCisRequest.connection_stream">
+<td><h3 id="ConnectionAcceptCisRequest.connection_stream" class="add-link hide-from-toc">3</h3></td>
+            <td><code>connection_stream</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#IsochronousStream'>IsochronousStream</a>&gt;</code>
+            </td>
+            <td><p>When the stream is established, the server will invoke
+IsochronousStream::OnCisEstablished() on this channel. Required.</p>
+<p>If the client end of this channel is closed, requests of the corresponding CIG/CIS
+combination will be rejected until/unless another call is made to AcceptCis() with
+the same CIG/CIS parameters.</p>
+</td>
+        </tr>
+</table>
+
 ### ConnectionOptions  {#ConnectionOptions data-text="ConnectionOptions"}
 
 
@@ -1363,6 +1573,34 @@ available for the path loss calculation;</li>
 obtained from advertising and scan response data during a scan procedure.
 It should NOT be confused with information for an active connection
 obtained using the &quot;Path Loss Reporting&quot; feature.</p>
+</td>
+        </tr>
+</table>
+
+### IsochronousStreamOnEstablishedRequest  {#IsochronousStreamOnEstablishedRequest data-text="IsochronousStreamOnEstablishedRequest"}
+
+
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=69)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="IsochronousStreamOnEstablishedRequest.result">
+<td><h3 id="IsochronousStreamOnEstablishedRequest.result" class="add-link hide-from-toc">1</h3></td>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td><p>A result of ZX_ERR_INTERNAL indicates that the controller received a request
+but was unable to establish the stream.</p>
+</td>
+        </tr>
+        <tr id="IsochronousStreamOnEstablishedRequest.established_params">
+<td><h3 id="IsochronousStreamOnEstablishedRequest.established_params" class="add-link hide-from-toc">2</h3></td>
+            <td><code>established_params</code></td>
+            <td>
+                <code><a class='link' href='#CisEstablishedParameters'>CisEstablishedParameters</a></code>
+            </td>
+            <td><p>This field is always present if a stream was successfully established.</p>
 </td>
         </tr>
 </table>
