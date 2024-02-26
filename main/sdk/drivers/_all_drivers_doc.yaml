@@ -2258,16 +2258,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: legacy-composite
-  path: //src/devices/tests/multibind-composite-test/drivers
-  short_description: Driver Framework multibind legacy composite driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: root-driver
   path: //src/devices/tests/multibind-composite-test/drivers
   short_description: Driver Framework node group test driver
