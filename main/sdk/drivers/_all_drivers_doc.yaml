@@ -3052,6 +3052,15 @@ drivers_documentation:
 - areas:
   - Display
   families: []
+  manufacturer: Designware
+  models: []
+  name: dsi-dw
+  path: //src/graphics/display/drivers/dsi-dw
+  short_description: Designware DSI driver
+  supported_system_configurations: []
+- areas:
+  - Display
+  families: []
   manufacturer: ''
   models: []
   name: goldfish-display
