@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=195)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=205)*
 <p>A protocol for binding and controlling the lifetime of a component instance
 started using <code>ComponentRunner.Start()</code>. The component manager is the
 intended direct client of this protocol.</p>
@@ -36,6 +36,9 @@ makes no guarantees it will wait or for how long.</li>
 <p>Component manager first waits for the ComponentController to close, and
 then tears down the namespace it hosts for the stopped component. Component
 manager may call <code>Kill()</code> without first having called <code>Stop()</code>.</p>
+<p>Before stopping, a component can optionally use <code>OnEscrow</code> to store some
+state in the framework, to receive those state again the next time it is
+started.</p>
 <p>EPITAPH</p>
 <p>This protocol sends a FIDL epitaph to indicate that the component instance
 has been terminated. The component runner is expected to clean up all
@@ -83,6 +86,35 @@ guaranteed.</p>
 &lt;EMPTY&gt;
 
 
+### OnEscrow {#ComponentController.OnEscrow}
+
+<p>Store some of the component's state in the framework, to be redelivered
+to the component the next time it's started (a practice called
+&quot;escrowing&quot;).</p>
+<p>When the framework receives this event, it will wait until the current
+execution of the component has finished, then start the component again
+when the <code>ZX_CHANNEL_READABLE</code> signal is observed on <code>outgoing_dir</code>.</p>
+<p>It is an error to send this event multiple times. Subsequent calls will
+be discarded and an error will be logged in the component's log sink.</p>
+<p>Handles escrowed via <code>OnEscrow</code> are always delivered to the next
+execution of the component.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+
+#### Response {#ComponentController.OnEscrow_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ComponentControllerOnEscrowRequest'>ComponentControllerOnEscrowRequest</a></code>
+            </td>
+        </tr>
+</table>
+
 ### OnPublishDiagnostics {#ComponentController.OnPublishDiagnostics}
 
 <p>Event for runners to publish diagnostics to the platform.</p>
@@ -122,7 +154,7 @@ Stopped and the component's namespace will be torn down.</p>
 
 
 ## ComponentRunner {#ComponentRunner}
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=27)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=28)*
 <p>A protocol used for running components.</p>
 <p>This protocol is implemented by components which provide a runtime
 environment for other components.</p>
@@ -166,10 +198,47 @@ resources are cleaned up.</p>
 
 ## **TABLES**
 
+### ComponentControllerOnEscrowRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentControllerOnEscrowRequest data-text="ComponentControllerOnEscrowRequest"}
+
+
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=249)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ComponentControllerOnEscrowRequest.outgoing_dir">
+<td><h3 id="ComponentControllerOnEscrowRequest.outgoing_dir" class="add-link hide-from-toc">1</h3></td>
+            <td><code>outgoing_dir</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+            </td>
+            <td><p>Escrow the outgoing directory server endpoint. Whenever the
+component is started, the framework will return this channel via
+<a class='link' href='#ComponentStartInfo.outgoing_dir'>ComponentStartInfo.outgoing_dir</a>.</p>
+</td>
+        </tr>
+        <tr id="ComponentControllerOnEscrowRequest.escrowed_dictionary">
+<td><h3 id="ComponentControllerOnEscrowRequest.escrowed_dictionary" class="add-link hide-from-toc">2</h3></td>
+            <td><code>escrowed_dictionary</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#Dictionary'>Dictionary</a></code>
+            </td>
+            <td><p>Escrow some user defined state. Whenever the component is started,
+the framework will return these handles via
+<a class='link' href='#ComponentStartInfo.escrowed_dictionary'>ComponentStartInfo.escrowed_dictionary</a>.</p>
+<p>The framework will not wait for any signals on these objects.</p>
+<h2>Example</h2>
+<p>Let's say a component needs to escrow an event pair that represents
+the result of some expensive calculation. It can create a
+dictionary, put the event pair inside with an appropriate key
+(e.g. <code>&quot;my_event_pair&quot;</code>), then check for that entry on startup.</p>
+</td>
+        </tr>
+</table>
+
 ### ComponentNamespaceEntry [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentNamespaceEntry data-text="ComponentNamespaceEntry"}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=48)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=49)*
 <p>A single component namespace entry, which describes a namespace mount point
 (<code>path</code>) and the directory backing it (<code>directory</code>). This type is usually
 composed inside a vector.  See <code>ComponentStartInfo.ns</code> for more details.</p>
@@ -200,7 +269,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
 ### ComponentStartInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentStartInfo data-text="ComponentStartInfo"}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=58)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=59)*
 <p>Parameters for starting a new component instance.</p>
 
 <table>
@@ -329,6 +398,17 @@ identify the running component without knowing its moniker.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
+        <tr id="ComponentStartInfo.escrowed_dictionary">
+<td><h3 id="ComponentStartInfo.escrowed_dictionary" class="add-link hide-from-toc">10</h3></td>
+            <td><code>escrowed_dictionary</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#Dictionary'>Dictionary</a></code>
+            </td>
+            <td><p>A dictionary containing data and handles that the component has escrowed
+during its previous execution via <a class='link' href='#ComponentController.OnEscrow'>ComponentController.OnEscrow</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 
@@ -339,7 +419,7 @@ identify the running component without knowing its moniker.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_HANDLE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=17">MAX_HANDLE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=18">MAX_HANDLE_COUNT</a></td>
                 <td>
                     <code>128</code>
                 </td>
@@ -347,7 +427,7 @@ identify the running component without knowing its moniker.</p>
             <td></td>
         </tr>
         <tr id="MAX_NAMESPACE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=16">MAX_NAMESPACE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=17">MAX_NAMESPACE_COUNT</a></td>
                 <td>
                     <code>32</code>
                 </td>
