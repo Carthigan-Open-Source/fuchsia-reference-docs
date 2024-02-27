@@ -561,7 +561,7 @@ Type: <code>uint8</code>
             <td><code>1</code></td>
             <td><p>The endpoint represents a ring buffer.
 A ring buffer processing element's id allows for multi-ring buffer topologies to
-be supported by a driver proding the fuchsia.hardware.audio/Device API.</p>
+be supported by a driver providing the fuchsia.hardware.audio/Composite API.</p>
 </td>
         </tr>
         <tr id="EndpointType.DAI_INTERCONNECT">
