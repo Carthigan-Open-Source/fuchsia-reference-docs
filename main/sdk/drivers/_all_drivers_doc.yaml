@@ -1923,6 +1923,15 @@ drivers_documentation:
   short_description: Core SPI driver
   supported_system_configurations: []
 - areas:
+  - Power
+  families: []
+  manufacturer: Amlogic
+  models: []
+  name: aml-suspend
+  path: //src/devices/suspend/drivers/aml-suspend
+  short_description: Manage suspend for AMLogic SoC
+  supported_system_configurations: []
+- areas:
   - Misc
   families:
   - generic
