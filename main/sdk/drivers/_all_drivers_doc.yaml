@@ -40,56 +40,6 @@ drivers_areas:
 - Wlan
 drivers_documentation:
 - areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: test-bind-component
-  path: //src/devices/bin/driver-index
-  short_description: Driver Framework driver-index test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: test-bind2-component
-  path: //src/devices/bin/driver-index
-  short_description: Driver Framework driver-index test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: test-fallback-component
-  path: //src/devices/bin/driver-index
-  short_description: Driver Framework driver-index test fallback driver
-  supported_system_configurations: []
-- areas:
-  - Bus
-  - Platform
-  families: []
-  manufacturer: ''
-  models: []
-  name: platform-bus
-  path: //src/devices/bus/drivers/platform
-  short_description: Platform bus driver
-  supported_system_configurations: []
-- areas:
-  - Bus
-  - Platform
-  families: []
-  manufacturer: ''
-  models: []
-  name: platform-bus.proxy
-  path: //src/devices/bus/drivers/platform
-  short_description: Platform bus proxy driver
-  supported_system_configurations: []
-- areas:
   - Camera
   families: []
   manufacturer: AMLogic
@@ -692,6 +642,36 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: test-bind-component
+  path: //src/devices/bin/driver-index
+  short_description: Driver Framework driver-index test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-bind2-component
+  path: //src/devices/bin/driver-index
+  short_description: Driver Framework driver-index test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-fallback-component
+  path: //src/devices/bin/driver-index
+  short_description: Driver Framework driver-index test fallback driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: test_driver
   path: //src/devices/bin/driver_host
   short_description: Driver Framework driver-host test driver
@@ -1099,6 +1079,26 @@ drivers_documentation:
   name: pci_protocol_test_driver
   path: //src/devices/bus/drivers/pci/test
   short_description: PCI protocol test driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - Platform
+  families: []
+  manufacturer: ''
+  models: []
+  name: platform-bus
+  path: //src/devices/bus/drivers/platform
+  short_description: Platform bus driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - Platform
+  families: []
+  manufacturer: ''
+  models: []
+  name: platform-bus.proxy
+  path: //src/devices/bus/drivers/platform
+  short_description: Platform bus proxy driver
   supported_system_configurations: []
 - areas:
   - Bus
