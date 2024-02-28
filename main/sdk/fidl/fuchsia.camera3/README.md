@@ -611,7 +611,7 @@ the new resolution.</p>
 ## **STRUCTS**
 
 ### Configuration  {#Configuration data-text="Configuration"}
-*Defined in [fuchsia.camera3/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device.fidl;l=84)*
+*Defined in [fuchsia.camera3/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device.fidl;l=82)*
 <p>Describes a distinct configuration for the camera.</p>
 
 <table>
@@ -628,7 +628,7 @@ the new resolution.</p>
 </table>
 
 ### FrameInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FrameInfo data-text="FrameInfo"}
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=118)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=114)*
 <p>Metadata concerning a given frame.</p>
 
 <table>
@@ -676,7 +676,7 @@ populating the buffer.</p>
 </table>
 
 ### FrameRate  {#FrameRate data-text="FrameRate"}
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=161)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=157)*
 <p>The frequency at which a Stream produces frames. The value is <code>numerator</code> / <code>denominator</code>, with
 units of frames-per-second (Hz). The representation is not necessarily an irreducible fraction.</p>
 
@@ -703,7 +703,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
 </table>
 
 ### StreamProperties  {#StreamProperties data-text="StreamProperties"}
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=170)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=166)*
 <p>Describes the properties of a given stream.</p>
 
 <table>
@@ -743,7 +743,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
 ### Orientation [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Orientation data-text="Orientation"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=202)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=198)*
 <p>Describes the intended orientation of a given stream relative to its encoded data. For clarity,
 the documentation for each enum value is accompanied by an orientation of the chiral '⮬' symbol
 illustrating the orientation of the stream's encoded data.</p>
@@ -806,7 +806,7 @@ illustrating the orientation of the stream's encoded data.</p>
 ### Configuration2  {#Configuration2 data-text="Configuration2"}
 
 
-*Defined in [fuchsia.camera3/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device.fidl;l=90)*
+*Defined in [fuchsia.camera3/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device.fidl;l=88)*
 <p>Describes a distinct configuration for the camera.</p>
 
 <table>
@@ -825,7 +825,7 @@ illustrating the orientation of the stream's encoded data.</p>
 ### FrameInfo2 [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FrameInfo2 data-text="FrameInfo2"}
 
 
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=137)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=133)*
 <p>Metadata concerning a given frame.</p>
 
 <table>
@@ -885,7 +885,7 @@ populating the original buffer used to derive the contents of this buffer.</p>
 ### StreamProperties2  {#StreamProperties2 data-text="StreamProperties2"}
 
 
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=182)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=178)*
 <p>Describes the properties of a given stream.</p>
 
 <table>

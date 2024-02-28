@@ -213,7 +213,7 @@
 
 
 ## InputMethodEditorClient {#InputMethodEditorClient}
-*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=111)*
+*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=110)*
 <p>An interface to receive information from <code>TextInputService</code>.</p>
 
 

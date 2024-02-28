@@ -80,8 +80,8 @@ keys respectively.</p>
 <p>Canonical usage is for a test to inject text via fuchsia.ui.test.input.Keyboad,
 and wait for the client under test to report back that it received the injected
 text via fuchsia.ui.test.input.KeyboardInputListener.</p>
-<p>NOTE: This protocol is implemented by OOT code. When adding new methods here
-the methods MUST be annotated with <code>@transitional</code> at introduction time.</p>
+<p>NOTE: This protocol is implemented by OOT code. Use versioning to make changes
+to this protocol.</p>
 
 
 ### ReportReady {#KeyboardInputListener.ReportReady}

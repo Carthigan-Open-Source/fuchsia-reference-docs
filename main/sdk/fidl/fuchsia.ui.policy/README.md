@@ -102,7 +102,7 @@ acknowledgment returns. Non-compliance results in channel closure.</p>
 &lt;EMPTY&gt;
 
 ## MediaButtonsListener {#MediaButtonsListener}
-*Defined in [fuchsia.ui.policy/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/device_listener.fidl;l=33)*
+*Defined in [fuchsia.ui.policy/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/device_listener.fidl;l=31)*
 <p>A listener for media buttons events. <code>DeviceListenerRegistry.RegisterMediaButtonsListener</code>
 will consume this listener interface and call <code>OnMediaButtonsEvent</code> when the
 registered media buttons event occurs.</p>
