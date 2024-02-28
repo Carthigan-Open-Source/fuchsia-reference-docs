@@ -25,8 +25,7 @@ https://fuchsia.dev/fuchsia-src/concepts/components/v2/elf_runner#lifecycle</p>
 framework to wait until the current execution of the component has
 finished, then start the component again when the <code>ZX_CHANNEL_READABLE</code>
 signal is observed on <code>outgoing_dir</code>.</p>
-<p>It is an error to send this event multiple times. Subsequent calls will
-be discarded and an error will be logged in the component's log sink.</p>
+<p>Repeated calls will replace the old escrowed value. This is discouraged.</p>
 <p>Handles escrowed via <code>OnEscrow</code> are always delivered to the next
 execution of the component.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -69,7 +68,7 @@ before it closes the <code>Lifecycle</code> channel.</p>
 ### LifecycleOnEscrowRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#LifecycleOnEscrowRequest data-text="LifecycleOnEscrowRequest"}
 
 
-*Defined in [fuchsia.process.lifecycle/lifecycle.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process.lifecycle/lifecycle.fidl;l=38)*
+*Defined in [fuchsia.process.lifecycle/lifecycle.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process.lifecycle/lifecycle.fidl;l=37)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>

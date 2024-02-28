@@ -94,8 +94,7 @@ to the component the next time it's started (a practice called
 <p>When the framework receives this event, it will wait until the current
 execution of the component has finished, then start the component again
 when the <code>ZX_CHANNEL_READABLE</code> signal is observed on <code>outgoing_dir</code>.</p>
-<p>It is an error to send this event multiple times. Subsequent calls will
-be discarded and an error will be logged in the component's log sink.</p>
+<p>Repeated calls will replace the old escrowed value. This is discouraged.</p>
 <p>Handles escrowed via <code>OnEscrow</code> are always delivered to the next
 execution of the component.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -201,7 +200,7 @@ resources are cleaned up.</p>
 ### ComponentControllerOnEscrowRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentControllerOnEscrowRequest data-text="ComponentControllerOnEscrowRequest"}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=249)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=248)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
