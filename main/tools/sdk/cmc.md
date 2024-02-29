@@ -110,7 +110,7 @@ cmc-compile
 compile a CML file
 
 USAGE:
-    cmc compile [OPTIONS] <FILE>
+    cmc compile [OPTIONS] <FILE> --output <output>
 
 ARGS:
     <FILE>
@@ -163,7 +163,7 @@ __OPTIONS:__
             If specified, for each offer named, cmc will require that the offer is in a use block. This can be used to
             help find missing usages of important capabilities, like fuchsia.logger.LogSink
     -o, --output <output>
-            file to write the formatted results to, will print to stdout if not provided
+            file to write the formatted results to
 
 
 ```
