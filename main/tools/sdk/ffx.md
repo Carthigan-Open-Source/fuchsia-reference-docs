@@ -1467,6 +1467,7 @@ __Subcommands__ | &nbsp;
 ----------- | ------
 | [add](#add) | add config value the end of an array
 | [analytics](#analytics) | enable or disable analytics
+| [check-ssh-keys](#check-ssh-keys) | check the ssh key configuration and create keys if needed.
 | [env](#env) | list environment settings
 | [get](#get) | display config values
 | [remove](#remove) | remove config for a given level
@@ -1588,6 +1589,29 @@ show analytics
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 Usage:  ffx config analytics show
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### check-ssh-keys
+
+check the ssh key configuration and create keys if needed.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx config check-ssh-keys
 
 ```
 
