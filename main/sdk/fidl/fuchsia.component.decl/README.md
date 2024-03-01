@@ -442,7 +442,7 @@ Inherited properties include any fields defined in <code>EnvironmentDecl</code>.
 ### OnTerminate [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OnTerminate data-text="OnTerminate"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=60)*
+*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=61)*
 <p>Describes the action to take if this component instance terminates
 unexpectedly.</p>
 
@@ -475,15 +475,15 @@ Type: <code>uint32</code>
         <tr id="StartupMode.LAZY">
 <td><h3 id="StartupMode.LAZY" class="add-link hide-from-toc">LAZY</h3></td>
             <td><code>0</code></td>
-            <td><p>Start component instance only when another instance binds to it.</p>
+            <td><p>Start component instance only when it receives an incoming capability request or it's
+started directly with <code>fuchsia.component.Controller/Start</code>.</p>
 </td>
         </tr>
         <tr id="StartupMode.EAGER">
 <td><h3 id="StartupMode.EAGER" class="add-link hide-from-toc">EAGER</h3></td>
             <td><code>1</code></td>
-            <td><p>Start component instance as soon as parent starts. This mode is only
-supported for statically declared children -- a dynamic instance may only be
-started by binding to it.</p>
+            <td><p>Start component instance automatically when the parent starts or (for dynamic
+components) when the component is created.</p>
 </td>
         </tr>
 </table>
@@ -840,7 +840,7 @@ against this layout at build time and run time.</p>
 ### ConfigOverride  {#ConfigOverride data-text="ConfigOverride"}
 
 
-*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=72)*
+*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=73)*
 <p>A directive to override the value of a particular configuration field in the child.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
