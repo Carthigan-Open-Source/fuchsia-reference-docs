@@ -32,8 +32,6 @@ Tools:
 
 For help with individual commands run "pm <command> --help"
 
-  -abi-revision value
-    	package ABI revision
   -api-level value
     	package API level
   -k string
