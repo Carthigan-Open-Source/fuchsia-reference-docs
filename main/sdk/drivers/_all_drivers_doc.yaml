@@ -2858,6 +2858,16 @@ drivers_documentation:
   - USB
   families: []
   manufacturer: AMLogic
+  models:
+  - A311D
+  name: aml-usb-phy
+  path: //src/devices/usb/drivers/aml-usb-phy
+  short_description: AMLogic USB PHY driver for vim3
+  supported_system_configurations: []
+- areas:
+  - USB
+  families: []
+  manufacturer: AMLogic
   models: []
   name: aml-usb-phy-v2
   path: //src/devices/usb/drivers/aml-usb-phy-v2
@@ -2984,16 +2994,6 @@ drivers_documentation:
   name: virtual-bus-tester-function
   path: //src/devices/usb/drivers/usb-virtual-bus
   short_description: USB virtual test driver
-  supported_system_configurations: []
-- areas:
-  - USB
-  families: []
-  manufacturer: AMLogic
-  models:
-  - A311D
-  name: vim3-usb-phy
-  path: //src/devices/usb/drivers/vim3-usb-phy
-  short_description: AMLogic USB PHY driver for vim3
   supported_system_configurations: []
 - areas:
   - USB
