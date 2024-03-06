@@ -2867,15 +2867,6 @@ drivers_documentation:
 - areas:
   - USB
   families: []
-  manufacturer: AMLogic
-  models: []
-  name: aml-usb-phy-v2
-  path: //src/devices/usb/drivers/aml-usb-phy-v2
-  short_description: AMLogic USB PHY driver
-  supported_system_configurations: []
-- areas:
-  - USB
-  families: []
   manufacturer: Corigine
   models: []
   name: crg-udc
