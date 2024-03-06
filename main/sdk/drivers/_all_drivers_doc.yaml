@@ -1904,15 +1904,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - SPI
-  families: []
-  manufacturer: Intel
-  models: []
-  name: intel-gspi
-  path: //src/devices/spi/drivers/intel-gspi
-  short_description: Intel SPI driver
-  supported_system_configurations: []
-- areas:
-  - SPI
   families:
   - generic
   manufacturer: ''
