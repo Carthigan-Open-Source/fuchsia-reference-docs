@@ -2210,7 +2210,7 @@ If not included, then the driver may be used for both input and output.</p>
 <td><h3 id="CodecProperties.unique_id" class="add-link hide-from-toc">4</h3></td>
             <td><code>unique_id</code></td>
             <td>
-                <code>string[16]</code>
+                <code>uint8[16]</code>
             </td>
             <td><p>Unique identifier for the codec.
 If not included, there is no unique id for the Codec.</p>
