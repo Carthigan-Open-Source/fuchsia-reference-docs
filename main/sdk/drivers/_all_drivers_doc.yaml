@@ -2884,16 +2884,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - USB
-  families: []
-  manufacturer: AMLogic
-  models:
-  - S905D3
-  name: nelson-usb-phy
-  path: //src/devices/usb/drivers/nelson-usb-phy
-  short_description: AMLogic USB PHY driver for Nelson
-  supported_system_configurations: []
-- areas:
-  - USB
   families:
   - generic
   manufacturer: ''
