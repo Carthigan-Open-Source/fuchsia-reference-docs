@@ -502,6 +502,58 @@ assigned numbers document may have additional entries.</p>
         </tr>
 </table>
 
+### AssignedCodingFormat [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AssignedCodingFormat data-text="AssignedCodingFormat"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.bluetooth/coding_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/coding_format.fidl;l=9)*
+<p>Coding Format, as specified by the Bluetooth SIG (see Assigned Numbers document for values):
+https://www.bluetooth.com/specifications/assigned-numbers/</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="AssignedCodingFormat.U_LAW_LOG">
+<td><h3 id="AssignedCodingFormat.U_LAW_LOG" class="add-link hide-from-toc">U_LAW_LOG</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="AssignedCodingFormat.A_LAW_LOG">
+<td><h3 id="AssignedCodingFormat.A_LAW_LOG" class="add-link hide-from-toc">A_LAW_LOG</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="AssignedCodingFormat.CVSD">
+<td><h3 id="AssignedCodingFormat.CVSD" class="add-link hide-from-toc">CVSD</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="AssignedCodingFormat.TRANSPARENT">
+<td><h3 id="AssignedCodingFormat.TRANSPARENT" class="add-link hide-from-toc">TRANSPARENT</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="AssignedCodingFormat.LINEAR_PCM">
+<td><h3 id="AssignedCodingFormat.LINEAR_PCM" class="add-link hide-from-toc">LINEAR_PCM</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+        <tr id="AssignedCodingFormat.MSBC">
+<td><h3 id="AssignedCodingFormat.MSBC" class="add-link hide-from-toc">MSBC</h3></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr>
+        <tr id="AssignedCodingFormat.LC3">
+<td><h3 id="AssignedCodingFormat.LC3" class="add-link hide-from-toc">LC3</h3></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr>
+        <tr id="AssignedCodingFormat.G_729A">
+<td><h3 id="AssignedCodingFormat.G_729A" class="add-link hide-from-toc">G_729A</h3></td>
+            <td><code>7</code></td>
+            <td></td>
+        </tr>
+</table>
+
 ### ConnectionRole [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConnectionRole data-text="ConnectionRole"}
 Type: <code>uint32</code>
 
@@ -524,6 +576,30 @@ for more information.</p>
             <td><code>2</code></td>
             <td><p>The role of a device that synchronizes to the piconet physical channel in BR/EDR or the
 &quot;advertising&quot; device in LE.</p>
+</td>
+        </tr>
+</table>
+
+### DataDirection [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DataDirection data-text="DataDirection"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.bluetooth/coding_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/coding_format.fidl;l=58)*
+<p>Indicates direction of data in a stream. Note that these values do not correspond to constants
+from the Bluetooth Core specification.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="DataDirection.INPUT">
+<td><h3 id="DataDirection.INPUT" class="add-link hide-from-toc">INPUT</h3></td>
+            <td><code>1</code></td>
+            <td><p>Host =&gt; Controller</p>
+</td>
+        </tr>
+        <tr id="DataDirection.OUTPUT">
+<td><h3 id="DataDirection.OUTPUT" class="add-link hide-from-toc">OUTPUT</h3></td>
+            <td><code>2</code></td>
+            <td><p>Controller =&gt; Host</p>
 </td>
         </tr>
 </table>
@@ -598,6 +674,99 @@ Type: <code>uint32</code>
 </table>
 
 
+## **TABLES**
+
+### CodecAttributes  {#CodecAttributes data-text="CodecAttributes"}
+
+
+*Defined in [fuchsia.bluetooth/coding_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/coding_format.fidl;l=45)*
+<p>Identifies a codec and its configuration that may be used with a data stream.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="CodecAttributes.codec_id">
+<td><h3 id="CodecAttributes.codec_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>codec_id</code></td>
+            <td>
+                <code><a class='link' href='#CodecId'>CodecId</a></code>
+            </td>
+            <td><p>Coding format.
+Required.</p>
+</td>
+        </tr>
+        <tr id="CodecAttributes.codec_configuration">
+<td><h3 id="CodecAttributes.codec_configuration" class="add-link hide-from-toc">2</h3></td>
+            <td><code>codec_configuration</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td><p>Configuration data.
+Optionally present, as determined by codec being used.</p>
+</td>
+        </tr>
+</table>
+
+### VendorCodingFormat  {#VendorCodingFormat data-text="VendorCodingFormat"}
+
+
+*Defined in [fuchsia.bluetooth/coding_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/coding_format.fidl;l=22)*
+<p>Vendor-defined coding format.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="VendorCodingFormat.company_id">
+<td><h3 id="VendorCodingFormat.company_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>company_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Company ID, see Assigned Numbers document for values
+https://www.bluetooth.com/specifications/assigned-numbers/
+Required.</p>
+</td>
+        </tr>
+        <tr id="VendorCodingFormat.vendor_id">
+<td><h3 id="VendorCodingFormat.vendor_id" class="add-link hide-from-toc">2</h3></td>
+            <td><code>vendor_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Vendor-defined codec ID.
+Required.</p>
+</td>
+        </tr>
+</table>
+
+
+## **UNIONS**
+
+### CodecId [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CodecId data-text="CodecId"}
+*Defined in [fuchsia.bluetooth/coding_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/coding_format.fidl;l=35)*
+<p>Specifies a coding format.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="CodecId.assigned_format">
+<td><h3 id="CodecId.assigned_format" class="add-link hide-from-toc">1</h3></td>
+            <td><code>assigned_format</code></td>
+            <td>
+                <code><a class='link' href='#AssignedCodingFormat'>AssignedCodingFormat</a></code>
+            </td>
+            <td><p>Coding format defined by Bluetooth SIG.</p>
+</td>
+        </tr>
+        <tr id="CodecId.vendor_format">
+<td><h3 id="CodecId.vendor_format" class="add-link hide-from-toc">2</h3></td>
+            <td><code>vendor_format</code></td>
+            <td>
+                <code><a class='link' href='#VendorCodingFormat'>VendorCodingFormat</a></code>
+            </td>
+            <td><p>Coding format defined by vendor.</p>
+</td>
+        </tr>
+</table>
 
 
 

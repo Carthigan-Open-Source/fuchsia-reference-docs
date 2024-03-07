@@ -493,7 +493,7 @@ protocol. The existing Client should be used.</p>
 
 
 ## IsochronousStream {#IsochronousStream}
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=66)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=67)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -513,6 +513,44 @@ protocol. The existing Client should be used.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#IsochronousStreamOnEstablishedRequest'>IsochronousStreamOnEstablishedRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+### SetupDataPath {#IsochronousStream.SetupDataPath}
+
+<p>Create an isochronous data path with the specified parameters. Only in-band (HCI) ISO
+transport is currently supported.</p>
+<p>Returns ZX_ERR_ALREADY_EXISTS if a ISO stream has already been created for this
+direction.</p>
+<p>Returns ZX_ERR_BAD_STATE if issued on a peripheral before a CIS request has been
+accepted.</p>
+<p>Returns ZX_ERR_INVALID_ARGS if the codec arguments are invalid or outside of the
+controller's supported range.</p>
+
+
+
+#### Request {#IsochronousStream.SetupDataPath_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#IsochronousStreamSetupDataPathRequest'>IsochronousStreamSetupDataPathRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#IsochronousStream.SetupDataPath_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#IsochronousStream_SetupDataPath_Result'>IsochronousStream_SetupDataPath_Result</a></code>
             </td>
         </tr>
 </table>
@@ -803,6 +841,11 @@ These are full URIs (they are encoded/decoded automatically)</p>
             <td>No default</td>
         </tr>
 </table>
+
+### IsochronousStream_SetupDataPath_Response  {#IsochronousStream_SetupDataPath_Response data-text="IsochronousStream_SetupDataPath_Response"}
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=104)*
+
+&lt;EMPTY&gt;
 
 ### ManufacturerData  {#ManufacturerData data-text="ManufacturerData"}
 *Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=30)*
@@ -1307,7 +1350,7 @@ advertising.</p>
 ### CisEstablishedParameters  {#CisEstablishedParameters data-text="CisEstablishedParameters"}
 
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=29)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=30)*
 <p>Established configuration for a single CIS.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1382,7 +1425,7 @@ Peripheral to the Central.</p>
 ### CisUnidirectionalParams  {#CisUnidirectionalParams data-text="CisUnidirectionalParams"}
 
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=10)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=11)*
 <p>Parameters related to a single direction of transmission in an established CIS.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1580,7 +1623,7 @@ obtained using the &quot;Path Loss Reporting&quot; feature.</p>
 ### IsochronousStreamOnEstablishedRequest  {#IsochronousStreamOnEstablishedRequest data-text="IsochronousStreamOnEstablishedRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=69)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=70)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1601,6 +1644,46 @@ but was unable to establish the stream.</p>
                 <code><a class='link' href='#CisEstablishedParameters'>CisEstablishedParameters</a></code>
             </td>
             <td><p>This field is always present if a stream was successfully established.</p>
+</td>
+        </tr>
+</table>
+
+### IsochronousStreamSetupDataPathRequest  {#IsochronousStreamSetupDataPathRequest data-text="IsochronousStreamSetupDataPathRequest"}
+
+
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=91)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="IsochronousStreamSetupDataPathRequest.data_direction">
+<td><h3 id="IsochronousStreamSetupDataPathRequest.data_direction" class="add-link hide-from-toc">1</h3></td>
+            <td><code>data_direction</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DataDirection'>DataDirection</a></code>
+            </td>
+            <td><p>Directions in which data will flow.
+Required.</p>
+</td>
+        </tr>
+        <tr id="IsochronousStreamSetupDataPathRequest.codec_attributes">
+<td><h3 id="IsochronousStreamSetupDataPathRequest.codec_attributes" class="add-link hide-from-toc">2</h3></td>
+            <td><code>codec_attributes</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#CodecAttributes'>CodecAttributes</a></code>
+            </td>
+            <td><p>Specifies the coding format used over the air.
+Required.</p>
+</td>
+        </tr>
+        <tr id="IsochronousStreamSetupDataPathRequest.controller_delay">
+<td><h3 id="IsochronousStreamSetupDataPathRequest.controller_delay" class="add-link hide-from-toc">3</h3></td>
+            <td><code>controller_delay</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>The delay provided must be within the controller's supported range and should not
+exceed 4 seconds.
+Required.</p>
 </td>
         </tr>
 </table>
@@ -1802,6 +1885,36 @@ reported can specify an empty filter.</p>
 
 
 ## **UNIONS**
+
+### IsochronousStream_SetupDataPath_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#IsochronousStream_SetupDataPath_Result data-text="IsochronousStream_SetupDataPath_Result"}
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=104)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="IsochronousStream_SetupDataPath_Result.response">
+<td><h3 id="IsochronousStream_SetupDataPath_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#IsochronousStream_SetupDataPath_Response'>IsochronousStream_SetupDataPath_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="IsochronousStream_SetupDataPath_Result.err">
+<td><h3 id="IsochronousStream_SetupDataPath_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="IsochronousStream_SetupDataPath_Result.framework_err">
+<td><h3 id="IsochronousStream_SetupDataPath_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### Peripheral_Advertise_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Peripheral_Advertise_Result data-text="Peripheral_Advertise_Result"}
 *Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=145)*
