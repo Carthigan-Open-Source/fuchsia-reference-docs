@@ -1362,7 +1362,7 @@ advertising.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
-            <td><p>Maximum time, in microseconds, for transmission of PDUs of all CISes in a CIG event.
+            <td><p>Maximum time for transmission of PDUs of all CISes in a CIG event.
 In the range [234, 8388607] microseconds.</p>
 <p>This field is always present.</p>
 </td>
@@ -1373,7 +1373,7 @@ In the range [234, 8388607] microseconds.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
-            <td><p>The maximum time, in microseconds, for transmission of PDUs of the specified CIS in a CIG
+            <td><p>The maximum time for transmission of PDUs of the specified CIS in a CIG
 event. In the range [234, 8388607] microseconds.</p>
 <p>This field is always present.</p>
 </td>
