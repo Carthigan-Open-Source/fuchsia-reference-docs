@@ -41,7 +41,6 @@ __Subcommands__ | &nbsp;
 | [debug](#debug) | Start a debugging session.
 | [doctor](#doctor) | Run common checks for the ffx tool and host environment
 | [driver](#driver) | Support driver development workflows
-| [efi](#efi) | Manipulate efi partition
 | [emu](#emu) | Start and manage Fuchsia emulators.
 | [fuzz](#fuzz) | Start and manage fuzzers.
 | [inspect](#inspect) | Query component nodes exposed via the Inspect API.
@@ -3658,61 +3657,6 @@ __Examples__
 __Errors__ | &nbsp;
 ----------- | ------
 | 1 | Failed to connect to the driver development service
-
-
-## efi
-
-Manipulate efi partition
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx efi [subcommand...]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-__Subcommands__ | &nbsp;
------------ | ------
-| [create](#create) | Creates efi partition, copies zircon.bin, bootdata.bin, EFI/BOOT/BOOTX64.EFI, zedboot.bin, etc...
-
-
-
-
-
-
-
-
-### create
-
-Creates efi partition, copies zircon.bin, bootdata.bin, EFI/BOOT/BOOTX64.EFI, zedboot.bin, etc...
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx efi create -o <output> [--zircon <zircon>] [--bootdata <bootdata>] [--efi-bootloader <efi-bootloader>] [--zedboot <zedboot>] [--cmdline <cmdline>]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-| <nobr>-o, --output</nobr> | target file/disk to write EFI partition to
-| <nobr>--zircon</nobr> | optional path to source file for zircon.bin
-| <nobr>--bootdata</nobr> | optional path to source file for bootdata.bin
-| <nobr>--efi-bootloader</nobr> | optional path to source file for EFI/BOOT/BOOTX64.EFI
-| <nobr>--zedboot</nobr> | optional path to a source file for zedboot.bin
-| <nobr>--cmdline</nobr> | optional bootloader cmdline file
-
-
-
-
-
-
-
-
 
 
 ## emu
