@@ -2840,15 +2840,6 @@ drivers_documentation:
   - USB
   families: []
   manufacturer: AMLogic
-  models: []
-  name: aml-usb-crg-phy-v2
-  path: //src/devices/usb/drivers/aml-usb-crg-phy-v2
-  short_description: AMLogic USB PHY driver
-  supported_system_configurations: []
-- areas:
-  - USB
-  families: []
-  manufacturer: AMLogic
   models:
   - A311D
   name: aml-usb-phy
