@@ -262,7 +262,7 @@ a dependent of this power domain.</p>
 </table>
 
 ## PowerTokenProvider {#PowerTokenProvider}
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=87)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=99)*
 
 
 ### GetToken {#PowerTokenProvider.GetToken}
@@ -392,7 +392,7 @@ power element this token is associated with.</p>
 &lt;EMPTY&gt;
 
 ### PowerTokenProvider_GetToken_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerTokenProvider_GetToken_Response data-text="PowerTokenProvider_GetToken_Response"}
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=91)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=103)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -455,6 +455,35 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### SagElement [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SagElement data-text="SagElement"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=86)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="SagElement.EXECUTION_STATE">
+<td><h3 id="SagElement.EXECUTION_STATE" class="add-link hide-from-toc">EXECUTION_STATE</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="SagElement.EXECUTION_RESUME_LATENCY">
+<td><h3 id="SagElement.EXECUTION_RESUME_LATENCY" class="add-link hide-from-toc">EXECUTION_RESUME_LATENCY</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="SagElement.WAKE_HANDLING">
+<td><h3 id="SagElement.WAKE_HANDLING" class="add-link hide-from-toc">WAKE_HANDLING</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="SagElement.APPLICATION_ACTIVITY">
+<td><h3 id="SagElement.APPLICATION_ACTIVITY" class="add-link hide-from-toc">APPLICATION_ACTIVITY</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+</table>
+
 
 ## **TABLES**
 
@@ -471,7 +500,7 @@ Type: <code>uint32</code>
 <td><h3 id="LevelTuple.child_level" class="add-link hide-from-toc">1</h3></td>
             <td><code>child_level</code></td>
             <td>
-                <code>uint16</code>
+                <code>uint8</code>
             </td>
             <td></td>
         </tr>
@@ -479,7 +508,7 @@ Type: <code>uint32</code>
 <td><h3 id="LevelTuple.parent_level" class="add-link hide-from-toc">2</h3></td>
             <td><code>parent_level</code></td>
             <td>
-                <code>uint16</code>
+                <code>uint8</code>
             </td>
             <td></td>
         </tr>
@@ -510,7 +539,7 @@ Type: <code>uint32</code>
 <td><h3 id="PowerDependency.parent" class="add-link hide-from-toc">2</h3></td>
             <td><code>parent</code></td>
             <td>
-                <code>string[63]</code>
+                <code><a class='link' href='#ParentElement'>ParentElement</a></code>
             </td>
             <td></td>
         </tr>
@@ -603,7 +632,7 @@ debugging.
 <td><h3 id="PowerLevel.level" class="add-link hide-from-toc">1</h3></td>
             <td><code>level</code></td>
             <td>
-                <code>uint16</code>
+                <code>uint8</code>
             </td>
             <td></td>
         </tr>
@@ -639,7 +668,7 @@ debugging.
 <td><h3 id="Transition.target_level" class="add-link hide-from-toc">1</h3></td>
             <td><code>target_level</code></td>
             <td>
-                <code>uint16</code>
+                <code>uint8</code>
             </td>
             <td></td>
         </tr>
@@ -832,8 +861,30 @@ debugging.
         </tr>
 </table>
 
+### ParentElement [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ParentElement data-text="ParentElement"}
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=93)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ParentElement.name">
+<td><h3 id="ParentElement.name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[63]</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ParentElement.sag">
+<td><h3 id="ParentElement.sag" class="add-link hide-from-toc">2</h3></td>
+            <td><code>sag</code></td>
+            <td>
+                <code><a class='link' href='#SagElement'>SagElement</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### PowerTokenProvider_GetToken_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerTokenProvider_GetToken_Result data-text="PowerTokenProvider_GetToken_Result"}
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=91)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=103)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PowerTokenProvider_GetToken_Result.response">
@@ -909,11 +960,11 @@ enough.</p>
 
 ### PowerTokenService {#PowerTokenService data-text="PowerTokenService"}
 
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=98)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=110)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="token_provider">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=99">token_provider</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=111">token_provider</a></td>
             <td>
                 <code>fuchsia.hardware.power/PowerTokenProvider</code>
             </td>
