@@ -52,7 +52,7 @@ Global fx options: fx [OPTION]  ...
             (default=enabled, current=enabled)
             Use the old Dart implementation of fx test rather than the new Python one.
       foreground_repo_server
-            (default=disabled, current=disabled)
+            (default=enabled, current=enabled)
             Run repository server and device registration as a foreground process,
             using 'ffx repository serve'
 ```
