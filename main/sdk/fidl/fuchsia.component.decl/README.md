@@ -3082,6 +3082,16 @@ capability is not provided. If set to <code>optional</code>, the component can
 handle the capability's absence.</p>
 </td>
         </tr>
+        <tr id="UseConfiguration.type">
+<td><h3 id="UseConfiguration.type" class="add-link hide-from-toc">5</h3></td>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#ConfigType'>ConfigType</a></code>
+            </td>
+            <td><p>(Required) The type of this config value. If <code>target_name</code> matches a
+key in the <code>config</code> schema, then this type must match that type.</p>
+</td>
+        </tr>
 </table>
 
 ### UseDirectory  {#UseDirectory data-text="UseDirectory"}
