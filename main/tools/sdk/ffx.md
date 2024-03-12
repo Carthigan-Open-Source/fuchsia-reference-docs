@@ -12246,7 +12246,7 @@ Publish packages.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx repository publish [--signing-keys <signing-keys>] [--trusted-keys <trusted-keys>] [--trusted-root <trusted-root>] [--package <package...>] [--package-list <package-list...>] [--package-archive <package-archive...>] [--time-versioning] [--metadata-current-time <metadata-current-time>] [--refresh-root] [--clean] [--depfile <depfile>] [--copy-mode <copy-mode>] [--delivery-blob-type <delivery-blob-type>] [--watch] [--ignore-missing-packages] [--blob-manifest <blob-manifest>] [--blob-repo-dir <blob-repo-dir>] repo_path
+Usage:  ffx repository publish [--signing-keys <signing-keys>] [--trusted-keys <trusted-keys>] [--trusted-root <trusted-root>] [--package <package...>] [--package-list <package-list...>] [--package-archive <package-archive...>] [--product-bundle <product-bundle...>] [--time-versioning] [--metadata-current-time <metadata-current-time>] [--refresh-root] [--clean] [--depfile <depfile>] [--copy-mode <copy-mode>] [--delivery-blob-type <delivery-blob-type>] [--watch] [--ignore-missing-packages] [--blob-manifest <blob-manifest>] [--blob-repo-dir <blob-repo-dir>] repo_path
 
 ```
 
@@ -12259,6 +12259,7 @@ __Options__ | &nbsp;
 | <nobr>--package</nobr> | path to a package manifest
 | <nobr>--package-list</nobr> | path to a packages list manifest
 | <nobr>--package-archive</nobr> | path to a package archive
+| <nobr>--product-bundle</nobr> | path to a product bundle
 | <nobr>--time-versioning</nobr> | set repository version based on time rather than monotonically increasing version
 | <nobr>--metadata-current-time</nobr> | the RFC 3339 time used to see if metadata has expired, and when new metadata should expire (default uses the current time)
 | <nobr>--refresh-root</nobr> | generate a new root metadata along side all the other metadata
