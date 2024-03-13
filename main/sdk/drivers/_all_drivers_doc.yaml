@@ -109,18 +109,6 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: bt-host
-  path: //src/connectivity/bluetooth/core/bt-host
-  short_description: Bluetooth HCI driver
-  supported_system_configurations: []
-- areas:
-  - Bluetooth
-  - Connectivity
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
   name: bt-hci-passthrough
   path: //src/connectivity/bluetooth/hci/passthrough
   short_description: Bluetooth HCI transport passthrough driver
