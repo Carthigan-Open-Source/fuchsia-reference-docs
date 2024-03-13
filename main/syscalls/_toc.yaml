@@ -55,6 +55,16 @@ toc:
     path: /reference/syscalls/thread_start.md
   - title: "zx_thread_write_state"
     path: /reference/syscalls/thread_write_state.md
+- title: "Thread Sampling"
+  section:
+  - title: "zx_sampler_attach"
+    path: /reference/syscalls/sampler_attach.md
+  - title: "zx_sampler_create"
+    path: /reference/syscalls/sampler_create.md
+  - title: "zx_sampler_start"
+    path: /reference/syscalls/sampler_start.md
+  - title: "zx_sampler_stop"
+    path: /reference/syscalls/sampler_stop.md
 - title: "IO Buffers"
   section:
   - title: "zx_iob_create"

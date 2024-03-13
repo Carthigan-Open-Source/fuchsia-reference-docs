@@ -32,6 +32,13 @@
 * [thread_start](thread_start.md) - Start execution on a thread.
 * [thread_write_state](thread_write_state.md) - Write one aspect of thread state.
 
+## Thread Sampling
+
+* [sampler_attach](sampler_attach.md) - Configure a thread to have its stack periodically sampled and written to
+* [sampler_create](sampler_create.md) - Create a sampler session, returning an IOBuffer containing a buffer allocated for each
+* [sampler_start](sampler_start.md) - Begin sampling to the provided IOBuffer.
+* [sampler_stop](sampler_stop.md) - Stop writing samples to the provided IOBuffer.
+
 ## IO Buffers
 
 * [iob_create](iob_create.md) - Create an IOBuffer with a set of options.
