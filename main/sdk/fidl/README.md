@@ -30,7 +30,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.audio.controller/index">fuchsia.audio.controller</a></td>
-    <td> This library contains protocols used by the `ffx audio` tool only.
+    <td> This library contains protocols used by the `ffx audio` tool.
 </td>
 </tr>
 <tr>

@@ -3,14 +3,14 @@
 [TOC]
 # fuchsia.audio.controller
 
-<p>This library contains protocols used by the <code>ffx audio</code> tool only.</p>
+<p>This library contains protocols used by the <code>ffx audio</code> tool.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 ## **PROTOCOLS**
 
 ## DeviceControl {#DeviceControl}
-*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=85)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=83)*
 <p>Enumerate, query, and control audio devices from clients.</p>
 
 
@@ -100,13 +100,13 @@
 </table>
 
 ## Player {#Player}
-*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=54)*
+*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=11)*
 
 
 ### Play {#Player.Play}
 
-<p>Plays audio data from socket on either an <code>AudioRenderer</code> or on device ring buffer.
-Return when all bytes have been read from the socket.</p>
+<p>Read audio data from a socket in WAV format and play it to a destination.</p>
+<p>Returns when all bytes have been read from the socket.</p>
 
 
 
@@ -136,13 +136,13 @@ Return when all bytes have been read from the socket.</p>
 </table>
 
 ## RecordCanceler {#RecordCanceler}
-*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=46)*
-<p>Cancels an RecordRequest.</p>
+*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=11)*
+<p>Cancels a <code>Recorder.Record</code> request.</p>
 
 
 ### Cancel {#RecordCanceler.Cancel}
 
-<p>Finish sending audio data back to the client.</p>
+<p>Stop recording and writing data on the output socket.</p>
 
 
 
@@ -164,13 +164,12 @@ Return when all bytes have been read from the socket.</p>
 </table>
 
 ## Recorder {#Recorder}
-*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=52)*
+*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=17)*
 
 
 ### Record {#Recorder.Record}
 
-<p>Records audio data from either an <code>AudioCapturer</code> or device ring buffer.
-Returns sockets containing audio data and errors back to host.</p>
+<p>Record audio data and write it to a socket in WAV format.</p>
 
 
 
@@ -203,7 +202,7 @@ Returns sockets containing audio data and errors back to host.</p>
 ## **STRUCTS**
 
 ### DeviceControl_DeviceSetGainState_Response  {#DeviceControl_DeviceSetGainState_Response data-text="DeviceControl_DeviceSetGainState_Response"}
-*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=120)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=117)*
 
 &lt;EMPTY&gt;
 
@@ -213,12 +212,12 @@ Returns sockets containing audio data and errors back to host.</p>
 &lt;EMPTY&gt;
 
 ### Loopback  {#Loopback data-text="Loopback"}
-*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=16)*
+*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=45)*
 
 &lt;EMPTY&gt;
 
 ### RecordCanceler_Cancel_Response  {#RecordCanceler_Cancel_Response data-text="RecordCanceler_Cancel_Response"}
-*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=48)*
+*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=13)*
 
 &lt;EMPTY&gt;
 
@@ -228,7 +227,7 @@ Returns sockets containing audio data and errors back to host.</p>
 &lt;EMPTY&gt;
 
 ### UltrasoundCapturer  {#UltrasoundCapturer data-text="UltrasoundCapturer"}
-*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=28)*
+*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=41)*
 
 &lt;EMPTY&gt;
 
@@ -296,7 +295,7 @@ Client can retry this request.</p>
 ### CompositeDeviceInfo  {#CompositeDeviceInfo data-text="CompositeDeviceInfo"}
 
 
-*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=50)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=48)*
 <p>Information about a device that supports the fuchsia.hardware.audio/Composite protocol.</p>
 
 <table>
@@ -334,8 +333,7 @@ Client can retry this request.</p>
 ### CustomClockConfig  {#CustomClockConfig data-text="CustomClockConfig"}
 
 
-*Defined in [fuchsia.audio.controller/settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/settings.fidl;l=34)*
-<p>Configuration for the custom reference clock passed to an <code>AudioRenderer</code> or <code>AudioCapturer</code>.</p>
+*Defined in [fuchsia.audio.controller/settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/settings.fidl;l=30)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -345,12 +343,11 @@ Client can retry this request.</p>
             <td>
                 <code>int32</code>
             </td>
-            <td><p>Frequency rate adjustment to a clone of the system monotonic clock.
-Given in parts per million relative to the system monotonic rate.
-Must fall within [ZX_CLOCK_UPDATE_MIN_RATE_ADJUST, ZX_CLOCK_UPDATE_MAX_RATE_ADJUST].
-For more info, see <code>zx_clock_update</code>. If not specified, use the reference clock's
-default rate.</p>
-<p>Optional.</p>
+            <td><p>Frequency rate adjustment to a clone of the system monotonic clock,
+in parts per million relative to the system monotonic rate.</p>
+<p>Must fall within [ZX_CLOCK_UPDATE_MIN_RATE_ADJUST, ZX_CLOCK_UPDATE_MAX_RATE_ADJUST].
+For more info, see <code>zx_clock_update</code>.</p>
+<p>Optional. If not specified, the reference clock's default rate is used.</p>
 </td>
         </tr>
         <tr id="CustomClockConfig.offset">
@@ -360,8 +357,8 @@ default rate.</p>
                 <code>int32</code>
             </td>
             <td><p>Starting delta between the reference clock passed to AudioRenderer or Capturer
-and the system monotonic clock. If not specified, do not adjust reference clock offset.</p>
-<p>Optional.</p>
+and the system monotonic clock.</p>
+<p>Optional. If not specified, the reference clock offset is unchanged.</p>
 </td>
         </tr>
 </table>
@@ -369,7 +366,7 @@ and the system monotonic clock. If not specified, do not adjust reference clock 
 ### DeviceControlDeviceSetGainStateRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceControlDeviceSetGainStateRequest data-text="DeviceControlDeviceSetGainStateRequest"}
 
 
-*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=110)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=107)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -398,7 +395,7 @@ and the system monotonic clock. If not specified, do not adjust reference clock 
 ### DeviceControlGetDeviceInfoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceControlGetDeviceInfoRequest data-text="DeviceControlGetDeviceInfoRequest"}
 
 
-*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=96)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=93)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -418,7 +415,7 @@ whether it is an input or output device.</p>
 ### DeviceControl_GetDeviceInfo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceControl_GetDeviceInfo_Response data-text="DeviceControl_GetDeviceInfo_Response"}
 
 
-*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=102)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=99)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -437,7 +434,7 @@ whether it is an input or output device.</p>
 ### DeviceControl_ListDevices_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceControl_ListDevices_Response data-text="DeviceControl_ListDevices_Response"}
 
 
-*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=88)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=85)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -456,7 +453,7 @@ whether it is an input or output device.</p>
 ### DeviceSelector  {#DeviceSelector data-text="DeviceSelector"}
 
 
-*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=67)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=64)*
 <p>Identifies which device to retrieve information about.</p>
 
 <table>
@@ -487,7 +484,8 @@ whether it is an input or output device.</p>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.audio/'>fuchsia.hardware.audio</a>/<a class='link' href='../fuchsia.hardware.audio/#DeviceType'>DeviceType</a></code>
             </td>
-            <td><p>Device type. If not specified, defaults to StreamConfig.</p>
+            <td><p>Device type.</p>
+<p>Optional. If not specified, defaults to StreamConfig.</p>
 </td>
         </tr>
 </table>
@@ -525,7 +523,7 @@ whether it is an input or output device.</p>
 ### PlayerPlayRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PlayerPlayRequest data-text="PlayerPlayRequest"}
 
 
-*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=57)*
+*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=15)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -535,7 +533,8 @@ whether it is an input or output device.</p>
             <td>
                 <code>handle&lt;socket&gt;</code>
             </td>
-            <td><p>Socket for the client to send audio data. Should transmit entire file in WAV format.</p>
+            <td><p>Socket for the client to send audio data in WAV format.</p>
+<p>The client should transmit an entire file, then close the socket.</p>
 <p>Required.</p>
 </td>
         </tr>
@@ -545,7 +544,7 @@ whether it is an input or output device.</p>
             <td>
                 <code><a class='link' href='#PlayDestination'>PlayDestination</a></code>
             </td>
-            <td><p>Play on device ring buffer or AudioRenderer.</p>
+            <td><p>The destination to which to play the audio.</p>
 <p>Required.</p>
 </td>
         </tr>
@@ -565,7 +564,7 @@ processing enabled.</p>
 ### Player_Play_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Player_Play_Response data-text="Player_Play_Response"}
 
 
-*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=73)*
+*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=66)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -583,7 +582,7 @@ processing enabled.</p>
 ### RecorderRecordRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RecorderRecordRequest data-text="RecorderRecordRequest"}
 
 
-*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=55)*
+*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=19)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -593,7 +592,7 @@ processing enabled.</p>
             <td>
                 <code><a class='link' href='#RecordSource'>RecordSource</a></code>
             </td>
-            <td><p>Record from <code>AudioCapturer</code> or ring buffer.</p>
+            <td><p>The source from which to record the audio.</p>
 <p>Required.</p>
 </td>
         </tr>
@@ -603,7 +602,7 @@ processing enabled.</p>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioStreamType'>AudioStreamType</a></code>
             </td>
-            <td><p>Streamtype.</p>
+            <td><p>The stream format in which to record the audio.</p>
 <p>Required.</p>
 </td>
         </tr>
@@ -613,9 +612,10 @@ processing enabled.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
-            <td><p>Duration in nanoseconds to record audio data. If not specified, daemon will send
-data back to ffx client until it receives a stop signal following a keypress.
-If present, the record request is still cancelable via handle below.</p>
+            <td><p>Duration in nanoseconds to record audio data.</p>
+<p>If not specified, <code>Recorder</code> will record and write data to the
+socket until it receives a stop signal on <code>canceler</code>.</p>
+<p>If present, the record request is still cancelable via <code>canceler</code>.</p>
 <p>Optional.</p>
 </td>
         </tr>
@@ -625,7 +625,7 @@ If present, the record request is still cancelable via handle below.</p>
             <td>
                 <code>server_end&lt;<a class='link' href='#RecordCanceler'>RecordCanceler</a>&gt;</code>
             </td>
-            <td><p>Handle to signal when to stop sending data back to ffx client.</p>
+            <td><p>Handle to signal when to stop sending data back to the client.</p>
 <p>Required.</p>
 </td>
         </tr>
@@ -635,7 +635,8 @@ If present, the record request is still cancelable via handle below.</p>
             <td>
                 <code><a class='link' href='#GainSettings'>GainSettings</a></code>
             </td>
-            <td><p>Record gain settings. If not specified, AudioCapturer's defaults will apply.</p>
+            <td><p>Record gain settings.</p>
+<p>Only used for the <code>capturer</code> and <code>loopback</code> sources.</p>
 <p>Optional.</p>
 </td>
         </tr>
@@ -645,8 +646,9 @@ If present, the record request is still cancelable via handle below.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>Buffer size. If not specified, allocate enough to hold one second of audio data.</p>
-<p>Optional.</p>
+            <td><p>Buffer size.</p>
+<p>Optional. If not specified, defaults to a size that is enough to
+hold one second of audio data.</p>
 </td>
         </tr>
         <tr id="RecorderRecordRequest.wav_data">
@@ -655,7 +657,8 @@ If present, the record request is still cancelable via handle below.</p>
             <td>
                 <code>handle&lt;socket&gt;</code>
             </td>
-            <td><p>Sink for audio data in the form of a complete WAV file.</p>
+            <td><p>Sink for audio data.</p>
+<p>The captured data here will be written here as a complete WAV file.</p>
 <p>Required.</p>
 </td>
         </tr>
@@ -664,7 +667,7 @@ If present, the record request is still cancelable via handle below.</p>
 ### Recorder_Record_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Recorder_Record_Response data-text="Recorder_Record_Response"}
 
 
-*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=92)*
+*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=90)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -674,7 +677,7 @@ If present, the record request is still cancelable via handle below.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>Total number of bytes read from source.</p>
+            <td><p>Total number of bytes read from the source.</p>
 </td>
         </tr>
         <tr id="Recorder_Record_Response.packets_processed">
@@ -683,7 +686,7 @@ If present, the record request is still cancelable via handle below.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>If applicable, number of packets read from an AudioCapturer.</p>
+            <td><p>If applicable, number of packets read from an <code>AudioCapturer</code>.</p>
 </td>
         </tr>
         <tr id="Recorder_Record_Response.late_wakeups">
@@ -692,7 +695,9 @@ If present, the record request is still cancelable via handle below.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>If applicable, number late wakeups.</p>
+            <td><p>If applicable, number of times the capturer woke up too late to
+read valid data from the device.</p>
+<p>If this is non-zero, some data was lost and replaced with silence.</p>
 </td>
         </tr>
 </table>
@@ -700,8 +705,7 @@ If present, the record request is still cancelable via handle below.</p>
 ### StandardCapturerConfig  {#StandardCapturerConfig data-text="StandardCapturerConfig"}
 
 
-*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=32)*
-<p>Configuration parameters for creating an <code>AudioCapturer</code> for the standard frequency range.</p>
+*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=27)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -721,9 +725,9 @@ If present, the record request is still cancelable via handle below.</p>
             <td>
                 <code><a class='link' href='#ClockType'>ClockType</a></code>
             </td>
-            <td><p>The reference clock type used by the stream. If unspecified, use the default
-reference clock provided by the capturer.</p>
-<p>Optional.</p>
+            <td><p>The reference clock type used by the stream.</p>
+<p>Optional. If not specified, the default reference clock
+provided by the capturer is used.</p>
 </td>
         </tr>
 </table>
@@ -731,8 +735,7 @@ reference clock provided by the capturer.</p>
 ### StandardRendererConfig  {#StandardRendererConfig data-text="StandardRendererConfig"}
 
 
-*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=29)*
-<p>Configuration parameters for creating an <code>AudioRenderer</code> for the standard frequency range.</p>
+*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=30)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -752,9 +755,9 @@ reference clock provided by the capturer.</p>
             <td>
                 <code><a class='link' href='#ClockType'>ClockType</a></code>
             </td>
-            <td><p>The reference clock type used by the stream. If unspecified, use the default
-reference clock provided by the renderer.</p>
-<p>Optional.</p>
+            <td><p>The reference clock type used by the stream.</p>
+<p>Optional. If not specified, the default reference clock
+provided by the renderer is used.</p>
 </td>
         </tr>
         <tr id="StandardRendererConfig.packet_count">
@@ -763,8 +766,8 @@ reference clock provided by the renderer.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>How many packets to use when sending data to an <code>AudioRenderer</code>.
-Optional. If not specified, AudioDaemon will use four packets.</p>
+            <td><p>How many packets to use when sending data to the <code>AudioRenderer</code>.</p>
+<p>Optional. If not specified, defaults to four packets.</p>
 </td>
         </tr>
 </table>
@@ -772,7 +775,7 @@ Optional. If not specified, AudioDaemon will use four packets.</p>
 ### StreamConfigDeviceInfo  {#StreamConfigDeviceInfo data-text="StreamConfigDeviceInfo"}
 
 
-*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=26)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=24)*
 <p>Information about a device that supports the fuchsia.hardware.audio/StreamConfig protocol.</p>
 
 <table>
@@ -822,8 +825,7 @@ Optional. If not specified, AudioDaemon will use four packets.</p>
 ### UltrasoundRendererConfig  {#UltrasoundRendererConfig data-text="UltrasoundRendererConfig"}
 
 
-*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=47)*
-<p>Configuration parameters for creating an <code>AudioRenderer</code> for the standard frequency range.</p>
+*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=49)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -833,8 +835,8 @@ Optional. If not specified, AudioDaemon will use four packets.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>How many packets to use when sending data to an <code>AudioRenderer</code>.
-Optional. If not specified, AudioDaemon will use four packets.</p>
+            <td><p>How many packets to use when sending data to the <code>AudioRenderer</code>.</p>
+<p>Optional. If not specified, defaults to four packets.</p>
 </td>
         </tr>
 </table>
@@ -843,8 +845,7 @@ Optional. If not specified, AudioDaemon will use four packets.</p>
 ## **UNIONS**
 
 ### CapturerConfig [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CapturerConfig data-text="CapturerConfig"}
-*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=23)*
-<p>Selection of the frequency range than an <code>AudioCapturer</code> can read.</p>
+*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=25)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="CapturerConfig.standard_capturer">
@@ -853,7 +854,7 @@ Optional. If not specified, AudioDaemon will use four packets.</p>
             <td>
                 <code><a class='link' href='#StandardCapturerConfig'>StandardCapturerConfig</a></code>
             </td>
-            <td><p>AudioCapturer for standard frequencies.</p>
+            <td><p><code>AudioCapturer</code> for standard frequencies.</p>
 </td>
         </tr>
         <tr id="CapturerConfig.ultrasound_capturer">
@@ -862,7 +863,7 @@ Optional. If not specified, AudioDaemon will use four packets.</p>
             <td>
                 <code><a class='link' href='#UltrasoundCapturer'>UltrasoundCapturer</a></code>
             </td>
-            <td><p>AudioCapturer for ultrasonic frequencies.</p>
+            <td><p><code>AudioCapturer</code> for ultrasonic frequencies.</p>
 </td>
         </tr>
 </table>
@@ -903,7 +904,7 @@ monotonic clock.</p>
 </table>
 
 ### DeviceControl_DeviceSetGainState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DeviceControl_DeviceSetGainState_Result data-text="DeviceControl_DeviceSetGainState_Result"}
-*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=120)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=117)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DeviceControl_DeviceSetGainState_Result.response">
@@ -933,7 +934,7 @@ monotonic clock.</p>
 </table>
 
 ### DeviceControl_GetDeviceInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceControl_GetDeviceInfo_Result data-text="DeviceControl_GetDeviceInfo_Result"}
-*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=102)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=99)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DeviceControl_GetDeviceInfo_Result.response">
@@ -963,7 +964,7 @@ monotonic clock.</p>
 </table>
 
 ### DeviceControl_ListDevices_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceControl_ListDevices_Result data-text="DeviceControl_ListDevices_Result"}
-*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=88)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=85)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DeviceControl_ListDevices_Result.response">
@@ -993,7 +994,7 @@ monotonic clock.</p>
 </table>
 
 ### DeviceInfo [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DeviceInfo data-text="DeviceInfo"}
-*Defined in [fuchsia.audio.controller/audio_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=17)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=15)*
 <p>Information about a device.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -1018,8 +1019,7 @@ monotonic clock.</p>
 </table>
 
 ### PlayDestination [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PlayDestination data-text="PlayDestination"}
-*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=11)*
-<p>Where to output audio data supplied by an ffx client.</p>
+*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=26)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PlayDestination.renderer">
@@ -1037,13 +1037,13 @@ monotonic clock.</p>
             <td>
                 <code><a class='link' href='#DeviceSelector'>DeviceSelector</a></code>
             </td>
-            <td><p>Write audio data directly to a device ring buffer.</p>
+            <td><p>A device ring buffer.</p>
 </td>
         </tr>
 </table>
 
 ### Player_Play_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Player_Play_Result data-text="Player_Play_Result"}
-*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=73)*
+*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=66)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Player_Play_Result.response">
@@ -1073,7 +1073,7 @@ monotonic clock.</p>
 </table>
 
 ### RecordCanceler_Cancel_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RecordCanceler_Cancel_Result data-text="RecordCanceler_Cancel_Result"}
-*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=48)*
+*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=13)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RecordCanceler_Cancel_Result.response">
@@ -1095,8 +1095,7 @@ monotonic clock.</p>
 </table>
 
 ### RecordSource [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RecordSource data-text="RecordSource"}
-*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=11)*
-<p>Where to read audio data from to send back to an ffx client.</p>
+*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=23)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RecordSource.capturer">
@@ -1105,7 +1104,7 @@ monotonic clock.</p>
             <td>
                 <code><a class='link' href='#CapturerConfig'>CapturerConfig</a></code>
             </td>
-            <td><p>Create an audio_core <code>AudioCapturer</code> and record audio data from it.</p>
+            <td><p>An audio_core <code>AudioCapturer</code> protocol connection.</p>
 </td>
         </tr>
         <tr id="RecordSource.loopback">
@@ -1114,7 +1113,7 @@ monotonic clock.</p>
             <td>
                 <code><a class='link' href='#Loopback'>Loopback</a></code>
             </td>
-            <td><p>Create an audio_core <code>AudioCapturer</code> with loopback and record audio data from it.</p>
+            <td><p>An audio_core <code>AudioCapturer</code> protocol connection with loopback enabled.</p>
 </td>
         </tr>
         <tr id="RecordSource.device_ring_buffer">
@@ -1123,13 +1122,13 @@ monotonic clock.</p>
             <td>
                 <code><a class='link' href='#DeviceSelector'>DeviceSelector</a></code>
             </td>
-            <td><p>Raad audio data directly from a device ring buffer.</p>
+            <td><p>A device ring buffer.</p>
 </td>
         </tr>
 </table>
 
 ### Recorder_Record_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Recorder_Record_Result data-text="Recorder_Record_Result"}
-*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=92)*
+*Defined in [fuchsia.audio.controller/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/record.fidl;l=90)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Recorder_Record_Result.response">
@@ -1159,8 +1158,7 @@ monotonic clock.</p>
 </table>
 
 ### RendererConfig [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RendererConfig data-text="RendererConfig"}
-*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=20)*
-<p>Selection of the frequency range than an <code>AudioRenderer</code> can write.</p>
+*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=28)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RendererConfig.standard_renderer">
@@ -1190,7 +1188,7 @@ monotonic clock.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_COUNT_DEVICES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/audio_proxy.fidl;l=14">MAX_COUNT_DEVICES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=12">MAX_COUNT_DEVICES</a></td>
                 <td>
                     <code>256</code>
                 </td>
