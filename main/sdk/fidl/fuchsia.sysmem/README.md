@@ -111,6 +111,35 @@ with their own BufferCollection channel to the logical BufferCollection.</p>
 </table>
 
 
+### ConnectToSysmem2Allocator {#Allocator.ConnectToSysmem2Allocator}
+
+<p>This allows creating a sysmem2 <code>Allocator</code> given a sysmem(1)
+<code>Allocator</code>.</p>
+<p>This is mainly useful in situations where library code is handed a
+sysmem(1) allocator, but the library code has been updated to use
+sysmem2. Typically the library will provide a way to pass in a sysmem2
+<code>Allocator</code> instead, but client code isn't always in the same repo, so
+this message allows the library to still accept the sysmem(1) Allocator
+temporarily.</p>
+<p>The info set via <code>SetDebugClientInfo</code> (if any) is copied to the sysmem2
+<code>Allocator</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Allocator.ConnectToSysmem2Allocator_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>allocator_request</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
 ### SetDebugClientInfo {#Allocator.SetDebugClientInfo}
 
 <p>Set information about the current client that can be used by sysmem to
