@@ -34,11 +34,6 @@ __SUBCOMMANDS:__
 
   host              Remotely forwards a target from your local host to a remote
                     one.
-  self-update       Perform a self-update. This assumes that your machine both
-                    has the cipd binary available in your $PATH and that there
-                    is a file named funnel-cipd-manifest in the same directory
-                    that the `funnel` tool resides in, which is a valid
-                    cipd-manifest
   cleanup-remote-host
                     Cleans up a remote host's connections. This will ssh to the
                     provided remote host and look for sshd processes that are
@@ -127,27 +122,6 @@ __OPTIONS:__
                     target.
   -w, --wait-for-target-time
                     time to wait to discover targets.
-  --help            display usage information
-
-
-```
-
-## self-update
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: funnel self-update
-
-Perform a self-update. This assumes that your machine both has the cipd binary available in your $PATH and that there is a file named funnel-cipd-manifest in the same directory that the `funnel` tool resides in, which is a valid cipd-manifest
-
-
-```
-
-__OPTIONS:__
-
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
   --help            display usage information
 
 
