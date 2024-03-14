@@ -25,9 +25,17 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.audio/index">fuchsia.audio</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.audio.controller/index">fuchsia.audio.controller</a></td>
     <td> This library contains protocols used by the `ffx audio` tool only.
 </td>
+</tr>
+<tr>
+    <td><a href="fuchsia.audio.device/index">fuchsia.audio.device</a></td>
+    <td></td>
 </tr>
 <tr>
     <td><a href="fuchsia.audio.effects/index">fuchsia.audio.effects</a></td>
@@ -221,6 +229,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.driver.test/index">fuchsia.driver.test</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.drm/index">fuchsia.drm</a></td>
     <td></td>
 </tr>
 <tr>
@@ -443,6 +455,10 @@
 <tr>
     <td><a href="fuchsia.media.target/index">fuchsia.media.target</a></td>
     <td> A library of protocols for routing media between devices.</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.media2/index">fuchsia.media2</a></td>
+    <td></td>
 </tr>
 <tr>
     <td><a href="fuchsia.mediacodec/index">fuchsia.mediacodec</a></td>

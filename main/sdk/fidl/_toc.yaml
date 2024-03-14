@@ -20,8 +20,14 @@ toc:
   - title: fuchsia.accessibility.virtualkeyboard
     path: /reference/fidl/fuchsia.accessibility.virtualkeyboard
     version_added: "7"
+  - title: fuchsia.audio
+    path: /reference/fidl/fuchsia.audio
+    version_added: "HEAD"
   - title: fuchsia.audio.controller
     path: /reference/fidl/fuchsia.audio.controller
+    version_added: "HEAD"
+  - title: fuchsia.audio.device
+    path: /reference/fidl/fuchsia.audio.device
     version_added: "HEAD"
   - title: fuchsia.audio.effects
     path: /reference/fidl/fuchsia.audio.effects
@@ -167,6 +173,9 @@ toc:
   - title: fuchsia.driver.test
     path: /reference/fidl/fuchsia.driver.test
     version_added: "7"
+  - title: fuchsia.drm
+    path: /reference/fidl/fuchsia.drm
+    version_added: "HEAD"
   - title: fuchsia.element
     path: /reference/fidl/fuchsia.element
     version_added: "7"
@@ -323,6 +332,9 @@ toc:
   - title: fuchsia.media.target
     path: /reference/fidl/fuchsia.media.target
     version_added: "7"
+  - title: fuchsia.media2
+    path: /reference/fidl/fuchsia.media2
+    version_added: "HEAD"
   - title: fuchsia.mediacodec
     path: /reference/fidl/fuchsia.mediacodec
     version_added: "7"
