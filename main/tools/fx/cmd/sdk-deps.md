@@ -6,7 +6,8 @@ List the dependencies of a target, and if dependencies are in SDK
 usage: fx sdk-deps [Options]
 
  Options:
-    -t < target> : List all the deps of this targert
+    -t < target> : List all the deps of this target
+    -d < dep> : Determine if the dependency is in SDK
 
 ```
 
