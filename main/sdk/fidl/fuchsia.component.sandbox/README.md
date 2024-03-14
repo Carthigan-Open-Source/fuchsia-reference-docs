@@ -320,6 +320,38 @@ item with the same key.</li>
         </tr>
 </table>
 
+### CreateDirectory {#Factory.CreateDirectory}
+
+<p>Creates a <a class='link' href='#Directory'>Directory</a> capability from a <a class='link' href='#client_end:fuchsia.io.Directory'>client_end:fuchsia.io.Directory</a>, and
+registers it as a sandbox capability.</p>
+
+
+
+#### Request {#Factory.CreateDirectory_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>client_end</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Factory.CreateDirectory_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Factory_CreateDirectory_Result'>Factory_CreateDirectory_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### CreateOpen {#Factory.CreateOpen}
 
 <p>Creates an <a class='link' href='#Open'>Open</a> capability that issues Open calls on
@@ -350,7 +382,15 @@ represented by the client end peer of <code>server_end</code>.</p>
 
 #### Response {#Factory.CreateOpen_Response}
 
-&lt;EMPTY&gt;
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Factory_CreateOpen_Result'>Factory_CreateOpen_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ## HandleCapability {#HandleCapability}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=16)*
@@ -584,6 +624,26 @@ represented by the client end peer of <code>server_end</code>.</p>
 
 ### Factory_CreateDictionary_Response  {#Factory_CreateDictionary_Response data-text="Factory_CreateDictionary_Response"}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=177)*
+
+&lt;EMPTY&gt;
+
+### Factory_CreateDirectory_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Factory_CreateDirectory_Response data-text="Factory_CreateDirectory_Response"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=196)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Factory_CreateDirectory_Response.capability">
+            <td><code>capability</code></td>
+            <td>
+                <code><a class='link' href='#Capability'>Capability</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Factory_CreateOpen_Response  {#Factory_CreateOpen_Response data-text="Factory_CreateOpen_Response"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=187)*
 
 &lt;EMPTY&gt;
 
@@ -971,6 +1031,66 @@ Type: <code>uint32</code>
         </tr>
         <tr id="Factory_CreateDictionary_Result.framework_err">
 <td><h3 id="Factory_CreateDictionary_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Factory_CreateDirectory_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Factory_CreateDirectory_Result data-text="Factory_CreateDirectory_Result"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=196)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Factory_CreateDirectory_Result.response">
+<td><h3 id="Factory_CreateDirectory_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Factory_CreateDirectory_Response'>Factory_CreateDirectory_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Factory_CreateDirectory_Result.">
+<td><h3 id="Factory_CreateDirectory_Result." class="add-link hide-from-toc">2</h3></td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Factory_CreateDirectory_Result.framework_err">
+<td><h3 id="Factory_CreateDirectory_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Factory_CreateOpen_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Factory_CreateOpen_Result data-text="Factory_CreateOpen_Result"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=187)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Factory_CreateOpen_Result.response">
+<td><h3 id="Factory_CreateOpen_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Factory_CreateOpen_Response'>Factory_CreateOpen_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Factory_CreateOpen_Result.">
+<td><h3 id="Factory_CreateOpen_Result." class="add-link hide-from-toc">2</h3></td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Factory_CreateOpen_Result.framework_err">
+<td><h3 id="Factory_CreateOpen_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
