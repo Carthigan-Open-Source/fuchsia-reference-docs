@@ -49,7 +49,7 @@ Global fx options: fx [OPTION]  ...
             (default=disabled, current=disabled)
             Device provisioning based on legacy fastboot instead of ffx.
       legacy_fxtest
-            (default=enabled, current=enabled)
+            (default=disabled, current=disabled)
             Use the old Dart implementation of fx test rather than the new Python one.
       foreground_repo_server
             (default=enabled, current=enabled)
