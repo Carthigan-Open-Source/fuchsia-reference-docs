@@ -343,6 +343,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.images2/index">fuchsia.images2</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.input/index">fuchsia.input</a></td>
     <td></td>
 </tr>
@@ -629,6 +633,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.sysmem/index">fuchsia.sysmem</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.sysmem2/index">fuchsia.sysmem2</a></td>
     <td></td>
 </tr>
 <tr>

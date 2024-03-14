@@ -303,6 +303,32 @@ the image may still be in use in the presentation queue.</p>
 
 ## **STRUCTS**
 
+### EncodedImage [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EncodedImage data-text="EncodedImage"}
+*Defined in [fuchsia.images/encoded_image.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/encoded_image.fidl;l=9)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="EncodedImage.vmo">
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td><p>The vmo.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="EncodedImage.size">
+            <td><code>size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The size of the image in the vmo in bytes.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ImageInfo  {#ImageInfo data-text="ImageInfo"}
 *Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=126)*
 <p>Information about a graphical image (texture) including its format and size.</p>
