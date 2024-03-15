@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Realm {#Realm}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=131)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=124)*
 <p>This protocol is for the DriverTestRealm. It is an integration test
 framework for drivers.</p>
 
@@ -125,7 +125,7 @@ the DriverTestRealm.</p>
 </table>
 
 ### Realm_Start_Response  {#Realm_Start_Response data-text="Realm_Start_Response"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=139)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=132)*
 
 &lt;EMPTY&gt;
 
@@ -185,7 +185,7 @@ Default: DriverTestRealm's package directory</p>
                 <code>string</code>
             </td>
             <td><p>The URL for the driver that will be bound to root.
-Default: fuchsia-boot:///#meta/test-parent-sys.cm
+Default: fuchsia-boot:///dtr#meta/test-parent-sys.cm
 NOTE: The test parent driver is not included by default. This must
 be included in your package to work correctly.</p>
 </td>
@@ -315,25 +315,13 @@ argument below.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
-        <tr id="RealmArgs.driver_urls">
-<td><h3 id="RealmArgs.driver_urls" class="add-link hide-from-toc">14</h3></td>
-            <td><code>driver_urls</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-            <td><p>The driver URLs to be loaded from <code>pkg</code>.
-These URLs should use the prefix fuchsia-pkg://fuchsia.com/</p>
-<p>Default: empty</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-</td>
-        </tr>
 </table>
 
 
 ## **UNIONS**
 
 ### Realm_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_Start_Result data-text="Realm_Start_Result"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=139)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=132)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_Start_Result.response">
