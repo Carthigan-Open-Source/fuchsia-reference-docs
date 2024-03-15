@@ -396,6 +396,71 @@ DDK assumes the number of attempts per packet will not exceed 255. (typically &l
         </tr>
 </table>
 
+### WlanTxStatus  {#WlanTxStatus data-text="WlanTxStatus"}
+*Defined in [fuchsia.wlan.common/history.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/history.fidl;l=105)*
+<p>TX status reports are used by the Minstrel rate selection algorithm
+Tests should use the default value in //src/connectivity/wlan/testing/hw-sim/src/lib.rs</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 13</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanTxStatus.tx_status_entry">
+            <td><code>tx_status_entry</code></td>
+            <td>
+                <code>[8]</code>
+            </td>
+            <td><p>up to 8 different tx_vector for one PPDU frame.
+WLAN_TX_VECTOR_IDX_INVALID indicates no more entries.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanTxStatus.peer_addr">
+            <td><code>peer_addr</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td><p>Destination mac address, or addr1 in packet header.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanTxStatus.result">
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#WlanTxResult'>WlanTxResult</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanTxStatusEntry  {#WlanTxStatusEntry data-text="WlanTxStatusEntry"}
+*Defined in [fuchsia.wlan.common/history.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/history.fidl;l=117)*
+<p>One entry in a WlanTxStatus report. Indicates a number of attempted transmissions on
+a particular tx vector, but does not imply successful transmission.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 13</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanTxStatusEntry.tx_vector_idx">
+            <td><code>tx_vector_idx</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanTxStatusEntry.attempts">
+            <td><code>attempts</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Number of total attempts with this specific tx vector, including successful attempts.
+DDK assumes the number of attempts per packet will not exceed 255. (typically &lt;= 8)</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### WlanWmmAccessCategoryParameters  {#WlanWmmAccessCategoryParameters data-text="WlanWmmAccessCategoryParameters"}
 *Defined in [fuchsia.wlan.common/associnfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/associnfo.fidl;l=27)*
 <p>WFA WMM v1.2, 2.2.2</p>
@@ -1204,6 +1269,15 @@ Some parameters are distinctively for Rx only, and some are Tx only.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
+</td>
+        </tr>
+        <tr id="WLAN_TX_STATUS_MAX_ENTRY">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/history.fidl;l=10">WLAN_TX_STATUS_MAX_ENTRY</a></td>
+                <td>
+                    <code>8</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 13</span></div>
 </td>
         </tr>
         <tr id="WLAN_TX_VECTOR_IDX_INVALID">
