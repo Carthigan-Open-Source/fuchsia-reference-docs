@@ -7,6 +7,61 @@
 
 
 
+## **STRUCTS**
+
+### RectU  {#RectU data-text="RectU"}
+*Defined in [fuchsia.images2/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/math.fidl;l=25)*
+<p>An integral, rectangular, axis-aligned region in a 2D cartesian
+space, with unsigned location and distance fields.</p>
+<p>This type does not specify units. Protocols that use this type should
+specify the characteristics of the vector space, including orientation and
+units.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 18</span>  <span class="fidl-attribute fidl-version">Added: 12</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="RectU.x">
+            <td><code>x</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The location of the origin of the rectangle in the x-axis.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="RectU.y">
+            <td><code>y</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The location of the origin of the rectangle in the y-axis.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="RectU.width">
+            <td><code>width</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The distance along the x-axis.</p>
+<p>The region includes x values starting at <code>x</code> and increasing along the
+x-axis.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="RectU.height">
+            <td><code>height</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The distance along the y-axis.</p>
+<p>The region includes y values starting at <code>y</code> and increasing along the
+y-axis.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 ## **ENUMS**
 
