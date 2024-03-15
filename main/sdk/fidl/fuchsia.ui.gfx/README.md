@@ -8,6 +8,51 @@
 
 ## **PROTOCOLS**
 
+## PoseBufferProvider {#PoseBufferProvider}
+*Defined in [fuchsia.ui.gfx/pose_buffer_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/pose_buffer_provider.fidl;l=11)*
+<p>A minimal fidl interface to allow sourcing the contents of a PoseBuffer from another service.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+
+
+### SetPoseBuffer {#PoseBufferProvider.SetPoseBuffer}
+
+<p>Sets the PoseBuffer and the parameters PoseBufferProvider will use to fill that PoseBuffer.
+Setting this when it is already set will replace the previously set parameters with the new
+parameters, which will release the provider's reference to the buffer.</p>
+
+
+
+#### Request {#PoseBufferProvider.SetPoseBuffer_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>buffer</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>num_entries</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>base_time</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>time_interval</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+
 ## SnapshotCallbackDEPRECATED {#SnapshotCallbackDEPRECATED}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=429)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>

@@ -569,6 +569,12 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </table>
 
 
+## Snapshot {#Snapshot}
+*Defined in [fuchsia.ui.scenic/snapshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/snapshot.fidl;l=9)*
+<p>Defines an interface to take view snapshots.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+
+
 
 ## **STRUCTS**
 
