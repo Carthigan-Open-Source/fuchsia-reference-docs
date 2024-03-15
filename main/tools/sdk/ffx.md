@@ -13830,6 +13830,7 @@ __Subcommands__ | &nbsp;
 ----------- | ------
 | [listen](#listen) | Listens for policy AP updates
 | [start](#start) | Start an access point interface
+| [status](#status) | Provides the first available AP status update
 | [stop](#stop) | Stop an access point interface
 | [stop-all](#stop-all) | Stops all active APs
 
@@ -13911,6 +13912,36 @@ __Examples__
 __Notes__
 
 * <pre>Only one application at a time can interact with the WLAN policy layer.</pre>
+
+
+
+
+#### status
+
+Provides the first available AP status update
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan ap status
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To query current AP status
+
+    $ ffx wlan ap status</pre>
+
+
+
 
 
 
@@ -14018,6 +14049,7 @@ __Subcommands__ | &nbsp;
 | [save-network](#save-network) | WLAN policy network storage container
 | [scan](#scan) | Scan for nearby WLAN networks.
 | [start](#start) | Allows wlancfg to automate WLAN client operation
+| [status](#status) | Provides the first available client status update
 | [stop](#stop) | Stops automated WLAN policy control of client interfaces and
 destroys all client interfaces.
 
@@ -14378,6 +14410,36 @@ __Notes__
 
 * <pre>Only one application at a time can interact with the WLAN policy
 layer.</pre>
+
+
+
+
+#### status
+
+Provides the first available client status update
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan client status
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To query client status
+
+    $ ffx wlan client status</pre>
+
+
+
 
 
 
