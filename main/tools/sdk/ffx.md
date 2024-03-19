@@ -9744,7 +9744,7 @@ __Examples__
 __Notes__
 
 * <pre>Please specify a duration for immediate load display, or alternatively, utilize the start/stop subcommand to instruct the metrics-logger component to record the CPU usage data to Inspect, Trace,and/or syslog.
-If the metrics-logger component is not available to the target, add `--with //src/testing/metrics-logger` to fx set.</pre>
+If the metrics-logger component is not available to the target, add `--with //src/power/metrics-logger` to fx set.</pre>
 
 
 
@@ -9861,7 +9861,7 @@ To poll gpu driver every 1 second for 30 seconds with output-to-syslog enabled:
 __Notes__
 
 * <pre>If the metrics-logger component is not available to the target, then this command will not work
-properly. Add --with //src/testing/metrics-logger to fx set.</pre>
+properly. Add --with //src/power/metrics-logger to fx set.</pre>
 
 
 
@@ -10144,7 +10144,7 @@ To poll network activity every 1 second for 30 seconds with output-to-syslog ena
 __Notes__
 
 * <pre>If the metrics-logger component is not available to the target, then this command will not work
-properly. Add --with //src/testing/metrics-logger to fx set.</pre>
+properly. Add --with //src/power/metrics-logger to fx set.</pre>
 
 
 
@@ -10261,7 +10261,7 @@ To poll power sensor every 500 ms and summarize statistics every 1 second for 30
 __Notes__
 
 * <pre>If the metrics-logger component is not available to the target, then this command will not work
-properly. Add --with //src/testing/metrics-logger to fx set.</pre>
+properly. Add --with //src/power/metrics-logger to fx set.</pre>
 
 
 
@@ -10380,7 +10380,7 @@ To poll temperature sensor every 500 ms and summarize statistics every 1 second 
 __Notes__
 
 * <pre>If the metrics-logger component is not available to the target, then this command will not work
-properly. Add --with //src/testing/metrics-logger to fx set.</pre>
+properly. Add --with //src/power/metrics-logger to fx set.</pre>
 
 
 
