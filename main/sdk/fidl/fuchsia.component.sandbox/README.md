@@ -258,33 +258,6 @@ item with the same key.</li>
 <p>Entrypoint for instantiation of sandbox types.</p>
 
 
-### CreateConnector {#Factory.CreateConnector}
-
-<p>Creates a connector (pair of <a class='link' href='#Sender'>Sender</a> and <a class='link' href='#Receiver'>Receiver</a>).
-The client should serve <code>receiver</code>, and they are free to
-clone the connected <code>sender</code> or place it into dictionaries.</p>
-
-
-
-#### Request {#Factory.CreateConnector_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>sender</code></td>
-            <td>
-                <code>server_end&lt;<a class='link' href='#Sender'>Sender</a>&gt;</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>receiver</code></td>
-            <td>
-                <code><a class='link' href='#Receiver'>Receiver</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ### CreateDictionary {#Factory.CreateDictionary}
 
 <p>Creates a <a class='link' href='#Dictionary'>Dictionary</a> initialized with <code>items</code>.</p>
@@ -393,6 +366,31 @@ represented by the client end peer of <code>server_end</code>.</p>
             </td>
         </tr>
 </table>
+
+### CreateSender {#Factory.CreateSender}
+
+<p>Creates a <code>Sender</code> from a client served <code>Receiver</code>.</p>
+
+
+
+#### Request {#Factory.CreateSender_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>receiver</code></td>
+            <td>
+                <code><a class='link' href='#Receiver'>Receiver</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>sender</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Sender'>Sender</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
 
 ## HandleCapability {#HandleCapability}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=16)*
@@ -611,12 +609,12 @@ so that it can be connected.</p>
 </table>
 
 ### Factory_CreateDictionary_Response  {#Factory_CreateDictionary_Response data-text="Factory_CreateDictionary_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=180)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=178)*
 
 &lt;EMPTY&gt;
 
 ### Factory_CreateDirectory_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Factory_CreateDirectory_Response data-text="Factory_CreateDirectory_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=199)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=197)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -631,7 +629,7 @@ so that it can be connected.</p>
 </table>
 
 ### Factory_CreateOpen_Response  {#Factory_CreateOpen_Response data-text="Factory_CreateOpen_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=190)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=188)*
 
 &lt;EMPTY&gt;
 
@@ -990,7 +988,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Factory_CreateDictionary_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Factory_CreateDictionary_Result data-text="Factory_CreateDictionary_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=180)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=178)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Factory_CreateDictionary_Result.response">
@@ -1020,7 +1018,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Factory_CreateDirectory_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Factory_CreateDirectory_Result data-text="Factory_CreateDirectory_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=199)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=197)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Factory_CreateDirectory_Result.response">
@@ -1050,7 +1048,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Factory_CreateOpen_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Factory_CreateOpen_Result data-text="Factory_CreateOpen_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=190)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=188)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Factory_CreateOpen_Result.response">
