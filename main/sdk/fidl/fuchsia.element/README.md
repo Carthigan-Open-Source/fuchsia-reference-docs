@@ -130,7 +130,7 @@ previous request to complete, the connection will be closed.</p>
 </table>
 
 ## Controller {#Controller}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=80)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=128)*
 <p>An interface that gives clients of <code>Manager</code> (element proposers) control
 over the proposed element's lifecycle and annotations.</p>
 <h2>Lifecycle</h2>
@@ -325,10 +325,10 @@ set, error <code>PresentViewError.INVALID_ARGS</code> is returned.</li>
 </table>
 
 ## Manager {#Manager}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=22)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=40)*
 <p>An interface used to add elements to a session.</p>
 <p>An <em>element</em> is a component that is expected to be instantiated as a child
-of the session and to interact with the user in some way.</p>
+of the session and (optionally) to interact with the user in some way.</p>
 <p>The session will typically implement <code>Manager</code> and route it where needed.
 For tools like <code>ffx session add</code> to work, the session must expose <code>Manager</code>
 to its parent.</p>
@@ -339,27 +339,7 @@ When it receives the command, the component calls <code>ProposeElement()</code>.
 
 ### ProposeElement {#Manager.ProposeElement}
 
-<p>Proposes to add an element to the session.</p>
-<p>If <code>ProposeElement</code> returns without error, the caller can assume
-the element is now part of the session. However, whether or not the
-element component is actively running, or not, depends on the session
-implementation. For example, a session may decide to conserve resources by
-suspending an element which is not visible, or delay the running of an
-element until a more appropriate time.</p>
-<h2>Spec</h2>
-<ul>
-<li><code>spec.component_url</code> is required</li>
-</ul>
-<ul>
-<li><code>spec</code> describes the element to add</li>
-<li><code>controller</code> can be used to observe and affect the lifecycle of the
-element, and to set and get annotations on the element</li>
-</ul>
-<ul>
-<li>error <code>ProposeElementError.NOT_FOUND</code> if <code>spec.component_url</code> could not be resolved</li>
-<li>error <code>ProposeElementError.INVALID_ARGS</code> if a required field is not present or annotations
-are invalid</li>
-</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
 
 
 
@@ -390,6 +370,40 @@ are invalid</li>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Manager_ProposeElement_Result'>Manager_ProposeElement_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### RemoveElement {#Manager.RemoveElement}
+
+<p>Removes the element identified by <code>name</code> from the session. If the element is a persistent
+element, it is removed permanently. Any persistent storage that the element might have used
+is left untouched.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
+
+
+
+#### Request {#Manager.RemoveElement_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Manager.RemoveElement_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Manager_RemoveElement_Result'>Manager_RemoveElement_Result</a></code>
             </td>
         </tr>
 </table>
@@ -536,7 +550,12 @@ within <code>namespace</code>.</p>
 &lt;EMPTY&gt;
 
 ### Manager_ProposeElement_Response  {#Manager_ProposeElement_Response data-text="Manager_ProposeElement_Response"}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=44)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=68)*
+
+&lt;EMPTY&gt;
+
+### Manager_RemoveElement_Response  {#Manager_RemoveElement_Response data-text="Manager_RemoveElement_Response"}
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=76)*
 
 &lt;EMPTY&gt;
 
@@ -559,6 +578,35 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### ManagerError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ManagerError data-text="ManagerError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=107)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="ManagerError.INVALID_ARGS">
+<td><h3 id="ManagerError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
+            <td><code>1</code></td>
+            <td><p>The element spec was malformed.</p>
+</td>
+        </tr>
+        <tr id="ManagerError.NOT_FOUND">
+<td><h3 id="ManagerError.NOT_FOUND" class="add-link hide-from-toc">NOT_FOUND</h3></td>
+            <td><code>2</code></td>
+            <td><p>The element's component URL could not be resolved.</p>
+</td>
+        </tr>
+        <tr id="ManagerError.UNABLE_TO_PERSIST">
+<td><h3 id="ManagerError.UNABLE_TO_PERSIST" class="add-link hide-from-toc">UNABLE_TO_PERSIST</h3></td>
+            <td><code>3</code></td>
+            <td><p>Unable to persist a proposed element because there was an issue writing to persistent
+storage.  The proposed element will not have been started.</p>
+</td>
+        </tr>
+</table>
+
 ### PresentViewError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PresentViewError data-text="PresentViewError"}
 Type: <code>uint32</code>
 
@@ -571,28 +619,6 @@ Type: <code>uint32</code>
 <td><h3 id="PresentViewError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
             <td><code>1</code></td>
             <td><p>The provided <code>ViewSpec</code> is invalid.</p>
-</td>
-        </tr>
-</table>
-
-### ProposeElementError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ProposeElementError data-text="ProposeElementError"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=63)*
-<p>Errors that can be returned when attempting to add elements to a session.</p>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="ProposeElementError.INVALID_ARGS">
-<td><h3 id="ProposeElementError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
-            <td><code>1</code></td>
-            <td><p>The element spec was malformed.</p>
-</td>
-        </tr>
-        <tr id="ProposeElementError.NOT_FOUND">
-<td><h3 id="ProposeElementError.NOT_FOUND" class="add-link hide-from-toc">NOT_FOUND</h3></td>
-            <td><code>2</code></td>
-            <td><p>The element's component URL could not be resolved.</p>
 </td>
         </tr>
 </table>
@@ -643,7 +669,7 @@ Type: <code>uint32</code>
 ### Spec [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Spec data-text="Spec"}
 
 
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=48)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=80)*
 <p>Description of an element to be added to a session.</p>
 
 <table>
@@ -663,7 +689,9 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Annotations'>Annotations</a></code>
             </td>
-            <td><p>Initial annotations on the element. Required, but can be an empty vector.</p>
+            <td><p>Initial annotations on the element. Required, but can be an empty vector. If the element
+manager URL annotation is included (which is allowed, but not necessary), then it <em>must</em>
+match <code>component_url</code>.</p>
 </td>
         </tr>
 </table>
@@ -838,7 +866,7 @@ must be set.</p>
 </table>
 
 ### Manager_ProposeElement_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_ProposeElement_Result data-text="Manager_ProposeElement_Result"}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=44)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=68)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Manager_ProposeElement_Result.response">
@@ -853,7 +881,29 @@ must be set.</p>
 <td><h3 id="Manager_ProposeElement_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#ProposeElementError'>ProposeElementError</a></code>
+                <code><a class='link' href='#ManagerError'>ManagerError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Manager_RemoveElement_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_RemoveElement_Result data-text="Manager_RemoveElement_Result"}
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=76)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Manager_RemoveElement_Result.response">
+<td><h3 id="Manager_RemoveElement_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Manager_RemoveElement_Response'>Manager_RemoveElement_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Manager_RemoveElement_Result.err">
+<td><h3 id="Manager_RemoveElement_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#ManagerError'>ManagerError</a></code>
             </td>
             <td></td>
         </tr>
@@ -865,6 +915,38 @@ must be set.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="ANNOTATION_KEY_NAME">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=17">ANNOTATION_KEY_NAME</a></td>
+                    <td><code>name</code></td>
+                    <td><code>String</code></td>
+            <td><p>The name of the element in its collection. If not provided to <code>ProposeElement</code>, a random name is
+chosen.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
+</td>
+        </tr>
+        <tr id="ANNOTATION_KEY_PERSIST_ELEMENT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=21">ANNOTATION_KEY_PERSIST_ELEMENT</a></td>
+                    <td><code>persist_element</code></td>
+                    <td><code>String</code></td>
+            <td><p>If present, the element will persist over a reboot.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
+</td>
+        </tr>
+        <tr id="ANNOTATION_KEY_URL">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=25">ANNOTATION_KEY_URL</a></td>
+                    <td><code>url</code></td>
+                    <td><code>String</code></td>
+            <td><p>The component URL of the element.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
+</td>
+        </tr>
+        <tr id="MANAGER_NAMESPACE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=10">MANAGER_NAMESPACE</a></td>
+                    <td><code>element_manager</code></td>
+                    <td><code>String</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
+</td>
+        </tr>
         <tr id="MAX_ANNOTATIONS_PER_ELEMENT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=13">MAX_ANNOTATIONS_PER_ELEMENT</a></td>
                 <td>
