@@ -11194,7 +11194,14 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [add](#add) | Add an element to the current session.
+
+If the --persist option is used, the package should be in the base or cache
+package set as otherwise it might fail to launch after a reboot.
 | [launch](#launch) | Launch a session component.
+| [remove](#remove) | Remove an element from the current session.
+
+Persistent elements will be removed permanently. Any persistent storage used by
+elements will *not* be removed.
 | [restart](#restart) | Restart the current session component.
 | [show](#show) | Show information about the current session
 | [start](#start) | Start the default session component.
@@ -11214,9 +11221,12 @@ __Notes__
 
 Add an element to the current session.
 
+If the --persist option is used, the package should be in the base or cache
+package set as otherwise it might fail to launch after a reboot.
+
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx session add [--interactive] url
+Usage:  ffx session add [--interactive] [--persist] [--name <name>] url
 
 ```
 
@@ -11224,6 +11234,8 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--interactive</nobr> | pass to keep element alive until command exits
+| <nobr>--persist</nobr> | pass to have the element persist over reboots
+| <nobr>--name</nobr> | name for the element which defaults to random if not specified
 
 
 
@@ -11265,6 +11277,32 @@ __Examples__
 
     $ ffx session launch fuchsia-pkg://fuchsia.com/hello-world-session#meta/hello-world-session.cm
 </pre>
+
+
+
+
+
+
+
+### remove
+
+Remove an element from the current session.
+
+Persistent elements will be removed permanently. Any persistent storage used by
+elements will *not* be removed.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx session remove name
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
 
 
 
