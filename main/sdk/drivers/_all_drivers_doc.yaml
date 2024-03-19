@@ -1312,6 +1312,15 @@ drivers_documentation:
   short_description: Texas Instruments TCA6408a GPIO expander driver
   supported_system_configurations: []
 - areas:
+  - Misc
+  families: []
+  manufacturer: AMLogic
+  models: []
+  name: aml-hrtimer
+  path: //src/devices/hrtimer/drivers/aml-hrtimer
+  short_description: AMlogic High Resolution Timers Driver
+  supported_system_configurations: []
+- areas:
   - I2C
   families: []
   manufacturer: AMLogic
