@@ -2256,7 +2256,7 @@ including the collection name if the component is a child.</p>
 <td><h3 id="ChildLocation.collection" class="add-link hide-from-toc">1</h3></td>
             <td><code>collection</code></td>
             <td>
-                <code>string[100]</code>
+                <code>string[255]</code>
             </td>
             <td></td>
         </tr>

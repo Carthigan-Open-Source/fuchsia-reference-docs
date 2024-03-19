@@ -1647,7 +1647,7 @@ to a component. This is merely a limit for a single invocation of the
 </td>
         </tr>
         <tr id="MAX_CHILD_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=9">MAX_CHILD_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=13">MAX_CHILD_NAME_LENGTH</a></td>
                 <td>
                     <code>1024</code>
                 </td>
@@ -1692,7 +1692,7 @@ to a component. This is merely a limit for a single invocation of the
 </td>
         </tr>
         <tr id="MAX_MONIKER_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=16">MAX_MONIKER_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=20">MAX_MONIKER_LENGTH</a></td>
                 <td>
                     <code>4096</code>
                 </td>
@@ -1709,15 +1709,16 @@ to a component. This is merely a limit for a single invocation of the
 </td>
         </tr>
         <tr id="MAX_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=8">MAX_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=11">MAX_NAME_LENGTH</a></td>
                 <td>
-                    <code>100</code>
+                    <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#MAX_NAME_LENGTH'>MAX_NAME_LENGTH</a></code>
                 </td>
-                <td><code>uint32</code></td>
-            <td></td>
+                <td><code>uint64</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
+</td>
         </tr>
         <tr id="MAX_NUM_EVENTS_RECEIVED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=23">MAX_NUM_EVENTS_RECEIVED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=31">MAX_NUM_EVENTS_RECEIVED</a></td>
                 <td>
                     <code>100</code>
                 </td>
@@ -1726,7 +1727,7 @@ to a component. This is merely a limit for a single invocation of the
 </td>
         </tr>
         <tr id="MAX_PATH_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=14">MAX_PATH_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=18">MAX_PATH_LENGTH</a></td>
                 <td>
                     <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#MAX_PATH_LENGTH'>MAX_PATH_LENGTH</a></code>
                 </td>
@@ -1735,7 +1736,7 @@ to a component. This is merely a limit for a single invocation of the
 </td>
         </tr>
         <tr id="MAX_SUBSCRIPTION_REQUESTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=20">MAX_SUBSCRIPTION_REQUESTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=28">MAX_SUBSCRIPTION_REQUESTS</a></td>
                 <td>
                     <code>2</code>
                 </td>
@@ -1744,12 +1745,13 @@ to a component. This is merely a limit for a single invocation of the
 </td>
         </tr>
         <tr id="MAX_URL_SCHEME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=17">MAX_URL_SCHEME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=25">MAX_URL_SCHEME_LENGTH</a></td>
                 <td>
-                    <code>100</code>
+                    <code><a class='link' href='#MAX_NAME_LENGTH'>MAX_NAME_LENGTH</a></code>
                 </td>
-                <td><code>uint32</code></td>
-            <td></td>
+                <td><code>uint64</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
+</td>
         </tr>
 </table>
 
