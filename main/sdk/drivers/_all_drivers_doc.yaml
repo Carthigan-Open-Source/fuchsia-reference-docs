@@ -3181,6 +3181,17 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Graphics
+  families:
+  - N/A
+  manufacturer: Google
+  models:
+  - generic
+  name: msd_virtio
+  path: //src/graphics/drivers/msd-virtio-gpu
+  short_description: Magma Service Driver for Virtio GPU
+  supported_system_configurations: []
+- areas:
+  - Graphics
   - ML
   families: []
   manufacturer: Verisilicon
