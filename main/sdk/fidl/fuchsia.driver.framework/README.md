@@ -316,6 +316,35 @@ node to a driver for driver binding.</p>
         </tr>
 </table>
 
+### NodePropertyEntry  {#NodePropertyEntry data-text="NodePropertyEntry"}
+*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=16)*
+<p>Contains the node properties that belong to a node.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="NodePropertyEntry.name">
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='#NodeName'>NodeName</a></code>
+            </td>
+            <td><p>Name of the node that has |node_properties|.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="NodePropertyEntry.properties">
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#NodePropertyVector'>NodePropertyVector</a></code>
+            </td>
+            <td><p>Node properties that belong to the node whose name is |node_name|. If
+the node is a composite then |properties| is empty and does not contain
+its parents' properties.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Node_AddChild_Response  {#Node_AddChild_Response data-text="Node_AddChild_Response"}
 *Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=203)*
 
@@ -871,7 +900,7 @@ If not provided, 1 is the assumed version.</p>
 ### DriverStartArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DriverStartArgs data-text="DriverStartArgs"}
 
 
-*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=15)*
+*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=30)*
 <p>Arguments for starting a driver.</p>
 
 <table>
@@ -968,6 +997,20 @@ set for the default dispatcher created for the driver.</li>
                 <code>string</code>
             </td>
             <td><p>The name of the node the driver is bound to.</p>
+</td>
+        </tr>
+        <tr id="DriverStartArgs.node_properties">
+<td><h3 id="DriverStartArgs.node_properties" class="add-link hide-from-toc">9</h3></td>
+            <td><code>node_properties</code></td>
+            <td>
+                <code><a class='link' href='#NodePropertyDictionary'>NodePropertyDictionary</a></code>
+            </td>
+            <td><p>Node properties of the node the driver is bound to. If the node is
+non-composite then the &quot;default&quot; entry will contain the node's own
+properties. If the node is a composite then there is an entry for each
+of its parents and the &quot;default&quot; entry will reference the primary
+composite parent node's properties.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
 </td>
         </tr>
 </table>
@@ -1381,6 +1424,13 @@ a driver host.</p>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_NODE_NAME_LENGTH'>MAX_NODE_NAME_LENGTH</a></code>]</td>
             <td></td>
+        </tr>
+        <tr id="NodePropertyDictionary">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=27">NodePropertyDictionary</a></td>
+            <td>
+                <code>vector</code>[<code><a class='link' href='../fidl/'>fidl</a>/<a class='link' href='../fidl/#MAX'>MAX</a></code>]</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
+</td>
         </tr>
         <tr id="NodePropertyKeyString">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=13">NodePropertyKeyString</a></td>
