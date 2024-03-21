@@ -10715,7 +10715,7 @@ __Options__ | &nbsp;
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx repository serve [-r <repository>] [--address <address>] [--repo-path <repo-path>] [--alias <alias...>] [--storage-type <storage-type>] [--alias-conflict-mode <alias-conflict-mode>] [--port-path <port-path>] [--no-device]
+Usage:  ffx repository serve [-r <repository>] [--address <address>] [--repo-path <repo-path>] [--product-bundle <product-bundle>] [--alias <alias...>] [--storage-type <storage-type>] [--alias-conflict-mode <alias-conflict-mode>] [--port-path <port-path>] [--no-device]
 
 ```
 
@@ -10725,6 +10725,7 @@ __Options__ | &nbsp;
 | <nobr>-r, --repository</nobr> | register this repository. Default is `devhost`.
 | <nobr>--address</nobr> | address on which to serve the repository. Note that this can be either IPV4 or IPV6. For example, [::]:8083 or 127.0.0.1:8083 Default is `[::]:8083`.
 | <nobr>--repo-path</nobr> | location of pm-built repo. Default is "FUCHSIA_BUILD_DIR/amber-files"
+| <nobr>--product-bundle</nobr> | location of product bundle.
 | <nobr>--alias</nobr> | set up a rewrite rule mapping each `alias` host to the repository identified by `name`.
 | <nobr>--storage-type</nobr> | enable persisting this repository across reboots. Default is `Ephemeral`.
 | <nobr>--alias-conflict-mode</nobr> | resolution mechanism when alias registrations conflict. Must be either `error-out` or `replace`. Default is `replace`.
