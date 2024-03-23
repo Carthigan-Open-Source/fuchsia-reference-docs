@@ -1268,6 +1268,21 @@ drivers_documentation:
   families: []
   manufacturer: AMLogic
   models:
+  - S905D2
+  - T931
+  - S905D3
+  - A311D
+  - A5
+  - A1
+  name: aml-cpu-v2
+  path: //src/devices/cpu/drivers/aml-cpu
+  short_description: AMLogic cpu frequency scaling driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: AMLogic
+  models:
   - T931
   name: aml-cpu-legacy
   path: //src/devices/cpu/drivers/aml-cpu-legacy
@@ -1377,40 +1392,11 @@ drivers_documentation:
 - areas:
   - Misc
   families: []
-  manufacturer: ''
-  models: []
-  name: chromiumos-ec-core
-  path: //src/devices/mcu/drivers/chromiumos-ec-core
-  short_description: Chromium OS Embedded Controller transport independent driver
-  supported_system_configurations: []
-- areas:
-  - Misc
-  families: []
-  manufacturer: ''
-  models: []
-  name: chromiumos-ec-lpc
-  path: //src/devices/mcu/drivers/chromiumos-ec-lpc
-  short_description: Chromium OS Embedded Controller LPC bus driver
-  supported_system_configurations: []
-- areas:
-  - Misc
-  families: []
   manufacturer: Khadas
   models: []
   name: vim3-mcu
   path: //src/devices/mcu/drivers/vim3-mcu
   short_description: Khadas VIM3 MCU driver
-  supported_system_configurations: []
-- areas:
-  - ACPI
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: chromeos-acpi
-  path: //src/devices/misc/drivers/chromeos-acpi
-  short_description: ChromeOS ACPI table driver
   supported_system_configurations: []
 - areas:
   - DriverFramework
