@@ -249,6 +249,34 @@ to receive bursts from the driver again.</p>
         </tr>
 </table>
 
+### GetBurstSize {#RadarBurstReader.GetBurstSize}
+
+<p>Returns the size in bytes of each burst reported by this driver. Clients
+should use this size to create VMOs to be registered by the driver.</p>
+<ul>
+<li>response <code>burst_size</code> the size of each radar burst in bytes.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span></div>
+
+
+
+#### Request {#RadarBurstReader.GetBurstSize_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#RadarBurstReader.GetBurstSize_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>burst_size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+</table>
+
 ### OnBurst {#RadarBurstReader.OnBurst}
 
 <p>Returns the ID of a VMO containing a single burst, the time the burst
@@ -308,6 +336,25 @@ time the burst was received.</li>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#RadarBurstReaderOnBurstRequest'>RadarBurstReaderOnBurstRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+### OnBurst2 {#RadarBurstReader.OnBurst2}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span>  <span class="fidl-attribute fidl-version">Added: 12</span></div>
+
+
+
+
+#### Response {#RadarBurstReader.OnBurst2_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#RadarBurstReaderOnBurst2Request'>RadarBurstReaderOnBurst2Request</a></code>
             </td>
         </tr>
 </table>
@@ -850,6 +897,28 @@ permissions.</p>
         <tr id="RadarBurstInjector_StopBurstInjection_Result.err">
 <td><h3 id="RadarBurstInjector_StopBurstInjection_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#StatusCode'>StatusCode</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### RadarBurstReaderOnBurst2Request [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RadarBurstReaderOnBurst2Request data-text="RadarBurstReaderOnBurst2Request"}
+*Defined in [fuchsia.hardware.radar/radar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.radar/radar.fidl;l=169)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="RadarBurstReaderOnBurst2Request.burst">
+<td><h3 id="RadarBurstReaderOnBurst2Request.burst" class="add-link hide-from-toc">1</h3></td>
+            <td><code>burst</code></td>
+            <td>
+                <code><a class='link' href='#Burst'>Burst</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="RadarBurstReaderOnBurst2Request.error">
+<td><h3 id="RadarBurstReaderOnBurst2Request.error" class="add-link hide-from-toc">2</h3></td>
+            <td><code>error</code></td>
             <td>
                 <code><a class='link' href='#StatusCode'>StatusCode</a></code>
             </td>
