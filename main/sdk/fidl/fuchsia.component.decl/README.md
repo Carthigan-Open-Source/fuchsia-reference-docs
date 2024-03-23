@@ -362,6 +362,35 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### DeliveryType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeliveryType data-text="DeliveryType"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.component.decl/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/types.fidl;l=29)*
+<p><code>DeliveryType</code> may be used when declaring a capability, and specifies under
+what conditions the framework will open the capability from the provider
+component's outgoing directory when there is a request for this capability.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="DeliveryType.IMMEDIATE">
+<td><h3 id="DeliveryType.IMMEDIATE" class="add-link hide-from-toc">IMMEDIATE</h3></td>
+            <td><code>0</code></td>
+            <td><p>The framework will open the capability as soon as some consumer
+component requests it.</p>
+</td>
+        </tr>
+        <tr id="DeliveryType.ON_READABLE">
+<td><h3 id="DeliveryType.ON_READABLE" class="add-link hide-from-toc">ON_READABLE</h3></td>
+            <td><code>1</code></td>
+            <td><p>The framework will monitor the <code>ZX_CHANNEL_READABLE</code> signal on the
+server endpoint of connection requests made by the consumer component,
+and only open the capability from the provider component's outgoing
+directory when the server endpoint becomes readable.</p>
+</td>
+        </tr>
+</table>
+
 ### DependencyType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DependencyType data-text="DependencyType"}
 Type: <code>uint32</code>
 
@@ -491,7 +520,7 @@ components) when the component is created.</p>
 ### StorageId [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StorageId data-text="StorageId"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=101)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=107)*
 <p>Declares which identifier to use to key a component's isolated storage
 directory.</p>
 
@@ -964,7 +993,7 @@ manifest and config parser library used to resolve the final configuration.</p>
 ### Configuration  {#Configuration data-text="Configuration"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=195)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=201)*
 <p>Declares a configuration capability.</p>
 <p>To learn more about configuration capabilities, see:
 https://fuchsia.dev/fuchsia-src/glossary#configuration-capability
@@ -1039,7 +1068,7 @@ itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</
 ### Dictionary  {#Dictionary data-text="Dictionary"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=171)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=177)*
 <p>Declares a dictionary capability.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1081,7 +1110,7 @@ that will be used to initialize the dictionary.</p>
 ### Directory  {#Directory data-text="Directory"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=60)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=66)*
 <p>Declares a directory capability backed by this component.</p>
 <p>To learn more about directories, see:
 https://fuchsia.dev/fuchsia-src/glossary#directory</p>
@@ -1201,7 +1230,7 @@ stop before it is killed. Required if this environment <code>extends</code> from
 ### Event  {#Event data-text="Event"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=148)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=154)*
 <p>Declares an event capability which component instances may subscribe to.
 This type cannot be used in <code>fuchsia.component.decl.Component</code>. It is only
 used for the framework's built-in capabilities declared in
@@ -1225,7 +1254,7 @@ used for the framework's built-in capabilities declared in
 ### EventStream  {#EventStream data-text="EventStream"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=161)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=167)*
 <p>Declares an event_stream capability</p>
 <p>This type cannot be used in <code>fuchsia.component.decl.Component</code>. It is only
 used for the framework's built-in capabilities declared in
@@ -2791,12 +2820,24 @@ directory.</p>
 <p>Not set for built-in capabilities.</p>
 </td>
         </tr>
+        <tr id="Protocol.delivery">
+<td><h3 id="Protocol.delivery" class="add-link hide-from-toc">3</h3></td>
+            <td><code>delivery</code></td>
+            <td>
+                <code><a class='link' href='#DeliveryType'>DeliveryType</a></code>
+            </td>
+            <td><p>(Optional, defaults to <code>EAGER</code>) specifies when the framework will open
+the protocol from this component's outgoing directory when someone
+requests the capability. See details on <code>DeliveryType</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### Resolver  {#Resolver data-text="Resolver"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=130)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=136)*
 <p>Declares a resolver which is responsible for resolving component URLs to
 actual components. See <code>fuchsia.component.resolution.Resolver</code> for the
 protocol resolvers are expected to implement.</p>
@@ -2870,7 +2911,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
 ### Runner  {#Runner data-text="Runner"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=114)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=120)*
 <p>Declares a runner capability backed by a service.</p>
 
 <table>
@@ -2973,7 +3014,7 @@ directory.</p>
 ### Storage  {#Storage data-text="Storage"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=77)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=83)*
 <p>Declares a storage capability backed by a directory from which data, cache,
 or meta storage can be offered.</p>
 
