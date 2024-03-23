@@ -2891,7 +2891,7 @@ Display logs from a target device
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx log [--filter <filter...>] [--moniker <moniker...>] [--exclude <exclude...>] [--tag <tag...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-monotonic <since-monotonic>] [--until <until>] [--until-monotonic <until-monotonic>] [--hide-tags] [--hide-file] [--no-color] [--show-metadata] [--show-full-moniker] [--clock <clock>] [--raw] [--no-symbolize] [--select <select...>] [--pid <pid>] [--tid <tid>] [--force-select] [subcommand...]
+Usage:  ffx log [--filter <filter...>] [--moniker <moniker...>] [--exclude <exclude...>] [--tag <tag...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-monotonic <since-monotonic>] [--until <until>] [--until-monotonic <until-monotonic>] [--hide-tags] [--hide-file] [--no-color] [--show-metadata] [--show-full-moniker] [--clock <clock>] [--raw] [--no-symbolize] [--symbolize <symbolize>] [--select <select...>] [--pid <pid>] [--tid <tid>] [--force-select] [subcommand...]
 
 ```
 
@@ -2917,6 +2917,7 @@ __Options__ | &nbsp;
 | <nobr>--clock</nobr> | how to display log timestamps. Options are "utc", "local", or "monotonic" (i.e. nanos since target boot). Default is monotonic.
 | <nobr>--raw</nobr> | if provided, logs will not be symbolized
 | <nobr>--no-symbolize</nobr> | if provided, the symbolizer will not be spawned like raw, but actually disables the symbolizer process.
+| <nobr>--symbolize</nobr> | configure symbolization options, defaults to pretty.
 | <nobr>--select</nobr> | configure the log settings on the target device for components matching the given selector. This modifies the minimum log severity level emitted by components during the logging session. Specify using the format <component-selector>#<log-level>, with level as one of FATAL|ERROR|WARN|INFO|DEBUG|TRACE. May be repeated.
 | <nobr>--pid</nobr> | filters by pid
 | <nobr>--tid</nobr> | filters by tid
