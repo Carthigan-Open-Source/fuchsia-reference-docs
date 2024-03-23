@@ -111,6 +111,38 @@ in //sdk/fidl/fuchsia.ui.observation.geometry/watcher.fidl.</p>
 
 &lt;EMPTY&gt;
 
+### WatchViewPresentation {#Controller.WatchViewPresentation}
+
+<p>A hanging get to watch for updates to view presentation.</p>
+<p>Callers can use this method to wait until a <code>ClientView</code> has
+<code>Present()</code>-ed through any of the following view presentation methods:</p>
+<ul>
+<li><code>fuchsia.ui.test.scene.Controller/AttachClientView()</code></li>
+<li><code>fuchsia.ui.test.scene.Controller/PresentClientView()</code></li>
+<li><code>fuchsia.element.GraphicalPresenter/PresentView()</code></li>
+</ul>
+<p>Callers should expect to call this method once for each view they
+expect to wait for.</p>
+<p>Note that callers must take care when interleaving calls, since
+this method has no way to
+a) associate a <code>Present()</code> with a specific <code>ClientView</code>, or
+b) associate a <code>Present()</code> with an <code>AttachClientView()</code> call, rather
+than a <code>PresentClientView()</code> or <code>PresentView</code> call.</p>
+<p>It is invalid to call <code>WatchViewPresentation</code> while a previous call is
+still pending; subsequent requests will be ignored.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
+
+
+
+#### Request {#Controller.WatchViewPresentation_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Controller.WatchViewPresentation_Response}
+
+&lt;EMPTY&gt;
+
 
 
 
