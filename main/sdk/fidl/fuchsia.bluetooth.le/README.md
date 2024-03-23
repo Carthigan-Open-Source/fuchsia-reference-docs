@@ -699,7 +699,7 @@ indicate that the connection to the peer has been lost.</p>
 <li>request <code>peer</code> Information about the central that initiated the connection.</li>
 <li>request <code>connection</code> Represents the connection.</li>
 </ul>
-<p><b>DEPRECATED </b></p>
+<p><b>DEPRECATED </b>- Use AdvertisedPeripheral.OnConnected instead</p>
 
 
 
