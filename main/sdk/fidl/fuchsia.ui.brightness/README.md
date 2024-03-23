@@ -385,14 +385,6 @@ This field may be omitted to disable color adjustment.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="ColorAdjustment_SetDiscreteColorAdjustment_Result.">
-<td><h3 id="ColorAdjustment_SetDiscreteColorAdjustment_Result." class="add-link hide-from-toc">2</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="ColorAdjustment_SetDiscreteColorAdjustment_Result.framework_err">
 <td><h3 id="ColorAdjustment_SetDiscreteColorAdjustment_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>

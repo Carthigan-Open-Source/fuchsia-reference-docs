@@ -5716,22 +5716,6 @@ changed, but not an error if the same value is repeated.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="EncryptedFormat.">
-<td><h3 id="EncryptedFormat." class="add-link hide-from-toc">1</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="EncryptedFormat.">
-<td><h3 id="EncryptedFormat." class="add-link hide-from-toc">2</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="EncryptedFormat.init_vector">
 <td><h3 id="EncryptedFormat.init_vector" class="add-link hide-from-toc">3</h3></td>
             <td><code>init_vector</code></td>
@@ -5799,14 +5783,6 @@ same initial encrypted scheme. The scheme may be set to
 <code>fuchsia.media.ENCRYPTION_SCHEME_UNENCRYPTED</code> at any point.</li>
 </ul>
 </td>
-        </tr>
-        <tr id="EncryptedFormat.">
-<td><h3 id="EncryptedFormat." class="add-link hide-from-toc">7</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
         </tr>
         <tr id="EncryptedFormat.key_id">
 <td><h3 id="EncryptedFormat.key_id" class="add-link hide-from-toc">8</h3></td>

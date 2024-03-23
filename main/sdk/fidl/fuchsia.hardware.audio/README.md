@@ -2237,14 +2237,6 @@ If not included, there is no unique id for the Codec.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="CompositeProperties.">
-<td><h3 id="CompositeProperties." class="add-link hide-from-toc">1</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="CompositeProperties.manufacturer">
 <td><h3 id="CompositeProperties.manufacturer" class="add-link hide-from-toc">2</h3></td>
             <td><code>manufacturer</code></td>
@@ -2645,22 +2637,6 @@ respond to <code>WatchPlugState</code> only the first time it is called, with <c
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="RingBufferProperties.">
-<td><h3 id="RingBufferProperties." class="add-link hide-from-toc">1</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="RingBufferProperties.">
-<td><h3 id="RingBufferProperties." class="add-link hide-from-toc">2</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="RingBufferProperties.needs_cache_flush_or_invalidate">
 <td><h3 id="RingBufferProperties.needs_cache_flush_or_invalidate" class="add-link hide-from-toc">3</h3></td>
             <td><code>needs_cache_flush_or_invalidate</code></td>

@@ -1235,14 +1235,6 @@ separately to index or augment them so we provide them separately as well.</p>
 attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code> for Javascript.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="SpecificCrashReport.">
-<td><h3 id="SpecificCrashReport." class="add-link hide-from-toc">1</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="SpecificCrashReport.native">
 <td><h3 id="SpecificCrashReport.native" class="add-link hide-from-toc">2</h3></td>
             <td><code>native</code></td>

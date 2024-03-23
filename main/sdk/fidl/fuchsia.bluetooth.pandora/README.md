@@ -295,14 +295,6 @@ Type: <code>uint32</code>
             </td>
             <td></td>
         </tr>
-        <tr id="GrpcServerController_Stop_Result.">
-<td><h3 id="GrpcServerController_Stop_Result." class="add-link hide-from-toc">2</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="GrpcServerController_Stop_Result.framework_err">
 <td><h3 id="GrpcServerController_Stop_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
@@ -352,14 +344,6 @@ Type: <code>uint32</code>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RootcanalClientController_Stop_Response'>RootcanalClientController_Stop_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="RootcanalClientController_Stop_Result.">
-<td><h3 id="RootcanalClientController_Stop_Result." class="add-link hide-from-toc">2</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
             </td>
             <td></td>
         </tr>

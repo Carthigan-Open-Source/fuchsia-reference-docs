@@ -1354,14 +1354,6 @@ to the device.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="KeyboardInputDescriptor.">
-<td><h3 id="KeyboardInputDescriptor." class="add-link hide-from-toc">1</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="KeyboardInputDescriptor.keys3">
 <td><h3 id="KeyboardInputDescriptor.keys3" class="add-link hide-from-toc">2</h3></td>
             <td><code>keys3</code></td>
@@ -1381,14 +1373,6 @@ to the device.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="KeyboardInputReport.">
-<td><h3 id="KeyboardInputReport." class="add-link hide-from-toc">1</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="KeyboardInputReport.pressed_keys3">
 <td><h3 id="KeyboardInputReport.pressed_keys3" class="add-link hide-from-toc">2</h3></td>
             <td><code>pressed_keys3</code></td>

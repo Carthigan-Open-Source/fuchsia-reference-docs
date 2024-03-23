@@ -2218,14 +2218,6 @@ to the system logger. The name does not affect user- or web-visible behavior.
 Popup Frames created by the Frame will have a name derived from the parent Frame's name.</p>
 </td>
         </tr>
-        <tr id="CreateFrameParams.">
-<td><h3 id="CreateFrameParams." class="add-link hide-from-toc">3</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="CreateFrameParams.explicit_sites_filter_error_page">
 <td><h3 id="CreateFrameParams.explicit_sites_filter_error_page" class="add-link hide-from-toc">4</h3></td>
             <td><code>explicit_sites_filter_error_page</code></td>

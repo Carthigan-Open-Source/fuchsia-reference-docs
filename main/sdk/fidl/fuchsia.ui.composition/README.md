@@ -2167,14 +2167,6 @@ space of (0, 0) to (logical_size.width, logical_size.height).</p>
 <p>Clients should re-layout their content when this value changes.</p>
 </td>
         </tr>
-        <tr id="LayoutInfo.">
-<td><h3 id="LayoutInfo." class="add-link hide-from-toc">2</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="LayoutInfo.device_pixel_ratio">
 <td><h3 id="LayoutInfo.device_pixel_ratio" class="add-link hide-from-toc">3</h3></td>
             <td><code>device_pixel_ratio</code></td>

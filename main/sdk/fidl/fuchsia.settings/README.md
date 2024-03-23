@@ -1718,14 +1718,6 @@ for the screen. This level will be maintained while in manual mode.</p>
 negative infinity will cause SetDisplayInfo to fail with INVALID_VALUE.</p>
 </td>
         </tr>
-        <tr id="DisplaySettings.">
-<td><h3 id="DisplaySettings." class="add-link hide-from-toc">3</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="DisplaySettings.low_light_mode">
 <td><h3 id="DisplaySettings.low_light_mode" class="add-link hide-from-toc">4</h3></td>
             <td><code>low_light_mode</code></td>

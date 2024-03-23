@@ -829,14 +829,6 @@ Type: <code>uint32</code>
             </td>
             <td></td>
         </tr>
-        <tr id="DictionaryIterator_GetNext_Result.">
-<td><h3 id="DictionaryIterator_GetNext_Result." class="add-link hide-from-toc">2</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="DictionaryIterator_GetNext_Result.framework_err">
 <td><h3 id="DictionaryIterator_GetNext_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
@@ -916,14 +908,6 @@ Type: <code>uint32</code>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Dictionary_Read_Response'>Dictionary_Read_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Dictionary_Read_Result.">
-<td><h3 id="Dictionary_Read_Result." class="add-link hide-from-toc">2</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
             </td>
             <td></td>
         </tr>
@@ -1009,14 +993,6 @@ Type: <code>uint32</code>
             </td>
             <td></td>
         </tr>
-        <tr id="Factory_CreateDirectory_Result.">
-<td><h3 id="Factory_CreateDirectory_Result." class="add-link hide-from-toc">2</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="Factory_CreateDirectory_Result.framework_err">
 <td><h3 id="Factory_CreateDirectory_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
@@ -1036,14 +1012,6 @@ Type: <code>uint32</code>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Factory_CreateOpen_Response'>Factory_CreateOpen_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Factory_CreateOpen_Result.">
-<td><h3 id="Factory_CreateOpen_Result." class="add-link hide-from-toc">2</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
             </td>
             <td></td>
         </tr>

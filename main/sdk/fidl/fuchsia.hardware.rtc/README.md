@@ -204,14 +204,6 @@ If the RTC time is not valid, the driver will return an <code>ZX_ERR_OUT_OF_RANG
             </td>
             <td></td>
         </tr>
-        <tr id="Device_Set_Result.">
-<td><h3 id="Device_Set_Result." class="add-link hide-from-toc">2</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="Device_Set_Result.framework_err">
 <td><h3 id="Device_Set_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>

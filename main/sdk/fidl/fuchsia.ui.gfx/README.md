@@ -4730,14 +4730,6 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="ResourceArgs.">
-<td><h3 id="ResourceArgs." class="add-link hide-from-toc">3</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="ResourceArgs.buffer">
 <td><h3 id="ResourceArgs.buffer" class="add-link hide-from-toc">4</h3></td>
             <td><code>buffer</code></td>
@@ -4850,14 +4842,6 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="ResourceArgs.">
-<td><h3 id="ResourceArgs." class="add-link hide-from-toc">18</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="ResourceArgs.layer_stack">
 <td><h3 id="ResourceArgs.layer_stack" class="add-link hide-from-toc">19</h3></td>
             <td><code>layer_stack</code></td>
@@ -4935,22 +4919,6 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td><code>point_light</code></td>
             <td>
                 <code><a class='link' href='#PointLightArgs'>PointLightArgs</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="ResourceArgs.">
-<td><h3 id="ResourceArgs." class="add-link hide-from-toc">29</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="ResourceArgs.">
-<td><h3 id="ResourceArgs." class="add-link hide-from-toc">30</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
             </td>
             <td></td>
         </tr>

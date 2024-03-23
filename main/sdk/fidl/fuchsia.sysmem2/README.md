@@ -5108,14 +5108,6 @@ that case sysmem will eventually complain loudly via syslog (currently
             </td>
             <td></td>
         </tr>
-        <tr id="Allocator_ValidateBufferCollectionToken_Result.">
-<td><h3 id="Allocator_ValidateBufferCollectionToken_Result." class="add-link hide-from-toc">2</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="Allocator_ValidateBufferCollectionToken_Result.framework_err">
 <td><h3 id="Allocator_ValidateBufferCollectionToken_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
@@ -5138,14 +5130,6 @@ that case sysmem will eventually complain loudly via syslog (currently
             </td>
             <td></td>
         </tr>
-        <tr id="BufferCollectionTokenGroup_CreateChildrenSync_Result.">
-<td><h3 id="BufferCollectionTokenGroup_CreateChildrenSync_Result." class="add-link hide-from-toc">2</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="BufferCollectionTokenGroup_CreateChildrenSync_Result.framework_err">
 <td><h3 id="BufferCollectionTokenGroup_CreateChildrenSync_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
@@ -5165,14 +5149,6 @@ that case sysmem will eventually complain loudly via syslog (currently
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BufferCollectionToken_DuplicateSync_Response'>BufferCollectionToken_DuplicateSync_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="BufferCollectionToken_DuplicateSync_Result.">
-<td><h3 id="BufferCollectionToken_DuplicateSync_Result." class="add-link hide-from-toc">2</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
             </td>
             <td></td>
         </tr>
@@ -5258,14 +5234,6 @@ that case sysmem will eventually complain loudly via syslog (currently
             </td>
             <td></td>
         </tr>
-        <tr id="Node_GetBufferCollectionId_Result.">
-<td><h3 id="Node_GetBufferCollectionId_Result." class="add-link hide-from-toc">2</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="Node_GetBufferCollectionId_Result.framework_err">
 <td><h3 id="Node_GetBufferCollectionId_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
@@ -5285,14 +5253,6 @@ that case sysmem will eventually complain loudly via syslog (currently
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Node_GetNodeRef_Response'>Node_GetNodeRef_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Node_GetNodeRef_Result.">
-<td><h3 id="Node_GetNodeRef_Result." class="add-link hide-from-toc">2</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
             </td>
             <td></td>
         </tr>
@@ -5345,14 +5305,6 @@ that case sysmem will eventually complain loudly via syslog (currently
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Node_Sync_Response'>Node_Sync_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Node_Sync_Result.">
-<td><h3 id="Node_Sync_Result." class="add-link hide-from-toc">2</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
             </td>
             <td></td>
         </tr>

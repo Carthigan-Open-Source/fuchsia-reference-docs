@@ -1125,14 +1125,6 @@ to make visually similar UTF8 strings that
 have differing bytecode representations.</p>
 </td>
         </tr>
-        <tr id="Identity.">
-<td><h3 id="Identity." class="add-link hide-from-toc">2</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="Identity.net_type">
 <td><h3 id="Identity.net_type" class="add-link hide-from-toc">3</h3></td>
             <td><code>net_type</code></td>

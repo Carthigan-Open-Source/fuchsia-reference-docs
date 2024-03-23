@@ -1688,14 +1688,6 @@ earlier in this file is removed.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="Capability.">
-<td><h3 id="Capability." class="add-link hide-from-toc">5</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="Capability.event_stream">
 <td><h3 id="Capability.event_stream" class="add-link hide-from-toc">6</h3></td>
             <td><code>event_stream</code></td>

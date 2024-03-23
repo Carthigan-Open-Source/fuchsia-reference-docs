@@ -87,14 +87,6 @@ specifies how to configure the stream.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="ArchiveAccessor_StreamDiagnostics_Result.">
-<td><h3 id="ArchiveAccessor_StreamDiagnostics_Result." class="add-link hide-from-toc">2</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="ArchiveAccessor_StreamDiagnostics_Result.framework_err">
 <td><h3 id="ArchiveAccessor_StreamDiagnostics_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>

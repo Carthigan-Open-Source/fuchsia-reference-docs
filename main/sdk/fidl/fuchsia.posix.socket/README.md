@@ -14277,14 +14277,6 @@ silently dropped.</p>
             <td><p>Name of the interface.</p>
 </td>
         </tr>
-        <tr id="InterfaceAddresses.">
-<td><h3 id="InterfaceAddresses." class="add-link hide-from-toc">3</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="InterfaceAddresses.addresses">
 <td><h3 id="InterfaceAddresses.addresses" class="add-link hide-from-toc">4</h3></td>
             <td><code>addresses</code></td>
@@ -14353,14 +14345,6 @@ operation.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="IpSendControlData.">
-<td><h3 id="IpSendControlData." class="add-link hide-from-toc">1</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="IpSendControlData.ttl">
 <td><h3 id="IpSendControlData.ttl" class="add-link hide-from-toc">2</h3></td>
             <td><code>ttl</code></td>
@@ -14419,14 +14403,6 @@ packet.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="Ipv6SendControlData.">
-<td><h3 id="Ipv6SendControlData." class="add-link hide-from-toc">1</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="Ipv6SendControlData.hoplimit">
 <td><h3 id="Ipv6SendControlData.hoplimit" class="add-link hide-from-toc">2</h3></td>
             <td><code>hoplimit</code></td>
@@ -14601,22 +14577,6 @@ sending an IPv6 packet.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="SocketRecvControlData.">
-<td><h3 id="SocketRecvControlData." class="add-link hide-from-toc">1</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="SocketRecvControlData.">
-<td><h3 id="SocketRecvControlData." class="add-link hide-from-toc">2</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="SocketRecvControlData.timestamp">
 <td><h3 id="SocketRecvControlData.timestamp" class="add-link hide-from-toc">3</h3></td>
             <td><code>timestamp</code></td>
@@ -14700,187 +14660,11 @@ readiness or shutdown-ness.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">3</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">4</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">5</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">6</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">7</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">8</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">9</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">10</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="TcpInfo.rto_usec">
 <td><h3 id="TcpInfo.rto_usec" class="add-link hide-from-toc">11</h3></td>
             <td><code>rto_usec</code></td>
             <td>
                 <code>uint32</code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">12</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">13</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">14</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">15</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">16</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">17</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">18</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">19</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">20</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">21</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">22</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">23</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">24</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">25</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
             </td>
             <td></td>
         </tr>
@@ -14916,219 +14700,11 @@ readiness or shutdown-ness.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">30</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">31</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">32</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">33</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">34</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">35</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">36</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">37</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">38</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">39</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">40</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">41</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">42</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">43</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">44</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">45</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">46</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">47</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">48</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">49</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">50</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">51</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">52</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">53</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="TcpInfo.reorder_seen">
 <td><h3 id="TcpInfo.reorder_seen" class="add-link hide-from-toc">54</h3></td>
             <td><code>reorder_seen</code></td>
             <td>
                 <code>bool</code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">55</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="TcpInfo.">
-<td><h3 id="TcpInfo." class="add-link hide-from-toc">56</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
             </td>
             <td></td>
         </tr>

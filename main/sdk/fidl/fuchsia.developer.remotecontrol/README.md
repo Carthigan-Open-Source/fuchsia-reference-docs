@@ -364,14 +364,6 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="IdentifyHostResponse.">
-<td><h3 id="IdentifyHostResponse." class="add-link hide-from-toc">1</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="IdentifyHostResponse.nodename">
 <td><h3 id="IdentifyHostResponse.nodename" class="add-link hide-from-toc">2</h3></td>
             <td><code>nodename</code></td>

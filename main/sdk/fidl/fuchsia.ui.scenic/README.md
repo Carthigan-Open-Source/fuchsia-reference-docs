@@ -761,14 +761,6 @@ Optional.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="Command.">
-<td><h3 id="Command." class="add-link hide-from-toc">2</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="Command.views">
 <td><h3 id="Command.views" class="add-link hide-from-toc">3</h3></td>
             <td><code>views</code></td>

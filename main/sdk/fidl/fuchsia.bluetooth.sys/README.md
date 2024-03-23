@@ -1616,22 +1616,6 @@ Type: <code>uint32</code>
             <td><p>The name of the peer, if known.</p>
 </td>
         </tr>
-        <tr id="BondingData.">
-<td><h3 id="BondingData." class="add-link hide-from-toc">4</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="BondingData.">
-<td><h3 id="BondingData." class="add-link hide-from-toc">5</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="BondingData.address">
 <td><h3 id="BondingData.address" class="add-link hide-from-toc">6</h3></td>
             <td><code>address</code></td>
@@ -1751,14 +1735,6 @@ care to assign an IRK that consistent with the local bt-host identity.</p>
             <td><p>The Bluetooth technologies that are supported by this adapter.</p>
 <p>This field is always present.</p>
 </td>
-        </tr>
-        <tr id="HostInfo.">
-<td><h3 id="HostInfo." class="add-link hide-from-toc">3</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
         </tr>
         <tr id="HostInfo.active">
 <td><h3 id="HostInfo.active" class="add-link hide-from-toc">4</h3></td>

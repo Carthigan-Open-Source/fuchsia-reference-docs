@@ -1738,14 +1738,6 @@ component.</p>
             <td><p>(Required) The name by which the capability is being exposed.</p>
 </td>
         </tr>
-        <tr id="ExposeResolver.">
-<td><h3 id="ExposeResolver." class="add-link hide-from-toc">5</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="ExposeResolver.source_dictionary">
 <td><h3 id="ExposeResolver.source_dictionary" class="add-link hide-from-toc">6</h3></td>
             <td><code>source_dictionary</code></td>
@@ -1812,14 +1804,6 @@ component's realm or the framework.</p>
             </td>
             <td><p>(Required) The name by which the capability is being exposed.</p>
 </td>
-        </tr>
-        <tr id="ExposeRunner.">
-<td><h3 id="ExposeRunner." class="add-link hide-from-toc">5</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
         </tr>
         <tr id="ExposeRunner.source_dictionary">
 <td><h3 id="ExposeRunner.source_dictionary" class="add-link hide-from-toc">6</h3></td>

@@ -2519,14 +2519,6 @@ array is the name by which the Module was started by the parent Module
 instance calling StartModule().</p>
 </td>
         </tr>
-        <tr id="ModuleData.">
-<td><h3 id="ModuleData." class="add-link hide-from-toc">3</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="ModuleData.module_source">
 <td><h3 id="ModuleData.module_source" class="add-link hide-from-toc">4</h3></td>
             <td><code>module_source</code></td>
@@ -2843,14 +2835,6 @@ operations to watchers of a story (through SessionWatcher) as are used
 to control a story.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="StoryCommand.">
-<td><h3 id="StoryCommand." class="add-link hide-from-toc">1</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="StoryCommand.add_mod">
 <td><h3 id="StoryCommand.add_mod" class="add-link hide-from-toc">2</h3></td>
             <td><code>add_mod</code></td>
@@ -2868,30 +2852,6 @@ to control a story.</p>
             </td>
             <td><p>Removes an existing Mod.</p>
 </td>
-        </tr>
-        <tr id="StoryCommand.">
-<td><h3 id="StoryCommand." class="add-link hide-from-toc">4</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="StoryCommand.">
-<td><h3 id="StoryCommand." class="add-link hide-from-toc">5</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="StoryCommand.">
-<td><h3 id="StoryCommand." class="add-link hide-from-toc">6</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
         </tr>
 </table>
 

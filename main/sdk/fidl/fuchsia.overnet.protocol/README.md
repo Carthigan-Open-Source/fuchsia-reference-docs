@@ -453,14 +453,6 @@ Client QUIC connections send this xunion to servers over QUIC stream 0.</p>
             <td><p>Update this peers description on the server.</p>
 </td>
         </tr>
-        <tr id="PeerMessage.">
-<td><h3 id="PeerMessage." class="add-link hide-from-toc">3</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="PeerMessage.open_transfer">
 <td><h3 id="PeerMessage.open_transfer" class="add-link hide-from-toc">4</h3></td>
             <td><code>open_transfer</code></td>
@@ -469,14 +461,6 @@ Client QUIC connections send this xunion to servers over QUIC stream 0.</p>
             </td>
             <td><p>Open a transfered stream.</p>
 </td>
-        </tr>
-        <tr id="PeerMessage.">
-<td><h3 id="PeerMessage." class="add-link hide-from-toc">5</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
         </tr>
 </table>
 
@@ -494,14 +478,6 @@ The ConfigResponse message must have been sent already.</p>
             </td>
             <td><p>Acknowledge an UpdateLinkStatus message</p>
 </td>
-        </tr>
-        <tr id="PeerReply.">
-<td><h3 id="PeerReply." class="add-link hide-from-toc">2</h3></td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
         </tr>
 </table>
 
