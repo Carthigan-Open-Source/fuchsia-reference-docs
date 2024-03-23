@@ -9182,7 +9182,7 @@ Usage:  ffx product create --product-name <product-name> --product-version <prod
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--product-name</nobr> | product.board label. e.g. "workstation_eng.qemu-x64".
+| <nobr>--product-name</nobr> | product.board label. e.g. "workstation_eng.x64".
 | <nobr>--product-version</nobr> | unique version of this product.board.
 | <nobr>--partitions</nobr> | path to a partitions config, which lists the physical partitions of the target.
 | <nobr>--system-a</nobr> | path to an assembly manifest, which specifies images to put in slot A.
