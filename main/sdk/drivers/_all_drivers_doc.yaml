@@ -1274,7 +1274,7 @@ drivers_documentation:
   - A311D
   - A5
   - A1
-  name: aml-cpu-v2
+  name: aml-cpu-v1
   path: //src/devices/cpu/drivers/aml-cpu
   short_description: AMLogic cpu frequency scaling driver
   supported_system_configurations: []
