@@ -19,7 +19,7 @@ Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [--schema] [--stamp
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>-c, --config</nobr> | override configuration values (key=value or json)
+| <nobr>-c, --config</nobr> | override configuration values (key=value, JSON string, or path to a JSON config file)
 | <nobr>-e, --env</nobr> | override the path to the environment configuration file (file path)
 | <nobr>--machine</nobr> | produce output for a machine in the specified format; available formats: "json", "json-pretty"
 | <nobr>--schema</nobr> | produce the JSON schema for the MachineWriter output. The `--machine` option is required when producing the schema.
