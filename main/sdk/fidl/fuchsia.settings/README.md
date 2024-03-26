@@ -210,6 +210,42 @@ will be closed.</p>
         </tr>
 </table>
 
+### WatchLightSensor {#Display.WatchLightSensor}
+
+<p>Obtains the current data from the light sensor. Returns immediately on
+first call; subsequent calls return when the light sensor value changes
+by a certain amount measured in lux.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 16</span> <span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
+
+
+
+#### Request {#Display.WatchLightSensor_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>delta</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Display.WatchLightSensor_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>light_sensor_data</code></td>
+            <td>
+                <code><a class='link' href='#LightSensorData'>LightSensorData</a></code>
+            </td>
+        </tr>
+</table>
+
 ## DoNotDisturb {#DoNotDisturb}
 *Defined in [fuchsia.settings/do_not_disturb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/do_not_disturb.fidl;l=15)*
 <p>Modify or watch do-not-disturb (DND) mode. While DND is active, distractions
@@ -980,7 +1016,7 @@ generated per second.</p>
 </table>
 
 ### Display_Set_Response  {#Display_Set_Response data-text="Display_Set_Response"}
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=44)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=40)*
 
 &lt;EMPTY&gt;
 
@@ -1351,7 +1387,7 @@ Type: <code>uint32</code>
 ### LowLightMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LowLightMode data-text="LowLightMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=97)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=93)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1409,7 +1445,7 @@ Type: <code>uint32</code>
 ### ThemeType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ThemeType data-text="ThemeType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=110)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=106)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1687,7 +1723,7 @@ SetAccessibilityInfo to fail with INVALID_VALUE.</p>
 ### DisplaySettings  {#DisplaySettings data-text="DisplaySettings"}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=57)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=53)*
 <p>DisplaySettings are used to determine the output state of the display.
 The display can be toggled between two modes, auto-brightness on and
 auto-brightness off.</p>
@@ -2055,6 +2091,39 @@ visible until the light group is back on.</p>
         </tr>
 </table>
 
+### LightSensorData  {#LightSensorData data-text="LightSensorData"}
+
+
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=77)*
+<h1>Deprecation</h1>
+<p>This struct is being replaced with the struct
+fuchsia.lightsensor.LightSensorData. The [illuminance_lux] value here was
+incorrectly named and actually represents the clear color channel from the
+light sensor.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 16</span> <span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="LightSensorData.illuminance_lux">
+<td><h3 id="LightSensorData.illuminance_lux" class="add-link hide-from-toc">1</h3></td>
+            <td><code>illuminance_lux</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>Brightness from the light sensor (a.k.a. the <code>Clear</code> value in RGBC).</p>
+</td>
+        </tr>
+        <tr id="LightSensorData.color">
+<td><h3 id="LightSensorData.color" class="add-link hide-from-toc">2</h3></td>
+            <td><code>color</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.types/'>fuchsia.ui.types</a>/<a class='link' href='../fuchsia.ui.types/#ColorRgb'>ColorRgb</a></code>
+            </td>
+            <td><p>Color measured by light sensor in rgb.</p>
+</td>
+        </tr>
+</table>
+
 ### LightState  {#LightState data-text="LightState"}
 
 
@@ -2159,7 +2228,7 @@ over during setup.</p>
 ### Theme  {#Theme data-text="Theme"}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=89)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=85)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2259,7 +2328,7 @@ regardless of <code>level</code>.</p>
 </table>
 
 ### Display_Set_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Display_Set_Result data-text="Display_Set_Result"}
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=44)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=40)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Display_Set_Result.response">
@@ -2544,7 +2613,7 @@ Type: <code>uint32</code>
 ### ThemeMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ThemeMode data-text="ThemeMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=122)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=118)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
