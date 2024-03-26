@@ -9,8 +9,40 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=17)*
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=32)*
 
+
+### GetVmoReferences {#Controller.GetVmoReferences}
+
+<p>Returns all processes that have open files that are backed by a vmo with koid.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Controller.GetVmoReferences_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ControllerGetVmoReferencesRequest'>ControllerGetVmoReferencesRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Controller.GetVmoReferences_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Controller_GetVmoReferences_Result'>Controller_GetVmoReferences_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ### SpawnConsole {#Controller.SpawnConsole}
 
@@ -107,7 +139,7 @@ as components with the <code>starnix_container</code> runner.</p>
 </table>
 
 ### Controller_SpawnConsole_Response  {#Controller_SpawnConsole_Response data-text="Controller_SpawnConsole_Response"}
-*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=35)*
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=50)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -127,7 +159,7 @@ as components with the <code>starnix_container</code> runner.</p>
 ### SpawnConsoleError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SpawnConsoleError data-text="SpawnConsoleError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=40)*
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=63)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -148,10 +180,27 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
+### ControllerGetVmoReferencesRequest  {#ControllerGetVmoReferencesRequest data-text="ControllerGetVmoReferencesRequest"}
+
+
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=56)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ControllerGetVmoReferencesRequest.koid">
+<td><h3 id="ControllerGetVmoReferencesRequest.koid" class="add-link hide-from-toc">1</h3></td>
+            <td><code>koid</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### ControllerSpawnConsoleRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ControllerSpawnConsoleRequest data-text="ControllerSpawnConsoleRequest"}
 
 
-*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=28)*
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=43)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -208,7 +257,7 @@ Type: <code>uint32</code>
 ### ControllerVsockConnectRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ControllerVsockConnectRequest data-text="ControllerVsockConnectRequest"}
 
 
-*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=19)*
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=34)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -230,11 +279,96 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### Controller_GetVmoReferences_Response  {#Controller_GetVmoReferences_Response data-text="Controller_GetVmoReferences_Response"}
+
+
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=58)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Controller_GetVmoReferences_Response.references">
+<td><h3 id="Controller_GetVmoReferences_Response.references" class="add-link hide-from-toc">1</h3></td>
+            <td><code>references</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#VmoReference'>VmoReference</a>&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### VmoReference  {#VmoReference data-text="VmoReference"}
+
+
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=17)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="VmoReference.process_name">
+<td><h3 id="VmoReference.process_name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>process_name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The name of the process containing a file backed by the vmo.</p>
+</td>
+        </tr>
+        <tr id="VmoReference.pid">
+<td><h3 id="VmoReference.pid" class="add-link hide-from-toc">2</h3></td>
+            <td><code>pid</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The Starnix pid of the process containing a file backed by the vmo.</p>
+</td>
+        </tr>
+        <tr id="VmoReference.fd">
+<td><h3 id="VmoReference.fd" class="add-link hide-from-toc">3</h3></td>
+            <td><code>fd</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td><p>The file descriptor number in the process that refers to the vmo.</p>
+</td>
+        </tr>
+        <tr id="VmoReference.koid">
+<td><h3 id="VmoReference.koid" class="add-link hide-from-toc">4</h3></td>
+            <td><code>koid</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The koid of the vmo.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **UNIONS**
 
+### Controller_GetVmoReferences_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_GetVmoReferences_Result data-text="Controller_GetVmoReferences_Result"}
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=58)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Controller_GetVmoReferences_Result.response">
+<td><h3 id="Controller_GetVmoReferences_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_GetVmoReferences_Response'>Controller_GetVmoReferences_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Controller_GetVmoReferences_Result.framework_err">
+<td><h3 id="Controller_GetVmoReferences_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Controller_SpawnConsole_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_SpawnConsole_Result data-text="Controller_SpawnConsole_Result"}
-*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=35)*
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=50)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Controller_SpawnConsole_Result.response">
