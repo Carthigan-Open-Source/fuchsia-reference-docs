@@ -89,6 +89,7 @@ Command | Category | Description
 [run-host-tests](cmd/run-host-tests.md) | [Test](test/README.md) | DEPRECATED! build and run tests on host
 [run-in-build-dir](cmd/run-in-build-dir.md) | [Build](build/README.md) | Run the given command at the root of the current build directory
 [run-netboot](cmd/run-netboot.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | start fuchsia in qemu via netboot
+[run-script](cmd/run-script.md) | [Other](other/README.md) | Run a custom combination of commands, able to take advantage of `fx -i` (iterative mode)
 [scp](cmd/scp.md) | [Device management](device_management/README.md) | invoke scp with the build ssh config
 [sdk-deps](cmd/sdk-deps.md) | [Other](other/README.md) | List the dependencies of a target, and if dependencies are in SDK
 [self-build](cmd/self-build.md) | [Build](build/README.md) | build the minimal host dependencies to run fx main workflows

@@ -14,6 +14,7 @@ Command | Description
 [netboot-remote](../cmd/netboot-remote.md) | Remotely build, fetch and netboot
 [pave-remote](../cmd/pave-remote.md) | Remotely build, fetch and pave
 [pave-zedboot-remote](../cmd/pave-zedboot-remote.md) | Remotely build, fetch and pave zedboot
+[run-script](../cmd/run-script.md) | Run a custom combination of commands, able to take advantage of `fx -i` (iterative mode)
 [sdk-deps](../cmd/sdk-deps.md) | List the dependencies of a target, and if dependencies are in SDK
 [serve-remote](../cmd/serve-remote.md) | serve from a remote workstation
 [setup-macos](../cmd/setup-macos.md) | register host tools at MacOS Application Firewall
