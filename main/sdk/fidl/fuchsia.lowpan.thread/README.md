@@ -205,7 +205,7 @@ does not support this protocol.</li>
 
 
 ## Feature {#Feature}
-*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=81)*
+*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=85)*
 <p>Protocol for fetching and updating the OpenThread feature configuration
 for a specific LoWPAN interface.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
@@ -263,7 +263,7 @@ interface.</p>
 &lt;EMPTY&gt;
 
 ## FeatureConnector {#FeatureConnector}
-*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=55)*
+*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=59)*
 <p>Protocol for connecting to <a class='link' href='#Feature'>Feature</a> on a LoWPAN device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -628,6 +628,16 @@ be used in lowpan-ot-driver.</p>
             </td>
             <td><p>Determines if DHCPv6-PD is enabled or disabled.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
+</td>
+        </tr>
+        <tr id="FeatureConfig.dns_upstream_query_enabled">
+<td><h3 id="FeatureConfig.dns_upstream_query_enabled" class="add-link hide-from-toc">7</h3></td>
+            <td><code>dns_upstream_query_enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Determines if DNS upstream query is enabled or disabled.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
 </td>
         </tr>
 </table>
