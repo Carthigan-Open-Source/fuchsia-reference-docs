@@ -12224,15 +12224,15 @@ __Options__ | &nbsp;
 __Examples__
 
 
-<pre>With a known update package URL, trigger an update:
+<pre>With a known update package URL, trigger an update and reboot:
 
     $ ffx target update force-install fuchsia-pkg://fuchsia.com/update
 
-Also trigger a reboot after update:
+Don't reboot after update:
 
     $ ffx target update force-install
     fuchsia-pkg://fuchsia.com/update
-    --reboot</pre>
+    --reboot false</pre>
 
 
 
