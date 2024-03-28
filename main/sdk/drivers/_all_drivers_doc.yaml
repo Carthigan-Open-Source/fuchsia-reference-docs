@@ -1291,23 +1291,6 @@ drivers_documentation:
 - areas:
   - GPIO
   families:
-  - axg
-  manufacturer: AMLogic
-  models:
-  - A113
-  - S905D2
-  - T931
-  - S905D3
-  - A311D
-  - A5
-  - A1
-  name: aml-gpio
-  path: //src/devices/gpio/drivers/aml-gpio
-  short_description: AMLogic GPIO driver
-  supported_system_configurations: []
-- areas:
-  - GPIO
-  families:
   - generic
   manufacturer: ''
   models:
@@ -1334,21 +1317,6 @@ drivers_documentation:
   name: aml-hrtimer
   path: //src/devices/hrtimer/drivers/aml-hrtimer
   short_description: AMlogic High Resolution Timers Driver
-  supported_system_configurations: []
-- areas:
-  - I2C
-  families: []
-  manufacturer: AMLogic
-  models:
-  - A113
-  - S905D2
-  - T931
-  - S905D3
-  - A311D
-  - A5
-  name: aml-i2c
-  path: //src/devices/i2c/drivers/aml-i2c
-  short_description: AMLogic I2C driver
   supported_system_configurations: []
 - areas:
   - I2C
