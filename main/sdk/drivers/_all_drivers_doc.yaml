@@ -1268,21 +1268,6 @@ drivers_documentation:
   families: []
   manufacturer: AMLogic
   models:
-  - S905D2
-  - T931
-  - S905D3
-  - A311D
-  - A5
-  - A1
-  name: aml-cpu-v1
-  path: //src/devices/cpu/drivers/aml-cpu
-  short_description: AMLogic cpu frequency scaling driver
-  supported_system_configurations: []
-- areas:
-  - Misc
-  families: []
-  manufacturer: AMLogic
-  models:
   - T931
   name: aml-cpu-legacy
   path: //src/devices/cpu/drivers/aml-cpu-legacy
