@@ -2961,16 +2961,6 @@ drivers_documentation:
 - areas:
   - Display
   families: []
-  manufacturer: AMD
-  models:
-  - Kaveri R7
-  name: simple.amd-kaveri
-  path: //src/graphics/display/drivers/simple
-  short_description: Simple PCI AMD display driver
-  supported_system_configurations: []
-- areas:
-  - Display
-  families: []
   manufacturer: ''
   models: []
   name: simple.bochs
@@ -2980,38 +2970,11 @@ drivers_documentation:
 - areas:
   - Display
   families: []
-  manufacturer: Google
-  models: []
-  name: simple.gga
-  path: //src/graphics/display/drivers/simple
-  short_description: Simple PCI Google Graphics adapter display driver
-  supported_system_configurations: []
-- areas:
-  - Display
-  families: []
   manufacturer: Intel
   models: []
   name: simple.intel
   path: //src/graphics/display/drivers/simple
   short_description: Simple PCI Intel display driver
-  supported_system_configurations: []
-- areas:
-  - Display
-  families: []
-  manufacturer: Nvidia
-  models: []
-  name: simple.nv
-  path: //src/graphics/display/drivers/simple
-  short_description: Simple PCI Nvidia display driver
-  supported_system_configurations: []
-- areas:
-  - Display
-  families: []
-  manufacturer: Vmware
-  models: []
-  name: simple.vmware
-  path: //src/graphics/display/drivers/simple
-  short_description: Simple PCI Vmware display driver
   supported_system_configurations: []
 - areas:
   - Graphics
