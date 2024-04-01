@@ -309,7 +309,7 @@ Type: <code>uint32</code>
 ### IdentifyHostError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#IdentifyHostError data-text="IdentifyHostError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl;l=61)*
+*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl;l=60)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

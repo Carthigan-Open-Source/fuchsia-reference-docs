@@ -1322,7 +1322,7 @@ ReportID. If this doesn't exist, report_id is 0.</p>
 ### KeyboardDescriptor  {#KeyboardDescriptor data-text="KeyboardDescriptor"}
 
 
-*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=31)*
+*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=28)*
 <p>The capabilities of a keyboard device.</p>
 
 <table>
@@ -1368,7 +1368,7 @@ to the device.</p>
 ### KeyboardInputReport  {#KeyboardInputReport data-text="KeyboardInputReport"}
 
 
-*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=37)*
+*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=34)*
 <p>A single report created by a keyboard device.</p>
 
 <table>
@@ -1387,7 +1387,7 @@ to the device.</p>
 ### KeyboardOutputDescriptor  {#KeyboardOutputDescriptor data-text="KeyboardOutputDescriptor"}
 
 
-*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=25)*
+*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=22)*
 <p>Describes the format of the output report that can be sent to the keyboard..</p>
 
 <table>
@@ -1406,7 +1406,7 @@ to the device.</p>
 ### KeyboardOutputReport  {#KeyboardOutputReport data-text="KeyboardOutputReport"}
 
 
-*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=46)*
+*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=40)*
 <p>A single report containing output information for a keyboard.</p>
 
 <table>

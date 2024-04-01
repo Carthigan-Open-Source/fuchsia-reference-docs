@@ -1445,7 +1445,7 @@ when the state changes.</p>
 ## **STRUCTS**
 
 ### AddMod [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AddMod data-text="AddMod"}
-*Defined in [fuchsia.modular/story_command.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/story_command.fidl;l=36)*
+*Defined in [fuchsia.modular/story_command.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/story_command.fidl;l=24)*
 <p>Adds a mod described by <code>intent</code> to the story with name <code>mod_name</code>. If
 <code>mod_name</code> already exists in the story, the mod is updated.</p>
 
@@ -1747,7 +1747,7 @@ DEPRECATED.</p>
 </table>
 
 ### RemoveMod  {#RemoveMod data-text="RemoveMod"}
-*Defined in [fuchsia.modular/story_command.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/story_command.fidl;l=66)*
+*Defined in [fuchsia.modular/story_command.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/story_command.fidl;l=54)*
 <p>Removes the mod under <code>mod_name</code> from the story.</p>
 
 <table>
@@ -2142,7 +2142,7 @@ Type: <code>uint32</code>
 ### ModuleSource [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ModuleSource data-text="ModuleSource"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.modular/module_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/module_data.fidl;l=60)*
+*Defined in [fuchsia.modular/module_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/module_data.fidl;l=58)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
