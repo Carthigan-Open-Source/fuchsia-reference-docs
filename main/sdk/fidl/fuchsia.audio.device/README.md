@@ -2170,7 +2170,7 @@ change across system reboots.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether the device is a source (is_input TRUE) or destination (is_input FALSE) of audio.</p>
-<p>Required for StreamConfig; optional for Codec.</p>
+<p>Required for StreamConfig; optional for Codec; absent for Composite.</p>
 </td>
         </tr>
         <tr id="Info.ring_buffer_format_sets">
@@ -2185,7 +2185,7 @@ If the device exposes one or more RingBuffer ENDPOINT elements, this field must 
 and its vector must contain exactly one entry for each relevant ENDPOINT element.
 If the device exposes NO RingBuffer ENDPOINT elements, this field must be omitted (entirely
 absent, rather than populated with an empty vector).</p>
-<p>Required for StreamConfig; absent for Codec.</p>
+<p>Required for StreamConfig; optional for Composite; absent for Codec.</p>
 </td>
         </tr>
         <tr id="Info.dai_format_sets">
@@ -2200,7 +2200,7 @@ If the device exposes one or more Dai ENDPOINT elements, this field must be pres
 vector must contain exactly one entry for each relevant ENDPOINT element.
 If the device exposes NO Dai ENDPOINT elements, this field must be omitted (entirely absent,
 rather than populated with an empty vector).</p>
-<p>Required for Codec; absent for StreamConfig.</p>
+<p>Required for Codec; optional for Composite; absent for StreamConfig.</p>
 </td>
         </tr>
         <tr id="Info.gain_caps">
@@ -2210,7 +2210,7 @@ rather than populated with an empty vector).</p>
                 <code><a class='link' href='#GainCapabilities'>GainCapabilities</a></code>
             </td>
             <td><p>The device's gain/mute capabilities.</p>
-<p>Required for StreamConfig; absent for Codec.</p>
+<p>Required for StreamConfig; absent for Codec and Composite.</p>
 </td>
         </tr>
         <tr id="Info.plug_detect_caps">
@@ -2220,7 +2220,7 @@ rather than populated with an empty vector).</p>
                 <code><a class='link' href='#PlugDetectCapabilities'>PlugDetectCapabilities</a></code>
             </td>
             <td><p>The device's hot-plug capabilities.</p>
-<p>Required.</p>
+<p>Required for Codec and StreamConfig; absent for Composite.</p>
 </td>
         </tr>
         <tr id="Info.clock_domain">
@@ -2246,7 +2246,7 @@ montonic clock and will always be synchronized with that timeline.</p>
 other known clocks (even any other clocks in <code>CLOCK_DOMAIN_EXTERNAL</code>).</p>
 </li>
 </ul>
-<p>Required for StreamConfig; absent for Codec.</p>
+<p>Required for Composite and StreamConfig; absent for Codec.</p>
 </td>
         </tr>
         <tr id="Info.signal_processing_elements">
@@ -2257,7 +2257,7 @@ other known clocks (even any other clocks in <code>CLOCK_DOMAIN_EXTERNAL</code>)
             </td>
             <td><p>The vector of supported signal-processing elements.
 If present, must contain at least one element.</p>
-<p>Optional.</p>
+<p>Required for Composite; optional for Codec and StreamConfig.</p>
 </td>
         </tr>
         <tr id="Info.signal_processing_topologies">
@@ -2268,7 +2268,7 @@ If present, must contain at least one element.</p>
             </td>
             <td><p>The vector of supported signal-processing topologies.
 If present, must contain at least one element.</p>
-<p>Optional.</p>
+<p>Required for Composite; optional for Codec and StreamConfig.</p>
 </td>
         </tr>
 </table>
