@@ -10,7 +10,7 @@
 ## **PROTOCOLS**
 
 ## DeviceControl {#DeviceControl}
-*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=83)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=78)*
 <p>Enumerate, query, and control audio devices from clients.</p>
 
 
@@ -201,8 +201,33 @@
 
 ## **STRUCTS**
 
+### Devfs  {#Devfs data-text="Devfs"}
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=67)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Devfs.id">
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Name'>Name</a></code>
+            </td>
+            <td><p>ID of device.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="Devfs.device_type">
+            <td><code>device_type</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.audio.device/'>fuchsia.audio.device</a>/<a class='link' href='../fuchsia.audio.device/#DeviceType'>DeviceType</a></code>
+            </td>
+            <td><p>Device type.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### DeviceControl_DeviceSetGainState_Response  {#DeviceControl_DeviceSetGainState_Response data-text="DeviceControl_DeviceSetGainState_Response"}
-*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=117)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=112)*
 
 &lt;EMPTY&gt;
 
@@ -295,7 +320,7 @@ Client can retry this request.</p>
 ### CompositeDeviceInfo  {#CompositeDeviceInfo data-text="CompositeDeviceInfo"}
 
 
-*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=48)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=49)*
 <p>Information about a device that supports the fuchsia.hardware.audio/Composite protocol.</p>
 
 <table>
@@ -366,7 +391,7 @@ and the system monotonic clock.</p>
 ### DeviceControlDeviceSetGainStateRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceControlDeviceSetGainStateRequest data-text="DeviceControlDeviceSetGainStateRequest"}
 
 
-*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=107)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=102)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -395,7 +420,7 @@ and the system monotonic clock.</p>
 ### DeviceControlGetDeviceInfoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceControlGetDeviceInfoRequest data-text="DeviceControlGetDeviceInfoRequest"}
 
 
-*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=93)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=88)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -415,7 +440,7 @@ whether it is an input or output device.</p>
 ### DeviceControl_GetDeviceInfo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceControl_GetDeviceInfo_Response data-text="DeviceControl_GetDeviceInfo_Response"}
 
 
-*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=99)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=94)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -434,7 +459,7 @@ whether it is an input or output device.</p>
 ### DeviceControl_ListDevices_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceControl_ListDevices_Response data-text="DeviceControl_ListDevices_Response"}
 
 
-*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=85)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=80)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -444,48 +469,8 @@ whether it is an input or output device.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#DeviceSelector'>DeviceSelector</a>&gt;[256]</code>
             </td>
-            <td><p>List of available devices, sorted by name.</p>
+            <td><p>List of available devices.</p>
 <p>Required.</p>
-</td>
-        </tr>
-</table>
-
-### DeviceSelector  {#DeviceSelector data-text="DeviceSelector"}
-
-
-*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=64)*
-<p>Identifies which device to retrieve information about.</p>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="DeviceSelector.is_input">
-<td><h3 id="DeviceSelector.is_input" class="add-link hide-from-toc">1</h3></td>
-            <td><code>is_input</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Whether device is input or output.</p>
-<p>Required. Future device types may not require this field.</p>
-</td>
-        </tr>
-        <tr id="DeviceSelector.id">
-<td><h3 id="DeviceSelector.id" class="add-link hide-from-toc">2</h3></td>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Path'>Path</a></code>
-            </td>
-            <td><p>ID of device.</p>
-<p>Required.</p>
-</td>
-        </tr>
-        <tr id="DeviceSelector.device_type">
-<td><h3 id="DeviceSelector.device_type" class="add-link hide-from-toc">3</h3></td>
-            <td><code>device_type</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.hardware.audio/'>fuchsia.hardware.audio</a>/<a class='link' href='../fuchsia.hardware.audio/#DeviceType'>DeviceType</a></code>
-            </td>
-            <td><p>Device type.</p>
-<p>Optional. If not specified, defaults to StreamConfig.</p>
 </td>
         </tr>
 </table>
@@ -775,7 +760,7 @@ provided by the renderer is used.</p>
 ### StreamConfigDeviceInfo  {#StreamConfigDeviceInfo data-text="StreamConfigDeviceInfo"}
 
 
-*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=24)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=25)*
 <p>Information about a device that supports the fuchsia.hardware.audio/StreamConfig protocol.</p>
 
 <table>
@@ -904,7 +889,7 @@ monotonic clock.</p>
 </table>
 
 ### DeviceControl_DeviceSetGainState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DeviceControl_DeviceSetGainState_Result data-text="DeviceControl_DeviceSetGainState_Result"}
-*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=117)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=112)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DeviceControl_DeviceSetGainState_Result.response">
@@ -934,7 +919,7 @@ monotonic clock.</p>
 </table>
 
 ### DeviceControl_GetDeviceInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceControl_GetDeviceInfo_Result data-text="DeviceControl_GetDeviceInfo_Result"}
-*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=99)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=94)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DeviceControl_GetDeviceInfo_Result.response">
@@ -964,7 +949,7 @@ monotonic clock.</p>
 </table>
 
 ### DeviceControl_ListDevices_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceControl_ListDevices_Result data-text="DeviceControl_ListDevices_Result"}
-*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=85)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=80)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DeviceControl_ListDevices_Result.response">
@@ -994,7 +979,7 @@ monotonic clock.</p>
 </table>
 
 ### DeviceInfo [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DeviceInfo data-text="DeviceInfo"}
-*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=15)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=16)*
 <p>Information about a device.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -1014,6 +999,22 @@ monotonic clock.</p>
                 <code><a class='link' href='#CompositeDeviceInfo'>CompositeDeviceInfo</a></code>
             </td>
             <td><p>Device supports the fuchsia.hardware.audio/Composite protocol.</p>
+</td>
+        </tr>
+</table>
+
+### DeviceSelector [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DeviceSelector data-text="DeviceSelector"}
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=65)*
+<p>Identifies which device to retrieve information about.</p>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="DeviceSelector.devfs">
+<td><h3 id="DeviceSelector.devfs" class="add-link hide-from-toc">1</h3></td>
+            <td><code>devfs</code></td>
+            <td>
+                <code><a class='link' href='#Devfs'>Devfs</a></code>
+            </td>
+            <td><p>Driver node in devfs, e.g. <code>/dev/class/audio-input/3d99d780</code>.</p>
 </td>
         </tr>
 </table>
@@ -1188,7 +1189,7 @@ monotonic clock.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_COUNT_DEVICES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=12">MAX_COUNT_DEVICES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=13">MAX_COUNT_DEVICES</a></td>
                 <td>
                     <code>256</code>
                 </td>
