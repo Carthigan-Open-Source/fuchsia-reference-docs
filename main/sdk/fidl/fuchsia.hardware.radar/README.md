@@ -249,34 +249,6 @@ to receive bursts from the driver again.</p>
         </tr>
 </table>
 
-### GetBurstSize {#RadarBurstReader.GetBurstSize}
-
-<p>Returns the size in bytes of each burst reported by this driver. Clients
-should use this size to create VMOs to be registered by the driver.</p>
-<ul>
-<li>response <code>burst_size</code> the size of each radar burst in bytes.</li>
-</ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span></div>
-
-
-
-#### Request {#RadarBurstReader.GetBurstSize_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#RadarBurstReader.GetBurstSize_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>burst_size</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr>
-</table>
-
 ### OnBurst {#RadarBurstReader.OnBurst}
 
 <p>Returns the ID of a VMO containing a single burst, the time the burst

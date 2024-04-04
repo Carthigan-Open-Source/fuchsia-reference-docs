@@ -3722,17 +3722,6 @@ successful write of zero bytes.</li>
         </tr>
 </table>
 
-## Inotifier {#Inotifier}
-*Defined in [fuchsia.io/inotify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/inotify.fidl;l=13)*
-<p>Inotifier implements the linux Inotify functionality.
-It provides a mechanism for monitoring filesystem
-events.  Inotify can be used to monitor individual files, or to
-monitor directories.  When a directory is monitored, inotify will
-return events for the directory itself, and for files inside the
-directory.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 13</span> <span class="fidl-attribute fidl-version">Deprecated: 12</span></div>
-
-
 ## Linkable {#Linkable}
 *Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=407)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
@@ -6209,54 +6198,6 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
         </tr>
 </table>
 
-### InotifyEvent  {#InotifyEvent data-text="InotifyEvent"}
-*Defined in [fuchsia.io/inotify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/inotify.fidl;l=56)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 13</span> <span class="fidl-attribute fidl-version">Deprecated: 12</span></div>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="InotifyEvent.watch_descriptor">
-            <td><code>watch_descriptor</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="InotifyEvent.mask">
-            <td><code>mask</code></td>
-            <td>
-                <code><a class='link' href='#InotifyWatchMask'>InotifyWatchMask</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="InotifyEvent.cookie">
-            <td><code>cookie</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="InotifyEvent.len">
-            <td><code>len</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="InotifyEvent.filename">
-            <td><code>filename</code></td>
-            <td>
-                <code><a class='link' href='#Path'>Path</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Linkable_LinkInto_Response  {#Linkable_LinkInto_Response data-text="Linkable_LinkInto_Response"}
 *Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=429)*
 
@@ -8100,129 +8041,6 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### InotifyWatchMask [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InotifyWatchMask data-text="InotifyWatchMask"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.io/inotify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/inotify.fidl;l=19)*
-<p>Used by InotifyAddWatch to indicate the server the events to be watched on.
-Also used by <a class='link' href='#Node.Inotify'>Node.Inotify</a> to indicate the types of events
-that occurred on server side, to be notified to clients. See InotifyEvent.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 13</span> <span class="fidl-attribute fidl-version">Deprecated: 12</span></div>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="InotifyWatchMask.ACCESS">
-<td><h3 id="InotifyWatchMask.ACCESS" class="add-link hide-from-toc">ACCESS</h3></td>
-            <td>1</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.MODIFY">
-<td><h3 id="InotifyWatchMask.MODIFY" class="add-link hide-from-toc">MODIFY</h3></td>
-            <td>2</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.ATTRIB">
-<td><h3 id="InotifyWatchMask.ATTRIB" class="add-link hide-from-toc">ATTRIB</h3></td>
-            <td>4</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.CLOSE_WRITE">
-<td><h3 id="InotifyWatchMask.CLOSE_WRITE" class="add-link hide-from-toc">CLOSE_WRITE</h3></td>
-            <td>8</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.CLOSE_NOWRITE">
-<td><h3 id="InotifyWatchMask.CLOSE_NOWRITE" class="add-link hide-from-toc">CLOSE_NOWRITE</h3></td>
-            <td>16</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.OPEN">
-<td><h3 id="InotifyWatchMask.OPEN" class="add-link hide-from-toc">OPEN</h3></td>
-            <td>32</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.MOVED_FROM">
-<td><h3 id="InotifyWatchMask.MOVED_FROM" class="add-link hide-from-toc">MOVED_FROM</h3></td>
-            <td>64</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.MOVED_TO">
-<td><h3 id="InotifyWatchMask.MOVED_TO" class="add-link hide-from-toc">MOVED_TO</h3></td>
-            <td>128</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.CREATE">
-<td><h3 id="InotifyWatchMask.CREATE" class="add-link hide-from-toc">CREATE</h3></td>
-            <td>256</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.DELETE">
-<td><h3 id="InotifyWatchMask.DELETE" class="add-link hide-from-toc">DELETE</h3></td>
-            <td>512</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.DELETE_SELF">
-<td><h3 id="InotifyWatchMask.DELETE_SELF" class="add-link hide-from-toc">DELETE_SELF</h3></td>
-            <td>1024</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.MOVE_SELF">
-<td><h3 id="InotifyWatchMask.MOVE_SELF" class="add-link hide-from-toc">MOVE_SELF</h3></td>
-            <td>2048</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.UNMOUNT">
-<td><h3 id="InotifyWatchMask.UNMOUNT" class="add-link hide-from-toc">UNMOUNT</h3></td>
-            <td>8192</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.Q_OVERFLOW">
-<td><h3 id="InotifyWatchMask.Q_OVERFLOW" class="add-link hide-from-toc">Q_OVERFLOW</h3></td>
-            <td>16384</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.IGNORED">
-<td><h3 id="InotifyWatchMask.IGNORED" class="add-link hide-from-toc">IGNORED</h3></td>
-            <td>32768</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.ONLYDIR">
-<td><h3 id="InotifyWatchMask.ONLYDIR" class="add-link hide-from-toc">ONLYDIR</h3></td>
-            <td>16777216</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.DONT_FOLLOW">
-<td><h3 id="InotifyWatchMask.DONT_FOLLOW" class="add-link hide-from-toc">DONT_FOLLOW</h3></td>
-            <td>33554432</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.EXCL_UNLINK">
-<td><h3 id="InotifyWatchMask.EXCL_UNLINK" class="add-link hide-from-toc">EXCL_UNLINK</h3></td>
-            <td>67108864</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.MASK_CREATE">
-<td><h3 id="InotifyWatchMask.MASK_CREATE" class="add-link hide-from-toc">MASK_CREATE</h3></td>
-            <td>268435456</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.MASK_ADD">
-<td><h3 id="InotifyWatchMask.MASK_ADD" class="add-link hide-from-toc">MASK_ADD</h3></td>
-            <td>536870912</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.ISDIRECTORY">
-<td><h3 id="InotifyWatchMask.ISDIRECTORY" class="add-link hide-from-toc">ISDIRECTORY</h3></td>
-            <td>1073741824</td>
-            <td></td>
-        </tr>
-        <tr id="InotifyWatchMask.ONESHOT">
-<td><h3 id="InotifyWatchMask.ONESHOT" class="add-link hide-from-toc">ONESHOT</h3></td>
-            <td>2147483648</td>
-            <td></td>
-        </tr>
-</table>
-
 ### ModeType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ModeType data-text="ModeType"}
 Type: <code>uint32</code>
 
@@ -8809,11 +8627,6 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
-        <tr id="CLOSE_ALL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/inotify.fidl;l=49">CLOSE_ALL</a></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 13</span> <span class="fidl-attribute fidl-version">Deprecated: 12</span></div>
-</td>
-        </tr>
         <tr id="DIRECTORY_PROTOCOL_NAME">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=52">DIRECTORY_PROTOCOL_NAME</a></td>
                     <td><code>fuchsia.io/Directory</code></td>
@@ -8984,11 +8797,6 @@ for a node type is to take 'mode', bitwise AND it with the
                 </td>
                 <td><code>uint32</code></td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-</td>
-        </tr>
-        <tr id="MOVE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/inotify.fidl;l=52">MOVE</a></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 13</span> <span class="fidl-attribute fidl-version">Deprecated: 12</span></div>
 </td>
         </tr>
         <tr id="NODE_PROTOCOL_NAME">

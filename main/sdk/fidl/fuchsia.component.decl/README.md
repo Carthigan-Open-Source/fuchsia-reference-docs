@@ -413,12 +413,6 @@ a weak dependency must support the dependency being unavailable at
 arbitrary times.</p>
 </td>
         </tr>
-        <tr id="DependencyType.WEAK_FOR_MIGRATION">
-<td><h3 id="DependencyType.WEAK_FOR_MIGRATION" class="add-link hide-from-toc">WEAK_FOR_MIGRATION</h3></td>
-            <td><code>3</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 15</span> <span class="fidl-attribute fidl-version">Deprecated: 14</span></div>
-</td>
-        </tr>
 </table>
 
 ### Durability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Durability data-text="Durability"}
@@ -1227,30 +1221,6 @@ stop before it is killed. Required if this environment <code>extends</code> from
         </tr>
 </table>
 
-### Event  {#Event data-text="Event"}
-
-
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=154)*
-<p>Declares an event capability which component instances may subscribe to.
-This type cannot be used in <code>fuchsia.component.decl.Component</code>. It is only
-used for the framework's built-in capabilities declared in
-<code>internal.Config</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span></div>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="Event.name">
-<td><h3 id="Event.name" class="add-link hide-from-toc">1</h3></td>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>(Required) The name of this event.</p>
-<p>Must be unique among built-in capabilities.</p>
-</td>
-        </tr>
-</table>
-
 ### EventStream  {#EventStream data-text="EventStream"}
 
 
@@ -1534,77 +1504,6 @@ dictionary capability with this name. The rest of the path (possibly empty)
 represents the path to a dictionary nested in the top-level dictionary which
 is expected to contain <code>source_name</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-</td>
-        </tr>
-</table>
-
-### ExposeEventStream  {#ExposeEventStream data-text="ExposeEventStream"}
-
-
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=218)*
-<p>Declares an event stream exposed to a component's containing realm, such as
-an event stream exposed by the component or one of its children at runtime.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 13</span></div>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="ExposeEventStream.source">
-<td><h3 id="ExposeEventStream.source" class="add-link hide-from-toc">1</h3></td>
-            <td><code>source</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>(Required) The provider of the capability relative to the component
-itself. Must be <code>child</code>, or <code>framework</code>.</p>
-</td>
-        </tr>
-        <tr id="ExposeEventStream.source_name">
-<td><h3 id="ExposeEventStream.source_name" class="add-link hide-from-toc">2</h3></td>
-            <td><code>source_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>(Required) The name of the event stream</p>
-</td>
-        </tr>
-        <tr id="ExposeEventStream.scope">
-<td><h3 id="ExposeEventStream.scope" class="add-link hide-from-toc">3</h3></td>
-            <td><code>scope</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Ref'>Ref</a>&gt;</code>
-            </td>
-            <td><p>(Required) When an event is exposed from framework, the scope is
-required and allows one to define the child (or array of children) which
-the event is about.</p>
-</td>
-        </tr>
-        <tr id="ExposeEventStream.target">
-<td><h3 id="ExposeEventStream.target" class="add-link hide-from-toc">4</h3></td>
-            <td><code>target</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>(Required) The destination to which the event stream is exposed.</p>
-</td>
-        </tr>
-        <tr id="ExposeEventStream.target_name">
-<td><h3 id="ExposeEventStream.target_name" class="add-link hide-from-toc">5</h3></td>
-            <td><code>target_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>(Required) The name by which the capability is being exposed.</p>
-</td>
-        </tr>
-        <tr id="ExposeEventStream.availability">
-<td><h3 id="ExposeEventStream.availability" class="add-link hide-from-toc">6</h3></td>
-            <td><code>availability</code></td>
-            <td>
-                <code><a class='link' href='#Availability'>Availability</a></code>
-            </td>
-            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
-See <a class='link' href='#Availability'>Availability</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
         </tr>
 </table>
@@ -2171,80 +2070,6 @@ dictionary.</p>
         </tr>
 </table>
 
-### OfferEvent  {#OfferEvent data-text="OfferEvent"}
-
-
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=328)*
-<p>Declares an event offered by a component.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span></div>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="OfferEvent.source">
-<td><h3 id="OfferEvent.source" class="add-link hide-from-toc">1</h3></td>
-            <td><code>source</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>(Required) The provider of the capability relative to the component
-itself. Must be <code>parent</code> or <code>void</code>. If set to <code>void</code>, then the target
-must offer or use the capability with <code>optional</code> availability.</p>
-</td>
-        </tr>
-        <tr id="OfferEvent.source_name">
-<td><h3 id="OfferEvent.source_name" class="add-link hide-from-toc">2</h3></td>
-            <td><code>source_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>(Required) Name of the event being offered.</p>
-</td>
-        </tr>
-        <tr id="OfferEvent.target">
-<td><h3 id="OfferEvent.target" class="add-link hide-from-toc">3</h3></td>
-            <td><code>target</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>(Required) Reference to the target. Must be <code>child</code>, <code>collection</code>, or
-a dictionary <code>capability</code>.</p>
-</td>
-        </tr>
-        <tr id="OfferEvent.target_name">
-<td><h3 id="OfferEvent.target_name" class="add-link hide-from-toc">4</h3></td>
-            <td><code>target_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>(Required) Name under which the event is being offered.</p>
-</td>
-        </tr>
-        <tr id="OfferEvent.filter">
-<td><h3 id="OfferEvent.filter" class="add-link hide-from-toc">5</h3></td>
-            <td><code>filter</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
-            </td>
-            <td><p>(Optional) Filter for the event. The structure of the filter depends on
-the event type. May be absent for some events. (TODO: which ones?)</p>
-</td>
-        </tr>
-        <tr id="OfferEvent.availability">
-<td><h3 id="OfferEvent.availability" class="add-link hide-from-toc">6</h3></td>
-            <td><code>availability</code></td>
-            <td>
-                <code><a class='link' href='#Availability'>Availability</a></code>
-            </td>
-            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
-If set to <code>required</code>, the target may use or offer the capability with
-either <code>required</code> or <code>optional</code> availability. If set to <code>optional</code>, the
-target must use or offer the capability with <code>optional</code> availability.
-The <code>same_as_target</code> value causes this offer's availability to match the
-availability set in the target.</p>
-</td>
-        </tr>
-</table>
-
 ### OfferEventStream  {#OfferEventStream data-text="OfferEventStream"}
 
 
@@ -2303,17 +2128,6 @@ event will carry the scope coming from the parent.</p>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
             <td><p>(Required) Name under which the event stream is being offered.</p>
-</td>
-        </tr>
-        <tr id="OfferEventStream.filter">
-<td><h3 id="OfferEventStream.filter" class="add-link hide-from-toc">6</h3></td>
-            <td><code>filter</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
-            </td>
-            <td><p>(Optional) Filter for the event stream. Only present for DirectoryReady
-events and CapabilityRequested events</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span></div>
 </td>
         </tr>
         <tr id="OfferEventStream.availability">
@@ -3219,84 +3033,6 @@ dictionary.</p>
         </tr>
 </table>
 
-### UseEvent  {#UseEvent data-text="UseEvent"}
-
-
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=180)*
-<p>Declares an event used by a component, which was offered to it.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span></div>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="UseEvent.source">
-<td><h3 id="UseEvent.source" class="add-link hide-from-toc">1</h3></td>
-            <td><code>source</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>(Required) The provider of the event. Must be <code>realm</code> or <code>framework</code>. If
-the availability is set to <code>optional</code>, then this must be set to
-<code>parent</code>.</p>
-</td>
-        </tr>
-        <tr id="UseEvent.source_name">
-<td><h3 id="UseEvent.source_name" class="add-link hide-from-toc">2</h3></td>
-            <td><code>source_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>(Required) Name identifying the event which was presented to this
-component.</p>
-</td>
-        </tr>
-        <tr id="UseEvent.target_name">
-<td><h3 id="UseEvent.target_name" class="add-link hide-from-toc">3</h3></td>
-            <td><code>target_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>(Required) The name which the component will use to refer to this event.</p>
-</td>
-        </tr>
-        <tr id="UseEvent.filter">
-<td><h3 id="UseEvent.filter" class="add-link hide-from-toc">4</h3></td>
-            <td><code>filter</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
-            </td>
-            <td><p>(Optional) Filter for the event. The structure of the filter depends on
-the event type. May be absent for some events. (TODO: which ones?)</p>
-</td>
-        </tr>
-        <tr id="UseEvent.dependency_type">
-<td><h3 id="UseEvent.dependency_type" class="add-link hide-from-toc">5</h3></td>
-            <td><code>dependency_type</code></td>
-            <td>
-                <code><a class='link' href='#DependencyType'>DependencyType</a></code>
-            </td>
-            <td><p>(Required) The dependency type this use represents.</p>
-<p>A component which offers a capability to a child from itself and uses a
-capability from the same child, must mark the dependency as <code>weak</code>.  A
-<code>weak</code> dependency implies that the capability may become unavailable at
-any point. Taking a strong dependency on a child's capability will
-cause this the child to shut down before its parent. When using a weak
-dependency, the parent shuts down before the child.</p>
-</td>
-        </tr>
-        <tr id="UseEvent.availability">
-<td><h3 id="UseEvent.availability" class="add-link hide-from-toc">6</h3></td>
-            <td><code>availability</code></td>
-            <td>
-                <code><a class='link' href='#Availability'>Availability</a></code>
-            </td>
-            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
-If set to <code>required</code>, the component is likely to malfunction if this
-capability is not provided. If set to <code>optional</code>, the component can
-handle the capability's absence.</p>
-</td>
-        </tr>
-</table>
-
 ### UseEventStream  {#UseEventStream data-text="UseEventStream"}
 
 
@@ -3368,48 +3104,6 @@ handle the capability's absence.</p>
 depends on the event stream type. Only supported for the
 <code>DirectoryReady</code> and <code>CapabilityRequested</code> event types.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-</table>
-
-### UseEventStreamDeprecated  {#UseEventStreamDeprecated data-text="UseEventStreamDeprecated"}
-
-
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=216)*
-<p>Declares a static EventStream used by a component.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span></div>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="UseEventStreamDeprecated.name">
-<td><h3 id="UseEventStreamDeprecated.name" class="add-link hide-from-toc">1</h3></td>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>(Required) The name of the event stream.</p>
-</td>
-        </tr>
-        <tr id="UseEventStreamDeprecated.subscriptions">
-<td><h3 id="UseEventStreamDeprecated.subscriptions" class="add-link hide-from-toc">2</h3></td>
-            <td><code>subscriptions</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#EventSubscription'>EventSubscription</a>&gt;[100]</code>
-            </td>
-            <td><p>(Required) The set of events to which this EventStream is subscribed.
-Note: This vector must be non-empty.</p>
-</td>
-        </tr>
-        <tr id="UseEventStreamDeprecated.availability">
-<td><h3 id="UseEventStreamDeprecated.availability" class="add-link hide-from-toc">3</h3></td>
-            <td><code>availability</code></td>
-            <td>
-                <code><a class='link' href='#Availability'>Availability</a></code>
-            </td>
-            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
-If set to <code>required</code>, the component is likely to malfunction if this
-capability is not provided. If set to <code>optional</code>, the component can
-handle the capability's absence.</p>
 </td>
         </tr>
 </table>
@@ -3722,15 +3416,6 @@ handle the capability's absence.</p>
                 <code><a class='link' href='#Resolver'>Resolver</a></code>
             </td>
             <td></td>
-        </tr>
-        <tr id="Capability.event">
-<td><h3 id="Capability.event" class="add-link hide-from-toc">7</h3></td>
-            <td><code>event</code></td>
-            <td>
-                <code><a class='link' href='#Event'>Event</a></code>
-            </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span></div>
-</td>
         </tr>
         <tr id="Capability.event_stream">
 <td><h3 id="Capability.event_stream" class="add-link hide-from-toc">8</h3></td>
@@ -4067,15 +3752,6 @@ runtime.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="Expose.event_stream">
-<td><h3 id="Expose.event_stream" class="add-link hide-from-toc">6</h3></td>
-            <td><code>event_stream</code></td>
-            <td>
-                <code><a class='link' href='#ExposeEventStream'>ExposeEventStream</a></code>
-            </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 13</span></div>
-</td>
-        </tr>
         <tr id="Expose.dictionary">
 <td><h3 id="Expose.dictionary" class="add-link hide-from-toc">7</h3></td>
             <td><code>dictionary</code></td>
@@ -4178,15 +3854,6 @@ itself, or one of its other children.</p>
                 <code><a class='link' href='#OfferResolver'>OfferResolver</a></code>
             </td>
             <td></td>
-        </tr>
-        <tr id="Offer.event">
-<td><h3 id="Offer.event" class="add-link hide-from-toc">7</h3></td>
-            <td><code>event</code></td>
-            <td>
-                <code><a class='link' href='#OfferEvent'>OfferEvent</a></code>
-            </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span></div>
-</td>
         </tr>
         <tr id="Offer.event_stream">
 <td><h3 id="Offer.event_stream" class="add-link hide-from-toc">8</h3></td>
@@ -4333,24 +4000,6 @@ component.</p>
                 <code><a class='link' href='#UseStorage'>UseStorage</a></code>
             </td>
             <td></td>
-        </tr>
-        <tr id="Use.event">
-<td><h3 id="Use.event" class="add-link hide-from-toc">5</h3></td>
-            <td><code>event</code></td>
-            <td>
-                <code><a class='link' href='#UseEvent'>UseEvent</a></code>
-            </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span></div>
-</td>
-        </tr>
-        <tr id="Use.event_stream_deprecated">
-<td><h3 id="Use.event_stream_deprecated" class="add-link hide-from-toc">6</h3></td>
-            <td><code>event_stream_deprecated</code></td>
-            <td>
-                <code><a class='link' href='#UseEventStreamDeprecated'>UseEventStreamDeprecated</a></code>
-            </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span></div>
-</td>
         </tr>
         <tr id="Use.event_stream">
 <td><h3 id="Use.event_stream" class="add-link hide-from-toc">7</h3></td>

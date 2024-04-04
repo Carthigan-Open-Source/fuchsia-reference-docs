@@ -8,90 +8,6 @@
 
 ## **PROTOCOLS**
 
-## View {#View}
-*Defined in [fuchsia.ui.app/view.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view.fidl;l=46)*
-<p>A View is an interface that a component implements to offer a Scenic
-view to its clients.  A Scenic view is container of Scenic graph nodes,
-which, when rendered, might display a graphical user interface, such
-as a module, shell, or on-screen keyboard.</p>
-<p>A client of the <code>View</code> interface will:</p>
-<ol>
-<li>Launch (or bind to) the component that provides the interface.</li>
-<li>Connect to the component's <code>View</code> interface.</li>
-<li>Call <code>SetConfig()</code> at least once to configure the view's presentation
-parameters.</li>
-<li>Call <code>AttachView()</code> to ask the <code>View</code> to attach its graphical
-content to the Scenic scene graph using the provided <code>view_token</code>.</li>
-<li>Optionally, while the View is attached, call <code>SetConfig()</code> again to
-modify any presentation parameters as needed.</li>
-</ol>
-<p>When the client no longer needs the View, it should disconnect from
-the interface and terminate (or unbind) from the component.</p>
-<p>NOTE: Unlike with <code>ViewProvider</code>, the client owns the <code>View</code> instance and
-must retain it for the lifetime of the UI that it displays. If the <code>View</code>
-instance is destroyed, the connection will be dropped.</p>
-<p>On the implementation side, a component that exposes the
-<code>View</code> interface has the following responsibilities:</p>
-<ul>
-<li>Initialize and attach the View's content to the Scenic scene graph
-using the <code>fuchsia.ui.view.CreateViewCmd</code> and passing the provided
-<code>view_token</code>.</li>
-<li>Adjust the appearance and/or contents of the view's content whenever
-its <code>ViewConfig</code> changes.</li>
-<li>Provide graphical content for the view and handle user interface
-events such as touches, key presses, and <code>fuchsia.ui.view.ViewProperty</code>
-changes using other Scenic interfaces such as <code>fuchsia.ui.Scenic</code>
-and <code>fuchsia.ui.SessionListener</code>.</li>
-</ul>
-<p>TODO(https://fxbug.dev/42098595): Migrate all implementations of <code>ViewProvider</code> to use <code>View</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
-
-
-### Attach {#View.Attach}
-
-<p>Attaches the View to Scenic's scene graph. Must only be called once per
-<code>View</code> lifetime.</p>
-<p>The View's implementation should pass the <code>view_token</code> to Scenic
-using a <code>fuchsia.ui.view.CreateViewCmd</code>.</p>
-
-
-
-#### Request {#View.Attach_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>view_token</code></td>
-            <td>
-                <code>handle&lt;eventpair&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
-### SetConfig {#View.SetConfig}
-
-<p>Updates the View's configuration.</p>
-<p>To prevent triggering UI changes shortly after a client starts up, the
-View's client should set the configuration prior to calling
-<code>AttachView()</code> unless the default is adequate.</p>
-<p>May be called again at any time to modify the view's configuration.</p>
-
-
-
-#### Request {#View.SetConfig_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>config</code></td>
-            <td>
-                <code><a class='link' href='#ViewConfig'>ViewConfig</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ## ViewProvider {#ViewProvider}
 *Defined in [fuchsia.ui.app/view_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_provider.fidl;l=19)*
 <p>ViewProvider is the standard mechanism for two modules to each obtain half
@@ -166,27 +82,6 @@ will fail.</p>
 </table>
 
 
-
-## **STRUCTS**
-
-### ViewConfig  {#ViewConfig data-text="ViewConfig"}
-*Defined in [fuchsia.ui.app/view_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_config.fidl;l=12)*
-<p>Collection of properties that provide affect the rendering of a view's
-contents. This might include internationalization settings, font scaling,
-night mode, high contrast mode, etc.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="ViewConfig.intl_profile">
-            <td><code>intl_profile</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.intl/'>fuchsia.intl</a>/<a class='link' href='../fuchsia.intl/#Profile'>Profile</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
 
 
 

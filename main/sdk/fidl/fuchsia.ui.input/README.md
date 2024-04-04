@@ -99,39 +99,6 @@
 </table>
 
 
-## InputDeviceRegistry {#InputDeviceRegistry}
-*Defined in [fuchsia.ui.input/input_device_registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_device_registry.fidl;l=11)*
-<p>Service to receive input events.</p>
-<p>Input devices can describe their capabilities using <code>DeviceDescriptor</code>
-and register themselves with the <code>InputDeviceRegistry</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 13</span> <span class="fidl-attribute fidl-version">Deprecated: 12</span></div>
-
-
-### RegisterDevice {#InputDeviceRegistry.RegisterDevice}
-
-<p>Register a device with the capabilities described by <code>DeviceDescriptor</code></p>
-
-
-
-#### Request {#InputDeviceRegistry.RegisterDevice_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>descriptor</code></td>
-            <td>
-                <code><a class='link' href='#DeviceDescriptor'>DeviceDescriptor</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>input_device</code></td>
-            <td>
-                <code>server_end&lt;<a class='link' href='#InputDevice'>InputDevice</a>&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
 ## InputMethodEditor {#InputMethodEditor}
 *Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=78)*
 <p>A interface for interacting with a text input control.</p>
@@ -1975,24 +1942,6 @@ position represents the start of the second line.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
-        <tr id="kCameraDisable">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=30">kCameraDisable</a></td>
-                <td>
-                    <code>32</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
-</td>
-        </tr>
-        <tr id="kMicMute">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=24">kMicMute</a></td>
-                <td>
-                    <code>4</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
-</td>
-        </tr>
         <tr id="kModifierAlt">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=28">kModifierAlt</a></td>
                 <td>
@@ -2118,126 +2067,6 @@ position represents the start of the second line.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
-</td>
-        </tr>
-        <tr id="kMouseButtonPrimary">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=8">kMouseButtonPrimary</a></td>
-                <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Common mouse buttons report constants</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
-</td>
-        </tr>
-        <tr id="kMouseButtonSecondary">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=10">kMouseButtonSecondary</a></td>
-                <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
-</td>
-        </tr>
-        <tr id="kMouseButtonTertiary">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=12">kMouseButtonTertiary</a></td>
-                <td>
-                    <code>4</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
-</td>
-        </tr>
-        <tr id="kMousePrimaryButton">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=38">kMousePrimaryButton</a></td>
-                <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
-</td>
-        </tr>
-        <tr id="kMouseSecondaryButton">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=40">kMouseSecondaryButton</a></td>
-                <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
-</td>
-        </tr>
-        <tr id="kMouseTertiaryButton">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=42">kMouseTertiaryButton</a></td>
-                <td>
-                    <code>4</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
-</td>
-        </tr>
-        <tr id="kPause">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=28">kPause</a></td>
-                <td>
-                    <code>16</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
-</td>
-        </tr>
-        <tr id="kReset">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=26">kReset</a></td>
-                <td>
-                    <code>8</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
-</td>
-        </tr>
-        <tr id="kStylusBarrel">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=16">kStylusBarrel</a></td>
-                <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Common stylus buttons report constants</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
-</td>
-        </tr>
-        <tr id="kStylusPrimaryButton">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=44">kStylusPrimaryButton</a></td>
-                <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
-</td>
-        </tr>
-        <tr id="kStylusSecondaryButton">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=46">kStylusSecondaryButton</a></td>
-                <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
-</td>
-        </tr>
-        <tr id="kVolumeDown">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=22">kVolumeDown</a></td>
-                <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
-</td>
-        </tr>
-        <tr id="kVolumeUp">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=20">kVolumeUp</a></td>
-                <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Used as mask bits (2^N) against ButtonDescriptor.buttons.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 14</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 </td>
         </tr>
 </table>
