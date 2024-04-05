@@ -983,8 +983,8 @@ A client must not include this field in a <code>SetElement</code> if
                 <code>vector&lt;<a class='link' href='#DynamicsBandState'>DynamicsBandState</a>&gt;[64]</code>
             </td>
             <td><p>Each id must match an id from <code>Dynamics.bands</code> and ids cannot be repeated.
-<code>bands_state</code> must have at least one element.
-The bands controlled by <code>bands_state</code> are determined by each <code>band.id</code>.</p>
+<code>band_states</code> must have at least one element.
+The bands controlled by <code>band_states</code> are determined by each <code>band.id</code>.</p>
 </td>
         </tr>
 </table>
@@ -1370,17 +1370,18 @@ functional its enclosing equalizer processing element has to be enabled.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="EqualizerElementState.bands_state">
-<td><h3 id="EqualizerElementState.bands_state" class="add-link hide-from-toc">1</h3></td>
-            <td><code>bands_state</code></td>
+        <tr id="EqualizerElementState.band_states">
+<td><h3 id="EqualizerElementState.band_states" class="add-link hide-from-toc">2</h3></td>
+            <td><code>band_states</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#EqualizerBandState'>EqualizerBandState</a>&gt;[64]</code>
             </td>
-            <td><p>The number of elements of the <code>bands_state</code> vector must be equal or smaller than the
+            <td><p>The number of elements of the <code>band_states</code> vector must be equal or smaller than the
 number of elements of the <code>bands</code> returned in returned in the corresponding
-<code>Equalizer</code>. <code>bands_state</code> must have at least one element.
-The bands controlled by <code>bands_state</code> are determined by each <code>band.id</code>.</p>
+<code>Equalizer</code>. <code>band_states</code> must have at least one element.
+The bands controlled by <code>band_states</code> are determined by each <code>band.id</code>.</p>
 <p>Required.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
         </tr>
 </table>
