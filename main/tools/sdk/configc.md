@@ -33,6 +33,8 @@ __SUBCOMMANDS:__
 
   cvf               Generates a Configuration Value File (cvf) from a given
                     manifest and JSON value file.
+  cvm               Generates a Configuration Value Manifest (cvm) from a given
+                    manifest and JSON value file.
   fidl              Generates a FIDL client library from a given manifest.
   rust              Generates a Rust client library from a given manifest. This
                     also requires a FIDL client library to be generated for the
@@ -85,6 +87,31 @@ __OPTIONS:__
 Usage: configc cvf --cm <cm> --values <values> --output <output>
 
 Generates a Configuration Value File (cvf) from a given manifest and JSON value file.
+
+
+```
+
+__OPTIONS:__
+
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --cm              compiled manifest containing the config declaration
+  --values          JSON5 file containing a single object with each config field
+                    as a top level key in an object.
+  --output          path to which to write configuration value file
+  --help            display usage information
+
+
+```
+
+## cvm
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: configc cvm --cm <cm> --values <values> --output <output>
+
+Generates a Configuration Value Manifest (cvm) from a given manifest and JSON value file.
 
 
 ```
