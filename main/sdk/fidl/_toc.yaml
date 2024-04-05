@@ -1,9 +1,9 @@
 toc:
 - versioning:
     library_name: fidl
-    versions: ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "HEAD"]
+    versions: ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "20", "HEAD"]
     selector_label: API Level
-    default_version: "18"
+    default_version: "20"
 - title: Overview
   path: /reference/fidl/README.md
 - title: API
@@ -434,6 +434,9 @@ toc:
   - title: fuchsia.scenic.scheduling
     path: /reference/fidl/fuchsia.scenic.scheduling
     version_added: "7"
+  - title: fuchsia.scheduler
+    path: /reference/fidl/fuchsia.scheduler
+    version_added: "20"
   - title: fuchsia.session
     path: /reference/fidl/fuchsia.session
     version_added: "7"
