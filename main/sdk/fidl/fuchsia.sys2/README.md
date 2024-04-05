@@ -80,7 +80,7 @@ minutes have passed, whichever comes first.</p>
 </table>
 
 ## LifecycleController {#LifecycleController}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=109)*
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=113)*
 <p>Mutates the component instance state in a realm.</p>
 
 
@@ -1077,32 +1077,32 @@ is exited we expect the system will reboot.</p>
 </table>
 
 ### LifecycleController_CreateInstance_Response  {#LifecycleController_CreateInstance_Response data-text="LifecycleController_CreateInstance_Response"}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=163)*
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=167)*
 
 &lt;EMPTY&gt;
 
 ### LifecycleController_DestroyInstance_Response  {#LifecycleController_DestroyInstance_Response data-text="LifecycleController_DestroyInstance_Response"}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=173)*
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=177)*
 
 &lt;EMPTY&gt;
 
 ### LifecycleController_ResolveInstance_Response  {#LifecycleController_ResolveInstance_Response data-text="LifecycleController_ResolveInstance_Response"}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=142)*
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=146)*
 
 &lt;EMPTY&gt;
 
 ### LifecycleController_StartInstance_Response  {#LifecycleController_StartInstance_Response data-text="LifecycleController_StartInstance_Response"}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=124)*
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=128)*
 
 &lt;EMPTY&gt;
 
 ### LifecycleController_StopInstance_Response  {#LifecycleController_StopInstance_Response data-text="LifecycleController_StopInstance_Response"}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=133)*
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=137)*
 
 &lt;EMPTY&gt;
 
 ### LifecycleController_UnresolveInstance_Response  {#LifecycleController_UnresolveInstance_Response data-text="LifecycleController_UnresolveInstance_Response"}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=151)*
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=155)*
 
 &lt;EMPTY&gt;
 
@@ -1375,7 +1375,7 @@ Type: <code>uint32</code>
 ### CreateError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CreateError data-text="CreateError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=83)*
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=87)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
 <table>
@@ -1517,6 +1517,12 @@ Type: <code>uint32</code>
 <td><h3 id="DestroyError.BAD_CHILD_REF" class="add-link hide-from-toc">BAD_CHILD_REF</h3></td>
             <td><code>4</code></td>
             <td></td>
+        </tr>
+        <tr id="DestroyError.INSTANCE_NOT_RESOLVED">
+<td><h3 id="DestroyError.INSTANCE_NOT_RESOLVED" class="add-link hide-from-toc">INSTANCE_NOT_RESOLVED</h3></td>
+            <td><code>5</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
+</td>
         </tr>
 </table>
 
@@ -1952,7 +1958,7 @@ Type: <code>uint32</code>
 ### UnresolveError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UnresolveError data-text="UnresolveError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=72)*
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=76)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
 <table>
@@ -2296,7 +2302,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### LifecycleController_CreateInstance_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LifecycleController_CreateInstance_Result data-text="LifecycleController_CreateInstance_Result"}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=163)*
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=167)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="LifecycleController_CreateInstance_Result.response">
@@ -2318,7 +2324,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### LifecycleController_DestroyInstance_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LifecycleController_DestroyInstance_Result data-text="LifecycleController_DestroyInstance_Result"}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=173)*
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=177)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="LifecycleController_DestroyInstance_Result.response">
@@ -2340,7 +2346,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### LifecycleController_ResolveInstance_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LifecycleController_ResolveInstance_Result data-text="LifecycleController_ResolveInstance_Result"}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=142)*
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=146)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="LifecycleController_ResolveInstance_Result.response">
@@ -2362,7 +2368,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### LifecycleController_StartInstance_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LifecycleController_StartInstance_Result data-text="LifecycleController_StartInstance_Result"}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=124)*
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=128)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="LifecycleController_StartInstance_Result.response">
@@ -2384,7 +2390,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### LifecycleController_StopInstance_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LifecycleController_StopInstance_Result data-text="LifecycleController_StopInstance_Result"}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=133)*
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=137)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="LifecycleController_StopInstance_Result.response">
@@ -2406,7 +2412,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### LifecycleController_UnresolveInstance_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LifecycleController_UnresolveInstance_Result data-text="LifecycleController_UnresolveInstance_Result"}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=151)*
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=155)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="LifecycleController_UnresolveInstance_Result.response">
