@@ -2829,7 +2829,7 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: usb-peripheral
+  name: driver
   path: //src/devices/usb/drivers/usb-peripheral
   short_description: USB peripheral driver
   supported_system_configurations: []
