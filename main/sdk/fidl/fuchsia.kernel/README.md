@@ -194,6 +194,37 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
         </tr>
 </table>
 
+## DebuglogResource {#DebuglogResource}
+*Defined in [fuchsia.kernel/debuglog-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/debuglog-resource.fidl;l=12)*
+<p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
+<code>ZX_RSRC_SYSTEM_DEBUGLOG_BASE</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### Get {#DebuglogResource.Get}
+
+<p>Get a debuglog resource handle.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#DebuglogResource.Get_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#DebuglogResource.Get_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr>
+</table>
+
 ## EnergyInfoResource {#EnergyInfoResource}
 *Defined in [fuchsia.kernel/energy-info-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/energy-info-resource.fidl;l=12)*
 <p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
