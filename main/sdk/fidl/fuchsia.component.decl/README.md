@@ -3102,7 +3102,7 @@ handle the capability's absence.</p>
             </td>
             <td><p>(Optional) Filter for the event stream. The structure of the filter
 depends on the event stream type. Only supported for the
-<code>DirectoryReady</code> and <code>CapabilityRequested</code> event types.</p>
+<code>CapabilityRequested</code> event type.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 </td>
         </tr>
