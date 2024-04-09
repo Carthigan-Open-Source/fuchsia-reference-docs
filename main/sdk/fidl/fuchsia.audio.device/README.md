@@ -17,33 +17,6 @@ device; conversely each device is associated with either zero or one
 <code>Control</code> at any time.</p>
 
 
-### CodecReset {#Control.CodecReset}
-
-<p>Reset the Codec hardware -- stopping the hardware and clearing any DaiFormat that was set.
-This method returns when the hardware reset is complete. After calling this method,
-<code>SetDaiFormat</code> and <code>CodecStart</code> must be called (in that order) -- as well as <code>SetTopology</code>
-and <code>SetElementState</code> if applicable -- to return the Codec to the active operational mode.</p>
-<p>Should only be called for Codec devices.</p>
-
-
-
-#### Request {#Control.CodecReset_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Control.CodecReset_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#Control_CodecReset_Result'>Control_CodecReset_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### CodecStart {#Control.CodecStart}
 
 <p>Start the Codec hardware. If successful, this returns after the Codec was started and
@@ -98,8 +71,9 @@ must be set (by a successful <code>SetDaiFormat</code> call) before calling this
 
 ### CreateRingBuffer {#Control.CreateRingBuffer}
 
-<p>Create the ring buffer used to pass audio to/from this device.</p>
-<p>Should only be called for StreamConfig devices.</p>
+<p>Create the ring buffer used to pass audio to/from this device. If the device is
+Composite, then the targeted RING_BUFFER ENDPOINT must be identified by <code>element_id</code>.</p>
+<p>Should only be called for Composite and StreamConfig devices.</p>
 
 
 
@@ -182,11 +156,45 @@ more topologies.</p>
         </tr>
 </table>
 
+### Reset {#Control.Reset}
+
+<p>Reset the hardware -- stopping the hardware, releasing any ring buffers, and clearing any
+DaiFormats or RingBufferFormats that were set.</p>
+<p>This method returns when the hardware reset is complete.
+After calling this method, the device is still controlled, but any ring buffers must be
+re-created and re-started.
+For devices with DAI_INTERCONNECTs (such as Codecs and some Composites), <code>SetDaiFormat</code> and
+<code>CodecStart</code> must be called again (in that order) to return the interconnect to the active
+operational mode.
+As applicable, <code>SetTopology</code> and <code>SetElementState</code> must also be called.</p>
+<p>Should only be called for Codec and Composite devices.</p>
+
+
+
+#### Request {#Control.Reset_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Control.Reset_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Control_Reset_Result'>Control_Reset_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### SetDaiFormat {#Control.SetDaiFormat}
 
 <p>Set the wire format for the digital interconnect connected to this Codec endpoint.
-This method returns information related to the format that was set, including delay values.</p>
-<p>Should only be called for Codec devices.</p>
+This method returns information related to the format that was set, including delay values.
+If the device is Composite, then the targeted DAI_INTERCONNECT ENDPOINT must be identified
+by <code>element_id</code>.</p>
+<p>Should only be called for Codec and Composite devices.</p>
 
 
 
@@ -781,7 +789,7 @@ The <code>devices</code> vector will always contain at least one <code>Info</cod
 </table>
 
 ## RingBuffer {#RingBuffer}
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=317)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=345)*
 <p>A <code>RingBuffer</code> instance controls data flow for the associated audio stream.</p>
 
 
@@ -918,32 +926,10 @@ communicated values.</p>
 
 ## **ENUMS**
 
-### ControlCodecResetError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ControlCodecResetError data-text="ControlCodecResetError"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=308)*
-<p>Errors returned by <code>Control/CodecReset</code>.</p>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="ControlCodecResetError.DEVICE_ERROR">
-<td><h3 id="ControlCodecResetError.DEVICE_ERROR" class="add-link hide-from-toc">DEVICE_ERROR</h3></td>
-            <td><code>1</code></td>
-            <td><p>This device has encountered an error and can no longer be controlled.</p>
-</td>
-        </tr>
-        <tr id="ControlCodecResetError.WRONG_DEVICE_TYPE">
-<td><h3 id="ControlCodecResetError.WRONG_DEVICE_TYPE" class="add-link hide-from-toc">WRONG_DEVICE_TYPE</h3></td>
-            <td><code>2</code></td>
-            <td><p>This device type does not support the method that was called.</p>
-</td>
-        </tr>
-</table>
-
 ### ControlCodecStartError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ControlCodecStartError data-text="ControlCodecStartError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=266)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=294)*
 <p>Errors returned by <code>Control/CodecStart</code>.</p>
 
 <table>
@@ -989,7 +975,7 @@ Type: <code>uint32</code>
 ### ControlCodecStopError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ControlCodecStopError data-text="ControlCodecStopError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=287)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=315)*
 <p>Errors returned by <code>Control/CodecStop</code>.</p>
 
 <table>
@@ -1035,7 +1021,7 @@ Type: <code>uint32</code>
 ### ControlCreateRingBufferError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ControlCreateRingBufferError data-text="ControlCreateRingBufferError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=212)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=231)*
 <p>Errors returned by <code>Control/CreateRingBuffer</code>.</p>
 
 <table>
@@ -1058,46 +1044,58 @@ Type: <code>uint32</code>
             <td><p>The previous <code>CreateRingBuffer</code> call has not yet completed.</p>
 </td>
         </tr>
+        <tr id="ControlCreateRingBufferError.INVALID_ELEMENT_ID">
+<td><h3 id="ControlCreateRingBufferError.INVALID_ELEMENT_ID" class="add-link hide-from-toc">INVALID_ELEMENT_ID</h3></td>
+            <td><code>4</code></td>
+            <td><p>The required <code>element_id</code> is missing or does not refer to a <code>RING_BUFFER</code> element.</p>
+</td>
+        </tr>
         <tr id="ControlCreateRingBufferError.INVALID_OPTIONS">
 <td><h3 id="ControlCreateRingBufferError.INVALID_OPTIONS" class="add-link hide-from-toc">INVALID_OPTIONS</h3></td>
-            <td><code>4</code></td>
+            <td><code>5</code></td>
             <td><p>The required <code>options</code> is missing.</p>
 </td>
         </tr>
         <tr id="ControlCreateRingBufferError.INVALID_FORMAT">
 <td><h3 id="ControlCreateRingBufferError.INVALID_FORMAT" class="add-link hide-from-toc">INVALID_FORMAT</h3></td>
-            <td><code>5</code></td>
+            <td><code>6</code></td>
             <td><p>The required <code>options.format</code> is missing.</p>
 </td>
         </tr>
         <tr id="ControlCreateRingBufferError.INVALID_MIN_BYTES">
 <td><h3 id="ControlCreateRingBufferError.INVALID_MIN_BYTES" class="add-link hide-from-toc">INVALID_MIN_BYTES</h3></td>
-            <td><code>6</code></td>
+            <td><code>7</code></td>
             <td><p>The required <code>options.ring_buffer_min_bytes</code> is missing.</p>
 </td>
         </tr>
         <tr id="ControlCreateRingBufferError.INVALID_RING_BUFFER">
 <td><h3 id="ControlCreateRingBufferError.INVALID_RING_BUFFER" class="add-link hide-from-toc">INVALID_RING_BUFFER</h3></td>
-            <td><code>7</code></td>
+            <td><code>8</code></td>
             <td><p>The required <code>ring_buffer_server</code> is missing.</p>
 </td>
         </tr>
         <tr id="ControlCreateRingBufferError.ALREADY_ALLOCATED">
 <td><h3 id="ControlCreateRingBufferError.ALREADY_ALLOCATED" class="add-link hide-from-toc">ALREADY_ALLOCATED</h3></td>
-            <td><code>8</code></td>
+            <td><code>9</code></td>
             <td><p>An active <code>RingBuffer</code> instance already exists for this <code>Control</code>.</p>
 </td>
         </tr>
         <tr id="ControlCreateRingBufferError.FORMAT_MISMATCH">
 <td><h3 id="ControlCreateRingBufferError.FORMAT_MISMATCH" class="add-link hide-from-toc">FORMAT_MISMATCH</h3></td>
-            <td><code>9</code></td>
+            <td><code>10</code></td>
             <td><p>The device does not support the specified format.</p>
 </td>
         </tr>
         <tr id="ControlCreateRingBufferError.BAD_RING_BUFFER_OPTION">
 <td><h3 id="ControlCreateRingBufferError.BAD_RING_BUFFER_OPTION" class="add-link hide-from-toc">BAD_RING_BUFFER_OPTION</h3></td>
-            <td><code>10</code></td>
+            <td><code>11</code></td>
             <td><p>The device cannot create a ring buffer with the specified options.</p>
+</td>
+        </tr>
+        <tr id="ControlCreateRingBufferError.OTHER">
+<td><h3 id="ControlCreateRingBufferError.OTHER" class="add-link hide-from-toc">OTHER</h3></td>
+            <td><code>12</code></td>
+            <td><p>The driver returned some other error. This call may be retried.</p>
 </td>
         </tr>
 </table>
@@ -1144,10 +1142,32 @@ already being actively controlled.</p>
         </tr>
 </table>
 
+### ControlResetError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ControlResetError data-text="ControlResetError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=336)*
+<p>Errors returned by <code>Control/CodecReset</code>.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="ControlResetError.DEVICE_ERROR">
+<td><h3 id="ControlResetError.DEVICE_ERROR" class="add-link hide-from-toc">DEVICE_ERROR</h3></td>
+            <td><code>1</code></td>
+            <td><p>This device has encountered an error and can no longer be controlled.</p>
+</td>
+        </tr>
+        <tr id="ControlResetError.WRONG_DEVICE_TYPE">
+<td><h3 id="ControlResetError.WRONG_DEVICE_TYPE" class="add-link hide-from-toc">WRONG_DEVICE_TYPE</h3></td>
+            <td><code>2</code></td>
+            <td><p>This device type does not support the method that was called.</p>
+</td>
+        </tr>
+</table>
+
 ### ControlSetDaiFormatError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ControlSetDaiFormatError data-text="ControlSetDaiFormatError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=245)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=270)*
 <p>Errors returned by <code>Control/SetDaiFormat</code>.</p>
 
 <table>
@@ -1170,21 +1190,27 @@ Type: <code>uint32</code>
             <td><p>The previous <code>SetDaiFormat</code> call has not yet completed.</p>
 </td>
         </tr>
+        <tr id="ControlSetDaiFormatError.INVALID_ELEMENT_ID">
+<td><h3 id="ControlSetDaiFormatError.INVALID_ELEMENT_ID" class="add-link hide-from-toc">INVALID_ELEMENT_ID</h3></td>
+            <td><code>4</code></td>
+            <td><p>The required <code>element_id</code> is missing or does not refer to a <code>DAI_INTERCONNECT</code> element.</p>
+</td>
+        </tr>
         <tr id="ControlSetDaiFormatError.INVALID_DAI_FORMAT">
 <td><h3 id="ControlSetDaiFormatError.INVALID_DAI_FORMAT" class="add-link hide-from-toc">INVALID_DAI_FORMAT</h3></td>
-            <td><code>4</code></td>
+            <td><code>5</code></td>
             <td><p>The required <code>dai_format</code> is missing or invalid.</p>
 </td>
         </tr>
         <tr id="ControlSetDaiFormatError.FORMAT_MISMATCH">
 <td><h3 id="ControlSetDaiFormatError.FORMAT_MISMATCH" class="add-link hide-from-toc">FORMAT_MISMATCH</h3></td>
-            <td><code>5</code></td>
+            <td><code>6</code></td>
             <td><p>The device does not support the specified dai_format.</p>
 </td>
         </tr>
         <tr id="ControlSetDaiFormatError.OTHER">
 <td><h3 id="ControlSetDaiFormatError.OTHER" class="add-link hide-from-toc">OTHER</h3></td>
-            <td><code>6</code></td>
+            <td><code>7</code></td>
             <td><p>The driver returned some other error. This call may be retried.</p>
 </td>
         </tr>
@@ -1193,7 +1219,7 @@ Type: <code>uint32</code>
 ### ControlSetGainError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ControlSetGainError data-text="ControlSetGainError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=188)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=207)*
 <p>Errors returned by <code>Control/SetGain</code>.</p>
 
 <table>
@@ -1514,7 +1540,7 @@ Type: <code>uint32</code>
 ### RingBufferSetActiveChannelsError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RingBufferSetActiveChannelsError data-text="RingBufferSetActiveChannelsError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=370)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=398)*
 <p>Errors returned by <code>RingBuffer/SetActiveChannels</code>.</p>
 
 <table>
@@ -1556,7 +1582,7 @@ range of channels currently configured for this ring buffer.</p>
 ### RingBufferStartError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RingBufferStartError data-text="RingBufferStartError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=390)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=418)*
 <p>Errors returned by <code>RingBuffer/Start</code>.</p>
 
 <table>
@@ -1584,7 +1610,7 @@ Type: <code>uint32</code>
 ### RingBufferStopError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RingBufferStopError data-text="RingBufferStopError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=402)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=430)*
 <p>Errors returned by <code>RingBuffer/Stop</code>.</p>
 
 <table>
@@ -1612,7 +1638,7 @@ Type: <code>uint32</code>
 ### RingBufferWatchDelayInfoError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RingBufferWatchDelayInfoError data-text="RingBufferWatchDelayInfoError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=414)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=442)*
 <p>Errors returned by <code>RingBuffer/WatchDelayInfo</code>.</p>
 
 <table>
@@ -1691,12 +1717,22 @@ channels supported by this ChannelSet. Must contain at least one entry.</p>
 ### ControlCreateRingBufferRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ControlCreateRingBufferRequest data-text="ControlCreateRingBufferRequest"}
 
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=130)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=131)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ControlCreateRingBufferRequest.element_id">
+<td><h3 id="ControlCreateRingBufferRequest.element_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>element_id</code></td>
+            <td>
+                <code><a class='link' href='#ElementId'>ElementId</a></code>
+            </td>
+            <td><p>The element ID for an <code>ENDPOINT</code> of type <code>RING_BUFFER</code>.</p>
+<p>Required for Composite; ignored for StreamConfig.</p>
+</td>
+        </tr>
         <tr id="ControlCreateRingBufferRequest.options">
-<td><h3 id="ControlCreateRingBufferRequest.options" class="add-link hide-from-toc">1</h3></td>
+<td><h3 id="ControlCreateRingBufferRequest.options" class="add-link hide-from-toc">2</h3></td>
             <td><code>options</code></td>
             <td>
                 <code><a class='link' href='#RingBufferOptions'>RingBufferOptions</a></code>
@@ -1706,7 +1742,7 @@ channels supported by this ChannelSet. Must contain at least one entry.</p>
 </td>
         </tr>
         <tr id="ControlCreateRingBufferRequest.ring_buffer_server">
-<td><h3 id="ControlCreateRingBufferRequest.ring_buffer_server" class="add-link hide-from-toc">2</h3></td>
+<td><h3 id="ControlCreateRingBufferRequest.ring_buffer_server" class="add-link hide-from-toc">3</h3></td>
             <td><code>ring_buffer_server</code></td>
             <td>
                 <code>server_end&lt;<a class='link' href='#RingBuffer'>RingBuffer</a>&gt;</code>
@@ -1758,12 +1794,22 @@ channels supported by this ChannelSet. Must contain at least one entry.</p>
 ### ControlSetDaiFormatRequest  {#ControlSetDaiFormatRequest data-text="ControlSetDaiFormatRequest"}
 
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=154)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=162)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ControlSetDaiFormatRequest.element_id">
+<td><h3 id="ControlSetDaiFormatRequest.element_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>element_id</code></td>
+            <td>
+                <code><a class='link' href='#ElementId'>ElementId</a></code>
+            </td>
+            <td><p>The element ID for an <code>ENDPOINT</code> of type <code>DAI_INTERCONNECT</code>.</p>
+<p>Required for Composite; ignored for Codec.</p>
+</td>
+        </tr>
         <tr id="ControlSetDaiFormatRequest.dai_format">
-<td><h3 id="ControlSetDaiFormatRequest.dai_format" class="add-link hide-from-toc">1</h3></td>
+<td><h3 id="ControlSetDaiFormatRequest.dai_format" class="add-link hide-from-toc">2</h3></td>
             <td><code>dai_format</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.audio/'>fuchsia.hardware.audio</a>/<a class='link' href='../fuchsia.hardware.audio/#DaiFormat'>DaiFormat</a></code>
@@ -1791,19 +1837,10 @@ channels supported by this ChannelSet. Must contain at least one entry.</p>
         </tr>
 </table>
 
-### Control_CodecReset_Response  {#Control_CodecReset_Response data-text="Control_CodecReset_Response"}
-
-
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=184)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-</table>
-
 ### Control_CodecStart_Response  {#Control_CodecStart_Response data-text="Control_CodecStart_Response"}
 
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=165)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=178)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1820,7 +1857,7 @@ channels supported by this ChannelSet. Must contain at least one entry.</p>
 ### Control_CodecStop_Response  {#Control_CodecStop_Response data-text="Control_CodecStop_Response"}
 
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=174)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=187)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1837,7 +1874,7 @@ channels supported by this ChannelSet. Must contain at least one entry.</p>
 ### Control_CreateRingBuffer_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Control_CreateRingBuffer_Response data-text="Control_CreateRingBuffer_Response"}
 
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=140)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=146)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1863,10 +1900,19 @@ each read, and cache-flushed after each write.</p>
         </tr>
 </table>
 
+### Control_Reset_Response  {#Control_Reset_Response data-text="Control_Reset_Response"}
+
+
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=203)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+</table>
+
 ### Control_SetDaiFormat_Response  {#Control_SetDaiFormat_Response data-text="Control_SetDaiFormat_Response"}
 
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=156)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=169)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2579,7 +2625,7 @@ reenabling all channels. The value must be non-negative.</p>
 ### RingBufferSetActiveChannelsRequest  {#RingBufferSetActiveChannelsRequest data-text="RingBufferSetActiveChannelsRequest"}
 
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=332)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=360)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2601,7 +2647,7 @@ must be in the [0x00, 0x0F] range).</p>
 ### RingBufferStartRequest  {#RingBufferStartRequest data-text="RingBufferStartRequest"}
 
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=349)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=377)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2610,7 +2656,7 @@ must be in the [0x00, 0x0F] range).</p>
 ### RingBufferStopRequest  {#RingBufferStopRequest data-text="RingBufferStopRequest"}
 
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=357)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=385)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2619,7 +2665,7 @@ must be in the [0x00, 0x0F] range).</p>
 ### RingBuffer_SetActiveChannels_Response  {#RingBuffer_SetActiveChannels_Response data-text="RingBuffer_SetActiveChannels_Response"}
 
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=340)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=368)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2639,7 +2685,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 ### RingBuffer_Start_Response  {#RingBuffer_Start_Response data-text="RingBuffer_Start_Response"}
 
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=349)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=377)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2658,7 +2704,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 ### RingBuffer_Stop_Response  {#RingBuffer_Stop_Response data-text="RingBuffer_Stop_Response"}
 
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=357)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=385)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2667,7 +2713,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 ### RingBuffer_WatchDelayInfo_Response  {#RingBuffer_WatchDelayInfo_Response data-text="RingBuffer_WatchDelayInfo_Response"}
 
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=363)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=391)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2707,30 +2753,8 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
         </tr>
 </table>
 
-### Control_CodecReset_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Control_CodecReset_Result data-text="Control_CodecReset_Result"}
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=184)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Control_CodecReset_Result.response">
-<td><h3 id="Control_CodecReset_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Control_CodecReset_Response'>Control_CodecReset_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Control_CodecReset_Result.err">
-<td><h3 id="Control_CodecReset_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#ControlCodecResetError'>ControlCodecResetError</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### Control_CodecStart_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Control_CodecStart_Result data-text="Control_CodecStart_Result"}
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=165)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=178)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Control_CodecStart_Result.response">
@@ -2752,7 +2776,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 </table>
 
 ### Control_CodecStop_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Control_CodecStop_Result data-text="Control_CodecStop_Result"}
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=174)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=187)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Control_CodecStop_Result.response">
@@ -2774,7 +2798,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 </table>
 
 ### Control_CreateRingBuffer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Control_CreateRingBuffer_Result data-text="Control_CreateRingBuffer_Result"}
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=140)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=146)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Control_CreateRingBuffer_Result.response">
@@ -2795,8 +2819,30 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
         </tr>
 </table>
 
+### Control_Reset_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Control_Reset_Result data-text="Control_Reset_Result"}
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=203)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Control_Reset_Result.response">
+<td><h3 id="Control_Reset_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Control_Reset_Response'>Control_Reset_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Control_Reset_Result.err">
+<td><h3 id="Control_Reset_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#ControlResetError'>ControlResetError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Control_SetDaiFormat_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Control_SetDaiFormat_Result data-text="Control_SetDaiFormat_Result"}
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=156)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=169)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Control_SetDaiFormat_Result.response">
@@ -3037,7 +3083,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_SetActiveChannels_Result data-text="RingBuffer_SetActiveChannels_Result"}
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=340)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=368)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_SetActiveChannels_Result.response">
@@ -3059,7 +3105,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 </table>
 
 ### RingBuffer_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_Start_Result data-text="RingBuffer_Start_Result"}
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=349)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=377)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_Start_Result.response">
@@ -3081,7 +3127,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 </table>
 
 ### RingBuffer_Stop_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_Stop_Result data-text="RingBuffer_Stop_Result"}
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=357)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=385)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_Stop_Result.response">
@@ -3103,7 +3149,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 </table>
 
 ### RingBuffer_WatchDelayInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_WatchDelayInfo_Result data-text="RingBuffer_WatchDelayInfo_Result"}
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=363)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=391)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_WatchDelayInfo_Result.response">
