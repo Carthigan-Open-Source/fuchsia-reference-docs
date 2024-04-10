@@ -218,6 +218,30 @@ status.</p>
         </tr>
 </table>
 
+### GetBindToInterfaceIndex {#Socket.GetBindToInterfaceIndex}
+
+<p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_BINDTOIFINDEX</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
+
+
+
+#### Request {#Socket.GetBindToInterfaceIndex_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.GetBindToInterfaceIndex_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_GetBindToInterfaceIndex_Result'>BaseSocket_GetBindToInterfaceIndex_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetBroadcast {#Socket.GetBroadcast}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_BROADCAST</code>.</p>
@@ -669,6 +693,39 @@ was truncated.</li>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetBindToDevice_Result'>BaseSocket_SetBindToDevice_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### SetBindToInterfaceIndex {#Socket.SetBindToInterfaceIndex}
+
+<p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_BINDTOIFINDEX</code>.
+If <code>value</code> is 0, this clears the bound interface.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
+
+
+
+#### Request {#Socket.SetBindToInterfaceIndex_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#InterfaceId'>InterfaceId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Socket.SetBindToInterfaceIndex_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetBindToInterfaceIndex_Result'>BaseSocket_SetBindToInterfaceIndex_Result</a></code>
             </td>
         </tr>
 </table>
