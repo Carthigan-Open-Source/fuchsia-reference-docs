@@ -9915,7 +9915,6 @@ __Subcommands__ | &nbsp;
 | [default](#default) | Manage the default target
 | [echo](#echo) | run echo test against the target
 | [flash](#flash) | Flash an image to a target device
-| [forward](#forward) | Forward ports from a target
 | [get-ssh-address](#get-ssh-address) | Get the target's ssh address
 | [get-time](#get-time) | Gets the monotonic time on the target device
 | [list](#list) | List all targets
@@ -10410,55 +10409,6 @@ the given file.
 
 The format for the `--oem-stage` parameter is a comma separated pair:
 '<OEM_COMMAND>,<FILE_TO_STAGE>'</pre>
-
-
-
-
-### forward
-
-Forward ports from a target
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx target forward [subcommand...]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-__Subcommands__ | &nbsp;
------------ | ------
-| [tcp](#tcp) | Forward a TCP port from the target to the host
-
-
-
-
-
-
-
-
-#### tcp
-
-Forward a TCP port from the target to the host
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx target forward tcp host_address target_address
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-
-
-
-
 
 
 
