@@ -38,8 +38,8 @@ the service, for the lifetime of the client.</p>
 <pre><code>// We use a single channel to ensure that calls arrive in a
 // well-defined order.
 service = Open(RegulatoryRegionConfigurator);
-service1.SetRegion(&quot;AA&quot;);
-service2.SetRegion(&quot;BB&quot;);
+service.SetRegion(&quot;AA&quot;);
+service.SetRegion(&quot;BB&quot;);
 </code></pre>
 <ul>
 <li>request <code>region</code> the current regulatory region.</li>
