@@ -59,6 +59,8 @@ toc:
   path: /reference/tools/fx/cmd/set-build-dir.md
 - title: "use"
   path: /reference/tools/fx/cmd/use.md
+- title: "add-test"
+  path: /reference/tools/fx/cmd/add-test.md
 - title: "check-deps"
   path: /reference/tools/fx/cmd/check-deps.md
 - title: "compdb"

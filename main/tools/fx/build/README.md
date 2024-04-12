@@ -32,6 +32,7 @@ Command | Description
 [set](../cmd/set.md) | set up a build directory
 [set-build-dir](../cmd/set-build-dir.md) | set the default build directory used by other fx commands
 [use](../cmd/use.md) | re-use a previous build directory set up by `fx set`
+[add-test](../cmd/add-test.md) | add a GN label to args.gn and regen
 [check-deps](../cmd/check-deps.md) | checks dependency graph in areas
 [compdb](../cmd/compdb.md) | DEPRECATED
 [goma](../cmd/goma.md) | manage Goma distributed compilation client
