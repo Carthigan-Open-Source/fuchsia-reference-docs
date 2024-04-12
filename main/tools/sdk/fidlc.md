@@ -14,7 +14,7 @@ The FIDL compiler
 
 Usage: fidlc [--json JSON_PATH]
              [--available PLATFORM:VERSION]
-             [--platform PLATFORM]
+             [--versioned PLATFORM[:VERSION]]
              [--name LIBRARY_NAME]
              [--experimental FLAG_NAME]
              [--werror]
@@ -48,8 +48,9 @@ __OPTIONS:__
     PLATFORM corresponds to a library's `@available(platform="PLATFORM")` attribute,
     or to the library name's first component if the `platform` argument is omitted.
 
- * `--platform PLATFORM`. If present, this flag instructs `fidlc` to validate
-   that the main library being compiled is versioned under PLATFORM.
+ * `--versioned PLATFORM[:VERSION]`. If present, this flag instructs `fidlc` to
+   validate that the main library being compiled is versioned under PLATFORM.
+   If VERSION is provided, also validates that the library is added at VERSION.
    The library's platform is determined as follows:
     * If there are no `@available` attributes, the platform is "unversioned".
     * The platform can be explicit with `@available(platform="PLATFORM")`.
