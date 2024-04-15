@@ -22,7 +22,8 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -l, --log-level   the level to log at.
+  -l, --log-level   sets the log level for  output (default = Error). Other
+                    possible values are Info, Debug, Warn, and Trace
   --help            display usage information
 
 
