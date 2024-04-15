@@ -3,11 +3,11 @@
 deregisters dev host as target's update source
 
 ```none
-usage: fx remove-update-source [-r|--repository NAME]
+usage: fx remove-update-source [-r|--repositoryname NAME]
 
-Configure target device to use a new update source.
+Configure target device to remove an update source.
 
-  -r|--repo-name NAME  Name the generated repository config NAME.
+  -r|--repositoryname NAME  Name the generated repository config NAME.
 
 NAME:
 If no name is supplied, the name defaults to "devhost", otherwise
