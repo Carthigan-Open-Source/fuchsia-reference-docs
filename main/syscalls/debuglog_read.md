@@ -107,8 +107,5 @@ was an invalid pointer.
 
  - [`fuchsia.boot.ReadOnlyLog`](https://fuchsia.dev/reference/fidl/fuchsia.boot#ReadOnlyLog)
 
- - [`zx_debuglog_create()`]
- - [`zx_debuglog_write()`]
-
-[`zx_debuglog_create()`]: debuglog_create.md
-[`zx_debuglog_write()`]: debuglog_write.md
+ - [`zx_debuglog_create()`](https://fuchsia.dev/reference/syscalls/debuglog_create)
+ - [`zx_debuglog_write()`](https://fuchsia.dev/reference/syscalls/debuglog_write)

@@ -64,10 +64,6 @@ was an invalid pointer.
 
  - [`fuchsia.boot.WriteOnlyLog`](https://fuchsia.dev/reference/fidl/fuchsia.boot#WriteOnlyLog)
 
- - [`zx_debug_write()`]
- - [`zx_debuglog_create()`]
- - [`zx_debuglog_read()`]
-
-[`zx_debug_write()`]: debug_write.md
-[`zx_debuglog_create()`]: debuglog_create.md
-[`zx_debuglog_read()`]: debuglog_read.md
+ - [`zx_debug_write()`](https://fuchsia.dev/reference/syscalls/debug_write)
+ - [`zx_debuglog_create()`](https://fuchsia.dev/reference/syscalls/debuglog_create)
+ - [`zx_debuglog_read()`](https://fuchsia.dev/reference/syscalls/debuglog_read)

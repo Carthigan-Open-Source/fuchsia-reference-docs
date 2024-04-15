@@ -38,7 +38,7 @@ debuglog.
 
 ## Rights
 
-*resource* must have resource kind `ZX_RSRC_KIND_ROOT`.
+*resource* must have resource kind `ZX_RSRC_KIND_SYSTEM` and base `ZX_RSRC_SYSTEM_DEBUGLOG_BASE`.
 
 ## Return value
 
@@ -51,14 +51,11 @@ In the event of failure, a negative error value is returned.
 
 `ZX_ERR_INVALID_ARGS`  *options* contained a value not understood by the kernel
 
-`ZX_ERR_WRONG_TYPE`  *resource* was not of the kind `ZX_RSRC_KIND_ROOT`.
+`ZX_ERR_WRONG_TYPE`  *resource* was not of the kind `ZX_RSRC_KIND_SYSTEM` and base `ZX_RSRC_SYSTEM_DEBUGLOG_BASE`.
 
 `ZX_ERR_NO_MEMORY`  Failure due to lack of memory.
 
 ## See also
 
- - [`zx_debuglog_read()`]
- - [`zx_debuglog_write()`]
-
-[`zx_debuglog_read()`]: debuglog_read.md
-[`zx_debuglog_write()`]: debuglog_write.md
+ - [`zx_debuglog_read()`](https://fuchsia.dev/reference/syscalls/debuglog_read)
+ - [`zx_debuglog_write()`](https://fuchsia.dev/reference/syscalls/debuglog_write)
