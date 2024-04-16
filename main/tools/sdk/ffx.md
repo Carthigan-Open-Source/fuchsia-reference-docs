@@ -8872,7 +8872,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-r, --repository</nobr> | register this repository. Default is `devhost`.
 | <nobr>--address</nobr> | address on which to serve the repository. Note that this can be either IPV4 or IPV6. For example, [::]:8083 or 127.0.0.1:8083 Default is `[::]:8083`.
-| <nobr>--repo-path</nobr> | location of the package repo. Default is given by the build directory obtained from the ffx context, e.g. "out/default"
+| <nobr>--repo-path</nobr> | location of the package repo. Default is given by the build directory obtained from the ffx context.
 | <nobr>--product-bundle</nobr> | location of product bundle.
 | <nobr>--alias</nobr> | set up a rewrite rule mapping each `alias` host to the repository identified by `name`.
 | <nobr>--storage-type</nobr> | enable persisting this repository across reboots. Default is `Ephemeral`.
