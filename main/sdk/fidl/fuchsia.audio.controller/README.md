@@ -10,7 +10,7 @@
 ## **PROTOCOLS**
 
 ## DeviceControl {#DeviceControl}
-*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=28)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=43)*
 <p>Enumerate, query, and control audio devices from clients.</p>
 
 
@@ -148,7 +148,7 @@
 ## **STRUCTS**
 
 ### Devfs  {#Devfs data-text="Devfs"}
-*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=15)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=16)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -173,9 +173,38 @@
 </table>
 
 ### DeviceControl_DeviceSetGainState_Response  {#DeviceControl_DeviceSetGainState_Response data-text="DeviceControl_DeviceSetGainState_Response"}
-*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=40)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=55)*
 
 &lt;EMPTY&gt;
+
+### DeviceRingBuffer  {#DeviceRingBuffer data-text="DeviceRingBuffer"}
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=29)*
+<p>Identifies a device ring buffer for playing/recording.</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="DeviceRingBuffer.selector">
+            <td><code>selector</code></td>
+            <td>
+                <code><a class='link' href='#DeviceSelector'>DeviceSelector</a></code>
+            </td>
+            <td><p>The device that has a ring buffer.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="DeviceRingBuffer.ring_buffer_element_id">
+            <td><code>ring_buffer_element_id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#ElementId'>ElementId</a></code>
+            </td>
+            <td><p>The ID of an ENDPOINT (with type RING_BUFFER) signal processing element
+of the desired ring buffer.</p>
+<p>For Dai and StreamConfig devices, this should be
+<code>fuchsia.audio.device.DEFAULT_RING_BUFFER_ELEMENT_ID</code>.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Flexible  {#Flexible data-text="Flexible"}
 *Defined in [fuchsia.audio.controller/settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/settings.fidl;l=23)*
@@ -299,7 +328,7 @@ and the system monotonic clock.</p>
 ### DeviceControlDeviceSetGainStateRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceControlDeviceSetGainStateRequest data-text="DeviceControlDeviceSetGainStateRequest"}
 
 
-*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=30)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=45)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -689,7 +718,7 @@ monotonic clock.</p>
 </table>
 
 ### DeviceControl_DeviceSetGainState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DeviceControl_DeviceSetGainState_Result data-text="DeviceControl_DeviceSetGainState_Result"}
-*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=40)*
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=55)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DeviceControl_DeviceSetGainState_Result.response">
@@ -719,8 +748,8 @@ monotonic clock.</p>
 </table>
 
 ### DeviceSelector [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DeviceSelector data-text="DeviceSelector"}
-*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=13)*
-<p>Identifies which device to retrieve information about.</p>
+*Defined in [fuchsia.audio.controller/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/device.fidl;l=14)*
+<p>Identifies an audio device.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DeviceSelector.devfs">
@@ -760,7 +789,7 @@ monotonic clock.</p>
 <td><h3 id="PlayDestination.device_ring_buffer" class="add-link hide-from-toc">2</h3></td>
             <td><code>device_ring_buffer</code></td>
             <td>
-                <code><a class='link' href='#DeviceSelector'>DeviceSelector</a></code>
+                <code><a class='link' href='#DeviceRingBuffer'>DeviceRingBuffer</a></code>
             </td>
             <td><p>A device ring buffer.</p>
 </td>
@@ -845,7 +874,7 @@ monotonic clock.</p>
 <td><h3 id="RecordSource.device_ring_buffer" class="add-link hide-from-toc">3</h3></td>
             <td><code>device_ring_buffer</code></td>
             <td>
-                <code><a class='link' href='#DeviceSelector'>DeviceSelector</a></code>
+                <code><a class='link' href='#DeviceRingBuffer'>DeviceRingBuffer</a></code>
             </td>
             <td><p>A device ring buffer.</p>
 </td>
