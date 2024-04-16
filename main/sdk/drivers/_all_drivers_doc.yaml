@@ -2022,26 +2022,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: ddk-power-test
-  path: //src/devices/tests/ddk-power
-  short_description: Driver Framework power test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: ddk-power-test-child
-  path: //src/devices/tests/ddk-power
-  short_description: Driver Framework power test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: ddk-topology-test-driver
   path: //src/devices/tests/ddk-topology-test
   short_description: Driver Framework topology test driver
