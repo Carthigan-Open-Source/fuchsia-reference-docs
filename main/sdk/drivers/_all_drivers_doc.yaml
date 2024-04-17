@@ -1210,6 +1210,39 @@ drivers_documentation:
   short_description: Platform bus test driver
   supported_system_configurations: []
 - areas:
+  - Platform
+  - Power
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-power-child
+  path: //src/devices/bus/drivers/platform/test/power-integration-test
+  short_description: Test Power Child Driver
+  supported_system_configurations: []
+- areas:
+  - Platform
+  - Power
+  - Test
+  families: []
+  manufacturer: Google
+  models: []
+  name: test-power-integration-board
+  path: //src/devices/bus/drivers/platform/test/power-integration-test
+  short_description: Fake Power Board Driver
+  supported_system_configurations: []
+- areas:
+  - Platform
+  - Power
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-power-parent
+  path: //src/devices/bus/drivers/platform/test/power-integration-test
+  short_description: Fake Power Parent Driver
+  supported_system_configurations: []
+- areas:
   - Clock
   families:
   - axg
