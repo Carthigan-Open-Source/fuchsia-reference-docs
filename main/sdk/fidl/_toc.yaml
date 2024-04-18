@@ -118,7 +118,7 @@ toc:
     version_added: "7"
   - title: fuchsia.component.sandbox
     path: /reference/fidl/fuchsia.component.sandbox
-    version_added: "HEAD"
+    version_added: "20"
   - title: fuchsia.component.test
     path: /reference/fidl/fuchsia.component.test
     version_added: "7"
