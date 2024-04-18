@@ -1158,8 +1158,11 @@ Required.</p>
             <td>
                 <code><a class='link' href='#PlugState'>PlugState</a></code>
             </td>
-            <td><p>The plug detect state for this endpoint.</p>
-<p>Required.</p>
+            <td><p>If included the plug detect state for this endpoint.</p>
+<p>This field should not be present in a <code>SetElementState</code> <code>state</code> since the plug state
+can't be set by a client. It must be provided by the server in a <code>WatchElementState</code>
+reply.</p>
+<p>Required for servers.</p>
 </td>
         </tr>
 </table>
@@ -1497,7 +1500,7 @@ respond to <code>WatchElementState</code> only the first time it is called for a
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
-            <td><p>Timestamps (using <code>CLOCK_DOMAIN_MONOTONIC</code>) the information provided in the other fields
+            <td><p>Timestamps (using <code>ZX_CLOCK_MONOTONIC</code>) the information provided in the other fields
 of this table. Indicates when the transition described by this table occurred.</p>
 <p>Required.</p>
 </td>
