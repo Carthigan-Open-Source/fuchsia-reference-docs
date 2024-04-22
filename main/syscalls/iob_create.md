@@ -30,13 +30,16 @@ zx_status_t zx_iob_create(uint64_t options,
 
 `zx_iob_create()` creates an IOBuffer, a memory object designed for
 efficient point-to-point communication. An IOBuffer can be thought
-of as an abstraction over a shared buffer with (optionally
-kernel-mediated) reads and writes that maintain data integrity and
-enforce permissions.
+of as an abstraction over a shared buffer backing a specific container
+with (optionally kernel-mediated) reads and writes that maintain data
+integrity and enforce permissions.
 
 An IOBuffer may have multiple regions, specified by *region_count*.
 Each region may be set to support varying access patterns or permissions
 configured by *regions*.
+
+If a region is configured for mediated access, then it will be created
+with the associated container initialized.
 
 ### Region Descriptions
 
@@ -95,15 +98,8 @@ struct zx_iob_region_private_t {
 *options* must be 0
 
 ### Discipline Types
-#### ZX_IOB_DISCIPLINE_TYPE_NONE
 
- ```C++
- struct iob_discipline_t {
-   uint64_t type; // Must be ZX_IOB_DISCIPLINE_TYPE_NONE
- };
- ```
-
-Specifies a free form region with no kernel mediated operations.
+See `zx_iob_discipline_type_t` for more detail.
 
 ## Return value
 
@@ -114,7 +110,9 @@ a negative error value is returned.
 
 `ZX_ERR_INVALID_ARGS`  *ep_out0* or *ep_out1* is an invalid pointer or
 NULL, *options* is any value other than 0, or the regions configuration
-is invalid
+is invalid (e.g., if the region is inaccessible, being neither
+map-writable or configured for mediated-access, or if the discipline is
+invalid).
 
 `ZX_ERR_NO_MEMORY`  Failure due to lack of memory to allocated the
 requested buffers.

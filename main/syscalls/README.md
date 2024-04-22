@@ -41,6 +41,7 @@
 
 ## IO Buffers
 
+* [iob_allocate_id](iob_allocate_id.md) - Allocates an ID out of an IOBuffer region of discipline
 * [iob_create](iob_create.md) - Create an IOBuffer with a set of options.
 
 ## Processes

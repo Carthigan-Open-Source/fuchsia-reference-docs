@@ -67,6 +67,8 @@ toc:
     path: /reference/syscalls/sampler_stop.md
 - title: "IO Buffers"
   section:
+  - title: "zx_iob_allocate_id"
+    path: /reference/syscalls/iob_allocate_id.md
   - title: "zx_iob_create"
     path: /reference/syscalls/iob_create.md
 - title: "Processes"
