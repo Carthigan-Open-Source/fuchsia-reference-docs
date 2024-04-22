@@ -1170,6 +1170,12 @@ render usages is set to Unity (0 db).</p>
 
 ### AddDeviceByChannel {#AudioDeviceEnumerator.AddDeviceByChannel}
 
+<h1>Deprecation</h1>
+<p>StreamConfig is not supported anymore, instead use an
+<a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/composite">Audio Composite</a>
+, see
+<a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/architecture">Audio Drivers Architecture</a></p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 
 

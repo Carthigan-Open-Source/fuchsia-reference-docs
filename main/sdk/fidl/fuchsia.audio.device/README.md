@@ -1271,7 +1271,7 @@ Type: <code>uint32</code>
 ### DeviceType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceType data-text="DeviceType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/device.fidl;l=69)*
+*Defined in [fuchsia.audio.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/device.fidl;l=76)*
 <p>The protocol used by the driver, and (if StreamConfig) its directionality.</p>
 
 <table>
@@ -1439,7 +1439,7 @@ Type: <code>uint32</code>
 ### ProviderAddDeviceError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ProviderAddDeviceError data-text="ProviderAddDeviceError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/provider.fidl;l=34)*
+*Defined in [fuchsia.audio.device/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/provider.fidl;l=41)*
 <p>Errors returned by the <code>Provider</code> protocol.</p>
 
 <table>
@@ -1663,7 +1663,7 @@ Type: <code>uint32</code>
 ### ChannelAttributes  {#ChannelAttributes data-text="ChannelAttributes"}
 
 
-*Defined in [fuchsia.audio.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/device.fidl;l=161)*
+*Defined in [fuchsia.audio.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/device.fidl;l=168)*
 <p>The attributes (e.g. frequency range) of a single channel.</p>
 
 <table>
@@ -1695,7 +1695,7 @@ If absent, this channel extends to the top of the device range.</p>
 ### ChannelSet  {#ChannelSet data-text="ChannelSet"}
 
 
-*Defined in [fuchsia.audio.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/device.fidl;l=148)*
+*Defined in [fuchsia.audio.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/device.fidl;l=155)*
 <p>One possible channel configuration for the device.</p>
 
 <table>
@@ -1970,7 +1970,7 @@ position for input devices). If present, this duration must be non-negative.</p>
 ### ElementDaiFormatSet  {#ElementDaiFormatSet data-text="ElementDaiFormatSet"}
 
 
-*Defined in [fuchsia.audio.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/device.fidl;l=132)*
+*Defined in [fuchsia.audio.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/device.fidl;l=139)*
 <p>This table represents the possible Dai formats that this endpoint can support.</p>
 
 <table>
@@ -2003,7 +2003,7 @@ supported DAI formats for a Codec or Dai device, this value should be
 ### ElementRingBufferFormatSet  {#ElementRingBufferFormatSet data-text="ElementRingBufferFormatSet"}
 
 
-*Defined in [fuchsia.audio.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/device.fidl;l=116)*
+*Defined in [fuchsia.audio.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/device.fidl;l=123)*
 <p>This table represents the possible RingBuffer formats that this endpoint can support.</p>
 
 <table>
@@ -2097,7 +2097,7 @@ absent, it does not.</p>
 ### GainState  {#GainState data-text="GainState"}
 
 
-*Defined in [fuchsia.audio.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/device.fidl;l=179)*
+*Defined in [fuchsia.audio.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/device.fidl;l=186)*
 <p>The device's current state of gain.</p>
 
 <table>
@@ -2386,7 +2386,7 @@ If present, must contain at least one element.</p>
 ### PcmFormatSet  {#PcmFormatSet data-text="PcmFormatSet"}
 
 
-*Defined in [fuchsia.audio.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/device.fidl;l=95)*
+*Defined in [fuchsia.audio.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/device.fidl;l=102)*
 <p>This table contains vectors representing three dimensions of device
 configuration (channelization, sample format, frame rate). The device should
 support all combinations of the items in these vectors.</p>
@@ -2467,6 +2467,12 @@ that this service will use to configure/observe the device.
 For now, <code>AddDevice</code> only accepts a <code>codec_client</code>, <code>composite_client</code> or
 <code>stream_config_client</code> here.</p>
 <p>Required.</p>
+<h1>Deprecation</h1>
+<p>Codec, Dai and StreamConfig are not supported anymore, instead use an
+<a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/composite">Audio Composite</a>
+, see
+<a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/architecture">Audio Drivers Architecture</a></p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div>
 </td>
         </tr>
 </table>
@@ -2474,7 +2480,7 @@ For now, <code>AddDevice</code> only accepts a <code>codec_client</code>, <code>
 ### Provider_AddDevice_Response  {#Provider_AddDevice_Response data-text="Provider_AddDevice_Response"}
 
 
-*Defined in [fuchsia.audio.device/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/provider.fidl;l=30)*
+*Defined in [fuchsia.audio.device/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/provider.fidl;l=37)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2886,8 +2892,14 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 </table>
 
 ### DriverClient [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DriverClient data-text="DriverClient"}
-*Defined in [fuchsia.audio.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/device.fidl;l=54)*
+*Defined in [fuchsia.audio.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/device.fidl;l=61)*
 <p>The protocol channel used to configure and observe a device.</p>
+<h1>Deprecation</h1>
+<p>Codec, Dai and StreamConfig are not supported anymore, instead use an
+<a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/composite">Audio Composite</a>
+, see
+<a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/architecture">Audio Drivers Architecture</a></p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DriverClient.codec">
@@ -2995,7 +3007,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 </table>
 
 ### Provider_AddDevice_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Provider_AddDevice_Result data-text="Provider_AddDevice_Result"}
-*Defined in [fuchsia.audio.device/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/provider.fidl;l=30)*
+*Defined in [fuchsia.audio.device/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/provider.fidl;l=37)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Provider_AddDevice_Result.response">
