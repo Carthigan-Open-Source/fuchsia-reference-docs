@@ -44,6 +44,8 @@ __SUBCOMMANDS:__
   close-local-tunnel
                     Closes the local tunnel if it exists. Instructs the
                     ControlMaster running for funnel to exit
+  list-targets      Remotely forwards a target from your local host to a remote
+                    one.
 
 
 ```
@@ -123,6 +125,28 @@ __OPTIONS:__
                     target.
   -w, --wait-for-target-time
                     time to wait to discover targets.
+  --help            display usage information
+
+
+```
+
+## list-targets
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: funnel list-targets [-w]
+
+Remotely forwards a target from your local host to a remote one.
+
+
+```
+
+__OPTIONS:__
+
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -w, --watch       time to wait to discover targets.
   --help            display usage information
 
 
