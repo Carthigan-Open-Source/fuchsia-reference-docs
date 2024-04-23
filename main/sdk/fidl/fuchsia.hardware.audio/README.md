@@ -97,6 +97,9 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 ### IsBridgeable {#Codec.IsBridgeable}
 
 <p>Returns whether a codec is bridgeable.</p>
+<h1>Deprecation</h1>
+<p>Not supported anymore, bridged configurations are no longer changeable at runtime.
+A driver can still be configured to operate in bridged mode or not at boot time.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 17</span></div>
 
 
@@ -140,6 +143,9 @@ codec protocol channel and retry.</p>
 
 <p>Sets a codec's bridged mode. This method is required, but it only needs to take action if
 the codec supports bridged mode as specified by its reply to <code>IsBridgeable</code>.</p>
+<h1>Deprecation</h1>
+<p>Not supported anymore, bridged configurations are no longer changeable at runtime.
+A driver can still be configured to operate in bridged mode or not at boot time.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 17</span></div>
 
 
