@@ -49,6 +49,8 @@ toc:
     path: /reference/syscalls/thread_exit.md
   - title: "zx_thread_legacy_yield"
     path: /reference/syscalls/thread_legacy_yield.md
+  - title: "zx_thread_raise_exception"
+    path: /reference/syscalls/thread_raise_exception.md
   - title: "zx_thread_read_state"
     path: /reference/syscalls/thread_read_state.md
   - title: "zx_thread_start"
