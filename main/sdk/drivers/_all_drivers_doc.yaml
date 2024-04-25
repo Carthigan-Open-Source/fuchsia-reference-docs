@@ -1270,6 +1270,16 @@ drivers_documentation:
   short_description: Core clock driver
   supported_system_configurations: []
 - areas:
+  - Clock
+  families:
+  - g12b
+  manufacturer: AMLogic
+  models: []
+  name: vim3-clk
+  path: //src/devices/clock/drivers/vim3-clk
+  short_description: Vim3 Clock Driver ported to DFv2
+  supported_system_configurations: []
+- areas:
   - Misc
   families: []
   manufacturer: AMLogic
