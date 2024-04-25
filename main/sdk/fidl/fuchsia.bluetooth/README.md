@@ -673,6 +673,31 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### LogicalTransportType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LogicalTransportType data-text="LogicalTransportType"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.bluetooth/coding_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/coding_format.fidl;l=70)*
+<p>Logical transport types that may be used with encoded data streams. Note that these values do
+not correspond to constants from the Bluetooth Core specification, nor are BR/EDR values
+supported yet.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="LogicalTransportType.LE_CIS">
+<td><h3 id="LogicalTransportType.LE_CIS" class="add-link hide-from-toc">LE_CIS</h3></td>
+            <td><code>1</code></td>
+            <td><p>LE CIS</p>
+</td>
+        </tr>
+        <tr id="LogicalTransportType.LE_BIS">
+<td><h3 id="LogicalTransportType.LE_BIS" class="add-link hide-from-toc">LE_BIS</h3></td>
+            <td><code>2</code></td>
+            <td><p>LE BIS</p>
+</td>
+        </tr>
+</table>
+
 
 ## **TABLES**
 

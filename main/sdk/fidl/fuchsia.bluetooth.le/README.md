@@ -433,6 +433,48 @@ should generally filter results by at least one of <code>filter.service_uuids</c
 &lt;EMPTY&gt;
 
 
+## CodecDelay {#CodecDelay}
+*Defined in [fuchsia.bluetooth.le/codec_delay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/codec_delay.fidl;l=13)*
+<p>This protocol allows us to retrieve controller local delay values. It is not intended to be
+used stand-alone, but to be composed into protocols that need access to this information.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### GetCodecLocalDelayRange {#CodecDelay.GetCodecLocalDelayRange}
+
+<p>Retrieve the range of controller delay for the codec specified with the provided stream
+attributes.</p>
+<p>On success, returns the minimum and maximum allowed delay.</p>
+<p>Returns ZX_ERR_NOT_SUPPORTED if reading the delay is not supported.
+Returns ZX_ERR_INTERNAL for all other failures.</p>
+
+
+
+#### Request {#CodecDelay.GetCodecLocalDelayRange_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#CodecDelayGetCodecLocalDelayRangeRequest'>CodecDelayGetCodecLocalDelayRangeRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#CodecDelay.GetCodecLocalDelayRange_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#CodecDelay_GetCodecLocalDelayRange_Result'>CodecDelay_GetCodecLocalDelayRange_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Connection {#Connection}
 *Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=92)*
 <p>Protocol that represents the connection to a peer. This can be used to interact with GATT
@@ -469,6 +511,41 @@ values, connection_stream will be closed with a ZX_ERR_INVALID_ARGS epitaph.</p>
         </tr>
 </table>
 
+
+### GetCodecLocalDelayRange {#Connection.GetCodecLocalDelayRange}
+
+<p>Retrieve the range of controller delay for the codec specified with the provided stream
+attributes.</p>
+<p>On success, returns the minimum and maximum allowed delay.</p>
+<p>Returns ZX_ERR_NOT_SUPPORTED if reading the delay is not supported.
+Returns ZX_ERR_INTERNAL for all other failures.</p>
+
+
+
+#### Request {#Connection.GetCodecLocalDelayRange_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#CodecDelayGetCodecLocalDelayRangeRequest'>CodecDelayGetCodecLocalDelayRangeRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Connection.GetCodecLocalDelayRange_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#CodecDelay_GetCodecLocalDelayRange_Result'>CodecDelay_GetCodecLocalDelayRange_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ### RequestGattClient {#Connection.RequestGattClient}
 
@@ -539,41 +616,6 @@ return until after it has been set up and data has been received.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#IsochronousStream_Read_Result'>IsochronousStream_Read_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### ReadSupportedDelayRange {#IsochronousStream.ReadSupportedDelayRange}
-
-<p>Retrieve the range of controller delay for the codec specified with the provided stream
-attributes.</p>
-<p>On success, returns the minimum and maximum allowed delay.</p>
-<p>Returns ZX_ERR_NOT_SUPPORTED if the controller does not support this operation.
-Returns ZX_ERR_INTERNAL for all other failures.</p>
-
-
-
-#### Request {#IsochronousStream.ReadSupportedDelayRange_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#IsochronousStreamReadSupportedDelayRangeRequest'>IsochronousStreamReadSupportedDelayRangeRequest</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#IsochronousStream.ReadSupportedDelayRange_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#IsochronousStream_ReadSupportedDelayRange_Result'>IsochronousStream_ReadSupportedDelayRange_Result</a></code>
             </td>
         </tr>
 </table>
@@ -904,7 +946,7 @@ These are full URIs (they are encoded/decoded automatically)</p>
 </table>
 
 ### IsochronousStream_SetupDataPath_Response  {#IsochronousStream_SetupDataPath_Response data-text="IsochronousStream_SetupDataPath_Response"}
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=141)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=118)*
 
 &lt;EMPTY&gt;
 
@@ -1567,10 +1609,76 @@ Peripheral to the Central.</p>
         </tr>
 </table>
 
+### CodecDelayGetCodecLocalDelayRangeRequest  {#CodecDelayGetCodecLocalDelayRangeRequest data-text="CodecDelayGetCodecLocalDelayRangeRequest"}
+
+
+*Defined in [fuchsia.bluetooth.le/codec_delay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/codec_delay.fidl;l=21)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="CodecDelayGetCodecLocalDelayRangeRequest.logical_transport_type">
+<td><h3 id="CodecDelayGetCodecLocalDelayRangeRequest.logical_transport_type" class="add-link hide-from-toc">1</h3></td>
+            <td><code>logical_transport_type</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#LogicalTransportType'>LogicalTransportType</a></code>
+            </td>
+            <td><p>Logical transport type being used. Currenly only supports LE transport mechanisms
+(CIS or BIS). Required.</p>
+</td>
+        </tr>
+        <tr id="CodecDelayGetCodecLocalDelayRangeRequest.data_direction">
+<td><h3 id="CodecDelayGetCodecLocalDelayRangeRequest.data_direction" class="add-link hide-from-toc">2</h3></td>
+            <td><code>data_direction</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DataDirection'>DataDirection</a></code>
+            </td>
+            <td><p>Indicates direction of data flow. Required.</p>
+</td>
+        </tr>
+        <tr id="CodecDelayGetCodecLocalDelayRangeRequest.codec_attributes">
+<td><h3 id="CodecDelayGetCodecLocalDelayRangeRequest.codec_attributes" class="add-link hide-from-toc">3</h3></td>
+            <td><code>codec_attributes</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#CodecAttributes'>CodecAttributes</a></code>
+            </td>
+            <td><p>Codec being used over the air. Required.</p>
+</td>
+        </tr>
+</table>
+
+### CodecDelay_GetCodecLocalDelayRange_Response  {#CodecDelay_GetCodecLocalDelayRange_Response data-text="CodecDelay_GetCodecLocalDelayRange_Response"}
+
+
+*Defined in [fuchsia.bluetooth.le/codec_delay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/codec_delay.fidl;l=31)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="CodecDelay_GetCodecLocalDelayRange_Response.min_controller_delay">
+<td><h3 id="CodecDelay_GetCodecLocalDelayRange_Response.min_controller_delay" class="add-link hide-from-toc">1</h3></td>
+            <td><code>min_controller_delay</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>Minimum controller delay for the specified configuration, in the range [0, 4] seconds.
+Always provided on success.</p>
+</td>
+        </tr>
+        <tr id="CodecDelay_GetCodecLocalDelayRange_Response.max_controller_delay">
+<td><h3 id="CodecDelay_GetCodecLocalDelayRange_Response.max_controller_delay" class="add-link hide-from-toc">2</h3></td>
+            <td><code>max_controller_delay</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>Maximum controller delay for the specified configuration, in the range [0, 4] seconds.
+Always provided on success.</p>
+</td>
+        </tr>
+</table>
+
 ### ConnectionAcceptCisRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ConnectionAcceptCisRequest data-text="ConnectionAcceptCisRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=118)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=120)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1761,37 +1869,10 @@ but was unable to establish the stream.</p>
         </tr>
 </table>
 
-### IsochronousStreamReadSupportedDelayRangeRequest  {#IsochronousStreamReadSupportedDelayRangeRequest data-text="IsochronousStreamReadSupportedDelayRangeRequest"}
-
-
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=101)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="IsochronousStreamReadSupportedDelayRangeRequest.data_direction">
-<td><h3 id="IsochronousStreamReadSupportedDelayRangeRequest.data_direction" class="add-link hide-from-toc">1</h3></td>
-            <td><code>data_direction</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DataDirection'>DataDirection</a></code>
-            </td>
-            <td><p>Indicates direction of data flow. Required.</p>
-</td>
-        </tr>
-        <tr id="IsochronousStreamReadSupportedDelayRangeRequest.codec_attributes">
-<td><h3 id="IsochronousStreamReadSupportedDelayRangeRequest.codec_attributes" class="add-link hide-from-toc">2</h3></td>
-            <td><code>codec_attributes</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#CodecAttributes'>CodecAttributes</a></code>
-            </td>
-            <td><p>Codec being used over the air. Required.</p>
-</td>
-        </tr>
-</table>
-
 ### IsochronousStreamSetupDataPathRequest  {#IsochronousStreamSetupDataPathRequest data-text="IsochronousStreamSetupDataPathRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=128)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=105)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1828,39 +1909,10 @@ Required.</p>
         </tr>
 </table>
 
-### IsochronousStream_ReadSupportedDelayRange_Response  {#IsochronousStream_ReadSupportedDelayRange_Response data-text="IsochronousStream_ReadSupportedDelayRange_Response"}
-
-
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=107)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="IsochronousStream_ReadSupportedDelayRange_Response.min_controller_delay">
-<td><h3 id="IsochronousStream_ReadSupportedDelayRange_Response.min_controller_delay" class="add-link hide-from-toc">1</h3></td>
-            <td><code>min_controller_delay</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
-            </td>
-            <td><p>Minimum controller delay for the specified configuration, in the range [0, 4] seconds.
-Always provided on success.</p>
-</td>
-        </tr>
-        <tr id="IsochronousStream_ReadSupportedDelayRange_Response.max_controller_delay">
-<td><h3 id="IsochronousStream_ReadSupportedDelayRange_Response.max_controller_delay" class="add-link hide-from-toc">2</h3></td>
-            <td><code>max_controller_delay</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
-            </td>
-            <td><p>Maximum controller delay for the specified configuration, in the range [0, 4] seconds.
-Always provided on success.</p>
-</td>
-        </tr>
-</table>
-
 ### IsochronousStream_Read_Response  {#IsochronousStream_Read_Response data-text="IsochronousStream_Read_Response"}
 
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=148)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=125)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2146,38 +2198,30 @@ and not supported.</p>
         </tr>
 </table>
 
-### IsochronousStream_ReadSupportedDelayRange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#IsochronousStream_ReadSupportedDelayRange_Result data-text="IsochronousStream_ReadSupportedDelayRange_Result"}
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=107)*
+### CodecDelay_GetCodecLocalDelayRange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CodecDelay_GetCodecLocalDelayRange_Result data-text="CodecDelay_GetCodecLocalDelayRange_Result"}
+*Defined in [fuchsia.bluetooth.le/codec_delay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/codec_delay.fidl;l=31)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="IsochronousStream_ReadSupportedDelayRange_Result.response">
-<td><h3 id="IsochronousStream_ReadSupportedDelayRange_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="CodecDelay_GetCodecLocalDelayRange_Result.response">
+<td><h3 id="CodecDelay_GetCodecLocalDelayRange_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#IsochronousStream_ReadSupportedDelayRange_Response'>IsochronousStream_ReadSupportedDelayRange_Response</a></code>
+                <code><a class='link' href='#CodecDelay_GetCodecLocalDelayRange_Response'>CodecDelay_GetCodecLocalDelayRange_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="IsochronousStream_ReadSupportedDelayRange_Result.err">
-<td><h3 id="IsochronousStream_ReadSupportedDelayRange_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="CodecDelay_GetCodecLocalDelayRange_Result.err">
+<td><h3 id="CodecDelay_GetCodecLocalDelayRange_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="IsochronousStream_ReadSupportedDelayRange_Result.framework_err">
-<td><h3 id="IsochronousStream_ReadSupportedDelayRange_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>framework_err</code></td>
-            <td>
-                <code>internal</code>
-            </td>
-            <td></td>
-        </tr>
 </table>
 
 ### IsochronousStream_Read_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#IsochronousStream_Read_Result data-text="IsochronousStream_Read_Result"}
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=148)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=125)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="IsochronousStream_Read_Result.response">
@@ -2199,7 +2243,7 @@ and not supported.</p>
 </table>
 
 ### IsochronousStream_SetupDataPath_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#IsochronousStream_SetupDataPath_Result data-text="IsochronousStream_SetupDataPath_Result"}
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=141)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=118)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="IsochronousStream_SetupDataPath_Result.response">
