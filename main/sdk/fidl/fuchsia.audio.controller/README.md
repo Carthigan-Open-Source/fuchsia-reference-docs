@@ -152,12 +152,12 @@
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Devfs.id">
-            <td><code>id</code></td>
+        <tr id="Devfs.name">
+            <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Name'>Name</a></code>
             </td>
-            <td><p>ID of device.</p>
+            <td><p>Name of this device's devfs node, e.g. <code>3d99d780</code>.</p>
 </td>
             <td>No default</td>
         </tr>
