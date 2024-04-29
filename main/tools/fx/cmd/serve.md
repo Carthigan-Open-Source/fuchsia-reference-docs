@@ -5,7 +5,7 @@ start the update server and attach to a running fuchsia device
 ```none
 usage: fx serve [-v] [-l host[:port]] [-c version] [--no-auto-config] [--name NAME]
 
-  -l host:port       host and port that "fx serve" will listen on
+  -l port            port that "fx serve" will listen on
   --no-auto-config   do not configure this host as a package server on the device
   --name NAME        Name the generated update source config NAME.
   --[no-]persist     enable or disable persistence of repository metadata. Disabled
