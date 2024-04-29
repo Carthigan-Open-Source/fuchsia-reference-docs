@@ -15,7 +15,6 @@ Command | Description
 [update-if-in-base](../cmd/update-if-in-base.md) | check if packages are in base and update the device if needed
 [force-ota-from-devhost](../cmd/force-ota-from-devhost.md) | force an Over The Air system update from devhost (reboots!)
 [gc](../cmd/gc.md) | garbage collect packages on the target (reboots!)
-[is-incremental-publisher-running](../cmd/is-incremental-publisher-running.md) | check if the incremental publisher is running
 [mkinstaller](../cmd/mkinstaller.md) | make a Fuchsia installer image
 [mkinstaller-remote](../cmd/mkinstaller-remote.md) | make a Fuchsia installer image from a remote build host
 [publish](../cmd/publish.md) | publish a set of packages

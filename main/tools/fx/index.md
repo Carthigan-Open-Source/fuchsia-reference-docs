@@ -167,7 +167,6 @@ Command | Category | Description
 [grep](cmd/grep.md) | [Source tree](source_tree/README.md) | print lines in the Fuchsia sources matching the given pattern
 [init-partition-tables](cmd/init-partition-tables.md) | [Other](other/README.md) | run bootserver for initializing partition tables
 [iquery](cmd/iquery.md) | [Other](other/README.md) | 
-[is-incremental-publisher-running](cmd/is-incremental-publisher-running.md) | [Software delivery](software_delivery/README.md) | check if the incremental publisher is running
 [lint](cmd/lint.md) | [Source tree](source_tree/README.md) | runs source linters on modified files
 [list-packages](cmd/list-packages.md) | [Build](build/README.md) | List which packages are built.
 [ls-buildid](cmd/ls-buildid.md) | [Build](build/README.md) | Find binaries among build directories, the checkout, and cloud storage
