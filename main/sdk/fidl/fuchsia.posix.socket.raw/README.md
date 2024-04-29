@@ -1040,6 +1040,40 @@ Returns the last error if there is an error set on the socket.</p>
         </tr>
 </table>
 
+### GetMark {#Socket.GetMark}
+
+<p>Like getting <code>SOL_SOCKET</code> -&gt; <code>SO_MARK</code>. The major difference is that
+unlike the standard SO_MARK, this API has multiple mark domains and each
+mark can be retrieved independently in each domain.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Socket.GetMark_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>domain</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#MarkDomain'>MarkDomain</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Socket.GetMark_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_GetMark_Result'>BaseSocket_GetMark_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetNoCheck {#Socket.GetNoCheck}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_NO_CHECK</code>.</p>
@@ -2263,6 +2297,46 @@ If <code>value</code> is 0, this clears the bound interface.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetLinger_Result'>BaseSocket_SetLinger_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### SetMark {#Socket.SetMark}
+
+<p>Like setting <code>SOL_SOCKET</code> -&gt; <code>SO_MARK</code>. The major difference is that
+unlike the standard SO_MARK, this API has multiple mark domains and each
+mark can be set independently in each domain.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Socket.SetMark_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>domain</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#MarkDomain'>MarkDomain</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>mark</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#OptionalUint32'>OptionalUint32</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Socket.SetMark_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetMark_Result'>BaseSocket_SetMark_Result</a></code>
             </td>
         </tr>
 </table>
