@@ -25,7 +25,6 @@ Package Commands:
     archive  - construct a single .far representation of the package
 
 Repository Commands:
-    newrepo  - create a new local repostory
     publish  - publish a package to a local repository
     serve    - serve a local repository
     expand   - (deprecated) expand an archive
