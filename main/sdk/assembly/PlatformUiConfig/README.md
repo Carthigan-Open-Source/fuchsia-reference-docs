@@ -1,0 +1,97 @@
+# PlatformUiConfig
+
+Platform configuration options for the UI area.
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="with_synthetic_device_support">
+            <td><code>with_synthetic_device_support</code></td>
+            <td><code>bool</code></td>
+            <td>Set with_synthetic_device_support true to include input-helper to ui.</td>
+            <td></td>
+        </tr>
+        <tr id="viewing_distance">
+            <td><code>viewing_distance</code></td>
+            <td><code><a class='link' href="../ViewingDistance">ViewingDistance</code></td>
+            <td></td>
+            <td>unknown</td>
+        </tr>
+        <tr id="supported_input_devices">
+            <td><code>supported_input_devices</code></td>
+            <td><code>vector</code></td>
+            <td>The relevant input device bindings from which to install appropriate input handlers. Default to an empty set.</td>
+            <td></td>
+        </tr>
+        <tr id="sensor_config">
+            <td><code>sensor_config</code></td>
+            <td><code>Option&lt;Utf8PathBuf&gt;</code></td>
+            <td>The sensor config to provide to the input pipeline.</td>
+            <td></td>
+        </tr>
+        <tr id="renderer">
+            <td><code>renderer</code></td>
+            <td><code><a class='link' href="../RendererType">RendererType</code></td>
+            <td>The renderer Scenic should use.</td>
+            <td>vulkan</td>
+        </tr>
+        <tr id="pointer_auto_focus">
+            <td><code>pointer_auto_focus</code></td>
+            <td><code>bool</code></td>
+            <td>Scenic shifts focus from view to view as the user interacts with the UI. Set to false for Smart displays, as they use a different programmatic focus change scheme.</td>
+            <td></td>
+        </tr>
+        <tr id="frame_scheduler_min_predicted_frame_duration_in_us">
+            <td><code>frame_scheduler_min_predicted_frame_duration_in_us</code></td>
+            <td><code>uint64</code></td>
+            <td>The minimum frame duration for frame scheduler.</td>
+            <td>0</td>
+        </tr>
+        <tr id="enabled">
+            <td><code>enabled</code></td>
+            <td><code>bool</code></td>
+            <td>Whether UI should be enabled on the product.</td>
+            <td></td>
+        </tr>
+        <tr id="display_rotation">
+            <td><code>display_rotation</code></td>
+            <td><code>uint64</code></td>
+            <td></td>
+            <td>0</td>
+        </tr>
+        <tr id="display_pixel_density">
+            <td><code>display_pixel_density</code></td>
+            <td><code>string</code></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr id="display_mode_vertical_resolution_px_range">
+            <td><code>display_mode_vertical_resolution_px_range</code></td>
+            <td><code><a class='link' href="../UnsignedIntegerRangeInclusive">UnsignedIntegerRangeInclusive</code></td>
+            <td>The constraints on the display mode vertical resolution, in pixels.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="display_mode_refresh_rate_millihertz_range">
+            <td><code>display_mode_refresh_rate_millihertz_range</code></td>
+            <td><code><a class='link' href="../UnsignedIntegerRangeInclusive">UnsignedIntegerRangeInclusive</code></td>
+            <td>The constraints on the display mode refresh rate, in millihertz (10^-3 Hz).</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="display_mode_horizontal_resolution_px_range">
+            <td><code>display_mode_horizontal_resolution_px_range</code></td>
+            <td><code><a class='link' href="../UnsignedIntegerRangeInclusive">UnsignedIntegerRangeInclusive</code></td>
+            <td>The constraints on the display mode horizontal resolution, in pixels.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="display_composition">
+            <td><code>display_composition</code></td>
+            <td><code>bool</code></td>
+            <td>Scenic attempts to delegate composition of client images to the display controller, with GPU/Vulkan composition as the fallback. If false, GPU/Vulkan composition is always used.</td>
+            <td></td>
+        </tr>
+        <tr id="brightness_manager">
+            <td><code>brightness_manager</code></td>
+            <td><code><a class='link' href="../BrightnessManager">BrightnessManager</code></td>
+            <td>Whether to include brightness manager, and the relevant configs.</td>
+            <td></td>
+        </tr>
+</table>

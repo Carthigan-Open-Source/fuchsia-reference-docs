@@ -1,0 +1,31 @@
+# PlatformKernelConfig
+
+Platform configuration options for the kernel area.
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="memory_compression">
+            <td><code>memory_compression</code></td>
+            <td><code>bool</code></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr id="lru_memory_compression">
+            <td><code>lru_memory_compression</code></td>
+            <td><code>bool</code></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr id="continuous_eviction">
+            <td><code>continuous_eviction</code></td>
+            <td><code>bool</code></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr id="aslr_entropy_bits">
+            <td><code>aslr_entropy_bits</code></td>
+            <td><code>uint8</code></td>
+            <td>For address spaces that use ASLR this controls the number of bits of entropy in the randomization. Higher entropy results in a sparser address space and uses more memory for page tables. Valid values range from 0-36. Default value is 30.</td>
+            <td></td>
+        </tr>
+</table>

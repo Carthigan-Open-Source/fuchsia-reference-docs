@@ -1,0 +1,43 @@
+# DevelopmentSupportConfig
+
+Platform configuration options for enabling development support.
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="vsock_development">
+            <td><code>vsock_development</code></td>
+            <td><code>bool</code></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr id="include_sl4f">
+            <td><code>include_sl4f</code></td>
+            <td><code>bool</code></td>
+            <td>Whether to include sl4f.</td>
+            <td></td>
+        </tr>
+        <tr id="include_bin_clock">
+            <td><code>include_bin_clock</code></td>
+            <td><code>bool</code></td>
+            <td>Include the bin/clock program on the target to get the monotonic time from the device. TODO(b/309452964): Remove once e2e tests use: &#x60;ffx target get-time&#x60;</td>
+            <td></td>
+        </tr>
+        <tr id="enabled">
+            <td><code>enabled</code></td>
+            <td><code>[bool]</code></td>
+            <td>Override the build-type enablement of development support, to include development support in userdebug which doesn&#x27;t have full development access.</td>
+            <td></td>
+        </tr>
+        <tr id="authorized_ssh_keys_path">
+            <td><code>authorized_ssh_keys_path</code></td>
+            <td><code>Option&lt;Utf8PathBuf&gt;</code></td>
+            <td>Path to a file containing ssh keys that are authorized to connect to the device.</td>
+            <td></td>
+        </tr>
+        <tr id="authorized_ssh_ca_certs_path">
+            <td><code>authorized_ssh_ca_certs_path</code></td>
+            <td><code>Option&lt;Utf8PathBuf&gt;</code></td>
+            <td>Path to a file containing CA certs that are trusted roots for signed ssh keys that are authorized to connect to the device.</td>
+            <td></td>
+        </tr>
+</table>

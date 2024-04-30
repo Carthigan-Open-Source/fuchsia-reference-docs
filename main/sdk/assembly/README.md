@@ -1,0 +1,443 @@
+
+<div>
+<devsite-filter>
+<input type="text" placeholder="Type a keyword here to find a config">
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody class="list">
+<tr>
+    <td><a href="/reference/assembly/A2dpConfig">A2dpConfig</a></td>
+    <td>Configuration options for Bluetooth audio streaming (bt-a2dp).</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ArchivistConfig">ArchivistConfig</a></td>
+    <td>Diagnostics configuration options for the archivist configuration area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ArchivistPipeline">ArchivistPipeline</a></td>
+    <td>A single archivist pipeline config.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/AssemblyConfig">AssemblyConfig</a></td>
+    <td>Configuration for a Product Assembly operation.  This is a high-level operation that takes a more abstract description of what is desired in the assembled product images, and then generates the complete Image Assembly configuration (&#x60;crate::config::ImageAssemblyConfig&#x60;) from that.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/AudioConfig">AudioConfig</a></td>
+    <td>Failed to generate docs for complex AudioConfig enum: b/332348955
+
+The audio stack to use in the platform.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/AudioCoreConfig">AudioCoreConfig</a></td>
+    <td>Configuration options for the AudioCore stack.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/AvrcpConfig">AvrcpConfig</a></td>
+    <td>Configuration options for Bluetooth media controls (bt-avrcp).</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/BatteryConfig">BatteryConfig</a></td>
+    <td>Platform configuration options for the battery.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/BlobFvmVolumeConfig">BlobFvmVolumeConfig</a></td>
+    <td>Configuration options for a blob filesystem.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/BlobfsLayout">BlobfsLayout</a></td>
+    <td>The internal layout of blobfs.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/BluetoothConfig">BluetoothConfig</a></td>
+    <td>Failed to generate docs for complex BluetoothConfig enum: b/332348955
+
+Platform configuration options for Bluetooth. The default platform configuration does not include any Bluetooth packages.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/BluetoothProfilesConfig">BluetoothProfilesConfig</a></td>
+    <td>Platform configuration to enable Bluetooth profiles.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/BrightnessManager">BrightnessManager</a></td>
+    <td>no description</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/BuildInfoConfig">BuildInfoConfig</a></td>
+    <td>Configuration options for build info.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/BuildType">BuildType</a></td>
+    <td>The platform BuildTypes.
+
+These control security and behavioral settings within the platform, and can change the platform packages placed into the assembled product image.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/CameraConfig">CameraConfig</a></td>
+    <td>The camera settings for the platform.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/CobaltConfig">CobaltConfig</a></td>
+    <td>Configuration options for the cobalt configuration area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ComponentIdIndexConfig">ComponentIdIndexConfig</a></td>
+    <td>Platform configuration options for the component id index which describes consistent storage IDs to use for component monikers. If the monikers change, the IDs can stay consistent, ensuring that the storage does not need to be migrated to a new location.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ComponentPolicyConfig">ComponentPolicyConfig</a></td>
+    <td>Configuration options for the component policy.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/DataFilesystemFormat">DataFilesystemFormat</a></td>
+    <td>The data format to use inside the fvm.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/DataFvmVolumeConfig">DataFvmVolumeConfig</a></td>
+    <td>Configuration options for a data filesystem.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/DevelopmentSupportConfig">DevelopmentSupportConfig</a></td>
+    <td>Platform configuration options for enabling development support.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/DiagnosticsConfig">DiagnosticsConfig</a></td>
+    <td>Diagnostics configuration options for the diagnostics area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/DriverDetails">DriverDetails</a></td>
+    <td>Details about a package that contains drivers.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/DriverFrameworkConfig">DriverFrameworkConfig</a></td>
+    <td>Platform configuration options for driver framework support.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/DriverHostCrashPolicy">DriverHostCrashPolicy</a></td>
+    <td>Configuration options for how to act when a driver host crashes.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ExampleConfig">ExampleConfig</a></td>
+    <td>This struct configures the example subsystem which is used for documentation and testing. The example subsystem is only configured when the example enabled option is set.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/FactoryDataConfig">FactoryDataConfig</a></td>
+    <td>Platform configuration options for the factory data store.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/FeatureControl">FeatureControl</a></td>
+    <td>Options for features that may either be forced on, forced off, or allowed to be either on or off. Features default to disabled.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/FeatureSupportLevel">FeatureSupportLevel</a></td>
+    <td>The platform&#x27;s base service level.
+
+This is the basis for the contract with the product as to what the minimal set of services that are available in the platform will be.  Features can be enabled on top of this most-basic level, but some features will require a higher basic level of support.
+
+These were initially based on the product definitions that are used to provide the basis for all other products:
+
+bringup.gni  (Bootstrap) +--&gt; minimal.gni  (Minimal) +--&gt; core.gni +--&gt; (everything else)
+
+The &#x60;Utility&#x60; level is between &#x60;Bootstrap&#x60; and &#x60;Minimal&#x60;, adding the &#x60;/core&#x60; realm and those children of &#x60;/core&#x60; needed by all systems that include &#x60;/core&#x60;.
+
+The standard (default) level is &#x60;Minimal&#x60;. It is the level that should be used by products&#x27; main system.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/FeedbackConfig">FeedbackConfig</a></td>
+    <td>Configuration options for the feedback configuration area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/FileRelativePathBuf">FileRelativePathBuf</a></td>
+    <td>Failed to generate docs for complex FileRelativePathBuf enum: b/332348955
+
+A Utf8PathBuf which can be either file-relative, or has been resolved with the path to the containing file.
+
+The &#x27;serde::Deserialize&#x27; implementation results in these path being in the file-relative state.
+
+The FileRelativePathBuf has &#x27;From&#x27; implementations that create it in the &quot;resolved&quot; state when converting from path formats that are used by an application (str, String, Utf8Path, Utf8PathBuf, etc.)
+
+&#x60;&#x60;&#x60; use assembly_file_relative_path::FileRelativePathBuf;
+
+let path: FileRelativePathBuf &#x3D; &quot;some/path/to/file_1.json&quot;.into(); assert_eq!( path, FileRelativePathBuf::Resolved(&quot;some/path/to/file_1.json&quot;.into()) );
+
+let relative &#x3D; path.make_relative_to_dir(&quot;some/path&quot;)?; assert_eq!( relative, FileRelativePathBuf::FileRelative(&quot;to/file_1.json&quot;.into()) ); &#x60;&#x60;&#x60;</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/FilesystemImageMode">FilesystemImageMode</a></td>
+    <td>Whether the filesystem should be placed in a separate partition, in a ramdisk, or nonexistent.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/FontsConfig">FontsConfig</a></td>
+    <td>Assembly platform configuratio schema for the Fonts subsystem.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ForensicsConfig">ForensicsConfig</a></td>
+    <td>Configuration options for the forensics area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/FormatDataOnCorruption">FormatDataOnCorruption</a></td>
+    <td>Whether for format the data filesystem when a corruption is detected.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/FvmVolumeConfig">FvmVolumeConfig</a></td>
+    <td>A FVM volume.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/GraphicsConfig">GraphicsConfig</a></td>
+    <td>Platform configuration options for the graphics are.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/HfpConfig">HfpConfig</a></td>
+    <td>Configuration options for Bluetooth hands free calling (bt-hfp).</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ICUConfig">ICUConfig</a></td>
+    <td>System assembly configuration for the ICU subsystem.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ICUType">ICUType</a></td>
+    <td>no description</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ImageName">ImageName</a></td>
+    <td>The filename to use for the zbi and vbmeta.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/InputDeviceType">InputDeviceType</a></td>
+    <td>Options for input devices that may be supported.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/InputGroupsConfig">InputGroupsConfig</a></td>
+    <td>Platform configuration options for the opaque input groups.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/IntlConfig">IntlConfig</a></td>
+    <td>Platform configuration options for the input area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/MdnsConfig">MdnsConfig</a></td>
+    <td>Platform configuration options to use for the mdns area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/MemoryMonitorConfig">MemoryMonitorConfig</a></td>
+    <td>Diagnostics configuration options for the memory monitor configuration area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/MultizoneConfig">MultizoneConfig</a></td>
+    <td>The multizone_leader settings for the platform.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/NetstackVersion">NetstackVersion</a></td>
+    <td>Network stack version to use.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/NetworkingConfig">NetworkingConfig</a></td>
+    <td>Which networking type to use (standard or basic).</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/OtaConfigs">OtaConfigs</a></td>
+    <td>Configuration for the Omaha Client</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/PipelineType">PipelineType</a></td>
+    <td>no description</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/PlatformConfig">PlatformConfig</a></td>
+    <td>Platform configuration options.  These are the options that pertain to the platform itself, not anything provided by the product.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/PlatformConnectivityConfig">PlatformConnectivityConfig</a></td>
+    <td>Platform configuration options for the connectivity area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/PlatformIdentityConfig">PlatformIdentityConfig</a></td>
+    <td>Platform configuration options for the identity area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/PlatformKernelConfig">PlatformKernelConfig</a></td>
+    <td>Platform configuration options for the kernel area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/PlatformMediaConfig">PlatformMediaConfig</a></td>
+    <td>Platform configuration options for the starnix area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/PlatformNetworkConfig">PlatformNetworkConfig</a></td>
+    <td>Platform configuration options for the network area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/PlatformParavirtualizationConfig">PlatformParavirtualizationConfig</a></td>
+    <td>Platform configuration options for paravirtualization.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/PlatformSessionConfig">PlatformSessionConfig</a></td>
+    <td>Platform configuration options for the session.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/PlatformStarnixConfig">PlatformStarnixConfig</a></td>
+    <td>Platform configuration options for the starnix area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/PlatformUiConfig">PlatformUiConfig</a></td>
+    <td>Platform configuration options for the UI area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/PlatformVirtualizationConfig">PlatformVirtualizationConfig</a></td>
+    <td>Platform configuration options for the virtualization area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/PlatformWlanConfig">PlatformWlanConfig</a></td>
+    <td>Platform configuration options for the wlan area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/PolicyConfig">PolicyConfig</a></td>
+    <td>Allows the product owner to define the values that the Omaha Client&#x27;s FuchsiaPolicy implementation is configured with.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/PolicyLabels">PolicyLabels</a></td>
+    <td>The SWD Policies are laid out in [RFC-0118](https://https://fuchsia.dev/fuchsia-src/contribute/governance/rfcs/0118_swd_policy_at_image_assembly_rfc)</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/PowerConfig">PowerConfig</a></td>
+    <td>Platform configuration options for the starnix area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ProductConfig">ProductConfig</a></td>
+    <td>The Product-provided configuration details.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ProductConfigData">ProductConfigData</a></td>
+    <td>no description</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ProductFilesystemConfig">ProductFilesystemConfig</a></td>
+    <td>The product options for configuring the filesystem. The options include which filesystems to build and how, but do not contain constraints derived from the board or partition size.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ProductInfoConfig">ProductInfoConfig</a></td>
+    <td>Configuration options for product info.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ProductPackageDetails">ProductPackageDetails</a></td>
+    <td>Describes in more detail a package to add to the assembly.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ProductPackagesConfig">ProductPackagesConfig</a></td>
+    <td>Packages provided by the product, to add to the assembled images.
+
+This also includes configuration for those packages:
+
+&#x60;&#x60;&#x60;json5 packages: { base: [ { manifest: &quot;path/to/package_a/package_manifest.json&quot;, }, { manifest: &quot;path/to/package_b/package_manifest.json&quot;, config_data: { &quot;foo.cfg&quot;: &quot;path/to/some/source/file/foo.cfg&quot;, &quot;bar/more/data.json&quot;: &quot;path/to/some.json&quot;, }, }, ], cache: [] } &#x60;&#x60;&#x60;</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/RecoveryConfig">RecoveryConfig</a></td>
+    <td>Platform configuration options for recovery.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/RendererType">RendererType</a></td>
+    <td>Options for Scenic renderers that may be supported.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ReservedFvmVolumeConfig">ReservedFvmVolumeConfig</a></td>
+    <td>Configuration options for reserving space in the fvm.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/Revision">Revision</a></td>
+    <td>Failed to generate docs for complex Revision enum: b/332348955
+
+no description</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/SamplerConfig">SamplerConfig</a></td>
+    <td>Diagnostics configuration options for the sampler configuration area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/SetUiConfig">SetUiConfig</a></td>
+    <td>Platform configuration options for the input area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/Snoop">Snoop</a></td>
+    <td>Specifies the configuration for the Bluetooth Snoop component (&#x60;bt-snoop&#x60;).</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/StorageConfig">StorageConfig</a></td>
+    <td>Platform configuration options for storage support.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/TestFuzzingConfig">TestFuzzingConfig</a></td>
+    <td>Platform configuration options for driver load testing.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ThreadConfig">ThreadConfig</a></td>
+    <td>Platform configuration options to use for the thread area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/TimekeeperConfig">TimekeeperConfig</a></td>
+    <td>Platform configuration options for the input area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/Type">Type</a></td>
+    <td>The type if intl configuration to be used.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/UnsignedIntegerRangeInclusive">UnsignedIntegerRangeInclusive</a></td>
+    <td>no description</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/UpdateChecker">UpdateChecker</a></td>
+    <td>Failed to generate docs for complex UpdateChecker enum: b/332348955
+
+The UpdateChecker enum represents the particular implementation of the update-checker tool on the target that the &#x60;update&#x60; package depends on</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/UsbConfig">UsbConfig</a></td>
+    <td>Platform configuration options for usb.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/UsbPeripheralConfig">UsbPeripheralConfig</a></td>
+    <td>Configure how the USB peripheral subsystem should work.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/UsbPeripheralFunction">UsbPeripheralFunction</a></td>
+    <td>no description</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/VerificationFailureAction">VerificationFailureAction</a></td>
+    <td>Defines the behavior of the system-update-committer package when update verification fails</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ViewingDistance">ViewingDistance</a></td>
+    <td>no description</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/VolumeConfig">VolumeConfig</a></td>
+    <td>Failed to generate docs for complex VolumeConfig enum: b/332348955
+
+How to configure the filesystem volume. Some systems may configure this without actually generating filesystem images in order to configure fshost without needing an actual filesystem.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/WeaveConfig">WeaveConfig</a></td>
+    <td>Platform configuration options to use for the weave area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/WlanPolicyLayer">WlanPolicyLayer</a></td>
+    <td>no description</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/WlanRecoveryProfile">WlanRecoveryProfile</a></td>
+    <td>no description</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/WlanRoamingProfile">WlanRoamingProfile</a></td>
+    <td>no description</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/software_delivery">software_delivery</a></td>
+    <td>A representative struct of all the configurable details of the software delivery system made available to a product owner</td>
+</tr>
+</tbody>
+</table>
+
+</devsite-filter>
+</div>

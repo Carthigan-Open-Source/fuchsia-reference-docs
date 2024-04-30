@@ -1,0 +1,211 @@
+toc:
+- title: Index
+  path: /reference/assembly/README.md
+- title: AssemblyConfig
+  section:
+  - title: Overview
+    path: /reference/assembly/AssemblyConfig
+  - title: platform
+    section:
+    - title: Overview
+      path: /reference/assembly/PlatformConfig
+    - title: battery
+      path: /reference/assembly/BatteryConfig
+    - title: bluetooth
+      path: /reference/assembly/BluetoothConfig
+    - title: build_type
+      path: /reference/assembly/BuildType
+    - title: connectivity
+      section:
+      - title: Overview
+        path: /reference/assembly/PlatformConnectivityConfig
+      - title: mdns
+        path: /reference/assembly/MdnsConfig
+      - title: network
+        section:
+        - title: Overview
+          path: /reference/assembly/PlatformNetworkConfig
+        - title: netstack_version
+          path: /reference/assembly/NetstackVersion
+        - title: networking
+          path: /reference/assembly/NetworkingConfig
+      - title: thread
+        path: /reference/assembly/ThreadConfig
+      - title: weave
+        path: /reference/assembly/WeaveConfig
+      - title: wlan
+        section:
+        - title: Overview
+          path: /reference/assembly/PlatformWlanConfig
+        - title: policy_layer
+          path: /reference/assembly/WlanPolicyLayer
+        - title: recovery_profile
+          path: /reference/assembly/WlanRecoveryProfile
+        - title: roaming_profile
+          path: /reference/assembly/WlanRoamingProfile
+    - title: development_support
+      path: /reference/assembly/DevelopmentSupportConfig
+    - title: diagnostics
+      section:
+      - title: Overview
+        path: /reference/assembly/DiagnosticsConfig
+      - title: archivist
+        path: /reference/assembly/ArchivistConfig
+      - title: memory_monitor
+        path: /reference/assembly/MemoryMonitorConfig
+      - title: sampler
+        path: /reference/assembly/SamplerConfig
+    - title: driver_framework
+      section:
+      - title: Overview
+        path: /reference/assembly/DriverFrameworkConfig
+      - title: driver_host_crash_policy
+        path: /reference/assembly/DriverHostCrashPolicy
+      - title: test_fuzzing_config
+        path: /reference/assembly/TestFuzzingConfig
+    - title: example_config
+      path: /reference/assembly/ExampleConfig
+    - title: feature_set_level
+      path: /reference/assembly/FeatureSupportLevel
+    - title: fonts
+      path: /reference/assembly/FontsConfig
+    - title: forensics
+      section:
+      - title: Overview
+        path: /reference/assembly/ForensicsConfig
+      - title: cobalt
+        path: /reference/assembly/CobaltConfig
+      - title: feedback
+        path: /reference/assembly/FeedbackConfig
+    - title: graphics
+      path: /reference/assembly/GraphicsConfig
+    - title: icu
+      section:
+      - title: Overview
+        path: /reference/assembly/ICUConfig
+      - title: revision
+        path: /reference/assembly/Revision
+    - title: identity
+      section:
+      - title: Overview
+        path: /reference/assembly/PlatformIdentityConfig
+      - title: password_pinweaver
+        path: /reference/assembly/FeatureControl
+    - title: input_groups
+      path: /reference/assembly/InputGroupsConfig
+    - title: intl
+      section:
+      - title: Overview
+        path: /reference/assembly/IntlConfig
+      - title: config_type
+        path: /reference/assembly/Type
+    - title: kernel
+      path: /reference/assembly/PlatformKernelConfig
+    - title: media
+      section:
+      - title: Overview
+        path: /reference/assembly/PlatformMediaConfig
+      - title: audio
+        path: /reference/assembly/AudioConfig
+      - title: camera
+        path: /reference/assembly/CameraConfig
+      - title: multizone_leader
+        path: /reference/assembly/MultizoneConfig
+    - title: paravirtualization
+      section:
+      - title: Overview
+        path: /reference/assembly/PlatformParavirtualizationConfig
+      - title: enabled
+        path: /reference/assembly/FeatureControl
+    - title: power
+      path: /reference/assembly/PowerConfig
+    - title: recovery
+      path: /reference/assembly/RecoveryConfig
+    - title: session
+      path: /reference/assembly/PlatformSessionConfig
+    - title: setui
+      section:
+      - title: Overview
+        path: /reference/assembly/SetUiConfig
+      - title: use_icu
+        path: /reference/assembly/ICUType
+    - title: software_delivery
+      section:
+      - title: Overview
+        path: /reference/assembly/software_delivery
+      - title: on_verification_failure
+        path: /reference/assembly/VerificationFailureAction
+      - title: policy
+        path: /reference/assembly/PolicyLabels
+      - title: update_checker
+        path: /reference/assembly/UpdateChecker
+    - title: starnix
+      path: /reference/assembly/PlatformStarnixConfig
+    - title: storage
+      section:
+      - title: Overview
+        path: /reference/assembly/StorageConfig
+      - title: component_id_index
+        path: /reference/assembly/ComponentIdIndexConfig
+      - title: factory_data
+        path: /reference/assembly/FactoryDataConfig
+      - title: filesystems
+        section:
+        - title: Overview
+          path: /reference/assembly/ProductFilesystemConfig
+        - title: format_data_on_corruption
+          path: /reference/assembly/FormatDataOnCorruption
+        - title: image_mode
+          path: /reference/assembly/FilesystemImageMode
+        - title: image_name
+          path: /reference/assembly/ImageName
+        - title: volume
+          path: /reference/assembly/VolumeConfig
+    - title: timekeeper
+      path: /reference/assembly/TimekeeperConfig
+    - title: ui
+      section:
+      - title: Overview
+        path: /reference/assembly/PlatformUiConfig
+      - title: brightness_manager
+        path: /reference/assembly/BrightnessManager
+      - title: display_mode_horizontal_resolution_px_range
+        path: /reference/assembly/UnsignedIntegerRangeInclusive
+      - title: display_mode_refresh_rate_millihertz_range
+        path: /reference/assembly/UnsignedIntegerRangeInclusive
+      - title: display_mode_vertical_resolution_px_range
+        path: /reference/assembly/UnsignedIntegerRangeInclusive
+      - title: renderer
+        path: /reference/assembly/RendererType
+      - title: viewing_distance
+        path: /reference/assembly/ViewingDistance
+    - title: usb
+      section:
+      - title: Overview
+        path: /reference/assembly/UsbConfig
+      - title: peripheral
+        path: /reference/assembly/UsbPeripheralConfig
+    - title: virtualization
+      path: /reference/assembly/PlatformVirtualizationConfig
+  - title: product
+    section:
+    - title: Overview
+      path: /reference/assembly/ProductConfig
+    - title: build_info
+      section:
+      - title: Overview
+        path: /reference/assembly/BuildInfoConfig
+      - title: jiri_snapshot
+        path: /reference/assembly/FileRelativePathBuf
+      - title: latest_commit_date
+        path: /reference/assembly/FileRelativePathBuf
+      - title: minimum_utc_stamp
+        path: /reference/assembly/FileRelativePathBuf
+      - title: version
+        path: /reference/assembly/FileRelativePathBuf
+    - title: component_policy
+      path: /reference/assembly/ComponentPolicyConfig
+    - title: info
+      path: /reference/assembly/ProductInfoConfig
+    - title: packages
+      path: /reference/assembly/ProductPackagesConfig

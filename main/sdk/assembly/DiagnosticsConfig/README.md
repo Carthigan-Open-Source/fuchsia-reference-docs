@@ -1,0 +1,37 @@
+# DiagnosticsConfig
+
+Diagnostics configuration options for the diagnostics area.
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="sampler">
+            <td><code>sampler</code></td>
+            <td><code><a class='link' href="../SamplerConfig">SamplerConfig</code></td>
+            <td></td>
+            <td>[object]</td>
+        </tr>
+        <tr id="memory_monitor">
+            <td><code>memory_monitor</code></td>
+            <td><code><a class='link' href="../MemoryMonitorConfig">MemoryMonitorConfig</code></td>
+            <td></td>
+            <td>[object]</td>
+        </tr>
+        <tr id="archivist_pipelines">
+            <td><code>archivist_pipelines</code></td>
+            <td><code>vector</code></td>
+            <td>The set of pipeline config files to supply to archivist.</td>
+            <td></td>
+        </tr>
+        <tr id="archivist">
+            <td><code>archivist</code></td>
+            <td><code><a class='link' href="../ArchivistConfig">ArchivistConfig</code></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr id="additional_serial_log_components">
+            <td><code>additional_serial_log_components</code></td>
+            <td><code>vector</code></td>
+            <td></td>
+            <td></td>
+        </tr>
+</table>

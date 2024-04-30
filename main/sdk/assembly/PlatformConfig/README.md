@@ -1,0 +1,205 @@
+# PlatformConfig
+
+Platform configuration options.  These are the options that pertain to the platform itself, not anything provided by the product.
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="virtualization">
+            <td><code>virtualization</code></td>
+            <td><code><a class='link' href="../PlatformVirtualizationConfig">PlatformVirtualizationConfig</code></td>
+            <td>Platform configuration options for the virtualization area.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="usb">
+            <td><code>usb</code></td>
+            <td><code><a class='link' href="../UsbConfig">UsbConfig</code></td>
+            <td>Platform configuration options for USB peripheral.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="ui">
+            <td><code>ui</code></td>
+            <td><code><a class='link' href="../PlatformUiConfig">PlatformUiConfig</code></td>
+            <td>Platform configuration options for the UI area.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="timekeeper">
+            <td><code>timekeeper</code></td>
+            <td><code><a class='link' href="../TimekeeperConfig">TimekeeperConfig</code></td>
+            <td>Platform configuration options for time maintenance and timekeeping.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="storage">
+            <td><code>storage</code></td>
+            <td><code><a class='link' href="../StorageConfig">StorageConfig</code></td>
+            <td>Platform configuration options for storage support.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="starnix">
+            <td><code>starnix</code></td>
+            <td><code><a class='link' href="../PlatformStarnixConfig">PlatformStarnixConfig</code></td>
+            <td>Platform configuration options for the starnix area.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="software_delivery">
+            <td><code>software_delivery</code></td>
+            <td><code><a class='link' href="../software_delivery">software_delivery</code></td>
+            <td>Platform configuration options for the SWD subsystem.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="setui">
+            <td><code>setui</code></td>
+            <td><code><a class='link' href="../SetUiConfig">SetUiConfig</code></td>
+            <td>SetUi configuration.
+
+SetUI is added to the platform config on all Standard systems.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="session">
+            <td><code>session</code></td>
+            <td><code><a class='link' href="../PlatformSessionConfig">PlatformSessionConfig</code></td>
+            <td>Platform configuration options for the session.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="recovery">
+            <td><code>recovery</code></td>
+            <td><code><a class='link' href="../RecoveryConfig">RecoveryConfig</code></td>
+            <td>Platform configuration options for recovery.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="power">
+            <td><code>power</code></td>
+            <td><code><a class='link' href="../PowerConfig">PowerConfig</code></td>
+            <td>Platform configuration options for the power area.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="paravirtualization">
+            <td><code>paravirtualization</code></td>
+            <td><code><a class='link' href="../PlatformParavirtualizationConfig">PlatformParavirtualizationConfig</code></td>
+            <td>Platform configuration options for paravirtualization.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="media">
+            <td><code>media</code></td>
+            <td><code><a class='link' href="../PlatformMediaConfig">PlatformMediaConfig</code></td>
+            <td>Platform configuration options for the media area.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="kernel">
+            <td><code>kernel</code></td>
+            <td><code><a class='link' href="../PlatformKernelConfig">PlatformKernelConfig</code></td>
+            <td></td>
+            <td>[object]</td>
+        </tr>
+        <tr id="intl">
+            <td><code>intl</code></td>
+            <td><code><a class='link' href="../IntlConfig">IntlConfig</code></td>
+            <td>Platform configuration options for internationalization.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="input_groups">
+            <td><code>input_groups</code></td>
+            <td><code><a class='link' href="../InputGroupsConfig">InputGroupsConfig</code></td>
+            <td>Opaque groups of inputs that many products tend to include, but have not been organized into more specific features.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="identity">
+            <td><code>identity</code></td>
+            <td><code><a class='link' href="../PlatformIdentityConfig">PlatformIdentityConfig</code></td>
+            <td>Platform configuration options for the identity area.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="icu">
+            <td><code>icu</code></td>
+            <td><code><a class='link' href="../ICUConfig">ICUConfig</code></td>
+            <td>Platform configuration options for ICU library choice. Platform components are &#x27;flavored&#x27; by the ICU version they&#x27;re compiled to use.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="graphics">
+            <td><code>graphics</code></td>
+            <td><code><a class='link' href="../GraphicsConfig">GraphicsConfig</code></td>
+            <td>Platform configuration options for graphics</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="forensics">
+            <td><code>forensics</code></td>
+            <td><code><a class='link' href="../ForensicsConfig">ForensicsConfig</code></td>
+            <td>Platform configuration options for the forensics area.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="fonts">
+            <td><code>fonts</code></td>
+            <td><code><a class='link' href="../FontsConfig">FontsConfig</code></td>
+            <td>Platform configuration options for fonts.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="feature_set_level">
+            <td><code>feature_set_level</code></td>
+            <td><code><a class='link' href="../FeatureSupportLevel">FeatureSupportLevel</code></td>
+            <td>The minimum service-level that the platform will provide, or the main set of platform features that are necessary (or desired) by the product.
+
+This is the most-significant determination of the availability of major subsystems.</td>
+            <td>standard</td>
+        </tr>
+        <tr id="example_config">
+            <td><code>example_config</code></td>
+            <td><code><a class='link' href="../ExampleConfig">ExampleConfig</code></td>
+            <td>Assembly option triggering the inclusion of test AIBs
+
+NOTE: This is not for use by products! It&#x27;s for testing assembly itself.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="driver_framework">
+            <td><code>driver_framework</code></td>
+            <td><code><a class='link' href="../DriverFrameworkConfig">DriverFrameworkConfig</code></td>
+            <td>Platform configuration options for the driver framework area.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="diagnostics">
+            <td><code>diagnostics</code></td>
+            <td><code><a class='link' href="../DiagnosticsConfig">DiagnosticsConfig</code></td>
+            <td>Platform configuration options for the diagnostics area.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="development_support">
+            <td><code>development_support</code></td>
+            <td><code><a class='link' href="../DevelopmentSupportConfig">DevelopmentSupportConfig</code></td>
+            <td>Platform configuration options for enabling developer support.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="connectivity">
+            <td><code>connectivity</code></td>
+            <td><code><a class='link' href="../PlatformConnectivityConfig">PlatformConnectivityConfig</code></td>
+            <td>Platform configuration options for the connectivity area.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="build_type">
+            <td><code>build_type</code></td>
+            <td><code><a class='link' href="../BuildType">BuildType</code></td>
+            <td>The RFC-0115 Build Type of the assembled product + platform.
+
+https://fuchsia.dev/fuchsia-src/contribute/governance/rfcs/0115_build_types
+
+After the FeatureSupportLevel, this is the next most-influential determinant of the makeup of the platform.  It selects platform components and configuration, and is used to disallow various platform configuration settings when producing Userdebug and User images.</td>
+            <td></td>
+        </tr>
+        <tr id="bluetooth">
+            <td><code>bluetooth</code></td>
+            <td><code><a class='link' href="../BluetoothConfig">BluetoothConfig</code></td>
+            <td>Platform configuration options for the bluetooth area.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="battery">
+            <td><code>battery</code></td>
+            <td><code><a class='link' href="../BatteryConfig">BatteryConfig</code></td>
+            <td>Platform configuration options for the battery.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="additional_serial_log_tags">
+            <td><code>additional_serial_log_tags</code></td>
+            <td><code>vector</code></td>
+            <td>List of logging tags to forward to the serial console.
+
+Appended to the list of tags defined for the platform.</td>
+            <td></td>
+        </tr>
+</table>

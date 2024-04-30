@@ -1,0 +1,57 @@
+# PlatformNetworkConfig
+
+Platform configuration options for the network area.
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="use_unified_binary">
+            <td><code>use_unified_binary</code></td>
+            <td><code>bool</code></td>
+            <td>Controls whether the unified binary for networking should be used.
+
+The unified binary provides space savings for space-constrained products, trading off multiple small binaries for one large binary that is smaller than the sum of its separate parts thanks to linking optimizations.</td>
+            <td></td>
+        </tr>
+        <tr id="networking">
+            <td><code>networking</code></td>
+            <td><code><a class='link' href="../NetworkingConfig">NetworkingConfig</code></td>
+            <td>Only used to control networking for the &#x60;utility&#x60; and &#x60;minimal&#x60; feature_set_levels.</td>
+            <td></td>
+        </tr>
+        <tr id="netstack_version">
+            <td><code>netstack_version</code></td>
+            <td><code><a class='link' href="../NetstackVersion">NetstackVersion</code></td>
+            <td></td>
+            <td>netstack2</td>
+        </tr>
+        <tr id="netstack_config_path">
+            <td><code>netstack_config_path</code></td>
+            <td><code>Option&lt;Utf8PathBuf&gt;</code></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr id="netcfg_config_path">
+            <td><code>netcfg_config_path</code></td>
+            <td><code>Option&lt;Utf8PathBuf&gt;</code></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr id="include_tun">
+            <td><code>include_tun</code></td>
+            <td><code>bool</code></td>
+            <td>Whether to include network-tun.</td>
+            <td></td>
+        </tr>
+        <tr id="http_client_stop_on_idle_timeout_millis">
+            <td><code>http_client_stop_on_idle_timeout_millis</code></td>
+            <td><code>int64</code></td>
+            <td>Controls how long the http client will wait when it is idle before it escrows its FIDL connections back to the component framework and exits. If the value is negative or left out, then the http client will not stop after it idles.</td>
+            <td></td>
+        </tr>
+        <tr id="google_maps_api_key_path">
+            <td><code>google_maps_api_key_path</code></td>
+            <td><code>Option&lt;Utf8PathBuf&gt;</code></td>
+            <td></td>
+            <td></td>
+        </tr>
+</table>

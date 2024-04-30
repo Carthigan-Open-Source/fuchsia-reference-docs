@@ -1,0 +1,45 @@
+# ProductConfig
+
+The Product-provided configuration details.
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="session_url">
+            <td><code>session_url</code></td>
+            <td><code>string</code></td>
+            <td>Start URL to pass to &#x60;session_manager&#x60;.
+
+Default to the empty string which creates a &quot;paused&quot; config that launches nothing to start.</td>
+            <td></td>
+        </tr>
+        <tr id="packages">
+            <td><code>packages</code></td>
+            <td><code><a class='link' href="../ProductPackagesConfig">ProductPackagesConfig</code></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr id="info">
+            <td><code>info</code></td>
+            <td><code><a class='link' href="../ProductInfoConfig">ProductInfoConfig</code></td>
+            <td>Generic product information.</td>
+            <td></td>
+        </tr>
+        <tr id="component_policy">
+            <td><code>component_policy</code></td>
+            <td><code><a class='link' href="../ComponentPolicyConfig">ComponentPolicyConfig</code></td>
+            <td>The policy given to component_manager that restricts where sensitive capabilities can be routed.</td>
+            <td>[object]</td>
+        </tr>
+        <tr id="build_info">
+            <td><code>build_info</code></td>
+            <td><code><a class='link' href="../BuildInfoConfig">BuildInfoConfig</code></td>
+            <td>The file paths to various build information.</td>
+            <td></td>
+        </tr>
+        <tr id="base_drivers">
+            <td><code>base_drivers</code></td>
+            <td><code>vector</code></td>
+            <td>List of base drivers to include in the product.</td>
+            <td></td>
+        </tr>
+</table>
