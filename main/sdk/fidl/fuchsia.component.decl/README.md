@@ -10,7 +10,7 @@
 ## **STRUCTS**
 
 ### CapabilityRef  {#CapabilityRef data-text="CapabilityRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=50)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=56)*
 <p>A reference to a capability declared in this component.</p>
 
 <table>
@@ -26,7 +26,7 @@
 </table>
 
 ### ChildRef  {#ChildRef data-text="ChildRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=31)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=37)*
 <p>A reference to one of the component's child instances.</p>
 
 <table>
@@ -55,7 +55,7 @@ a component declaration. Optional.</p>
 </table>
 
 ### CollectionRef  {#CollectionRef data-text="CollectionRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=42)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=48)*
 <p>A reference to one of the component's collections.</p>
 
 <table>
@@ -102,20 +102,20 @@ a component declaration. Optional.</p>
 </table>
 
 ### DebugRef  {#DebugRef data-text="DebugRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=28)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=34)*
 <p>A reference to the environment's debug capabilities.</p>
 
 &lt;EMPTY&gt;
 
 ### EnvironmentRef  {#EnvironmentRef data-text="EnvironmentRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=59)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=65)*
 <p>A reference to the environment.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 &lt;EMPTY&gt;
 
 ### FrameworkRef  {#FrameworkRef data-text="FrameworkRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=47)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=53)*
 <p>A reference to the component framework itself.</p>
 
 &lt;EMPTY&gt;
@@ -148,8 +148,15 @@ in FIDL declarations.</p>
 </table>
 
 ### ParentRef  {#ParentRef data-text="ParentRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=22)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=24)*
 <p>A reference to a component's parent instance.</p>
+
+&lt;EMPTY&gt;
+
+### ProgramRef  {#ProgramRef data-text="ProgramRef"}
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=31)*
+<p>A reference to the component's program.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 &lt;EMPTY&gt;
 
@@ -203,13 +210,13 @@ in FIDL declarations.</p>
 </table>
 
 ### SelfRef  {#SelfRef data-text="SelfRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=25)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=27)*
 <p>A reference to the component itself.</p>
 
 &lt;EMPTY&gt;
 
 ### VoidRef  {#VoidRef data-text="VoidRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=55)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=61)*
 <p>A reference to an intentionally missing offer source.</p>
 
 &lt;EMPTY&gt;
@@ -3958,6 +3965,15 @@ component.</p>
             <td><code>environment</code></td>
             <td>
                 <code><a class='link' href='#EnvironmentRef'>EnvironmentRef</a></code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="Ref.program">
+<td><h3 id="Ref.program" class="add-link hide-from-toc">10</h3></td>
+            <td><code>program</code></td>
+            <td>
+                <code><a class='link' href='#ProgramRef'>ProgramRef</a></code>
             </td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
