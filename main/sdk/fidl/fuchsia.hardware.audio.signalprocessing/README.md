@@ -742,7 +742,7 @@ Type: <code>uint8</code>
 ### Dynamics  {#Dynamics data-text="Dynamics"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=69)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=76)*
 <p>Parameters for an <code>Element</code> with <code>type</code> equal to <code>DYNAMICS</code>.</p>
 
 <table>
@@ -755,9 +755,10 @@ Type: <code>uint8</code>
             </td>
             <td><p><code>Dynamics</code> elements in this protocol may support multiple bands, each
 specifying a number of parameters in <code>DynamicsElementState</code> that can be changed
-with <code>SetElement</code>.
+with <code>SetElementState</code>.
 The number of elements of the <code>bands</code> vector determines the number of bands supported by
 this processing element.</p>
+<p>Required. Must contain at least one entry.</p>
 </td>
         </tr>
         <tr id="Dynamics.supported_controls">
@@ -767,6 +768,7 @@ this processing element.</p>
                 <code><a class='link' href='#DynamicsSupportedControls'>DynamicsSupportedControls</a></code>
             </td>
             <td><p>The controls supported by this processing element.</p>
+<p>Optional.</p>
 </td>
         </tr>
 </table>
@@ -787,7 +789,8 @@ this processing element.</p>
             </td>
             <td><p>Unique ID for this band, only required to be unique within the corresponding
 <code>Element</code>, and valid until the channel associated with the <code>SignalProcessing</code>
-protocol is closed. Required.</p>
+protocol is closed.</p>
+<p>Required.</p>
 </td>
         </tr>
 </table>
@@ -795,7 +798,7 @@ protocol is closed. Required.</p>
 ### DynamicsBandState  {#DynamicsBandState data-text="DynamicsBandState"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=84)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=95)*
 <p>State for a single band within an <code>Element</code> with <code>type</code> equal to <code>DYNAMICS</code>.
 Servers may include control band fields even if the values are not able to be changed by the
 client (i.e. the bits are not set in <code>supported_controls</code>).</p>
@@ -809,7 +812,7 @@ client (i.e. the bits are not set in <code>supported_controls</code>).</p>
                 <code>uint64</code>
             </td>
             <td><p>Unique ID for the band. Must match one of the <code>id</code>s specified in
-<code>Dynamics</code> <code>bands</code>. Required.</p>
+<code>Dynamics</code> <code>bands</code>.</p>
 </td>
         </tr>
         <tr id="DynamicsBandState.min_frequency">
@@ -818,7 +821,7 @@ client (i.e. the bits are not set in <code>supported_controls</code>).</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Minimum frequency for the band in Hz. Required.
+            <td><p>Minimum frequency for the band in Hz.
 This field could be 0, for instance for single band dynamics processing to specify
 (together with max_frequency) that the band is full range.</p>
 </td>
@@ -829,9 +832,10 @@ This field could be 0, for instance for single band dynamics processing to speci
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Maximum frequency for the band in Hz. Required.
+            <td><p>Maximum frequency for the band in Hz.
 This field could be the Nyquist frequency, for instance for single band dynamics
 processing to specify (together with min_frequency) that the band is full range.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="DynamicsBandState.threshold_db">
@@ -841,8 +845,9 @@ processing to specify (together with min_frequency) that the band is full range.
                 <code>float32</code>
             </td>
             <td><p>The value beyond which the dynamics main processing starts (subject to the
-<code>knee_width_db</code>), in input dB. Required.
+<code>knee_width_db</code>), in input dB.
 Some signal processing like <code>input_gain</code> and <code>output_gain</code> are not affected by this value.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="DynamicsBandState.threshold_type">
@@ -851,8 +856,9 @@ Some signal processing like <code>input_gain</code> and <code>output_gain</code>
             <td>
                 <code><a class='link' href='#ThresholdType'>ThresholdType</a></code>
             </td>
-            <td><p>Dynamics processing is applied <code>ABOVE</code> or <code>BELOW</code> the threshold. Required for a server.
-A client must not include this field in a <code>SetElement</code> if
+            <td><p>Dynamics processing is applied <code>ABOVE</code> or <code>BELOW</code> the threshold.</p>
+<p>Required for a server.
+A client must not include this field in a <code>SetElementState</code> if
 <code>DynamicsSupportedControls.THRESHOLD_TYPE</code> is not set in <code>supported_controls</code>.</p>
 </td>
         </tr>
@@ -862,8 +868,8 @@ A client must not include this field in a <code>SetElement</code> if
             <td>
                 <code>float32</code>
             </td>
-            <td><p>The input-to-output dB ratio above or below (see <code>threshold_type</code>) the knee region.
-Required.</p>
+            <td><p>The input-to-output dB ratio above or below (see <code>threshold_type</code>) the knee region.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="DynamicsBandState.knee_width_db">
@@ -872,11 +878,12 @@ Required.</p>
             <td>
                 <code>float32</code>
             </td>
-            <td><p>The width of the knee region, in input dB. Optional.
+            <td><p>The width of the knee region, in input dB. If present, cannot be negative.
 If not included, the width of the knee region is unspecified.
 A value of zero is a &quot;hard&quot; knee; larger values lead to &quot;softer&quot; knees.
-This knee is centered on <code>threshold_db</code>.
-A client must not include this field in a <code>SetElement</code> if
+This knee is centered on <code>threshold_db</code>.</p>
+<p>Optional.
+A client must not include this field in a <code>SetElementState</code> if
 <code>DynamicsSupportedControls.KNEE_WIDTH</code> is not set in <code>supported_controls</code>.</p>
 </td>
         </tr>
@@ -886,9 +893,10 @@ A client must not include this field in a <code>SetElement</code> if
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
-            <td><p>Attack time. Optional.
-If not included, the attack time is unspecified.
-A client must not include this field in a <code>SetElement</code> if
+            <td><p>Attack time.
+If not included, the attack time is unspecified.</p>
+<p>Optional.
+A client must not include this field in a <code>SetElementState</code> if
 <code>DynamicsSupportedControls.ATTACK</code> is not set in <code>supported_controls</code>.</p>
 </td>
         </tr>
@@ -898,9 +906,10 @@ A client must not include this field in a <code>SetElement</code> if
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
-            <td><p>Release time. Optional.
-If not included, the release time is unspecified.
-A client must not include this field in a <code>SetElement</code> if
+            <td><p>Release time.
+If not included, the release time is unspecified.</p>
+<p>Optional.
+A client must not include this field in a <code>SetElementState</code> if
 <code>DynamicsSupportedControls.RELEASE</code> is not set in <code>supported_controls</code>.</p>
 </td>
         </tr>
@@ -910,9 +919,10 @@ A client must not include this field in a <code>SetElement</code> if
             <td>
                 <code>float32</code>
             </td>
-            <td><p>Output (a.k.a. make up or post) gain value in dB. Optional.
-If not included, the output gain is unspecified.
-A client must not include this field in a <code>SetElement</code> if
+            <td><p>Output (a.k.a. make up or post) gain value in dB.
+If not included, the output gain is unspecified.</p>
+<p>Optional.
+A client must not include this field in a <code>SetElementState</code> if
 <code>DynamicsSupportedControls.OUTPUT_GAIN</code> is not set in <code>supported_controls</code>.</p>
 </td>
         </tr>
@@ -922,9 +932,10 @@ A client must not include this field in a <code>SetElement</code> if
             <td>
                 <code>float32</code>
             </td>
-            <td><p>input (a.k.a. pre) gain value in dB. Optional.
-If not included, the input gain is unspecified.
-A client must not include this field in a <code>SetElement</code> if
+            <td><p>input (a.k.a. pre) gain value in dB.
+If not included, the input gain is unspecified.</p>
+<p>Optional.
+A client must not include this field in a <code>SetElementState</code> if
 <code>DynamicsSupportedControls.INPUT_GAIN</code> is not set in <code>supported_controls</code>.</p>
 </td>
         </tr>
@@ -934,9 +945,10 @@ A client must not include this field in a <code>SetElement</code> if
             <td>
                 <code><a class='link' href='#LevelType'>LevelType</a></code>
             </td>
-            <td><p>Level type (peak or RMS). Optional.
-If not included, the level type is unspecified.
-A client must not include this field in a <code>SetElement</code> if
+            <td><p>Level type (peak or RMS).
+If not included, the level type is unspecified.</p>
+<p>Optional.
+A client must not include this field in a <code>SetElementState</code> if
 <code>DynamicsSupportedControls.LEVEL_TYPE</code> is not set in <code>supported_controls</code>.</p>
 </td>
         </tr>
@@ -946,9 +958,10 @@ A client must not include this field in a <code>SetElement</code> if
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
-            <td><p>Look-ahead time. Optional.
-If not included, the look-ahead time is unspecified.
-A client must not include this field in a <code>SetElement</code> if
+            <td><p>Look-ahead time.
+If not included, the look-ahead time is unspecified.</p>
+<p>Optional.
+A client must not include this field in a <code>SetElementState</code> if
 <code>DynamicsSupportedControls.LOOKAHEAD</code> is not set in <code>supported_controls</code>.</p>
 </td>
         </tr>
@@ -958,11 +971,12 @@ A client must not include this field in a <code>SetElement</code> if
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Linked channels (a.k.a. Stereo linked for 2-channel systems). Optional.
+            <td><p>Linked channels (a.k.a. Stereo linked for 2-channel systems).
 If not included, the linked channels option is unspecified.
 If true, the dynamics response is applied to all channels.
-If false, each channel has its own dynamics response.
-A client must not include this field in a <code>SetElement</code> if
+If false, each channel has its own dynamics response.</p>
+<p>Optional.
+A client must not include this field in a <code>SetElementState</code> if
 <code>DynamicsSupportedControls.LINKED_CHANNELS</code> is not set in <code>supported_controls</code>.</p>
 </td>
         </tr>
@@ -971,7 +985,7 @@ A client must not include this field in a <code>SetElement</code> if
 ### DynamicsElementState  {#DynamicsElementState data-text="DynamicsElementState"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=167)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=205)*
 <p>State for an <code>Element</code> with <code>type</code> equal to <code>DYNAMICS</code>.</p>
 
 <table>
@@ -1271,7 +1285,7 @@ reply.</p>
 ### Equalizer  {#Equalizer data-text="Equalizer"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/equalizer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/equalizer.fidl;l=74)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/equalizer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/equalizer.fidl;l=73)*
 <p>Parameters for a <code>Element</code> with <code>type</code> equal to <code>EQUALIZER</code>.</p>
 
 <table>
@@ -1283,8 +1297,7 @@ reply.</p>
                 <code>vector&lt;<a class='link' href='#EqualizerBand'>EqualizerBand</a>&gt;[64]</code>
             </td>
             <td><p>Equalizers in this protocol are built by a number of bands, each specifying a number of
-parameters here and <code>EqualizerElementState</code> that can be changed with
-<code>SetElement</code>.
+parameters here and <code>EqualizerElementState</code> that can be changed with <code>SetElementState</code>.
 The number of elements of the <code>bands</code> vector determines the number of bands
 supported by this processing element.</p>
 <p>Required.</p>
@@ -1306,7 +1319,7 @@ supported by this processing element.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If included and true, individual bands can be disabled via <code>ElementState</code>.
+            <td><p>If included and true, individual bands can be disabled via <code>SetElementState</code>.
 If not included or false, the bands are always enabled.
 For a band to be functional its enclosing equalizer processing element has to be enabled.</p>
 <p>Optional.</p>
@@ -1351,8 +1364,8 @@ notches/peaks and steeper cuts/shelves. Must be positive.</p>
                 <code>float32</code>
             </td>
             <td><p>Minimum gain in dB.</p>
-<p>Optional but required if any <code>EqualizerBand.EqualizerBandType</code> is set to <code>PEAK</code>,
-<code>LOW_SHELF</code>, <code>HIGH_SHELF</code>.</p>
+<p>Optional, but required if <code>supported_controls</code> is present and includes <code>SUPPORTS_TYPE_PEAK</code>,
+<code>SUPPORTS_TYPE_LOW_SHELF</code> or <code>SUPPORTS_TYPE_HIGH_SHELF</code>.</p>
 </td>
         </tr>
         <tr id="Equalizer.max_gain_db">
@@ -1362,8 +1375,8 @@ notches/peaks and steeper cuts/shelves. Must be positive.</p>
                 <code>float32</code>
             </td>
             <td><p>Maximum gain in dB.</p>
-<p>Optional but required if any <code>EqualizerBand.EqualizerBandType</code> is set to <code>PEAK</code>,
-<code>LOW_SHELF</code>, <code>HIGH_SHELF</code>.</p>
+<p>Optional, but required if <code>supported_controls</code> is present and includes <code>SUPPORTS_TYPE_PEAK</code>,
+<code>SUPPORTS_TYPE_LOW_SHELF</code> or <code>SUPPORTS_TYPE_HIGH_SHELF</code>.</p>
 </td>
         </tr>
 </table>
@@ -1393,7 +1406,7 @@ protocol is closed.</p>
 ### EqualizerBandState  {#EqualizerBandState data-text="EqualizerBandState"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/equalizer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/equalizer.fidl;l=127)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/equalizer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/equalizer.fidl;l=125)*
 <p>State for a single band within a <code>Element</code> with <code>type</code> equal to <code>EQUALIZER</code>.</p>
 
 <table>
@@ -1404,8 +1417,8 @@ protocol is closed.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>Unique ID for the band. Must match one of the <code>id</code>s specified in
-<code>Equalizer</code> <code>bands</code>. Required.</p>
+            <td><p>Unique ID for the band. Must match one of the <code>id</code>s specified in <code>Equalizer</code> <code>bands</code>.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="EqualizerBandState.type">
@@ -1447,7 +1460,7 @@ notches/peaks and steeper cuts/shelves. Must be positive.</p>
                 <code>float32</code>
             </td>
             <td><p>Gain in dB.</p>
-<p>Optional but required for <code>EqualizerBandType</code> <code>PEAK</code>, <code>LOW_SHELF</code> and <code>HIGH_SHELF</code>.
+<p>Optional, but required for <code>EqualizerBandType</code> <code>PEAK</code>, <code>LOW_SHELF</code> and <code>HIGH_SHELF</code>.
 May not be included for <code>EqualizerBandType</code> <code>NOTCH</code>, <code>LOW_CUT</code> or <code>HIGH_CUT</code>.</p>
 </td>
         </tr>
@@ -1469,7 +1482,7 @@ functional its enclosing equalizer processing element has to be enabled.</p>
 ### EqualizerElementState  {#EqualizerElementState data-text="EqualizerElementState"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/equalizer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/equalizer.fidl;l=165)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/equalizer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/equalizer.fidl;l=164)*
 <p>State for a <code>Element</code> with <code>type</code> equal to <code>EQUALIZER</code>.</p>
 
 <table>
@@ -1881,10 +1894,10 @@ corresponding <code>Element</code>.</p>
 ### DynamicsSupportedControls [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DynamicsSupportedControls data-text="DynamicsSupportedControls"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=39)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=41)*
 <p>Supported controls for <code>Dynamics</code>.
 If included, each bit representing a parameter of the dynamics processing bands can be changed
-with <code>SetElement</code>.</p>
+with <code>SetElementState</code>.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1936,10 +1949,11 @@ with <code>SetElement</code>.</p>
             <td><p>If included, the <code>linked_channels</code> parameter can be changed.</p>
 </td>
         </tr>
-        <tr id="DynamicsSupportedControls.THREDSHOLD_TYPE">
-<td><h3 id="DynamicsSupportedControls.THREDSHOLD_TYPE" class="add-link hide-from-toc">THREDSHOLD_TYPE</h3></td>
+        <tr id="DynamicsSupportedControls.THRESHOLD_TYPE">
+<td><h3 id="DynamicsSupportedControls.THRESHOLD_TYPE" class="add-link hide-from-toc">THRESHOLD_TYPE</h3></td>
             <td>256</td>
             <td><p>If included, the <code>threshold_type</code> parameter can be changed.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
         </tr>
 </table>
@@ -1955,55 +1969,54 @@ Type: <code>uint64</code>
         <tr id="EqualizerSupportedControls.CAN_CONTROL_FREQUENCY">
 <td><h3 id="EqualizerSupportedControls.CAN_CONTROL_FREQUENCY" class="add-link hide-from-toc">CAN_CONTROL_FREQUENCY</h3></td>
             <td>1</td>
-            <td><p>If included, the <code>frequency</code> of the equalizer bands can be changed with
-<code>SetElement</code>.</p>
+            <td><p>If included, the <code>frequency</code> of the equalizer bands can be changed with <code>SetElementState</code>.</p>
 </td>
         </tr>
         <tr id="EqualizerSupportedControls.CAN_CONTROL_Q">
 <td><h3 id="EqualizerSupportedControls.CAN_CONTROL_Q" class="add-link hide-from-toc">CAN_CONTROL_Q</h3></td>
             <td>2</td>
-            <td><p>If included, the <code>q</code> of the equalizer bands can be changed with <code>SetElement</code>.</p>
+            <td><p>If included, the <code>q</code> of the equalizer bands can be changed with <code>SetElementState</code>.</p>
 </td>
         </tr>
         <tr id="EqualizerSupportedControls.SUPPORTS_TYPE_PEAK">
 <td><h3 id="EqualizerSupportedControls.SUPPORTS_TYPE_PEAK" class="add-link hide-from-toc">SUPPORTS_TYPE_PEAK</h3></td>
             <td>4</td>
-            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetElement</code>
+            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetElementState</code>
 to <code>EqualizerBandType</code> <code>PEAK</code>.</p>
 </td>
         </tr>
         <tr id="EqualizerSupportedControls.SUPPORTS_TYPE_NOTCH">
 <td><h3 id="EqualizerSupportedControls.SUPPORTS_TYPE_NOTCH" class="add-link hide-from-toc">SUPPORTS_TYPE_NOTCH</h3></td>
             <td>8</td>
-            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetElement</code>
+            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetElementState</code>
 to <code>EqualizerBandType</code> <code>NOTCH</code>.</p>
 </td>
         </tr>
         <tr id="EqualizerSupportedControls.SUPPORTS_TYPE_LOW_CUT">
 <td><h3 id="EqualizerSupportedControls.SUPPORTS_TYPE_LOW_CUT" class="add-link hide-from-toc">SUPPORTS_TYPE_LOW_CUT</h3></td>
             <td>16</td>
-            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetElement</code>
+            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetElementState</code>
 to <code>EqualizerBandType</code> <code>LOW_CUT</code>.</p>
 </td>
         </tr>
         <tr id="EqualizerSupportedControls.SUPPORTS_TYPE_HIGH_CUT">
 <td><h3 id="EqualizerSupportedControls.SUPPORTS_TYPE_HIGH_CUT" class="add-link hide-from-toc">SUPPORTS_TYPE_HIGH_CUT</h3></td>
             <td>32</td>
-            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetElement</code>
+            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetElementState</code>
 to <code>EqualizerBandType</code> <code>HIGH_CUT</code>.</p>
 </td>
         </tr>
         <tr id="EqualizerSupportedControls.SUPPORTS_TYPE_LOW_SHELF">
 <td><h3 id="EqualizerSupportedControls.SUPPORTS_TYPE_LOW_SHELF" class="add-link hide-from-toc">SUPPORTS_TYPE_LOW_SHELF</h3></td>
             <td>64</td>
-            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetElement</code>
+            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetElementState</code>
 to <code>EqualizerBandType</code> <code>LOW_SHELF</code>.</p>
 </td>
         </tr>
         <tr id="EqualizerSupportedControls.SUPPORTS_TYPE_HIGH_SHELF">
 <td><h3 id="EqualizerSupportedControls.SUPPORTS_TYPE_HIGH_SHELF" class="add-link hide-from-toc">SUPPORTS_TYPE_HIGH_SHELF</h3></td>
             <td>128</td>
-            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetElement</code>
+            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetElementState</code>
 to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
 </td>
         </tr>
