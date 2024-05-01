@@ -10,6 +10,7 @@ Command | Description
 [sync-to](../cmd/sync-to.md) | Sync the local Fuchsia source tree to a given state
 [check-goldens](../cmd/check-goldens.md) | Checks all golden file comparisons in the GN build graph.
 [clang-tidy](../cmd/clang-tidy.md) | runs clang-tidy on specified files
+[find-owner](../cmd/find-owner.md) | Finds the nearest OWNERS file corresponding to the provided path, or the
 [gen-cargo](../cmd/gen-cargo.md) | generate symlinks to Rust Cargo.toml output files
 [grep](../cmd/grep.md) | print lines in the Fuchsia sources matching the given pattern
 [lint](../cmd/lint.md) | runs source linters on modified files
