@@ -102,7 +102,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: funnel host <host> [-t <target-name>] [-r <repository-port>] [-p <additional-port-forwards...>] [-w <wait-for-target-time>]
+Usage: funnel host <host> [-t <target-name>] [-r <repository-ports...>] [-p <additional-port-forwards...>] [-w <wait-for-target-time>]
 
 Remotely forwards a target from your local host to a remote one.
 
@@ -118,8 +118,9 @@ __OPTIONS:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   -t, --target-name the name of the target to forward
-  -r, --repository-port
-                    the repository port to forward to the remote host
+  -r, --repository-ports
+                    the repository ports to forward to the remote host (defaults
+                    to 8083 if none are specified).
   -p, --additional-port-forwards
                     additional ports to forward from the remote host to the
                     target.
