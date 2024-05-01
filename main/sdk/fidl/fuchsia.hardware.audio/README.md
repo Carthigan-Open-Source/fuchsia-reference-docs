@@ -1089,8 +1089,7 @@ error <code>ZX_ERR_BAD_STATE</code> returned.</p>
 
 <p>Stop the ring buffer. Once this call's response is received, no further position
 notifications will be sent until <code>Start</code> is called again.
-If <code>Stop</code> is called before <code>GetVmo</code>, or if <code>Stop</code> is called for a second time before the
-first call has completed, then the channel must be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
+If <code>Stop</code> is called before <code>GetVmo</code>, the channel must be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 
 
@@ -1836,7 +1835,7 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Response  {#RingBuffer_SetActiveChannels_Response data-text="RingBuffer_SetActiveChannels_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=455)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=454)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3286,7 +3285,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_SetActiveChannels_Result data-text="RingBuffer_SetActiveChannels_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=455)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=454)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_SetActiveChannels_Result.response">
