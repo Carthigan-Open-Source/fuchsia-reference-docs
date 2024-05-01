@@ -153,7 +153,7 @@ this protocol with a FIDL channel.</p>
 </table>
 
 ## WlanSoftmac {#WlanSoftmac}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=864)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=886)*
 <p><code>WlanSoftmac</code> is an SDK versioned protocol implemented by third-party drivers.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
 
@@ -1773,6 +1773,44 @@ ZX_ERR_NOT_SUPPORTED: The device cannot switch to the requested channel.</p>
         </tr>
 </table>
 
+### SetEthernetStatus {#WlanSoftmacBridge.SetEthernetStatus}
+
+<p>Forwards a status containing <code>ETHERNET_STATUS_*</code> flags to the
+<code>fuchsia.hardware.ethernet/EthernetImplIfc</code> proxy owned by
+the C++ portion of wlansoftmac.</p>
+<p>As documented, the value of <code>status</code> is set by bits defined in
+<code>ETHERNET_STATUS_*</code> flags. However, there is only one flag named
+<code>ETHERNET_STATUS_ONLINE</code> and no specification of for the meaning
+of specifying no flags. In practice, <code>0x1</code> means the status is up,
+and <code>0x0</code> means the status is down.</p>
+<p>While this method should belong in something like an
+&quot;<code>EthernetImplIfcBridge</code> protocol&quot;, it's included in the
+<code>WlanSoftmacBridge</code> protocol as a convenience. The wlansoftmac driver
+will eventually cease using a <code>fuchsia.hardware.ethernet/EthernetImplIfc</code>
+proxy and use a <code>fuchsia.hardware.network.driver/NetworkDeviceIfc</code>
+proxy instead. At that time, an equivalent of this method should be
+refactored into a separate bridge.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#WlanSoftmacBridge.SetEthernetStatus_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanSoftmacBridge.SetEthernetStatus_Response}
+
+&lt;EMPTY&gt;
+
 ### Start {#WlanSoftmacBridge.Start}
 
 <p>Signal to the server that the MLME for the iface is ready to send and receive
@@ -2433,12 +2471,12 @@ on the PHY format and channel width.</p>
 </table>
 
 ### WlanSoftmac_QueueTx_Response  {#WlanSoftmac_QueueTx_Response data-text="WlanSoftmac_QueueTx_Response"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=905)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=927)*
 
 &lt;EMPTY&gt;
 
 ### WlanSoftmac_Start_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WlanSoftmac_Start_Response data-text="WlanSoftmac_Start_Response"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=886)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=908)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3952,7 +3990,7 @@ transmitting frames, and thus increase the time spent receiving frames, while sc
 </table>
 
 ### WlanSoftmac_QueueTx_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanSoftmac_QueueTx_Result data-text="WlanSoftmac_QueueTx_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=905)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=927)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanSoftmac_QueueTx_Result.response">
@@ -3974,7 +4012,7 @@ transmitting frames, and thus increase the time spent receiving frames, while sc
 </table>
 
 ### WlanSoftmac_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WlanSoftmac_Start_Result data-text="WlanSoftmac_Start_Result"}
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=886)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=908)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanSoftmac_Start_Result.response">
@@ -4144,11 +4182,11 @@ Type: <code>uint32</code>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=1114)*
+*Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=1136)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="wlan_softmac">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=1115">wlan_softmac</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=1137">wlan_softmac</a></td>
             <td>
                 <code>fuchsia.wlan.softmac/WlanSoftmac</code>
             </td>
