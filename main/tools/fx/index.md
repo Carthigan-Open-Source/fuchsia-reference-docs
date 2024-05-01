@@ -63,7 +63,7 @@ Command | Category | Description
 [list-devices](cmd/list-devices.md) | [Device discovery](device_discovery/README.md) | list all nearby devices (excluding those on zedboot)
 [list-products](cmd/list-products.md) | [Build](build/README.md) | list products available for building
 [list-usb-disks](cmd/list-usb-disks.md) | [Other](other/README.md) | list attached usb disks
-[log](cmd/log.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | listen for logs from the on-device log\_listener
+[log](cmd/log.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Display logs from a target device.
 [mdlint](cmd/mdlint.md) | [Code submission and review](code_submission_and_review/README.md) | Markdown linter
 [merge-package-config](cmd/merge-package-config.md) | [Other](other/README.md) | 
 [metrics](cmd/metrics.md) | [Other](other/README.md) | manage collection of metrics in fx tools
