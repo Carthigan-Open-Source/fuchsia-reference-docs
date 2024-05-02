@@ -1788,17 +1788,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - UART
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: serial-async
-  path: //src/devices/serial/drivers/serial-async
-  short_description: Serial async core driver
-  supported_system_configurations: []
-- areas:
-  - UART
   families: []
   manufacturer: ''
   models:
