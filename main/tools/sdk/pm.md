@@ -31,7 +31,6 @@ Repository Commands:
 
 Tools:
     snapshot - capture metadata from multiple packages in a single file
-    delta    - compare two snapshot files
 
 For help with individual commands run "pm <command> --help"
 
