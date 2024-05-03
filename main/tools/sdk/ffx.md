@@ -9944,7 +9944,7 @@ Display relevant information for the target
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target show [--desc] [--label] [--json] [--version]
+Usage:  ffx target show [--desc] [--label]
 
 ```
 
@@ -9953,8 +9953,6 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--desc</nobr> | display descriptions of entries
 | <nobr>--label</nobr> | display label of entries
-| <nobr>--json</nobr> | formats output as json objects
-| <nobr>--version</nobr> | display version
 
 
 
