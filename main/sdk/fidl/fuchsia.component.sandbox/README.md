@@ -246,36 +246,6 @@ item with the same key.</li>
         </tr>
 </table>
 
-## DictionaryGetter {#DictionaryGetter}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=271)*
-<p>Components can use [DictionaryGetter] to provide a [Dictionary] by serving</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-### Get {#DictionaryGetter.Get}
-
-<p>Returns the [Dictionary].</p>
-<p>Note: Consecutive calls to [Get] are not required to return the same [Dictionary].</p>
-
-
-
-#### Request {#DictionaryGetter.Get_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#DictionaryGetter.Get_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#DictionaryGetter_Get_Result'>DictionaryGetter_Get_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ## DictionaryIterator {#DictionaryIterator}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=165)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -544,21 +514,6 @@ There are currently no methods here as this is used as a token.</p>
             <td><code>token</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### DictionaryGetter_Get_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DictionaryGetter_Get_Response data-text="DictionaryGetter_Get_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=275)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="DictionaryGetter_Get_Response.dictionary">
-            <td><code>dictionary</code></td>
-            <td>
-                <code><a class='link' href='#Dictionary'>Dictionary</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -839,41 +794,6 @@ capabilities.</p>
         </tr>
 </table>
 
-### BedrockError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BedrockError data-text="BedrockError"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=197)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="BedrockError.ROUTING">
-<td><h3 id="BedrockError.ROUTING" class="add-link hide-from-toc">ROUTING</h3></td>
-            <td><code>1</code></td>
-            <td><p>Routing the capability failed.</p>
-</td>
-        </tr>
-        <tr id="BedrockError.LIFECYCLE">
-<td><h3 id="BedrockError.LIFECYCLE" class="add-link hide-from-toc">LIFECYCLE</h3></td>
-            <td><code>2</code></td>
-            <td><p>A lifecycle transition failed for some capability in the
-routing chain.</p>
-</td>
-        </tr>
-        <tr id="BedrockError.OPEN">
-<td><h3 id="BedrockError.OPEN" class="add-link hide-from-toc">OPEN</h3></td>
-            <td><code>3</code></td>
-            <td><p>Could not open the capability in the provider component.</p>
-</td>
-        </tr>
-        <tr id="BedrockError.INVALID_ARGS">
-<td><h3 id="BedrockError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
-            <td><code>4</code></td>
-            <td><p>The arguments provided to the function are invalid.</p>
-</td>
-        </tr>
-</table>
-
 ### DictionaryError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DictionaryError data-text="DictionaryError"}
 Type: <code>uint32</code>
 
@@ -924,6 +844,41 @@ Type: <code>uint32</code>
 <td><h3 id="HandleCapabilityError.UNAVAILABLE" class="add-link hide-from-toc">UNAVAILABLE</h3></td>
             <td><code>1</code></td>
             <td></td>
+        </tr>
+</table>
+
+### RouterError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RouterError data-text="RouterError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=197)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="RouterError.ROUTING">
+<td><h3 id="RouterError.ROUTING" class="add-link hide-from-toc">ROUTING</h3></td>
+            <td><code>1</code></td>
+            <td><p>Routing the capability failed.</p>
+</td>
+        </tr>
+        <tr id="RouterError.LIFECYCLE">
+<td><h3 id="RouterError.LIFECYCLE" class="add-link hide-from-toc">LIFECYCLE</h3></td>
+            <td><code>2</code></td>
+            <td><p>A lifecycle transition failed for some capability in the
+routing chain.</p>
+</td>
+        </tr>
+        <tr id="RouterError.OPEN">
+<td><h3 id="RouterError.OPEN" class="add-link hide-from-toc">OPEN</h3></td>
+            <td><code>3</code></td>
+            <td><p>Could not open the capability in the provider component.</p>
+</td>
+        </tr>
+        <tr id="RouterError.INVALID_ARGS">
+<td><h3 id="RouterError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
+            <td><code>4</code></td>
+            <td><p>The arguments provided to the function are invalid.</p>
+</td>
         </tr>
 </table>
 
@@ -1059,28 +1014,6 @@ Type: <code>uint32</code>
             <td><code>uint64</code></td>
             <td>
                 <code>uint64</code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### DictionaryGetter_Get_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DictionaryGetter_Get_Result data-text="DictionaryGetter_Get_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=275)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="DictionaryGetter_Get_Result.response">
-<td><h3 id="DictionaryGetter_Get_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#DictionaryGetter_Get_Response'>DictionaryGetter_Get_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="DictionaryGetter_Get_Result.framework_err">
-<td><h3 id="DictionaryGetter_Get_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>framework_err</code></td>
-            <td>
-                <code>internal</code>
             </td>
             <td></td>
         </tr>
@@ -1346,7 +1279,7 @@ Type: <code>uint32</code>
 <td><h3 id="Router_Route_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#BedrockError'>BedrockError</a></code>
+                <code><a class='link' href='#RouterError'>RouterError</a></code>
             </td>
             <td></td>
         </tr>
