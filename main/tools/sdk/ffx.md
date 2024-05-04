@@ -9713,13 +9713,14 @@ Make the daemon forget a specific target
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target remove name_or_addr
+Usage:  ffx target remove [--all] [name_or_addr]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+| <nobr>--all</nobr> | remove all manually added targets
 
 
 
