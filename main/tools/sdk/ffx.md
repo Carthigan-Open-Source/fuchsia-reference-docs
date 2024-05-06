@@ -7845,8 +7845,8 @@ Usage:  ffx product get-image-path [--slot <slot>] [--image-type <image-type>] [
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--slot</nobr> | the slot where image will be located in.
-| <nobr>--image-type</nobr> | the type of image.
+| <nobr>--slot</nobr> | the slot where image will be located in. Valid slots are A,B,R.
+| <nobr>--image-type</nobr> | the type of image. Supported types are fvm, fxfs, qemu-kernel, vbmeta, zbi.
 | <nobr>-b, --bootloader</nobr> | the type of bootloader.
 | <nobr>-r, --relative-path</nobr> | return relative path or not
 
