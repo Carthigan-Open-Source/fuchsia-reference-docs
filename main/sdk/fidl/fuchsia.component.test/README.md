@@ -688,7 +688,7 @@ The value must conform to all constraints as defined by the schema.</p>
 <li><code>NO_SUCH_CONFIG_FIELD</code>: <code>key</code> could not be found in component's config schema</li>
 <li><code>CONFIG_VALUE_INVALID</code>: <code>value</code> does not meet config schema constraints</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
 
 
@@ -996,7 +996,7 @@ server.</p>
 &lt;EMPTY&gt;
 
 ### Realm_SetConfigValue_Response  {#Realm_SetConfigValue_Response data-text="Realm_SetConfigValue_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=685)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=688)*
 
 &lt;EMPTY&gt;
 
@@ -2046,7 +2046,7 @@ earlier in this file is removed.</p>
 </table>
 
 ### Realm_SetConfigValue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_SetConfigValue_Result data-text="Realm_SetConfigValue_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=685)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=688)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_SetConfigValue_Result.response">

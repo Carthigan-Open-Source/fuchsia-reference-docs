@@ -90,7 +90,6 @@ to this protocol.</p>
 to complete their setup to be able to continue with testing should call
 this method, so that the listener can wait until they are ready to
 proceed with testing.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
 
 
 
@@ -642,7 +641,7 @@ event.</p>
 ### KeyboardInputListenerReportTextInputRequest  {#KeyboardInputListenerReportTextInputRequest data-text="KeyboardInputListenerReportTextInputRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=69)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=61)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>

@@ -34,7 +34,7 @@ Inspect data, including lazy nodes.</p>
 
 
 ## Tree {#Tree}
-*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=56)*
+*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=49)*
 <p>The Tree protocol represents a hierarchy of Inspect VMOs.</p>
 <p>Link values stored in an Inspect file contain references to new
 named files that contain a continuation of the data for the overall
@@ -132,7 +132,6 @@ ListChildNames and OpenChild.</p>
 <p>Get the next batch of names.</p>
 <p>Returns an empty vector and closes the channel when no more names are present.
 Implementors may eagerly close the channel after sending the last batch.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
 
 

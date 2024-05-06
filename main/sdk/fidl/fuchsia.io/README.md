@@ -640,7 +640,6 @@ request the same rights as what the directory connection already has, or a subse
 Exceeding those rights causes an access denied error to be transmitted in the
 <code>OnOpen</code> event if applicable, and the <code>object</code> connection closed.</p>
 <p><code>mode</code> is ignored.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
 
 
@@ -1266,7 +1265,7 @@ watcher request channel.</p>
 </table>
 
 ## Directory1 {#Directory1}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=247)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=223)*
 <p>Directory defines a node which is capable of containing other Objects.</p>
 
 
@@ -1501,7 +1500,6 @@ request the same rights as what the directory connection already has, or a subse
 Exceeding those rights causes an access denied error to be transmitted in the
 <code>OnOpen</code> event if applicable, and the <code>object</code> connection closed.</p>
 <p><code>mode</code> is ignored.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
 
 
@@ -5039,7 +5037,6 @@ request the same rights as what the directory connection already has, or a subse
 Exceeding those rights causes an access denied error to be transmitted in the
 <code>OnOpen</code> event if applicable, and the <code>object</code> connection closed.</p>
 <p><code>mode</code> is ignored.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
 
 
