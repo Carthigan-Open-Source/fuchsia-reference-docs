@@ -29,9 +29,6 @@ Repository Commands:
     serve    - serve a local repository
     expand   - (deprecated) expand an archive
 
-Tools:
-    snapshot - capture metadata from multiple packages in a single file
-
 For help with individual commands run "pm <command> --help"
 
   -api-level value
