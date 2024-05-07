@@ -7813,7 +7813,7 @@ Get the paths of a group of artifacts inside a Product Bundle.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product get-artifacts -g <artifacts-group> [-r] product_bundle
+Usage:  ffx product get-artifacts -g <artifacts-group> [-r] [product_bundle]
 
 ```
 
