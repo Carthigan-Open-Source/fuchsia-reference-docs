@@ -2938,6 +2938,16 @@ handle the capability's absence.</p>
 key in the <code>config</code> schema, then this type must match that type.</p>
 </td>
         </tr>
+        <tr id="UseConfiguration.default">
+<td><h3 id="UseConfiguration.default" class="add-link hide-from-toc">6</h3></td>
+            <td><code>default</code></td>
+            <td>
+                <code><a class='link' href='#ConfigValue'>ConfigValue</a></code>
+            </td>
+            <td><p>(Optional): If this is set, this is the value that will be provided via routing
+if the capability is successfully routed from void.</p>
+</td>
+        </tr>
 </table>
 
 ### UseDirectory  {#UseDirectory data-text="UseDirectory"}
