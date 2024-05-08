@@ -2980,6 +2980,15 @@ drivers_documentation:
   short_description: Simple PCI Intel display driver
   supported_system_configurations: []
 - areas:
+  - Display
+  families: []
+  manufacturer: ''
+  models: []
+  name: vim3-display-detect
+  path: //src/graphics/display/drivers/vim3-display-detect
+  short_description: vim3 display detection driver
+  supported_system_configurations: []
+- areas:
   - Graphics
   families: []
   manufacturer: ''
