@@ -85,12 +85,6 @@ toc:
         path: /reference/assembly/ICUConfig
       - title: revision
         path: /reference/assembly/Revision
-    - title: identity
-      section:
-      - title: Overview
-        path: /reference/assembly/PlatformIdentityConfig
-      - title: password_pinweaver
-        path: /reference/assembly/FeatureControl
     - title: input_groups
       path: /reference/assembly/InputGroupsConfig
     - title: intl

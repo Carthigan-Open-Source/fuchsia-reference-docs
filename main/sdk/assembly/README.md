@@ -251,10 +251,6 @@ let relative &#x3D; path.make_relative_to_dir(&quot;some/path&quot;)?; assert_eq
     <td>Platform configuration options for the connectivity area.</td>
 </tr>
 <tr>
-    <td><a href="/reference/assembly/PlatformIdentityConfig">PlatformIdentityConfig</a></td>
-    <td>Platform configuration options for the identity area.</td>
-</tr>
-<tr>
     <td><a href="/reference/assembly/PlatformKernelConfig">PlatformKernelConfig</a></td>
     <td>Platform configuration options for the kernel area.</td>
 </tr>

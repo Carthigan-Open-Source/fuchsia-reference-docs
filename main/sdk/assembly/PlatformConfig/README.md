@@ -102,12 +102,6 @@ SetUI is added to the platform config on all Standard systems.</td>
             <td>Opaque groups of inputs that many products tend to include, but have not been organized into more specific features.</td>
             <td>[object]</td>
         </tr>
-        <tr id="identity">
-            <td><code>identity</code></td>
-            <td><code><a class='link' href="../PlatformIdentityConfig">PlatformIdentityConfig</code></td>
-            <td>Platform configuration options for the identity area.</td>
-            <td>[object]</td>
-        </tr>
         <tr id="icu">
             <td><code>icu</code></td>
             <td><code><a class='link' href="../ICUConfig">ICUConfig</code></td>
