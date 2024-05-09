@@ -1000,7 +1000,7 @@ manifest and config parser library used to resolve the final configuration.</p>
 https://fuchsia.dev/fuchsia-src/glossary#configuration-capability
 or:
 https://fuchsia.dev/fuchsia-src/docs/concepts/components/v2/capabilities/configuration</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1277,7 +1277,7 @@ used for the framework's built-in capabilities declared in
 *Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=286)*
 <p>Declares a configuration capability exposed to a component's containing realm, such as
 a capability exposed by the component or one of its children at runtime.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1815,7 +1815,7 @@ dictionary.</p>
 <p>Declares a configuration capability offered by a component to one of its children,
 which may have been offered by the component's containing realm, the
 component itself, or one of its other children.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2881,7 +2881,7 @@ strategy.</p>
 
 
 *Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=283)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3458,7 +3458,7 @@ handle the capability's absence.</p>
             <td>
                 <code><a class='link' href='#Configuration'>Configuration</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
         </tr>
 </table>
@@ -3784,7 +3784,7 @@ runtime.</p>
             <td>
                 <code><a class='link' href='#ExposeConfiguration'>ExposeConfiguration</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
         </tr>
 </table>
@@ -3895,7 +3895,7 @@ itself, or one of its other children.</p>
             <td>
                 <code><a class='link' href='#OfferConfiguration'>OfferConfiguration</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
         </tr>
 </table>
@@ -4050,7 +4050,7 @@ component.</p>
             <td>
                 <code><a class='link' href='#UseConfiguration'>UseConfiguration</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
         </tr>
 </table>
