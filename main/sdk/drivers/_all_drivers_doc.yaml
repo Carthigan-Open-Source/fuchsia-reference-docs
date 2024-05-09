@@ -3497,16 +3497,6 @@ drivers_documentation:
   short_description: Test root driver for power manager integration tests
   supported_system_configurations: []
 - areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: fake-suspend
-  path: //src/power/system-activity-governor/integration/testing/fake-suspend
-  short_description: Fake driver for fuchsia.hardware.suspend clients
-  supported_system_configurations: []
-- areas:
   - Storage
   families:
   - generic
