@@ -8,6 +8,32 @@
 
 ## **PROTOCOLS**
 
+## Connector {#Connector}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=180)*
+<p>A connector allows a client to send a channel to the framework
+so that it can be connected.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### Open {#Connector.Open}
+
+<p>Sends a channel over this connector.</p>
+
+
+
+#### Request {#Connector.Open_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>channel</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
 ## Dictionary {#Dictionary}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=95)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
@@ -283,6 +309,35 @@ item with the same key.</li>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
+### ConnectToConnector {#Factory.ConnectToConnector}
+
+<p>Operate on the provided connector capability.</p>
+<p>Consumes a token referencing a bedrock object and serves the
+corresponding FIDL representation on <code>server_end</code>. The peer of the
+<code>server_end</code> is another reference to the bedrock object. Dropping the
+control channel decreases one reference on the object.</p>
+
+
+
+#### Request {#Factory.ConnectToConnector_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>capability</code></td>
+            <td>
+                <code><a class='link' href='#ConnectorCapability'>ConnectorCapability</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>server_end</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Connector'>Connector</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
 ### ConnectToHandle {#Factory.ConnectToHandle}
 
 <p>Operate on the provided handle capability.</p>
@@ -312,34 +367,36 @@ control channel decreases one reference on the object.</p>
 </table>
 
 
-### ConnectToSender {#Factory.ConnectToSender}
+### CreateConnector {#Factory.CreateConnector}
 
-<p>Operate on the provided sender capability.</p>
-<p>Consumes a token referencing a bedrock object and serves the
-corresponding FIDL representation on <code>server_end</code>. The peer of the
-<code>server_end</code> is another reference to the bedrock object. Dropping the
-control channel decreases one reference on the object.</p>
+<p>Creates a <code>Connector</code> from a client served <code>Receiver</code>.</p>
 
 
 
-#### Request {#Factory.ConnectToSender_Request}
+#### Request {#Factory.CreateConnector_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>capability</code></td>
+            <td><code>receiver</code></td>
             <td>
-                <code><a class='link' href='#SenderCapability'>SenderCapability</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>server_end</code></td>
-            <td>
-                <code>server_end&lt;<a class='link' href='#Sender'>Sender</a>&gt;</code>
+                <code><a class='link' href='#Receiver'>Receiver</a></code>
             </td>
         </tr>
 </table>
 
+
+#### Response {#Factory.CreateConnector_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Factory_CreateConnector_Result'>Factory_CreateConnector_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ### CreateDictionary {#Factory.CreateDictionary}
 
@@ -391,37 +448,6 @@ control channel decreases one reference on the object.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Factory_CreateHandle_Result'>Factory_CreateHandle_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### CreateSender {#Factory.CreateSender}
-
-<p>Creates a <code>Sender</code> from a client served <code>Receiver</code>.</p>
-
-
-
-#### Request {#Factory.CreateSender_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>receiver</code></td>
-            <td>
-                <code><a class='link' href='#Receiver'>Receiver</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Factory.CreateSender_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#Factory_CreateSender_Result'>Factory_CreateSender_Result</a></code>
             </td>
         </tr>
 </table>
@@ -517,32 +543,6 @@ from the framework.</p>
         </tr>
 </table>
 
-## Sender {#Sender}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=180)*
-<p>A sender allows a client to send a channel to the framework
-so that it can be connected.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-### Send {#Sender.Send}
-
-<p>Sends a channel over this sender.</p>
-
-
-
-#### Request {#Sender.Send_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>channel</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
 
 ## **STRUCTS**
 
@@ -555,6 +555,22 @@ There are currently no methods here as this is used as a token.</p>
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="ComponentToken.token">
+            <td><code>token</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ConnectorCapability [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ConnectorCapability data-text="ConnectorCapability"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=40)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="ConnectorCapability.token">
             <td><code>token</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
@@ -684,6 +700,21 @@ There are currently no methods here as this is used as a token.</p>
         </tr>
 </table>
 
+### Factory_CreateConnector_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Factory_CreateConnector_Response data-text="Factory_CreateConnector_Response"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=267)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Factory_CreateConnector_Response.capability">
+            <td><code>capability</code></td>
+            <td>
+                <code><a class='link' href='#ConnectorCapability'>ConnectorCapability</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Factory_CreateDictionary_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Factory_CreateDictionary_Response data-text="Factory_CreateDictionary_Response"}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=279)*
 
@@ -708,21 +739,6 @@ There are currently no methods here as this is used as a token.</p>
             <td><code>capability</code></td>
             <td>
                 <code><a class='link' href='#HandleCapability'>HandleCapability</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Factory_CreateSender_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Factory_CreateSender_Response data-text="Factory_CreateSender_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=267)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Factory_CreateSender_Response.capability">
-            <td><code>capability</code></td>
-            <td>
-                <code><a class='link' href='#SenderCapability'>SenderCapability</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -786,22 +802,6 @@ There are currently no methods here as this is used as a token.</p>
             <td><code>capability</code></td>
             <td>
                 <code><a class='link' href='#Capability'>Capability</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SenderCapability [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SenderCapability data-text="SenderCapability"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=40)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="SenderCapability.token">
-            <td><code>token</code></td>
-            <td>
-                <code>handle&lt;eventpair&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1016,11 +1016,11 @@ Type: <code>uint32</code>
             </td>
             <td></td>
         </tr>
-        <tr id="Capability.sender">
-<td><h3 id="Capability.sender" class="add-link hide-from-toc">5</h3></td>
-            <td><code>sender</code></td>
+        <tr id="Capability.connector">
+<td><h3 id="Capability.connector" class="add-link hide-from-toc">5</h3></td>
+            <td><code>connector</code></td>
             <td>
-                <code><a class='link' href='#SenderCapability'>SenderCapability</a></code>
+                <code><a class='link' href='#ConnectorCapability'>ConnectorCapability</a></code>
             </td>
             <td></td>
         </tr>
@@ -1259,6 +1259,28 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### Factory_CreateConnector_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Factory_CreateConnector_Result data-text="Factory_CreateConnector_Result"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=267)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Factory_CreateConnector_Result.response">
+<td><h3 id="Factory_CreateConnector_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Factory_CreateConnector_Response'>Factory_CreateConnector_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Factory_CreateConnector_Result.framework_err">
+<td><h3 id="Factory_CreateConnector_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Factory_CreateDictionary_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Factory_CreateDictionary_Result data-text="Factory_CreateDictionary_Result"}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=279)*
 <table>
@@ -1295,28 +1317,6 @@ Type: <code>uint32</code>
         </tr>
         <tr id="Factory_CreateHandle_Result.framework_err">
 <td><h3 id="Factory_CreateHandle_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>framework_err</code></td>
-            <td>
-                <code>internal</code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### Factory_CreateSender_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Factory_CreateSender_Result data-text="Factory_CreateSender_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=267)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Factory_CreateSender_Result.response">
-<td><h3 id="Factory_CreateSender_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Factory_CreateSender_Response'>Factory_CreateSender_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Factory_CreateSender_Result.framework_err">
-<td><h3 id="Factory_CreateSender_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
