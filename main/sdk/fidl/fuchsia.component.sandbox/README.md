@@ -309,64 +309,6 @@ item with the same key.</li>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
-### ConnectToConnector {#Factory.ConnectToConnector}
-
-<p>Operate on the provided connector capability.</p>
-<p>Consumes a token referencing a bedrock object and serves the
-corresponding FIDL representation on <code>server_end</code>. The peer of the
-<code>server_end</code> is another reference to the bedrock object. Dropping the
-control channel decreases one reference on the object.</p>
-
-
-
-#### Request {#Factory.ConnectToConnector_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>capability</code></td>
-            <td>
-                <code><a class='link' href='#ConnectorCapability'>ConnectorCapability</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>server_end</code></td>
-            <td>
-                <code>server_end&lt;<a class='link' href='#Connector'>Connector</a>&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
-### ConnectToHandle {#Factory.ConnectToHandle}
-
-<p>Operate on the provided handle capability.</p>
-<p>Consumes a token referencing a bedrock object and serves the
-corresponding FIDL representation on <code>server_end</code>. The peer of the
-<code>server_end</code> is another reference to the bedrock object. Dropping the
-control channel decreases one reference on the object.</p>
-
-
-
-#### Request {#Factory.ConnectToHandle_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>capability</code></td>
-            <td>
-                <code><a class='link' href='#HandleCapability'>HandleCapability</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>server_end</code></td>
-            <td>
-                <code>server_end&lt;<a class='link' href='#Handle'>Handle</a>&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
 ### CreateConnector {#Factory.CreateConnector}
 
 <p>Creates a <code>Connector</code> from a client served <code>Receiver</code>.</p>
@@ -451,6 +393,64 @@ control channel decreases one reference on the object.</p>
             </td>
         </tr>
 </table>
+
+### OpenConnector {#Factory.OpenConnector}
+
+<p>Operate on the provided connector capability.</p>
+<p>Consumes a token referencing a bedrock object and serves the
+corresponding FIDL representation on <code>server_end</code>. The peer of the
+<code>server_end</code> is another reference to the bedrock object. Dropping the
+control channel decreases one reference on the object.</p>
+
+
+
+#### Request {#Factory.OpenConnector_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>capability</code></td>
+            <td>
+                <code><a class='link' href='#ConnectorCapability'>ConnectorCapability</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>server_end</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Connector'>Connector</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+### OpenHandle {#Factory.OpenHandle}
+
+<p>Operate on the provided handle capability.</p>
+<p>Consumes a token referencing a bedrock object and serves the
+corresponding FIDL representation on <code>server_end</code>. The peer of the
+<code>server_end</code> is another reference to the bedrock object. Dropping the
+control channel decreases one reference on the object.</p>
+
+
+
+#### Request {#Factory.OpenHandle_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>capability</code></td>
+            <td>
+                <code><a class='link' href='#HandleCapability'>HandleCapability</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>server_end</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Handle'>Handle</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
 
 ## Handle {#Handle}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=22)*
