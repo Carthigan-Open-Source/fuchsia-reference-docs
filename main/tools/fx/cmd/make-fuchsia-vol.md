@@ -4,7 +4,7 @@ build a fuchsia persistent disk
 
 ```none
 usage: fx make-fuchsia-vol [-include-keys]
-  -include-keys add the keys from ~/.ssh/fuchsia_authorized_keys
+  -include-keys add the authorized public keys configured
                 to the Zircon ZBI as authorized_keys
 ```
 

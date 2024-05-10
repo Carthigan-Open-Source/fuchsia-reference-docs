@@ -10,6 +10,6 @@ Command | Description
 [serial](../cmd/serial.md) | attach to a serial console
 [sftp](../cmd/sftp.md) | invoke sftp with the build ssh config
 [shell](../cmd/shell.md) | start a remote interactive shell in the target device
-[ssh](../cmd/ssh.md) | invoke ssh with the keys from $FUCHSIA\_BUILD\_DIR/ssh-keys
+[ssh](../cmd/ssh.md) | invoke ssh with the ssh keys and configuration for Fuchsia devices.
 [wait](../cmd/wait.md) | wait for a shell to become available
 [fastboot](../cmd/fastboot.md) | interact directly with a device's bootloader via the fastboot protocol

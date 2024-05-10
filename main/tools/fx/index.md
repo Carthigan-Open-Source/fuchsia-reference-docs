@@ -104,7 +104,7 @@ Command | Category | Description
 [setup-ufw](cmd/setup-ufw.md) | [Other](other/README.md) | setup Linux firewall rules to allow Fuchsia device and emulator traffic.
 [sftp](cmd/sftp.md) | [Device management](device_management/README.md) | invoke sftp with the build ssh config
 [shell](cmd/shell.md) | [Device management](device_management/README.md) | start a remote interactive shell in the target device
-[ssh](cmd/ssh.md) | [Device management](device_management/README.md) | invoke ssh with the keys from $FUCHSIA\_BUILD\_DIR/ssh-keys
+[ssh](cmd/ssh.md) | [Device management](device_management/README.md) | invoke ssh with the ssh keys and configuration for Fuchsia devices.
 [status](cmd/status.md) | [Other](other/README.md) | print relevant information about the developer setup
 [symbolize](cmd/symbolize.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Deprecated, please use "ffx debug symbolize"
 [sync-to](cmd/sync-to.md) | [Source tree](source_tree/README.md) | Sync the local Fuchsia source tree to a given state

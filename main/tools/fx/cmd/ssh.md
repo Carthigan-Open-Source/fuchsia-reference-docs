@@ -1,6 +1,6 @@
 # fx ssh
 
-invoke ssh with the keys from $FUCHSIA\_BUILD\_DIR/ssh-keys
+invoke ssh with the ssh keys and configuration for Fuchsia devices.
 
 ```none
 No help found. Try `fx ssh -h`
