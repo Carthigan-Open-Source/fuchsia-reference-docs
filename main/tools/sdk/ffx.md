@@ -12,7 +12,7 @@ Fuchsia's developer tool
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [--schema] [--stamp <stamp>] [-t <target>] [-T <timeout>] [-l <log-level>] [--isolate-dir <isolate-dir>] [-v] [subcommand...]
+Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [--schema] [--stamp <stamp>] [-t <target>] [-T <timeout>] [-l <log-level>] [--isolate-dir <isolate-dir>] [-v] [-o <log-output>] [subcommand...]
 
 ```
 
@@ -29,6 +29,7 @@ __Options__ | &nbsp;
 | <nobr>-l, --log-level</nobr> | sets the log level for ffx output (default = Info). Other possible values are Info, Error, Warn, and Trace. Can be persisted via log.level config setting.
 | <nobr>--isolate-dir</nobr> | turn on isolation mode using the given directory to isolate all config and socket files into the specified directory. This overrides the FFX_ISOLATE_DIR env variable, which can also put ffx into this mode.
 | <nobr>-v, --verbose</nobr> | logs ffx output to stdio according to log level
+| <nobr>-o, --log-output</nobr> | specify destination of log output. "-" or "stdout" for stdout, "stderr" for stderr. If no destination is specified, log.dir will be used. If a destination is specified, then log.dir will be ignored.
 
 
 __Subcommands__ | &nbsp;
@@ -38,7 +39,9 @@ __Subcommands__ | &nbsp;
 | [daemon](#daemon) | Interact with/control the ffx daemon
 | [debug](#debug) | Start a debugging session.
 | [doctor](#doctor) | Run common checks for the ffx tool and host environment
+| [emu](#emu) | Start and manage Fuchsia emulators.
 | [net](#net) | View and manage target network configuration
+| [package](#package) | Create and publish Fuchsia packages
 | [platform](#platform) | Manage platform build prerequisites
 | [product](#product) | Discover and access product bundle metadata and image data.
 | [repository](#repository) | Inspect and manage package repositories
@@ -2120,6 +2123,240 @@ interaction issues and provides useful diagnostic information to the user.
 By default, running `ffx doctor` attempts to establish a connection with
 the daemon, and restarts the daemon if there is no connection. The default
 `retry_count` is '3' and the default 'retry_delay` is '2000' milliseconds.</pre>
+
+
+
+
+## emu
+
+Start and manage Fuchsia emulators.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [console](#console) | [EXPERIMENTAL] Connect to a running Fuchsia emulator's console.
+| [list](#list) | List running Fuchsia emulators.
+| [show](#show) | Show Fuchsia emulator details.
+| [start](#start) | Start the Fuchsia emulator.
+| [stop](#stop) | Shut down a running Fuchsia emulator.
+
+
+
+
+__Notes__
+
+* <pre>The emu command is used to start up, manage, and shut down Fuchsia emulators.
+
+The `start` subcommand launches an emulator according to the configuration in
+the Product Bundle. Once one or more emulators are running, you can use the
+`list` subcommand to see the name and status of all running emulators, and the
+`show` subcommand to get a printout of the configuration for a specific
+emulator. When you're done with an emulator, use the `stop` subcommand to
+cleanly terminate that emulator.
+
+For more information on the Fuchsia emulator, see the Getting Started page at
+https://fuchsia.dev/fuchsia-src/get-started/set_up_femu.</pre>
+
+
+
+
+### console
+
+[EXPERIMENTAL] Connect to a running Fuchsia emulator's console.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu console [--console-type <console-type>] [-c] [-m] [-s] [name]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--console-type</nobr> | selector for which console to attach to. Accepted values are:     command     machine     serial
+| <nobr>-c, --command</nobr> | attach to the user-interactive command console. Equivalent to "--console-type command".
+| <nobr>-m, --machine</nobr> | attach to the machine-readable command console. Equivalent to "--console-type machine".
+| <nobr>-s, --serial</nobr> | attach to the Fuchsia serial console. Equivalent to "--console-type serial".
+
+
+
+
+__Examples__
+
+
+<pre>ffx emu console -s
+ffx emu console fuchsia-emulator --console-type serial</pre>
+
+
+
+
+
+
+
+### list
+
+List running Fuchsia emulators.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu list [-r]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-r, --only-running</nobr> | list only the emulators that are currently in the "running" state.
+
+
+
+
+
+
+
+
+
+
+### show
+
+Show Fuchsia emulator details.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu show [--all] [--cmd] [--config] [--device] [--net] [name]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--all</nobr> | show all of the available details, which is the default.
+| <nobr>--cmd</nobr> | show the command line used to launch the emulator.
+| <nobr>--config</nobr> | show the configuration in a format consistent with the 'start' command's --config flag.
+| <nobr>--device</nobr> | show the virtual device information used to launch this emulator, in a format consistent with the 'start' command's --device flag.
+| <nobr>--net</nobr> | switch to show network details.
+
+
+
+
+
+
+
+
+
+
+### start
+
+Start the Fuchsia emulator.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu start [--accel <accel>] [--config <config>] [--dev-config <dev-config>] [--console] [--debugger] [--device <device>] [--device-list] [--dry-run] [--edit] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-c <kernel-args...>] [-l <log>] [-m] [--name <name>] [--net <net>] [--port-map <port-map...>] [--reuse] [--reuse-with-check] [--stage] [-s <startup-timeout>] [-V] [product_bundle]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--accel</nobr> | virtualization acceleration. Valid choices are "none" to disable acceleration, "hyper" to use the host's hypervisor interface (KVM on Linux and HVF on MacOS), or "auto" to use the hypervisor if detected. The default value is "auto".
+| <nobr>--config</nobr> | specify a configuration file to populate the command line flags for the emulator. Defaults to a Handlebars config specified in the Product Bundle manifest.
+| <nobr>--dev-config</nobr> | specify developer config file to append onto the configuration. This is a JSON file with the object structure: {{   "args": [],   "kernel_args": [],   "env" : {{"key": "value"}}  }}
+| <nobr>--console</nobr> | launch the emulator in serial console mode. This redirects the virtual serial port to the host's input/output streams, multi-plexed with the QEMU monitor console, then maintains a connection to those streams rather than returning control to the host terminal. This is especially useful when the guest is running without networking enabled. Note: Control sequences are passed through to the guest system in this mode, so Crtl-c will terminate the guest system's shell, rather than the emulator process itself. If you need to hard-kill the emulator, use the QEMU sequence 'Ctrl-a x' instead.
+| <nobr>--debugger</nobr> | pause on launch and wait for a debugger process to attach before resuming. The guest operating system will not begin execution until a debugger, such as gdb or lldb, attaches to the emulator process and signals the emulator to continue.
+| <nobr>--device</nobr> | the virtual device specification used to configure the emulator. This can be the name of a device listed in the product bundle, or the path to a custom virtual device file. A default for this flag can be set by running `ffx config set emu.device <type>`. If --device is not specified and no default is set, then `ffx emu` will attempt to use the first device listed in the PBM(v1), or the product bundle's recommended device(v2).
+| <nobr>--device-list</nobr> | print the list of available virtual devices.
+| <nobr>--dry-run</nobr> | sets up the emulation configuration, but doesn't stage files or start the emulator. The command line arguments that the current configuration generates will be printed to stdout for review.
+| <nobr>--edit</nobr> | open the user's default editor to modify the command line flags for the emulator.
+| <nobr>--engine</nobr> | emulation engine to use for this instance. Allowed values are "femu" which is based on Android Emulator, and "qemu" which uses the version of Qemu packaged with Fuchsia. Default is "femu". This can be overridden by running `ffx config set emu.engine <type>`.
+| <nobr>--gpu</nobr> | GPU acceleration mode. Allowed values are "swiftshader_indirect", "host", or "auto". Default is "swiftshader_indirect". "host" and "auto" are for experimental use only and are not officially supported by the Fuchsia emulator team; graphics artifacts, test failures and emulator crashes may occur. Note: this is unused when using the "qemu" engine type. See https://developer.android.com/studio/run/emulator-acceleration#command-gpu for details on the available options. This can be overridden by running `ffx config set emu.gpu <type>`.
+| <nobr>-H, --headless</nobr> | run the emulator without a GUI. The guest system may still initialize graphics drivers, but no graphics interface will be presented to the user.
+| <nobr>--hidpi-scaling</nobr> | enable pixel scaling on HiDPI devices. Defaults to true for MacOS, false otherwise.
+| <nobr>-c, --kernel-args</nobr> | passes the given string to the emulator executable, appended after all other arguments (since duplicated values favor the later value). This means command-line values will override configuration-provided values for any of these kernel arguments. Can be repeated arbitrarily many times for multiple additional kernel arguments.
+| <nobr>-l, --log</nobr> | store the emulator log at the provided filesystem path. By default, all output goes to a log file in the emulator working directory. The path to this file is printed onscreen during start-up.
+| <nobr>-m, --monitor</nobr> | launch the emulator in Qemu monitor console mode. See https://qemu-project.gitlab.io/qemu/system/monitor.html for more information on the Qemu monitor console.
+| <nobr>--name</nobr> | name of this emulator instance. This is used to identify the instance in other commands and tools. Default is "fuchsia-emulator". This value can also be set via configuration using the key `emu.name`.
+| <nobr>--net</nobr> | specify the networking mode for the emulator. Allowed values are "none" which disables networking, "tap" which attaches to a Tun/Tap interface, "user" which sets up mapped ports via SLiRP, and "auto" which will check the host system's capabilities and select "tap" if it is available and "user" otherwise. Default is "auto". This can be overridden by running `ffx config set emu.net <type>`.
+| <nobr>--port-map</nobr> | specify a host port mapping for user-networking mode. Ignored in other networking modes. Syntax is "--port-map <portname>:<port>". The <portname> must be one of those specified in the virtual device specification. This flag may be repeated for multiple port mappings.
+| <nobr>--reuse</nobr> | reuse a persistent emulator's state when starting up. If an emulator with the same name as this instance has been previously started and then stopped without cleanup, this instance will reuse the images from the previous instance. If no previous instance is found, or if the old instance is still running, the new emulator will not attempt to start.
+| <nobr>--reuse-with-check</nobr> | reuse a persistent emulator's state when starting up after version check. If an emulator with the same name as this instance has been previously started and then stopped without cleanup, the zbi and disk volume files are compared against the original. If they match, the instance will reuse the images from the previous instance. If the files do not match, the instance is started using the latest files. If there is no staged instance, the emulator is started using the latest files and the hash information is recorded so this instance can take advantage of this option.
+| <nobr>--stage</nobr> | sets up the emulation configuration and stages files, but doesn't start the emulator. The command line arguments that the staged configuration generates will be printed to stdout for review.
+| <nobr>-s, --startup-timeout</nobr> | the maximum time (in seconds) to wait on an emulator to boot before returning control to the user. A value of 0 will skip the check entirely. Default is 60 seconds. This can be overridden with `ffx config set emu.start.timeout <seconds>`.
+| <nobr>-V, --verbose</nobr> | enables extra logging for debugging.
+
+
+
+
+__Examples__
+
+
+<pre>ffx emu start</pre>
+
+
+
+__Notes__
+
+* <pre>The `start` subcommand is the starting point for all emulator interactions.
+The name provided here will be used for all later interactions to indicate
+which emulator to target. Emulator names must be unique.
+
+The start command will compile all of the necessary configuration for an
+emulator, launch the emulator, and then store the configuration on disk for
+future reference. The configuration comes from the Product Bundle, which
+includes a virtual device specification and a start-up flag template. See
+https://fuchsia.dev/fuchsia-src/contribute/governance/rfcs/0100_product_metadata
+for more information.</pre>
+
+
+
+
+### stop
+
+Shut down a running Fuchsia emulator.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu stop [--all] [-p] [name]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--all</nobr> | shut down and clean up all emulator instances running on the device.
+| <nobr>-p, --persist</nobr> | don't remove the state directory on stop, just terminate the emulator.
+
+
+
+
+__Examples__
+
+
+<pre>ffx emu stop
+ffx emu stop --all
+ffx emu stop fuchsia-emulator --persist</pre>
+
+
+
+__Notes__
+
+* <pre>By default, the stop command will remove an emulator's on-disk
+working directory, which contains emulator state, staged image files, etc.
+
+Use the --persist flag if you need to leave the working directory intact while
+shutting down the emulator, for debugging or troubleshooting purposes. The
+working directory will be left in place, and the emulator will be marked
+[Inactive] in `ffx emu list` results until stop is called for that instance
+without the --persist flag.</pre>
 
 
 
@@ -7646,6 +7883,398 @@ __Options__ | &nbsp;
 
 
 
+## package
+
+Create and publish Fuchsia packages
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [archive](#archive) | Archive Fuchsia packages
+| [build](#build) | Builds a package.
+| [far](#far) | Work with Fuchsia Archive Format (FAR) files
+| [file-hash](#file-hash) | Compute the merkle tree root hash of one or more files.
+
+
+
+
+
+
+
+
+### archive
+
+Archive Fuchsia packages
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package archive [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [add](#add) | add a file (<file_to_add>) to an existing package archive (<archive>), overwriting the archive
+| [cat](#cat) | write the contents of <far_path> inside the Fuchsia package archive file to stdout
+| [create](#create) | create a package archive from a package_manifest.json
+| [extract](#extract) | extract the contents of <far_path> inside the Fuchsia package archive file to the output directory
+| [list](#list) | List the contents of Fuchia package archive file
+| [remove](#remove) | remove a file (<file_to_remove>) from an existing package archive (<archive>), placing the resulting archive in <output>
+
+
+
+
+
+
+
+
+#### add
+
+add a file (<file_to_add>) to an existing package archive (<archive>), overwriting the archive
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package archive add -a <archive> -f <file-to-add> -p <path-of-file-in-archive> -o <output> [-w <overwrite>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-a, --archive</nobr> | package archive
+| <nobr>-f, --file-to-add</nobr> | file to add to the package archive
+| <nobr>-p, --path-of-file-in-archive</nobr> | the destination path in the archive for <file_to_add>
+| <nobr>-o, --output</nobr> | the name of the resulting archive. Can be the same as <archive> to overwrite <archive>
+| <nobr>-w, --overwrite</nobr> | if false, refuses to overwrite files in <archive> named by <path_of_file_in_archive>
+
+
+
+
+
+
+
+
+
+
+#### cat
+
+write the contents of <far_path> inside the Fuchsia package archive file to stdout
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package archive cat archive far_path
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+#### create
+
+create a package archive from a package_manifest.json
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package archive create -o <out> [-r <root-dir>] [--depfile <depfile>] package_manifest
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-o, --out</nobr> | output package archive
+| <nobr>-r, --root-dir</nobr> | root directory for paths in package_manifest.json
+| <nobr>--depfile</nobr> | produce a depfile file at the provided path
+
+
+
+
+
+
+
+
+
+
+#### extract
+
+extract the contents of <far_path> inside the Fuchsia package archive file to the output directory
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package archive extract [-o <out>] [--repository <repository>] [--blobs-json] archive
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-o, --out</nobr> | output directory for writing the extracted files. Defaults to the current directory.
+| <nobr>--repository</nobr> | repository of the package
+| <nobr>--blobs-json</nobr> | produce a blobs.json file
+
+
+
+
+
+
+
+
+
+
+#### list
+
+List the contents of Fuchia package archive file
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package archive list [-l] archive
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-l, --long-format</nobr> | show long information for each entry
+
+
+
+
+
+
+
+
+
+
+#### remove
+
+remove a file (<file_to_remove>) from an existing package archive (<archive>), placing the resulting archive in <output>
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package archive remove -a <archive> -f <file-to-remove> -o <output>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-a, --archive</nobr> | package archive
+| <nobr>-f, --file-to-remove</nobr> | file to add to the package archive
+| <nobr>-o, --output</nobr> | file to add to the package archive
+
+
+
+
+
+
+
+
+
+
+### build
+
+Builds a package.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package build [-o <out>] --api-level <api-level> [--deprecated-ignore-api-level-unsupported-errors] [--published-name <published-name>] [--repository <repository>] [--depfile] [--blobs-json] [--blobs-manifest] [--subpackages-build-manifest-path <subpackages-build-manifest-path>] package_build_manifest_path
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-o, --out</nobr> | directory to save package artifacts
+| <nobr>--api-level</nobr> | package API level
+| <nobr>--deprecated-ignore-api-level-unsupported-errors</nobr> | if true, and --api-level specifies an API level that is no longer supported, ignore the error and print a warning instead.
+| <nobr>--published-name</nobr> | name of the package
+| <nobr>--repository</nobr> | repository of the package
+| <nobr>--depfile</nobr> | produce a depfile file
+| <nobr>--blobs-json</nobr> | produce a blobs.json file
+| <nobr>--blobs-manifest</nobr> | produce a blobs.manifest file
+| <nobr>--subpackages-build-manifest-path</nobr> | path to the subpackages build manifest file
+
+
+
+
+
+
+
+
+
+
+### far
+
+Work with Fuchsia Archive Format (FAR) files
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package far [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [cat](#cat) | Dump the contents of the <far_file> entry associated with <path> to stdout
+| [create](#create) | Create a FAR file from a directory. WARNING: this will overwrite <output_file> if it exists.
+| [extract](#extract) | Extract <paths> from <far_file> to <output-dir>. WARNING: this may overwrite existing files.
+| [list](#list) | List the entries contained in a FAR file
+
+
+
+
+
+
+
+
+#### cat
+
+Dump the contents of the <far_file> entry associated with <path> to stdout
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package far cat far_file path
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+#### create
+
+Create a FAR file from a directory. WARNING: this will overwrite <output_file> if it exists.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package far create input_directory output_file
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+#### extract
+
+Extract <paths> from <far_file> to <output-dir>. WARNING: this may overwrite existing files.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package far extract [-v] [-o <output-dir>] far_file [paths...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-v, --verbose</nobr> | verbose output: print file names that were extracted
+| <nobr>-o, --output-dir</nobr> | output directory (defaults to current directory, creates the directory if it doesn't exist)
+
+
+
+
+
+
+
+
+
+
+#### list
+
+List the entries contained in a FAR file
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package far list [-l] far_file
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-l, --long-format</nobr> | show detailed information for each entry (does nothing if --machine json is specified, which shows everything)
+
+
+
+
+
+
+
+
+
+
+### file-hash
+
+Compute the merkle tree root hash of one or more files.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package file-hash [paths...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
 ## platform
 
 Manage platform build prerequisites
@@ -7714,12 +8343,12 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [create](#create) | Create a Product Bundle using the outputs of Product Assembly.
-| [download](#download) | Retrieve image data.
+| [download](#download) | Download Product Bundle from GCS.
 | [get-artifacts](#get-artifacts) | Get the paths of a group of artifacts inside a Product Bundle.
 | [get-image-path](#get-image-path) | Get the path of an image inside a Product Bundle based on type and slot.
 | [get-repository](#get-repository) | Get the info of repository inside a Product Bundle.
 | [get-version](#get-version) | Get the product version of a Product Bundle.
-| [list](#list) | Retrieve PB data.
+| [list](#list) | List all available products for a specific SDK version.
 | [lookup](#lookup) | Retrieve image data.
 | [show](#show) | Display a list of details from within a product bundle.
 
@@ -7770,7 +8399,7 @@ __Options__ | &nbsp;
 
 ### download
 
-Retrieve image data.
+Download Product Bundle from GCS.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -7783,9 +8412,9 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--force</nobr> | get the data again, even if it's already present locally.
 | <nobr>--auth</nobr> | use specific auth flow for oauth2 (see examples; default: pkce).
-| <nobr>--base-url</nobr> | where to look for product bundles manifest.
-| <nobr>--version</nobr> | filter on products of <version>.
-| <nobr>--branch</nobr> | filter on products of <branch>.
+| <nobr>--base-url</nobr> | location to look for product bundles manifest inside GCS.
+| <nobr>--version</nobr> | filter on products of <version>. The version number is in the format of `a.b.c.d`. e.g. 19.20240302.2.1. If this value is not passed in, the version will be defaulted to version of ffx tool itself.
+| <nobr>--branch</nobr> | filter on products of <branch>. The branch is either in the form of f<N> (e.g. f18) or `LATEST`. This option is exclusive with version option.
 
 
 
@@ -7793,13 +8422,26 @@ __Options__ | &nbsp;
 __Examples__
 
 
-<pre>Auth flow choices for --auth include:
-  `--auth no-auth` do not use auth.
-  `--auth pkce` to use PKCE auth flow (requires GUI browser).
-  `--auth device-experimental` to use device flow.
-  `--auth <path/to/exe>` run tool at given path which will print an access token to stdout and exit 0.
-    
-  `--auth default` let the tool decide which auth flow to use.</pre>
+<pre>Sample invocations:
+
+    // Download core.vim3 of current ffx version.
+    ffx product download core.vim3 ~/local_pb
+
+    // Download core.vim3 with version 19.20240302.2.1
+    ffx product download core.vim3 ~/local_pb --version 19.20240302.2.1
+
+    // Download core.vim3 for latest version of f18
+    ffx product download core.vim3 ~/local_pb --branch f18 --force
+
+    Auth flow choices for --auth include:
+
+      `--auth no-auth` do not use auth.
+      `--auth pkce` to use PKCE auth flow (requires GUI browser).
+      `--auth device-experimental` to use device flow.
+      `--auth <path/to/exe>` run tool at given path which will print an access
+        token to stdout and exit 0.
+      `--auth default` let the tool decide which auth flow to use.
+    </pre>
 
 
 
@@ -7907,7 +8549,7 @@ __Options__ | &nbsp;
 
 ### list
 
-Retrieve PB data.
+List all available products for a specific SDK version.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -7919,9 +8561,9 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--auth</nobr> | use specific auth flow for oauth2 (see examples; default: pkce).
-| <nobr>--base-url</nobr> | where to look for product bundles manifest.
-| <nobr>--version</nobr> | filter on products of <version>.
-| <nobr>--branch</nobr> | filter on products of <branch>.
+| <nobr>--base-url</nobr> | location to look for product bundles manifest inside GCS.
+| <nobr>--version</nobr> | filter on products of <version>. The version number is in the format of `a.b.c.d`. e.g. 19.20240302.2.1. If this value is not passed in, the version will be defaulted to version of ffx tool itself.
+| <nobr>--branch</nobr> | filter on products of <branch>. The branch is either in the form of f<N> (e.g. f18) or `LATEST`. This option is exclusive with version option.
 
 
 
@@ -7929,10 +8571,25 @@ __Options__ | &nbsp;
 __Examples__
 
 
-<pre>Auth flow choices for --auth include:
-  `--auth oob` to use Out-of-Band auth (deprecated).
-  `--auth pkce` to use PKCE auth flow (requires GUI browser).
-  `--auth <path/to/exe>` run tool at given path which will print an access token to stdout and exit 0.
+<pre>Sample invocations:
+
+    // List all product names of current ffx version.
+    ffx product list
+
+    // List all product names with version 19.20240302.2.1
+    ffx product list --version 19.20240302.2.1
+
+    // List all product names for latest version of f18
+    ffx product list --branch f18
+
+    Auth flow choices for --auth include:
+
+      `--auth no-auth` do not use auth.
+      `--auth pkce` to use PKCE auth flow (requires GUI browser).
+      `--auth device-experimental` to use device flow.
+      `--auth <path/to/exe>` run tool at given path which will print an access
+        token to stdout and exit 0.
+      `--auth default` let the tool decide which auth flow to use.
     </pre>
 
 

@@ -27,7 +27,6 @@ Package Commands:
 Repository Commands:
     publish  - publish a package to a local repository
     serve    - serve a local repository
-    expand   - (deprecated) expand an archive
 
 For help with individual commands run "pm <command> --help"
 
