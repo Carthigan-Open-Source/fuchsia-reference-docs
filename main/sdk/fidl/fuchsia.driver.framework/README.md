@@ -1012,11 +1012,14 @@ set for the default dispatcher created for the driver.</li>
             <td>
                 <code><a class='link' href='#NodePropertyDictionary'>NodePropertyDictionary</a></code>
             </td>
-            <td><p>Node properties of the node the driver is bound to. If the node is
-non-composite then the &quot;default&quot; entry will contain the node's own
-properties. If the node is a composite then there is an entry for each
-of its parents and the &quot;default&quot; entry will reference the primary
-composite parent node's properties.</p>
+            <td><p>Node properties of the node the driver is bound to.
+If the node is non-composite then the &quot;default&quot; entry will contain the
+node's own properties.
+If the node is a composite then there is an entry for each of its parents
+and the &quot;default&quot; entry will reference the primary composite parent
+node's properties. The composite parent node's properties are those that
+were provided in the composite node specification and not the original
+properties of the parent.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
 </td>
         </tr>
