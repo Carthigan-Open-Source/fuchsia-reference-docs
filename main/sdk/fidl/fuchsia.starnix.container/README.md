@@ -12,6 +12,30 @@
 *Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=32)*
 
 
+### GetJobHandle {#Controller.GetJobHandle}
+
+<p>Returns the job handle of the container.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Controller.GetJobHandle_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Controller.GetJobHandle_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Controller_GetJobHandle_Result'>Controller_GetJobHandle_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetVmoReferences {#Controller.GetVmoReferences}
 
 <p>Returns all processes that have open files that are backed by a vmo with koid.</p>
@@ -159,7 +183,7 @@ as components with the <code>starnix_container</code> runner.</p>
 ### SpawnConsoleError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SpawnConsoleError data-text="SpawnConsoleError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=63)*
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=69)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -279,6 +303,23 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### Controller_GetJobHandle_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Controller_GetJobHandle_Response data-text="Controller_GetJobHandle_Response"}
+
+
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=64)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Controller_GetJobHandle_Response.job">
+<td><h3 id="Controller_GetJobHandle_Response.job" class="add-link hide-from-toc">1</h3></td>
+            <td><code>job</code></td>
+            <td>
+                <code>handle&lt;job&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Controller_GetVmoReferences_Response  {#Controller_GetVmoReferences_Response data-text="Controller_GetVmoReferences_Response"}
 
 
@@ -344,6 +385,28 @@ Type: <code>uint32</code>
 
 
 ## **UNIONS**
+
+### Controller_GetJobHandle_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Controller_GetJobHandle_Result data-text="Controller_GetJobHandle_Result"}
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=64)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Controller_GetJobHandle_Result.response">
+<td><h3 id="Controller_GetJobHandle_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_GetJobHandle_Response'>Controller_GetJobHandle_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Controller_GetJobHandle_Result.framework_err">
+<td><h3 id="Controller_GetJobHandle_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### Controller_GetVmoReferences_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_GetVmoReferences_Result data-text="Controller_GetVmoReferences_Result"}
 *Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=58)*

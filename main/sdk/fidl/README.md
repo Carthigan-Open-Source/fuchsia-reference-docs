@@ -624,6 +624,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.starnix.runner/index">fuchsia.starnix.runner</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.sys/index">fuchsia.sys</a></td>
     <td> # Deprecation</td>
 </tr>
