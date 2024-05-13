@@ -63,7 +63,7 @@ times on this channel.</li>
 ### AddCapability {#Realm.AddCapability}
 
 <p>Add a capability to the realm.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 
 
@@ -1232,7 +1232,7 @@ be provided. For information on overrides, see
 
 *Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=337)*
 <p>A configuration capability</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1761,7 +1761,7 @@ earlier in this file is removed.</p>
             <td>
                 <code><a class='link' href='#Config'>Config</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
         </tr>
         <tr id="Capability.dictionary">
