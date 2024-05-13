@@ -4,6 +4,12 @@ The Product-provided configuration details.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="trusted_apps">
+            <td><code>trusted_apps</code></td>
+            <td><code>vector</code></td>
+            <td>Components which depend on trusted applications running in the TEE.</td>
+            <td></td>
+        </tr>
         <tr id="session_url">
             <td><code>session_url</code></td>
             <td><code>string</code></td>
