@@ -1289,8 +1289,8 @@ used by clients that require non-hermetic realms or test realms with custom runn
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=168)*
 <p>Options specifying the realm in which a test suite should be run. These options are
 used by clients that require non-hermetic realms or test realms with custom runners.
-See [https://fuchsia.dev/fuchsia-src/development/testing/components/create_test_realm?hl=en]
-and [https://fuchsia.dev/fuchsia-src/development/testing/components/test_runner_framework?hl=en#non-hermetic_tests]
+See [https://fuchsia.dev/fuchsia-src/development/testing/components/create_test_realm]
+and [https://fuchsia.dev/fuchsia-src/development/testing/components/test_runner_framework#non-hermetic_tests]
 for details.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
