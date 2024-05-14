@@ -638,11 +638,12 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
 
 ## **ENUMS**
 
-### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
+### Error [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component/error.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/error.fidl;l=7)*
+*Defined in [fuchsia.component/error.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/error.fidl;l=44)*
 <p>Standard error codes for component framework protocols.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -730,7 +731,6 @@ or one of the handles provided to the call had insufficient rights.</p>
 <td><h3 id="Error.INSTANCE_ALREADY_STARTED" class="add-link hide-from-toc">INSTANCE_ALREADY_STARTED</h3></td>
             <td><code>14</code></td>
             <td><p>The component instance has already been started.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
 </td>
         </tr>
 </table>
