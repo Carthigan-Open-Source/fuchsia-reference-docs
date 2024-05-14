@@ -17,7 +17,6 @@ IMPORTANT: Please note that pm is being sunset and will be removed.
            through ffx. Please adapt workflows accordingly.
 
 Package Commands:
-    init     - initialize a package meta directory in the standard form
     build    - perform update and seal in order
     update   - update the merkle roots in meta/contents
     seal     - seal package metadata into a meta.far
