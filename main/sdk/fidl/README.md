@@ -656,6 +656,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.test.manager/index">fuchsia.test.manager</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.testing.harness/index">fuchsia.testing.harness</a></td>
     <td></td>
 </tr>

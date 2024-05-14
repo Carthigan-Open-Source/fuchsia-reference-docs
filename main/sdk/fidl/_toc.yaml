@@ -476,6 +476,9 @@ toc:
   - title: fuchsia.test
     path: /reference/fidl/fuchsia.test
     version_added: "7"
+  - title: fuchsia.test.manager
+    path: /reference/fidl/fuchsia.test.manager
+    version_added: "16"
   - title: fuchsia.testing.harness
     path: /reference/fidl/fuchsia.testing.harness
     version_added: "20"
