@@ -49,6 +49,8 @@ toc:
   path: /reference/tools/fx/cmd/ffx.md
 - title: "fidltags"
   path: /reference/tools/fx/cmd/fidltags.md
+- title: "find-owner"
+  path: /reference/tools/fx/cmd/find-owner.md
 - title: "gce"
   path: /reference/tools/fx/cmd/gce.md
 - title: "gen-cargo"

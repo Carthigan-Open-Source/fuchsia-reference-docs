@@ -15,14 +15,14 @@ toc:
   path: /reference/tools/fx/cmd/check-goldens.md
 - title: "clang-tidy"
   path: /reference/tools/fx/cmd/clang-tidy.md
-- title: "find-owner"
-  path: /reference/tools/fx/cmd/find-owner.md
 - title: "gen-cargo"
   path: /reference/tools/fx/cmd/gen-cargo.md
 - title: "grep"
   path: /reference/tools/fx/cmd/grep.md
 - title: "lint"
   path: /reference/tools/fx/cmd/lint.md
+- title: "list-owners"
+  path: /reference/tools/fx/cmd/list-owners.md
 - title: "pending-commits"
   path: /reference/tools/fx/cmd/pending-commits.md
 - title: "rustfmt"

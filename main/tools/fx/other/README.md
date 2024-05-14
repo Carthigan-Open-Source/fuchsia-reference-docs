@@ -27,6 +27,7 @@ Command | Description
 [extract-zbi](../cmd/extract-zbi.md) | 
 [ffx](../cmd/ffx.md) | execute ffx - future fx
 [fidltags](../cmd/fidltags.md) | generate tags for .fidl files
+[find-owner](../cmd/find-owner.md) | 
 [gce](../cmd/gce.md) | Google Compute Engine commands
 [gen-cargo](../cmd/gen-cargo.md) | Runs a Rust helper script inside the fx environment
 [init-partition-tables](../cmd/init-partition-tables.md) | run bootserver for initializing partition tables
