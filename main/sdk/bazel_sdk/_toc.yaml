@@ -1,0 +1,20 @@
+toc:
+- title: Overview
+  path: /README.md
+- heading: API
+- section:
+  - title: Rules
+    section:
+    - title: fuchsia_licenses_classification
+      path: /rule_fuchsia_licenses_classification.md
+    - title: fuchsia_licenses_collection
+      path: /rule_fuchsia_licenses_collection.md
+    - title: fuchsia_licenses_notice
+      path: /rule_fuchsia_licenses_notice.md
+    - title: fuchsia_licenses_review
+      path: /rule_fuchsia_licenses_review.md
+    - title: fuchsia_licenses_spdx
+      path: /rule_fuchsia_licenses_spdx.md
+  - title: Providers
+  - title: Starlark Functions
+  - title: Repository Rules
