@@ -34,7 +34,7 @@ The [name].json has the following schema:
 | spdx_input | The target to aggregate the licenses from. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | identify_license | The location of the 'identify_license' tool from<br>https://github.com/google/licenseclassifier/tree/main/tools/identify_license<br>or a program with a similar I/O. Different organizations should configure<br>and build identify_license to match their organization OSS compliance policies. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | policy_override_rules | Condition override rule files | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
-| default_condition | The default condition for unmapped or unidentified licenses | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `""` |
+| default_condition | Deprecated | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `""` |
 | default_is_project_shipped | Whether by default OSS projects are shipped | <a href="https://bazel.build/rules/lib/toplevel/attr#bool">Boolean</a> | optional | `True` |
 | default_is_notice_shipped | Whether by default OSS notices are shipped | <a href="https://bazel.build/rules/lib/toplevel/attr#bool">Boolean</a> | optional | `True` |
 | default_is_source_code_shipped | Whether by default OSS source code is shipped | <a href="https://bazel.build/rules/lib/toplevel/attr#bool">Boolean</a> | optional | `False` |
