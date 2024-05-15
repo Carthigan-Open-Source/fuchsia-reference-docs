@@ -1,9 +1,9 @@
 # fx create-pb-zip
 
-Create pb.zip based on product\_bundles.json file. The created zip file will
+Create pb.zip suitable for flashing based on product\_bundles.json file.
 
 ```none
-default to ${pwd}/pb.zip
+The created zip file will default to ${pwd}/pb.zip
 usage: fx create-pb-zip [-o <output>]
   -o     Output location of built zip file
 ```

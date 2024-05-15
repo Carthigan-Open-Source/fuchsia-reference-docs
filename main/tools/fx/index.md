@@ -30,7 +30,7 @@ Command | Category | Description
 [cleandead-build](cmd/cleandead-build.md) | [Build](build/README.md) | Delete stale generated files and then perform a full build.
 [cmc](cmd/cmc.md) | [Build](build/README.md) | Component manifest compiler
 [cp](cmd/cp.md) | [Device management](device_management/README.md) | copy a file to/from a target device
-[create-pb-zip](cmd/create-pb-zip.md) | [Other](other/README.md) | Create pb.zip based on product\_bundles.json file. The created zip file will
+[create-pb-zip](cmd/create-pb-zip.md) | [Other](other/README.md) | Create pb.zip suitable for flashing based on product\_bundles.json file.
 [create](cmd/create.md) | [Source tree](source_tree/README.md) | Scaffold new projects
 [doc-checker](cmd/doc-checker.md) | [Code submission and review](code_submission_and_review/README.md) | Check the markdown documentation using a variety of checks.
 [exec](cmd/exec.md) | [Other](other/README.md) | read the current build config, then exec
