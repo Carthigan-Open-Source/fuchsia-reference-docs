@@ -223,6 +223,12 @@ let relative &#x3D; path.make_relative_to_dir(&quot;some/path&quot;)?; assert_eq
     <td>Diagnostics configuration options for the memory monitor configuration area.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/MemorySize">MemorySize</a></td>
+    <td>Failed to generate docs for complex MemorySize enum: b/332348955
+
+Amount of memory.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/MultizoneConfig">MultizoneConfig</a></td>
     <td>The multizone_leader settings for the platform.</td>
 </tr>

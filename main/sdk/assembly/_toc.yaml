@@ -94,7 +94,13 @@ toc:
       - title: config_type
         path: /reference/assembly/Type
     - title: kernel
-      path: /reference/assembly/PlatformKernelConfig
+      section:
+      - title: Overview
+        path: /reference/assembly/PlatformKernelConfig
+      - title: sysmem_contiguous_memory_size
+        path: /reference/assembly/MemorySize
+      - title: sysmem_protected_memory_size
+        path: /reference/assembly/MemorySize
     - title: media
       section:
       - title: Overview
