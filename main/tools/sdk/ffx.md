@@ -10224,7 +10224,7 @@ List all targets
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target list [-f <format>] [--no-ipv4] [--no-ipv6] [nodename]
+Usage:  ffx target list [-f <format>] [--no-ipv4] [--no-ipv6] [--no-probe] [--no-mdns] [--no-usb] [nodename]
 
 ```
 
@@ -10234,6 +10234,9 @@ __Options__ | &nbsp;
 | <nobr>-f, --format</nobr> | determines the output format for the list operation
 | <nobr>--no-ipv4</nobr> | do not return IPv4 addresses
 | <nobr>--no-ipv6</nobr> | do not return IPv6 addresses
+| <nobr>--no-probe</nobr> | do not connect to targets (local discovery only)
+| <nobr>--no-mdns</nobr> | do not do mDNS discovery (local discovery only)
+| <nobr>--no-usb</nobr> | do not do USB discovery (local discovery only)
 
 
 
