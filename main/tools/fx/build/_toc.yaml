@@ -33,10 +33,6 @@ toc:
   path: /reference/tools/fx/cmd/gn.md
 - title: "go"
   path: /reference/tools/fx/cmd/go.md
-- title: "goma_auth"
-  path: /reference/tools/fx/cmd/goma_auth.md
-- title: "goma_ctl"
-  path: /reference/tools/fx/cmd/goma_ctl.md
 - title: "jq5"
   path: /reference/tools/fx/cmd/jq5.md
 - title: "list-boards"

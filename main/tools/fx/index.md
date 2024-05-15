@@ -49,8 +49,6 @@ Command | Category | Description
 [get-workspace-dir](cmd/get-workspace-dir.md) | [Build](build/README.md) | print the Bazel workspace directory
 [gn](cmd/gn.md) | [Build](build/README.md) | meta-build system that generates build files for Ninja
 [go](cmd/go.md) | [Build](build/README.md) | Manage Go source code
-[goma_auth](cmd/goma_auth.md) | [Build](build/README.md) | set up authentication for the Goma distributed compilation client
-[goma_ctl](cmd/goma_ctl.md) | [Build](build/README.md) | control the local Goma distributed compilation client
 [helpdoc](cmd/helpdoc.md) | [Documentation](documentation/README.md) | create markdown docs for fx subcommands
 [host-tool](cmd/host-tool.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | run a host tool produced by the build
 [is-package-server-running](cmd/is-package-server-running.md) | [Software delivery](software_delivery/README.md) | check if the package server is running
@@ -164,7 +162,7 @@ Command | Category | Description
 [gerrit-split-cl](cmd/gerrit-split-cl.md) | [Code submission and review](code_submission_and_review/README.md) | Submits chains of CLs to Gerrit
 [gerrit-submit](cmd/gerrit-submit.md) | [Code submission and review](code_submission_and_review/README.md) | Submits chains of CLs to Gerrit
 [gnu](cmd/gnu.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Provides a shortcut to the prebuilt GNU diagnostic tools
-[goma](cmd/goma.md) | [Build](build/README.md) | manage Goma distributed compilation client
+[goma](cmd/goma.md) | [Build](build/README.md) | manage distributed compilation client (deprecated)
 [grep](cmd/grep.md) | [Source tree](source_tree/README.md) | print lines in the Fuchsia sources matching the given pattern
 [init-partition-tables](cmd/init-partition-tables.md) | [Other](other/README.md) | run bootserver for initializing partition tables
 [iquery](cmd/iquery.md) | [Other](other/README.md) | 
