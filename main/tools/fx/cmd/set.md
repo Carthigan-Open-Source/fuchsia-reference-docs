@@ -22,8 +22,6 @@ This command stores the location of the build directory in the //.fx-build-dir
 file, which causes subsequent `fx` commands to use that build directory. Use
 `fx use` to switch build directories.
 
-Ensures Goma is ready (if Goma is enabled).
-
 This is a wrapper around running `gn gen --check=system BUILD_DIR --args ...`.
 If GN fails with an error, `fx set` does not change anything.
 
@@ -49,10 +47,6 @@ optional arguments:
   --fuzz-with           Pass a sanitizer name, e.g. "--fuzz-with asan" to
                         enable ALL supporting fuzzers.  Use --variant for
                         individual fuzzers, e.g. "--variant asan-fuzzer/foo".
-  --goma|--no-goma      Whether to use the goma service during the build. Goma
-                        attempts to make builds faster using remote build
-                        servers. Defaults to false. Deprecated and replaced
-                        with --[no-]cxx-rbe.
   --cxx-rbe             If set, use reclient (RBE) to remotely compile and
                         cache C++ targets.
                         Default: enabled on linux-x64, disabled elsewhere.
@@ -73,7 +67,6 @@ optional arguments:
                         file is given as the first argument to the script.
                         The script may be a path or a gn label.
   --netboot             Ensure that a network ramboot image is always built.
-  --no-ensure-goma      Skip ensuring that goma is started when using goma.
   --release             an alias for "--args=is_debug=false"
   --variant             Selects which runtime variant to use (e.g., asan) by
                         passing a `select_variant=[VARIANT*,...]` argument
