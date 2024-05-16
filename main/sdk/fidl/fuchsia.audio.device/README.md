@@ -225,9 +225,11 @@ by <code>element_id</code>.</p>
 
 ### SetElementState {#Control.SetElementState}
 
-<p>Controls a processing element using a unique id returned by <code>GetElements</code>.
-Returns <code>ZX_ERR_INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
-by <code>GetElements</code> or the type of <code>TypeSpecificElementState</code> does not
+<p>Controls a processing element using a unique ElementId returned by <code>GetElements</code>.
+Note that <code>SettableElementState</code> is a subset of <code>ElementState</code>, because some fields returned
+from <code>WatchElementState</code> (e.g. <code>latency</code>) can only be observed (not set) by the client.</p>
+<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
+by <code>GetElements</code> or the type of <code>SettableTypeSpecificElementState</code> does not
 match the <code>ElementType</code> of the processing element returned by
 <code>GetElements</code> for this id.
 The driver may return <code>ZX_ERR_INVALID_ARGS</code> if the <code>state</code> values are invalid, i.e. any
@@ -249,6 +251,7 @@ required, then <code>SetElementState</code> must return <code>ZX_ERR_BAD_STATE</
 close the protocol channel such that the protocol negotiations are started over.
 The client then must make the <code>SetElementState</code> call that returned
 <code>ZX_ERR_BAD_STATE</code> before any non-<code>SignalProcessing</code> protocol calls.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 
 
@@ -265,7 +268,7 @@ The client then must make the <code>SetElementState</code> call that returned
         <tr>
             <td><code>state</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#ElementState'>ElementState</a></code>
+                <code><a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#SettableElementState'>SettableElementState</a></code>
             </td>
         </tr>
 </table>
@@ -357,12 +360,12 @@ the driver state. See <code>SetElementState</code> for further discussion.</p>
 
 ### WatchElementState {#Control.WatchElementState}
 
-<p>Get the processing element state via a hanging get. For a given <code>processing_element_id</code>,
-the driver will reply to the first <code>WatchElementState</code> sent by the client.
-The driver will not respond to subsequent client <code>WatchElementState</code> calls for a
-given <code>processing_element_id</code> until any field of the <code>Element</code> table
-changes from what was most recently reported for that <code>processing_element_id</code>.
-The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
+<p>Get the processing element state via a hanging get.
+For a given <code>processing_element_id</code>, the driver will reply to the first <code>WatchElementState</code>
+sent by the client. The driver will not respond to subsequent client <code>WatchElementState</code>
+calls for a given <code>processing_element_id</code> until any field of the <code>Element</code> table changes
+from what was most recently reported for that <code>processing_element_id</code>.</p>
+<p>The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
 method is called again while there is already a pending <code>WatchElementState</code> for this client
 and processing_element_id.</p>
 
@@ -548,12 +551,12 @@ more topologies.</p>
 
 ### WatchElementState {#Observer.WatchElementState}
 
-<p>Get the processing element state via a hanging get. For a given <code>processing_element_id</code>,
-the driver will reply to the first <code>WatchElementState</code> sent by the client.
-The driver will not respond to subsequent client <code>WatchElementState</code> calls for a
-given <code>processing_element_id</code> until any field of the <code>Element</code> table
-changes from what was most recently reported for that <code>processing_element_id</code>.
-The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
+<p>Get the processing element state via a hanging get.
+For a given <code>processing_element_id</code>, the driver will reply to the first <code>WatchElementState</code>
+sent by the client. The driver will not respond to subsequent client <code>WatchElementState</code>
+calls for a given <code>processing_element_id</code> until any field of the <code>Element</code> table changes
+from what was most recently reported for that <code>processing_element_id</code>.</p>
+<p>The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
 method is called again while there is already a pending <code>WatchElementState</code> for this client
 and processing_element_id.</p>
 

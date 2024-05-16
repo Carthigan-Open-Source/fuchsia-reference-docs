@@ -44,7 +44,7 @@ improved clarity.</p>
 
 
 ## Reader {#Reader}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=374)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=467)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_signal_processing">[Signal Processing Interface]</a>.</p>
 
@@ -105,12 +105,12 @@ more topologies.</p>
 
 ### WatchElementState {#Reader.WatchElementState}
 
-<p>Get the processing element state via a hanging get. For a given <code>processing_element_id</code>,
-the driver will reply to the first <code>WatchElementState</code> sent by the client.
-The driver will not respond to subsequent client <code>WatchElementState</code> calls for a
-given <code>processing_element_id</code> until any field of the <code>Element</code> table
-changes from what was most recently reported for that <code>processing_element_id</code>.
-The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
+<p>Get the processing element state via a hanging get.
+For a given <code>processing_element_id</code>, the driver will reply to the first <code>WatchElementState</code>
+sent by the client. The driver will not respond to subsequent client <code>WatchElementState</code>
+calls for a given <code>processing_element_id</code> until any field of the <code>Element</code> table changes
+from what was most recently reported for that <code>processing_element_id</code>.</p>
+<p>The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
 method is called again while there is already a pending <code>WatchElementState</code> for this client
 and processing_element_id.</p>
 
@@ -171,7 +171,7 @@ method is called again while there is already a pending <code>WatchTopology</cod
 </table>
 
 ## SignalProcessing {#SignalProcessing}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=321)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=378)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_signal_processing">[Signal Processing Interface]</a>.</p>
 
@@ -232,9 +232,11 @@ more topologies.</p>
 
 ### SetElementState {#SignalProcessing.SetElementState}
 
-<p>Controls a processing element using a unique id returned by <code>GetElements</code>.
-Returns <code>ZX_ERR_INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
-by <code>GetElements</code> or the type of <code>TypeSpecificElementState</code> does not
+<p>Controls a processing element using a unique ElementId returned by <code>GetElements</code>.
+Note that <code>SettableElementState</code> is a subset of <code>ElementState</code>, because some fields returned
+from <code>WatchElementState</code> (e.g. <code>latency</code>) can only be observed (not set) by the client.</p>
+<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
+by <code>GetElements</code> or the type of <code>SettableTypeSpecificElementState</code> does not
 match the <code>ElementType</code> of the processing element returned by
 <code>GetElements</code> for this id.
 The driver may return <code>ZX_ERR_INVALID_ARGS</code> if the <code>state</code> values are invalid, i.e. any
@@ -256,6 +258,7 @@ required, then <code>SetElementState</code> must return <code>ZX_ERR_BAD_STATE</
 close the protocol channel such that the protocol negotiations are started over.
 The client then must make the <code>SetElementState</code> call that returned
 <code>ZX_ERR_BAD_STATE</code> before any non-<code>SignalProcessing</code> protocol calls.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 
 
@@ -272,7 +275,7 @@ The client then must make the <code>SetElementState</code> call that returned
         <tr>
             <td><code>state</code></td>
             <td>
-                <code><a class='link' href='#ElementState'>ElementState</a></code>
+                <code><a class='link' href='#SettableElementState'>SettableElementState</a></code>
             </td>
         </tr>
 </table>
@@ -332,12 +335,12 @@ the driver state. See <code>SetElementState</code> for further discussion.</p>
 
 ### WatchElementState {#SignalProcessing.WatchElementState}
 
-<p>Get the processing element state via a hanging get. For a given <code>processing_element_id</code>,
-the driver will reply to the first <code>WatchElementState</code> sent by the client.
-The driver will not respond to subsequent client <code>WatchElementState</code> calls for a
-given <code>processing_element_id</code> until any field of the <code>Element</code> table
-changes from what was most recently reported for that <code>processing_element_id</code>.
-The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
+<p>Get the processing element state via a hanging get.
+For a given <code>processing_element_id</code>, the driver will reply to the first <code>WatchElementState</code>
+sent by the client. The driver will not respond to subsequent client <code>WatchElementState</code>
+calls for a given <code>processing_element_id</code> until any field of the <code>Element</code> table changes
+from what was most recently reported for that <code>processing_element_id</code>.</p>
+<p>The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
 method is called again while there is already a pending <code>WatchElementState</code> for this client
 and processing_element_id.</p>
 
@@ -401,7 +404,7 @@ method is called again while there is already a pending <code>WatchTopology</cod
 ## **STRUCTS**
 
 ### EdgePair  {#EdgePair data-text="EdgePair"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=298)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=355)*
 <p>Edge pairs between processing elements used to define ordering in processing elements
 arrangements.</p>
 
@@ -426,7 +429,7 @@ arrangements.</p>
 </table>
 
 ### Reader_GetElements_Response  {#Reader_GetElements_Response data-text="Reader_GetElements_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=377)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=470)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -441,7 +444,7 @@ arrangements.</p>
 </table>
 
 ### Reader_GetTopologies_Response  {#Reader_GetTopologies_Response data-text="Reader_GetTopologies_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=403)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=497)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -456,12 +459,12 @@ arrangements.</p>
 </table>
 
 ### SignalProcessing_SetElementState_Response  {#SignalProcessing_SetElementState_Response data-text="SignalProcessing_SetElementState_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=354)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=447)*
 
 &lt;EMPTY&gt;
 
 ### SignalProcessing_SetTopology_Response  {#SignalProcessing_SetTopology_Response data-text="SignalProcessing_SetTopology_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=369)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=462)*
 
 &lt;EMPTY&gt;
 
@@ -1182,9 +1185,8 @@ fields that are not present in <code>SettableElementState</code>, since they can
             </td>
             <td><p>If included, type-specific state parameters for the processing element.</p>
 <p>If this processing element is disabled and its type-specific state is provided, then the
-type-specific state is only informational, for instance if a <code>SetElementState</code> enables a
-disabled processing element providing a <code>TypeSpecificElementState</code>, then any previous
-informational <code>TypeSpecificElementState</code> is superceded.</p>
+type-specific state is only informational (e.g. the state of a stopped element, if it were
+to be re-started without also providing additional superceding state information).</p>
 <p>Optional.</p>
 </td>
         </tr>
@@ -1194,7 +1196,7 @@ informational <code>TypeSpecificElementState</code> is superceded.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Process element enable/disable state. Optional. By default processing elements are enabled.
+            <td><p>Process element enable/disable state. By default processing elements are enabled.
 If the corresponding <code>Element</code> returned <code>can_disable</code> equals to <code>false</code>, then
 this field can't be set to <code>false</code>.
 If <code>enabled</code> is not included, then <code>state</code> must be included if and only if the processing
@@ -1238,9 +1240,7 @@ the latency can't be set by a client, it can only provided by the server in a
             </td>
             <td><p>The started/stopped state for this processing element.
 If true, the hardware associated with the element is started. If false, stopped.</p>
-<p>By default processing elements are started.
-If the corresponding <code>Element</code> returned <code>can_stop</code> equals to <code>false</code>, then
-this field can't be set to <code>false</code>.</p>
+<p>By default processing elements are started.</p>
 <p>A stopped processing element does not provide its abstracted functionality.
 Specifically, no audio data flows through a stopped element.</p>
 <p>Required.</p>
@@ -1269,15 +1269,13 @@ this field can't be set to <code>true</code>.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
-            <td><p>If included, the driver's best estimate of the amount of time (in nanoseconds) it takes
-the element hardware to get into fully operational mode after <code>started</code> has changed from
-false to true.</p>
-<p>This field should not be present in a <code>SetElementState</code> <code>state</code> since the <code>turn_on_delay</code>
-can't be set by a client. It may be provided by the server in a <code>WatchElementState</code> reply.</p>
-<p>It may take some time for the hardware to get into fully operational mode, for example due
-a power state change. This delay must be taken into account if not getting the initial audio
-samples played or captured is not acceptable.
-If not included <code>turn_on_delay</code> is unknown.</p>
+            <td><p>If included, the driver's best estimate of the amount of time it takes the element's
+hardware to enter a fully operational mode after <code>started</code> has changed from false to true.
+Hardware may require some duration to get into a fully operational mode after a change in
+power state, for example.</p>
+<p>If this delay is not taken into account, then the initial frames of an audio stream may be
+lost while an audio element is powering up.
+If not included, <code>turn_on_delay</code> is unknown.</p>
 <p>Optional.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
@@ -1288,15 +1286,13 @@ If not included <code>turn_on_delay</code> is unknown.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
-            <td><p>If included, the driver's best estimate of the amount of time (in nanoseconds) it takes
-the element hardware to get into fully disabled mode after the <code>ElementState</code> has
-changed <code>started</code> from true to false.</p>
-<p>This field should not be present in a <code>SetElementState</code> <code>state</code> since the <code>turn_off_delay</code>
-can't be set by a client. It may be provided by the server in a <code>WatchElementState</code> reply.</p>
-<p>It may take some time for the hardware to get into fully disabled mode, for example due to
-a power state change. This delay must be taken into account if audio processing of audio
-samples after disabling a processing element is not acceptable.
-If not included, the turn off delay is unknown.</p>
+            <td><p>If included, the driver's best estimate of the amount of time it takes the element's
+hardware to enter a fully disabled mode after  <code>started</code> has changed from true to false.
+Hardware may require some duration to get into a fully stopped state after a change in
+power state, for example.</p>
+<p>If this delay is not taken into account, more frames will be emitted/captured than a
+client may realize, specifically when elements are powering down.
+If not included, <code>turn_off_delay</code> is unknown.</p>
 <p>Optional.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
@@ -1711,10 +1707,79 @@ Cannot be negative.</p>
         </tr>
 </table>
 
+### SettableElementState  {#SettableElementState data-text="SettableElementState"}
+
+
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=308)*
+<p>Processing element state that can be set by clients.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SettableElementState.type_specific">
+<td><h3 id="SettableElementState.type_specific" class="add-link hide-from-toc">1</h3></td>
+            <td><code>type_specific</code></td>
+            <td>
+                <code><a class='link' href='#SettableTypeSpecificElementState'>SettableTypeSpecificElementState</a></code>
+            </td>
+            <td><p>Type-specific state parameters for the processing element.</p>
+<p>If this processing element is disabled and its type-specific state is provided, then the
+type-specific state is only informational, for instance if a <code>SetElementState</code> enables a
+disabled processing element providing a <code>SettableTypeSpecificElementState</code>, then any
+previous informational <code>SettableTypeSpecificElementState</code> is superceded.</p>
+<p>If not set, then the element's previous <code>type_specific</code> state will be unchanged.</p>
+<p>Optional for Dynamics, Equalizer, Gain and VendorSpecific types.
+Invalid if included for any other element type.</p>
+</td>
+        </tr>
+        <tr id="SettableElementState.vendor_specific_data">
+<td><h3 id="SettableElementState.vendor_specific_data" class="add-link hide-from-toc">2</h3></td>
+            <td><code>vendor_specific_data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[4096]</code>
+            </td>
+            <td><p>If included, an opaque object of octets for exchanging vendor specific information.
+This can send vendor-specific data to any element, not just the VendorSpecific type.</p>
+<p>Optional.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="SettableElementState.started">
+<td><h3 id="SettableElementState.started" class="add-link hide-from-toc">3</h3></td>
+            <td><code>started</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether to start this processing element (or to stop it, if false).
+A stopped processing element does not provide its abstracted functionality.
+Specifically, no audio data flows through a stopped element.</p>
+<p>If the corresponding <code>Element</code> returned <code>can_stop</code> equals to <code>false</code>, then this field
+must not be set to <code>false</code>.
+If not set, then the element's previous <code>started</code> state will be unchanged.</p>
+<p>Optional.</p>
+</td>
+        </tr>
+        <tr id="SettableElementState.bypassed">
+<td><h3 id="SettableElementState.bypassed" class="add-link hide-from-toc">4</h3></td>
+            <td><code>bypassed</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether to bypass this processing element (or to enable/&quot;unbypass&quot; it, if false).
+A bypassed element does not affect the flow of audio through the topology.
+Specifically, audio flows through the element without any change.</p>
+<p>If the corresponding <code>Element</code> contains a <code>can_bypass</code> of <code>false</code>, then this field
+must not be set to <code>true</code>.
+If not set, then the element's previous <code>bypassed</code> state will be unchanged.</p>
+<p>Optional.</p>
+</td>
+        </tr>
+</table>
+
 ### Topology  {#Topology data-text="Topology"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=304)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=361)*
 <p>A <code>Topology</code> specifies one way processing elements are arranged within the hardware.</p>
 
 <table>
@@ -1793,7 +1858,7 @@ To define multiple possible pipelines, return more <code>Topology</code> entries
 </table>
 
 ### Reader_GetElements_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reader_GetElements_Result data-text="Reader_GetElements_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=377)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=470)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Reader_GetElements_Result.response">
@@ -1815,7 +1880,7 @@ To define multiple possible pipelines, return more <code>Topology</code> entries
 </table>
 
 ### Reader_GetTopologies_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reader_GetTopologies_Result data-text="Reader_GetTopologies_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=403)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=497)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Reader_GetTopologies_Result.response">
@@ -1836,8 +1901,51 @@ To define multiple possible pipelines, return more <code>Topology</code> entries
         </tr>
 </table>
 
+### SettableTypeSpecificElementState [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SettableTypeSpecificElementState data-text="SettableTypeSpecificElementState"}
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=292)*
+<p>Type-specific processing element state that can be set by clients.
+The type of processing element control is defined by the type of parameters provided in this
+union. Must match the type returned in the corresponding <code>ElementType</code> entry in the
+corresponding <code>Element</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="SettableTypeSpecificElementState.vendor_specific">
+<td><h3 id="SettableTypeSpecificElementState.vendor_specific" class="add-link hide-from-toc">1</h3></td>
+            <td><code>vendor_specific</code></td>
+            <td>
+                <code><a class='link' href='#VendorSpecificState'>VendorSpecificState</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SettableTypeSpecificElementState.gain">
+<td><h3 id="SettableTypeSpecificElementState.gain" class="add-link hide-from-toc">2</h3></td>
+            <td><code>gain</code></td>
+            <td>
+                <code><a class='link' href='#GainElementState'>GainElementState</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SettableTypeSpecificElementState.equalizer">
+<td><h3 id="SettableTypeSpecificElementState.equalizer" class="add-link hide-from-toc">3</h3></td>
+            <td><code>equalizer</code></td>
+            <td>
+                <code><a class='link' href='#EqualizerElementState'>EqualizerElementState</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SettableTypeSpecificElementState.dynamics">
+<td><h3 id="SettableTypeSpecificElementState.dynamics" class="add-link hide-from-toc">4</h3></td>
+            <td><code>dynamics</code></td>
+            <td>
+                <code><a class='link' href='#DynamicsElementState'>DynamicsElementState</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### SignalProcessing_SetElementState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_SetElementState_Result data-text="SignalProcessing_SetElementState_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=354)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=447)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SignalProcessing_SetElementState_Result.response">
@@ -1859,7 +1967,7 @@ To define multiple possible pipelines, return more <code>Topology</code> entries
 </table>
 
 ### SignalProcessing_SetTopology_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_SetTopology_Result data-text="SignalProcessing_SetTopology_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=369)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=462)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SignalProcessing_SetTopology_Result.response">
