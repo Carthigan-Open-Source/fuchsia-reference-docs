@@ -123,7 +123,7 @@ this message allows the library to still accept the sysmem(1) Allocator
 temporarily.</p>
 <p>The info set via <code>SetDebugClientInfo</code> (if any) is copied to the sysmem2
 <code>Allocator</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 
 
