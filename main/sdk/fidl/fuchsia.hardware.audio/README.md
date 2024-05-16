@@ -354,16 +354,15 @@ generic and provides more flexible routing within audio subsystems. Also see
 
 ### CreateRingBuffer {#Composite.CreateRingBuffer}
 
-<p><code>CreateRingBuffer</code> is sent by clients to select a ring buffer format for the
-<code>RING_BUFFER</code> <code>ENDPOINT</code> type processing element specified by <code>processing_element_id</code>.
-The format is based on information that the driver provides in <code>GetRingBufferFormats</code>,
-what is supported by the client, and any other requirement.
-The returned <code>ring_buffer</code> channel is used to access and control the audio buffer provided
-by the driver.
+<p><code>CreateRingBuffer</code> is sent by clients to select a ring buffer format for the <code>RING_BUFFER</code>
+processing element specified by <code>processing_element_id</code>. The format is based on information
+that the driver provides in <code>GetRingBufferFormats</code>, what is supported by the client, and
+any other requirement. The returned <code>ring_buffer</code> channel is used to access and control the
+audio buffer provided by the driver.
 Returns <code>INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
 by <code>GetElements</code>.
 Returns <code>WRONG_TYPE</code> if the <code>ElementType</code> of the element represented by the id is not
-<code>ENDPOINT</code> with <code>EndpointType</code> <code>RING_BUFFER</code>.</p>
+<code>RING_BUFFER</code>.</p>
 
 
 
@@ -406,15 +405,15 @@ Returns <code>WRONG_TYPE</code> if the <code>ElementType</code> of the element r
 
 ### GetDaiFormats {#Composite.GetDaiFormats}
 
-<p>Retrieves the DAI formats supported by a <code>DAI_INTERCONNECT</code> <code>ENDPOINT</code> type processing
-element in the topology supported by this driver as returned by <code>GetElements</code> from
+<p>Retrieves the DAI formats supported by a <code>DAI_INTERCONNECT</code> processing element
+in the topology supported by this driver as returned by <code>GetElements</code> from
 fuchsia.hardware.audio.signalprocessing.
 Returns <code>SHOULD_WAIT</code> if the DAI formats are not available at the time, the client
 may retry at a later time.
 Returns <code>INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
 by <code>GetElements</code>.
 Returns <code>WRONG_TYPE</code> if the <code>ElementType</code> of the element represented by the id is not
-<code>ENDPOINT</code> with <code>EndpointType</code> <code>DAI_INTERCONNECT</code>.
+<code>DAI_INTERCONNECT</code>.
 Retrieving multiple <code>DaiSupportedFormats</code> allows for cases where exclusive combinations of
 the parameters in SupportedFormats may be supported.</p>
 
@@ -494,15 +493,15 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 
 ### GetRingBufferFormats {#Composite.GetRingBufferFormats}
 
-<p>Retrieves the ring buffer formats supported by a <code>RING_BUFFER</code> <code>ENDPOINT</code> type processing
-element in the topology supported by this driver as returned by <code>GetElements</code> from
+<p>Retrieves the ring buffer formats supported by a <code>RING_BUFFER</code> processing element
+in the topology supported by this driver as returned by <code>GetElements</code> from
 fuchsia.hardware.audio.signalprocessing.
 Returns <code>SHOULD_WAIT</code> if the ring buffer formats are not available at the time, the
 client may retry at a later time.
 Returns <code>INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
 by <code>GetElements</code>.
 Returns <code>WRONG_TYPE</code> if the <code>ElementType</code> of the element represented by the id is not
-<code>ENDPOINT</code> with <code>EndpointType</code> <code>RING_BUFFER</code>.
+<code>RING_BUFFER</code>.
 Retrieving multiple <code>SupportedFormats</code> allows for cases where exclusive combinations of
 the parameters in <code>SupportedFormats</code> may be supported.</p>
 
@@ -565,13 +564,13 @@ the protocol channel, in this case the client may obtain a new protocol channel 
 ### SetDaiFormat {#Composite.SetDaiFormat}
 
 <p><code>SetDaiFormat</code> is sent by clients to select a DAI format for the <code>DAI_INTERCONNECT</code>
-<code>ENDPOINT</code> type processing element specified by <code>processing_element_id</code>.
-The format is based on information that the driver provides in <code>GetDaiFormats</code>, what is
-supported by the client, and any other requirement.
+processing element specified by <code>processing_element_id</code>. The format is based on information
+that the driver provides in <code>GetDaiFormats</code>, what is supported by the client, and any other
+requirement.
 Returns <code>INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
 by <code>GetElements</code>.
 Returns <code>WRONG_TYPE</code> if the <code>ElementType</code> of the element represented by the id is not
-<code>ENDPOINT</code> with <code>EndpointType</code> <code>DAI_INTERCONNECT</code>.</p>
+<code>DAI_INTERCONNECT</code>.</p>
 
 
 
@@ -1457,12 +1456,12 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### Composite_CreateRingBuffer_Response  {#Composite_CreateRingBuffer_Response data-text="Composite_CreateRingBuffer_Response"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=131)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=130)*
 
 &lt;EMPTY&gt;
 
 ### Composite_GetDaiFormats_Response  {#Composite_GetDaiFormats_Response data-text="Composite_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=146)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=145)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1497,7 +1496,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 &lt;EMPTY&gt;
 
 ### Composite_SetDaiFormat_Response  {#Composite_SetDaiFormat_Response data-text="Composite_SetDaiFormat_Response"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=161)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=160)*
 
 &lt;EMPTY&gt;
 
@@ -3084,7 +3083,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Composite_CreateRingBuffer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_CreateRingBuffer_Result data-text="Composite_CreateRingBuffer_Result"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=131)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=130)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Composite_CreateRingBuffer_Result.response">
@@ -3106,7 +3105,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Composite_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_GetDaiFormats_Result data-text="Composite_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=146)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=145)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Composite_GetDaiFormats_Result.response">
@@ -3172,7 +3171,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Composite_SetDaiFormat_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_SetDaiFormat_Result data-text="Composite_SetDaiFormat_Result"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=161)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=160)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Composite_SetDaiFormat_Result.response">
@@ -3555,11 +3554,11 @@ notification updates to recover the hardware's clock.</p>
 </table>
 ### DeviceService {#DeviceService data-text="DeviceService"}
 
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=165)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=164)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=166">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=165">device</a></td>
             <td>
                 <code>fuchsia.hardware.audio/Composite</code>
             </td>
