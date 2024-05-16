@@ -20,7 +20,6 @@ Package Commands:
     build    - perform update and seal in order
     update   - update the merkle roots in meta/contents
     seal     - seal package metadata into a meta.far
-    verify   - verify metadata
     archive  - construct a single .far representation of the package
 
 Repository Commands:

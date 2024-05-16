@@ -12,7 +12,7 @@ Fuchsia's developer tool
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [--schema] [--stamp <stamp>] [-t <target>] [-T <timeout>] [-l <log-level>] [--isolate-dir <isolate-dir>] [-v] [-o <log-output>] [subcommand...]
+Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [--schema] [--stamp <stamp>] [-t <target>] [--timeout <timeout>] [-l <log-level>] [--isolate-dir <isolate-dir>] [-v] [-o <log-output>] [subcommand...]
 
 ```
 
@@ -25,7 +25,7 @@ __Options__ | &nbsp;
 | <nobr>--schema</nobr> | produce the JSON schema for the MachineWriter output. The `--machine` option is required when producing the schema.
 | <nobr>--stamp</nobr> | create a stamp file at the given path containing the exit code
 | <nobr>-t, --target</nobr> | apply operations across single or multiple targets
-| <nobr>-T, --timeout</nobr> | override default proxy timeout
+| <nobr>--timeout</nobr> | override default proxy timeout (default is 1 second)
 | <nobr>-l, --log-level</nobr> | sets the log level for ffx output (default = Info). Other possible values are Info, Error, Warn, and Trace. Can be persisted via log.level config setting.
 | <nobr>--isolate-dir</nobr> | turn on isolation mode using the given directory to isolate all config and socket files into the specified directory. This overrides the FFX_ISOLATE_DIR env variable, which can also put ffx into this mode.
 | <nobr>-v, --verbose</nobr> | logs ffx output to stdio according to log level
