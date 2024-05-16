@@ -687,16 +687,6 @@ drivers_documentation:
 - areas:
   - Block
   - Storage
-  families: []
-  manufacturer: AMLogic
-  models: []
-  name: aml-sdmmc-no-banjo
-  path: //src/devices/block/drivers/aml-sdmmc
-  short_description: AMLogic SDMMC block driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
   families:
   - generic
   manufacturer: ''
