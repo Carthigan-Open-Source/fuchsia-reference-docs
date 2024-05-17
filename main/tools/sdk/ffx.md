@@ -8102,7 +8102,7 @@ Builds a package.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx package build [-o <out>] --api-level <api-level> [--deprecated-ignore-api-level-unsupported-errors] [--published-name <published-name>] [--repository <repository>] [--depfile] [--blobs-json] [--blobs-manifest] [--subpackages-build-manifest-path <subpackages-build-manifest-path>] package_build_manifest_path
+Usage:  ffx package build [-o <out>] --api-level <api-level> [--published-name <published-name>] [--repository <repository>] [--depfile] [--blobs-json] [--blobs-manifest] [--subpackages-build-manifest-path <subpackages-build-manifest-path>] package_build_manifest_path
 
 ```
 
@@ -8111,7 +8111,6 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-o, --out</nobr> | directory to save package artifacts
 | <nobr>--api-level</nobr> | package API level
-| <nobr>--deprecated-ignore-api-level-unsupported-errors</nobr> | if true, and --api-level specifies an API level that is no longer supported, ignore the error and print a warning instead.
 | <nobr>--published-name</nobr> | name of the package
 | <nobr>--repository</nobr> | repository of the package
 | <nobr>--depfile</nobr> | produce a depfile file
