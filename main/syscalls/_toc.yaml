@@ -175,6 +175,8 @@ toc:
   section:
   - title: "zx_port_cancel"
     path: /reference/syscalls/port_cancel.md
+  - title: "zx_port_cancel_key"
+    path: /reference/syscalls/port_cancel_key.md
   - title: "zx_port_create"
     path: /reference/syscalls/port_create.md
   - title: "zx_port_queue"

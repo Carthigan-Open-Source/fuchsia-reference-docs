@@ -117,6 +117,7 @@
 ## Ports
 
 * [port_cancel](port_cancel.md) - Cancels async port notifications on an object.
+* [port_cancel_key](port_cancel_key.md) - Cancels all async port notifications matching a key.
 * [port_create](port_create.md) - Create an IO port.
 * [port_queue](port_queue.md) - Queue a packet to a port.
 * [port_wait](port_wait.md) - Wait for a packet arrival in a port.
