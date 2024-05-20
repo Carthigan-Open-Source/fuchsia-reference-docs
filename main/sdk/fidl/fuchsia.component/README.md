@@ -153,8 +153,9 @@ currently running.</p>
 </table>
 
 ## EventStream {#EventStream}
-*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=195)*
-<p>Listener for events on the component hierarchy.</p>
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=196)*
+<p>Listener for events on the component hierarchy.
+Can't be used outside of the platform.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
 
