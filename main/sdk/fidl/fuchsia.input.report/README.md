@@ -245,53 +245,6 @@ again will return ZX_ERR_ALREADY_BOUND.</p>
         </tr>
 </table>
 
-### DeviceInfo  {#DeviceInfo data-text="DeviceInfo"}
-*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=14)*
-<p>DeviceInfo provides more information about the device and lets a client
-distinguish between devices (e.g between two touchscreens that come from
-different vendors). If the device is a HID device, then the id information
-will come from the device itself. Other, non-HID devices may assign the
-ids in the driver, so it will be the driver author's responsibility to
-assign sensible ids.</p>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="DeviceInfo.vendor_id">
-            <td><code>vendor_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="DeviceInfo.product_id">
-            <td><code>product_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="DeviceInfo.version">
-            <td><code>version</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="DeviceInfo.polling_rate">
-            <td><code>polling_rate</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
-            </td>
-            <td><p>polling rate if applicable in usec</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### InputDevice_GetFeatureReport_Response  {#InputDevice_GetFeatureReport_Response data-text="InputDevice_GetFeatureReport_Response"}
 *Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=60)*
 
@@ -1141,22 +1094,13 @@ intended and valid (e.g. a pointing touch)</p>
 ### DeviceDescriptor  {#DeviceDescriptor data-text="DeviceDescriptor"}
 
 
-*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=27)*
+*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=38)*
 <p><code>DeviceDescriptor</code> describes a physical input device. Some physical devices may
 send multiple types of reports (E.g: a physical touchscreen can send touch and
 stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="DeviceDescriptor.device_info">
-<td><h3 id="DeviceDescriptor.device_info" class="add-link hide-from-toc">1</h3></td>
-            <td><code>device_info</code></td>
-            <td>
-                <code><a class='link' href='#DeviceInfo'>DeviceInfo</a></code>
-            </td>
-            <td><p><code>device_info</code> should always be present to help distinguish between physical devices.</p>
-</td>
-        </tr>
         <tr id="DeviceDescriptor.mouse">
 <td><h3 id="DeviceDescriptor.mouse" class="add-link hide-from-toc">2</h3></td>
             <td><code>mouse</code></td>
@@ -1203,6 +1147,65 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
             <td><p>When <code>consumer_control</code> is present the device has a ConsumerControl
 device.</p>
 </td>
+        </tr>
+        <tr id="DeviceDescriptor.device_information">
+<td><h3 id="DeviceDescriptor.device_information" class="add-link hide-from-toc">7</h3></td>
+            <td><code>device_information</code></td>
+            <td>
+                <code><a class='link' href='#DeviceInformation'>DeviceInformation</a></code>
+            </td>
+            <td><p><code>device_information</code> should always be present to help distinguish
+between physical devices.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
+</td>
+        </tr>
+</table>
+
+### DeviceInformation  {#DeviceInformation data-text="DeviceInformation"}
+
+
+*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=28)*
+<p>DeviceInformation provides more information about the device and lets a
+client distinguish between devices (e.g between two touchscreens that come
+from different vendors). If the device is a HID device, then the id
+information will come from the device itself. Other, non-HID devices may
+assign the ids in the driver, so it will be the driver author's
+responsibility to assign sensible ids.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DeviceInformation.vendor_id">
+<td><h3 id="DeviceInformation.vendor_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>vendor_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DeviceInformation.product_id">
+<td><h3 id="DeviceInformation.product_id" class="add-link hide-from-toc">2</h3></td>
+            <td><code>product_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DeviceInformation.version">
+<td><h3 id="DeviceInformation.version" class="add-link hide-from-toc">3</h3></td>
+            <td><code>version</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DeviceInformation.polling_rate">
+<td><h3 id="DeviceInformation.polling_rate" class="add-link hide-from-toc">4</h3></td>
+            <td><code>polling_rate</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
@@ -1598,7 +1601,7 @@ The main use of position is from virtual mice like over VNC.</p>
 ### OutputDescriptor  {#OutputDescriptor data-text="OutputDescriptor"}
 
 
-*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=52)*
+*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=69)*
 <p>Describes the output reports that a physical input device will accept.
 Output information typically represents device output to the user
 (E.g: LEDs, tactile feedback, etc).</p>
