@@ -55,7 +55,7 @@ __SUBCOMMANDS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: configc cpp --cm <cm> --h-output <h-output> --cc-output <cc-output> --namespace <namespace> --fidl-library-name <fidl-library-name> --clang-format <clang-format> --flavor <flavor>
+Usage: configc cpp --cm <cm> --h-output <h-output> --cc-output <cc-output> --namespace <namespace> --fidl-library-name <fidl-library-name> --clang-format <clang-format>
 
 Generates a C++ client library from a given manifest. This also requires a FIDL client library to be generated for the given manifest.
 
@@ -74,7 +74,6 @@ __OPTIONS:__
   --fidl-library-name
                     name for the internal FIDL library
   --clang-format    path to clang-format binary
-  --flavor          runner flavor to use ('elf')
   --help            display usage information
 
 
