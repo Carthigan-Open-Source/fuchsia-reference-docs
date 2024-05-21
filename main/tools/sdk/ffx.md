@@ -1336,7 +1336,7 @@ Usage:  ffx config get [-p <process>] [-s <select>] [-b <build-dir>] [name]
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>-p, --process</nobr> | how to process results. Possible values are "r/raw", "s/sub/substitute", or "f/file". Defaults to "substitute". Currently only supported if a name is given.
+| <nobr>-p, --process</nobr> | how to process results. Possible values are "r/raw", "s/sub/substitute", or "f/file". Defaults to "substitute". Currently only supported if a name is given. The process type "file" returns a scalar value. In the case of the configuration being a list, it is treated as an ordered list of alternatives and takes the first value that exists.
 | <nobr>-s, --select</nobr> | how to collect results. Possible values are "first" and "all".  Defaults to "first".  If the value is "first", the first value found in terms of priority is returned. If the value is "all", all values across all configuration levels are aggregrated and returned. Currently only supported if a name is given.
 | <nobr>-b, --build-dir</nobr> | an optional build directory to associate the build config provided - used for "build" configs. If not provided, it may attempt to autodiscover your active build directory.
 
