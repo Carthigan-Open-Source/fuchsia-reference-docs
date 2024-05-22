@@ -1836,6 +1836,15 @@ position represents the start of the second line.</p>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
 </td>
         </tr>
+        <tr id="MediaButtonsEvent.function">
+<td><h3 id="MediaButtonsEvent.function" class="add-link hide-from-toc">6</h3></td>
+            <td><code>function</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
+</td>
+        </tr>
 </table>
 
 
@@ -1881,7 +1890,7 @@ position represents the start of the second line.</p>
 </table>
 
 ### InputEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InputEvent data-text="InputEvent"}
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=171)*
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=173)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="InputEvent.pointer">
