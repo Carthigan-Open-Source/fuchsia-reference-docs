@@ -1,0 +1,22 @@
+
+[TOC]
+
+# fuchsia_virtual_device
+
+Creates a fuchsia virtual device for running in an emulator.
+
+## **ATTRIBUTES**
+
+| Name  | Description | Type | Mandatory | Default |
+| :------------- | :------------- | :------------- | :------------- | :------------- |
+| name | A unique name for this target. | <a href="https://bazel.build/concepts/labels#target-names">Name</a> | required | - |
+| device_name | Name of the virtual device. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | required | - |
+| description | Description of the virtual device. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `""` |
+| arch | The architecture of the cpu. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | required | - |
+| window_width_px | Width of the virtual device's screen, in pixels. | <a href="https://bazel.build/rules/lib/toplevel/attr#int">Integer</a> | optional | `1200` |
+| window_height_px | Height of the virtual device's screen, in pixels. | <a href="https://bazel.build/rules/lib/toplevel/attr#int">Integer</a> | optional | `800` |
+| memory_quantity | Memory of the virtual device. | <a href="https://bazel.build/rules/lib/toplevel/attr#int">Integer</a> | optional | `8192` |
+| memory_unit | Unit for memory of the virtual device (e.g. megabytes, gigabytes, etc.). | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `"megabytes"` |
+| storage_quantity | Storage of the virtual device. | <a href="https://bazel.build/rules/lib/toplevel/attr#int">Integer</a> | optional | `2` |
+| storage_unit | Unit for storage of the virtual device (e.g. megabytes, gigabytes, etc.). | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `"gigabytes"` |
+

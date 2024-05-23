@@ -1,0 +1,21 @@
+
+[TOC]
+
+# fuchsia_board_input_bundle
+
+Generates a board input bundle.
+
+## **ATTRIBUTES**
+
+| Name  | Description | Type | Mandatory | Default |
+| :------------- | :------------- | :------------- | :------------- | :------------- |
+| name | A unique name for this target. | <a href="https://bazel.build/concepts/labels#target-names">Name</a> | required | - |
+| base_driver_packages | Base-driver packages to include in board. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
+| bootfs_driver_packages | Bootfs-driver packages to include in board. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
+| base_packages | Base packages to include in board. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
+| bootfs_packages | Bootfs packages to include in board. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
+| cpu_manager_config | Path to cpu_manager configuration | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
+| power_manager_config | Path to power_manager configuration | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
+| power_metrics_recorder_config | Path to power_metrics_recorder configuration | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
+| thermal_config | Path to thermal configuration | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
+
