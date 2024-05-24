@@ -246,7 +246,9 @@ Amount of memory.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/PipelineType">PipelineType</a></td>
-    <td>no description</td>
+    <td>Failed to generate docs for complex PipelineType enum: b/332348955
+
+no description</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/PlatformConfig">PlatformConfig</a></td>
