@@ -1,8 +1,8 @@
 toc:
 - title: Overview
   path: /reference/bazel_sdk/README.md
-- heading: API
-- section:
+- title: API
+  section:
   - title: Rules
     section:
     - title: assembly_bundle
