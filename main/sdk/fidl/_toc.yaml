@@ -443,6 +443,9 @@ toc:
   - title: fuchsia.session
     path: /reference/fidl/fuchsia.session
     version_added: "7"
+  - title: fuchsia.session.power
+    path: /reference/fidl/fuchsia.session.power
+    version_added: "HEAD"
   - title: fuchsia.settings
     path: /reference/fidl/fuchsia.settings
     version_added: "7"
