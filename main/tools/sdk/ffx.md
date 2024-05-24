@@ -9419,6 +9419,7 @@ __Subcommands__ | &nbsp;
 
 If the --persist option is used, the package should be in the base or cache
 package set as otherwise it might fail to launch after a reboot.
+| [drop-power-lease](#drop-power-lease) | Drop the power lease reserved for the current session component.
 | [launch](#launch) | Launch a session component.
 | [remove](#remove) | Remove an element from the current session.
 
@@ -9471,6 +9472,32 @@ __Examples__
 
 
 
+
+
+
+
+### drop-power-lease
+
+Drop the power lease reserved for the current session component.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx session drop-power-lease
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+__Notes__
+
+* <pre>This command is useful for testing system suspension. If the session component has not taken the lease, then the lease will be dropped. If no other components on the system hold a power lease on the execution state, this will suspend the system.</pre>
 
 
 
