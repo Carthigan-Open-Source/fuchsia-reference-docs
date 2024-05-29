@@ -27,6 +27,8 @@ toc:
       path: /reference/bazel_sdk/rule_fuchsia_debug_symbols.md
     - title: fuchsia_driver_bind_bytecode
       path: /reference/bazel_sdk/rule_fuchsia_driver_bind_bytecode.md
+    - title: fuchsia_driver_bind_bytecode_test
+      path: /reference/bazel_sdk/rule_fuchsia_driver_bind_bytecode_test.md
     - title: fuchsia_driver_tool
       path: /reference/bazel_sdk/rule_fuchsia_driver_tool.md
     - title: fuchsia_elf_sizes
