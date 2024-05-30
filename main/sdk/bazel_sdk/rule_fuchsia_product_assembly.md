@@ -13,6 +13,6 @@ Declares a target to product a fully-configured list of artifacts that make up a
 | product_config | Product configuration used to assemble this product. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | board_config | Board configuration used to assemble this product. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | package_mode | Mode indicating where to place packages. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `""` |
-| legacy_bundle | Legacy AIB for this product. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
+| legacy_bundle | Legacy AIB for this product. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | platform_artifacts | Platform artifacts to use for this product. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 
