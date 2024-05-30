@@ -178,7 +178,7 @@ device.</p>
 &lt;EMPTY&gt;
 
 ## Mouse {#Mouse}
-*Defined in [fuchsia.ui.test.input/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=50)*
+*Defined in [fuchsia.ui.test.input/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=51)*
 <p>A tool to inject mouse events into Input Pipeline.</p>
 <p>Please extend as necessary.</p>
 
@@ -209,7 +209,7 @@ and the <code>scroll</code> parameters have a range of [-100, 100].</p>
 &lt;EMPTY&gt;
 
 ## MouseInputListener {#MouseInputListener}
-*Defined in [fuchsia.ui.test.input/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=85)*
+*Defined in [fuchsia.ui.test.input/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=86)*
 <p>A tool for applications to report touch input to interested parties (e.g. a test
 fixture).</p>
 
@@ -739,7 +739,7 @@ event.</p>
 ### MouseInputListenerReportMouseInputRequest  {#MouseInputListenerReportMouseInputRequest data-text="MouseInputListenerReportMouseInputRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=87)*
+*Defined in [fuchsia.ui.test.input/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=88)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -835,7 +835,7 @@ coordinates.</p>
 ### MouseSimulateMouseEventRequest  {#MouseSimulateMouseEventRequest data-text="MouseSimulateMouseEventRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=55)*
+*Defined in [fuchsia.ui.test.input/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=56)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
