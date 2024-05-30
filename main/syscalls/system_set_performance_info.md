@@ -57,6 +57,12 @@ with 1.0 corresponding to the highest operating point of the fastest CPU in the 
 See [RFC 0123](/docs/contribute/governance/rfcs/0123_cpu_performance_info.md)
 for further details on values and update protocols.
 
+### ZX_POWER_DOMAIN_POWER_LEVEL
+
+*count*: Must be one.
+
+*info* type: `zx_power_level_info_t`
+
 ## Rights
 
 *resource* must have resource kind `ZX_RSRC_KIND_SYSTEM`.

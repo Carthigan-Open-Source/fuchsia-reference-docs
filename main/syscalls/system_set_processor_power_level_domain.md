@@ -42,6 +42,13 @@ levels they encode correspond to those defined by `power_levels`. An
 absent transformation between levels is assumed to indicate that there
 is no energy cost borne by perfoming it.
 
+The provided `power_domain_id` provides a unique identifier for requesting
+operations on all CPUs that are part of `cpus` mask. Any power level
+transition handler must understand the association.
+
+This syscall shall have "set or update" semantics, such that any new data
+replaces exisitng one. This applies for `power_domain_id` and `cpus`.
+
 ## Rights
 
 `resource` must be of `ZX_RSRC_KIND_SYSTEM` kind and

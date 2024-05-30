@@ -351,6 +351,8 @@ toc:
     path: /reference/syscalls/vmar_unmap_handle_close_thread_exit.md
 - title: "System"
   section:
+  - title: "zx_system_create_processor_power_level_transition_handler"
+    path: /reference/syscalls/system_create_processor_power_level_transition_handler.md
   - title: "zx_system_get_performance_info"
     path: /reference/syscalls/system_get_performance_info.md
   - title: "zx_system_mexec"
