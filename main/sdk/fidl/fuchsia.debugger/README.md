@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## AgentIterator {#AgentIterator}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=115)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=233)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -63,7 +63,7 @@
 </table>
 
 ## DebugAgent {#DebugAgent}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=68)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=159)*
 
 
 ### AttachTo {#DebugAgent.AttachTo}
@@ -179,8 +179,83 @@ filters that matched and were later successfully attached.</p>
 </table>
 
 
+### GetProcessInfo {#DebugAgent.GetProcessInfo}
+
+<p>The given server_end of the iterator will iterate over all threads, of
+all attached processes. The options parameter may be passed to filter
+the already attached processes and to express interest in what should be
+yielded by the iterator. Including a filter is recommended if DebugAgent
+is attached to a large number of processes. Note that this filter will
+not cause any new processes to be attached and will not be saved after
+this method returns. It is purely to reduce the bounds of the iterator.
+The threads will be suspended for the duration of information capture,
+which could be interrupted by other system processes, see
+|ProcessInfoIterator| for an example.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#DebugAgent.GetProcessInfo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#GetProcessInfoOptions'>GetProcessInfoOptions</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>iterator</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#ProcessInfoIterator'>ProcessInfoIterator</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#DebugAgent.GetProcessInfo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#DebugAgent_GetProcessInfo_Result'>DebugAgent_GetProcessInfo_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### OnFatalException {#DebugAgent.OnFatalException}
+
+<p>Report exceptions to clients. If no debug_ipc clients are connected, the
+exception will be immediately released, which may result in the process
+crashing.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+
+#### Response {#DebugAgent.OnFatalException_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>thread</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>backtrace</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr>
+</table>
+
 ## Launcher {#Launcher}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=123)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=241)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -237,11 +312,63 @@ completed.</p>
         </tr>
 </table>
 
+## ProcessInfoIterator {#ProcessInfoIterator}
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=84)*
+<p>Collects details from all threads of all attached processes. The exact
+details that are yielded from the iterator are controlled via
+ThreadDetailsInterest passed to |GetProcessInfo|. The iterator will yield an
+empty vector after all attached process' threads have been iterated. It is
+an error if there are no processes supplied to this iterator, which could be
+from too restrictive of a filter passed to |GetProcessInfo| or DebugAgent is
+not attached to anything.</p>
+<p>This iteration is inherently racy, there is no way for DebugAgent to prevent
+other system entities from causing a process or thread to disappear while we
+are traversing them, so it's possible for this iterator to return errors
+when those threads or processes have been destroyed. These are not fatal
+errors, but can happen multiple times in one iteration.</p>
+<p>For example, take this process structure, and assume DebugAgent is attached
+to everything:</p>
+<p>pr: &quot;process-1&quot; 1234
+t: &quot;pr1234-t1&quot; 1
+t: &quot;pr1234-t2&quot; 2
+pr: &quot;process-2&quot; 2345
+t: &quot;pr2345-t1&quot; 3</p>
+<p>If &quot;process-1&quot; is killed after &quot;pr1234-t1&quot; is yielded, but before
+&quot;pr1234-t2&quot; is yielded, a THREAD_GONE error will be returned on the next
+|GetNext| call. Calling |GetNext| again will yield &quot;pr2345-t1&quot;.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### GetNext {#ProcessInfoIterator.GetNext}
+
+<p>Collects information about the next attached thread. There is no
+guarantee of order of processes, but all threads from a given process
+will be iterated before another process's threads.</p>
+
+
+
+#### Request {#ProcessInfoIterator.GetNext_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#ProcessInfoIterator.GetNext_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ProcessInfoIterator_GetNext_Result'>ProcessInfoIterator_GetNext_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
 ### Agent [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Agent data-text="Agent"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=109)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=227)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -265,7 +392,7 @@ completed.</p>
 </table>
 
 ### DebugAgent_AttachTo_Response  {#DebugAgent_AttachTo_Response data-text="DebugAgent_AttachTo_Response"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=103)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=194)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -280,12 +407,17 @@ completed.</p>
 </table>
 
 ### DebugAgent_Connect_Response  {#DebugAgent_Connect_Response data-text="DebugAgent_Connect_Response"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=74)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=165)*
+
+&lt;EMPTY&gt;
+
+### DebugAgent_GetProcessInfo_Response  {#DebugAgent_GetProcessInfo_Response data-text="DebugAgent_GetProcessInfo_Response"}
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=212)*
 
 &lt;EMPTY&gt;
 
 ### Filter  {#Filter data-text="Filter"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=55)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=131)*
 <p>A filter that will apply to processes and components running now and in the
 future. Any component or process that matches the given pattern and type
 will be attached, thereafter allowing clients to query information about the
@@ -327,9 +459,67 @@ pattern will result in a NO_PATTERN error.</p>
 </table>
 
 ### Launcher_Launch_Response  {#Launcher_Launch_Response data-text="Launcher_Launch_Response"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=130)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=248)*
 
 &lt;EMPTY&gt;
+
+### ProcessInfo  {#ProcessInfo data-text="ProcessInfo"}
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=35)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="ProcessInfo.process">
+            <td><code>process</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="ProcessInfo.moniker">
+            <td><code>moniker</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="ProcessInfo.thread">
+            <td><code>thread</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
+            </td>
+            <td><p>The koid of the thread that produced the information in |details|.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="ProcessInfo.details">
+            <td><code>details</code></td>
+            <td>
+                <code><a class='link' href='#ThreadDetails'>ThreadDetails</a></code>
+            </td>
+            <td><p>Details about the thread with |koid|, as specified in the
+ThreadDetailsInterest given to |GetProcessInfo|.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ProcessInfoIterator_GetNext_Response  {#ProcessInfoIterator_GetNext_Response data-text="ProcessInfoIterator_GetNext_Response"}
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=88)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="ProcessInfoIterator_GetNext_Response.info">
+            <td><code>info</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ProcessInfo'>ProcessInfo</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 
 ## **ENUMS**
@@ -337,7 +527,7 @@ pattern will result in a NO_PATTERN error.</p>
 ### FilterError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FilterError data-text="FilterError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=18)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=94)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -359,7 +549,7 @@ Type: <code>uint32</code>
 ### FilterType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FilterType data-text="FilterType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=26)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=102)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -392,13 +582,41 @@ match fuchsia-pkg://fuchsia.com/package?hash=1234abcd#meta/component.cm.</p>
         </tr>
 </table>
 
+### ProcessInfoError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ProcessInfoError data-text="ProcessInfoError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=48)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="ProcessInfoError.NO_PROCESSES">
+<td><h3 id="ProcessInfoError.NO_PROCESSES" class="add-link hide-from-toc">NO_PROCESSES</h3></td>
+            <td><code>1</code></td>
+            <td><p>There were no attached processes to iterate over.</p>
+</td>
+        </tr>
+        <tr id="ProcessInfoError.PROCESS_GONE">
+<td><h3 id="ProcessInfoError.PROCESS_GONE" class="add-link hide-from-toc">PROCESS_GONE</h3></td>
+            <td><code>2</code></td>
+            <td><p>A process has died such that the iterator is invalid.</p>
+</td>
+        </tr>
+        <tr id="ProcessInfoError.THREAD_GONE">
+<td><h3 id="ProcessInfoError.THREAD_GONE" class="add-link hide-from-toc">THREAD_GONE</h3></td>
+            <td><code>3</code></td>
+            <td><p>A process's threads have been mutated such that the iterator is invalid.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **TABLES**
 
 ### FilterOptions  {#FilterOptions data-text="FilterOptions"}
 
 
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=40)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=116)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -417,11 +635,88 @@ be launched within this realm.</p>
         </tr>
 </table>
 
+### GetProcessInfoOptions  {#GetProcessInfoOptions data-text="GetProcessInfoOptions"}
+
+
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=144)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="GetProcessInfoOptions.filter">
+<td><h3 id="GetProcessInfoOptions.filter" class="add-link hide-from-toc">1</h3></td>
+            <td><code>filter</code></td>
+            <td>
+                <code><a class='link' href='#Filter'>Filter</a></code>
+            </td>
+            <td><p>A filter that will reduce the number of processes that are iterated
+over. This will not install any new filters and will not cause new
+processes to be attached. Instead, this filter will be applied to
+already attached processes, which can be useful if there are many
+processes currently attached.</p>
+</td>
+        </tr>
+        <tr id="GetProcessInfoOptions.interest">
+<td><h3 id="GetProcessInfoOptions.interest" class="add-link hide-from-toc">2</h3></td>
+            <td><code>interest</code></td>
+            <td>
+                <code><a class='link' href='#ThreadDetailsInterest'>ThreadDetailsInterest</a></code>
+            </td>
+            <td><p>Clients should specify the data they are interested in being yielded
+from the iterator here. Any unspecified fields will be assumed to be
+false. See ThreadDetailsInterest for descriptions of possible data.</p>
+</td>
+        </tr>
+</table>
+
+### ThreadDetails  {#ThreadDetails data-text="ThreadDetails"}
+
+
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=29)*
+<p>Details about a particular thread. The fields will be included as per the
+ThreadDetailsInterest supplied when creating the ProcessInfoIterator via
+|GetProcessInfo|.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ThreadDetails.backtrace">
+<td><h3 id="ThreadDetails.backtrace" class="add-link hide-from-toc">1</h3></td>
+            <td><code>backtrace</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>A stack trace from the current thread in symbolizer markup format.</p>
+</td>
+        </tr>
+</table>
+
+### ThreadDetailsInterest  {#ThreadDetailsInterest data-text="ThreadDetailsInterest"}
+
+
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=18)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ThreadDetailsInterest.backtrace">
+<td><h3 id="ThreadDetailsInterest.backtrace" class="add-link hide-from-toc">1</h3></td>
+            <td><code>backtrace</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Produce a backtrace in symbolizer markup format for each thread.
+If this is unspecified, no backtrace will be included in the
+ThreadDetails yielded by ProcessInfoIterator.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **UNIONS**
 
 ### DebugAgent_AttachTo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DebugAgent_AttachTo_Result data-text="DebugAgent_AttachTo_Result"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=103)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=194)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DebugAgent_AttachTo_Result.response">
@@ -451,7 +746,7 @@ be launched within this realm.</p>
 </table>
 
 ### DebugAgent_Connect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DebugAgent_Connect_Result data-text="DebugAgent_Connect_Result"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=74)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=165)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DebugAgent_Connect_Result.response">
@@ -480,8 +775,38 @@ be launched within this realm.</p>
         </tr>
 </table>
 
+### DebugAgent_GetProcessInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DebugAgent_GetProcessInfo_Result data-text="DebugAgent_GetProcessInfo_Result"}
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=212)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="DebugAgent_GetProcessInfo_Result.response">
+<td><h3 id="DebugAgent_GetProcessInfo_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#DebugAgent_GetProcessInfo_Response'>DebugAgent_GetProcessInfo_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DebugAgent_GetProcessInfo_Result.err">
+<td><h3 id="DebugAgent_GetProcessInfo_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#FilterError'>FilterError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DebugAgent_GetProcessInfo_Result.framework_err">
+<td><h3 id="DebugAgent_GetProcessInfo_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Launcher_Launch_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Launcher_Launch_Result data-text="Launcher_Launch_Result"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=130)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=248)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Launcher_Launch_Result.response">
@@ -505,6 +830,28 @@ be launched within this realm.</p>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### ProcessInfoIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ProcessInfoIterator_GetNext_Result data-text="ProcessInfoIterator_GetNext_Result"}
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=88)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ProcessInfoIterator_GetNext_Result.response">
+<td><h3 id="ProcessInfoIterator_GetNext_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ProcessInfoIterator_GetNext_Response'>ProcessInfoIterator_GetNext_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ProcessInfoIterator_GetNext_Result.err">
+<td><h3 id="ProcessInfoIterator_GetNext_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#ProcessInfoError'>ProcessInfoError</a></code>
             </td>
             <td></td>
         </tr>
