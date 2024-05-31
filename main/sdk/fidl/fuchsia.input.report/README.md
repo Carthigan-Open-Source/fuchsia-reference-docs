@@ -245,6 +245,44 @@ again will return ZX_ERR_ALREADY_BOUND.</p>
         </tr>
 </table>
 
+### DeviceInfo  {#DeviceInfo data-text="DeviceInfo"}
+*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=15)*
+<p>DeviceInfo provides more information about the device and lets a client
+distinguish between devices (e.g between two touchscreens that come from
+different vendors). If the device is a HID device, then the id information
+will come from the device itself. Other, non-HID devices may assign the
+ids in the driver, so it will be the driver author's responsibility to
+assign sensible ids.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="DeviceInfo.vendor_id">
+            <td><code>vendor_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="DeviceInfo.product_id">
+            <td><code>product_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="DeviceInfo.version">
+            <td><code>version</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### InputDevice_GetFeatureReport_Response  {#InputDevice_GetFeatureReport_Response data-text="InputDevice_GetFeatureReport_Response"}
 *Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=60)*
 
@@ -1101,6 +1139,16 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DeviceDescriptor.device_info">
+<td><h3 id="DeviceDescriptor.device_info" class="add-link hide-from-toc">1</h3></td>
+            <td><code>device_info</code></td>
+            <td>
+                <code><a class='link' href='#DeviceInfo'>DeviceInfo</a></code>
+            </td>
+            <td><p>This field is removed. Use device_information instead.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
+</td>
+        </tr>
         <tr id="DeviceDescriptor.mouse">
 <td><h3 id="DeviceDescriptor.mouse" class="add-link hide-from-toc">2</h3></td>
             <td><code>mouse</code></td>

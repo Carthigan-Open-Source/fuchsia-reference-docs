@@ -190,6 +190,17 @@ NOTE: The test parent driver is not included by default. This must
 be included in your package to work correctly.</p>
 </td>
         </tr>
+        <tr id="RealmArgs.use_driver_framework_v2">
+<td><h3 id="RealmArgs.use_driver_framework_v2" class="add-link hide-from-toc">3</h3></td>
+            <td><code>use_driver_framework_v2</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If this is true, then DriverManager will load DFv2 drivers.
+Default: false</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 18</span></div>
+</td>
+        </tr>
         <tr id="RealmArgs.driver_tests_enable_all">
 <td><h3 id="RealmArgs.driver_tests_enable_all" class="add-link hide-from-toc">4</h3></td>
             <td><code>driver_tests_enable_all</code></td>

@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## RuleWatcherV4 {#RuleWatcherV4}
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=137)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=140)*
 <p>An observer protocol for changes in the system's IPv4 rules table.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -49,7 +49,7 @@ state and will never again observe an <code>existing</code> event.</p>
 </table>
 
 ## RuleWatcherV6 {#RuleWatcherV6}
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=137)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=140)*
 <p>An observer protocol for changes in the system's IPv6 rules table.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -307,7 +307,7 @@ be returned. The variant of <code>destination</code> determines variant of
 
 
 ## WatcherV4 {#WatcherV4}
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=81)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=84)*
 <p>An observer protocol for changes in system's IPv4 routing state.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -353,7 +353,7 @@ system.</p>
 </table>
 
 ## WatcherV6 {#WatcherV6}
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=81)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=84)*
 <p>An observer protocol for changes in system's IPv6 routing state.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -401,6 +401,11 @@ system.</p>
 
 ## **STRUCTS**
 
+### All  {#All data-text="All"}
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=138)*
+
+&lt;EMPTY&gt;
+
 ### Between  {#Between data-text="Between"}
 *Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=45)*
 
@@ -434,7 +439,7 @@ system.</p>
 &lt;EMPTY&gt;
 
 ### InstalledRuleV4  {#InstalledRuleV4 data-text="InstalledRuleV4"}
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=119)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=122)*
 <p>An installed IPv4 routing rule.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -483,7 +488,7 @@ matches the packet.</p>
 </table>
 
 ### InstalledRuleV6  {#InstalledRuleV6 data-text="InstalledRuleV6"}
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=119)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=122)*
 <p>An installed IPv6 routing rule.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -530,6 +535,11 @@ matches the packet.</p>
             <td>No default</td>
         </tr>
 </table>
+
+### Main  {#Main data-text="Main"}
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=136)*
+
+&lt;EMPTY&gt;
 
 ### Marked  {#Marked data-text="Marked"}
 *Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=41)*
@@ -991,7 +1001,7 @@ the system's routing table.</p>
 ### RuleSelectorV4  {#RuleSelectorV4 data-text="RuleSelectorV4"}
 
 
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=171)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=174)*
 <p>The selector part of the rule that is used to match packets.</p>
 <p>A selector matches a packet if all of the present fields match the
 corresponding properties.</p>
@@ -1022,7 +1032,7 @@ corresponding properties.</p>
 ### RuleSelectorV6  {#RuleSelectorV6 data-text="RuleSelectorV6"}
 
 
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=171)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=174)*
 <p>The selector part of the rule that is used to match packets.</p>
 <p>A selector matches a packet if all of the present fields match the
 corresponding properties.</p>
@@ -1053,7 +1063,7 @@ corresponding properties.</p>
 ### RuleWatcherOptionsV4  {#RuleWatcherOptionsV4 data-text="RuleWatcherOptionsV4"}
 
 
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=75)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=78)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1062,7 +1072,7 @@ corresponding properties.</p>
 ### RuleWatcherOptionsV6  {#RuleWatcherOptionsV6 data-text="RuleWatcherOptionsV6"}
 
 
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=75)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=78)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1097,13 +1107,15 @@ specified below.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="WatcherOptionsV4.table_id">
-<td><h3 id="WatcherOptionsV4.table_id" class="add-link hide-from-toc">1</h3></td>
-            <td><code>table_id</code></td>
+        <tr id="WatcherOptionsV4.table_interest">
+<td><h3 id="WatcherOptionsV4.table_interest" class="add-link hide-from-toc">1</h3></td>
+            <td><code>table_interest</code></td>
             <td>
-                <code><a class='link' href='#TableId'>TableId</a></code>
+                <code><a class='link' href='#TableInterest'>TableInterest</a></code>
             </td>
-            <td><p>Only watch for events on the specified table.</p>
+            <td><p>Filter events on tables matching <code>table_interest</code>.</p>
+<p>Interpreted as <code>all</code> if absent. The server does not validate if
+<code>TableInterest</code> contains valid table IDs.</p>
 </td>
         </tr>
 </table>
@@ -1115,13 +1127,15 @@ specified below.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="WatcherOptionsV6.table_id">
-<td><h3 id="WatcherOptionsV6.table_id" class="add-link hide-from-toc">1</h3></td>
-            <td><code>table_id</code></td>
+        <tr id="WatcherOptionsV6.table_interest">
+<td><h3 id="WatcherOptionsV6.table_interest" class="add-link hide-from-toc">1</h3></td>
+            <td><code>table_interest</code></td>
             <td>
-                <code><a class='link' href='#TableId'>TableId</a></code>
+                <code><a class='link' href='#TableInterest'>TableInterest</a></code>
             </td>
-            <td><p>Only watch for events on the specified table.</p>
+            <td><p>Filter events on tables matching <code>table_interest</code>.</p>
+<p>Interpreted as <code>all</code> if absent. The server does not validate if
+<code>TableInterest</code> contains valid table IDs.</p>
 </td>
         </tr>
 </table>
@@ -1130,7 +1144,7 @@ specified below.</p>
 ## **UNIONS**
 
 ### EventV4 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#EventV4 data-text="EventV4"}
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=103)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=106)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="EventV4.existing">
@@ -1173,7 +1187,7 @@ received.</p>
 </table>
 
 ### EventV6 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#EventV6 data-text="EventV6"}
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=103)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=106)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="EventV6.existing">
@@ -1326,7 +1340,7 @@ the lookup process from continuing.</p>
 </table>
 
 ### RuleEventV4 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RuleEventV4 data-text="RuleEventV4"}
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=152)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=155)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RuleEventV4.existing">
@@ -1369,7 +1383,7 @@ received.</p>
 </table>
 
 ### RuleEventV6 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RuleEventV6 data-text="RuleEventV6"}
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=152)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=155)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RuleEventV6.existing">
@@ -1479,6 +1493,41 @@ responsibility of &quot;which route is best&quot; to the system.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
+        </tr>
+</table>
+
+### TableInterest [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TableInterest data-text="TableInterest"}
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=132)*
+<p>Specifies which table(s) the watcher is interested in.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="TableInterest.only">
+<td><h3 id="TableInterest.only" class="add-link hide-from-toc">1</h3></td>
+            <td><code>only</code></td>
+            <td>
+                <code><a class='link' href='#TableId'>TableId</a></code>
+            </td>
+            <td><p>Only watch for events on the specified table.</p>
+</td>
+        </tr>
+        <tr id="TableInterest.main">
+<td><h3 id="TableInterest.main" class="add-link hide-from-toc">2</h3></td>
+            <td><code>main</code></td>
+            <td>
+                <code><a class='link' href='#Main'>Main</a></code>
+            </td>
+            <td><p>Watches on the main table without knowing the table ID.</p>
+</td>
+        </tr>
+        <tr id="TableInterest.all">
+<td><h3 id="TableInterest.all" class="add-link hide-from-toc">3</h3></td>
+            <td><code>all</code></td>
+            <td>
+                <code><a class='link' href='#All'>All</a></code>
+            </td>
+            <td><p>Watches for all routing tables.</p>
+</td>
         </tr>
 </table>
 
