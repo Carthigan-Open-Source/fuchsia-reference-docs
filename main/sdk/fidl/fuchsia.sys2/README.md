@@ -1421,6 +1421,12 @@ Type: <code>uint32</code>
             <td><code>8</code></td>
             <td></td>
         </tr>
+        <tr id="CreateError.EAGER_STARTUP_FORBIDDEN">
+<td><h3 id="CreateError.EAGER_STARTUP_FORBIDDEN" class="add-link hide-from-toc">EAGER_STARTUP_FORBIDDEN</h3></td>
+            <td><code>9</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 19</span></div>
+</td>
+        </tr>
         <tr id="CreateError.NUMBERED_HANDLES_FORBIDDEN">
 <td><h3 id="CreateError.NUMBERED_HANDLES_FORBIDDEN" class="add-link hide-from-toc">NUMBERED_HANDLES_FORBIDDEN</h3></td>
             <td><code>10</code></td>

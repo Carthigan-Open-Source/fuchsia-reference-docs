@@ -807,6 +807,13 @@ the same meaning.</p>
 payload carries the request channel.</p>
 </td>
         </tr>
+        <tr id="EventType.DIRECTORY_READY">
+<td><h3 id="EventType.DIRECTORY_READY" class="add-link hide-from-toc">DIRECTORY_READY</h3></td>
+            <td><code>2</code></td>
+            <td><p>A directory exposed to the framework by a component is available.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
+</td>
+        </tr>
         <tr id="EventType.DISCOVERED">
 <td><h3 id="EventType.DISCOVERED" class="add-link hide-from-toc">DISCOVERED</h3></td>
             <td><code>3</code></td>
@@ -1061,6 +1068,35 @@ be created. The other side is sent to the runner in ComponentStartInfo.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+</table>
+
+### DirectoryReadyPayload [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DirectoryReadyPayload data-text="DirectoryReadyPayload"}
+
+
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=97)*
+<p>Payload for DirectoryReady events</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span> <span class="fidl-attribute fidl-version">Deprecated: 19</span> <span class="fidl-attribute fidl-version">Added: 11</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DirectoryReadyPayload.name">
+<td><h3 id="DirectoryReadyPayload.name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>The name of the capability.</p>
+</td>
+        </tr>
+        <tr id="DirectoryReadyPayload.node">
+<td><h3 id="DirectoryReadyPayload.node" class="add-link hide-from-toc">2</h3></td>
+            <td><code>node</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a></code>
+            </td>
+            <td><p>Channel to the directory capability.</p>
+</td>
+        </tr>
 </table>
 
 ### DiscoveredPayload  {#DiscoveredPayload data-text="DiscoveredPayload"}
@@ -1410,6 +1446,16 @@ of the ComponentController protocol.</p>
                 <code><a class='link' href='#PurgedPayload'>PurgedPayload</a></code>
             </td>
             <td><p>Payload for Purged events.</p>
+</td>
+        </tr>
+        <tr id="EventPayload.directory_ready">
+<td><h3 id="EventPayload.directory_ready" class="add-link hide-from-toc">3</h3></td>
+            <td><code>directory_ready</code></td>
+            <td>
+                <code><a class='link' href='#DirectoryReadyPayload'>DirectoryReadyPayload</a></code>
+            </td>
+            <td><p>Payload for DirectoryReady events</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span> <span class="fidl-attribute fidl-version">Deprecated: 19</span></div>
 </td>
         </tr>
         <tr id="EventPayload.discovered">
