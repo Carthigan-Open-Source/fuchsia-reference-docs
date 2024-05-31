@@ -281,7 +281,23 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.gpio/index">fuchsia.hardware.gpio</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.gpioimpl/index">fuchsia.hardware.gpioimpl</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.i2c/index">fuchsia.hardware.i2c</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.i2c.businfo/index">fuchsia.hardware.i2c.businfo</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.i2cimpl/index">fuchsia.hardware.i2cimpl</a></td>
     <td></td>
 </tr>
 <tr>
@@ -328,6 +344,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.rtc/index">fuchsia.hardware.rtc</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.sdmmc/index">fuchsia.hardware.sdmmc</a></td>
     <td></td>
 </tr>
 <tr>

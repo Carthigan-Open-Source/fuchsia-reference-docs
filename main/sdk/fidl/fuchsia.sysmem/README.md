@@ -240,7 +240,7 @@ zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
 </table>
 
 ## BufferCollection {#BufferCollection}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=550)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=522)*
 <p>BufferCollection is a connection directly from a participant to sysmem re.
 a logical BufferCollection; typically the logical BufferCollection is shared
 with other participants.  In other words, an instance of the BufferCollection
@@ -490,85 +490,9 @@ doesn't trigger or propagate failure.</p>
 &lt;EMPTY&gt;
 
 
-### DeprecatedClose {#BufferCollection.DeprecatedClose}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollection.DeprecatedClose_Request}
-
-&lt;EMPTY&gt;
-
-
-### DeprecatedSetDebugClientInfo {#BufferCollection.DeprecatedSetDebugClientInfo}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollection.DeprecatedSetDebugClientInfo_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[64]</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-### DeprecatedSetName {#BufferCollection.DeprecatedSetName}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollection.DeprecatedSetName_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>priority</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[64]</code>
-            </td>
-        </tr>
-</table>
-
-
-### DeprecatedSync {#BufferCollection.DeprecatedSync}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollection.DeprecatedSync_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#BufferCollection.DeprecatedSync_Response}
-
-&lt;EMPTY&gt;
-
 ### GetAuxBuffers {#BufferCollection.GetAuxBuffers}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span> <span class="fidl-attribute fidl-version">Deprecated: 9</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span> <span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
 
 
 
@@ -777,7 +701,7 @@ buffer_index.</p>
 
 ### SetConstraintsAuxBuffers {#BufferCollection.SetConstraintsAuxBuffers}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span> <span class="fidl-attribute fidl-version">Deprecated: 9</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span> <span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
 
 
 
@@ -1105,101 +1029,6 @@ to be served by sysmem.</p>
         </tr>
 </table>
 
-
-### DeprecatedClose {#BufferCollectionToken.DeprecatedClose}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionToken.DeprecatedClose_Request}
-
-&lt;EMPTY&gt;
-
-
-### DeprecatedSetDebugClientInfo {#BufferCollectionToken.DeprecatedSetDebugClientInfo}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionToken.DeprecatedSetDebugClientInfo_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[64]</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-### DeprecatedSetDebugTimeoutLogDeadline {#BufferCollectionToken.DeprecatedSetDebugTimeoutLogDeadline}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionToken.DeprecatedSetDebugTimeoutLogDeadline_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>deadline</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
-            </td>
-        </tr>
-</table>
-
-
-### DeprecatedSetName {#BufferCollectionToken.DeprecatedSetName}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionToken.DeprecatedSetName_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>priority</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[64]</code>
-            </td>
-        </tr>
-</table>
-
-
-### DeprecatedSync {#BufferCollectionToken.DeprecatedSync}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionToken.DeprecatedSync_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#BufferCollectionToken.DeprecatedSync_Response}
-
-&lt;EMPTY&gt;
 
 ### Duplicate {#BufferCollectionToken.Duplicate}
 
@@ -1674,7 +1503,7 @@ validity first if the token isn't already known to be (is/was) valid.</p>
 &lt;EMPTY&gt;
 
 ## BufferCollectionTokenGroup {#BufferCollectionTokenGroup}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=904)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=858)*
 <p>The sysmem implementation is guaranteed to be consistent with a logical /
 conceptual model as follows:</p>
 <p>As usual, a logical allocation considers either the root and all nodes with
@@ -4544,7 +4373,7 @@ the sysmem client must not set format_modifier_value.</p>
 ### BufferCollectionTokenGroupCreateChildRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenGroupCreateChildRequest data-text="BufferCollectionTokenGroupCreateChildRequest"}
 
 
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=917)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=871)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>

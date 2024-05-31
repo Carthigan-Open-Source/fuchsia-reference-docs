@@ -209,9 +209,21 @@ toc:
   - title: fuchsia.hardware.audio.signalprocessing
     path: /reference/fidl/fuchsia.hardware.audio.signalprocessing
     version_added: "7"
+  - title: fuchsia.hardware.gpio
+    path: /reference/fidl/fuchsia.hardware.gpio
+    version_added: "HEAD"
+  - title: fuchsia.hardware.gpioimpl
+    path: /reference/fidl/fuchsia.hardware.gpioimpl
+    version_added: "HEAD"
   - title: fuchsia.hardware.i2c
     path: /reference/fidl/fuchsia.hardware.i2c
     version_added: "10"
+  - title: fuchsia.hardware.i2c.businfo
+    path: /reference/fidl/fuchsia.hardware.i2c.businfo
+    version_added: "HEAD"
+  - title: fuchsia.hardware.i2cimpl
+    path: /reference/fidl/fuchsia.hardware.i2cimpl
+    version_added: "HEAD"
   - title: fuchsia.hardware.light
     path: /reference/fidl/fuchsia.hardware.light
     version_added: "7"
@@ -242,6 +254,9 @@ toc:
   - title: fuchsia.hardware.rtc
     path: /reference/fidl/fuchsia.hardware.rtc
     version_added: "15"
+  - title: fuchsia.hardware.sdmmc
+    path: /reference/fidl/fuchsia.hardware.sdmmc
+    version_added: "HEAD"
   - title: fuchsia.hardware.temperature
     path: /reference/fidl/fuchsia.hardware.temperature
     version_added: "11"
