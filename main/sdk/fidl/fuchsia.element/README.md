@@ -623,6 +623,29 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### ProposeElementError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ProposeElementError data-text="ProposeElementError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=98)*
+<p>Errors that can be returned when using the Manager protocol.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 19</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="ProposeElementError.INVALID_ARGS">
+<td><h3 id="ProposeElementError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
+            <td><code>1</code></td>
+            <td><p>The element spec was malformed.</p>
+</td>
+        </tr>
+        <tr id="ProposeElementError.NOT_FOUND">
+<td><h3 id="ProposeElementError.NOT_FOUND" class="add-link hide-from-toc">NOT_FOUND</h3></td>
+            <td><code>2</code></td>
+            <td><p>The element's component URL could not be resolved.</p>
+</td>
+        </tr>
+</table>
+
 ### UpdateAnnotationsError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UpdateAnnotationsError data-text="UpdateAnnotationsError"}
 Type: <code>uint32</code>
 
