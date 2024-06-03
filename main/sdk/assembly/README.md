@@ -241,6 +241,16 @@ Amount of memory.</td>
     <td>Which networking type to use (standard or basic).</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/OOMBehavior">OOMBehavior</a></td>
+    <td>Failed to generate docs for complex OOMBehavior enum: b/332348955
+
+What should happen if the device runs out-of-memory.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/OOMRebootTimeout">OOMRebootTimeout</a></td>
+    <td>The reboot timeout if the device runs out-of-memory.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/OtaConfigs">OtaConfigs</a></td>
     <td>Configuration for the Omaha Client</td>
 </tr>

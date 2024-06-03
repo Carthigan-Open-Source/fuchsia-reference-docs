@@ -16,6 +16,12 @@ Platform configuration options for the kernel area.
             <td>Overrides the board-driver-specified size for sysmem&#x27;s contiguous memory pool. Default value is 0.</td>
             <td></td>
         </tr>
+        <tr id="oom_behavior">
+            <td><code>oom_behavior</code></td>
+            <td><code><a class='link' href="../OOMBehavior">OOMBehavior</code></td>
+            <td></td>
+            <td>[object]</td>
+        </tr>
         <tr id="memory_compression">
             <td><code>memory_compression</code></td>
             <td><code>bool</code></td>
