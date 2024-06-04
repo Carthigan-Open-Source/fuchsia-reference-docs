@@ -9681,7 +9681,12 @@ __Subcommands__ | &nbsp;
 | [echo](#echo) | run echo test against the target
 | [flash](#flash) | Flash an image to a target device
 | [get-ssh-address](#get-ssh-address) | Get the target's ssh address
-| [get-time](#get-time) | Gets the monotonic time on the target device
+| [get-time](#get-time) | Returns the current time in the system monotonic clock.
+This is the number of nanoseconds since the system was powered on.
+It does not always reset on reboot and does not adjust during sleep,
+and thus should not be used as a reliable source of uptime.
+
+See https://fuchsia.dev/reference/syscalls/clock_get_monotonic
 | [list](#list) | List all targets
 | [off](#off) | Powers off a target
 | [reboot](#reboot) | Reboots a target
@@ -10215,7 +10220,12 @@ __Errors__ | &nbsp;
 
 ### get-time
 
-Gets the monotonic time on the target device
+Returns the current time in the system monotonic clock.
+This is the number of nanoseconds since the system was powered on.
+It does not always reset on reboot and does not adjust during sleep,
+and thus should not be used as a reliable source of uptime.
+
+See https://fuchsia.dev/reference/syscalls/clock_get_monotonic
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
