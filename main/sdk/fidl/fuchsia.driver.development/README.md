@@ -8,6 +8,27 @@
 
 ## **PROTOCOLS**
 
+## BootupWatcher {#BootupWatcher}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=122)*
+<p>Interface for watching when bootup is complete, in which there are no more bind and driver start
+activity.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
+
+
+### WaitForBootup {#BootupWatcher.WaitForBootup}
+
+
+
+
+#### Request {#BootupWatcher.WaitForBootup_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#BootupWatcher.WaitForBootup_Response}
+
+&lt;EMPTY&gt;
+
 ## CompositeInfoIterator {#CompositeInfoIterator}
 *Defined in [fuchsia.driver.development/iterators.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/iterators.fidl;l=16)*
 <p>Used to page through a CompositeList.</p>
