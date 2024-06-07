@@ -13,7 +13,7 @@
 The FIDL compiler
 
 Usage: fidlc [--json JSON_PATH]
-             [--available PLATFORM:VERSION]
+             [--available PLATFORM:VERSION[,VERSION]...]
              [--versioned PLATFORM[:VERSION]]
              [--name LIBRARY_NAME]
              [--experimental FLAG_NAME]
@@ -43,10 +43,11 @@ __OPTIONS:__
    representation is JSON that conforms to the schema available via --json-schema.
    The intermediate representation is used as input to the various backends.
 
- * `--available PLATFORM:VERSION`. If present, this flag instructs `fidlc` to compile
-    libraries versioned under PLATFORM at VERSION, based on `@available` attributes.
-    PLATFORM corresponds to a library's `@available(platform="PLATFORM")` attribute,
-    or to the library name's first component if the `platform` argument is omitted.
+ * `--available PLATFORM:VERSION[,VERSION]...`. If present, this flag instructs `fidlc`
+   to include elements annotated `@available` under PLATFORM at any given VERSION.
+   PLATFORM corresponds to a library's `@available(platform="PLATFORM")` attribute,
+   or to the library name's first component if the `platform` argument is omitted.
+   E.g. `--available example:1,3` selects versions 1 and 3 of platform "example".
 
  * `--versioned PLATFORM[:VERSION]`. If present, this flag instructs `fidlc` to
    validate that the main library being compiled is versioned under PLATFORM.
