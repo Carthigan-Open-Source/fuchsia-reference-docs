@@ -14,6 +14,7 @@ The resulting target can be used as a dep in fuchsia_component.
 | Name  | Description | Default |
 | :------------- | :------------- | :------------- |
 | name | The target name. | - |
+| bin_name | The filename to place under bin/. Defaults to name. | `None` |
 | sdk_root_label | Optionally override the root label of the fuchsia sdk repo. | `"@fuchsia_sdk"` |
 | clang_root_label | Optionally override the root label of the fuchsia clang repo. | `"@fuchsia_clang"` |
 | tags | Tags to set for all generated targets. This type of target is marked "manual" by default. | `["manual"]` |
