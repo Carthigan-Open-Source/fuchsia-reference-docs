@@ -9,8 +9,8 @@
 ## **PROTOCOLS**
 
 ## InspectSink {#InspectSink}
-*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=11)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=22)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 21</span></div>
 
 
 ### Publish {#InspectSink.Publish}
@@ -160,7 +160,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 ### InspectSinkPublishRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectSinkPublishRequest data-text="InspectSinkPublishRequest"}
 
 
-*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=14)*
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=25)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
