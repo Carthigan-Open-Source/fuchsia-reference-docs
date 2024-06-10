@@ -61,6 +61,8 @@ toc:
       path: /reference/bazel_sdk/rule_fuchsia_partitions_configuration.md
     - title: fuchsia_platform_artifacts
       path: /reference/bazel_sdk/rule_fuchsia_platform_artifacts.md
+    - title: fuchsia_prebuilt_partitions_configuration
+      path: /reference/bazel_sdk/rule_fuchsia_prebuilt_partitions_configuration.md
     - title: fuchsia_product_assembly
       path: /reference/bazel_sdk/rule_fuchsia_product_assembly.md
     - title: fuchsia_product_size_check
