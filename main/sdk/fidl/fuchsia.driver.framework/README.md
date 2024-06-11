@@ -112,7 +112,7 @@ the server end.</p>
 
 
 ## Node {#Node}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=196)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=195)*
 <p>Protocol through which a driver manages a node that it is bound to.
 Drivers should maintain their client connection to the node. Dropping
 the client connection while the driver is running will cause the
@@ -169,7 +169,7 @@ appropriate driver to bind the child to.</p>
 </table>
 
 ## NodeController {#NodeController}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=136)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=135)*
 <p>Protocol through which a parent node controls one of its children.</p>
 
 
@@ -285,7 +285,7 @@ values must be the same type.</p>
 &lt;EMPTY&gt;
 
 ### NodeController_RequestBind_Response  {#NodeController_RequestBind_Response data-text="NodeController_RequestBind_Response"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=154)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=153)*
 
 &lt;EMPTY&gt;
 
@@ -346,7 +346,7 @@ its parents' properties.</p>
 </table>
 
 ### Node_AddChild_Response  {#Node_AddChild_Response data-text="Node_AddChild_Response"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=206)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=205)*
 
 &lt;EMPTY&gt;
 
@@ -483,7 +483,7 @@ resolver is available.</p>
 ### NodeError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NodeError data-text="NodeError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=162)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=161)*
 <p>Error codes for the Node protocol.</p>
 
 <table>
@@ -1105,7 +1105,7 @@ before adding the child node.</p>
 ### NodeControllerRequestBindRequest  {#NodeControllerRequestBindRequest data-text="NodeControllerRequestBindRequest"}
 
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=146)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=145)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1225,7 +1225,7 @@ a driver host.</p>
 </table>
 
 ### NodeController_RequestBind_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#NodeController_RequestBind_Result data-text="NodeController_RequestBind_Result"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=154)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=153)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="NodeController_RequestBind_Result.response">
@@ -1315,7 +1315,7 @@ a driver host.</p>
 </table>
 
 ### Node_AddChild_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_AddChild_Result data-text="Node_AddChild_Result"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=206)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=205)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_AddChild_Result.response">

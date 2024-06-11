@@ -71,6 +71,9 @@ toc:
   - title: fuchsia.buildinfo.test
     path: /reference/fidl/fuchsia.buildinfo.test
     version_added: "7"
+  - title: fuchsia.buttons
+    path: /reference/fidl/fuchsia.buttons
+    version_added: "HEAD"
   - title: fuchsia.camera
     path: /reference/fidl/fuchsia.camera
     version_added: "7"
