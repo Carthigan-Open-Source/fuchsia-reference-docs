@@ -999,15 +999,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: vim3
-  path: //src/devices/board/drivers/vim3
-  short_description: VIM3 board driver
-  supported_system_configurations: []
-- areas:
-  - Board
-  families: []
-  manufacturer: ''
-  models: []
   name: platform-bus-x86
   path: //src/devices/board/drivers/x86
   short_description: x86-64 platform bus board driver
