@@ -236,6 +236,9 @@ toc:
   - title: fuchsia.hardware.pci
     path: /reference/fidl/fuchsia.hardware.pci
     version_added: "15"
+  - title: fuchsia.hardware.platform.bus
+    path: /reference/fidl/fuchsia.hardware.platform.bus
+    version_added: "HEAD"
   - title: fuchsia.hardware.platform.device
     path: /reference/fidl/fuchsia.hardware.platform.device
     version_added: "18"
@@ -254,6 +257,9 @@ toc:
   - title: fuchsia.hardware.radar
     path: /reference/fidl/fuchsia.hardware.radar
     version_added: "7"
+  - title: fuchsia.hardware.registers
+    path: /reference/fidl/fuchsia.hardware.registers
+    version_added: "HEAD"
   - title: fuchsia.hardware.rtc
     path: /reference/fidl/fuchsia.hardware.rtc
     version_added: "15"
@@ -266,6 +272,9 @@ toc:
   - title: fuchsia.hardware.trippoint
     path: /reference/fidl/fuchsia.hardware.trippoint
     version_added: "18"
+  - title: fuchsia.hardware.usb.phy
+    path: /reference/fidl/fuchsia.hardware.usb.phy
+    version_added: "HEAD"
   - title: fuchsia.hwinfo
     path: /reference/fidl/fuchsia.hwinfo
     version_added: "7"

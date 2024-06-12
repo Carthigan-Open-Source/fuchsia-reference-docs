@@ -317,6 +317,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.platform.bus/index">fuchsia.hardware.platform.bus</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.platform.device/index">fuchsia.hardware.platform.device</a></td>
     <td></td>
 </tr>
@@ -347,6 +351,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.registers/index">fuchsia.hardware.registers</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.rtc/index">fuchsia.hardware.rtc</a></td>
     <td></td>
 </tr>
@@ -360,6 +368,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.trippoint/index">fuchsia.hardware.trippoint</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.usb.phy/index">fuchsia.hardware.usb.phy</a></td>
     <td></td>
 </tr>
 <tr>

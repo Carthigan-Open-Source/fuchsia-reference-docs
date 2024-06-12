@@ -1,0 +1,930 @@
+<link rel="stylesheet" href="../style.css" />
+
+[TOC]
+# fuchsia.hardware.platform.bus
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+## **PROTOCOLS**
+
+## PlatformBus {#PlatformBus}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=157)*
+
+
+### AddCompositeNodeSpec {#PlatformBus.AddCompositeNodeSpec}
+
+<p>Adds a composite node specification that has |node| as one of the
+composite node's parents. To accomplish this, this method does a couple
+of things. The method adds a platform device node specified by |node| as
+a child of the platform bus. Also, a
+<code>fuchsia.driver.framework.ParentSpec</code> is added to |spec| which matches
+the newly added platform device node. Composite bind rules should include
+a stanza that matches the properites of |node| in order for the bind
+rules to match against the <code>CompositeNodeSpec</code>.</p>
+
+
+
+#### Request {#PlatformBus.AddCompositeNodeSpec_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>node</code></td>
+            <td>
+                <code><a class='link' href='#Node'>Node</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>spec</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#CompositeNodeSpec'>CompositeNodeSpec</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#PlatformBus.AddCompositeNodeSpec_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PlatformBus_AddCompositeNodeSpec_Result'>PlatformBus_AddCompositeNodeSpec_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetBoardInfo {#PlatformBus.GetBoardInfo}
+
+<p>Board drivers may use this to get information about the board, and to
+differentiate between multiple boards that they support.</p>
+
+
+
+#### Request {#PlatformBus.GetBoardInfo_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#PlatformBus.GetBoardInfo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PlatformBus_GetBoardInfo_Result'>PlatformBus_GetBoardInfo_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### NodeAdd {#PlatformBus.NodeAdd}
+
+<p>Adds a new platform device node to the bus, using configuration provided
+by |node|. Platform device nodes are created in their own separate
+devhosts.</p>
+
+
+
+#### Request {#PlatformBus.NodeAdd_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>node</code></td>
+            <td>
+                <code><a class='link' href='#Node'>Node</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#PlatformBus.NodeAdd_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PlatformBus_NodeAdd_Result'>PlatformBus_NodeAdd_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### RegisterSysSuspendCallback {#PlatformBus.RegisterSysSuspendCallback}
+
+
+
+
+#### Request {#PlatformBus.RegisterSysSuspendCallback_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>suspend_cb</code></td>
+            <td>
+                <code><a class='link' href='#SysSuspend'>SysSuspend</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#PlatformBus.RegisterSysSuspendCallback_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PlatformBus_RegisterSysSuspendCallback_Result'>PlatformBus_RegisterSysSuspendCallback_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### SetBoardInfo {#PlatformBus.SetBoardInfo}
+
+<p>Board drivers may use this to set information about the board
+(like the board revision number).
+Platform device drivers can access this via <code>pdev_get_board_info()</code>.</p>
+
+
+
+#### Request {#PlatformBus.SetBoardInfo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#BoardInfo'>BoardInfo</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#PlatformBus.SetBoardInfo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PlatformBus_SetBoardInfo_Result'>PlatformBus_SetBoardInfo_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### SetBootloaderInfo {#PlatformBus.SetBootloaderInfo}
+
+<p>Board drivers may use this to set information about the bootloader.</p>
+
+
+
+#### Request {#PlatformBus.SetBootloaderInfo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#BootloaderInfo'>BootloaderInfo</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#PlatformBus.SetBootloaderInfo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PlatformBus_SetBootloaderInfo_Result'>PlatformBus_SetBootloaderInfo_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+## SysSuspend {#SysSuspend}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=144)*
+
+
+### Callback {#SysSuspend.Callback}
+
+
+
+
+#### Request {#SysSuspend.Callback_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>requested_state</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>enable_wake</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>suspend_reason</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#SysSuspend.Callback_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>out_status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>out_state</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr>
+</table>
+
+
+## **STRUCTS**
+
+### PlatformBus_AddCompositeNodeSpec_Response  {#PlatformBus_AddCompositeNodeSpec_Response data-text="PlatformBus_AddCompositeNodeSpec_Response"}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=197)*
+
+&lt;EMPTY&gt;
+
+### PlatformBus_GetBoardInfo_Response  {#PlatformBus_GetBoardInfo_Response data-text="PlatformBus_GetBoardInfo_Response"}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=167)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="PlatformBus_GetBoardInfo_Response.info">
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#TemporaryBoardInfo'>TemporaryBoardInfo</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PlatformBus_NodeAdd_Response  {#PlatformBus_NodeAdd_Response data-text="PlatformBus_NodeAdd_Response"}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=163)*
+
+&lt;EMPTY&gt;
+
+### PlatformBus_RegisterSysSuspendCallback_Response  {#PlatformBus_RegisterSysSuspendCallback_Response data-text="PlatformBus_RegisterSysSuspendCallback_Response"}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=184)*
+
+&lt;EMPTY&gt;
+
+### PlatformBus_SetBoardInfo_Response  {#PlatformBus_SetBoardInfo_Response data-text="PlatformBus_SetBoardInfo_Response"}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=176)*
+
+&lt;EMPTY&gt;
+
+### PlatformBus_SetBootloaderInfo_Response  {#PlatformBus_SetBootloaderInfo_Response data-text="PlatformBus_SetBootloaderInfo_Response"}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=180)*
+
+&lt;EMPTY&gt;
+
+### TemporaryBoardInfo  {#TemporaryBoardInfo data-text="TemporaryBoardInfo"}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=132)*
+<p>This is originally from the Banjo fuchsia.hardware.platform.device library,
+but it is temporarily included here until that is migrated to FIDL.</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="TemporaryBoardInfo.vid">
+            <td><code>vid</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Vendor ID for the board.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="TemporaryBoardInfo.pid">
+            <td><code>pid</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Product ID for the board.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="TemporaryBoardInfo.board_name">
+            <td><code>board_name</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+            <td><p>Board name from the boot image platform ID record,
+(or from the BIOS on x86 platforms).</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="TemporaryBoardInfo.board_revision">
+            <td><code>board_revision</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Board specific revision number.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+## **TABLES**
+
+### BoardInfo  {#BoardInfo data-text="BoardInfo"}
+
+
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=84)*
+<p>Subset of pdev_board_info_t to be set by the board driver.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="BoardInfo.board_name">
+<td><h3 id="BoardInfo.board_name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>board_name</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+            <td><p>Board name from the boot image platform ID record,
+(or from the BIOS on x86 platforms).</p>
+</td>
+        </tr>
+        <tr id="BoardInfo.board_revision">
+<td><h3 id="BoardInfo.board_revision" class="add-link hide-from-toc">2</h3></td>
+            <td><code>board_revision</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Board specific revision number.</p>
+</td>
+        </tr>
+</table>
+
+### BootMetadata  {#BootMetadata data-text="BootMetadata"}
+
+
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=73)*
+<p>Device metadata to be passed from bootloader via a ZBI record.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="BootMetadata.zbi_type">
+<td><h3 id="BootMetadata.zbi_type" class="add-link hide-from-toc">1</h3></td>
+            <td><code>zbi_type</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Metadata type (matches <code>zbi_header_t.type</code> for bootloader metadata).</p>
+</td>
+        </tr>
+        <tr id="BootMetadata.zbi_extra">
+<td><h3 id="BootMetadata.zbi_extra" class="add-link hide-from-toc">2</h3></td>
+            <td><code>zbi_extra</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Matches <code>zbi_header_t.extra</code> for bootloader metadata.
+Used in cases where bootloader provides multiple metadata records of the same type.</p>
+</td>
+        </tr>
+</table>
+
+### BootloaderInfo  {#BootloaderInfo data-text="BootloaderInfo"}
+
+
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=92)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="BootloaderInfo.vendor">
+<td><h3 id="BootloaderInfo.vendor" class="add-link hide-from-toc">1</h3></td>
+            <td><code>vendor</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Bti  {#Bti data-text="Bti"}
+
+
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=40)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Bti.iommu_index">
+<td><h3 id="Bti.iommu_index" class="add-link hide-from-toc">1</h3></td>
+            <td><code>iommu_index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Bti.bti_id">
+<td><h3 id="Bti.bti_id" class="add-link hide-from-toc">2</h3></td>
+            <td><code>bti_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Bti.name">
+<td><h3 id="Bti.name" class="add-link hide-from-toc">3</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+            <td><p>Name that can be used to retrieve the bti using
+<a class='link' href='../fuchsia.hardware.platform.device/'>fuchsia.hardware.platform.device</a>/<a class='link' href='../fuchsia.hardware.platform.device/#GetBtiByName'>GetBtiByName</a>.
+It is valid for this to be empty, however the resource will only be able
+to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/'>fuchsia.hardware.platform.device</a>/<a class='link' href='../fuchsia.hardware.platform.device/#GetBtiById'>GetBtiById</a>.</p>
+</td>
+        </tr>
+</table>
+
+### Irq  {#Irq data-text="Irq"}
+
+
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=25)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Irq.irq">
+<td><h3 id="Irq.irq" class="add-link hide-from-toc">1</h3></td>
+            <td><code>irq</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Irq.mode">
+<td><h3 id="Irq.mode" class="add-link hide-from-toc">2</h3></td>
+            <td><code>mode</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p><code>ZX_INTERRUPT_MODE_*</code> flags</p>
+</td>
+        </tr>
+        <tr id="Irq.properties">
+<td><h3 id="Irq.properties" class="add-link hide-from-toc">3</h3></td>
+            <td><code>properties</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#NodeProperty'>NodeProperty</a>&gt;[64]</code>
+            </td>
+            <td><p>Properties for this interrupt's fragment. Only used in DFv2.</p>
+</td>
+        </tr>
+        <tr id="Irq.name">
+<td><h3 id="Irq.name" class="add-link hide-from-toc">4</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+            <td><p>Name that can be used to retrieve the irq using
+<a class='link' href='../fuchsia.hardware.platform.device/'>fuchsia.hardware.platform.device</a>/<a class='link' href='../fuchsia.hardware.platform.device/#GetInterruptByName'>GetInterruptByName</a>.
+It is valid for this to be empty, however the resource will only be able
+to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/'>fuchsia.hardware.platform.device</a>/<a class='link' href='../fuchsia.hardware.platform.device/#GetInterruptById'>GetInterruptById</a>.</p>
+</td>
+        </tr>
+</table>
+
+### Metadata  {#Metadata data-text="Metadata"}
+
+
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=65)*
+<p>Device metadata.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Metadata.type">
+<td><h3 id="Metadata.type" class="add-link hide-from-toc">1</h3></td>
+            <td><code>type</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Metadata type.</p>
+</td>
+        </tr>
+        <tr id="Metadata.data">
+<td><h3 id="Metadata.data" class="add-link hide-from-toc">2</h3></td>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td><p>Metadata.</p>
+</td>
+        </tr>
+</table>
+
+### Mmio  {#Mmio data-text="Mmio"}
+
+
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=11)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Mmio.base">
+<td><h3 id="Mmio.base" class="add-link hide-from-toc">1</h3></td>
+            <td><code>base</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Physical address of MMIO region.
+Does not need to be page aligned.</p>
+</td>
+        </tr>
+        <tr id="Mmio.length">
+<td><h3 id="Mmio.length" class="add-link hide-from-toc">2</h3></td>
+            <td><code>length</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Length of MMIO region in bytes.
+Does not need to be page aligned.</p>
+</td>
+        </tr>
+        <tr id="Mmio.name">
+<td><h3 id="Mmio.name" class="add-link hide-from-toc">3</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+            <td><p>Name that can be used to retrieve the Mmio using
+<a class='link' href='../fuchsia.hardware.platform.device/'>fuchsia.hardware.platform.device</a>/<a class='link' href='../fuchsia.hardware.platform.device/#GetMmioByName'>GetMmioByName</a>.
+It is valid for this to be empty, however the resource will only be able
+to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/'>fuchsia.hardware.platform.device</a>/<a class='link' href='../fuchsia.hardware.platform.device/#GetMmioById'>GetMmioById</a>.</p>
+</td>
+        </tr>
+</table>
+
+### Node  {#Node data-text="Node"}
+
+
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=98)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Node.name">
+<td><h3 id="Node.name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+            <td><p>Name of the node.</p>
+</td>
+        </tr>
+        <tr id="Node.vid">
+<td><h3 id="Node.vid" class="add-link hide-from-toc">2</h3></td>
+            <td><code>vid</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p><code>BIND_PLATFORM_DEV_VID</code></p>
+</td>
+        </tr>
+        <tr id="Node.pid">
+<td><h3 id="Node.pid" class="add-link hide-from-toc">3</h3></td>
+            <td><code>pid</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p><code>BIND_PLATFORM_DEV_PID</code></p>
+</td>
+        </tr>
+        <tr id="Node.did">
+<td><h3 id="Node.did" class="add-link hide-from-toc">4</h3></td>
+            <td><code>did</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p><code>BIND_PLATFORM_DEV_DID</code></p>
+</td>
+        </tr>
+        <tr id="Node.instance_id">
+<td><h3 id="Node.instance_id" class="add-link hide-from-toc">5</h3></td>
+            <td><code>instance_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Instance ID. Contributes to device-name if non-zero.
+<code>BIND_PLATFORM_DEV_INSTANCE_ID</code></p>
+</td>
+        </tr>
+        <tr id="Node.mmio">
+<td><h3 id="Node.mmio" class="add-link hide-from-toc">6</h3></td>
+            <td><code>mmio</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Mmio'>Mmio</a>&gt;</code>
+            </td>
+            <td><p>MMIO regions.</p>
+</td>
+        </tr>
+        <tr id="Node.irq">
+<td><h3 id="Node.irq" class="add-link hide-from-toc">7</h3></td>
+            <td><code>irq</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Irq'>Irq</a>&gt;</code>
+            </td>
+            <td><p>Interrupts.</p>
+</td>
+        </tr>
+        <tr id="Node.bti">
+<td><h3 id="Node.bti" class="add-link hide-from-toc">8</h3></td>
+            <td><code>bti</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Bti'>Bti</a>&gt;</code>
+            </td>
+            <td><p>BTIs.</p>
+</td>
+        </tr>
+        <tr id="Node.smc">
+<td><h3 id="Node.smc" class="add-link hide-from-toc">9</h3></td>
+            <td><code>smc</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Smc'>Smc</a>&gt;</code>
+            </td>
+            <td><p>SMC calls.</p>
+</td>
+        </tr>
+        <tr id="Node.metadata">
+<td><h3 id="Node.metadata" class="add-link hide-from-toc">10</h3></td>
+            <td><code>metadata</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Metadata'>Metadata</a>&gt;</code>
+            </td>
+            <td><p>Metadata</p>
+</td>
+        </tr>
+        <tr id="Node.boot_metadata">
+<td><h3 id="Node.boot_metadata" class="add-link hide-from-toc">11</h3></td>
+            <td><code>boot_metadata</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#BootMetadata'>BootMetadata</a>&gt;</code>
+            </td>
+            <td><p>Boot metadata (from ZBI items)</p>
+</td>
+        </tr>
+        <tr id="Node.properties">
+<td><h3 id="Node.properties" class="add-link hide-from-toc">12</h3></td>
+            <td><code>properties</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#NodeProperty'>NodeProperty</a>&gt;[64]</code>
+            </td>
+            <td><p>Other node properties beyond BIND_PLATFORM_DEV_VID, BIND_PLATFORM_DEV_PID, and BIND_PLATFORM_DEV_DID.</p>
+</td>
+        </tr>
+        <tr id="Node.power_config">
+<td><h3 id="Node.power_config" class="add-link hide-from-toc">13</h3></td>
+            <td><code>power_config</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.hardware.power/'>fuchsia.hardware.power</a>/<a class='link' href='../fuchsia.hardware.power/#PowerElementConfiguration'>PowerElementConfiguration</a>&gt;[32]</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Smc  {#Smc data-text="Smc"}
+
+
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=50)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Smc.service_call_num_base">
+<td><h3 id="Smc.service_call_num_base" class="add-link hide-from-toc">1</h3></td>
+            <td><code>service_call_num_base</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The device is granted the ability to make SMC calls with service call numbers ranging from
+service_call_num_base to service_call_num_base + count - 1.</p>
+</td>
+        </tr>
+        <tr id="Smc.count">
+<td><h3 id="Smc.count" class="add-link hide-from-toc">2</h3></td>
+            <td><code>count</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Smc.exclusive">
+<td><h3 id="Smc.exclusive" class="add-link hide-from-toc">3</h3></td>
+            <td><code>exclusive</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>The device has exclusive access to this smc range.</p>
+</td>
+        </tr>
+        <tr id="Smc.name">
+<td><h3 id="Smc.name" class="add-link hide-from-toc">4</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+            <td><p>Name that can be used to retrieve the smc using
+<a class='link' href='../fuchsia.hardware.platform.device/'>fuchsia.hardware.platform.device</a>/<a class='link' href='../fuchsia.hardware.platform.device/#GetSmcByName'>GetSmcByName</a>.
+It is valid for this to be empty, however the resource will only be able
+to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/'>fuchsia.hardware.platform.device</a>/<a class='link' href='../fuchsia.hardware.platform.device/#GetSmcById'>GetSmcById</a>.</p>
+</td>
+        </tr>
+</table>
+
+
+## **UNIONS**
+
+### PlatformBus_AddCompositeNodeSpec_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PlatformBus_AddCompositeNodeSpec_Result data-text="PlatformBus_AddCompositeNodeSpec_Result"}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=197)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="PlatformBus_AddCompositeNodeSpec_Result.response">
+<td><h3 id="PlatformBus_AddCompositeNodeSpec_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#PlatformBus_AddCompositeNodeSpec_Response'>PlatformBus_AddCompositeNodeSpec_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PlatformBus_AddCompositeNodeSpec_Result.err">
+<td><h3 id="PlatformBus_AddCompositeNodeSpec_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### PlatformBus_GetBoardInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PlatformBus_GetBoardInfo_Result data-text="PlatformBus_GetBoardInfo_Result"}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=167)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="PlatformBus_GetBoardInfo_Result.response">
+<td><h3 id="PlatformBus_GetBoardInfo_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#PlatformBus_GetBoardInfo_Response'>PlatformBus_GetBoardInfo_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PlatformBus_GetBoardInfo_Result.err">
+<td><h3 id="PlatformBus_GetBoardInfo_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### PlatformBus_NodeAdd_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PlatformBus_NodeAdd_Result data-text="PlatformBus_NodeAdd_Result"}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=163)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="PlatformBus_NodeAdd_Result.response">
+<td><h3 id="PlatformBus_NodeAdd_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#PlatformBus_NodeAdd_Response'>PlatformBus_NodeAdd_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PlatformBus_NodeAdd_Result.err">
+<td><h3 id="PlatformBus_NodeAdd_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### PlatformBus_RegisterSysSuspendCallback_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PlatformBus_RegisterSysSuspendCallback_Result data-text="PlatformBus_RegisterSysSuspendCallback_Result"}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=184)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="PlatformBus_RegisterSysSuspendCallback_Result.response">
+<td><h3 id="PlatformBus_RegisterSysSuspendCallback_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#PlatformBus_RegisterSysSuspendCallback_Response'>PlatformBus_RegisterSysSuspendCallback_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PlatformBus_RegisterSysSuspendCallback_Result.err">
+<td><h3 id="PlatformBus_RegisterSysSuspendCallback_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### PlatformBus_SetBoardInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PlatformBus_SetBoardInfo_Result data-text="PlatformBus_SetBoardInfo_Result"}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=176)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="PlatformBus_SetBoardInfo_Result.response">
+<td><h3 id="PlatformBus_SetBoardInfo_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#PlatformBus_SetBoardInfo_Response'>PlatformBus_SetBoardInfo_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PlatformBus_SetBoardInfo_Result.err">
+<td><h3 id="PlatformBus_SetBoardInfo_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### PlatformBus_SetBootloaderInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PlatformBus_SetBootloaderInfo_Result data-text="PlatformBus_SetBootloaderInfo_Result"}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=180)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="PlatformBus_SetBootloaderInfo_Result.response">
+<td><h3 id="PlatformBus_SetBootloaderInfo_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#PlatformBus_SetBootloaderInfo_Response'>PlatformBus_SetBootloaderInfo_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PlatformBus_SetBootloaderInfo_Result.err">
+<td><h3 id="PlatformBus_SetBootloaderInfo_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_INFO_STRING_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=81">MAX_INFO_STRING_LENGTH</a></td>
+                <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+        <tr id="MAX_POWER_CONFIGS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=96">MAX_POWER_CONFIGS</a></td>
+                <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+</table>
+
+## **SERVICES**
+
+### Service {#Service data-text="Service"}
+
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=200)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="platform_bus">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=201">platform_bus</a></td>
+            <td>
+                <code>fuchsia.hardware.platform.bus/PlatformBus</code>
+            </td>
+            <td>Driver</td>
+        </tr>
+</table>
