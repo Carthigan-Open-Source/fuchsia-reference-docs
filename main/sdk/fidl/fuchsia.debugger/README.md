@@ -241,15 +241,9 @@ crashing.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>thread</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>backtrace</code></td>
-            <td>
-                <code>string</code>
+                <code><a class='link' href='#DebugAgentOnFatalExceptionRequest'>DebugAgentOnFatalExceptionRequest</a></code>
             </td>
         </tr>
 </table>
@@ -612,6 +606,33 @@ Type: <code>uint32</code>
 
 
 ## **TABLES**
+
+### DebugAgentOnFatalExceptionRequest  {#DebugAgentOnFatalExceptionRequest data-text="DebugAgentOnFatalExceptionRequest"}
+
+
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=218)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DebugAgentOnFatalExceptionRequest.thread">
+<td><h3 id="DebugAgentOnFatalExceptionRequest.thread" class="add-link hide-from-toc">1</h3></td>
+            <td><code>thread</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
+            </td>
+            <td><p>The faulting thread's koid.</p>
+</td>
+        </tr>
+        <tr id="DebugAgentOnFatalExceptionRequest.backtrace">
+<td><h3 id="DebugAgentOnFatalExceptionRequest.backtrace" class="add-link hide-from-toc">2</h3></td>
+            <td><code>backtrace</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>A stack trace from the faulting thread in symbolizer markup format.</p>
+</td>
+        </tr>
+</table>
 
 ### FilterOptions  {#FilterOptions data-text="FilterOptions"}
 
