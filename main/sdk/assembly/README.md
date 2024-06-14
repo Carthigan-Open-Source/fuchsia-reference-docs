@@ -105,6 +105,10 @@ These control security and behavioral settings within the platform, and can chan
     <td>Diagnostics configuration options for the diagnostics area.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/DisplayModeConfig">DisplayModeConfig</a></td>
+    <td>no description</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/DriverDetails">DriverDetails</a></td>
     <td>Details about a package that contains drivers.</td>
 </tr>

@@ -171,6 +171,16 @@ toc:
         path: /reference/assembly/PlatformUiConfig
       - title: brightness_manager
         path: /reference/assembly/BrightnessManager
+      - title: display_mode
+        section:
+        - title: Overview
+          path: /reference/assembly/DisplayModeConfig
+        - title: horizontal_resolution_px_range
+          path: /reference/assembly/UnsignedIntegerRangeInclusive
+        - title: refresh_rate_millihertz_range
+          path: /reference/assembly/UnsignedIntegerRangeInclusive
+        - title: vertical_resolution_px_range
+          path: /reference/assembly/UnsignedIntegerRangeInclusive
       - title: display_mode_horizontal_resolution_px_range
         path: /reference/assembly/UnsignedIntegerRangeInclusive
       - title: display_mode_refresh_rate_millihertz_range

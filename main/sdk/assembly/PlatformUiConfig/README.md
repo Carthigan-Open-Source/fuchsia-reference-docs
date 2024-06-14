@@ -82,6 +82,12 @@ Platform configuration options for the UI area.
             <td>The constraints on the display mode horizontal resolution, in pixels.</td>
             <td>[object]</td>
         </tr>
+        <tr id="display_mode">
+            <td><code>display_mode</code></td>
+            <td><code><a class='link' href="../DisplayModeConfig">DisplayModeConfig</code></td>
+            <td></td>
+            <td>[object]</td>
+        </tr>
         <tr id="display_composition">
             <td><code>display_composition</code></td>
             <td><code>bool</code></td>
