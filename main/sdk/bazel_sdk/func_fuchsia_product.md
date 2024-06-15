@@ -16,6 +16,7 @@
 | package_mode | - | `None` |
 | platform_artifacts | - | `None` |
 | legacy_bundle | - | `None` |
+| package_validation | - | `None` |
 | kwargs | - | - |
 
 
