@@ -139,11 +139,13 @@
 * [vmo_create_contiguous](vmo_create_contiguous.md) - 
 * [vmo_create_physical](vmo_create_physical.md) - 
 * [vmo_get_size](vmo_get_size.md) - 
+* [vmo_get_stream_size](vmo_get_stream_size.md) - 
 * [vmo_op_range](vmo_op_range.md) - 
 * [vmo_read](vmo_read.md) - Read bytes from the VMO.
 * [vmo_replace_as_executable](vmo_replace_as_executable.md) - 
 * [vmo_set_cache_policy](vmo_set_cache_policy.md) - 
 * [vmo_set_size](vmo_set_size.md) - 
+* [vmo_set_stream_size](vmo_set_stream_size.md) - 
 * [vmo_transfer_data](vmo_transfer_data.md) - 
 * [vmo_write](vmo_write.md) - Write bytes to the VMO.
 

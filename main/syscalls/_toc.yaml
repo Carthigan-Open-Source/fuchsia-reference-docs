@@ -211,6 +211,8 @@ toc:
     path: /reference/syscalls/vmo_create_physical.md
   - title: "zx_vmo_get_size"
     path: /reference/syscalls/vmo_get_size.md
+  - title: "zx_vmo_get_stream_size"
+    path: /reference/syscalls/vmo_get_stream_size.md
   - title: "zx_vmo_op_range"
     path: /reference/syscalls/vmo_op_range.md
   - title: "zx_vmo_read"
@@ -221,6 +223,8 @@ toc:
     path: /reference/syscalls/vmo_set_cache_policy.md
   - title: "zx_vmo_set_size"
     path: /reference/syscalls/vmo_set_size.md
+  - title: "zx_vmo_set_stream_size"
+    path: /reference/syscalls/vmo_set_stream_size.md
   - title: "zx_vmo_transfer_data"
     path: /reference/syscalls/vmo_transfer_data.md
   - title: "zx_vmo_write"
