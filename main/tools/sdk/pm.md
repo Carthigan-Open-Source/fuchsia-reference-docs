@@ -18,7 +18,6 @@ IMPORTANT: Please note that pm is being sunset and will be removed.
 
 Package Commands:
     build    - perform update and seal in order
-    seal     - seal package metadata into a meta.far
     archive  - construct a single .far representation of the package
 
 Repository Commands:
