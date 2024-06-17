@@ -193,6 +193,39 @@ interrupts.</li>
         </tr>
 </table>
 
+### GetMetadata {#Device.GetMetadata}
+
+<p>Returns the metadata associated with the device and |type|.
+Returns ZX_ERR_NOT_FOUND if the metadata does not exist.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Device.GetMetadata_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>type</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Device.GetMetadata_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetMetadata_Result'>Device_GetMetadata_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetMmioById {#Device.GetMmioById}
 
 <p>Returns a memory mapped IO (MMIO) resource for the given |index|.</p>
@@ -444,6 +477,21 @@ smcs.</li>
             <td><code>irq</code></td>
             <td>
                 <code>handle&lt;interrupt&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Device_GetMetadata_Response  {#Device_GetMetadata_Response data-text="Device_GetMetadata_Response"}
+*Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.device/platform-device.fidl;l=154)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Device_GetMetadata_Response.metadata">
+            <td><code>metadata</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -824,6 +872,36 @@ smcs.</li>
         </tr>
 </table>
 
+### Device_GetMetadata_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetMetadata_Result data-text="Device_GetMetadata_Result"}
+*Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.device/platform-device.fidl;l=154)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_GetMetadata_Result.response">
+<td><h3 id="Device_GetMetadata_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetMetadata_Response'>Device_GetMetadata_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_GetMetadata_Result.err">
+<td><h3 id="Device_GetMetadata_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_GetMetadata_Result.framework_err">
+<td><h3 id="Device_GetMetadata_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Device_GetMmioById_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetMmioById_Result data-text="Device_GetMmioById_Result"}
 *Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.device/platform-device.fidl;l=61)*
 <table>
@@ -1011,11 +1089,11 @@ smcs.</li>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.device/platform-device.fidl;l=150)*
+*Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.device/platform-device.fidl;l=159)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.device/platform-device.fidl;l=151">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.device/platform-device.fidl;l=160">device</a></td>
             <td>
                 <code>fuchsia.hardware.platform.device/Device</code>
             </td>
