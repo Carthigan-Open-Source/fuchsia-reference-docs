@@ -256,7 +256,7 @@ Returns an error ZX_ERR_NOT_FOUND if no drivers were affected.</p>
 
 ### GetCompositeInfo {#Manager.GetCompositeInfo}
 
-<p>Returns the list of composites in the system. This includes composites 
+<p>Returns the list of composites in the system. This includes composites
 that are not yet assembled and added into the node topology.</p>
 
 
