@@ -3302,7 +3302,7 @@ the sync step and can create multiple tokens at once.</p>
 &lt;EMPTY&gt;
 
 ### PixelFormatAndModifier  {#PixelFormatAndModifier data-text="PixelFormatAndModifier"}
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=286)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=319)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3338,7 +3338,7 @@ from set of values defined in <code>fuchsia.images2</code> format_modifier.fidl.
 ### CoherencyDomain [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CoherencyDomain data-text="CoherencyDomain"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=280)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=313)*
 <p><code>INACCESSIBLE</code> is only for cases where there is no CPU access to the
 buffers.</p>
 <p>Device-local memory that isn't reachable from the CPU is <code>CoherencyDomain</code>
@@ -4179,6 +4179,16 @@ participant is ok with sysmem selecting the CPU domain.</p>
 <p>If the CPU domain is selected, participants must ensure the CPU can read
 or write data to the buffer without cache operations outside of the
 participant.</p>
+<p>In other words, if a producer participant DMAs data directly to RAM on a
+non-cache-coherent architecture such as arm, the producer must ensure
+the CPU cache is clean wrt. the buffer before the DMA write, and
+invalidate the CPU cache after the DMA write and before indicating that
+the buffer is ready to any other participant. If a consumer participant
+DMAs data directly from RAM on a non-cache-coherent architecture such as
+arm, the consumer must flush the CPU cache wrt the buffer before the DMA
+read.</p>
+<p>CPU-only participants that don't do any DMA can just write and read the
+buffers (when they should) without needing to do any CPU cache ops.</p>
 </td>
         </tr>
         <tr id="BufferMemoryConstraints.ram_domain_supported">
@@ -4192,7 +4202,17 @@ participant.</p>
 (with CPU cache state such that the RAM data won't get corrupted by a
 dirty CPU cache line writing incorrect data to RAM), and a consumer
 reading using the CPU must invalidate CPU cache before reading (the
-producer doesn't guarantee zero stale &quot;clean&quot; cache lines)</p>
+producer doesn't guarantee zero stale &quot;clean&quot; cache lines).</p>
+<p>In other words, if a producer participant uses the CPU to write data on
+a non-cache-coherent architecture such as arm, the producer must flush
+the data to RAM before indicating to another participant that the buffer
+is ready. If a consumer participant uses the CPU to read data on a
+non-cache-coherent architecture such as arm, the participant must
+invalidate (typically flush+invalidate with knowledge that no cache
+lines are dirty) the CPU cache before reading the buffer.</p>
+<p>RAM-only participants that don't do any CPU accesses to a buffer can
+just do DMA to/from the buffers (when they should) without needing to
+do any CPU cache ops.</p>
 </td>
         </tr>
         <tr id="BufferMemoryConstraints.inaccessible_domain_supported">
@@ -4208,10 +4228,16 @@ are prevented. Attempts to read/write the data with the CPU may result
 in UB and/or process termination.</p>
 <p>If the INACCESSIBLE domain is selected, participants must only operate
 on the data using DMAs performed by HW, or platform-specific DMA-like
-requests to a secure environment.</p>
+requests to a secure environment (which will do the needed CPU cache ops
+similar to how a RAM domain participant would operate).</p>
 <p>Secure heaps only support INACCESSIBLE domain, and will fail allocation
 if any participant with <code>BufferUsage</code> other than <code>NONE_USAGE</code> does not
 set inaccessible_domain_supported to true.</p>
+<p>When the INACCESSIBLE domain is selected, participants (outside of
+secure/DRM environments) should not attempt to map buffers, and should
+not attempt to perform any CPU cache ops. In this respect, this domain
+is similar to RAM domain with all participants only doing DMA and no
+participant(s) doing CPU accesses.</p>
 </td>
         </tr>
         <tr id="BufferMemoryConstraints.permitted_heaps">
@@ -4404,7 +4430,7 @@ field for the heap indicated in
 ### ImageFormatConstraints  {#ImageFormatConstraints data-text="ImageFormatConstraints"}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=306)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=339)*
 <p>Describes constraints on layout of image data in buffers.</p>
 
 <table>
