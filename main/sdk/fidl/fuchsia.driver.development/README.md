@@ -9,10 +9,10 @@
 ## **PROTOCOLS**
 
 ## BootupWatcher {#BootupWatcher}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=122)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=126)*
 <p>Interface for watching when bootup is complete, in which there are no more bind and driver start
 activity.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 21</span>  <span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 
 ### WaitForBootup {#BootupWatcher.WaitForBootup}
@@ -447,6 +447,22 @@ should be bound vs. for which ones the matching process should be performed agai
             </td>
         </tr>
 </table>
+
+### WaitForBootup {#Manager.WaitForBootup}
+
+<p>Waits for bootup to complete.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 21</span></div>
+
+
+
+#### Request {#Manager.WaitForBootup_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Manager.WaitForBootup_Response}
+
+&lt;EMPTY&gt;
 
 ## NodeInfoIterator {#NodeInfoIterator}
 *Defined in [fuchsia.driver.development/iterators.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/iterators.fidl;l=31)*
