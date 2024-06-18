@@ -6,258 +6,258 @@ toc:
   - title: Rules
     section:
     - title: assembly_bundle
-      path: /reference/bazel_sdk/rule_assembly_bundle.md
+      path: /reference/bazel_sdk/assembly_bundle.md
+    - title: fuchsia_archivist_pipeline_test
+      path: /reference/bazel_sdk/fuchsia_archivist_pipeline_test.md
     - title: fuchsia_archivist_pipeline_test_manifest
-      path: /reference/bazel_sdk/rule_fuchsia_archivist_pipeline_test_manifest.md
+      path: /reference/bazel_sdk/fuchsia_archivist_pipeline_test_manifest.md
     - title: fuchsia_assemble_package
-      path: /reference/bazel_sdk/rule_fuchsia_assemble_package.md
+      path: /reference/bazel_sdk/fuchsia_assemble_package.md
+    - title: fuchsia_bind_cc_library
+      path: /reference/bazel_sdk/fuchsia_bind_cc_library.md
     - title: fuchsia_bind_library
-      path: /reference/bazel_sdk/rule_fuchsia_bind_library.md
+      path: /reference/bazel_sdk/fuchsia_bind_library.md
+    - title: fuchsia_board_configuration
+      path: /reference/bazel_sdk/fuchsia_board_configuration.md
     - title: fuchsia_board_input_bundle
-      path: /reference/bazel_sdk/rule_fuchsia_board_input_bundle.md
+      path: /reference/bazel_sdk/fuchsia_board_input_bundle.md
     - title: fuchsia_bootloader_partition
-      path: /reference/bazel_sdk/rule_fuchsia_bootloader_partition.md
+      path: /reference/bazel_sdk/fuchsia_bootloader_partition.md
     - title: fuchsia_bootstrap_partition
-      path: /reference/bazel_sdk/rule_fuchsia_bootstrap_partition.md
+      path: /reference/bazel_sdk/fuchsia_bootstrap_partition.md
+    - title: fuchsia_cc_binary
+      path: /reference/bazel_sdk/fuchsia_cc_binary.md
+    - title: fuchsia_cc_driver
+      path: /reference/bazel_sdk/fuchsia_cc_driver.md
+    - title: fuchsia_cc_test
+      path: /reference/bazel_sdk/fuchsia_cc_test.md
+    - title: fuchsia_component
+      path: /reference/bazel_sdk/fuchsia_component.md
+    - title: fuchsia_component_manifest
+      path: /reference/bazel_sdk/fuchsia_component_manifest.md
     - title: fuchsia_component_manifest_shard
-      path: /reference/bazel_sdk/rule_fuchsia_component_manifest_shard.md
+      path: /reference/bazel_sdk/fuchsia_component_manifest_shard.md
     - title: fuchsia_component_manifest_shard_collection
-      path: /reference/bazel_sdk/rule_fuchsia_component_manifest_shard_collection.md
+      path: /reference/bazel_sdk/fuchsia_component_manifest_shard_collection.md
     - title: fuchsia_debug_symbols
-      path: /reference/bazel_sdk/rule_fuchsia_debug_symbols.md
+      path: /reference/bazel_sdk/fuchsia_debug_symbols.md
+    - title: fuchsia_devicetree_visitor
+      path: /reference/bazel_sdk/fuchsia_devicetree_visitor.md
     - title: fuchsia_driver_bind_bytecode
-      path: /reference/bazel_sdk/rule_fuchsia_driver_bind_bytecode.md
+      path: /reference/bazel_sdk/fuchsia_driver_bind_bytecode.md
     - title: fuchsia_driver_bind_bytecode_test
-      path: /reference/bazel_sdk/rule_fuchsia_driver_bind_bytecode_test.md
+      path: /reference/bazel_sdk/fuchsia_driver_bind_bytecode_test.md
+    - title: fuchsia_driver_component
+      path: /reference/bazel_sdk/fuchsia_driver_component.md
     - title: fuchsia_driver_tool
-      path: /reference/bazel_sdk/rule_fuchsia_driver_tool.md
+      path: /reference/bazel_sdk/fuchsia_driver_tool.md
     - title: fuchsia_elf_sizes
-      path: /reference/bazel_sdk/rule_fuchsia_elf_sizes.md
+      path: /reference/bazel_sdk/fuchsia_elf_sizes.md
+    - title: fuchsia_fidl_bind_library
+      path: /reference/bazel_sdk/fuchsia_fidl_bind_library.md
+    - title: fuchsia_fidl_hlcpp_library
+      path: /reference/bazel_sdk/fuchsia_fidl_hlcpp_library.md
+    - title: fuchsia_fidl_library
+      path: /reference/bazel_sdk/fuchsia_fidl_library.md
+    - title: fuchsia_fidl_llcpp_library
+      path: /reference/bazel_sdk/fuchsia_fidl_llcpp_library.md
     - title: fuchsia_legacy_bundle
-      path: /reference/bazel_sdk/rule_fuchsia_legacy_bundle.md
+      path: /reference/bazel_sdk/fuchsia_legacy_bundle.md
     - title: fuchsia_licenses_classification
-      path: /reference/bazel_sdk/rule_fuchsia_licenses_classification.md
+      path: /reference/bazel_sdk/fuchsia_licenses_classification.md
     - title: fuchsia_licenses_collection
-      path: /reference/bazel_sdk/rule_fuchsia_licenses_collection.md
+      path: /reference/bazel_sdk/fuchsia_licenses_collection.md
     - title: fuchsia_licenses_notice
-      path: /reference/bazel_sdk/rule_fuchsia_licenses_notice.md
+      path: /reference/bazel_sdk/fuchsia_licenses_notice.md
     - title: fuchsia_licenses_review
-      path: /reference/bazel_sdk/rule_fuchsia_licenses_review.md
+      path: /reference/bazel_sdk/fuchsia_licenses_review.md
     - title: fuchsia_licenses_spdx
-      path: /reference/bazel_sdk/rule_fuchsia_licenses_spdx.md
+      path: /reference/bazel_sdk/fuchsia_licenses_spdx.md
+    - title: fuchsia_package
+      path: /reference/bazel_sdk/fuchsia_package.md
+    - title: fuchsia_package_directory
+      path: /reference/bazel_sdk/fuchsia_package_directory.md
+    - title: fuchsia_package_group
+      path: /reference/bazel_sdk/fuchsia_package_group.md
     - title: fuchsia_package_resource
-      path: /reference/bazel_sdk/rule_fuchsia_package_resource.md
+      path: /reference/bazel_sdk/fuchsia_package_resource.md
     - title: fuchsia_package_resource_collection
-      path: /reference/bazel_sdk/rule_fuchsia_package_resource_collection.md
+      path: /reference/bazel_sdk/fuchsia_package_resource_collection.md
     - title: fuchsia_package_resource_group
-      path: /reference/bazel_sdk/rule_fuchsia_package_resource_group.md
+      path: /reference/bazel_sdk/fuchsia_package_resource_group.md
     - title: fuchsia_package_size_check
-      path: /reference/bazel_sdk/rule_fuchsia_package_size_check.md
+      path: /reference/bazel_sdk/fuchsia_package_size_check.md
     - title: fuchsia_package_with_configs
-      path: /reference/bazel_sdk/rule_fuchsia_package_with_configs.md
+      path: /reference/bazel_sdk/fuchsia_package_with_configs.md
     - title: fuchsia_partition
-      path: /reference/bazel_sdk/rule_fuchsia_partition.md
+      path: /reference/bazel_sdk/fuchsia_partition.md
     - title: fuchsia_partitions_configuration
-      path: /reference/bazel_sdk/rule_fuchsia_partitions_configuration.md
+      path: /reference/bazel_sdk/fuchsia_partitions_configuration.md
     - title: fuchsia_platform_artifacts
-      path: /reference/bazel_sdk/rule_fuchsia_platform_artifacts.md
+      path: /reference/bazel_sdk/fuchsia_platform_artifacts.md
+    - title: fuchsia_prebuilt_board_configuration
+      path: /reference/bazel_sdk/fuchsia_prebuilt_board_configuration.md
+    - title: fuchsia_prebuilt_board_input_bundle
+      path: /reference/bazel_sdk/fuchsia_prebuilt_board_input_bundle.md
+    - title: fuchsia_prebuilt_package
+      path: /reference/bazel_sdk/fuchsia_prebuilt_package.md
     - title: fuchsia_prebuilt_partitions_configuration
-      path: /reference/bazel_sdk/rule_fuchsia_prebuilt_partitions_configuration.md
+      path: /reference/bazel_sdk/fuchsia_prebuilt_partitions_configuration.md
+    - title: fuchsia_prebuilt_product_configuration
+      path: /reference/bazel_sdk/fuchsia_prebuilt_product_configuration.md
+    - title: fuchsia_prebuilt_test_package
+      path: /reference/bazel_sdk/fuchsia_prebuilt_test_package.md
+    - title: fuchsia_product
+      path: /reference/bazel_sdk/fuchsia_product.md
     - title: fuchsia_product_assembly
-      path: /reference/bazel_sdk/rule_fuchsia_product_assembly.md
+      path: /reference/bazel_sdk/fuchsia_product_assembly.md
+    - title: fuchsia_product_bundle
+      path: /reference/bazel_sdk/fuchsia_product_bundle.md
+    - title: fuchsia_product_configuration
+      path: /reference/bazel_sdk/fuchsia_product_configuration.md
+    - title: fuchsia_product_image
+      path: /reference/bazel_sdk/fuchsia_product_image.md
     - title: fuchsia_product_size_check
-      path: /reference/bazel_sdk/rule_fuchsia_product_size_check.md
+      path: /reference/bazel_sdk/fuchsia_product_size_check.md
+    - title: fuchsia_remote_product_bundle
+      path: /reference/bazel_sdk/fuchsia_remote_product_bundle.md
     - title: fuchsia_repository_keys
-      path: /reference/bazel_sdk/rule_fuchsia_repository_keys.md
+      path: /reference/bazel_sdk/fuchsia_repository_keys.md
     - title: fuchsia_scrutiny_config
-      path: /reference/bazel_sdk/rule_fuchsia_scrutiny_config.md
+      path: /reference/bazel_sdk/fuchsia_scrutiny_config.md
     - title: fuchsia_size_report_aggregator
-      path: /reference/bazel_sdk/rule_fuchsia_size_report_aggregator.md
+      path: /reference/bazel_sdk/fuchsia_size_report_aggregator.md
+    - title: fuchsia_structured_config_cpp_elf_lib
+      path: /reference/bazel_sdk/fuchsia_structured_config_cpp_elf_lib.md
+    - title: fuchsia_structured_config_values
+      path: /reference/bazel_sdk/fuchsia_structured_config_values.md
+    - title: fuchsia_task
+      path: /reference/bazel_sdk/fuchsia_task.md
+    - title: fuchsia_task_ffx
+      path: /reference/bazel_sdk/fuchsia_task_ffx.md
+    - title: fuchsia_task_flash
+      path: /reference/bazel_sdk/fuchsia_task_flash.md
+    - title: fuchsia_test_component
+      path: /reference/bazel_sdk/fuchsia_test_component.md
+    - title: fuchsia_test_package
+      path: /reference/bazel_sdk/fuchsia_test_package.md
     - title: fuchsia_toolchain_info
-      path: /reference/bazel_sdk/rule_fuchsia_toolchain_info.md
+      path: /reference/bazel_sdk/fuchsia_toolchain_info.md
+    - title: fuchsia_unittest_package
+      path: /reference/bazel_sdk/fuchsia_unittest_package.md
     - title: fuchsia_unstripped_binary
-      path: /reference/bazel_sdk/rule_fuchsia_unstripped_binary.md
+      path: /reference/bazel_sdk/fuchsia_unstripped_binary.md
     - title: fuchsia_update_package
-      path: /reference/bazel_sdk/rule_fuchsia_update_package.md
+      path: /reference/bazel_sdk/fuchsia_update_package.md
     - title: fuchsia_virtual_device
-      path: /reference/bazel_sdk/rule_fuchsia_virtual_device.md
+      path: /reference/bazel_sdk/fuchsia_virtual_device.md
+    - title: fuchsia_workflow
+      path: /reference/bazel_sdk/fuchsia_workflow.md
+    - title: fuchsia_wrap_cc_binary
+      path: /reference/bazel_sdk/fuchsia_wrap_cc_binary.md
+    - title: fuchsia_wrap_cc_test
+      path: /reference/bazel_sdk/fuchsia_wrap_cc_test.md
+    - title: fuchsia_wrap_rust_binary
+      path: /reference/bazel_sdk/fuchsia_wrap_rust_binary.md
+    - title: ota_realm
+      path: /reference/bazel_sdk/ota_realm.md
+    - title: verbs.check_now
+      path: /reference/bazel_sdk/verbs.check_now.md
+    - title: verbs.create
+      path: /reference/bazel_sdk/verbs.create.md
+    - title: verbs.debug_symbols
+      path: /reference/bazel_sdk/verbs.debug_symbols.md
+    - title: verbs.delete
+      path: /reference/bazel_sdk/verbs.delete.md
+    - title: verbs.delete_repo
+      path: /reference/bazel_sdk/verbs.delete_repo.md
+    - title: verbs.download
+      path: /reference/bazel_sdk/verbs.download.md
+    - title: verbs.emu
+      path: /reference/bazel_sdk/verbs.emu.md
+    - title: verbs.fetch
+      path: /reference/bazel_sdk/verbs.fetch.md
+    - title: verbs.flash
+      path: /reference/bazel_sdk/verbs.flash.md
+    - title: verbs.help
+      path: /reference/bazel_sdk/verbs.help.md
+    - title: verbs.make_default
+      path: /reference/bazel_sdk/verbs.make_default.md
+    - title: verbs.noverb
+      path: /reference/bazel_sdk/verbs.noverb.md
+    - title: verbs.ota
+      path: /reference/bazel_sdk/verbs.ota.md
+    - title: verbs.publish
+      path: /reference/bazel_sdk/verbs.publish.md
+    - title: verbs.reboot
+      path: /reference/bazel_sdk/verbs.reboot.md
+    - title: verbs.remove
+      path: /reference/bazel_sdk/verbs.remove.md
+    - title: verbs.repo_add
+      path: /reference/bazel_sdk/verbs.repo_add.md
+    - title: verbs.set_channel
+      path: /reference/bazel_sdk/verbs.set_channel.md
+    - title: verbs.start
+      path: /reference/bazel_sdk/verbs.start.md
+    - title: verbs.stop
+      path: /reference/bazel_sdk/verbs.stop.md
+    - title: verbs.test_enumerated
+      path: /reference/bazel_sdk/verbs.test_enumerated.md
+    - title: verbs.wait
+      path: /reference/bazel_sdk/verbs.wait.md
+    - title: verbs.zip
+      path: /reference/bazel_sdk/verbs.zip.md
   - title: Providers
     section:
     - title: FuchsiaProductAssemblyBundleInfo
-      path: /reference/bazel_sdk/provider_FuchsiaProductAssemblyBundleInfo.md
+      path: /reference/bazel_sdk/FuchsiaProductAssemblyBundleInfo.md
     - title: FuchsiaProductAssemblyInfo
-      path: /reference/bazel_sdk/provider_FuchsiaProductAssemblyInfo.md
+      path: /reference/bazel_sdk/FuchsiaProductAssemblyInfo.md
     - title: FuchsiaProductImageInfo
-      path: /reference/bazel_sdk/provider_FuchsiaProductImageInfo.md
+      path: /reference/bazel_sdk/FuchsiaProductImageInfo.md
     - title: FuchsiaScrutinyConfigInfo
-      path: /reference/bazel_sdk/provider_FuchsiaScrutinyConfigInfo.md
+      path: /reference/bazel_sdk/FuchsiaScrutinyConfigInfo.md
   - title: Starlark Functions
     section:
     - title: clangd_compilation_database
-      path: /reference/bazel_sdk/func_clangd_compilation_database.md
+      path: /reference/bazel_sdk/clangd_compilation_database.md
     - title: ffx_task_rule
-      path: /reference/bazel_sdk/func_ffx_task_rule.md
-    - title: fuchsia_archivist_pipeline_test
-      path: /reference/bazel_sdk/func_fuchsia_archivist_pipeline_test.md
-    - title: fuchsia_bind_cc_library
-      path: /reference/bazel_sdk/func_fuchsia_bind_cc_library.md
-    - title: fuchsia_board_configuration
-      path: /reference/bazel_sdk/func_fuchsia_board_configuration.md
-    - title: fuchsia_cc_binary
-      path: /reference/bazel_sdk/func_fuchsia_cc_binary.md
-    - title: fuchsia_cc_driver
-      path: /reference/bazel_sdk/func_fuchsia_cc_driver.md
-    - title: fuchsia_cc_test
-      path: /reference/bazel_sdk/func_fuchsia_cc_test.md
-    - title: fuchsia_component
-      path: /reference/bazel_sdk/func_fuchsia_component.md
-    - title: fuchsia_component_manifest
-      path: /reference/bazel_sdk/func_fuchsia_component_manifest.md
+      path: /reference/bazel_sdk/ffx_task_rule.md
     - title: fuchsia_cpu_filter_dict
-      path: /reference/bazel_sdk/func_fuchsia_cpu_filter_dict.md
+      path: /reference/bazel_sdk/fuchsia_cpu_filter_dict.md
     - title: fuchsia_cpu_select
-      path: /reference/bazel_sdk/func_fuchsia_cpu_select.md
-    - title: fuchsia_devicetree_visitor
-      path: /reference/bazel_sdk/func_fuchsia_devicetree_visitor.md
-    - title: fuchsia_driver_component
-      path: /reference/bazel_sdk/func_fuchsia_driver_component.md
-    - title: fuchsia_fidl_bind_library
-      path: /reference/bazel_sdk/func_fuchsia_fidl_bind_library.md
-    - title: fuchsia_fidl_hlcpp_library
-      path: /reference/bazel_sdk/func_fuchsia_fidl_hlcpp_library.md
-    - title: fuchsia_fidl_library
-      path: /reference/bazel_sdk/func_fuchsia_fidl_library.md
-    - title: fuchsia_fidl_llcpp_library
-      path: /reference/bazel_sdk/func_fuchsia_fidl_llcpp_library.md
-    - title: fuchsia_package
-      path: /reference/bazel_sdk/func_fuchsia_package.md
-    - title: fuchsia_package_directory
-      path: /reference/bazel_sdk/func_fuchsia_package_directory.md
-    - title: fuchsia_package_group
-      path: /reference/bazel_sdk/func_fuchsia_package_group.md
-    - title: fuchsia_prebuilt_board_configuration
-      path: /reference/bazel_sdk/func_fuchsia_prebuilt_board_configuration.md
-    - title: fuchsia_prebuilt_board_input_bundle
-      path: /reference/bazel_sdk/func_fuchsia_prebuilt_board_input_bundle.md
-    - title: fuchsia_prebuilt_package
-      path: /reference/bazel_sdk/func_fuchsia_prebuilt_package.md
-    - title: fuchsia_prebuilt_product_configuration
-      path: /reference/bazel_sdk/func_fuchsia_prebuilt_product_configuration.md
-    - title: fuchsia_prebuilt_test_package
-      path: /reference/bazel_sdk/func_fuchsia_prebuilt_test_package.md
-    - title: fuchsia_product
-      path: /reference/bazel_sdk/func_fuchsia_product.md
-    - title: fuchsia_product_bundle
-      path: /reference/bazel_sdk/func_fuchsia_product_bundle.md
-    - title: fuchsia_product_configuration
-      path: /reference/bazel_sdk/func_fuchsia_product_configuration.md
-    - title: fuchsia_product_image
-      path: /reference/bazel_sdk/func_fuchsia_product_image.md
+      path: /reference/bazel_sdk/fuchsia_cpu_select.md
     - title: fuchsia_product_ota_config
-      path: /reference/bazel_sdk/func_fuchsia_product_ota_config.md
-    - title: fuchsia_remote_product_bundle
-      path: /reference/bazel_sdk/func_fuchsia_remote_product_bundle.md
+      path: /reference/bazel_sdk/fuchsia_product_ota_config.md
     - title: fuchsia_select
-      path: /reference/bazel_sdk/func_fuchsia_select.md
+      path: /reference/bazel_sdk/fuchsia_select.md
     - title: fuchsia_shell_task
-      path: /reference/bazel_sdk/func_fuchsia_shell_task.md
-    - title: fuchsia_structured_config_cpp_elf_lib
-      path: /reference/bazel_sdk/func_fuchsia_structured_config_cpp_elf_lib.md
-    - title: fuchsia_structured_config_values
-      path: /reference/bazel_sdk/func_fuchsia_structured_config_values.md
-    - title: fuchsia_task
-      path: /reference/bazel_sdk/func_fuchsia_task.md
-    - title: fuchsia_task_ffx
-      path: /reference/bazel_sdk/func_fuchsia_task_ffx.md
-    - title: fuchsia_task_flash
-      path: /reference/bazel_sdk/func_fuchsia_task_flash.md
+      path: /reference/bazel_sdk/fuchsia_shell_task.md
     - title: fuchsia_task_rule
-      path: /reference/bazel_sdk/func_fuchsia_task_rule.md
-    - title: fuchsia_test_component
-      path: /reference/bazel_sdk/func_fuchsia_test_component.md
-    - title: fuchsia_test_package
-      path: /reference/bazel_sdk/func_fuchsia_test_package.md
-    - title: fuchsia_unittest_package
-      path: /reference/bazel_sdk/func_fuchsia_unittest_package.md
-    - title: fuchsia_workflow
-      path: /reference/bazel_sdk/func_fuchsia_workflow.md
-    - title: fuchsia_wrap_cc_binary
-      path: /reference/bazel_sdk/func_fuchsia_wrap_cc_binary.md
-    - title: fuchsia_wrap_cc_test
-      path: /reference/bazel_sdk/func_fuchsia_wrap_cc_test.md
-    - title: fuchsia_wrap_rust_binary
-      path: /reference/bazel_sdk/func_fuchsia_wrap_rust_binary.md
+      path: /reference/bazel_sdk/fuchsia_task_rule.md
     - title: get_component_manifests
-      path: /reference/bazel_sdk/func_get_component_manifests.md
+      path: /reference/bazel_sdk/get_component_manifests.md
     - title: get_driver_component_manifests
-      path: /reference/bazel_sdk/func_get_driver_component_manifests.md
+      path: /reference/bazel_sdk/get_driver_component_manifests.md
     - title: get_fuchsia_api_levels
-      path: /reference/bazel_sdk/func_get_fuchsia_api_levels.md
-    - title: ota_realm
-      path: /reference/bazel_sdk/func_ota_realm.md
+      path: /reference/bazel_sdk/get_fuchsia_api_levels.md
     - title: rules_fuchsia_deps
-      path: /reference/bazel_sdk/func_rules_fuchsia_deps.md
+      path: /reference/bazel_sdk/rules_fuchsia_deps.md
     - title: shell_task_rule
-      path: /reference/bazel_sdk/func_shell_task_rule.md
+      path: /reference/bazel_sdk/shell_task_rule.md
     - title: tuf_repo
-      path: /reference/bazel_sdk/func_tuf_repo.md
+      path: /reference/bazel_sdk/tuf_repo.md
     - title: tuf_repo_root
-      path: /reference/bazel_sdk/func_tuf_repo_root.md
-    - title: verbs.check_now
-      path: /reference/bazel_sdk/func_verbs.check_now.md
-    - title: verbs.create
-      path: /reference/bazel_sdk/func_verbs.create.md
+      path: /reference/bazel_sdk/tuf_repo_root.md
     - title: verbs.custom
-      path: /reference/bazel_sdk/func_verbs.custom.md
-    - title: verbs.debug_symbols
-      path: /reference/bazel_sdk/func_verbs.debug_symbols.md
-    - title: verbs.delete
-      path: /reference/bazel_sdk/func_verbs.delete.md
-    - title: verbs.delete_repo
-      path: /reference/bazel_sdk/func_verbs.delete_repo.md
-    - title: verbs.download
-      path: /reference/bazel_sdk/func_verbs.download.md
-    - title: verbs.emu
-      path: /reference/bazel_sdk/func_verbs.emu.md
-    - title: verbs.fetch
-      path: /reference/bazel_sdk/func_verbs.fetch.md
-    - title: verbs.flash
-      path: /reference/bazel_sdk/func_verbs.flash.md
-    - title: verbs.help
-      path: /reference/bazel_sdk/func_verbs.help.md
-    - title: verbs.make_default
-      path: /reference/bazel_sdk/func_verbs.make_default.md
-    - title: verbs.noverb
-      path: /reference/bazel_sdk/func_verbs.noverb.md
-    - title: verbs.ota
-      path: /reference/bazel_sdk/func_verbs.ota.md
-    - title: verbs.publish
-      path: /reference/bazel_sdk/func_verbs.publish.md
-    - title: verbs.reboot
-      path: /reference/bazel_sdk/func_verbs.reboot.md
-    - title: verbs.remove
-      path: /reference/bazel_sdk/func_verbs.remove.md
-    - title: verbs.repo_add
-      path: /reference/bazel_sdk/func_verbs.repo_add.md
-    - title: verbs.set_channel
-      path: /reference/bazel_sdk/func_verbs.set_channel.md
-    - title: verbs.start
-      path: /reference/bazel_sdk/func_verbs.start.md
-    - title: verbs.stop
-      path: /reference/bazel_sdk/func_verbs.stop.md
-    - title: verbs.test_enumerated
-      path: /reference/bazel_sdk/func_verbs.test_enumerated.md
-    - title: verbs.wait
-      path: /reference/bazel_sdk/func_verbs.wait.md
-    - title: verbs.zip
-      path: /reference/bazel_sdk/func_verbs.zip.md
+      path: /reference/bazel_sdk/verbs.custom.md
   - title: Repository Rules
     section:
     - title: fuchsia_clang_repository
-      path: /reference/bazel_sdk/repo_rule_fuchsia_clang_repository.md
+      path: /reference/bazel_sdk/fuchsia_clang_repository.md
     - title: fuchsia_products_repository
-      path: /reference/bazel_sdk/repo_rule_fuchsia_products_repository.md
+      path: /reference/bazel_sdk/fuchsia_products_repository.md
     - title: fuchsia_sdk_repository
-      path: /reference/bazel_sdk/repo_rule_fuchsia_sdk_repository.md
+      path: /reference/bazel_sdk/fuchsia_sdk_repository.md
     - title: python_runtime_repository
-      path: /reference/bazel_sdk/repo_rule_python_runtime_repository.md
+      path: /reference/bazel_sdk/python_runtime_repository.md
