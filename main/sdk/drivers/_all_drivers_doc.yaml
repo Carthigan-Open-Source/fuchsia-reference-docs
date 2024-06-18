@@ -1226,22 +1226,6 @@ drivers_documentation:
 - areas:
   - Clock
   families:
-  - axg
-  - gxl
-  - g12a
-  - g12b
-  - sm1
-  - a5
-  - a1
-  manufacturer: AMLogic
-  models: []
-  name: amlogic-clk
-  path: //src/devices/clock/drivers/amlogic-clk
-  short_description: AMLogic clock subsystem driver
-  supported_system_configurations: []
-- areas:
-  - Clock
-  families:
   - generic
   manufacturer: ''
   models:
@@ -2726,16 +2710,6 @@ drivers_documentation:
 - areas:
   - USB
   families: []
-  manufacturer: AMLogic
-  models:
-  - A311D
-  name: aml-usb-phy
-  path: //src/devices/usb/drivers/aml-usb-phy
-  short_description: AMLogic USB PHY driver for vim3
-  supported_system_configurations: []
-- areas:
-  - USB
-  families: []
   manufacturer: Corigine
   models: []
   name: crg-udc
@@ -3105,88 +3079,6 @@ drivers_documentation:
   name: libmsd_vsi_test
   path: //src/graphics/drivers/msd-vsi-vip
   short_description: Test Magma Service Driver for Verisilicon ML
-  supported_system_configurations: []
-- areas:
-  - Misc
-  families: []
-  manufacturer: AMLogic
-  models:
-  - A5
-  - A1
-  name: aml-dsp
-  path: //src/media/audio/drivers/aml-dsp
-  short_description: AMLogic Dsp driver
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
-  families:
-  - g12
-  manufacturer: AMLogic
-  models:
-  - A5
-  name: aml-g12-pdm-dsp
-  path: //src/media/audio/drivers/aml-dsp/aml-g12-pdm-dsp
-  short_description: AMLogic g12 audio subsystem PDM driver using a HW DSP
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
-  families:
-  - g12
-  manufacturer: AMLogic
-  models:
-  - A5
-  name: aml-g12-tdm-dsp
-  path: //src/media/audio/drivers/aml-dsp/aml-g12-tdm-dsp
-  short_description: AMLogic g12 audio subsystem TDM driver using a HW DSP
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
-  families:
-  - g12
-  manufacturer: AMLogic
-  models:
-  - S905D2
-  - T931
-  - S905D3
-  - A5
-  - A1
-  name: aml-g12-pdm
-  path: //src/media/audio/drivers/aml-g12-pdm
-  short_description: AMLogic g12 audio subsystem PDM driver
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
-  families:
-  - g12
-  manufacturer: AMLogic
-  models:
-  - A311D
-  - S905D2
-  - T931
-  - S905D3
-  - A5
-  - A1
-  name: aml-g12-tdm
-  path: //src/media/audio/drivers/aml-g12-tdm
-  short_description: AMLogic g12 audio subsystem TDM driver
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
-  families:
-  - g12
-  manufacturer: AMLogic
-  models:
-  - S905D2
-  - T931
-  - S905D3
-  name: aml-g12-tdm-dai
-  path: //src/media/audio/drivers/aml-g12-tdm
-  short_description: AMLogic g12 audio subsystem DAI TDM driver
   supported_system_configurations: []
 - areas:
   - Media
