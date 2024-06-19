@@ -343,7 +343,7 @@ connections.</p>
 
 
 ## Composite {#Composite}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=74)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=77)*
 <p>The <code>Composite</code> interface is a FIDL protocol exposed by audio drivers. The <code>Composite</code> interface
 is generic and allows the configuration of various audio hardware types including those supported
 by the <code>StreamConfig</code>, <code>Dai</code> and <code>Codec</code> FIDL interfaces. The <code>Composite</code> interface is more
@@ -373,7 +373,7 @@ Returns <code>WRONG_TYPE</code> if the <code>ElementType</code> of the element r
         <tr>
             <td><code>processing_element_id</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='#ElementId'>ElementId</a></code>
             </td>
         </tr>
         <tr>
@@ -426,7 +426,7 @@ the parameters in SupportedFormats may be supported.</p>
         <tr>
             <td><code>processing_element_id</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='#ElementId'>ElementId</a></code>
             </td>
         </tr>
 </table>
@@ -514,7 +514,7 @@ the parameters in <code>SupportedFormats</code> may be supported.</p>
         <tr>
             <td><code>processing_element_id</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='#ElementId'>ElementId</a></code>
             </td>
         </tr>
 </table>
@@ -581,7 +581,7 @@ Returns <code>WRONG_TYPE</code> if the <code>ElementType</code> of the element r
         <tr>
             <td><code>processing_element_id</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='#ElementId'>ElementId</a></code>
             </td>
         </tr>
         <tr>
@@ -1456,12 +1456,12 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### Composite_CreateRingBuffer_Response  {#Composite_CreateRingBuffer_Response data-text="Composite_CreateRingBuffer_Response"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=130)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=133)*
 
 &lt;EMPTY&gt;
 
 ### Composite_GetDaiFormats_Response  {#Composite_GetDaiFormats_Response data-text="Composite_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=145)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=148)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1476,7 +1476,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### Composite_GetRingBufferFormats_Response  {#Composite_GetRingBufferFormats_Response data-text="Composite_GetRingBufferFormats_Response"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=113)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=116)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1491,12 +1491,12 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### Composite_Reset_Response  {#Composite_Reset_Response data-text="Composite_Reset_Response"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=93)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=96)*
 
 &lt;EMPTY&gt;
 
 ### Composite_SetDaiFormat_Response  {#Composite_SetDaiFormat_Response data-text="Composite_SetDaiFormat_Response"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=160)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=163)*
 
 &lt;EMPTY&gt;
 
@@ -2270,7 +2270,7 @@ If not included, there is no unique id for the Codec.</p>
 ### CompositeProperties  {#CompositeProperties data-text="CompositeProperties"}
 
 
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=9)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=12)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
 <table>
@@ -3135,7 +3135,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Composite_CreateRingBuffer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_CreateRingBuffer_Result data-text="Composite_CreateRingBuffer_Result"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=130)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=133)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Composite_CreateRingBuffer_Result.response">
@@ -3157,7 +3157,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Composite_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_GetDaiFormats_Result data-text="Composite_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=145)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=148)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Composite_GetDaiFormats_Result.response">
@@ -3179,7 +3179,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Composite_GetRingBufferFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_GetRingBufferFormats_Result data-text="Composite_GetRingBufferFormats_Result"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=113)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=116)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Composite_GetRingBufferFormats_Result.response">
@@ -3201,7 +3201,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Composite_Reset_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_Reset_Result data-text="Composite_Reset_Result"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=93)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=96)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Composite_Reset_Result.response">
@@ -3223,7 +3223,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Composite_SetDaiFormat_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_SetDaiFormat_Result data-text="Composite_SetDaiFormat_Result"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=160)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=163)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Composite_SetDaiFormat_Result.response">
@@ -3535,6 +3535,18 @@ notification updates to recover the hardware's clock.</p>
                 <code>uint32</code></td>
             <td></td>
         </tr>
+        <tr id="ElementId">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=8">ElementId</a></td>
+            <td>
+                <code>uint64</code></td>
+            <td></td>
+        </tr>
+        <tr id="TopologyId">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=9">TopologyId</a></td>
+            <td>
+                <code>uint64</code></td>
+            <td></td>
+        </tr>
 </table>
 
 ## **SERVICES**
@@ -3606,11 +3618,11 @@ notification updates to recover the hardware's clock.</p>
 </table>
 ### DeviceService {#DeviceService data-text="DeviceService"}
 
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=164)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=167)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=165">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=168">device</a></td>
             <td>
                 <code>fuchsia.hardware.audio/Composite</code>
             </td>
