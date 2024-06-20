@@ -463,7 +463,7 @@ to a single device. A device can only be bound to one <code>Control</code> at an
 </table>
 
 ## Observer {#Observer}
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=242)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=246)*
 <p><code>Observer</code> instances are used to learn the capabilities and state of an
 audio device, and to stay informed as its state changes over time. Each
 <code>Observer</code> is associated with an initialized audio device. An audio device
@@ -706,7 +706,7 @@ mechanism. (Devices that use devfs are automatically added, upon detection.)</p>
 </table>
 
 ## Registry {#Registry}
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=179)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=183)*
 <p><code>Registry</code> instances notify clients as devices arrive and depart, and they
 create observers (see <code>Observer</code>) that notify of more detailed state changes.</p>
 
@@ -1314,7 +1314,7 @@ Type: <code>uint32</code>
 ### ObserverGetReferenceClockError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ObserverGetReferenceClockError data-text="ObserverGetReferenceClockError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=314)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=318)*
 <p>Errors returned by <code>Observer/GetReferenceClock</code>.</p>
 
 <table>
@@ -1342,7 +1342,7 @@ Type: <code>uint32</code>
 ### ObserverWatchGainStateError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ObserverWatchGainStateError data-text="ObserverWatchGainStateError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=290)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=294)*
 <p>Errors returned by <code>Observer/WatchGainState</code>.</p>
 
 <table>
@@ -1370,7 +1370,7 @@ Type: <code>uint32</code>
 ### ObserverWatchPlugStateError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ObserverWatchPlugStateError data-text="ObserverWatchPlugStateError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=302)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=306)*
 <p>Errors returned by <code>Observer/WatchPlugState</code>.</p>
 
 <table>
@@ -1398,7 +1398,7 @@ Type: <code>uint32</code>
 ### PlugDetectCapabilities [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PlugDetectCapabilities data-text="PlugDetectCapabilities"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=159)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=163)*
 <p>The device's hot-plug capabilities.</p>
 
 <table>
@@ -1420,7 +1420,7 @@ Type: <code>uint32</code>
 ### PlugState [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PlugState data-text="PlugState"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=168)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=172)*
 <p>The current plugged-in state for the device.</p>
 
 <table>
@@ -1476,7 +1476,7 @@ Type: <code>uint32</code>
 ### RegistryCreateObserverError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RegistryCreateObserverError data-text="RegistryCreateObserverError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=223)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=227)*
 <p>Errors returned by <code>Registry/CreateObserver</code>.</p>
 
 <table>
@@ -1511,7 +1511,7 @@ used, or the device with <code>token_id</code> has been removed.</p>
 ### RegistryWatchDeviceRemovedError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RegistryWatchDeviceRemovedError data-text="RegistryWatchDeviceRemovedError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=217)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=221)*
 <p>Errors returned by <code>Registry/WatchDeviceRemoved</code>.</p>
 
 <table>
@@ -1527,7 +1527,7 @@ Type: <code>uint32</code>
 ### RegistryWatchDevicesAddedError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RegistryWatchDevicesAddedError data-text="RegistryWatchDevicesAddedError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=211)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=215)*
 <p>Errors returned by <code>Registry/WatchDevicesAdded</code>.</p>
 
 <table>
@@ -2039,7 +2039,7 @@ supported RingBuffer formats for a Dai or StreamConfig device, this value should
 ### GainCapabilities  {#GainCapabilities data-text="GainCapabilities"}
 
 
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=130)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=134)*
 <p>The device's overall gain capabilities.</p>
 
 <table>
@@ -2176,8 +2176,8 @@ may change across reboots.</p>
             <td>
                 <code>string[256]</code>
             </td>
-            <td><p>The device's high-level name, as received from devfs or the
-<code>Provider/AddDevice</code> caller.</p>
+            <td><p>The device's high-level name, as received from devfs or the <code>Provider/AddDevice</code> caller.
+This string must be non-empty.</p>
 <p>Required for all device types.</p>
 </td>
         </tr>
@@ -2187,7 +2187,8 @@ may change across reboots.</p>
             <td>
                 <code>string[256]</code>
             </td>
-            <td><p>The name of the device's manufacturer.</p>
+            <td><p>The name of the device's manufacturer.
+If present, this string must be non-empty.</p>
 <p>Optional for all device types.</p>
 </td>
         </tr>
@@ -2197,7 +2198,8 @@ may change across reboots.</p>
             <td>
                 <code>string[256]</code>
             </td>
-            <td><p>The device's high-level product name.</p>
+            <td><p>The device's high-level product name.
+If present, this string must be non-empty.</p>
 <p>Optional for all device types.</p>
 </td>
         </tr>
@@ -2234,7 +2236,8 @@ configuration settings.
 If the device exposes one or more RingBuffer ENDPOINT elements, this field must be present
 and its vector must contain exactly one entry for each relevant ENDPOINT element.
 If the device exposes NO RingBuffer ENDPOINT elements, this field must be omitted (entirely
-absent, rather than populated with an empty vector).</p>
+absent, rather than populated with an empty vector).
+If present, must contain at least one element.</p>
 <p>Required for StreamConfig; optional for Composite; absent for Codec.</p>
 </td>
         </tr>
@@ -2249,7 +2252,8 @@ of device configuration settings.
 If the device exposes one or more Dai ENDPOINT elements, this field must be present and its
 vector must contain exactly one entry for each relevant ENDPOINT element.
 If the device exposes NO Dai ENDPOINT elements, this field must be omitted (entirely absent,
-rather than populated with an empty vector).</p>
+rather than populated with an empty vector).
+If present, must contain at least one element.</p>
 <p>Required for Codec; optional for Composite; absent for StreamConfig.</p>
 </td>
         </tr>
@@ -2326,7 +2330,7 @@ If present, must contain at least one element.</p>
 ### Observer_GetReferenceClock_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Observer_GetReferenceClock_Response data-text="Observer_GetReferenceClock_Response"}
 
 
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=283)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=287)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2344,7 +2348,7 @@ If present, must contain at least one element.</p>
 ### Observer_WatchGainState_Response  {#Observer_WatchGainState_Response data-text="Observer_WatchGainState_Response"}
 
 
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=261)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=265)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2362,7 +2366,7 @@ If present, must contain at least one element.</p>
 ### Observer_WatchPlugState_Response  {#Observer_WatchPlugState_Response data-text="Observer_WatchPlugState_Response"}
 
 
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=270)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=274)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2492,7 +2496,7 @@ For now, <code>AddDevice</code> only accepts a <code>codec_client</code>, <code>
 ### RegistryCreateObserverRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryCreateObserverRequest data-text="RegistryCreateObserverRequest"}
 
 
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=197)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=201)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2521,7 +2525,7 @@ For now, <code>AddDevice</code> only accepts a <code>codec_client</code>, <code>
 ### Registry_CreateObserver_Response  {#Registry_CreateObserver_Response data-text="Registry_CreateObserver_Response"}
 
 
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=207)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=211)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2530,7 +2534,7 @@ For now, <code>AddDevice</code> only accepts a <code>codec_client</code>, <code>
 ### Registry_WatchDeviceRemoved_Response  {#Registry_WatchDeviceRemoved_Response data-text="Registry_WatchDeviceRemoved_Response"}
 
 
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=191)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=195)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2548,7 +2552,7 @@ For now, <code>AddDevice</code> only accepts a <code>codec_client</code>, <code>
 ### Registry_WatchDevicesAdded_Response  {#Registry_WatchDevicesAdded_Response data-text="Registry_WatchDevicesAdded_Response"}
 
 
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=182)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=186)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2943,7 +2947,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 </table>
 
 ### Observer_GetReferenceClock_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Observer_GetReferenceClock_Result data-text="Observer_GetReferenceClock_Result"}
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=283)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=287)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Observer_GetReferenceClock_Result.response">
@@ -2965,7 +2969,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 </table>
 
 ### Observer_WatchGainState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Observer_WatchGainState_Result data-text="Observer_WatchGainState_Result"}
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=261)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=265)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Observer_WatchGainState_Result.response">
@@ -2987,7 +2991,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 </table>
 
 ### Observer_WatchPlugState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Observer_WatchPlugState_Result data-text="Observer_WatchPlugState_Result"}
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=270)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=274)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Observer_WatchPlugState_Result.response">
@@ -3031,7 +3035,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 </table>
 
 ### Registry_CreateObserver_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Registry_CreateObserver_Result data-text="Registry_CreateObserver_Result"}
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=207)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=211)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Registry_CreateObserver_Result.response">
@@ -3053,7 +3057,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 </table>
 
 ### Registry_WatchDeviceRemoved_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Registry_WatchDeviceRemoved_Result data-text="Registry_WatchDeviceRemoved_Result"}
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=191)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=195)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Registry_WatchDeviceRemoved_Result.response">
@@ -3075,7 +3079,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 </table>
 
 ### Registry_WatchDevicesAdded_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Registry_WatchDevicesAdded_Result data-text="Registry_WatchDevicesAdded_Result"}
-*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=182)*
+*Defined in [fuchsia.audio.device/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/registry.fidl;l=186)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Registry_WatchDevicesAdded_Result.response">
