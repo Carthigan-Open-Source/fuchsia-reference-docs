@@ -237,6 +237,10 @@ Amount of memory.</td>
     <td>The multizone_leader settings for the platform.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/NetstackThreadCount">NetstackThreadCount</a></td>
+    <td>no description</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/NetstackVersion">NetstackVersion</a></td>
     <td>Network stack version to use.</td>
 </tr>

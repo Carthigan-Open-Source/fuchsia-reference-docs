@@ -25,6 +25,8 @@ toc:
         section:
         - title: Overview
           path: /reference/assembly/PlatformNetworkConfig
+        - title: netstack_thread_count
+          path: /reference/assembly/NetstackThreadCount
         - title: netstack_version
           path: /reference/assembly/NetstackVersion
         - title: networking
