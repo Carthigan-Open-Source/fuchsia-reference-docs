@@ -13,6 +13,10 @@ toc:
       path: /reference/bazel_sdk/fuchsia_archivist_pipeline_test_manifest.md
     - title: fuchsia_assemble_package
       path: /reference/bazel_sdk/fuchsia_assemble_package.md
+    - title: fuchsia_assembly_developer_overrides
+      path: /reference/bazel_sdk/fuchsia_assembly_developer_overrides.md
+    - title: fuchsia_assembly_developer_overrides_list
+      path: /reference/bazel_sdk/fuchsia_assembly_developer_overrides_list.md
     - title: fuchsia_bind_cc_library
       path: /reference/bazel_sdk/fuchsia_bind_cc_library.md
     - title: fuchsia_bind_library
