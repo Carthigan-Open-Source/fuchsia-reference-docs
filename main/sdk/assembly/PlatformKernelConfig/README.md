@@ -7,13 +7,13 @@ Platform configuration options for the kernel area.
         <tr id="sysmem_protected_memory_size">
             <td><code>sysmem_protected_memory_size</code></td>
             <td><code><a class='link' href="../MemorySize">MemorySize</code></td>
-            <td>Overrides the board-driver-specified size for sysmem&#x27;s default protected memory pool. Default value is 5%.</td>
+            <td>TODO(b/322009732): remove; this currently doesn&#x27;t do anything</td>
             <td></td>
         </tr>
         <tr id="sysmem_contiguous_memory_size">
             <td><code>sysmem_contiguous_memory_size</code></td>
             <td><code><a class='link' href="../MemorySize">MemorySize</code></td>
-            <td>Overrides the board-driver-specified size for sysmem&#x27;s contiguous memory pool. Default value is 0.</td>
+            <td>TODO(b/322009732): remove; this currently doesn&#x27;t do anything</td>
             <td></td>
         </tr>
         <tr id="oom_behavior">

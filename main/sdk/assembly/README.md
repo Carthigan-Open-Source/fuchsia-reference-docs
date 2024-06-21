@@ -301,6 +301,10 @@ no description</td>
     <td>Platform configuration options for the starnix area.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/PlatformSysmemConfig">PlatformSysmemConfig</a></td>
+    <td>Platform configuration options for sysmem. This config exists in both board and platform configs, to allow board config to override static defaults, and to allow platform config to override board config.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/PlatformUiConfig">PlatformUiConfig</a></td>
     <td>Platform configuration options for the UI area.</td>
 </tr>

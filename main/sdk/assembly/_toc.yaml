@@ -165,6 +165,14 @@ toc:
           path: /reference/assembly/ImageName
         - title: volume
           path: /reference/assembly/VolumeConfig
+    - title: sysmem
+      section:
+      - title: Overview
+        path: /reference/assembly/PlatformSysmemConfig
+      - title: contiguous_memory_size
+        path: /reference/assembly/MemorySize
+      - title: protected_memory_size
+        path: /reference/assembly/MemorySize
     - title: timekeeper
       path: /reference/assembly/TimekeeperConfig
     - title: ui

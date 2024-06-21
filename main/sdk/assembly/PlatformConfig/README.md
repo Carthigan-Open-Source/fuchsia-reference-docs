@@ -28,6 +28,12 @@ Platform configuration options.  These are the options that pertain to the platf
             <td>Platform configuration options for time maintenance and timekeeping.</td>
             <td>[object]</td>
         </tr>
+        <tr id="sysmem">
+            <td><code>sysmem</code></td>
+            <td><code><a class='link' href="../PlatformSysmemConfig">PlatformSysmemConfig</code></td>
+            <td>Platform configuration options for sysmem (contiguous/protected memory support). These override (field-by-field) any values set in sysmem_defaults in the board config.</td>
+            <td></td>
+        </tr>
         <tr id="storage">
             <td><code>storage</code></td>
             <td><code><a class='link' href="../StorageConfig">StorageConfig</code></td>
