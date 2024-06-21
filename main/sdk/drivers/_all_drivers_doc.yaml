@@ -2867,7 +2867,7 @@ drivers_documentation:
   - S905D3
   - S905D2
   - A311D
-  name: amlogic-display
+  name: amlogic-display-dfv1-unused
   path: //src/graphics/display/drivers/amlogic-display
   short_description: AMLogic display driver
   supported_system_configurations: []
@@ -2880,7 +2880,7 @@ drivers_documentation:
   - S905D3
   - S905D2
   - A311D
-  name: amlogic-display-dfv2-unused
+  name: amlogic-display
   path: //src/graphics/display/drivers/amlogic-display
   short_description: AMLogic display driver
   supported_system_configurations: []
