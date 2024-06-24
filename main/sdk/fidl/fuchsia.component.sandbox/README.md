@@ -674,6 +674,22 @@ from the framework.</p>
         </tr>
 </table>
 
+### DirEntry [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DirEntry data-text="DirEntry"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=41)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="DirEntry.token">
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='#Token'>Token</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Factory_CreateConnector_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Factory_CreateConnector_Response data-text="Factory_CreateConnector_Response"}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=274)*
 
@@ -741,22 +757,6 @@ from the framework.</p>
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="OneShotHandle.token">
-            <td><code>token</code></td>
-            <td>
-                <code><a class='link' href='#Token'>Token</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Open [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Open data-text="Open"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=41)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Open.token">
             <td><code>token</code></td>
             <td>
                 <code><a class='link' href='#Token'>Token</a></code>
@@ -1038,11 +1038,11 @@ Type: <code>uint32</code>
             </td>
             <td></td>
         </tr>
-        <tr id="Capability.open">
-<td><h3 id="Capability.open" class="add-link hide-from-toc">8</h3></td>
-            <td><code>open</code></td>
+        <tr id="Capability.dir_entry">
+<td><h3 id="Capability.dir_entry" class="add-link hide-from-toc">8</h3></td>
+            <td><code>dir_entry</code></td>
             <td>
-                <code><a class='link' href='#Open'>Open</a></code>
+                <code><a class='link' href='#DirEntry'>DirEntry</a></code>
             </td>
             <td></td>
         </tr>
