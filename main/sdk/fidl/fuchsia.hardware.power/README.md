@@ -443,13 +443,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="RequirementType.ACTIVE">
-<td><h3 id="RequirementType.ACTIVE" class="add-link hide-from-toc">ACTIVE</h3></td>
+        <tr id="RequirementType.ASSERTIVE">
+<td><h3 id="RequirementType.ASSERTIVE" class="add-link hide-from-toc">ASSERTIVE</h3></td>
             <td><code>1</code></td>
             <td></td>
         </tr>
-        <tr id="RequirementType.PASSIVE">
-<td><h3 id="RequirementType.PASSIVE" class="add-link hide-from-toc">PASSIVE</h3></td>
+        <tr id="RequirementType.OPPORTUNISTIC">
+<td><h3 id="RequirementType.OPPORTUNISTIC" class="add-link hide-from-toc">OPPORTUNISTIC</h3></td>
             <td><code>2</code></td>
             <td></td>
         </tr>
