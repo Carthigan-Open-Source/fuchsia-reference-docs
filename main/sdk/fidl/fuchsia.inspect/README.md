@@ -9,14 +9,86 @@
 ## **PROTOCOLS**
 
 ## InspectSink {#InspectSink}
-*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=22)*
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=29)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 21</span></div>
 
 
+### Escrow {#InspectSink.Escrow}
+
+<p>Instructs the server to store the VMO provided to make its data
+available to Inspect readers, even when the component that published
+this VMO isn't running.</p>
+<p>This is meant to be used when integrating with Component Framework's
+Escrow APIs to enable stopping when IDLE but still ensure that some
+useful diagnostics information is available.</p>
+<p>The client must provide a <code>token</code> that will be used as a unique
+identifier to this VMO by the the server. This token is an event pair, a
+client must provide one end of this event pair and hold to the other end
+(or escrow the handle it using Component APIs). If the server sees a
+PEER_CLOSED on the handle it received, it will drop the VMO associated
+with this token.</p>
+<p>If any of the required arguments isn't passed the connection will be
+closed.</p>
+<p>To learn more about stopping IDLE components, please refer to:
+https://fuchsia.dev/fuchsia-src/development/components/stop_idle</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#InspectSink.Escrow_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#InspectSinkEscrowRequest'>InspectSinkEscrowRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### FetchEscrow {#InspectSink.FetchEscrow}
+
+<p>Instructs the server to return (and stop tracking) the VMO associated
+with the given token.</p>
+<p>This is meant to be used when a component restarts and wants to fetch
+Inspect data that it escrowed.</p>
+<p>To learn more about stopping IDLE components, please refer to:
+https://fuchsia.dev/fuchsia-src/development/components/stop_idle</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#InspectSink.FetchEscrow_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#InspectSinkFetchEscrowRequest'>InspectSinkFetchEscrowRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#InspectSink.FetchEscrow_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#InspectSink_FetchEscrow_Result'>InspectSink_FetchEscrow_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### Publish {#InspectSink.Publish}
 
-<p>Publishes a handle to the <code>fuchsia.inspect.Tree</code> protocol that the server can use to read
-Inspect data, including lazy nodes.</p>
+<p>Publishes a handle to the <code>fuchsia.inspect.Tree</code> protocol that the
+server can use to read Inspect data, including lazy nodes.</p>
 
 
 
@@ -153,14 +225,130 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 </table>
 
 
+## **STRUCTS**
+
+### EscrowToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EscrowToken data-text="EscrowToken"}
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=9)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="EscrowToken.token">
+            <td><code>token</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **TABLES**
 
+### InspectSinkEscrowRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectSinkEscrowRequest data-text="InspectSinkEscrowRequest"}
+
+
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=58)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="InspectSinkEscrowRequest.vmo">
+<td><h3 id="InspectSinkEscrowRequest.vmo" class="add-link hide-from-toc">1</h3></td>
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td><p>The VMO containing Inspect data that the server will store.
+Required</p>
+</td>
+        </tr>
+        <tr id="InspectSinkEscrowRequest.token">
+<td><h3 id="InspectSinkEscrowRequest.token" class="add-link hide-from-toc">2</h3></td>
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='#EscrowToken'>EscrowToken</a></code>
+            </td>
+            <td><p>The token identifying this VMO and also serving as a controller to
+stop storing this VMO in the server.
+Required</p>
+</td>
+        </tr>
+        <tr id="InspectSinkEscrowRequest.name">
+<td><h3 id="InspectSinkEscrowRequest.name" class="add-link hide-from-toc">3</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td><p>An optional name to identify this VMO, that can be human readable.</p>
+<p>Optional</p>
+</td>
+        </tr>
+        <tr id="InspectSinkEscrowRequest.tree">
+<td><h3 id="InspectSinkEscrowRequest.tree" class="add-link hide-from-toc">4</h3></td>
+            <td><code>tree</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
+            </td>
+            <td><p>An optional reference to the Tree that was previously provided to
+the server using <code>Publish</code>. The server will drop the handle
+associated with that tree connection, triggering a peer closed on
+the tree server. This enables the client to ensure the following:</p>
+<ul>
+<li>Tree data and escrowed data won't be present twice in snapshots.</li>
+<li>The caller can know when to stop serving the tree, preventing data
+missing from snapshots.</li>
+</ul>
+<p>If <code>name</code> isn't provided, the <code>name</code> of this Inspect will be the one
+associated with this tree.</p>
+<p>If the server isn't tracking any handle associated with the source
+component with this koid, this will be ignored and treated as if
+nothing had been provided.</p>
+<p>Optional</p>
+</td>
+        </tr>
+</table>
+
+### InspectSinkFetchEscrowRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectSinkFetchEscrowRequest data-text="InspectSinkFetchEscrowRequest"}
+
+
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=102)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="InspectSinkFetchEscrowRequest.token">
+<td><h3 id="InspectSinkFetchEscrowRequest.token" class="add-link hide-from-toc">1</h3></td>
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='#EscrowToken'>EscrowToken</a></code>
+            </td>
+            <td><p>The token associated with the VMO taht we want to fetch. If this
+token isn't associated with any VMO the response will be empty.</p>
+<p>Required</p>
+</td>
+        </tr>
+        <tr id="InspectSinkFetchEscrowRequest.tree">
+<td><h3 id="InspectSinkFetchEscrowRequest.tree" class="add-link hide-from-toc">2</h3></td>
+            <td><code>tree</code></td>
+            <td>
+                <code><a class='link' href='#Tree'>Tree</a></code>
+            </td>
+            <td><p>A handle that the server can use to continue reading data associated
+with this VMO. The previous name that the component had given to
+this VMO will be maintained. This would be equivalent to calling
+<code>Publish</code> with the return VMO, except that it removes the race that
+can happen if Inspect data is read, between the time that the
+component fetches the VMO and publishes a tree for it.</p>
+<p>Optional</p>
+</td>
+        </tr>
+</table>
+
 ### InspectSinkPublishRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectSinkPublishRequest data-text="InspectSinkPublishRequest"}
 
 
-*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=25)*
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=32)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -177,6 +365,23 @@ Implementors may eagerly close the channel after sending the last batch.</p>
             <td><code>name</code></td>
             <td>
                 <code>string[4096]</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### InspectSink_FetchEscrow_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectSink_FetchEscrow_Response data-text="InspectSink_FetchEscrow_Response"}
+
+
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=118)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="InspectSink_FetchEscrow_Response.vmo">
+<td><h3 id="InspectSink_FetchEscrow_Response.vmo" class="add-link hide-from-toc">1</h3></td>
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
             </td>
             <td></td>
         </tr>
@@ -202,6 +407,30 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 </table>
 
 
+## **UNIONS**
+
+### InspectSink_FetchEscrow_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectSink_FetchEscrow_Result data-text="InspectSink_FetchEscrow_Result"}
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=118)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="InspectSink_FetchEscrow_Result.response">
+<td><h3 id="InspectSink_FetchEscrow_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#InspectSink_FetchEscrow_Response'>InspectSink_FetchEscrow_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="InspectSink_FetchEscrow_Result.framework_err">
+<td><h3 id="InspectSink_FetchEscrow_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 
 
 ## **CONSTANTS**
@@ -209,7 +438,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=7">MAX_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=14">MAX_NAME_LENGTH</a></td>
                 <td>
                     <code>4096</code>
                 </td>
