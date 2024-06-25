@@ -2867,19 +2867,6 @@ drivers_documentation:
   - S905D3
   - S905D2
   - A311D
-  name: amlogic-display-dfv1-unused
-  path: //src/graphics/display/drivers/amlogic-display
-  short_description: AMLogic display driver
-  supported_system_configurations: []
-- areas:
-  - Display
-  families: []
-  manufacturer: AMLogic
-  models:
-  - T931
-  - S905D3
-  - S905D2
-  - A311D
   name: amlogic-display
   path: //src/graphics/display/drivers/amlogic-display
   short_description: AMLogic display driver
