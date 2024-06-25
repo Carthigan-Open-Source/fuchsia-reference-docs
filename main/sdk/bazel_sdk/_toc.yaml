@@ -13,8 +13,6 @@ toc:
       path: /reference/bazel_sdk/fuchsia_archivist_pipeline_test_manifest.md
     - title: fuchsia_assemble_package
       path: /reference/bazel_sdk/fuchsia_assemble_package.md
-    - title: fuchsia_assembly_developer_overrides
-      path: /reference/bazel_sdk/fuchsia_assembly_developer_overrides.md
     - title: fuchsia_assembly_developer_overrides_list
       path: /reference/bazel_sdk/fuchsia_assembly_developer_overrides_list.md
     - title: fuchsia_bind_cc_library
@@ -99,6 +97,8 @@ toc:
       path: /reference/bazel_sdk/fuchsia_partitions_configuration.md
     - title: fuchsia_platform_artifacts
       path: /reference/bazel_sdk/fuchsia_platform_artifacts.md
+    - title: fuchsia_prebuilt_assembly_developer_overrides
+      path: /reference/bazel_sdk/fuchsia_prebuilt_assembly_developer_overrides.md
     - title: fuchsia_prebuilt_board_configuration
       path: /reference/bazel_sdk/fuchsia_prebuilt_board_configuration.md
     - title: fuchsia_prebuilt_board_input_bundle
