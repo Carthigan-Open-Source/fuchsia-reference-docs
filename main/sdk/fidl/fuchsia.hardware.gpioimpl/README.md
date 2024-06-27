@@ -450,7 +450,7 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 ## **STRUCTS**
 
 ### ControllerMetadata  {#ControllerMetadata data-text="ControllerMetadata"}
-*Defined in [fuchsia.hardware.gpioimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpioimpl/metadata.fidl;l=41)*
+*Defined in [fuchsia.hardware.gpioimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpioimpl/metadata.fidl;l=43)*
 <p>Information passed to the GPIO core driver through GpioImpl protocol methods.</p>
 
 <table>
@@ -558,7 +558,7 @@ Passed through GetControllerId to the core driver.</p>
 &lt;EMPTY&gt;
 
 ### InitMetadata  {#InitMetadata data-text="InitMetadata"}
-*Defined in [fuchsia.hardware.gpioimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpioimpl/metadata.fidl;l=36)*
+*Defined in [fuchsia.hardware.gpioimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpioimpl/metadata.fidl;l=38)*
 <p>Passed to the GPIO core driver in metadata as DEVICE_METADATA_GPIO_INIT. Steps are processed
 sequentially in the order that they appear in the vector. Processing occurs once during the GPIO
 core driver's bind hook.</p>
@@ -571,32 +571,6 @@ core driver's bind hook.</p>
                 <code>vector&lt;<a class='link' href='#InitStep'>InitStep</a>&gt;</code>
             </td>
             <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### InitStep  {#InitStep data-text="InitStep"}
-*Defined in [fuchsia.hardware.gpioimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpioimpl/metadata.fidl;l=26)*
-<p>A single init step to be performed by the GPIO core driver.</p>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="InitStep.index">
-            <td><code>index</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The platform-specific GPIO index that this step operates on.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="InitStep.call">
-            <td><code>call</code></td>
-            <td>
-                <code><a class='link' href='#InitCall'>InitCall</a></code>
-            </td>
-            <td><p>A call to make on this GPIO.</p>
-</td>
             <td>No default</td>
         </tr>
 </table>
@@ -629,6 +603,37 @@ purposes.</p>
 </table>
 
 
+
+## **TABLES**
+
+### InitStep  {#InitStep data-text="InitStep"}
+
+
+*Defined in [fuchsia.hardware.gpioimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpioimpl/metadata.fidl;l=26)*
+<p>A single init step to be performed by the GPIO core driver.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="InitStep.index">
+<td><h3 id="InitStep.index" class="add-link hide-from-toc">1</h3></td>
+            <td><code>index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The platform-specific GPIO index that this step operates on.
+This must be unset if <code>InitCall</code> is <code>delay</code> and must be set otherwise.</p>
+</td>
+        </tr>
+        <tr id="InitStep.call">
+<td><h3 id="InitStep.call" class="add-link hide-from-toc">2</h3></td>
+            <td><code>call</code></td>
+            <td>
+                <code><a class='link' href='#InitCall'>InitCall</a></code>
+            </td>
+            <td><p>A call to make on this GPIO. This must be set.</p>
+</td>
+        </tr>
+</table>
 
 
 ## **UNIONS**
