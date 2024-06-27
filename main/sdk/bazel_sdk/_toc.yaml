@@ -212,15 +212,6 @@ toc:
     - title: verbs.zip
       path: /reference/bazel_sdk/verbs.zip.md
   - title: Providers
-    section:
-    - title: FuchsiaProductAssemblyBundleInfo
-      path: /reference/bazel_sdk/FuchsiaProductAssemblyBundleInfo.md
-    - title: FuchsiaProductAssemblyInfo
-      path: /reference/bazel_sdk/FuchsiaProductAssemblyInfo.md
-    - title: FuchsiaProductImageInfo
-      path: /reference/bazel_sdk/FuchsiaProductImageInfo.md
-    - title: FuchsiaScrutinyConfigInfo
-      path: /reference/bazel_sdk/FuchsiaScrutinyConfigInfo.md
   - title: Starlark Functions
     section:
     - title: clangd_compilation_database
