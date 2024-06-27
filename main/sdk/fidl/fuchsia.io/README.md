@@ -687,6 +687,50 @@ Exceeding those rights causes an access denied error to be transmitted in the
 </table>
 
 
+### Open3 {#Directory.Open3}
+
+<p>Open (or create) a node relative to this directory. Any errors are communicated via an
+epitaph sent on the <code>object</code> channel.</p>
+<p>Errors:</p>
+<ul>
+<li><code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid</li>
+<li>See <a class='link' href='#Flags'>Flags</a> for other errors which may be communicated based on <code>flags</code></li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Directory.Open3_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>path</code></td>
+            <td>
+                <code><a class='link' href='#Path'>Path</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#Flags'>Flags</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#Options'>Options</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>object</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
 ### Query {#Directory.Query}
 
 
@@ -1742,7 +1786,7 @@ watcher request channel.</p>
 </table>
 
 ## Directory2 {#Directory2}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=158)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=296)*
 <p>A <a class='link' href='#Node2'>Node2</a> that is capable of containing other nodes.</p>
 
 
@@ -2085,6 +2129,50 @@ an optimization to avoid an additional round trip.</p>
         </tr>
         <tr>
             <td><code>object_request</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+### Open3 {#Directory2.Open3}
+
+<p>Open (or create) a node relative to this directory. Any errors are communicated via an
+epitaph sent on the <code>object</code> channel.</p>
+<p>Errors:</p>
+<ul>
+<li><code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid</li>
+<li>See <a class='link' href='#Flags'>Flags</a> for other errors which may be communicated based on <code>flags</code></li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Directory2.Open3_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>path</code></td>
+            <td>
+                <code><a class='link' href='#Path'>Path</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#Flags'>Flags</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#Options'>Options</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>object</code></td>
             <td>
                 <code>handle&lt;channel&gt;</code>
             </td>
@@ -5839,17 +5927,17 @@ not extend beyond the beginning of the file.</p>
 &lt;EMPTY&gt;
 
 ### Directory2_CreateSymlink_Response  {#Directory2_CreateSymlink_Response data-text="Directory2_CreateSymlink_Response"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=308)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=462)*
 
 &lt;EMPTY&gt;
 
 ### Directory2_Rename_Response  {#Directory2_Rename_Response data-text="Directory2_Rename_Response"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=262)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=416)*
 
 &lt;EMPTY&gt;
 
 ### Directory2_Unlink_Response  {#Directory2_Unlink_Response data-text="Directory2_Unlink_Response"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=230)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=384)*
 
 &lt;EMPTY&gt;
 
@@ -6301,7 +6389,7 @@ on that file.</p>
 ### CreationMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CreationMode data-text="CreationMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=117)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=255)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6613,7 +6701,7 @@ right on a file connection, but the file itself does not have the
 ### DirectoryProtocolOptions  {#DirectoryProtocolOptions data-text="DirectoryProtocolOptions"}
 
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=47)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=185)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6889,7 +6977,7 @@ always update this if this is the only attribute being updated.</p>
 ### NodeOptions  {#NodeOptions data-text="NodeOptions"}
 
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=18)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=156)*
 <p>Options used when opening a node.</p>
 
 <table>
@@ -6989,7 +7077,7 @@ if any specified attributes are not supported.</p>
 ### NodeProtocols  {#NodeProtocols data-text="NodeProtocols"}
 
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=46)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=184)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -7029,6 +7117,39 @@ Calling <code>SetFlags</code> on the resulting connection will result in <code>Z
 <a class='link' href='#NodeFlags.GET_REPRESENTATION'>NodeFlags.GET_REPRESENTATION</a> is specified, the <code>connector</code> variant will be returned
 (even if the object supports a different representation).</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
+</td>
+        </tr>
+</table>
+
+### Options  {#Options data-text="Options"}
+
+
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=145)*
+<p>Options which can be used with Open3. Unlike <a class='link' href='#Flags'>Flags</a>, these options are designed for specific
+use cases (e.g. to reduce round-trip latency when requesting attributes).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Options.attributes">
+<td><h3 id="Options.attributes" class="add-link hide-from-toc">1</h3></td>
+            <td><code>attributes</code></td>
+            <td>
+                <code><a class='link' href='#NodeAttributesQuery'>NodeAttributesQuery</a></code>
+            </td>
+            <td><p>Request a set of attributes to be sent with the OnRepresentation response. Has no effect
+if <code>Flags.FLAG_SEND_REPRESENTATION</code> is not set.</p>
+</td>
+        </tr>
+        <tr id="Options.create_attributes">
+<td><h3 id="Options.create_attributes" class="add-link hide-from-toc">2</h3></td>
+            <td><code>create_attributes</code></td>
+            <td>
+                <code><a class='link' href='#MutableNodeAttributes'>MutableNodeAttributes</a></code>
+            </td>
+            <td><p>Request a set of attributes to be set atomically when creating a new object. Has no effect
+if neither <code>Flags.FLAG_MAYBE_CREATE</code> nor <code>Flags.FLAG_MUST_CREATE</code> are set, or if an object
+already exists.</p>
 </td>
         </tr>
 </table>
@@ -7087,7 +7208,7 @@ target however it chooses.</p>
 ### UnlinkOptions  {#UnlinkOptions data-text="UnlinkOptions"}
 
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=223)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=377)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -7155,7 +7276,7 @@ target however it chooses.</p>
 </table>
 
 ### ConnectionProtocols [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConnectionProtocols data-text="ConnectionProtocols"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=183)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=321)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ConnectionProtocols.connector">
@@ -7179,7 +7300,7 @@ target however it chooses.</p>
 </table>
 
 ### Directory2_CreateSymlink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory2_CreateSymlink_Result data-text="Directory2_CreateSymlink_Result"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=308)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=462)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory2_CreateSymlink_Result.response">
@@ -7201,7 +7322,7 @@ target however it chooses.</p>
 </table>
 
 ### Directory2_Rename_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory2_Rename_Result data-text="Directory2_Rename_Result"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=262)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=416)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory2_Rename_Result.response">
@@ -7223,7 +7344,7 @@ target however it chooses.</p>
 </table>
 
 ### Directory2_Unlink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory2_Unlink_Result data-text="Directory2_Unlink_Result"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=230)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=384)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory2_Unlink_Result.response">
@@ -7811,7 +7932,7 @@ Type: <code>uint32</code>
 ### ConnectorFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConnectorFlags data-text="ConnectorFlags"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=185)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=323)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -7820,7 +7941,7 @@ Type: <code>uint64</code>
 ### FileProtocolFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FileProtocolFlags data-text="FileProtocolFlags"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=63)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=201)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -7861,6 +7982,165 @@ Type: <code>uint32</code>
 <td><h3 id="FileSignal.WRITABLE" class="add-link hide-from-toc">WRITABLE</h3></td>
             <td>33554432</td>
             <td><p>Indicates the file is ready for writing.</p>
+</td>
+        </tr>
+</table>
+
+### Flags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Flags data-text="Flags"}
+Type: <code>uint64</code>
+
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=23)*
+<p>Flags used to specify how a node should be opened. Note that ranges of bits are reserved
+for specific use cases:</p>
+<ul>
+<li>Bits  1-16: Permission flags <code>PERM_*</code> (e.g. <a class='link' href='#Flags.PERM_READ'>Flags.PERM_READ</a>).</li>
+<li>Bits 17-32: POSIX compatibile <code>O_*</code> flags (e.g. <a class='link' href='#Flags.FILE_TRUNCATE'>Flags.FILE_TRUNCATE</a> or <code>O_TRUNC</code>).</li>
+<li>Bits 33-64: Fuchsia-specific flags.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="Flags.PERM_CONNECT">
+<td><h3 id="Flags.PERM_CONNECT" class="add-link hide-from-toc">PERM_CONNECT</h3></td>
+            <td>1</td>
+            <td><p>Allows opening child nodes with <a class='link' href='#PROTOCOL_SERVICE'>PROTOCOL_SERVICE</a>.</p>
+</td>
+        </tr>
+        <tr id="Flags.PERM_READ">
+<td><h3 id="Flags.PERM_READ" class="add-link hide-from-toc">PERM_READ</h3></td>
+            <td>2</td>
+            <td><p>Read byte contents of a file.</p>
+</td>
+        </tr>
+        <tr id="Flags.PERM_WRITE">
+<td><h3 id="Flags.PERM_WRITE" class="add-link hide-from-toc">PERM_WRITE</h3></td>
+            <td>4</td>
+            <td><p>Write byte contents to a file.</p>
+</td>
+        </tr>
+        <tr id="Flags.PERM_EXECUTE">
+<td><h3 id="Flags.PERM_EXECUTE" class="add-link hide-from-toc">PERM_EXECUTE</h3></td>
+            <td>8</td>
+            <td><p>Execute byte contents of a file.</p>
+</td>
+        </tr>
+        <tr id="Flags.PERM_GET_ATTRIBUTES">
+<td><h3 id="Flags.PERM_GET_ATTRIBUTES" class="add-link hide-from-toc">PERM_GET_ATTRIBUTES</h3></td>
+            <td>16</td>
+            <td><p>Get/query attributes of a node.</p>
+</td>
+        </tr>
+        <tr id="Flags.PERM_SET_ATTRIBUTES">
+<td><h3 id="Flags.PERM_SET_ATTRIBUTES" class="add-link hide-from-toc">PERM_SET_ATTRIBUTES</h3></td>
+            <td>32</td>
+            <td><p>Set/update attributes of a node.</p>
+</td>
+        </tr>
+        <tr id="Flags.PERM_ENUMERATE">
+<td><h3 id="Flags.PERM_ENUMERATE" class="add-link hide-from-toc">PERM_ENUMERATE</h3></td>
+            <td>64</td>
+            <td><p>Enumerate (list) directory entries.</p>
+</td>
+        </tr>
+        <tr id="Flags.PERM_TRAVERSE">
+<td><h3 id="Flags.PERM_TRAVERSE" class="add-link hide-from-toc">PERM_TRAVERSE</h3></td>
+            <td>128</td>
+            <td><p>Allow opening a child node with a node protocol. Must be specified with PERM_ENUMERATE
+otherwise requests will fail with <code>ZX_ERR_INVALID_ARGS</code>.</p>
+</td>
+        </tr>
+        <tr id="Flags.PERM_MODIFY">
+<td><h3 id="Flags.PERM_MODIFY" class="add-link hide-from-toc">PERM_MODIFY</h3></td>
+            <td>256</td>
+            <td><p>Modify directory entries (create/rename/link/unlink). Must be specified with PERM_ENUMERATE
+otherwise requests will fail with <code>ZX_ERR_INVALID_ARGS</code>.</p>
+</td>
+        </tr>
+        <tr id="Flags.PERM_INHERIT_WRITE">
+<td><h3 id="Flags.PERM_INHERIT_WRITE" class="add-link hide-from-toc">PERM_INHERIT_WRITE</h3></td>
+            <td>8192</td>
+            <td><p>Inherit write permissions when available (PERM_WRITE, PERM_SET_ATTRIBUTES, PERM_MODIFY,
+PERM_ENUMERATE). Servers must ensure this flag is removed if the parent connection lacks any
+of these rights. See <a class='link' href='#INHERITED_WRITE_PERMISSIONS'>INHERITED_WRITE_PERMISSIONS</a> for the exact set of permissions that
+will be inherited.</p>
+</td>
+        </tr>
+        <tr id="Flags.PERM_INHERIT_EXECUTE">
+<td><h3 id="Flags.PERM_INHERIT_EXECUTE" class="add-link hide-from-toc">PERM_INHERIT_EXECUTE</h3></td>
+            <td>16384</td>
+            <td><p>Inherit execute permission when available (PERM_EXECUTE).
+Servers must ensure this flag is removed if the parent connection lacks PERM_EXECUTE.</p>
+</td>
+        </tr>
+        <tr id="Flags.PROTOCOL_SERVICE">
+<td><h3 id="Flags.PROTOCOL_SERVICE" class="add-link hide-from-toc">PROTOCOL_SERVICE</h3></td>
+            <td>4294967296</td>
+            <td><p>Connect to the underlying protocol if this is a service node. The caller must determine the
+correct protocol to use (e.g. based on path). Unless used with <a class='link' href='#PROTOCOL_NODE'>PROTOCOL_NODE</a>, specifying
+other flags with the request will fail with <code>ZX_ERR_INVALID_ARGS</code>.</p>
+</td>
+        </tr>
+        <tr id="Flags.PROTOCOL_NODE">
+<td><h3 id="Flags.PROTOCOL_NODE" class="add-link hide-from-toc">PROTOCOL_NODE</h3></td>
+            <td>4194304</td>
+            <td><p>Connect to the underlying node. Takes precedence over other protocols. If other <code>PROTOCOL_*</code>
+are specified, they will be used to validate the target node type. Requests will fail with
+<code>ZX_ERR_INVALID_ARGS</code> if flags other than <code>PROTOCOL_*</code> and <a class='link' href='#FLAG_SEND_REPRESENTATION'>FLAG_SEND_REPRESENTATION</a> are
+specified. Equivalent to POSIX <code>O_PATH</code>.</p>
+</td>
+        </tr>
+        <tr id="Flags.PROTOCOL_DIRECTORY">
+<td><h3 id="Flags.PROTOCOL_DIRECTORY" class="add-link hide-from-toc">PROTOCOL_DIRECTORY</h3></td>
+            <td>524288</td>
+            <td><p>Caller accepts <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a> protocol. Equivalent to POSIX <code>O_DIRECTORY</code>.</p>
+</td>
+        </tr>
+        <tr id="Flags.PROTOCOL_FILE">
+<td><h3 id="Flags.PROTOCOL_FILE" class="add-link hide-from-toc">PROTOCOL_FILE</h3></td>
+            <td>8589934592</td>
+            <td><p>Caller accepts <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a> protocol.</p>
+</td>
+        </tr>
+        <tr id="Flags.PROTOCOL_SYMLINK">
+<td><h3 id="Flags.PROTOCOL_SYMLINK" class="add-link hide-from-toc">PROTOCOL_SYMLINK</h3></td>
+            <td>17179869184</td>
+            <td><p>Caller accepts <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Symlink'>Symlink</a> protocol.</p>
+</td>
+        </tr>
+        <tr id="Flags.FLAG_SEND_REPRESENTATION">
+<td><h3 id="Flags.FLAG_SEND_REPRESENTATION" class="add-link hide-from-toc">FLAG_SEND_REPRESENTATION</h3></td>
+            <td>1099511627776</td>
+            <td><p>Caller requests a <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node.OnRepresentation'>Node.OnRepresentation</a> event on success.</p>
+</td>
+        </tr>
+        <tr id="Flags.FLAG_MAYBE_CREATE">
+<td><h3 id="Flags.FLAG_MAYBE_CREATE" class="add-link hide-from-toc">FLAG_MAYBE_CREATE</h3></td>
+            <td>65536</td>
+            <td><p>Create a new object if one doesn't exist, otherwise open an existing object. If set, a
+single <code>PROTOCOL_*</code> flag must be set indicating the type of object to create. Equivalent
+to POSIX <code>O_CREAT</code>.</p>
+</td>
+        </tr>
+        <tr id="Flags.FLAG_MUST_CREATE">
+<td><h3 id="Flags.FLAG_MUST_CREATE" class="add-link hide-from-toc">FLAG_MUST_CREATE</h3></td>
+            <td>131072</td>
+            <td><p>Create a new object if one doesn't exist, otherwise fail the request with
+<code>ZX_ERR_ALREADY_EXISTS</code>. If set, a single <code>PROTOCOL_*</code> flag must be set indicating the type
+of object to create. Takes precedence over <a class='link' href='#FLAG_CREATE'>FLAG_CREATE</a>. Equivalent to POSIX <code>O_EXCL</code>.</p>
+</td>
+        </tr>
+        <tr id="Flags.FILE_APPEND">
+<td><h3 id="Flags.FILE_APPEND" class="add-link hide-from-toc">FILE_APPEND</h3></td>
+            <td>1048576</td>
+            <td><p>Open the file in append mode. The seek pointer will be moved to end-of-file (EOF)
+before all writes. Equivalent to POSIX <code>O_APPEND</code>.</p>
+</td>
+        </tr>
+        <tr id="Flags.FILE_TRUNCATE">
+<td><h3 id="Flags.FILE_TRUNCATE" class="add-link hide-from-toc">FILE_TRUNCATE</h3></td>
+            <td>262144</td>
+            <td><p>Truncate the file to zero length upon opening it. Equivalent to POSIX <code>O_TRUNC</code>.</p>
 </td>
         </tr>
 </table>
@@ -8016,7 +8296,7 @@ Type: <code>uint64</code>
 ### NodeFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NodeFlags data-text="NodeFlags"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=19)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=157)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -8035,7 +8315,7 @@ round trip.</p>
 ### NodeProtocolFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NodeProtocolFlags data-text="NodeProtocolFlags"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=86)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=224)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -8317,7 +8597,7 @@ conflicts during node creation.</p>
 ### SymlinkProtocolFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SymlinkProtocolFlags data-text="SymlinkProtocolFlags"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=79)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=217)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -8326,7 +8606,7 @@ Type: <code>uint64</code>
 ### UnlinkFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UnlinkFlags data-text="UnlinkFlags"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=224)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=378)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -8457,6 +8737,14 @@ Type: <code>uint32</code>
                     <td><code>String</code></td>
             <td></td>
         </tr>
+        <tr id="INHERITED_WRITE_PERMISSIONS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=139">INHERITED_WRITE_PERMISSIONS</a></td>
+            <td><p>Set of rights that <a class='link' href='#Flags.PERM_INHERIT_WRITE'>Flags.PERM_INHERIT_WRITE</a> will inherit from the parent connection if
+specified. Note that if any of these permissions are missing from the connection, none of these
+permissions will be inherited.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
         <tr id="INO_UNKNOWN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=133">INO_UNKNOWN</a></td>
                 <td>
@@ -8465,6 +8753,34 @@ Type: <code>uint32</code>
                 <td><code>uint64</code></td>
             <td><p>Nodes which do not have ino values should return this value
 from Readdir and GetAttr.</p>
+</td>
+        </tr>
+        <tr id="MASK_KNOWN_PERMISSIONS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=128">MASK_KNOWN_PERMISSIONS</a></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="MASK_KNOWN_PROTOCOLS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=132">MASK_KNOWN_PROTOCOLS</a></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="MASK_PERMISSION_FLAGS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=122">MASK_PERMISSION_FLAGS</a></td>
+                <td>
+                    <code>65535</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="MASK_POSIX_FLAGS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=125">MASK_POSIX_FLAGS</a></td>
+                <td>
+                    <code>4294967295</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
         <tr id="MAX_ATTRIBUTE_NAME">
