@@ -101,10 +101,6 @@ toc:
         path: /reference/assembly/PlatformKernelConfig
       - title: oom_behavior
         path: /reference/assembly/OOMBehavior
-      - title: sysmem_contiguous_memory_size
-        path: /reference/assembly/MemorySize
-      - title: sysmem_protected_memory_size
-        path: /reference/assembly/MemorySize
     - title: media
       section:
       - title: Overview

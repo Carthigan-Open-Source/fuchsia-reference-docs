@@ -4,18 +4,6 @@ Platform configuration options for the kernel area.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="sysmem_protected_memory_size">
-            <td><code>sysmem_protected_memory_size</code></td>
-            <td><code><a class='link' href="../MemorySize">MemorySize</code></td>
-            <td>TODO(b/322009732): remove; this currently doesn&#x27;t do anything</td>
-            <td></td>
-        </tr>
-        <tr id="sysmem_contiguous_memory_size">
-            <td><code>sysmem_contiguous_memory_size</code></td>
-            <td><code><a class='link' href="../MemorySize">MemorySize</code></td>
-            <td>TODO(b/322009732): remove; this currently doesn&#x27;t do anything</td>
-            <td></td>
-        </tr>
         <tr id="oom_behavior">
             <td><code>oom_behavior</code></td>
             <td><code><a class='link' href="../OOMBehavior">OOMBehavior</code></td>
