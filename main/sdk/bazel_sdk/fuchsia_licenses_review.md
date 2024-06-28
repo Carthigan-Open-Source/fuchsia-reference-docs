@@ -3,7 +3,7 @@
 
 # fuchsia_licenses_review
 
-Produces a zip file with [name] containing license review material.
+Produces a zip file with \[name\] containing license review material.
 
 The file contains:
 

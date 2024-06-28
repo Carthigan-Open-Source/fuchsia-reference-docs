@@ -5,7 +5,7 @@
 
 Produces a json file with license classification output.
 
-The [name].json has the following schema:
+The \[name\].json has the following schema:
 
 ```
 {
