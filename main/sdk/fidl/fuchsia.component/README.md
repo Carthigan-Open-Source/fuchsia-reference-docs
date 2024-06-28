@@ -1016,7 +1016,7 @@ the child component is being created must specify
 <td><h3 id="CreateChildArgs.dictionary" class="add-link hide-from-toc">5</h3></td>
             <td><code>dictionary</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#Dictionary'>Dictionary</a></code>
+                <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#DictionaryRef'>DictionaryRef</a></code>
             </td>
             <td><p>A dictionary that contains extra capabilities for the component instance.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -1278,7 +1278,7 @@ the component.</p>
 <td><h3 id="StartChildArgs.dictionary" class="add-link hide-from-toc">3</h3></td>
             <td><code>dictionary</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#Dictionary'>Dictionary</a></code>
+                <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#DictionaryRef'>DictionaryRef</a></code>
             </td>
             <td><p>A dictionary that contains extra capabilities for the component instance.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
