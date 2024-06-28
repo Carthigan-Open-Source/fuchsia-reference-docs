@@ -513,7 +513,7 @@ drivers_documentation:
   - generic
   name: wlansoftmac
   path: //src/connectivity/wlan/drivers/wlansoftmac
-  short_description: WLAN SoftMAC driver
+  short_description: WLAN SoftMAC platform driver
   supported_system_configurations: []
 - areas:
   - Connectivity
