@@ -10,8 +10,8 @@ A board configuration that has been prebuilt and exists in a specific folder.
 
 | Name  | Description | Default |
 | :------------- | :------------- | :------------- |
-| name | - | - |
-| directory | - | - |
+| directory | - | `None` |
+| kwargs | - | - |
 
 
 

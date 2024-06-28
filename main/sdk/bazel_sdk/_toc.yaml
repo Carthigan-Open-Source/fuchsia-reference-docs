@@ -99,8 +99,6 @@ toc:
       path: /reference/bazel_sdk/fuchsia_platform_artifacts.md
     - title: fuchsia_prebuilt_assembly_developer_overrides
       path: /reference/bazel_sdk/fuchsia_prebuilt_assembly_developer_overrides.md
-    - title: fuchsia_prebuilt_board_configuration
-      path: /reference/bazel_sdk/fuchsia_prebuilt_board_configuration.md
     - title: fuchsia_prebuilt_board_input_bundle
       path: /reference/bazel_sdk/fuchsia_prebuilt_board_input_bundle.md
     - title: fuchsia_prebuilt_package
@@ -113,8 +111,6 @@ toc:
       path: /reference/bazel_sdk/fuchsia_prebuilt_test_package.md
     - title: fuchsia_product
       path: /reference/bazel_sdk/fuchsia_product.md
-    - title: fuchsia_product_assembly
-      path: /reference/bazel_sdk/fuchsia_product_assembly.md
     - title: fuchsia_product_bundle
       path: /reference/bazel_sdk/fuchsia_product_bundle.md
     - title: fuchsia_product_configuration
@@ -222,6 +218,8 @@ toc:
       path: /reference/bazel_sdk/fuchsia_cpu_filter_dict.md
     - title: fuchsia_cpu_select
       path: /reference/bazel_sdk/fuchsia_cpu_select.md
+    - title: fuchsia_prebuilt_board_configuration
+      path: /reference/bazel_sdk/fuchsia_prebuilt_board_configuration.md
     - title: fuchsia_product_ota_config
       path: /reference/bazel_sdk/fuchsia_product_ota_config.md
     - title: fuchsia_select

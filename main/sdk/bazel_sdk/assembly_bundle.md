@@ -3,7 +3,7 @@
 
 # assembly_bundle
 
-Declares a target to wrap a prebuilt Assembly Input Bundle (AIB).
+Declares a target to wrap a prebuilt legacy Assembly Input Bundle (AIB).
 
 ## **ATTRIBUTES**
 
