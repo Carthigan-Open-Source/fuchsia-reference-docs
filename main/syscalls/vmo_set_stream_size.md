@@ -76,7 +76,7 @@ of failure, a negative error value is returned.
 [`zx_vmo_create()`]: vmo_create.md
 [`zx_vmo_get_size()`]: vmo_get_size.md
 [`zx_vmo_get_stream_size()`]: vmo_get_size.md
-[`zx_vmo_get_size()`]: vmo_set_size.md
+[`zx_vmo_set_size()`]: vmo_set_size.md
 [`zx_vmo_op_range()`]: vmo_op_range.md
 [`zx_vmo_read()`]: vmo_read.md
 [`zx_vmo_write()`]: vmo_write.md

@@ -26,8 +26,8 @@ zx_status_t zx_vmo_get_stream_size(zx_handle_t handle, uint64_t* size);
 ## Description
 
 `zx_vmo_get_stream_size()` returns the current stream size of the virtual memory object (VMO).
-The stream size specified when creating a VMO (e.g. with ['zx_vmo_create()']) or resizing a VMO
-(e.g. with [`zx_vmo_set_stream_size()`])) will not be rounded up to the next system page size
+The stream size specified when creating a VMO (e.g. with [`zx_vmo_create()`]) or resizing a VMO
+(e.g. with [`zx_vmo_set_stream_size()`]) will not be rounded up to the next system page size
 boundary. So, unlike the VMO size, the value returned by `zx_vmo_get_stream_size()` will not
 necessarily be page-aligned.
 

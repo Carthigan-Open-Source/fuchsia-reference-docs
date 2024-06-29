@@ -35,7 +35,7 @@ implicitly to `std::string_view`, `std::u8string_view`, or other types with
 equivalent two-argument constructor signatures.
 
 The string constant may be of any length.  It is in read-only memory provided
-by the [vDSO](../../concepts/kernel/vdso.md).  Thus it is always accessible at
+by the [vDSO](/docs/concepts/kernel/vdso.md).  Thus it is always accessible at
 the same address for the life of the process and its contents never change.
 
 The first four characters identify the version scheme. An example of the string

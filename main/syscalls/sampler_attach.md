@@ -51,7 +51,5 @@ build param is not set to true.
 ## See also
 
  - [`zx_sampler_create()`]
- - [`zx_sampler_destroy()`]
 
 [`zx_sampler_create()`]: sampler_create.md
-[`zx_sampler_destroy()`]: sampler_destroy.md

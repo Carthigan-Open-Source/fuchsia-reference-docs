@@ -90,9 +90,7 @@ following rights:
  - [`zx_handle_close()`]
  - [`zx_system_set_performance_info()`]
  - [`zx_port_create()`]
- - [`zx_port_write()`]
 
 [`zx_handle_close()`]: handle_close.md
 [`zx_system_set_performance_info()`]: system_set_performance_info.md
 [`zx_port_create()`]: port_create.md
-[`zx_port_read()`]: port_read.md
