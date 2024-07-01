@@ -11,7 +11,7 @@ Command | Description
 [pave](../cmd/pave.md) | run bootserver for paving
 [pave-zedboot](../cmd/pave-zedboot.md) | run bootserver for paving zedboot
 [serve](../cmd/serve.md) | start the update server and attach to a running fuchsia device
-[update](../cmd/update.md) | DEPRECATED! [deprecated] alias for fx ota
+[update](../cmd/update.md) | DEPRECATED! deprecated alias for fx ota
 [update-if-in-base](../cmd/update-if-in-base.md) | check if packages are in base and update the device if needed
 [force-ota-from-devhost](../cmd/force-ota-from-devhost.md) | force an Over The Air system update from devhost (reboots!)
 [gc](../cmd/gc.md) | garbage collect packages on the target (reboots!)

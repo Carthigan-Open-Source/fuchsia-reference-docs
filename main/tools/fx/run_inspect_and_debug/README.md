@@ -9,7 +9,7 @@ Command | Description
 [qemu](../cmd/qemu.md) | start fuchsia in qemu with a FVM disk
 [run-netboot](../cmd/run-netboot.md) | start fuchsia in qemu via netboot
 [symbolize](../cmd/symbolize.md) | Deprecated, please use "ffx debug symbolize"
-[syslog](../cmd/syslog.md) | DEPRECATED! [deprecated] alias for fx log
+[syslog](../cmd/syslog.md) | DEPRECATED! deprecated alias for fx log
 [bindc](../cmd/bindc.md) | run the bind program compiler and debugger
 [binutils](../cmd/binutils.md) | Provides a shortcut to the prebuilt LLVM binutils tools
 [blobstats](../cmd/blobstats.md) | compute some blobfs statistics from the build

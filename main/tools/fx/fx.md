@@ -1,4 +1,4 @@
-# fx command
+## fx command
 
 For help with specific subcommands, see [Overview page](index.md).
 

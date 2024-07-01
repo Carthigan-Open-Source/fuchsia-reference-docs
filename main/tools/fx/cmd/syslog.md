@@ -1,6 +1,6 @@
 # DEPRECATED! fx syslog
 
-DEPRECATED! [deprecated] alias for fx log
+DEPRECATED! deprecated alias for fx log
 
 ```none
 usage: fx syslog [--raw] [flags]

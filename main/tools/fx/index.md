@@ -106,11 +106,11 @@ Command | Category | Description
 [status](cmd/status.md) | [Other](other/README.md) | print relevant information about the developer setup
 [symbolize](cmd/symbolize.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Deprecated, please use "ffx debug symbolize"
 [sync-to](cmd/sync-to.md) | [Source tree](source_tree/README.md) | Sync the local Fuchsia source tree to a given state
-[syslog](cmd/syslog.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | DEPRECATED! [deprecated] alias for fx log
+[syslog](cmd/syslog.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | DEPRECATED! deprecated alias for fx log
 [test](cmd/test.md) | [Test](test/README.md) | Entry point for all Fuchsia tests (host, target and end-to-end)
 [testgen](cmd/testgen.md) | [Test](test/README.md) | Component integration test auto-generator
 [unset-device](cmd/unset-device.md) | [Device discovery](device_discovery/README.md) | unset the default device to interact with
-[update](cmd/update.md) | [Software delivery](software_delivery/README.md) | DEPRECATED! [deprecated] alias for fx ota
+[update](cmd/update.md) | [Software delivery](software_delivery/README.md) | DEPRECATED! deprecated alias for fx ota
 [update-if-in-base](cmd/update-if-in-base.md) | [Software delivery](software_delivery/README.md) | check if packages are in base and update the device if needed
 [use](cmd/use.md) | [Build](build/README.md) | re-use a previous build directory set up by `fx set`
 [vendor](cmd/vendor.md) | [Other](other/README.md) | forward commands to vendor/\*/scripts/devshell
