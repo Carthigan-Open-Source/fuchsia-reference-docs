@@ -270,7 +270,7 @@ Usage:  ffx component create [--config <config...>] moniker url
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--config</nobr> | provide a configuration override to the component being run. Requires `mutability: [ "parent" ]` on the configuration field. Specified in the format `KEY=VALUE` where `VALUE` is a JSON string which can be resolved as the correct type of configuration value.
+| <nobr>--config</nobr> | provide a configuration override to the component being run. Requires `mutability: \[ "parent" ]` on the configuration field. Specified in the format `KEY=VALUE` where `VALUE` is a JSON string which can be resolved as the correct type of configuration value.
 
 
 
@@ -714,7 +714,7 @@ __Options__ | &nbsp;
 | <nobr>-r, --recreate</nobr> | destroy and recreate the component instance if it already exists
 | <nobr>-f, --follow-logs</nobr> | start printing logs from the started component after it has started
 | <nobr>--connect-stdio</nobr> | connect stdin, stdout, and stderr to the component (requires component to be in a collection with single_run durability)
-| <nobr>--config</nobr> | provide a configuration override to the component being run. Requires `mutability: [ "parent" ]` on the configuration field. Specified in the format `KEY=VALUE` where `VALUE` is a JSON string which can be resolved as the correct type of configuration value.
+| <nobr>--config</nobr> | provide a configuration override to the component being run. Requires `mutability: \[ "parent" ]` on the configuration field. Specified in the format `KEY=VALUE` where `VALUE` is a JSON string which can be resolved as the correct type of configuration value.
 
 
 
@@ -2144,7 +2144,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [console](#console) | [EXPERIMENTAL] Connect to a running Fuchsia emulator's console.
+| [console](#console) | \[EXPERIMENTAL] Connect to a running Fuchsia emulator's console.
 | [list](#list) | List running Fuchsia emulators.
 | [show](#show) | Show Fuchsia emulator details.
 | [start](#start) | Start the Fuchsia emulator.
@@ -2172,7 +2172,7 @@ https://fuchsia.dev/fuchsia-src/get-started/set_up_femu.</pre>
 
 ### console
 
-[EXPERIMENTAL] Connect to a running Fuchsia emulator's console.
+\[EXPERIMENTAL] Connect to a running Fuchsia emulator's console.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -2270,7 +2270,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--accel</nobr> | virtualization acceleration. Valid choices are "none" to disable acceleration, "hyper" to use the host's hypervisor interface (KVM on Linux and HVF on MacOS), or "auto" to use the hypervisor if detected. The default value is "auto".
 | <nobr>--config</nobr> | specify a configuration file to populate the command line flags for the emulator. Defaults to a Handlebars config specified in the Product Bundle manifest.
-| <nobr>--dev-config</nobr> | specify developer config file to append onto the configuration. This is a JSON file with the object structure: &#123;&#123;   "args": [],   "kernel_args": [],   "env" : &#123;&#123;"key": "value"&#125;&#125;  &#125;&#125;
+| <nobr>--dev-config</nobr> | specify developer config file to append onto the configuration. This is a JSON file with the object structure: &#123;&#123;   "args": \[],   "kernel_args": \[],   "env" : &#123;&#123;"key": "value"&#125;&#125;  &#125;&#125;
 | <nobr>--console</nobr> | launch the emulator in serial console mode. This redirects the virtual serial port to the host's input/output streams, multi-plexed with the QEMU monitor console, then maintains a connection to those streams rather than returning control to the host terminal. This is especially useful when the guest is running without networking enabled. Note: Control sequences are passed through to the guest system in this mode, so Crtl-c will terminate the guest system's shell, rather than the emulator process itself. If you need to hard-kill the emulator, use the QEMU sequence 'Ctrl-a x' instead.
 | <nobr>--debugger</nobr> | pause on launch and wait for a debugger process to attach before resuming. The guest operating system will not begin execution until a debugger, such as gdb or lldb, attaches to the emulator process and signals the emulator to continue.
 | <nobr>--device</nobr> | the virtual device specification used to configure the emulator. This can be the name of a device listed in the product bundle, or the path to a custom virtual device file. A default for this flag can be set by running `ffx config set emu.device <type>`. If --device is not specified and no default is set, then `ffx emu` will attempt to use the first device listed in the PBM(v1), or the product bundle's recommended device(v2).
@@ -2355,7 +2355,7 @@ working directory, which contains emulator state, staged image files, etc.
 Use the --persist flag if you need to leave the working directory intact while
 shutting down the emulator, for debugging or troubleshooting purposes. The
 working directory will be left in place, and the emulator will be marked
-[Inactive] in `ffx emu list` results until stop is called for that instance
+\[Inactive] in `ffx emu list` results until stop is called for that instance
 without the --persist flag.</pre>
 
 
@@ -9135,7 +9135,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-r, --repository</nobr> | register this repository. Default is `devhost`.
 | <nobr>--trusted-root</nobr> | path to the root metadata that was used to sign the repository TUF metadata. This establishes the root of trust for this repository. If the TUF metadata was not signed by this root metadata, running this command will result in an error. Default is to use 1.root.json from the repository.
-| <nobr>--address</nobr> | address on which to serve the repository. Note that this can be either IPV4 or IPV6. For example, [::]:8083 or 127.0.0.1:8083 Default is `[::]:8083`.
+| <nobr>--address</nobr> | address on which to serve the repository. Note that this can be either IPV4 or IPV6. For example, \[::]:8083 or 127.0.0.1:8083 Default is `\[::]:8083`.
 | <nobr>--repo-path</nobr> | location of the package repo. Default is given by the build directory obtained from the ffx context.
 | <nobr>--product-bundle</nobr> | location of product bundle.
 | <nobr>--alias</nobr> | set up a rewrite rule mapping each `alias` host to the repository identified by `name`.
@@ -9194,7 +9194,7 @@ Usage:  ffx repository server start [--address <address>]
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--address</nobr> | address on which to start the repository. Note that this can be either IPV4 or IPV6. For example, [::]:8083 or 127.0.0.1:8083
+| <nobr>--address</nobr> | address on which to start the repository. Note that this can be either IPV4 or IPV6. For example, \[::]:8083 or 127.0.0.1:8083
 
 
 
@@ -10196,7 +10196,7 @@ Usage:  ffx target get-ssh-address [-t <timeout>]
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>-t, --timeout</nobr> | the timeout in seconds [default = 1.0]
+| <nobr>-t, --timeout</nobr> | the timeout in seconds \[default = 1.0]
 
 
 
@@ -11062,7 +11062,7 @@ Usage:  ffx target wait [-t <timeout>] [-d]
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>-t, --timeout</nobr> | the timeout in seconds [default = 120]. A value of 0 implies no timeout.
+| <nobr>-t, --timeout</nobr> | the timeout in seconds \[default = 120]. A value of 0 implies no timeout.
 | <nobr>-d, --down</nobr> | wait for target to go down
 
 

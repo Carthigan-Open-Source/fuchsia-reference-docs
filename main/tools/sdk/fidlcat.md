@@ -48,7 +48,7 @@ __OPTIONS:__
       the first two characters of the build ID and yyyyyyyy is the rest.
       However, the name of the directory doesn't need to be .build-id.
 
-  --colors=[never|auto|always]
+  --colors=\[never|auto|always]
       For pretty print, use colors:
       - never
       - auto: only if running in a terminal (default value)
@@ -63,7 +63,7 @@ __OPTIONS:__
 
   --connect
       The host and port of the debug agent running on the target Fuchsia
-      instance, of the form [<ipv6_addr>]:port.
+      instance, of the form \[<ipv6_addr>]:port.
 
   --dump-messages
       Always display the message binary dump even if we can decode the message.

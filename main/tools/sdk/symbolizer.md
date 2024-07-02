@@ -34,7 +34,7 @@ __OPTIONS:__
       --analytics=disable          Disable collection of analytics and save the
                                    status in a configuration file.
 
-  --auth [deprecated]
+  --auth \[deprecated]
       Starts the authentication process for symbol servers.
 
   --build-id-dir=<path>
@@ -59,7 +59,7 @@ __OPTIONS:__
       should contain multiple lines in the format of "<build ID> <file path>".
 
   --omit-module-lines
-      Omit the "[[[ELF module ...]]]" lines from the output.
+      Omit the "\[\[\[ELF module ...]]]" lines from the output.
 
   --prettify-backtrace
       Try to prettify backtraces.

@@ -94,10 +94,10 @@ __OPTIONS:__
             If specified, additional includes to expect will be read from the path provided. The input format is
             delimited by newlines.
     -p, --includepath <includepath>...
-            base paths for resolving includes [default: ]
+            base paths for resolving includes \[default: ]
 
     -r, --includeroot <includeroot>
-            base path for resolving include paths that start with "//" [default: ]
+            base path for resolving include paths that start with "//" \[default: ]
 
 
 ```
@@ -146,10 +146,10 @@ __OPTIONS:__
             The set of non-standard features to compile with. Only applies to CML files.
 
     -p, --includepath <includepath>...
-            base paths for resolving includes [default: ]
+            base paths for resolving includes \[default: ]
 
     -r, --includeroot <includeroot>
-            base path for resolving include paths that start with "//" [default: ]
+            base path for resolving include paths that start with "//" \[default: ]
 
         --must-offer-protocol <must_offer_protocol>...
             protocols to verify that all children and collections are offered
@@ -258,16 +258,16 @@ __OPTIONS:__
 
             If specified, include paths will be listed here, delimited by newlines.
     -p, --includepath <includepath>...
-            base paths for resolving includes [default: ]
+            base paths for resolving includes \[default: ]
 
     -r, --includeroot <includeroot>
-            base path for resolving include paths that start with "//" [default: ]
+            base path for resolving include paths that start with "//" \[default: ]
 
     -o, --output <output>
             file to write the merged results to, will print to stdout if not provided
 
         --validate <validate>
-            validate the result [default: true]
+            validate the result \[default: true]
 
 
 ```
