@@ -8681,7 +8681,7 @@ __Subcommands__ | &nbsp;
 | [package](#package) | List the packages inside a repository
 | [publish](#publish) | Publish packages.
 | [remove](#remove) | 
-| [serve](#serve) | (EXPERIMENTAL) serve the repository server, registering repositories to device
+| [serve](#serve) | serve repositories and product bundles, and register repositories to device
 | [server](#server) | Inspect and manage the repository server
 
 
@@ -9122,7 +9122,7 @@ __Options__ | &nbsp;
 
 ### serve
 
-(EXPERIMENTAL) serve the repository server, registering repositories to device
+serve repositories and product bundles, and register repositories to device
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
