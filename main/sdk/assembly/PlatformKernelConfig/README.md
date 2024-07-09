@@ -8,7 +8,7 @@ Platform configuration options for the kernel area.
             <td><code>oom_behavior</code></td>
             <td><code><a class='link' href="../OOMBehavior">OOMBehavior</code></td>
             <td></td>
-            <td>[object]</td>
+            <td>\[object]</td>
         </tr>
         <tr id="memory_compression">
             <td><code>memory_compression</code></td>
@@ -25,7 +25,7 @@ Platform configuration options for the kernel area.
         <tr id="continuous_eviction">
             <td><code>continuous_eviction</code></td>
             <td><code>bool</code></td>
-            <td>Configures kernel eviction to run continually in the background to try and keep the system out of memory pressure, as opposed to triggering one-shot eviction only at memory pressure level transitions. Enables the &#x60;kernel_evict_continuous&#x60; assembly input bundle.</td>
+            <td>Configures kernel eviction to run continually in the background to try and keep the system out of memory pressure, as opposed to triggering one-shot eviction only at memory pressure level transitions. Enables the `kernel_evict_continuous` assembly input bundle.</td>
             <td></td>
         </tr>
         <tr id="aslr_entropy_bits">

@@ -20,7 +20,7 @@
 </tr>
 <tr>
     <td><a href="/reference/assembly/AssemblyConfig">AssemblyConfig</a></td>
-    <td>Configuration for a Product Assembly operation.  This is a high-level operation that takes a more abstract description of what is desired in the assembled product images, and then generates the complete Image Assembly configuration (&#x60;crate::config::ImageAssemblyConfig&#x60;) from that.</td>
+    <td>Configuration for a Product Assembly operation.  This is a high-level operation that takes a more abstract description of what is desired in the assembled product images, and then generates the complete Image Assembly configuration (`crate::config::ImageAssemblyConfig`) from that.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/AudioConfig">AudioConfig</a></td>
@@ -134,17 +134,17 @@ These control security and behavioral settings within the platform, and can chan
 </tr>
 <tr>
     <td><a href="/reference/assembly/FeatureSupportLevel">FeatureSupportLevel</a></td>
-    <td>The platform&#x27;s base service level.
+    <td>The platform's base service level.
 
 This is the basis for the contract with the product as to what the minimal set of services that are available in the platform will be.  Features can be enabled on top of this most-basic level, but some features will require a higher basic level of support.
 
 These were initially based on the product definitions that are used to provide the basis for all other products:
 
-bringup.gni  (Bootstrap) +--&gt; minimal.gni  (Minimal) +--&gt; core.gni +--&gt; (everything else)
+bringup.gni  (Bootstrap) +--> minimal.gni  (Minimal) +--> core.gni +--> (everything else)
 
-The &#x60;Utility&#x60; level is between &#x60;Bootstrap&#x60; and &#x60;Minimal&#x60;, adding the &#x60;/core&#x60; realm and those children of &#x60;/core&#x60; needed by all systems that include &#x60;/core&#x60;.
+The `Utility` level is between `Bootstrap` and `Minimal`, adding the `/core` realm and those children of `/core` needed by all systems that include `/core`.
 
-The standard (default) level is &#x60;Minimal&#x60;. It is the level that should be used by products&#x27; main system.</td>
+The standard (default) level is `Minimal`. It is the level that should be used by products' main system.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/FeedbackConfig">FeedbackConfig</a></td>
@@ -156,15 +156,15 @@ The standard (default) level is &#x60;Minimal&#x60;. It is the level that should
 
 A Utf8PathBuf which can be either file-relative, or has been resolved with the path to the containing file.
 
-The &#x27;serde::Deserialize&#x27; implementation results in these path being in the file-relative state.
+The 'serde::Deserialize' implementation results in these path being in the file-relative state.
 
-The FileRelativePathBuf has &#x27;From&#x27; implementations that create it in the &quot;resolved&quot; state when converting from path formats that are used by an application (str, String, Utf8Path, Utf8PathBuf, etc.)
+The FileRelativePathBuf has 'From' implementations that create it in the "resolved" state when converting from path formats that are used by an application (str, String, Utf8Path, Utf8PathBuf, etc.)
 
-&#x60;&#x60;&#x60; use assembly_file_relative_path::FileRelativePathBuf;
+<code> use assembly_file_relative_path::FileRelativePathBuf;
 
-let path: FileRelativePathBuf &#x3D; &quot;some/path/to/file_1.json&quot;.into(); assert_eq!( path, FileRelativePathBuf::Resolved(&quot;some/path/to/file_1.json&quot;.into()) );
+let path: FileRelativePathBuf = "some/path/to/file_1.json".into(); assert_eq!( path, FileRelativePathBuf::Resolved("some/path/to/file_1.json".into()) );
 
-let relative &#x3D; path.make_relative_to_dir(&quot;some/path&quot;)?; assert_eq!( relative, FileRelativePathBuf::FileRelative(&quot;to/file_1.json&quot;.into()) ); &#x60;&#x60;&#x60;</td>
+let relative = path.make_relative_to_dir("some/path")?; assert_eq!( relative, FileRelativePathBuf::FileRelative("to/file_1.json".into()) ); </code></td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/FilesystemImageMode">FilesystemImageMode</a></td>
@@ -318,11 +318,11 @@ no description</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/PolicyConfig">PolicyConfig</a></td>
-    <td>Allows the product owner to define the values that the Omaha Client&#x27;s FuchsiaPolicy implementation is configured with.</td>
+    <td>Allows the product owner to define the values that the Omaha Client's FuchsiaPolicy implementation is configured with.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/PolicyLabels">PolicyLabels</a></td>
-    <td>The SWD Policies are laid out in [RFC-0118](https://https://fuchsia.dev/fuchsia-src/contribute/governance/rfcs/0118_swd_policy_at_image_assembly_rfc)</td>
+    <td>The SWD Policies are laid out in \[RFC-0118](https://https://fuchsia.dev/fuchsia-src/contribute/governance/rfcs/0118_swd_policy_at_image_assembly_rfc)</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/PowerConfig">PowerConfig</a></td>
@@ -354,7 +354,7 @@ no description</td>
 
 This also includes configuration for those packages:
 
-&#x60;&#x60;&#x60;json5 packages: { base: [ { manifest: &quot;path/to/package_a/package_manifest.json&quot;, }, { manifest: &quot;path/to/package_b/package_manifest.json&quot;, config_data: { &quot;foo.cfg&quot;: &quot;path/to/some/source/file/foo.cfg&quot;, &quot;bar/more/data.json&quot;: &quot;path/to/some.json&quot;, }, }, ], cache: [] } &#x60;&#x60;&#x60;</td>
+<code>json5 packages: &#123; base: \[ &#123; manifest: "path/to/package_a/package_manifest.json", &#125;, &#123; manifest: "path/to/package_b/package_manifest.json", config_data: &#123; "foo.cfg": "path/to/some/source/file/foo.cfg", "bar/more/data.json": "path/to/some.json", &#125;, &#125;, ], cache: \[] &#125; <code></td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/RecoveryConfig">RecoveryConfig</a></td>
@@ -384,7 +384,7 @@ no description</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/Snoop">Snoop</a></td>
-    <td>Specifies the configuration for the Bluetooth Snoop component (&#x60;bt-snoop&#x60;).</td>
+    <td>Specifies the configuration for the Bluetooth Snoop component (`bt-snoop`).</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/StorageConfig">StorageConfig</a></td>
@@ -418,7 +418,7 @@ no description</td>
     <td><a href="/reference/assembly/UpdateChecker">UpdateChecker</a></td>
     <td>Failed to generate docs for complex UpdateChecker enum: b/332348955
 
-The UpdateChecker enum represents the particular implementation of the update-checker tool on the target that the &#x60;update&#x60; package depends on</td>
+The UpdateChecker enum represents the particular implementation of the update-checker tool on the target that the `update` package depends on</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/UsbConfig">UsbConfig</a></td>

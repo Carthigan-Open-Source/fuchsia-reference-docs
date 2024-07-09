@@ -12,7 +12,7 @@ A representative struct of all the configurable details of the software delivery
         </tr>
         <tr id="tuf_config_paths">
             <td><code>tuf_config_paths</code></td>
-            <td><code>Vec&lt;Utf8PathBuf&gt;</code></td>
+            <td><code>Vec<Utf8PathBuf></code></td>
             <td></td>
             <td></td>
         </tr>

@@ -8,13 +8,13 @@ Platform configuration options for the starnix area.
             <td><code>multizone_leader</code></td>
             <td><code><a class='link' href="../MultizoneConfig">MultizoneConfig</code></td>
             <td></td>
-            <td>[object]</td>
+            <td>\[object]</td>
         </tr>
         <tr id="camera">
             <td><code>camera</code></td>
             <td><code><a class='link' href="../CameraConfig">CameraConfig</code></td>
             <td></td>
-            <td>[object]</td>
+            <td>\[object]</td>
         </tr>
         <tr id="audio">
             <td><code>audio</code></td>

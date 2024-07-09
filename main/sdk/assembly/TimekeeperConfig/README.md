@@ -7,13 +7,13 @@ Platform configuration options for the input area.
         <tr id="time_source_endpoint_url">
             <td><code>time_source_endpoint_url</code></td>
             <td><code>string</code></td>
-            <td>If set, the device&#x27;s real time clock is only ever read from, but not written to.</td>
+            <td>If set, the device's real time clock is only ever read from, but not written to.</td>
             <td></td>
         </tr>
         <tr id="serve_test_protocols">
             <td><code>serve_test_protocols</code></td>
             <td><code>bool</code></td>
-            <td>If set, Timekeeper will serve test-only protocols from the library &#x60;fuchsia.time.test&#x60;.</td>
+            <td>If set, Timekeeper will serve test-only protocols from the library `fuchsia.time.test`.</td>
             <td></td>
         </tr>
         <tr id="first_sampling_delay_sec">

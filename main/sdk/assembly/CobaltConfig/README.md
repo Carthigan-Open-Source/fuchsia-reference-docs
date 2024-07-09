@@ -6,7 +6,7 @@ Configuration options for the cobalt configuration area.
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="api_key">
             <td><code>api_key</code></td>
-            <td><code>Option&lt;Utf8PathBuf&gt;</code></td>
+            <td><code>Option<Utf8PathBuf></code></td>
             <td></td>
             <td></td>
         </tr>

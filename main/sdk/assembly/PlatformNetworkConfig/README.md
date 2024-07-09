@@ -15,7 +15,7 @@ The unified binary provides space savings for space-constrained products, tradin
         <tr id="networking">
             <td><code>networking</code></td>
             <td><code><a class='link' href="../NetworkingConfig">NetworkingConfig</code></td>
-            <td>Only used to control networking for the &#x60;utility&#x60; and &#x60;minimal&#x60; feature_set_levels.</td>
+            <td>Only used to control networking for the `utility` and `minimal` feature_set_levels.</td>
             <td></td>
         </tr>
         <tr id="netstack_version">
@@ -34,13 +34,13 @@ Platform default will be used if unspecified.</td>
         </tr>
         <tr id="netstack_config_path">
             <td><code>netstack_config_path</code></td>
-            <td><code>Option&lt;Utf8PathBuf&gt;</code></td>
+            <td><code>Option<Utf8PathBuf></code></td>
             <td></td>
             <td></td>
         </tr>
         <tr id="netcfg_config_path">
             <td><code>netcfg_config_path</code></td>
-            <td><code>Option&lt;Utf8PathBuf&gt;</code></td>
+            <td><code>Option<Utf8PathBuf></code></td>
             <td></td>
             <td></td>
         </tr>
@@ -58,7 +58,7 @@ Platform default will be used if unspecified.</td>
         </tr>
         <tr id="google_maps_api_key_path">
             <td><code>google_maps_api_key_path</code></td>
-            <td><code>Option&lt;Utf8PathBuf&gt;</code></td>
+            <td><code>Option<Utf8PathBuf></code></td>
             <td></td>
             <td></td>
         </tr>

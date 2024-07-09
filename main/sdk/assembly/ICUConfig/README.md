@@ -7,7 +7,7 @@ System assembly configuration for the ICU subsystem.
         <tr id="revision">
             <td><code>revision</code></td>
             <td><code><a class='link' href="../Revision">Revision</code></td>
-            <td>The revision (corresponding to either one of the labels, or a git commit ID) of the ICU library to use in system assembly. This revision is constrained to the commit IDs available in the repos at &#x60;//third_party/icu/{default,latest}&#x60;,</td>
+            <td>The revision (corresponding to either one of the labels, or a git commit ID) of the ICU library to use in system assembly. This revision is constrained to the commit IDs available in the repos at `//third_party/icu/&#123;default,latest&#125;`,</td>
             <td>default</td>
         </tr>
         <tr id="legacy_tzdata_packages">

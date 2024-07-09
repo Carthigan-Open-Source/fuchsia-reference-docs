@@ -14,18 +14,18 @@ Platform configuration options for storage support.
             <td><code>filesystems</code></td>
             <td><code><a class='link' href="../ProductFilesystemConfig">ProductFilesystemConfig</code></td>
             <td></td>
-            <td>[object]</td>
+            <td>\[object]</td>
         </tr>
         <tr id="factory_data">
             <td><code>factory_data</code></td>
             <td><code><a class='link' href="../FactoryDataConfig">FactoryDataConfig</code></td>
             <td></td>
-            <td>[object]</td>
+            <td>\[object]</td>
         </tr>
         <tr id="component_id_index">
             <td><code>component_id_index</code></td>
             <td><code><a class='link' href="../ComponentIdIndexConfig">ComponentIdIndexConfig</code></td>
             <td></td>
-            <td>[object]</td>
+            <td>\[object]</td>
         </tr>
 </table>

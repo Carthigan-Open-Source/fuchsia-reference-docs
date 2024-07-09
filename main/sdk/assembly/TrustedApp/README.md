@@ -7,7 +7,7 @@ A configuration for a component which depends on TEE-based protocols. Examples i
         <tr id="guids">
             <td><code>guids</code></td>
             <td><code>vector</code></td>
-            <td>GUIDs which of the form fuchsia.tee.Application.{GUID} will match a protocol provided by the TEE.</td>
+            <td>GUIDs which of the form fuchsia.tee.Application.&#123;GUID&#125; will match a protocol provided by the TEE.</td>
             <td></td>
         </tr>
         <tr id="component_url">
@@ -25,7 +25,7 @@ A configuration for a component which depends on TEE-based protocols. Examples i
         <tr id="additional_required_protocols">
             <td><code>additional_required_protocols</code></td>
             <td><code>vector</code></td>
-            <td>Additional protocols which are required for this component to work, and which will be routed from &#x27;parent&#x27;</td>
+            <td>Additional protocols which are required for this component to work, and which will be routed from 'parent'</td>
             <td></td>
         </tr>
 </table>

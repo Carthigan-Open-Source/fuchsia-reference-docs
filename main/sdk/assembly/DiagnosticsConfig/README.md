@@ -8,13 +8,13 @@ Diagnostics configuration options for the diagnostics area.
             <td><code>sampler</code></td>
             <td><code><a class='link' href="../SamplerConfig">SamplerConfig</code></td>
             <td></td>
-            <td>[object]</td>
+            <td>\[object]</td>
         </tr>
         <tr id="memory_monitor">
             <td><code>memory_monitor</code></td>
             <td><code><a class='link' href="../MemoryMonitorConfig">MemoryMonitorConfig</code></td>
             <td></td>
-            <td>[object]</td>
+            <td>\[object]</td>
         </tr>
         <tr id="archivist_pipelines">
             <td><code>archivist_pipelines</code></td>

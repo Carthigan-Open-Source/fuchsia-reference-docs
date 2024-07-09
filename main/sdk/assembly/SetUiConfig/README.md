@@ -18,19 +18,19 @@ Platform configuration options for the input area.
         </tr>
         <tr id="interface">
             <td><code>interface</code></td>
-            <td><code>Option&lt;Utf8PathBuf&gt;</code></td>
+            <td><code>Option<Utf8PathBuf></code></td>
             <td></td>
             <td></td>
         </tr>
         <tr id="display">
             <td><code>display</code></td>
-            <td><code>Option&lt;Utf8PathBuf&gt;</code></td>
+            <td><code>Option<Utf8PathBuf></code></td>
             <td></td>
             <td></td>
         </tr>
         <tr id="agent">
             <td><code>agent</code></td>
-            <td><code>Option&lt;Utf8PathBuf&gt;</code></td>
+            <td><code>Option<Utf8PathBuf></code></td>
             <td></td>
             <td></td>
         </tr>

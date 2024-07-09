@@ -19,7 +19,7 @@ Platform configuration options for the session.
         <tr id="autolaunch">
             <td><code>autolaunch</code></td>
             <td><code>bool</code></td>
-            <td>If &#x60;autolaunch&#x60; is true (the default) and the &#x60;session_url&#x60; is set in the &#x60;ProductConfig&#x60;, the named session will be launched when the device boots up.</td>
+            <td>If `autolaunch` is true (the default) and the `session_url` is set in the `ProductConfig`, the named session will be launched when the device boots up.</td>
             <td>true</td>
         </tr>
 </table>

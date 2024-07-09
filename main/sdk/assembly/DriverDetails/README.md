@@ -12,7 +12,7 @@ Details about a package that contains drivers.
         </tr>
         <tr id="components">
             <td><code>components</code></td>
-            <td><code>Vec&lt;Utf8PathBuf&gt;</code></td>
+            <td><code>Vec<Utf8PathBuf></code></td>
             <td>The driver components within the package, e.g. meta/foo.cm.</td>
             <td></td>
         </tr>

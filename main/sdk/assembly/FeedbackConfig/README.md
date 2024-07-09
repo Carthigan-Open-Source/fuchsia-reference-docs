@@ -24,7 +24,7 @@ Configuration options for the feedback configuration area.
         </tr>
         <tr id="flash_ts_feedback_id_component_url">
             <td><code>flash_ts_feedback_id_component_url</code></td>
-            <td><code>[string]</code></td>
+            <td><code>\[string]</code></td>
             <td></td>
             <td></td>
         </tr>

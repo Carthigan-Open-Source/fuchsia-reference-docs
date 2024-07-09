@@ -30,13 +30,13 @@ Diagnostics configuration options for the memory monitor configuration area.
         </tr>
         <tr id="capture_on_pressure_change">
             <td><code>capture_on_pressure_change</code></td>
-            <td><code>[bool]</code></td>
+            <td><code>\[bool]</code></td>
             <td>Control whether a pressure change should trigger a capture.</td>
             <td></td>
         </tr>
         <tr id="buckets">
             <td><code>buckets</code></td>
-            <td><code>Option&lt;Utf8PathBuf&gt;</code></td>
+            <td><code>Option<Utf8PathBuf></code></td>
             <td>The memory buckets config file to provide to memory monitor.</td>
             <td></td>
         </tr>

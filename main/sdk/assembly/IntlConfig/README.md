@@ -7,7 +7,7 @@ Platform configuration options for the input area.
         <tr id="include_zoneinfo_files">
             <td><code>include_zoneinfo_files</code></td>
             <td><code>bool</code></td>
-            <td>Should assembly include the zoneinfo files, in addition to the &quot;regular&quot; ICU time zone data.</td>
+            <td>Should assembly include the zoneinfo files, in addition to the "regular" ICU time zone data.</td>
             <td></td>
         </tr>
         <tr id="config_type">

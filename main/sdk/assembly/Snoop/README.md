@@ -1,6 +1,6 @@
 # Snoop
 
-Specifies the configuration for the Bluetooth Snoop component (&#x60;bt-snoop&#x60;).
+Specifies the configuration for the Bluetooth Snoop component (`bt-snoop`).
 
 <table>
     <tr><th>Variant</th></tr>

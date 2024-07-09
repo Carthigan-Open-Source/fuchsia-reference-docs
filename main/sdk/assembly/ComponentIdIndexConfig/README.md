@@ -6,7 +6,7 @@ Platform configuration options for the component id index which describes consis
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="product_index">
             <td><code>product_index</code></td>
-            <td><code>Option&lt;Utf8PathBuf&gt;</code></td>
+            <td><code>Option<Utf8PathBuf></code></td>
             <td>An optional index to use for product-provided components.</td>
             <td></td>
         </tr>

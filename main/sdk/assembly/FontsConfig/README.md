@@ -6,10 +6,10 @@ Assembly platform configuratio schema for the Fonts subsystem.
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="font_collection">
             <td><code>font_collection</code></td>
-            <td><code>[string]</code></td>
-            <td>If defined, represents the name of the font collection domain config package to be included in the product. It is only valid if &#x60;enabled&#x3D;&#x3D;true&#x60;.
+            <td><code>\[string]</code></td>
+            <td>If defined, represents the name of the font collection domain config package to be included in the product. It is only valid if `enabled==true`.
 
-When unset, software assembly uses the (deprecated) fonts configuration that reads the fonts from &#x60;config-data&#x60;.  When set, software assembly uses the product configuration instead.</td>
+When unset, software assembly uses the (deprecated) fonts configuration that reads the fonts from `config-data`.  When set, software assembly uses the product configuration instead.</td>
             <td></td>
         </tr>
         <tr id="enabled">

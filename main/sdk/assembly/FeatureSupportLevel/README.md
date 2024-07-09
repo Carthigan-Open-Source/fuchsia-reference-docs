@@ -1,16 +1,16 @@
 # FeatureSupportLevel
 
-The platform&#x27;s base service level.
+The platform's base service level.
 
 This is the basis for the contract with the product as to what the minimal set of services that are available in the platform will be.  Features can be enabled on top of this most-basic level, but some features will require a higher basic level of support.
 
 These were initially based on the product definitions that are used to provide the basis for all other products:
 
-bringup.gni  (Bootstrap) +--&gt; minimal.gni  (Minimal) +--&gt; core.gni +--&gt; (everything else)
+bringup.gni  (Bootstrap) +--> minimal.gni  (Minimal) +--> core.gni +--> (everything else)
 
-The &#x60;Utility&#x60; level is between &#x60;Bootstrap&#x60; and &#x60;Minimal&#x60;, adding the &#x60;/core&#x60; realm and those children of &#x60;/core&#x60; needed by all systems that include &#x60;/core&#x60;.
+The `Utility` level is between `Bootstrap` and `Minimal`, adding the `/core` realm and those children of `/core` needed by all systems that include `/core`.
 
-The standard (default) level is &#x60;Minimal&#x60;. It is the level that should be used by products&#x27; main system.
+The standard (default) level is `Minimal`. It is the level that should be used by products' main system.
 
 <table>
     <tr><th>Variant</th></tr>

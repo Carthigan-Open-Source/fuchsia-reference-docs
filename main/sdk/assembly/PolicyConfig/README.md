@@ -1,6 +1,6 @@
 # PolicyConfig
 
-Allows the product owner to define the values that the Omaha Client&#x27;s FuchsiaPolicy implementation is configured with.
+Allows the product owner to define the values that the Omaha Client's FuchsiaPolicy implementation is configured with.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
