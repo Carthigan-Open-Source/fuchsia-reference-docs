@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Realm {#Realm}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=135)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=124)*
 <p>This protocol is for the DriverTestRealm. It is an integration test
 framework for drivers.</p>
 
@@ -54,7 +54,7 @@ the DriverTestRealm.</p>
 ## **STRUCTS**
 
 ### DriverLog  {#DriverLog data-text="DriverLog"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=16)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=15)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -77,7 +77,7 @@ the DriverTestRealm.</p>
 </table>
 
 ### Expose  {#Expose data-text="Expose"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=35)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=34)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -101,7 +101,7 @@ the DriverTestRealm.</p>
 </table>
 
 ### Offer  {#Offer data-text="Offer"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=29)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=28)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -125,7 +125,7 @@ the DriverTestRealm.</p>
 </table>
 
 ### Realm_Start_Response  {#Realm_Start_Response data-text="Realm_Start_Response"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=143)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=132)*
 
 &lt;EMPTY&gt;
 
@@ -135,7 +135,7 @@ the DriverTestRealm.</p>
 ### Collection [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Collection data-text="Collection"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=22)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=21)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -163,7 +163,7 @@ Type: <code>uint32</code>
 ### RealmArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RealmArgs data-text="RealmArgs"}
 
 
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=41)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=40)*
 <p>A list of arguments that can be used to configure DriverTestRealm.</p>
 
 <table>
@@ -283,8 +283,7 @@ Default: driver-integration-test</p>
             <td>
                 <code>vector&lt;<a class='link' href='#Offer'>Offer</a>&gt;</code>
             </td>
-            <td><p>DEPRECATED: Use dtr_offers.
-Specify additional offers from the test to a driver collection
+            <td><p>Specify additional offers from the test to a driver collection
 Default: empty</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
@@ -295,8 +294,7 @@ Default: empty</p>
             <td>
                 <code>vector&lt;<a class='link' href='#Expose'>Expose</a>&gt;</code>
             </td>
-            <td><p>DEPRECATED: Use dtr_exposes.
-Specify services to expose from the test to a driver collection
+            <td><p>Specify services to expose from the test to a driver collection
 Default: empty</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
@@ -320,37 +318,13 @@ argument below.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
-        <tr id="RealmArgs.dtr_offers">
-<td><h3 id="RealmArgs.dtr_offers" class="add-link hide-from-toc">14</h3></td>
-            <td><code>dtr_offers</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.component.test/'>fuchsia.component.test</a>/<a class='link' href='../fuchsia.component.test/#Capability'>Capability</a>&gt;</code>
-            </td>
-            <td><p>Specify offers from the test to the driver test realm.
-The driver test realm will forward these to the driver collections.
-Default: empty</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
-</td>
-        </tr>
-        <tr id="RealmArgs.dtr_exposes">
-<td><h3 id="RealmArgs.dtr_exposes" class="add-link hide-from-toc">15</h3></td>
-            <td><code>dtr_exposes</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.component.test/'>fuchsia.component.test</a>/<a class='link' href='../fuchsia.component.test/#Capability'>Capability</a>&gt;</code>
-            </td>
-            <td><p>Specify exposes from the driver test realm to the test.
-The driver test realm will forward these from the driver collections.
-Default: empty</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
-</td>
-        </tr>
 </table>
 
 
 ## **UNIONS**
 
 ### Realm_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_Start_Result data-text="Realm_Start_Result"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=143)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=132)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_Start_Result.response">
@@ -387,7 +361,7 @@ Default: empty</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="DriverName">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=14">DriverName</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=13">DriverName</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='../fidl/'>fidl</a>/<a class='link' href='../fidl/#MAX'>MAX</a></code>]</td>
             <td><p>A driver name is the name defined in ZIRCON_DRIVER_BEGIN begin macro
