@@ -250,7 +250,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 ### InspectSinkEscrowRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectSinkEscrowRequest data-text="InspectSinkEscrowRequest"}
 
 
-*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=61)*
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=73)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -313,7 +313,7 @@ nothing had been provided.</p>
 ### InspectSinkFetchEscrowRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectSinkFetchEscrowRequest data-text="InspectSinkFetchEscrowRequest"}
 
 
-*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=105)*
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=117)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -358,7 +358,10 @@ component fetches the VMO and publishes a tree for it.</p>
             <td>
                 <code><a class='link' href='#Tree'>Tree</a></code>
             </td>
-            <td></td>
+            <td><p>The Tree that the server will use to fetch Inspect data.</p>
+<p>The connection will be closed if this isn't provided.</p>
+<p>Required</p>
+</td>
         </tr>
         <tr id="InspectSinkPublishRequest.name">
 <td><h3 id="InspectSinkPublishRequest.name" class="add-link hide-from-toc">2</h3></td>
@@ -366,14 +369,19 @@ component fetches the VMO and publishes a tree for it.</p>
             <td>
                 <code>string[4096]</code>
             </td>
-            <td></td>
+            <td><p>A name to identify this tree from the client perspective. This name
+isn't required to be unique across multiple trees. Multiple trees
+published under the same name are accepted and will not overwrite
+previously published trees.</p>
+<p>Optional</p>
+</td>
         </tr>
 </table>
 
 ### InspectSink_FetchEscrow_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectSink_FetchEscrow_Response data-text="InspectSink_FetchEscrow_Response"}
 
 
-*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=121)*
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=133)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -410,7 +418,7 @@ component fetches the VMO and publishes a tree for it.</p>
 ## **UNIONS**
 
 ### InspectSink_FetchEscrow_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectSink_FetchEscrow_Result data-text="InspectSink_FetchEscrow_Result"}
-*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=121)*
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=133)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="InspectSink_FetchEscrow_Result.response">
