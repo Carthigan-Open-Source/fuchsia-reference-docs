@@ -8026,7 +8026,7 @@ extract the contents of <far_path> inside the Fuchsia package archive file to th
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx package archive extract [-o <out>] [--repository <repository>] [--blobs-json] archive
+Usage:  ffx package archive extract [-o <out>] [--repository <repository>] [--blobs-json] [--namespace] archive
 
 ```
 
@@ -8036,6 +8036,7 @@ __Options__ | &nbsp;
 | <nobr>-o, --out</nobr> | output directory for writing the extracted files. Defaults to the current directory.
 | <nobr>--repository</nobr> | repository of the package
 | <nobr>--blobs-json</nobr> | produce a blobs.json file
+| <nobr>--namespace</nobr> | extract the package namespace into /pkg
 
 
 
