@@ -388,7 +388,7 @@ mode more restrictive than the one requested.</li>
 </table>
 
 ## Port {#Port}
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=132)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=138)*
 <p>A logical port belonging to a <a class='link' href='#Device'>Device</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -768,7 +768,7 @@ the port.</li>
 </table>
 
 ## StatusWatcher {#StatusWatcher}
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=80)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=86)*
 <p>Provides a way to receive updates on port status changes.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -959,11 +959,11 @@ every instantiation of the identified port.</p>
 ### DeviceClass [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceClass data-text="DeviceClass"}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=41)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=39)*
 <p>Network device class.</p>
-<p><em>Note</em>: Device implementers are encouraged to propose additions to this
-enumeration to avoid using ill-fitting variants if there's not a good match
-available.</p>
+<h1>Deprecation</h1>
+<p>Replaced by <code>PortClass</code>. Scheduled for removal in 2025.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1070,6 +1070,55 @@ any multicast frames.</p>
             <td><code>2</code></td>
             <td><p>Device accepts all frames.</p>
 </td>
+        </tr>
+</table>
+
+### PortClass [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PortClass data-text="PortClass"}
+Type: <code>uint16</code>
+
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=54)*
+<p>Network port class.</p>
+<p><em>Note</em>: Device implementers are encouraged to propose additions to this
+enumeration to avoid using ill-fitting variants if there's not a good match
+available.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="PortClass.ETHERNET">
+<td><h3 id="PortClass.ETHERNET" class="add-link hide-from-toc">ETHERNET</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="PortClass.WLAN">
+<td><h3 id="PortClass.WLAN" class="add-link hide-from-toc">WLAN</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="PortClass.PPP">
+<td><h3 id="PortClass.PPP" class="add-link hide-from-toc">PPP</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="PortClass.BRIDGE">
+<td><h3 id="PortClass.BRIDGE" class="add-link hide-from-toc">BRIDGE</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+        <tr id="PortClass.WLAN_AP">
+<td><h3 id="PortClass.WLAN_AP" class="add-link hide-from-toc">WLAN_AP</h3></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr>
+        <tr id="PortClass.VIRTUAL">
+<td><h3 id="PortClass.VIRTUAL" class="add-link hide-from-toc">VIRTUAL</h3></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr>
+        <tr id="PortClass.LOWPAN">
+<td><h3 id="PortClass.LOWPAN" class="add-link hide-from-toc">LOWPAN</h3></td>
+            <td><code>7</code></td>
+            <td></td>
         </tr>
 </table>
 
@@ -1331,7 +1380,7 @@ needed to be able to store frame metadata.</p>
 ### PortBaseInfo  {#PortBaseInfo data-text="PortBaseInfo"}
 
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=99)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=105)*
 <p>Port base info.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1379,7 +1428,7 @@ not any &quot;raw&quot; Ethernet frame.</p>
 ### PortGetCountersResponse  {#PortGetCountersResponse data-text="PortGetCountersResponse"}
 
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=180)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=186)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1424,7 +1473,7 @@ not any &quot;raw&quot; Ethernet frame.</p>
 ### PortInfo  {#PortInfo data-text="PortInfo"}
 
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=123)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=129)*
 <p>Logical port information.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1452,7 +1501,7 @@ not any &quot;raw&quot; Ethernet frame.</p>
 ### PortStatus  {#PortStatus data-text="PortStatus"}
 
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=68)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=74)*
 <p>Dynamic port information.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1895,7 +1944,7 @@ receive an rx frame with the <code>RX_VALIDATION_ERROR</code> flag set.</p>
 ### StatusFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StatusFlags data-text="StatusFlags"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=60)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=66)*
 <p>Port status bits, reported in <a class='link' href='#PortStatus.flags'>PortStatus.flags</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -2142,14 +2191,6 @@ respective acceleration flags bitfield.</p>
                 <code>uint8</code></td>
             <td><p>The base identifier of a port within a device. Always less than
 <a class='link' href='#MAX_PORTS'>MAX_PORTS</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-</td>
-        </tr>
-        <tr id="PortClass">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=56">PortClass</a></td>
-            <td>
-                <code>fuchsia.hardware.network/DeviceClass</code></td>
-            <td><p>Network port class.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
