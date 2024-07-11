@@ -9127,7 +9127,7 @@ serve repositories and product bundles, and register repositories to device
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx repository serve [-r <repository>] [--trusted-root <trusted-root>] [--address <address>] [--repo-path <repo-path>] [--product-bundle <product-bundle>] [--alias <alias...>] [--storage-type <storage-type>] [--alias-conflict-mode <alias-conflict-mode>] [--port-path <port-path>] [--no-device]
+Usage:  ffx repository serve [-r <repository>] [--trusted-root <trusted-root>] [--address <address>] [--repo-path <repo-path>] [--product-bundle <product-bundle>] [--alias <alias...>] [--storage-type <storage-type>] [--alias-conflict-mode <alias-conflict-mode>] [--port-path <port-path>] [--no-device] [--refresh-metadata]
 
 ```
 
@@ -9144,6 +9144,7 @@ __Options__ | &nbsp;
 | <nobr>--alias-conflict-mode</nobr> | resolution mechanism when alias registrations conflict. Must be either `error-out` or `replace`. Default is `replace`.
 | <nobr>--port-path</nobr> | location to write server port information to, in case port dynamically instantiated.
 | <nobr>--no-device</nobr> | if true, will not register repositories to device. Default is `false`.
+| <nobr>--refresh-metadata</nobr> | refresh repository metadata during startup. Note that this is not necessary if package-tool runs in the background taking care of it, e.g. as part of `fx serve`. Default is `false`.
 
 
 
