@@ -62,6 +62,43 @@ existing child component with the <code>Realm.OpenController</code> method.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
+### Destroy {#Controller.Destroy}
+
+<p>Destroys this component. When this method returns, either:</p>
+<ul>
+<li>Ok was returned, indicating destruction has begun.</li>
+<li>An error was returned, and destruction will not be attempted.</li>
+</ul>
+<p>If Ok was returned, destruction will proceed in the background, but it
+hasn't necessarily completed yet. When it completes, the framework will
+close this [Controller] channel.</p>
+<p>Errors:</p>
+<ul>
+<li><code>ACCESS_DENIED</code>: Destruction of this component is not allowed.
+Currently, this can happen if the component is a static child of its
+parent.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Controller.Destroy_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Controller.Destroy_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Controller_Destroy_Result'>Controller_Destroy_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetExposedDictionary {#Controller.GetExposedDictionary}
 
 <p>Returns the dictionary containing the component's exposed capabilities.</p>
@@ -203,7 +240,7 @@ that subscribe has completed before components are started.</p>
 &lt;EMPTY&gt;
 
 ## ExecutionController {#ExecutionController}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=97)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=114)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -584,6 +621,11 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
 
 
 ## **STRUCTS**
+
+### Controller_Destroy_Response  {#Controller_Destroy_Response data-text="Controller_Destroy_Response"}
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=70)*
+
+&lt;EMPTY&gt;
 
 ### Controller_GetExposedDictionary_Response  {#Controller_GetExposedDictionary_Response data-text="Controller_GetExposedDictionary_Response"}
 *Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=53)*
@@ -1189,7 +1231,7 @@ be created. The other side is sent to the runner in ComponentStartInfo.</p>
 ### NamespaceEntry [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NamespaceEntry data-text="NamespaceEntry"}
 
 
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=117)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=134)*
 <p>A single component namespace entry, which describes a namespace mount point
 (<code>path</code>) and the directory backing it (<code>directory</code>). This type is usually
 composed inside a vector.  See <code>ComponentStartInfo.ns</code> for more details.</p>
@@ -1243,7 +1285,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
 ### StartChildArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StartChildArgs data-text="StartChildArgs"}
 
 
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=57)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=74)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
 
 <table>
@@ -1333,6 +1375,36 @@ of the ComponentController protocol.</p>
 
 
 ## **UNIONS**
+
+### Controller_Destroy_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_Destroy_Result data-text="Controller_Destroy_Result"}
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=70)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Controller_Destroy_Result.response">
+<td><h3 id="Controller_Destroy_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_Destroy_Response'>Controller_Destroy_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Controller_Destroy_Result.err">
+<td><h3 id="Controller_Destroy_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Controller_Destroy_Result.framework_err">
+<td><h3 id="Controller_Destroy_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### Controller_GetExposedDictionary_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_GetExposedDictionary_Result data-text="Controller_GetExposedDictionary_Result"}
 *Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=53)*
