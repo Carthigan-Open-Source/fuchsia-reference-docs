@@ -51,7 +51,8 @@ Property values have the prefix `ZX_PROP_`, and are defined in
 
 ### ZX_PROP_NAME
 
-*handle* type: `Any of the following`
+*handle* type: Any of the following:
+
 - Job
 - Process
 - Thread
