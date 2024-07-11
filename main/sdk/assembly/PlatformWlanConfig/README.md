@@ -4,11 +4,11 @@ Platform configuration options for the wlan area.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="roaming_profile">
-            <td><code>roaming_profile</code></td>
-            <td><code><a class='link' href="../WlanRoamingProfile">WlanRoamingProfile</code></td>
-            <td>Defines roaming features/triggers enabled for device.</td>
-            <td></td>
+        <tr id="roaming_policy">
+            <td><code>roaming_policy</code></td>
+            <td><code><a class='link' href="../WlanRoamingPolicy">WlanRoamingPolicy</code></td>
+            <td>Defines roaming behavior for device.</td>
+            <td>disabled</td>
         </tr>
         <tr id="recovery_profile">
             <td><code>recovery_profile</code></td>

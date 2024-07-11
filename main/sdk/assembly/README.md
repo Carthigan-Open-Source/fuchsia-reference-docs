@@ -459,6 +459,16 @@ How to configure the filesystem volume. Some systems may configure this without 
     <td>no description</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/WlanRoamingMode">WlanRoamingMode</a></td>
+    <td>no description</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/WlanRoamingPolicy">WlanRoamingPolicy</a></td>
+    <td>Failed to generate docs for complex WlanRoamingPolicy enum: b/332348955
+
+no description</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/WlanRoamingProfile">WlanRoamingProfile</a></td>
     <td>no description</td>
 </tr>

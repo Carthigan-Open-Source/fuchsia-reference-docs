@@ -43,8 +43,8 @@ toc:
           path: /reference/assembly/WlanPolicyLayer
         - title: recovery_profile
           path: /reference/assembly/WlanRecoveryProfile
-        - title: roaming_profile
-          path: /reference/assembly/WlanRoamingProfile
+        - title: roaming_policy
+          path: /reference/assembly/WlanRoamingPolicy
     - title: development_support
       path: /reference/assembly/DevelopmentSupportConfig
     - title: diagnostics
