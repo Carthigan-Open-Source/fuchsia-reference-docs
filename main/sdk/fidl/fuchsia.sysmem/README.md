@@ -3276,7 +3276,7 @@ See above in this file for heap identifier values.</p>
 </table>
 
 ### ColorSpace  {#ColorSpace data-text="ColorSpace"}
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=112)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=115)*
 <p>Describes how the pixels within an image are meant to be presented.
 Simple color spaces need only a type.
 Parametric color spaces may require additional properties.</p>
@@ -4074,7 +4074,7 @@ data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
 ### ColorSpaceType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorSpaceType data-text="ColorSpaceType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=142)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=145)*
 <p>This list has a separate entry for each variant of a color space standard.</p>
 <p>For this reason, should we ever add support for the RGB variant of 709, for
 example, we'd add a separate entry to this list for that variant.  Similarly
@@ -4290,7 +4290,10 @@ Compatible with VK_FORMAT_G8B8G8R8_422_UNORM.</p>
 <td><h3 id="PixelFormatType.YV12" class="add-link hide-from-toc">YV12</h3></td>
             <td><code>107</code></td>
             <td><p>YUV only, 8 bits per Y sample
-Compatible with VK_FORMAT_G8_B8_R8_3PLANE_420_UNORM with B and R swizzled.</p>
+Compatible with VK_FORMAT_G8_B8_R8_3PLANE_420_UNORM. The U plane may be located in either
+the B or R plane for the image (and likewise for the V plane); the ordering may be
+determined by looking at the members of
+<code>VkBufferCollectionPropertiesFUCHSIA.samplerYcbcrConversionComponents</code>.</p>
 </td>
         </tr>
         <tr id="PixelFormatType.BGR24">

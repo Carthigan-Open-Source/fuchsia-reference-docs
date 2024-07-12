@@ -68,7 +68,7 @@ y-axis.</p>
 ### ColorSpace [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorSpace data-text="ColorSpace"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images2/image_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/image_format.fidl;l=301)*
+*Defined in [fuchsia.images2/image_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/image_format.fidl;l=303)*
 <p>Expresses the color space used to interpret video pixel values.</p>
 <p>This list has a separate entry for each variant of a color space standard.</p>
 <p>For this reason, should we ever add support for the RGB variant of 709, for
@@ -251,8 +251,10 @@ contained within (in contrast with Vulkan).</p>
 <td><h3 id="PixelFormat.YV12" class="add-link hide-from-toc">YV12</h3></td>
             <td><code>107</code></td>
             <td><p>YUV only, 8 bits per Y sample</p>
-<p>Compatible with VK_FORMAT_G8_B8_R8_3PLANE_420_UNORM with B and R
-swizzled.</p>
+<p>Compatible with VK_FORMAT_G8_B8_R8_3PLANE_420_UNORM. The U plane may be located in either
+the B or R plane for the image (and likewise for the V plane); the ordering may be
+determined by looking at the members of
+<code>VkBufferCollectionPropertiesFUCHSIA.samplerYcbcrConversionComponents</code>.</p>
 </td>
         </tr>
         <tr id="PixelFormat.B8G8R8">
