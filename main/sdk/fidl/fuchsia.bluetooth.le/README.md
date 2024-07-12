@@ -83,17 +83,31 @@ removes interest, but may not result in disconnection if another client
 holds a valid <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Connection'>Connection</a> to the same peer.</p>
 <p>The <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Connection'>Connection</a> <code>handle</code> will be closed by the
 system if the connection to the peer is lost or an error occurs.</p>
-<p>The following epitaphs may be sent by the server on error:
-+ <code>INVALID_ARGS</code>: Some of the parameters are invalid.
-+ <code>ALREADY_BOUND</code>: A Connection to the peer already exists for this Central. The existing
-Connection should be used.
-+ <code>NOT_CONNECTED</code>: A connection could not be established.
-+ <code>CONNECTION_RESET</code>: The peer disconnected.</p>
+<p>The following epitaphs may be sent by the server on error:</p>
 <ul>
-<li>request <code>id</code> Identifier of the peer to initiate a connection to.</li>
-<li>request <code>options</code> Options used to configure the connection.</li>
-<li>request <code>handle</code> Handle that remains valid for the duration of this
-connection.</li>
+<li>
+<p><code>INVALID_ARGS</code>: Some of the parameters are invalid.</p>
+</li>
+<li>
+<p><code>ALREADY_BOUND</code>: A Connection to the peer already exists for this Central. The existing
+Connection should be used.</p>
+</li>
+<li>
+<p><code>NOT_CONNECTED</code>: A connection could not be established.</p>
+</li>
+<li>
+<p><code>CONNECTION_RESET</code>: The peer disconnected.</p>
+</li>
+<li>
+<p>request <code>id</code> Identifier of the peer to initiate a connection to.</p>
+</li>
+<li>
+<p>request <code>options</code> Options used to configure the connection.</p>
+</li>
+<li>
+<p>request <code>handle</code> Handle that remains valid for the duration of this
+connection.</p>
+</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -549,9 +563,11 @@ Returns ZX_ERR_INTERNAL for all other failures.</p>
 
 ### RequestGattClient {#Connection.RequestGattClient}
 
-<p>The following epitaphs may be sent by the server on error:
-+ <code>ZX_ERR_ALREADY_BOUND</code>: A Client server has already been bound in this Connection
-protocol. The existing Client should be used.</p>
+<p>The following epitaphs may be sent by the server on error:</p>
+<ul>
+<li><code>ZX_ERR_ALREADY_BOUND</code>: A Client server has already been bound in this Connection
+protocol. The existing Client should be used.</li>
+</ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 

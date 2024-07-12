@@ -15,9 +15,11 @@
 
 ### Connect {#Connector.Connect}
 
-<p>Forward a server end of a protocol so that it can be connected.
-+ request <code>server</code> the server end of the protocol to be served. The FIDL protocol that
-this speaks is determined out-of-band.</p>
+<p>Forward a server end of a protocol so that it can be connected.</p>
+<ul>
+<li>request <code>server</code> the server end of the protocol to be served. The FIDL protocol that
+this speaks is determined out-of-band.</li>
+</ul>
 <ul>
 <li>response This function has no response. The function is one-way to match the pipelining
 behaviors of other virtual filesystems.</li>
@@ -46,10 +48,12 @@ behaviors of other virtual filesystems.</li>
 
 ### Bind {#Controller.Bind}
 
-<p>Attempt to bind a driver to this device.
-+ request <code>driver</code> This represents the suffix of a driver URL (e.g: &quot;fvm.cm&quot;).
+<p>Attempt to bind a driver to this device.</p>
+<ul>
+<li>request <code>driver</code> This represents the suffix of a driver URL (e.g: &quot;fvm.cm&quot;).
 If this is non-empty, then the only drivers that will try to bind
-are ones that match this url suffix.</p>
+are ones that match this url suffix.</li>
+</ul>
 
 
 
@@ -144,10 +148,12 @@ or fuchsia.io.Node.</p>
 ### Rebind {#Controller.Rebind}
 
 <p>Unbind all the children of this device, and then attempt to bind a driver to the device.
-This will not return until the bind completes.
-+ request <code>driver</code> This represents the suffix of a driver URL (e.g: &quot;fvm.cm&quot;).
+This will not return until the bind completes.</p>
+<ul>
+<li>request <code>driver</code> This represents the suffix of a driver URL (e.g: &quot;fvm.cm&quot;).
 If this is non-empty, then the only drivers that will try to bind
-are ones that match this url suffix.</p>
+are ones that match this url suffix.</li>
+</ul>
 
 
 

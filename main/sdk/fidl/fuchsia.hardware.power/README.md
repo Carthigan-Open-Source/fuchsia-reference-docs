@@ -559,10 +559,12 @@ Used to associate power consumers that belong to the same power domain.</p>
 *Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=72)*
 <p>Describes the relationship between the <code>PowerLevel</code>s of two
 <code>PowerElement</code>s. <code>child</code> is the name of the <code>PowerElement</code> which has
-<code>PowerLevel</code>s that depend on <code>parent</code>.
-+ <code>child</code> is the name for a <code>PowerElement</code> which a driver owns.
-+ <code>parent</code> is the name for a <code>PowerElement</code> which a driver has access to
-+ <code>level_deps</code> is the map of level dependencies from <code>child</code> to <code>parent</code>.</p>
+<code>PowerLevel</code>s that depend on <code>parent</code>.</p>
+<ul>
+<li><code>child</code> is the name for a <code>PowerElement</code> which a driver owns.</li>
+<li><code>parent</code> is the name for a <code>PowerElement</code> which a driver has access to</li>
+<li><code>level_deps</code> is the map of level dependencies from <code>child</code> to <code>parent</code>.</li>
+</ul>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -658,12 +660,14 @@ other <code>PowerElement</code>s.</p>
 
 
 *Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=41)*
-<p>A zero-indexed set of levels that a device can assume.
-+ <code>level</code> is the zero-indexed level of this <code>PowerLevel</code>.
-+ <code>name</code> is a human-readable label for this <code>PowerLevel</code>, used only for
-debugging.
-+ <code>transitions</code> describes the levels that are valid transitions from this
-<code>PowerLevel</code>.</p>
+<p>A zero-indexed set of levels that a device can assume.</p>
+<ul>
+<li><code>level</code> is the zero-indexed level of this <code>PowerLevel</code>.</li>
+<li><code>name</code> is a human-readable label for this <code>PowerLevel</code>, used only for
+debugging.</li>
+<li><code>transitions</code> describes the levels that are valid transitions from this
+<code>PowerLevel</code>.</li>
+</ul>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -697,9 +701,11 @@ debugging.
 
 
 *Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=30)*
-<p>The length of time it takes to move to a power level.
-+ <code>target_level</code> is the power level we're moving to.
-+ <code>latency_us</code> is the time it takes to move to the level in microseconds.</p>
+<p>The length of time it takes to move to a power level.</p>
+<ul>
+<li><code>target_level</code> is the power level we're moving to.</li>
+<li><code>latency_us</code> is the time it takes to move to the level in microseconds.</li>
+</ul>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
