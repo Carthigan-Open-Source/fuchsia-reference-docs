@@ -8,7 +8,7 @@ Platform configuration options for the input area.
             <td><code>time_source_endpoint_url</code></td>
             <td><code>string</code></td>
             <td>If set, the device's real time clock is only ever read from, but not written to.</td>
-            <td></td>
+            <td>https://clients3.google.com/generate_204</td>
         </tr>
         <tr id="serve_test_protocols">
             <td><code>serve_test_protocols</code></td>
@@ -26,6 +26,6 @@ Platform configuration options for the input area.
             <td><code>back_off_time_between_pull_samples_sec</code></td>
             <td><code>int64</code></td>
             <td>The time to wait until retrying to sample the pull time source, expressed in seconds.</td>
-            <td>0</td>
+            <td>300</td>
         </tr>
 </table>
