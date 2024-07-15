@@ -13,3 +13,4 @@ Command | Description
 [ssh](../cmd/ssh.md) | invoke ssh with the ssh keys and configuration for Fuchsia devices.
 [wait](../cmd/wait.md) | wait for a shell to become available
 [fastboot](../cmd/fastboot.md) | interact directly with a device's bootloader via the fastboot protocol
+[system-status](../cmd/system-status.md) | Get a summary of system status

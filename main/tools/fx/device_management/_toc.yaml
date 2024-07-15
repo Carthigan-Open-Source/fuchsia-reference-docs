@@ -21,3 +21,5 @@ toc:
   path: /reference/tools/fx/cmd/wait.md
 - title: "fastboot"
   path: /reference/tools/fx/cmd/fastboot.md
+- title: "system-status"
+  path: /reference/tools/fx/cmd/system-status.md
