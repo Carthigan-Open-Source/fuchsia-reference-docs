@@ -20,6 +20,7 @@ Command | Description
 [fuzz](../cmd/fuzz.md) | DEPRECATED! run a fuzz test on target a device
 [gdb](../cmd/gdb.md) | Run GDB, the GNU DeBugger.
 [gnu](../cmd/gnu.md) | Provides a shortcut to the prebuilt GNU diagnostic tools
+[power-digest](../cmd/power-digest.md) | Summarize Inspect power events from Power Broker
 [pprof](../cmd/pprof.md) | pprof wrapper that gives access to local files in symbol-index
 [run-boot-test](../cmd/run-boot-test.md) | Run a ZBI test
 [run-in-build](../cmd/run-in-build.md) | Run a command in the build directory

@@ -175,6 +175,7 @@ Command | Category | Description
 [mkinstaller-remote](cmd/mkinstaller-remote.md) | [Software delivery](software_delivery/README.md) | make a Fuchsia installer image from a remote build host
 [move-docs](cmd/move-docs.md) | [Documentation](documentation/README.md) | Helper tool to batch move docs from one location to another
 [pending-commits](cmd/pending-commits.md) | [Source tree](source_tree/README.md) | view commits not yet published to global integration
+[power-digest](cmd/power-digest.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Summarize Inspect power events from Power Broker
 [pprof](cmd/pprof.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | pprof wrapper that gives access to local files in symbol-index
 [publish](cmd/publish.md) | [Software delivery](software_delivery/README.md) | publish a set of packages
 [qemu-cipd-ensure](cmd/qemu-cipd-ensure.md) | [Other](other/README.md) | Generate CIPD files to download the current QEMU package.
