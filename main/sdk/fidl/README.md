@@ -285,6 +285,14 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.clock/index">fuchsia.hardware.clock</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.clockimpl/index">fuchsia.hardware.clockimpl</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.gpio/index">fuchsia.hardware.gpio</a></td>
     <td></td>
 </tr>

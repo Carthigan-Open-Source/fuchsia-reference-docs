@@ -1,9 +1,9 @@
 toc:
 - versioning:
     library_name: fidl
-    versions: ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "20", "HEAD"]
+    versions: ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "20", "22", "HEAD"]
     selector_label: API Level
-    default_version: "20"
+    default_version: "22"
 - title: Overview
   path: /reference/fidl/README.md
 - title: API
@@ -212,6 +212,12 @@ toc:
   - title: fuchsia.hardware.audio.signalprocessing
     path: /reference/fidl/fuchsia.hardware.audio.signalprocessing
     version_added: "7"
+  - title: fuchsia.hardware.clock
+    path: /reference/fidl/fuchsia.hardware.clock
+    version_added: "22"
+  - title: fuchsia.hardware.clockimpl
+    path: /reference/fidl/fuchsia.hardware.clockimpl
+    version_added: "22"
   - title: fuchsia.hardware.gpio
     path: /reference/fidl/fuchsia.hardware.gpio
     version_added: "HEAD"
