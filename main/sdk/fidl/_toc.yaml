@@ -401,9 +401,6 @@ toc:
   - title: fuchsia.migration
     path: /reference/fidl/fuchsia.migration
     version_added: "7"
-  - title: fuchsia.modular
-    path: /reference/fidl/fuchsia.modular
-    version_added: "7"
   - title: fuchsia.net
     path: /reference/fidl/fuchsia.net
     version_added: "7"
@@ -491,12 +488,6 @@ toc:
   - title: fuchsia.starnix.runner
     path: /reference/fidl/fuchsia.starnix.runner
     version_added: "HEAD"
-  - title: fuchsia.sys
-    path: /reference/fidl/fuchsia.sys
-    version_added: "7"
-  - title: fuchsia.sys.test
-    path: /reference/fidl/fuchsia.sys.test
-    version_added: "7"
   - title: fuchsia.sys2
     path: /reference/fidl/fuchsia.sys2
     version_added: "7"

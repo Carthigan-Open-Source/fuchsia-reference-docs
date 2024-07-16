@@ -555,10 +555,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.modular/index">fuchsia.modular</a></td>
-    <td> # Deprecation</td>
-</tr>
-<tr>
     <td><a href="fuchsia.net/index">fuchsia.net</a></td>
     <td></td>
 </tr>
@@ -675,14 +671,6 @@
 <tr>
     <td><a href="fuchsia.starnix.runner/index">fuchsia.starnix.runner</a></td>
     <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.sys/index">fuchsia.sys</a></td>
-    <td> # Deprecation</td>
-</tr>
-<tr>
-    <td><a href="fuchsia.sys.test/index">fuchsia.sys.test</a></td>
-    <td> # Deprecation</td>
 </tr>
 <tr>
     <td><a href="fuchsia.sys2/index">fuchsia.sys2</a></td>

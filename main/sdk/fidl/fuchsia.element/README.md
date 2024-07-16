@@ -130,7 +130,7 @@ previous request to complete, the connection will be closed.</p>
 </table>
 
 ## Controller {#Controller}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=128)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=121)*
 <p>An interface that gives clients of <code>Manager</code> (element proposers) control
 over the proposed element's lifecycle and annotations.</p>
 <h2>Lifecycle</h2>
@@ -325,7 +325,7 @@ set, error <code>PresentViewError.INVALID_ARGS</code> is returned.</li>
 </table>
 
 ## Manager {#Manager}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=40)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=39)*
 <p>An interface used to add elements to a session.</p>
 <p>An <em>element</em> is a component that is expected to be instantiated as a child
 of the session and (optionally) to interact with the user in some way.</p>
@@ -550,12 +550,12 @@ within <code>namespace</code>.</p>
 &lt;EMPTY&gt;
 
 ### Manager_ProposeElement_Response  {#Manager_ProposeElement_Response data-text="Manager_ProposeElement_Response"}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=68)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=67)*
 
 &lt;EMPTY&gt;
 
 ### Manager_RemoveElement_Response  {#Manager_RemoveElement_Response data-text="Manager_RemoveElement_Response"}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=76)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=75)*
 
 &lt;EMPTY&gt;
 
@@ -581,7 +581,7 @@ Type: <code>uint32</code>
 ### ManagerError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ManagerError data-text="ManagerError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=107)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=100)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
 
 <table>
@@ -626,7 +626,7 @@ Type: <code>uint32</code>
 ### ProposeElementError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ProposeElementError data-text="ProposeElementError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=98)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=91)*
 <p>Errors that can be returned when using the Manager protocol.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 19</span></div>
 
@@ -692,7 +692,7 @@ Type: <code>uint32</code>
 ### Spec [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Spec data-text="Spec"}
 
 
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=80)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=79)*
 <p>Description of an element to be added to a session.</p>
 
 <table>
@@ -889,7 +889,7 @@ must be set.</p>
 </table>
 
 ### Manager_ProposeElement_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_ProposeElement_Result data-text="Manager_ProposeElement_Result"}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=68)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=67)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Manager_ProposeElement_Result.response">
@@ -911,7 +911,7 @@ must be set.</p>
 </table>
 
 ### Manager_RemoveElement_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_RemoveElement_Result data-text="Manager_RemoveElement_Result"}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=76)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=75)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Manager_RemoveElement_Result.response">
@@ -939,7 +939,7 @@ must be set.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="ANNOTATION_KEY_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=17">ANNOTATION_KEY_NAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=16">ANNOTATION_KEY_NAME</a></td>
                     <td><code>name</code></td>
                     <td><code>String</code></td>
             <td><p>The name of the element in its collection. If not provided to <code>ProposeElement</code>, a random name is
@@ -948,7 +948,7 @@ chosen.</p>
 </td>
         </tr>
         <tr id="ANNOTATION_KEY_PERSIST_ELEMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=21">ANNOTATION_KEY_PERSIST_ELEMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=20">ANNOTATION_KEY_PERSIST_ELEMENT</a></td>
                     <td><code>persist_element</code></td>
                     <td><code>String</code></td>
             <td><p>If present, the element will persist over a reboot.</p>
@@ -956,7 +956,7 @@ chosen.</p>
 </td>
         </tr>
         <tr id="ANNOTATION_KEY_URL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=25">ANNOTATION_KEY_URL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=24">ANNOTATION_KEY_URL</a></td>
                     <td><code>url</code></td>
                     <td><code>String</code></td>
             <td><p>The component URL of the element.</p>
@@ -964,7 +964,7 @@ chosen.</p>
 </td>
         </tr>
         <tr id="MANAGER_NAMESPACE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=10">MANAGER_NAMESPACE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=9">MANAGER_NAMESPACE</a></td>
                     <td><code>element_manager</code></td>
                     <td><code>String</code></td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
