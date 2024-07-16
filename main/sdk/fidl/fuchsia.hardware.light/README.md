@@ -883,6 +883,76 @@ Type: <code>uint32</code>
 </table>
 
 
+## **TABLES**
+
+### Config  {#Config data-text="Config"}
+
+
+*Defined in [fuchsia.hardware.light/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/metadata.fidl;l=13)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Config.name">
+<td><h3 id="Config.name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Config.brightness">
+<td><h3 id="Config.brightness" class="add-link hide-from-toc">2</h3></td>
+            <td><code>brightness</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Config.rgb">
+<td><h3 id="Config.rgb" class="add-link hide-from-toc">3</h3></td>
+            <td><code>rgb</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Config.init_on">
+<td><h3 id="Config.init_on" class="add-link hide-from-toc">4</h3></td>
+            <td><code>init_on</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Config.group_id">
+<td><h3 id="Config.group_id" class="add-link hide-from-toc">5</h3></td>
+            <td><code>group_id</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Metadata  {#Metadata data-text="Metadata"}
+
+
+*Defined in [fuchsia.hardware.light/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/metadata.fidl;l=22)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Metadata.configs">
+<td><h3 id="Metadata.configs" class="add-link hide-from-toc">1</h3></td>
+            <td><code>configs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Config'>Config</a>&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 
 ## **UNIONS**
 
@@ -1207,5 +1277,16 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint8</code></td>
             <td></td>
+        </tr>
+        <tr id="METADATA_TYPE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/metadata.fidl;l=10">METADATA_TYPE</a></td>
+                <td>
+                    <code>1414022988</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>adcimpl driver metadata type used by the gpio-light platform device. See
+also <a class='link' href='../fuchsia.hardware.light/'>fuchsia.hardware.light</a>/<a class='link' href='../fuchsia.hardware.light/#Metadata'>Metadata</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
 </table>
