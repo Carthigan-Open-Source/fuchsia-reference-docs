@@ -77,7 +77,6 @@ __Subcommands__ | &nbsp;
 | [capability](#capability) | Lists component instances that reference a capability
 | [collection](#collection) | Manages collections in the component topology
 | [copy](#copy) | copies files to/from directories associated with a component. 
-Paths may be any combination of local or remote paths.
 | [create](#create) | Creates a dynamic component instance, adding it to the collection designated by <moniker>
 | [debug](#debug) | Debug a running component with zxdb.
 | [destroy](#destroy) | Destroys a dynamic component instance, removing it from the collection designated by <moniker>
@@ -89,7 +88,6 @@ Paths may be any combination of local or remote paths.
 | [resolve](#resolve) | Resolves a component instance
 | [route](#route) | Perform capability routing on a component at runtime.
 | [run](#run) | Creates and starts a component instance in an existing collection
-within the component topology.
 | [show](#show) | Shows detailed information about a component instance
 | [start](#start) | Starts a component
 | [stop](#stop) | Stops a component instance
@@ -9418,15 +9416,9 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [add](#add) | Add an element to the current session.
-
-If the --persist option is used, the package should be in the base or cache
-package set as otherwise it might fail to launch after a reboot.
 | [drop-power-lease](#drop-power-lease) | Drop the power lease reserved for the current session component.
 | [launch](#launch) | Launch a session component.
 | [remove](#remove) | Remove an element from the current session.
-
-Persistent elements will be removed permanently. Any persistent storage used by
-elements will *not* be removed.
 | [restart](#restart) | Restart the current session component.
 | [show](#show) | Show information about the current session
 | [start](#start) | Start the default session component.
@@ -9684,11 +9676,6 @@ __Subcommands__ | &nbsp;
 | [flash](#flash) | Flash an image to a target device
 | [get-ssh-address](#get-ssh-address) | Get the target's ssh address
 | [get-time](#get-time) | Returns the current time in the system monotonic clock.
-This is the number of nanoseconds since the system was powered on.
-It does not always reset on reboot and does not adjust during sleep,
-and thus should not be used as a reliable source of uptime.
-
-See https://fuchsia.dev/reference/syscalls/clock_get_monotonic
 | [list](#list) | List all targets
 | [off](#off) | Powers off a target
 | [reboot](#reboot) | Reboots a target
