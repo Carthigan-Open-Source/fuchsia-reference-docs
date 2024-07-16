@@ -18,7 +18,6 @@ IMPORTANT: Please note that pm is being sunset and will be removed.
 
 Package Commands:
     build    - perform update and seal in order
-    archive  - construct a single .far representation of the package
 
 Repository Commands:
     publish  - publish a package to a local repository
