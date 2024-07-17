@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## InspectSink {#InspectSink}
-*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=32)*
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=35)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 21</span></div>
 
 
@@ -250,7 +250,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 ### InspectSinkEscrowRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectSinkEscrowRequest data-text="InspectSinkEscrowRequest"}
 
 
-*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=73)*
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=76)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -313,7 +313,7 @@ nothing had been provided.</p>
 ### InspectSinkFetchEscrowRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectSinkFetchEscrowRequest data-text="InspectSinkFetchEscrowRequest"}
 
 
-*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=117)*
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=120)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -348,7 +348,7 @@ component fetches the VMO and publishes a tree for it.</p>
 ### InspectSinkPublishRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectSinkPublishRequest data-text="InspectSinkPublishRequest"}
 
 
-*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=35)*
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=38)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -381,7 +381,7 @@ previously published trees.</p>
 ### InspectSink_FetchEscrow_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectSink_FetchEscrow_Response data-text="InspectSink_FetchEscrow_Response"}
 
 
-*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=133)*
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=136)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -418,7 +418,7 @@ previously published trees.</p>
 ## **UNIONS**
 
 ### InspectSink_FetchEscrow_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectSink_FetchEscrow_Result data-text="InspectSink_FetchEscrow_Result"}
-*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=133)*
+*Defined in [fuchsia.inspect/inspect_sink.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=136)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="InspectSink_FetchEscrow_Result.response">
@@ -445,6 +445,13 @@ previously published trees.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="DEFAULT_TREE_NAME">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=20">DEFAULT_TREE_NAME</a></td>
+                    <td><code>root</code></td>
+                    <td><code>String</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 22</span></div>
+</td>
+        </tr>
         <tr id="MAX_NAME_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=17">MAX_NAME_LENGTH</a></td>
                 <td>
