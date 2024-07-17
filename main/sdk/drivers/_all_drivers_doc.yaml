@@ -3077,6 +3077,35 @@ drivers_documentation:
   short_description: Test Magma Service Driver for Verisilicon ML
   supported_system_configurations: []
 - areas:
+  - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: metadata_forwarder_test_driver
+  path: //src/lib/ddktl/tests/metadata-server-test/metadata-forwarder-test-driver
+  short_description: Test driver that forwards metadata using the //src/lib/ddktl
+    library
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: metadata_retriever_test_driver
+  path: //src/lib/ddktl/tests/metadata-server-test/metadata-retriever-test-driver
+  short_description: Test driver that retrieves metadata using the //src/lib/ddktl
+    library
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: metadata_sender_test_driver
+  path: //src/lib/ddktl/tests/metadata-server-test/metadata-sender-test-driver
+  short_description: Test driver that sends metadata using the //src/lib/ddktl library
+  supported_system_configurations: []
+- areas:
   - Media
   - Audio
   families: []
