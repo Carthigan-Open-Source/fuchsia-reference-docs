@@ -8,8 +8,492 @@
 
 ## **PROTOCOLS**
 
+## CapabilityStore {#CapabilityStore}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=235)*
+<p>Protocol that represents the concept of a &quot;capability store&quot;, a repository
+for [Capability]s that are held by the component framework runtime.</p>
+<p>[CapabilityStore] serves as the main bridge between the component runtime and clients
+that enables them to operate on and exchange [Capability]s. A [CapabilityStore] instance
+contains a set of [Capability]s, each of which has a [CapabilityId] assigned by the client.</p>
+<p>Normally, a program would not exchange a [CapabilityStore] or [CapabilityId] with other
+programs -- a [CapabilityStore] connection and its enclosed capabilities are intended to
+be &quot;local&quot; to a program. Instead, if a program wishes to exchange a [Capability] with other
+programs, it should [Export] the [Capability] out of the store, send the [Capability] to the
+target program, which can then [Import] the capability into its own store.</p>
+<p>[CapabilityStore] is also used to manage capability lifetimes. The lifetime of a capability is
+scoped to the [CapabilityStore] in which it resides; i.e. to drop the [CapabilityStore]
+connections to release the capabilities instead it. In addition, [CapabilityStore] supports a
+[Drop] API to drop an individual [Capability] reference. (Note that it is possible for a
+some capabilities, like [Dictionary], to have multiple references, in which case all of
+the references must be dropped for the underlying resource to be released.)</p>
+<p>A note about semantics: the [CapabilityStore] APIs do not return [CapabilityId]s, because
+[CapabilityId]s are assigned by the client. Instead, when a method would semantically return
+a capability, this is expressed by taking the destination [CapabilityId] as an output parameter.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### DictionaryCopy {#CapabilityStore.DictionaryCopy}
+
+<p>Create a new dictionary that contains a duplicate of all the entries in
+the dictionary with <code>id</code>, assigning <code>dest_id</code> to the new dictionary.
+The runtime of this method is linear in the number of top-level entries
+in the dictionary.</p>
+<p>For example, if the dictionary contains nested dictionaries, the newly
+created dictionary will contain references to those same nested
+dictionaries because the entries are duplicated rather than deep-copied.</p>
+<p>Errors:</p>
+<ul>
+<li><code>ID_NOT_FOUND</code> if <code>id</code> was not a valid capability id in this store.</li>
+<li><code>ID_ALREADY_EXISTS</code> if a capability with <code>dest_id</code> already exists in this store.</li>
+<li><code>WRONG_TYPE</code> if <code>id</code> was not a dictionary.</li>
+<li><code>NOT_DUPLICATABLE</code> if one of the capabilities in <code>id</code> could not be duplicated.</li>
+</ul>
+
+
+
+#### Request {#CapabilityStore.DictionaryCopy_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityId'>CapabilityId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>dest_id</code></td>
+            <td>
+                <code><a class='link' href='#NewCapabilityId'>NewCapabilityId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#CapabilityStore.DictionaryCopy_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStore_DictionaryCopy_Result'>CapabilityStore_DictionaryCopy_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### DictionaryCreate {#CapabilityStore.DictionaryCreate}
+
+<p>Creates a new empty dictionary in this <a class='link' href='#CapabilityStore'>CapabilityStore</a> with client-assigned <code>id</code>.</p>
+<p>Errors:</p>
+<ul>
+<li><code>ID_ALREADY_EXISTS</code> if a capability with <code>id</code> already exists in this store.</li>
+</ul>
+
+
+
+#### Request {#CapabilityStore.DictionaryCreate_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityId'>CapabilityId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#CapabilityStore.DictionaryCreate_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStore_DictionaryCreate_Result'>CapabilityStore_DictionaryCreate_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### DictionaryGet {#CapabilityStore.DictionaryGet}
+
+<p>Get a duplicate of a capability from the dictionary with <code>id</code>, which is
+loaded into <code>dest_id</code>.</p>
+<p>Errors:</p>
+<ul>
+<li><code>ID_NOT_FOUND</code> if <code>id</code> was not a recognized capability id in this store.</li>
+<li><code>ID_ALREADY_EXISTS</code> if a capability with <code>dest_id</code> already exists in this store.</li>
+<li><code>WRONG_TYPE</code> if <code>id</code> was not a dictionary.</li>
+<li><code>INVALID_KEY</code> if <code>item.key</code> was invalid.</li>
+<li><code>ITEM_NOT_FOUND</code> if the dictionary does not contain <code>key</code>.</li>
+<li><code>NOT_DUPLICATABLE</code> if the capability could not be duplicated.</li>
+</ul>
+
+
+
+#### Request {#CapabilityStore.DictionaryGet_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityId'>CapabilityId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>key</code></td>
+            <td>
+                <code><a class='link' href='#DictionaryKey'>DictionaryKey</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>dest_id</code></td>
+            <td>
+                <code><a class='link' href='#NewCapabilityId'>NewCapabilityId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#CapabilityStore.DictionaryGet_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStore_DictionaryGet_Result'>CapabilityStore_DictionaryGet_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### DictionaryInsert {#CapabilityStore.DictionaryInsert}
+
+<p>Inserts <code>item</code> into the dictionary with <code>id</code>. <code>item.value</code> is moved into the dictionary and
+its id is released if this call succeeds.</p>
+<p>Errors:</p>
+<ul>
+<li><code>ID_NOT_FOUND</code> if <code>id</code> was not a valid capability id in this store.</li>
+<li><code>WRONG_TYPE</code> if <code>id</code> was not a dictionary.</li>
+<li><code>INVALID_KEY</code> if <code>item.key</code> was invalid.</li>
+<li><code>ITEM_ALREADY_EXISTS</code> if the dictionary already contains an item with <code>item.key</code>.</li>
+</ul>
+
+
+
+#### Request {#CapabilityStore.DictionaryInsert_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityId'>CapabilityId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>item</code></td>
+            <td>
+                <code><a class='link' href='#DictionaryItem2'>DictionaryItem2</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#CapabilityStore.DictionaryInsert_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStore_DictionaryInsert_Result'>CapabilityStore_DictionaryInsert_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### DictionaryKeys {#CapabilityStore.DictionaryKeys}
+
+<p>Enumerates the keys in the dictionary with <code>id</code>.</p>
+<p>Errors:</p>
+<ul>
+<li><code>ID_NOT_FOUND</code> if <code>id</code> was not a valid capability id in this store.</li>
+<li><code>WRONG_TYPE</code> if <code>id</code> was not a dictionary.</li>
+</ul>
+
+
+
+#### Request {#CapabilityStore.DictionaryKeys_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityId'>CapabilityId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>iterator</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#DictionaryKeysIterator'>DictionaryKeysIterator</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#CapabilityStore.DictionaryKeys_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStore_DictionaryKeys_Result'>CapabilityStore_DictionaryKeys_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### DictionaryOpen {#CapabilityStore.DictionaryOpen}
+
+<p>Binds a [Dictionary] channel to the dictionary with <code>id</code>. Legacy API for
+compatibilty with [Dictionary].</p>
+
+
+
+#### Request {#CapabilityStore.DictionaryOpen_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityId'>CapabilityId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>server_end</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Dictionary'>Dictionary</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+### DictionaryRemove {#CapabilityStore.DictionaryRemove}
+
+<p>Removes a key from the dictionary with <code>id</code>. If <code>dest_id</code> is present, loads the value
+into it, otherwise discards the value.</p>
+<p>Errors:</p>
+<ul>
+<li><code>ID_NOT_FOUND</code> if <code>id</code> was not a valid capability id in this store.</li>
+<li><code>ID_ALREADY_EXISTS</code> if a capability with <code>dest_id</code> already exists in this store.</li>
+<li><code>WRONG_TYPE</code> if <code>id</code> was not a dictionary.</li>
+<li><code>INVALID_KEY</code> if <code>key</code> was invalid.</li>
+<li><code>ITEM_NOT_FOUND</code> if the dictionary does not contain the key.</li>
+</ul>
+
+
+
+#### Request {#CapabilityStore.DictionaryRemove_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityId'>CapabilityId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>key</code></td>
+            <td>
+                <code><a class='link' href='#DictionaryKey'>DictionaryKey</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>dest_id</code></td>
+            <td>
+                <code><a class='link' href='#OptionalCapabilityId'>OptionalCapabilityId</a>?</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#CapabilityStore.DictionaryRemove_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStore_DictionaryRemove_Result'>CapabilityStore_DictionaryRemove_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### Drop {#CapabilityStore.Drop}
+
+<p>Drops the capability with <code>id</code> from this <a class='link' href='#CapabilityStore'>CapabilityStore</a>.</p>
+<p>Errors:</p>
+<ul>
+<li><code>ID_NOT_FOUND</code> if <code>id</code> was not a valid capability id in this store.</li>
+</ul>
+
+
+
+#### Request {#CapabilityStore.Drop_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityId'>CapabilityId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#CapabilityStore.Drop_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStore_Drop_Result'>CapabilityStore_Drop_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### Duplicate {#CapabilityStore.Duplicate}
+
+<p>Duplicates the capability with <code>id</code> to <code>dest_id</code>.</p>
+<p>Errors:</p>
+<ul>
+<li><code>ID_NOT_FOUND</code> if <code>id</code> was not a valid capability id in this store.</li>
+<li><code>ID_ALREADY_EXISTS</code> if a capability with <code>dest_id</code> already exists in this store.</li>
+<li><code>NOT_DUPLICATABLE</code> if <code>id</code> could not be duplicated.</li>
+</ul>
+
+
+
+#### Request {#CapabilityStore.Duplicate_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityId'>CapabilityId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>dest_id</code></td>
+            <td>
+                <code><a class='link' href='#NewCapabilityId'>NewCapabilityId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#CapabilityStore.Duplicate_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStore_Duplicate_Result'>CapabilityStore_Duplicate_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### Export {#CapabilityStore.Export}
+
+<p>Exports the capability with the client-assigned identifier <code>id</code> to
+<code>capability</code>. This operation removes the capability from the store. If
+this is not desired, [Duplicate] the capability first.</p>
+<p>Errors:</p>
+<ul>
+<li><code>ID_NOT_FOUND</code> if <code>id</code> was not a valid capability id in this store.</li>
+</ul>
+
+
+
+#### Request {#CapabilityStore.Export_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityId'>CapabilityId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#CapabilityStore.Export_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStore_Export_Result'>CapabilityStore_Export_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### Import {#CapabilityStore.Import}
+
+<p>Imports <code>capability</code> into this store with the client-assigned <code>id</code>.</p>
+<p>Errors:</p>
+<ul>
+<li><code>ID_ALREADY_EXISTS</code> if a capability with <code>id</code> already exists in this store.</li>
+<li><code>BAD_CAPABILITY</code> if <code>capability</code> was not a valid [Capability].</li>
+</ul>
+
+
+
+#### Request {#CapabilityStore.Import_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#NewCapabilityId'>NewCapabilityId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>capability</code></td>
+            <td>
+                <code><a class='link' href='#Capability'>Capability</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#CapabilityStore.Import_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStore_Import_Result'>CapabilityStore_Import_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Dictionary {#Dictionary}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=110)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=117)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 
@@ -223,7 +707,7 @@ item with the same key.</li>
 </table>
 
 ## DictionaryDrainIterator {#DictionaryDrainIterator}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=194)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=423)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -250,7 +734,7 @@ item with the same key.</li>
 </table>
 
 ## DictionaryEnumerateIterator {#DictionaryEnumerateIterator}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=180)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=409)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -277,7 +761,7 @@ item with the same key.</li>
 </table>
 
 ## DictionaryKeysIterator {#DictionaryKeysIterator}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=187)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=416)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -304,7 +788,7 @@ item with the same key.</li>
 </table>
 
 ## Factory {#Factory}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=265)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=494)*
 <p>The <a class='link' href='#Factory'>Factory</a> protocol handles:</p>
 <ul>
 <li>Instantiation of sandbox types.</li>
@@ -424,7 +908,7 @@ token.</p>
 
 
 ## Receiver {#Receiver}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=238)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=467)*
 <p>A receiver is served by clients and allows them to receive channels
 from the framework.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -450,7 +934,7 @@ from the framework.</p>
 
 
 ## Router {#Router}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=228)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=457)*
 <p>A router allows a client to request a capability.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -488,6 +972,66 @@ from the framework.</p>
 
 ## **STRUCTS**
 
+### CapabilityStore_DictionaryCopy_Response  {#CapabilityStore_DictionaryCopy_Response data-text="CapabilityStore_DictionaryCopy_Response"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=363)*
+
+&lt;EMPTY&gt;
+
+### CapabilityStore_DictionaryCreate_Response  {#CapabilityStore_DictionaryCreate_Response data-text="CapabilityStore_DictionaryCreate_Response"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=289)*
+
+&lt;EMPTY&gt;
+
+### CapabilityStore_DictionaryGet_Response  {#CapabilityStore_DictionaryGet_Response data-text="CapabilityStore_DictionaryGet_Response"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=327)*
+
+&lt;EMPTY&gt;
+
+### CapabilityStore_DictionaryInsert_Response  {#CapabilityStore_DictionaryInsert_Response data-text="CapabilityStore_DictionaryInsert_Response"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=310)*
+
+&lt;EMPTY&gt;
+
+### CapabilityStore_DictionaryKeys_Response  {#CapabilityStore_DictionaryKeys_Response data-text="CapabilityStore_DictionaryKeys_Response"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=374)*
+
+&lt;EMPTY&gt;
+
+### CapabilityStore_DictionaryRemove_Response  {#CapabilityStore_DictionaryRemove_Response data-text="CapabilityStore_DictionaryRemove_Response"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=343)*
+
+&lt;EMPTY&gt;
+
+### CapabilityStore_Drop_Response  {#CapabilityStore_Drop_Response data-text="CapabilityStore_Drop_Response"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=255)*
+
+&lt;EMPTY&gt;
+
+### CapabilityStore_Duplicate_Response  {#CapabilityStore_Duplicate_Response data-text="CapabilityStore_Duplicate_Response"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=246)*
+
+&lt;EMPTY&gt;
+
+### CapabilityStore_Export_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CapabilityStore_Export_Response data-text="CapabilityStore_Export_Response"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=266)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="CapabilityStore_Export_Response.capability">
+            <td><code>capability</code></td>
+            <td>
+                <code><a class='link' href='#Capability'>Capability</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### CapabilityStore_Import_Response  {#CapabilityStore_Import_Response data-text="CapabilityStore_Import_Response"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=279)*
+
+&lt;EMPTY&gt;
+
 ### Connector [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Connector data-text="Connector"}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=29)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -505,7 +1049,7 @@ from the framework.</p>
 </table>
 
 ### DictionaryDrainIterator_GetNext_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DictionaryDrainIterator_GetNext_Response data-text="DictionaryDrainIterator_GetNext_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=195)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=424)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -520,7 +1064,7 @@ from the framework.</p>
 </table>
 
 ### DictionaryEnumerateIterator_GetNext_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DictionaryEnumerateIterator_GetNext_Response data-text="DictionaryEnumerateIterator_GetNext_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=181)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=410)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -535,7 +1079,7 @@ from the framework.</p>
 </table>
 
 ### DictionaryFallibleItem [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DictionaryFallibleItem data-text="DictionaryFallibleItem"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=75)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=82)*
 <p>A key-value pair in a <a class='link' href='#Dictionary'>Dictionary</a>, where the value may be an error. This is useful for APIs
 that wish to selectively report errors for particular items.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -585,8 +1129,33 @@ that wish to selectively report errors for particular items.</p>
         </tr>
 </table>
 
+### DictionaryItem2  {#DictionaryItem2 data-text="DictionaryItem2"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=74)*
+<p>A key-value pair in a <a class='link' href='#Dictionary'>Dictionary</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="DictionaryItem2.key">
+            <td><code>key</code></td>
+            <td>
+                <code><a class='link' href='#DictionaryKey'>DictionaryKey</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="DictionaryItem2.value">
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityId'>CapabilityId</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### DictionaryKeysIterator_GetNext_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DictionaryKeysIterator_GetNext_Response data-text="DictionaryKeysIterator_GetNext_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=188)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=417)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -617,7 +1186,7 @@ that wish to selectively report errors for particular items.</p>
 </table>
 
 ### Dictionary_Copy_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dictionary_Copy_Response data-text="Dictionary_Copy_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=149)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=156)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -632,7 +1201,7 @@ that wish to selectively report errors for particular items.</p>
 </table>
 
 ### Dictionary_Get_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dictionary_Get_Response data-text="Dictionary_Get_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=125)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=132)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -647,12 +1216,12 @@ that wish to selectively report errors for particular items.</p>
 </table>
 
 ### Dictionary_Insert_Response  {#Dictionary_Insert_Response data-text="Dictionary_Insert_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=116)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=123)*
 
 &lt;EMPTY&gt;
 
 ### Dictionary_Remove_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dictionary_Remove_Response data-text="Dictionary_Remove_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=135)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=142)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -683,7 +1252,7 @@ that wish to selectively report errors for particular items.</p>
 </table>
 
 ### Factory_CreateConnector_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Factory_CreateConnector_Response data-text="Factory_CreateConnector_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=280)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=509)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -698,7 +1267,7 @@ that wish to selectively report errors for particular items.</p>
 </table>
 
 ### Factory_CreateDictionary_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Factory_CreateDictionary_Response data-text="Factory_CreateDictionary_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=285)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=514)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -713,7 +1282,7 @@ that wish to selectively report errors for particular items.</p>
 </table>
 
 ### InstanceToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InstanceToken data-text="InstanceToken"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=203)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=432)*
 <p>Represents an instance in the component tree, either a component
 instance or component manager's instance.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -730,8 +1299,26 @@ instance or component manager's instance.</p>
         </tr>
 </table>
 
+### OptionalCapabilityId  {#OptionalCapabilityId data-text="OptionalCapabilityId"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=203)*
+<p>A [CapabilityId] that is optional. This is its own type because FIDL does not allow
+<code>optional</code> on integral types.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="OptionalCapabilityId.value">
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityId'>CapabilityId</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ProtocolPayload [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProtocolPayload data-text="ProtocolPayload"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=245)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=474)*
 <p>Contains a protocol open request.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -748,7 +1335,7 @@ instance or component manager's instance.</p>
 </table>
 
 ### Router_Route_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Router_Route_Response data-text="Router_Route_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=229)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=458)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -823,10 +1410,72 @@ capabilities.</p>
         </tr>
 </table>
 
+### CapabilityStoreError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CapabilityStoreError data-text="CapabilityStoreError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=379)*
+<p>Error returned from methods in [CapabilityStore].</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="CapabilityStoreError.ID_NOT_FOUND">
+<td><h3 id="CapabilityStoreError.ID_NOT_FOUND" class="add-link hide-from-toc">ID_NOT_FOUND</h3></td>
+            <td><code>1</code></td>
+            <td><p>A capability was not found matching the given key or [CapabilityId].</p>
+</td>
+        </tr>
+        <tr id="CapabilityStoreError.ID_ALREADY_EXISTS">
+<td><h3 id="CapabilityStoreError.ID_ALREADY_EXISTS" class="add-link hide-from-toc">ID_ALREADY_EXISTS</h3></td>
+            <td><code>2</code></td>
+            <td><p>A capability already exists matching the given key or [CapabilityId].</p>
+</td>
+        </tr>
+        <tr id="CapabilityStoreError.BAD_CAPABILITY">
+<td><h3 id="CapabilityStoreError.BAD_CAPABILITY" class="add-link hide-from-toc">BAD_CAPABILITY</h3></td>
+            <td><code>3</code></td>
+            <td><p>A [Capability] was not valid. For example, a <code>Capability.Dictionary</code>
+contained an invalid [DictionaryRef].</p>
+</td>
+        </tr>
+        <tr id="CapabilityStoreError.WRONG_TYPE">
+<td><h3 id="CapabilityStoreError.WRONG_TYPE" class="add-link hide-from-toc">WRONG_TYPE</h3></td>
+            <td><code>4</code></td>
+            <td><p>A [CapabilityId] had the wrong type for the requested operation.</p>
+</td>
+        </tr>
+        <tr id="CapabilityStoreError.NOT_DUPLICATABLE">
+<td><h3 id="CapabilityStoreError.NOT_DUPLICATABLE" class="add-link hide-from-toc">NOT_DUPLICATABLE</h3></td>
+            <td><code>5</code></td>
+            <td><p>A capability that needed to be duplicated to perform this operation could
+not be.</p>
+</td>
+        </tr>
+        <tr id="CapabilityStoreError.ITEM_NOT_FOUND">
+<td><h3 id="CapabilityStoreError.ITEM_NOT_FOUND" class="add-link hide-from-toc">ITEM_NOT_FOUND</h3></td>
+            <td><code>6</code></td>
+            <td><p>An item in a dictionary was not found matching the given key.</p>
+</td>
+        </tr>
+        <tr id="CapabilityStoreError.ITEM_ALREADY_EXISTS">
+<td><h3 id="CapabilityStoreError.ITEM_ALREADY_EXISTS" class="add-link hide-from-toc">ITEM_ALREADY_EXISTS</h3></td>
+            <td><code>7</code></td>
+            <td><p>An item in a dictionary already exists with the given key.</p>
+</td>
+        </tr>
+        <tr id="CapabilityStoreError.INVALID_KEY">
+<td><h3 id="CapabilityStoreError.INVALID_KEY" class="add-link hide-from-toc">INVALID_KEY</h3></td>
+            <td><code>8</code></td>
+            <td><p>The key is invalid. The constraints for valid keys are documented at
+https://fuchsia.dev/reference/cml#names.</p>
+</td>
+        </tr>
+</table>
+
 ### DictionaryError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DictionaryError data-text="DictionaryError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=85)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=92)*
 <p>Error returned from methods in <a class='link' href='#Dictionary'>Dictionary</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -872,7 +1521,7 @@ not be cloned.</p>
 ### FactoryError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FactoryError data-text="FactoryError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=250)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=479)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -894,7 +1543,7 @@ Type: <code>uint32</code>
 ### RouterError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RouterError data-text="RouterError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=217)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=446)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -919,7 +1568,7 @@ Type: <code>uint32</code>
 ### RouteRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RouteRequest data-text="RouteRequest"}
 
 
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=209)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=438)*
 <p>A request for a route.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1019,6 +1668,306 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### CapabilityStore_DictionaryCopy_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CapabilityStore_DictionaryCopy_Result data-text="CapabilityStore_DictionaryCopy_Result"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=363)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="CapabilityStore_DictionaryCopy_Result.response">
+<td><h3 id="CapabilityStore_DictionaryCopy_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStore_DictionaryCopy_Response'>CapabilityStore_DictionaryCopy_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStore_DictionaryCopy_Result.err">
+<td><h3 id="CapabilityStore_DictionaryCopy_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStoreError'>CapabilityStoreError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStore_DictionaryCopy_Result.framework_err">
+<td><h3 id="CapabilityStore_DictionaryCopy_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### CapabilityStore_DictionaryCreate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CapabilityStore_DictionaryCreate_Result data-text="CapabilityStore_DictionaryCreate_Result"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=289)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="CapabilityStore_DictionaryCreate_Result.response">
+<td><h3 id="CapabilityStore_DictionaryCreate_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStore_DictionaryCreate_Response'>CapabilityStore_DictionaryCreate_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStore_DictionaryCreate_Result.err">
+<td><h3 id="CapabilityStore_DictionaryCreate_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStoreError'>CapabilityStoreError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStore_DictionaryCreate_Result.framework_err">
+<td><h3 id="CapabilityStore_DictionaryCreate_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### CapabilityStore_DictionaryGet_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CapabilityStore_DictionaryGet_Result data-text="CapabilityStore_DictionaryGet_Result"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=327)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="CapabilityStore_DictionaryGet_Result.response">
+<td><h3 id="CapabilityStore_DictionaryGet_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStore_DictionaryGet_Response'>CapabilityStore_DictionaryGet_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStore_DictionaryGet_Result.err">
+<td><h3 id="CapabilityStore_DictionaryGet_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStoreError'>CapabilityStoreError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStore_DictionaryGet_Result.framework_err">
+<td><h3 id="CapabilityStore_DictionaryGet_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### CapabilityStore_DictionaryInsert_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CapabilityStore_DictionaryInsert_Result data-text="CapabilityStore_DictionaryInsert_Result"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=310)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="CapabilityStore_DictionaryInsert_Result.response">
+<td><h3 id="CapabilityStore_DictionaryInsert_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStore_DictionaryInsert_Response'>CapabilityStore_DictionaryInsert_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStore_DictionaryInsert_Result.err">
+<td><h3 id="CapabilityStore_DictionaryInsert_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStoreError'>CapabilityStoreError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStore_DictionaryInsert_Result.framework_err">
+<td><h3 id="CapabilityStore_DictionaryInsert_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### CapabilityStore_DictionaryKeys_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CapabilityStore_DictionaryKeys_Result data-text="CapabilityStore_DictionaryKeys_Result"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=374)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="CapabilityStore_DictionaryKeys_Result.response">
+<td><h3 id="CapabilityStore_DictionaryKeys_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStore_DictionaryKeys_Response'>CapabilityStore_DictionaryKeys_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStore_DictionaryKeys_Result.err">
+<td><h3 id="CapabilityStore_DictionaryKeys_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStoreError'>CapabilityStoreError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStore_DictionaryKeys_Result.framework_err">
+<td><h3 id="CapabilityStore_DictionaryKeys_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### CapabilityStore_DictionaryRemove_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CapabilityStore_DictionaryRemove_Result data-text="CapabilityStore_DictionaryRemove_Result"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=343)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="CapabilityStore_DictionaryRemove_Result.response">
+<td><h3 id="CapabilityStore_DictionaryRemove_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStore_DictionaryRemove_Response'>CapabilityStore_DictionaryRemove_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStore_DictionaryRemove_Result.err">
+<td><h3 id="CapabilityStore_DictionaryRemove_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStoreError'>CapabilityStoreError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStore_DictionaryRemove_Result.framework_err">
+<td><h3 id="CapabilityStore_DictionaryRemove_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### CapabilityStore_Drop_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CapabilityStore_Drop_Result data-text="CapabilityStore_Drop_Result"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=255)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="CapabilityStore_Drop_Result.response">
+<td><h3 id="CapabilityStore_Drop_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStore_Drop_Response'>CapabilityStore_Drop_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStore_Drop_Result.err">
+<td><h3 id="CapabilityStore_Drop_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStoreError'>CapabilityStoreError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStore_Drop_Result.framework_err">
+<td><h3 id="CapabilityStore_Drop_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### CapabilityStore_Duplicate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CapabilityStore_Duplicate_Result data-text="CapabilityStore_Duplicate_Result"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=246)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="CapabilityStore_Duplicate_Result.response">
+<td><h3 id="CapabilityStore_Duplicate_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStore_Duplicate_Response'>CapabilityStore_Duplicate_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStore_Duplicate_Result.err">
+<td><h3 id="CapabilityStore_Duplicate_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStoreError'>CapabilityStoreError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStore_Duplicate_Result.framework_err">
+<td><h3 id="CapabilityStore_Duplicate_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### CapabilityStore_Export_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CapabilityStore_Export_Result data-text="CapabilityStore_Export_Result"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=266)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="CapabilityStore_Export_Result.response">
+<td><h3 id="CapabilityStore_Export_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStore_Export_Response'>CapabilityStore_Export_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStore_Export_Result.err">
+<td><h3 id="CapabilityStore_Export_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStoreError'>CapabilityStoreError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStore_Export_Result.framework_err">
+<td><h3 id="CapabilityStore_Export_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### CapabilityStore_Import_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CapabilityStore_Import_Result data-text="CapabilityStore_Import_Result"}
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=279)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="CapabilityStore_Import_Result.response">
+<td><h3 id="CapabilityStore_Import_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStore_Import_Response'>CapabilityStore_Import_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStore_Import_Result.err">
+<td><h3 id="CapabilityStore_Import_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityStoreError'>CapabilityStoreError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStore_Import_Result.framework_err">
+<td><h3 id="CapabilityStore_Import_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Data [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Data data-text="Data"}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=21)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -1059,7 +2008,7 @@ Type: <code>uint32</code>
 </table>
 
 ### DictionaryDrainIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DictionaryDrainIterator_GetNext_Result data-text="DictionaryDrainIterator_GetNext_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=195)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=424)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DictionaryDrainIterator_GetNext_Result.response">
@@ -1081,7 +2030,7 @@ Type: <code>uint32</code>
 </table>
 
 ### DictionaryEnumerateIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DictionaryEnumerateIterator_GetNext_Result data-text="DictionaryEnumerateIterator_GetNext_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=181)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=410)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DictionaryEnumerateIterator_GetNext_Result.response">
@@ -1103,7 +2052,7 @@ Type: <code>uint32</code>
 </table>
 
 ### DictionaryKeysIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DictionaryKeysIterator_GetNext_Result data-text="DictionaryKeysIterator_GetNext_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=188)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=417)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DictionaryKeysIterator_GetNext_Result.response">
@@ -1125,7 +2074,7 @@ Type: <code>uint32</code>
 </table>
 
 ### DictionaryValueResult [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DictionaryValueResult data-text="DictionaryValueResult"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=77)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=84)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DictionaryValueResult.ok">
@@ -1147,7 +2096,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Dictionary_Copy_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dictionary_Copy_Result data-text="Dictionary_Copy_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=149)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=156)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Dictionary_Copy_Result.response">
@@ -1177,7 +2126,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Dictionary_Get_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dictionary_Get_Result data-text="Dictionary_Get_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=125)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=132)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Dictionary_Get_Result.response">
@@ -1207,7 +2156,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Dictionary_Insert_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Dictionary_Insert_Result data-text="Dictionary_Insert_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=116)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=123)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Dictionary_Insert_Result.response">
@@ -1237,7 +2186,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Dictionary_Remove_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Dictionary_Remove_Result data-text="Dictionary_Remove_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=135)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=142)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Dictionary_Remove_Result.response">
@@ -1267,7 +2216,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Factory_CreateConnector_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Factory_CreateConnector_Result data-text="Factory_CreateConnector_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=280)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=509)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Factory_CreateConnector_Result.response">
@@ -1289,7 +2238,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Factory_CreateDictionary_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Factory_CreateDictionary_Result data-text="Factory_CreateDictionary_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=285)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=514)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Factory_CreateDictionary_Result.response">
@@ -1311,7 +2260,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Router_Route_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Router_Route_Result data-text="Router_Route_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=229)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=458)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Router_Route_Result.response">
@@ -1382,6 +2331,17 @@ fuchsia.component.MAX_NAME_LENGTH.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="CapabilityId">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=192">CapabilityId</a></td>
+            <td>
+                <code>uint64</code></td>
+            <td><p>A client-assigned id of a [Capability] in a [CapabilityStore].</p>
+<p>The id is relative to the [CapabilityStore]. In the case where two
+[CapabilityStore]s have a capability / assigned to the same id, there is
+no relation between them</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
         <tr id="DictionaryKey">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=63">DictionaryKey</a></td>
             <td>
@@ -1389,6 +2349,22 @@ fuchsia.component.MAX_NAME_LENGTH.</p>
             <td><p>The key of a <a class='link' href='#DictionaryItem'>DictionaryItem</a>. The constraints for valid keys are documented at
 https://fuchsia.dev/reference/cml#names.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="NewCapabilityId">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=197">NewCapabilityId</a></td>
+            <td>
+                <code>uint64</code></td>
+            <td><p>A client-assigned id of a new [Capability] in a [CapabilityStore]. Same as [CapabilityId],
+but used to distinguish output parameters in [CapabilityStore] methods.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="OptionalNewCapabilityId">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=208">OptionalNewCapabilityId</a></td>
+            <td>
+                <code>fuchsia.component.sandbox/OptionalCapabilityId</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
         <tr id="Token">
