@@ -544,7 +544,7 @@ children of unresolved children will not be.</p>
 ### GetManifest {#RealmQuery.GetManifest}
 
 <p>Prefer <code>GetResolvedDeclaration</code> if available for your target API level.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 22</span> <span class="fidl-attribute fidl-version">Deprecated: 12</span> <span class="fidl-attribute fidl-version">Added: 11</span></div>
 
 
 
