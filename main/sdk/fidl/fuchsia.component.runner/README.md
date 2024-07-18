@@ -219,7 +219,7 @@ component is started, the framework will return this channel via
 <td><h3 id="ComponentControllerOnEscrowRequest.escrowed_dictionary" class="add-link hide-from-toc">2</h3></td>
             <td><code>escrowed_dictionary</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#Dictionary'>Dictionary</a></code>
+                <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#DictionaryRef'>DictionaryRef</a></code>
             </td>
             <td><p>Escrow some user defined state. Whenever the component is started,
 the framework will return these handles via
@@ -401,7 +401,7 @@ identify the running component without knowing its moniker.</p>
 <td><h3 id="ComponentStartInfo.escrowed_dictionary" class="add-link hide-from-toc">10</h3></td>
             <td><code>escrowed_dictionary</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#Dictionary'>Dictionary</a></code>
+                <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#DictionaryRef'>DictionaryRef</a></code>
             </td>
             <td><p>A dictionary containing data and handles that the component has escrowed
 during its previous execution via <a class='link' href='#ComponentController.OnEscrow'>ComponentController.OnEscrow</a>.</p>

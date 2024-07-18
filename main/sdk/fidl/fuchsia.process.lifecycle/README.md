@@ -87,7 +87,7 @@ component is started again, this will be returned as the
 <td><h3 id="LifecycleOnEscrowRequest.escrowed_dictionary" class="add-link hide-from-toc">2</h3></td>
             <td><code>escrowed_dictionary</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#Dictionary'>Dictionary</a></code>
+                <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#DictionaryRef'>DictionaryRef</a></code>
             </td>
             <td><p>Escrow some user defined state. Whenever the component is started
 again, this will be returned as the <code>PA_ESCROWED_DICTIONARY</code>

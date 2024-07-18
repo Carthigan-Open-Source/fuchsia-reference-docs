@@ -108,15 +108,7 @@ parent.</li>
 
 #### Request {#Controller.GetExposedDictionary_Request}
 
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>dictionary</code></td>
-            <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#Dictionary'>Dictionary</a>&gt;</code>
-            </td>
-        </tr>
-</table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetExposedDictionary_Response}
@@ -627,10 +619,20 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
 
 &lt;EMPTY&gt;
 
-### Controller_GetExposedDictionary_Response  {#Controller_GetExposedDictionary_Response data-text="Controller_GetExposedDictionary_Response"}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=53)*
+### Controller_GetExposedDictionary_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Controller_GetExposedDictionary_Response data-text="Controller_GetExposedDictionary_Response"}
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=51)*
 
-&lt;EMPTY&gt;
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Controller_GetExposedDictionary_Response.dictionary">
+            <td><code>dictionary</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#DictionaryRef'>DictionaryRef</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Controller_IsStarted_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Controller_IsStarted_Response data-text="Controller_IsStarted_Response"}
 *Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=45)*
@@ -1406,8 +1408,8 @@ of the ComponentController protocol.</p>
         </tr>
 </table>
 
-### Controller_GetExposedDictionary_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_GetExposedDictionary_Result data-text="Controller_GetExposedDictionary_Result"}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=53)*
+### Controller_GetExposedDictionary_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Controller_GetExposedDictionary_Result data-text="Controller_GetExposedDictionary_Result"}
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=51)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Controller_GetExposedDictionary_Result.response">
