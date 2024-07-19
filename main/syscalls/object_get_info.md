@@ -455,6 +455,28 @@ typedef struct zx_info_vmar {
 This returns a single `zx_info_vmar_t` that describes the range of address space
 that the VMAR occupies.
 
+### ZX_INFO_VMAR_MAPS
+
+*handle* type: `Vm Address Region`, with `ZX_RIGHT_INSPECT`
+
+*buffer* type: `zx_info_maps_t[n]`
+
+The `zx_info_maps_t` array is a depth-first pre-order walk of the target
+VMAR tree. As per the pre-order traversal base addresses will be in ascending order.
+
+See `ZX_INFO_PROCESS_MAPS` for a description of `zx_info_maps_t`.
+
+The first `zx_info_maps_t` will describe the queried VMAR. The *depth*
+field of each entry describes its relationship to the nodes that come
+before it. The queried VMAR will have depth 0. All other entries have
+depth 1 or greater.
+
+Additional errors:
+
+*   `ZX_ERR_ACCESS_DENIED`: If the appropriate rights are missing.
+*   `ZX_ERR_BAD_STATE`: If either the VMAR or address space containing the VMAR
+    have been destroyed, or if the process containing the VMAR has terminated.
+
 ### ZX_INFO_VMO
 
 *handle* type: `VM Object`
@@ -1195,6 +1217,8 @@ If *topic* is `ZX_INFO_PROCESS_VMOS`, *handle* must be of type `ZX_OBJ_TYPE_PROC
 If *topic* is `ZX_INFO_VMO`, *handle* must be of type `ZX_OBJ_TYPE_VMO`.
 
 If *topic* is `ZX_INFO_VMAR`, *handle* must be of type `ZX_OBJ_TYPE_VMAR` and have `ZX_RIGHT_INSPECT`.
+
+If *topic* is `ZX_INFO_VMAR_MAPS`, *handle* must be of type `ZX_OBJ_TYPE_VMAR` and have `ZX_RIGHT_INSPECT`.
 
 If *topic* is `ZX_INFO_GUEST_STATS`, *handle* must have resource kind `ZX_RSRC_KIND_SYSTEM` with base `ZX_RSRC_SYSTEM_INFO_BASE`.
 
