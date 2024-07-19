@@ -765,7 +765,7 @@ Type: <code>uint32</code>
 ### BaseSelector  {#BaseSelector data-text="BaseSelector"}
 
 
-*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=59)*
+*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=70)*
 <p>The common selector that can be applied to both IPv4 and IPv6 packets.</p>
 <p>A selector matches a packet if all of the present fields match the
 corresponding properties.</p>
@@ -786,10 +786,9 @@ corresponding properties.</p>
 <td><h3 id="BaseSelector.bound_device" class="add-link hide-from-toc">2</h3></td>
             <td><code>bound_device</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#InterfaceId'>InterfaceId</a></code>
+                <code><a class='link' href='#InterfaceSelector'>InterfaceSelector</a></code>
             </td>
-            <td><p>Matches the packet iff the socket that was bound to the device using
-<code>SO_BINDTODEVICE</code>.</p>
+            <td><p>Matches the packet iff the packet is sent with <code>SO_BINDTODEVICE</code>.</p>
 </td>
         </tr>
         <tr id="BaseSelector.mark_1_selector">
@@ -1225,6 +1224,25 @@ received.</p>
                 <code><a class='link' href='#InstalledRouteV6'>InstalledRouteV6</a></code>
             </td>
             <td><p>A route that was removed while watching.</p>
+</td>
+        </tr>
+</table>
+
+### InterfaceSelector [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InterfaceSelector data-text="InterfaceSelector"}
+*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=56)*
+<p>Selector that matches on the originating interface of the outgoing packet.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="InterfaceSelector.device_name">
+<td><h3 id="InterfaceSelector.device_name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>device_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#Name'>Name</a></code>
+            </td>
+            <td><p>Matches the device iff the names match.</p>
+<p>The name is not a pattern or regex, it needs to be an exact match for
+the rule to be chosen.</p>
 </td>
         </tr>
 </table>
