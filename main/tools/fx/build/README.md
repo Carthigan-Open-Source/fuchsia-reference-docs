@@ -33,7 +33,6 @@ Command | Description
 [add-test](../cmd/add-test.md) | add a GN label to args.gn and regen
 [check-deps](../cmd/check-deps.md) | checks dependency graph in areas
 [compdb](../cmd/compdb.md) | DEPRECATED
-[goma](../cmd/goma.md) | manage distributed compilation client (deprecated)
 [list-packages](../cmd/list-packages.md) | List which packages are built.
 [ls-buildid](../cmd/ls-buildid.md) | Find binaries among build directories, the checkout, and cloud storage
 [symbol-index](../cmd/symbol-index.md) | (deprecated) manipulate the symbol-index file

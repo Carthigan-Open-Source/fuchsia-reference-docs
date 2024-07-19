@@ -61,8 +61,6 @@ toc:
   path: /reference/tools/fx/cmd/check-deps.md
 - title: "compdb"
   path: /reference/tools/fx/cmd/compdb.md
-- title: "goma"
-  path: /reference/tools/fx/cmd/goma.md
 - title: "list-packages"
   path: /reference/tools/fx/cmd/list-packages.md
 - title: "ls-buildid"
