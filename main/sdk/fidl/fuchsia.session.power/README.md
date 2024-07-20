@@ -10,16 +10,19 @@
 ## **PROTOCOLS**
 
 ## BlockingListener {#BlockingListener}
-*Defined in [fuchsia.session.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.power/power.fidl;l=74)*
+*Defined in [fuchsia.session.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.power/power.fidl;l=80)*
 <p>Interface implemented by components which elect to receive
 power-state callbacks from a Session, and have the Session
 block related power operations until the component replies.</p>
+<p>Closing the server endpoint of <code>BlockingListener</code> will
+remove the blocking listener from the registry and unblock
+related power operations.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 ### OnResumeStarted {#BlockingListener.OnResumeStarted}
 
-<p>Called by the <code>ListenerRegistry</code> to inform the <code>server_end:BlockingListener</code>
+<p>Called by the <code>ListenerRegistry</code> to inform the component
 that the system has started resuming.</p>
 <p>The callee SHOULD minimize the time it (the callee) takes to reply,
 since other power operations may block until the callee replies.</p>
@@ -48,7 +51,7 @@ resume process.</p>
 
 ### OnSuspendFailed {#BlockingListener.OnSuspendFailed}
 
-<p>Called by the <code>ListenerRegistry</code> to inform the <code>server_end:BlockingListener</code>
+<p>Called by the <code>ListenerRegistry</code> to inform the component
 that a suspend attempt failed.</p>
 <p>The callee SHOULD minimize the time it (callee) takes to reply,
 since later suspends may block until the callee replies.</p>
@@ -130,6 +133,7 @@ on which events are available, and the semantics of each callback.</p>
 <p>The <code>ListenerRegistry</code> MUST continue to forward events to the
 <code>listener</code>, even after the <code>ListenerRegistry</code> connection
 is closed.</p>
+<p>Replaces any existing <code>listener</code> that was previously registered.</p>
 
 
 
@@ -162,12 +166,12 @@ is closed.</p>
 ## **STRUCTS**
 
 ### BlockingListener_OnResumeStarted_Response  {#BlockingListener_OnResumeStarted_Response data-text="BlockingListener_OnResumeStarted_Response"}
-*Defined in [fuchsia.session.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.power/power.fidl;l=84)*
+*Defined in [fuchsia.session.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.power/power.fidl;l=90)*
 
 &lt;EMPTY&gt;
 
 ### BlockingListener_OnSuspendFailed_Response  {#BlockingListener_OnSuspendFailed_Response data-text="BlockingListener_OnSuspendFailed_Response"}
-*Defined in [fuchsia.session.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.power/power.fidl;l=95)*
+*Defined in [fuchsia.session.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.power/power.fidl;l=101)*
 
 &lt;EMPTY&gt;
 
@@ -194,7 +198,7 @@ to eventpair.</p>
 </table>
 
 ### ListenerRegistry_RegisterBlockingListener_Response  {#ListenerRegistry_RegisterBlockingListener_Response data-text="ListenerRegistry_RegisterBlockingListener_Response"}
-*Defined in [fuchsia.session.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.power/power.fidl;l=67)*
+*Defined in [fuchsia.session.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.power/power.fidl;l=69)*
 
 &lt;EMPTY&gt;
 
@@ -229,7 +233,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### BlockingListener_OnResumeStarted_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BlockingListener_OnResumeStarted_Result data-text="BlockingListener_OnResumeStarted_Result"}
-*Defined in [fuchsia.session.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.power/power.fidl;l=84)*
+*Defined in [fuchsia.session.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.power/power.fidl;l=90)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BlockingListener_OnResumeStarted_Result.response">
@@ -251,7 +255,7 @@ Type: <code>uint32</code>
 </table>
 
 ### BlockingListener_OnSuspendFailed_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BlockingListener_OnSuspendFailed_Result data-text="BlockingListener_OnSuspendFailed_Result"}
-*Defined in [fuchsia.session.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.power/power.fidl;l=95)*
+*Defined in [fuchsia.session.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.power/power.fidl;l=101)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BlockingListener_OnSuspendFailed_Result.response">
@@ -303,7 +307,7 @@ Type: <code>uint32</code>
 </table>
 
 ### ListenerRegistry_RegisterBlockingListener_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ListenerRegistry_RegisterBlockingListener_Result data-text="ListenerRegistry_RegisterBlockingListener_Result"}
-*Defined in [fuchsia.session.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.power/power.fidl;l=67)*
+*Defined in [fuchsia.session.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.power/power.fidl;l=69)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ListenerRegistry_RegisterBlockingListener_Result.response">

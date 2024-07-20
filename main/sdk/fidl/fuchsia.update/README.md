@@ -105,6 +105,29 @@ EventPairs will observe the <code>ZX_EVENTPAIR_PEER_CLOSED</code> signal.</li>
         </tr>
 </table>
 
+## Listener {#Listener}
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=339)*
+<p>Used by components to wait for the first software update check to complete.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### WaitForFirstUpdateCheckToComplete {#Listener.WaitForFirstUpdateCheckToComplete}
+
+<p>This is a hanging get. It may be called at any time. It will only
+return if the software update checker has completed its post-boot check
+(with or without error) and is not trying to reboot.</p>
+
+
+
+#### Request {#Listener.WaitForFirstUpdateCheckToComplete_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Listener.WaitForFirstUpdateCheckToComplete_Response}
+
+&lt;EMPTY&gt;
+
 ## Manager {#Manager}
 *Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=12)*
 <p>The Manager protocol is used by a client that wishes to either check for an
