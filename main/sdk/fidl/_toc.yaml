@@ -242,6 +242,12 @@ toc:
   - title: fuchsia.hardware.pci
     path: /reference/fidl/fuchsia.hardware.pci
     version_added: "15"
+  - title: fuchsia.hardware.pin
+    path: /reference/fidl/fuchsia.hardware.pin
+    version_added: "HEAD"
+  - title: fuchsia.hardware.pinimpl
+    path: /reference/fidl/fuchsia.hardware.pinimpl
+    version_added: "HEAD"
   - title: fuchsia.hardware.platform.bus
     path: /reference/fidl/fuchsia.hardware.platform.bus
     version_added: "HEAD"

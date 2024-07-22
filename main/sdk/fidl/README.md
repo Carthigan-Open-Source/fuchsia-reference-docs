@@ -325,6 +325,14 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.pin/index">fuchsia.hardware.pin</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.pinimpl/index">fuchsia.hardware.pinimpl</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.platform.bus/index">fuchsia.hardware.platform.bus</a></td>
     <td></td>
 </tr>
