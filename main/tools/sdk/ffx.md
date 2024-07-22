@@ -1144,7 +1144,8 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [disable](#disable) | disable analytics
-| [enable](#enable) | enable analytics
+| [enable](#enable) | enable basic (redacted) analytics
+| [enable-enhanced](#enable-enhanced) | enable enhanced analytics (Googlers only)
 | [show](#show) | show analytics
 
 
@@ -1179,11 +1180,34 @@ __Options__ | &nbsp;
 
 #### enable
 
-enable analytics
+enable basic (redacted) analytics
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 Usage:  ffx config analytics enable
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+#### enable-enhanced
+
+enable enhanced analytics (Googlers only)
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx config analytics enable-enhanced
 
 ```
 
