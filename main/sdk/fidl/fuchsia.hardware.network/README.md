@@ -1090,8 +1090,8 @@ available.</p>
             <td><code>1</code></td>
             <td></td>
         </tr>
-        <tr id="PortClass.WLAN">
-<td><h3 id="PortClass.WLAN" class="add-link hide-from-toc">WLAN</h3></td>
+        <tr id="PortClass.WLAN_CLIENT">
+<td><h3 id="PortClass.WLAN_CLIENT" class="add-link hide-from-toc">WLAN_CLIENT</h3></td>
             <td><code>2</code></td>
             <td></td>
         </tr>
