@@ -40,16 +40,6 @@ drivers_areas:
 - Wlan
 drivers_documentation:
 - areas:
-  - Bus
-  - Platform
-  families: []
-  manufacturer: ''
-  models: []
-  name: platform-bus
-  path: //src/devices/bus/drivers/platform
-  short_description: Platform bus driver
-  supported_system_configurations: []
-- areas:
   - Camera
   families: []
   manufacturer: AMLogic
@@ -1046,6 +1036,16 @@ drivers_documentation:
   name: pci_protocol_test_driver
   path: //src/devices/bus/drivers/pci/test
   short_description: PCI protocol test driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - Platform
+  families: []
+  manufacturer: ''
+  models: []
+  name: platform-bus
+  path: //src/devices/bus/drivers/platform
+  short_description: Platform bus driver
   supported_system_configurations: []
 - areas:
   - Bus
