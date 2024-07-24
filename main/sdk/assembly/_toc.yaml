@@ -133,6 +133,8 @@ toc:
       section:
       - title: Overview
         path: /reference/assembly/software_delivery
+      - title: health_checks
+        path: /reference/assembly/HealthChecks
       - title: on_verification_failure
         path: /reference/assembly/VerificationFailureAction
       - title: policy
@@ -227,53 +229,53 @@ toc:
       path: /reference/assembly/ProductInfoConfig
     - title: packages
       path: /reference/assembly/ProductPackagesConfig
-- title: BlobfsLayout
-  path: /reference/assembly/BlobfsLayout
-- title: A2dpConfig
-  path: /reference/assembly/A2dpConfig
-- title: ProductConfigData
-  path: /reference/assembly/ProductConfigData
-- title: Snoop
-  path: /reference/assembly/Snoop
-- title: AvrcpConfig
-  path: /reference/assembly/AvrcpConfig
-- title: OOMRebootTimeout
-  path: /reference/assembly/OOMRebootTimeout
 - title: HfpConfig
   path: /reference/assembly/HfpConfig
-- title: AudioCoreConfig
-  path: /reference/assembly/AudioCoreConfig
-- title: WlanRoamingProfile
-  path: /reference/assembly/WlanRoamingProfile
-- title: DataFilesystemFormat
-  path: /reference/assembly/DataFilesystemFormat
-- title: ReservedFvmVolumeConfig
-  path: /reference/assembly/ReservedFvmVolumeConfig
-- title: PipelineType
-  path: /reference/assembly/PipelineType
-- title: InputDeviceType
-  path: /reference/assembly/InputDeviceType
 - title: TrustedApp
   path: /reference/assembly/TrustedApp
 - title: OtaConfigs
   path: /reference/assembly/OtaConfigs
-- title: ArchivistPipeline
-  path: /reference/assembly/ArchivistPipeline
-- title: WlanRoamingMode
-  path: /reference/assembly/WlanRoamingMode
 - title: UsbPeripheralFunction
   path: /reference/assembly/UsbPeripheralFunction
-- title: BluetoothProfilesConfig
-  path: /reference/assembly/BluetoothProfilesConfig
-- title: FvmVolumeConfig
-  path: /reference/assembly/FvmVolumeConfig
+- title: ProductConfigData
+  path: /reference/assembly/ProductConfigData
 - title: BlobFvmVolumeConfig
   path: /reference/assembly/BlobFvmVolumeConfig
+- title: AvrcpConfig
+  path: /reference/assembly/AvrcpConfig
+- title: Snoop
+  path: /reference/assembly/Snoop
+- title: BluetoothProfilesConfig
+  path: /reference/assembly/BluetoothProfilesConfig
 - title: DriverDetails
   path: /reference/assembly/DriverDetails
-- title: ProductPackageDetails
-  path: /reference/assembly/ProductPackageDetails
+- title: ArchivistPipeline
+  path: /reference/assembly/ArchivistPipeline
+- title: FvmVolumeConfig
+  path: /reference/assembly/FvmVolumeConfig
+- title: WlanRoamingMode
+  path: /reference/assembly/WlanRoamingMode
+- title: BlobfsLayout
+  path: /reference/assembly/BlobfsLayout
+- title: DataFilesystemFormat
+  path: /reference/assembly/DataFilesystemFormat
 - title: DataFvmVolumeConfig
   path: /reference/assembly/DataFvmVolumeConfig
+- title: PipelineType
+  path: /reference/assembly/PipelineType
+- title: OOMRebootTimeout
+  path: /reference/assembly/OOMRebootTimeout
+- title: InputDeviceType
+  path: /reference/assembly/InputDeviceType
+- title: ReservedFvmVolumeConfig
+  path: /reference/assembly/ReservedFvmVolumeConfig
+- title: AudioCoreConfig
+  path: /reference/assembly/AudioCoreConfig
 - title: PolicyConfig
   path: /reference/assembly/PolicyConfig
+- title: ProductPackageDetails
+  path: /reference/assembly/ProductPackageDetails
+- title: WlanRoamingProfile
+  path: /reference/assembly/WlanRoamingProfile
+- title: A2dpConfig
+  path: /reference/assembly/A2dpConfig
