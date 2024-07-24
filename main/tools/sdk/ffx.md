@@ -12,7 +12,7 @@ Fuchsia's developer tool
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [--schema] [--stamp <stamp>] [-t <target>] [--timeout <timeout>] [-l <log-level>] [--isolate-dir <isolate-dir>] [-v] [-o <log-output>] [subcommand...]
+Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [--schema] [--stamp <stamp>] [-t <target>] [--timeout <timeout>] [-l <log-level>] [--isolate-dir <isolate-dir>] [-v] [-o <log-output>] [--no-environment] [subcommand...]
 
 ```
 
@@ -30,6 +30,7 @@ __Options__ | &nbsp;
 | <nobr>--isolate-dir</nobr> | turn on isolation mode using the given directory to isolate all config and socket files into the specified directory. This overrides the FFX_ISOLATE_DIR env variable, which can also put ffx into this mode.
 | <nobr>-v, --verbose</nobr> | logs ffx output to stdio according to log level
 | <nobr>-o, --log-output</nobr> | specify destination of log output. "-" or "stdout" for stdout, "stderr" for stderr. If no destination is specified, log.dir will be used. If a destination is specified, then log.dir will be ignored.
+| <nobr>--no-environment</nobr> | disables loading configuration from the file system and only uses configuration specified on the command line or the compiled in default values. Intended for use when running ffx as part of a hermetic build.
 
 
 __Subcommands__ | &nbsp;
