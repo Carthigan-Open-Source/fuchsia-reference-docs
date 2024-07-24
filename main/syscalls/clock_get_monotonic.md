@@ -27,12 +27,12 @@ zx_time_t zx_clock_get_monotonic(void);
 
 `zx_clock_get_monotonic()` returns the current time in the system
 monotonic clock. This is the number of nanoseconds since the system was
-powered on. It does not always reset on reboot and does not adjust during
-sleep, and thus should not be used as a reliable source of uptime.
+powered on, not including any time spent in a suspended state. It is
+set to zero whenever the kernel is initialized.
 
 ## Rights
 
-TODO(https://fxbug.dev/42107318)
+None.
 
 ## Return value
 
