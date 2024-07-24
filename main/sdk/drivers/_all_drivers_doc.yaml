@@ -2942,15 +2942,6 @@ drivers_documentation:
 - areas:
   - Graphics
   families: []
-  manufacturer: ''
-  models: []
-  name: virtio_gpu_v2_unused
-  path: //src/graphics/display/drivers/virtio-guest
-  short_description: Virtio emulation GPU driver
-  supported_system_configurations: []
-- areas:
-  - Graphics
-  families: []
   manufacturer: AMLogic
   models:
   - S912
