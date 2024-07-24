@@ -1111,6 +1111,9 @@ Required.</p>
             <td><p>Index for rotating keys, e.g. group keys.
 This value is always 0 for key types which aren't rotating, e.g. pairwise keys.
 Required.</p>
+<p>TODO(https://fxbug.dev/301104836): This is a uint8, but SetKeyDescriptor in MLME FIDL and
+DeleteKeysDescriptor in Fullmac FIDL use a uint16 for key_id/key_idx. We should consider
+making all these use the same type.</p>
 </td>
         </tr>
         <tr id="WlanKeyConfig.key">
