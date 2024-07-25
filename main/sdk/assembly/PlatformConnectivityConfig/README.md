@@ -28,6 +28,12 @@ Platform configuration options for the connectivity area.
             <td></td>
             <td>\[object]</td>
         </tr>
+        <tr id="netpol">
+            <td><code>netpol</code></td>
+            <td><code><a class='link' href="../NetpolConfig">NetpolConfig</code></td>
+            <td></td>
+            <td>\[object]</td>
+        </tr>
         <tr id="mdns">
             <td><code>mdns</code></td>
             <td><code><a class='link' href="../MdnsConfig">MdnsConfig</code></td>
