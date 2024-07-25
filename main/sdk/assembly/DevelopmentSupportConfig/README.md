@@ -16,6 +16,14 @@ Platform configuration options for enabling development support.
             <td>Whether to include sl4f.</td>
             <td></td>
         </tr>
+        <tr id="include_netsvc">
+            <td><code>include_netsvc</code></td>
+            <td><code>\[bool]</code></td>
+            <td>Override netsvc inclusion on the target.
+
+Follows the same resolution as `enabled` if absent.</td>
+            <td></td>
+        </tr>
         <tr id="include_bin_clock">
             <td><code>include_bin_clock</code></td>
             <td><code>bool</code></td>
