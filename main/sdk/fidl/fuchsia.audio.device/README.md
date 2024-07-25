@@ -792,7 +792,7 @@ The <code>devices</code> vector will always contain at least one <code>Info</cod
 </table>
 
 ## RingBuffer {#RingBuffer}
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=345)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=348)*
 <p>A <code>RingBuffer</code> instance controls data flow for the associated audio stream.</p>
 
 
@@ -1149,7 +1149,7 @@ already being actively controlled.</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=336)*
-<p>Errors returned by <code>Control/CodecReset</code>.</p>
+<p>Errors returned by <code>Control/Reset</code>.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1163,6 +1163,12 @@ Type: <code>uint32</code>
 <td><h3 id="ControlResetError.WRONG_DEVICE_TYPE" class="add-link hide-from-toc">WRONG_DEVICE_TYPE</h3></td>
             <td><code>2</code></td>
             <td><p>This device type does not support the method that was called.</p>
+</td>
+        </tr>
+        <tr id="ControlResetError.ALREADY_PENDING">
+<td><h3 id="ControlResetError.ALREADY_PENDING" class="add-link hide-from-toc">ALREADY_PENDING</h3></td>
+            <td><code>3</code></td>
+            <td><p>The previous <code>Reset</code> call has not yet completed.</p>
 </td>
         </tr>
 </table>
@@ -1543,7 +1549,7 @@ Type: <code>uint32</code>
 ### RingBufferSetActiveChannelsError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RingBufferSetActiveChannelsError data-text="RingBufferSetActiveChannelsError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=398)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=401)*
 <p>Errors returned by <code>RingBuffer/SetActiveChannels</code>.</p>
 
 <table>
@@ -1585,7 +1591,7 @@ range of channels currently configured for this ring buffer.</p>
 ### RingBufferStartError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RingBufferStartError data-text="RingBufferStartError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=418)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=421)*
 <p>Errors returned by <code>RingBuffer/Start</code>.</p>
 
 <table>
@@ -1613,7 +1619,7 @@ Type: <code>uint32</code>
 ### RingBufferStopError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RingBufferStopError data-text="RingBufferStopError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=430)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=433)*
 <p>Errors returned by <code>RingBuffer/Stop</code>.</p>
 
 <table>
@@ -1641,7 +1647,7 @@ Type: <code>uint32</code>
 ### RingBufferWatchDelayInfoError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RingBufferWatchDelayInfoError data-text="RingBufferWatchDelayInfoError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=442)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=445)*
 <p>Errors returned by <code>RingBuffer/WatchDelayInfo</code>.</p>
 
 <table>
@@ -2638,7 +2644,7 @@ reenabling all channels. The value must be non-negative.</p>
 ### RingBufferSetActiveChannelsRequest  {#RingBufferSetActiveChannelsRequest data-text="RingBufferSetActiveChannelsRequest"}
 
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=360)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=363)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2660,7 +2666,7 @@ must be in the [0x00, 0x0F] range).</p>
 ### RingBufferStartRequest  {#RingBufferStartRequest data-text="RingBufferStartRequest"}
 
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=377)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=380)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2669,7 +2675,7 @@ must be in the [0x00, 0x0F] range).</p>
 ### RingBufferStopRequest  {#RingBufferStopRequest data-text="RingBufferStopRequest"}
 
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=385)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=388)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2678,7 +2684,7 @@ must be in the [0x00, 0x0F] range).</p>
 ### RingBuffer_SetActiveChannels_Response  {#RingBuffer_SetActiveChannels_Response data-text="RingBuffer_SetActiveChannels_Response"}
 
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=368)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=371)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2698,7 +2704,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 ### RingBuffer_Start_Response  {#RingBuffer_Start_Response data-text="RingBuffer_Start_Response"}
 
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=377)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=380)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2717,7 +2723,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 ### RingBuffer_Stop_Response  {#RingBuffer_Stop_Response data-text="RingBuffer_Stop_Response"}
 
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=385)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=388)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2726,7 +2732,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 ### RingBuffer_WatchDelayInfo_Response  {#RingBuffer_WatchDelayInfo_Response data-text="RingBuffer_WatchDelayInfo_Response"}
 
 
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=391)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=394)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3101,7 +3107,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_SetActiveChannels_Result data-text="RingBuffer_SetActiveChannels_Result"}
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=368)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=371)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_SetActiveChannels_Result.response">
@@ -3123,7 +3129,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 </table>
 
 ### RingBuffer_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_Start_Result data-text="RingBuffer_Start_Result"}
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=377)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=380)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_Start_Result.response">
@@ -3145,7 +3151,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 </table>
 
 ### RingBuffer_Stop_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_Stop_Result data-text="RingBuffer_Stop_Result"}
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=385)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=388)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_Stop_Result.response">
@@ -3167,7 +3173,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 </table>
 
 ### RingBuffer_WatchDelayInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_WatchDelayInfo_Result data-text="RingBuffer_WatchDelayInfo_Result"}
-*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=391)*
+*Defined in [fuchsia.audio.device/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.device/control.fidl;l=394)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_WatchDelayInfo_Result.response">
