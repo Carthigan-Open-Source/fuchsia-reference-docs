@@ -177,6 +177,7 @@
 ## Time
 
 * [clock_create](clock_create.md) - Create a new clock object.
+* [clock_get_boot](clock_get_boot.md) - Acquire the current boot time.
 * [clock_get_details](clock_get_details.md) - Fetch all of the low level details of the clock's current status.
 * [clock_get_monotonic](clock_get_monotonic.md) - Acquire the current monotonic time.
 * [clock_read](clock_read.md) - Perform a basic read of the clock.
@@ -184,6 +185,7 @@
 * [deadline_after](deadline_after.md) - Convert a time relative to now to an absolute deadline.
 * [nanosleep](nanosleep.md) - High resolution sleep.
 * [ticks_get](ticks_get.md) - Read the number of high-precision timer ticks since boot.
+* [ticks_get_boot](ticks_get_boot.md) - Read the number of high-precision timer ticks since boot, including any time spent in a
 * [ticks_per_second](ticks_per_second.md) - Read the number of high-precision timer ticks in a second.
 
 ## Timers

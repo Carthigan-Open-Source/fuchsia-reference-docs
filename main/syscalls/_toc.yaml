@@ -271,6 +271,8 @@ toc:
   section:
   - title: "zx_clock_create"
     path: /reference/syscalls/clock_create.md
+  - title: "zx_clock_get_boot"
+    path: /reference/syscalls/clock_get_boot.md
   - title: "zx_clock_get_details"
     path: /reference/syscalls/clock_get_details.md
   - title: "zx_clock_get_monotonic"
@@ -285,6 +287,8 @@ toc:
     path: /reference/syscalls/nanosleep.md
   - title: "zx_ticks_get"
     path: /reference/syscalls/ticks_get.md
+  - title: "zx_ticks_get_boot"
+    path: /reference/syscalls/ticks_get_boot.md
   - title: "zx_ticks_per_second"
     path: /reference/syscalls/ticks_per_second.md
 - title: "Timers"
