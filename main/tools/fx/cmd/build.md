@@ -38,9 +38,6 @@ optional arguments:
   --toolchain=TOOLCHAIN    Specify the current GN toolchain suffix to use for
                            GN labels that appear after this option.
 
-  -j <count>               Specify an explicit max job count for both Ninja
-                           and Bazel.
-
   --host                   Alias for --toolchain=host
   --default                Alias for --toolchain=default
   --fuchsia                Alias for --toolchain=fuchsia
