@@ -1583,7 +1583,7 @@ run as daemon -- normally unnecessary, as the daemon is automatically started on
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx daemon start [--path <path>]
+Usage:  ffx daemon start [--path <path>] [-b]
 
 ```
 
@@ -1591,6 +1591,7 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--path</nobr> | override the path the socket will be bound to
+| <nobr>-b, --background</nobr> | runs the daemon in the background. Returns after verifying daemon connection. No-op if the daemon is already running.
 
 
 
