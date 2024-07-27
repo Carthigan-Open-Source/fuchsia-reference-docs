@@ -550,9 +550,8 @@ returned in other encodings if need arises.</p>
 ### RebootReason [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RebootReason data-text="RebootReason"}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=107)*
+*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=39)*
 <p>Reasons why a device last rebooted.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -561,6 +560,7 @@ Type: <code>uint16</code>
             <td><code>0</code></td>
             <td><p>The client will get this value if the server is sending a new enum value that the client
 was not compiled with.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 </td>
         </tr>
         <tr id="RebootReason.COLD">

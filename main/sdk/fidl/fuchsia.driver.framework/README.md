@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## CompositeNodeManager {#CompositeNodeManager}
-*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=81)*
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=69)*
 <p>Protocol through which board drivers can create composite node specs.</p>
 <p>Composite node specs are created at runtime to dynamically bridge the
 static bind rules of a composite driver with the dynamic bind properties
@@ -275,7 +275,7 @@ values must be the same type.</p>
 </table>
 
 ### CompositeNodeManager_AddSpec_Response  {#CompositeNodeManager_AddSpec_Response data-text="CompositeNodeManager_AddSpec_Response"}
-*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=83)*
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=71)*
 
 &lt;EMPTY&gt;
 
@@ -384,9 +384,8 @@ Keys must be unique.</p>
 ### CompositeNodeSpecError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CompositeNodeSpecError data-text="CompositeNodeSpecError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=63)*
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=50)*
 <p>Error codes for the CompositeNodeManager protocol.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -413,6 +412,7 @@ created composite node spec.</p>
 <td><h3 id="CompositeNodeSpecError.DRIVER_INDEX_FAILURE" class="add-link hide-from-toc">DRIVER_INDEX_FAILURE</h3></td>
             <td><code>4</code></td>
             <td><p>The spec failed to be added to the driver index.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
         </tr>
 </table>
@@ -1165,7 +1165,7 @@ a driver host.</p>
 ## **UNIONS**
 
 ### CompositeNodeManager_AddSpec_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CompositeNodeManager_AddSpec_Result data-text="CompositeNodeManager_AddSpec_Result"}
-*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=83)*
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=71)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="CompositeNodeManager_AddSpec_Result.response">

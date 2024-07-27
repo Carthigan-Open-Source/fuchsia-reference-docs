@@ -251,7 +251,6 @@ required, then <code>SetElementState</code> must return <code>ZX_ERR_BAD_STATE</
 close the protocol channel such that the protocol negotiations are started over.
 The client then must make the <code>SetElementState</code> call that returned
 <code>ZX_ERR_BAD_STATE</code> before any non-<code>SignalProcessing</code> protocol calls.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 
 

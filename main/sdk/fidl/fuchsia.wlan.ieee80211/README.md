@@ -183,10 +183,9 @@ Type: <code>uint32</code>
 ### ReasonCode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ReasonCode data-text="ReasonCode"}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.wlan.ieee80211/reason_code.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/reason_code.fidl;l=9)*
+*Defined in [fuchsia.wlan.ieee80211/reason_code.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/reason_code.fidl;l=8)*
 <p>802.11 reason codes.  These values are common throughout the standard.
 IEEE Std 802.11-2016, 9.4.1.7, Table 9-45</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -518,6 +517,7 @@ values 128 to 65535 are reserved for platform use.</h2>
 <td><h3 id="ReasonCode.FW_HIGH_WME_RX_ERR_RATE" class="add-link hide-from-toc">FW_HIGH_WME_RX_ERR_RATE</h3></td>
             <td><code>130</code></td>
             <td><p>Driver detected high wme rx error rate in FW.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 </td>
         </tr>
 </table>
