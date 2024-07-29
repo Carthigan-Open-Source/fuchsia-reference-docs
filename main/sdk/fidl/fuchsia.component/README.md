@@ -186,7 +186,7 @@ currently running.</p>
 </table>
 
 ## EventStream {#EventStream}
-*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=196)*
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=197)*
 <p>Listener for events on the component hierarchy.
 Can't be used outside of the platform.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
@@ -955,7 +955,7 @@ Type: <code>uint32</code>
 ### CapabilityRequestedPayload [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CapabilityRequestedPayload data-text="CapabilityRequestedPayload"}
 
 
-*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=107)*
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=108)*
 <p>Payload for CapabilityRequested events</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -1071,7 +1071,7 @@ the child component is being created must specify
 ### DebugStartedPayload [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DebugStartedPayload data-text="DebugStartedPayload"}
 
 
-*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=152)*
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=153)*
 <p>Payload for DebugStarted events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -1106,7 +1106,7 @@ be created. The other side is sent to the runner in ComponentStartInfo.</p>
 ### DestroyedPayload  {#DestroyedPayload data-text="DestroyedPayload"}
 
 
-*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=126)*
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=127)*
 <p>Payload for Destroyed events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -1117,7 +1117,7 @@ be created. The other side is sent to the runner in ComponentStartInfo.</p>
 ### DirectoryReadyPayload [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DirectoryReadyPayload data-text="DirectoryReadyPayload"}
 
 
-*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=97)*
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=98)*
 <p>Payload for DirectoryReady events</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span> <span class="fidl-attribute fidl-version">Deprecated: 19</span> <span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -1146,7 +1146,7 @@ be created. The other side is sent to the runner in ComponentStartInfo.</p>
 ### DiscoveredPayload  {#DiscoveredPayload data-text="DiscoveredPayload"}
 
 
-*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=122)*
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=123)*
 <p>Payload for Discovered events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -1157,7 +1157,7 @@ be created. The other side is sent to the runner in ComponentStartInfo.</p>
 ### Event [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Event data-text="Event"}
 
 
-*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=184)*
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=185)*
 <p>Contains all information about a single event</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -1186,7 +1186,7 @@ be created. The other side is sent to the runner in ComponentStartInfo.</p>
 ### EventHeader  {#EventHeader data-text="EventHeader"}
 
 
-*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=168)*
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=169)*
 <p>A head providing metadata about a target component instance.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -1265,7 +1265,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
 ### PurgedPayload  {#PurgedPayload data-text="PurgedPayload"}
 
 
-*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=118)*
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=119)*
 <p>Payload for Purged events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -1276,7 +1276,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
 ### ResolvedPayload  {#ResolvedPayload data-text="ResolvedPayload"}
 
 
-*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=130)*
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=131)*
 <p>Payload for Resolved events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -1333,7 +1333,7 @@ the component.</p>
 ### StartedPayload  {#StartedPayload data-text="StartedPayload"}
 
 
-*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=138)*
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=139)*
 <p>Payload for Started events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -1344,7 +1344,7 @@ the component.</p>
 ### StoppedPayload  {#StoppedPayload data-text="StoppedPayload"}
 
 
-*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=142)*
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=143)*
 <p>Payload for Stopped events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -1367,7 +1367,7 @@ of the ComponentController protocol.</p>
 ### UnresolvedPayload  {#UnresolvedPayload data-text="UnresolvedPayload"}
 
 
-*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=134)*
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=135)*
 <p>Payload for Unresolved events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -1539,6 +1539,7 @@ of the ComponentController protocol.</p>
                 <code><a class='link' href='#DiscoveredPayload'>DiscoveredPayload</a></code>
             </td>
             <td><p>Payload for Discovered events.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 </td>
         </tr>
         <tr id="EventPayload.destroyed">
