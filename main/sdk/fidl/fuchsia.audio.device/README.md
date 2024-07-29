@@ -105,7 +105,9 @@ Composite, then the targeted RING_BUFFER ENDPOINT must be identified by <code>el
 ### GetElements {#Control.GetElements}
 
 <p>Returns a vector of supported processing elements.
-Must return one or more processing elements, or <code>ZX_ERR_NOT_SUPPORTED</code>.</p>
+Must return one or more processing elements, or <code>ZX_ERR_NOT_SUPPORTED</code>.
+If <code>GetTopologies</code> returns one or more topologies, then <code>GetElements</code> must return one or
+more elements.</p>
 
 
 
@@ -134,7 +136,7 @@ If more than one topology is returned, then the client may choose any of the top
 the list with <code>SetTopology</code>.
 If only one topology is returned, then the topology definition is informational only since
 the one and only topology used can't be changed with <code>SetTopology</code>.
-If <code>GetElements</code> returns one or more elements, <code>GetTopologies</code> must return one or
+If <code>GetElements</code> returns one or more elements, then <code>GetTopologies</code> must return one or
 more topologies.</p>
 
 
@@ -472,7 +474,9 @@ may be observed by multiple <code>Observer</code> instances.</p>
 ### GetElements {#Observer.GetElements}
 
 <p>Returns a vector of supported processing elements.
-Must return one or more processing elements, or <code>ZX_ERR_NOT_SUPPORTED</code>.</p>
+Must return one or more processing elements, or <code>ZX_ERR_NOT_SUPPORTED</code>.
+If <code>GetTopologies</code> returns one or more topologies, then <code>GetElements</code> must return one or
+more elements.</p>
 
 
 
@@ -526,7 +530,7 @@ If more than one topology is returned, then the client may choose any of the top
 the list with <code>SetTopology</code>.
 If only one topology is returned, then the topology definition is informational only since
 the one and only topology used can't be changed with <code>SetTopology</code>.
-If <code>GetElements</code> returns one or more elements, <code>GetTopologies</code> must return one or
+If <code>GetElements</code> returns one or more elements, then <code>GetTopologies</code> must return one or
 more topologies.</p>
 
 

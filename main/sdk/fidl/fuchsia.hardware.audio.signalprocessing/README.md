@@ -52,7 +52,9 @@ improved clarity.</p>
 ### GetElements {#Reader.GetElements}
 
 <p>Returns a vector of supported processing elements.
-Must return one or more processing elements, or <code>ZX_ERR_NOT_SUPPORTED</code>.</p>
+Must return one or more processing elements, or <code>ZX_ERR_NOT_SUPPORTED</code>.
+If <code>GetTopologies</code> returns one or more topologies, then <code>GetElements</code> must return one or
+more elements.</p>
 
 
 
@@ -81,7 +83,7 @@ If more than one topology is returned, then the client may choose any of the top
 the list with <code>SetTopology</code>.
 If only one topology is returned, then the topology definition is informational only since
 the one and only topology used can't be changed with <code>SetTopology</code>.
-If <code>GetElements</code> returns one or more elements, <code>GetTopologies</code> must return one or
+If <code>GetElements</code> returns one or more elements, then <code>GetTopologies</code> must return one or
 more topologies.</p>
 
 
@@ -179,7 +181,9 @@ method is called again while there is already a pending <code>WatchTopology</cod
 ### GetElements {#SignalProcessing.GetElements}
 
 <p>Returns a vector of supported processing elements.
-Must return one or more processing elements, or <code>ZX_ERR_NOT_SUPPORTED</code>.</p>
+Must return one or more processing elements, or <code>ZX_ERR_NOT_SUPPORTED</code>.
+If <code>GetTopologies</code> returns one or more topologies, then <code>GetElements</code> must return one or
+more elements.</p>
 
 
 
@@ -208,7 +212,7 @@ If more than one topology is returned, then the client may choose any of the top
 the list with <code>SetTopology</code>.
 If only one topology is returned, then the topology definition is informational only since
 the one and only topology used can't be changed with <code>SetTopology</code>.
-If <code>GetElements</code> returns one or more elements, <code>GetTopologies</code> must return one or
+If <code>GetElements</code> returns one or more elements, then <code>GetTopologies</code> must return one or
 more topologies.</p>
 
 
@@ -428,7 +432,7 @@ arrangements.</p>
 </table>
 
 ### Reader_GetElements_Response  {#Reader_GetElements_Response data-text="Reader_GetElements_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=441)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=444)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -443,7 +447,7 @@ arrangements.</p>
 </table>
 
 ### Reader_GetTopologies_Response  {#Reader_GetTopologies_Response data-text="Reader_GetTopologies_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=468)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=472)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1871,7 +1875,7 @@ To define multiple possible pipelines, return more <code>Topology</code> entries
 </table>
 
 ### Reader_GetElements_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reader_GetElements_Result data-text="Reader_GetElements_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=441)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=444)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Reader_GetElements_Result.response">
@@ -1893,7 +1897,7 @@ To define multiple possible pipelines, return more <code>Topology</code> entries
 </table>
 
 ### Reader_GetTopologies_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reader_GetTopologies_Result data-text="Reader_GetTopologies_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=468)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=472)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Reader_GetTopologies_Result.response">
