@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=10)*
+*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=11)*
 <p>A protocol used to launch sessions.</p>
 
 
@@ -213,7 +213,7 @@ could not be started. No session will be running at this point.</li>
 ## **STRUCTS**
 
 ### Launcher_Launch_Response  {#Launcher_Launch_Response data-text="Launcher_Launch_Response"}
-*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=26)*
+*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=27)*
 
 &lt;EMPTY&gt;
 
@@ -243,7 +243,7 @@ could not be started. No session will be running at this point.</li>
 ### LaunchError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LaunchError data-text="LaunchError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=30)*
+*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=31)*
 <p>An error that occurs when launching a session.</p>
 
 <table>
@@ -355,7 +355,7 @@ Type: <code>uint32</code>
 ### LaunchConfiguration  {#LaunchConfiguration data-text="LaunchConfiguration"}
 
 
-*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=45)*
+*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=46)*
 <p>Describes a session to launch.</p>
 
 <table>
@@ -367,6 +367,23 @@ Type: <code>uint32</code>
                 <code>string[4096]</code>
             </td>
             <td><p>The component URL of the session.</p>
+</td>
+        </tr>
+        <tr id="LaunchConfiguration.config_capabilities">
+<td><h3 id="LaunchConfiguration.config_capabilities" class="add-link hide-from-toc">2</h3></td>
+            <td><code>config_capabilities</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Configuration'>Configuration</a>&gt;</code>
+            </td>
+            <td><p>Configuration capabilities that will be offered to the session.</p>
+<p>In the intended use case, the session component would use a particular
+configuration capability with <code>transitional</code> availability. When such a
+transitional capability is not offered to the session, the config value
+from the package will be used. When it is offered using
+<code>config_capabilities</code>, then the config value specified here will be
+used. As such, one may override config values of the session component
+that are set up following this pattern.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
 </table>
@@ -394,7 +411,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Launcher_Launch_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Launcher_Launch_Result data-text="Launcher_Launch_Result"}
-*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=26)*
+*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=27)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Launcher_Launch_Result.response">
