@@ -203,6 +203,11 @@ new minimum interest in the set.</p>
 
 ## **STRUCTS**
 
+### All  {#All data-text="All"}
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=141)*
+
+&lt;EMPTY&gt;
+
 ### BatchIterator_GetNext_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BatchIterator_GetNext_Response data-text="BatchIterator_GetNext_Response"}
 *Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=209)*
 
@@ -573,7 +578,7 @@ NOTE: OPTIONAL</p>
 ### Selector  {#Selector data-text="Selector"}
 
 
-*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=144)*
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=157)*
 <p>Structured selector containing all required information for pattern-matching onto
 string-named properties owned by nodes in a data hierarchy, where data hierarchies belong
 to specific components.</p>
@@ -608,6 +613,21 @@ against.</p>
             <td><p>The selector defining data hierarchy properties to match against
 within the data hierarchies owned by components matched by
 <code>component_selector</code>.</p>
+</td>
+        </tr>
+        <tr id="Selector.tree_names">
+<td><h3 id="Selector.tree_names" class="add-link hide-from-toc">3</h3></td>
+            <td><code>tree_names</code></td>
+            <td>
+                <code><a class='link' href='#TreeNames'>TreeNames</a></code>
+            </td>
+            <td><p>A set of fuchsia.inspect.Tree names to filter with before applying
+hierarchy/property selectors.</p>
+<p>Currently, leaving this field out is equivalent to TreeNames::all. This
+is a soft transition; eventually it will be equivalent to
+TreeNames::some([&quot;root&quot;]), where &quot;root&quot; is the default tree name.
+https://fxbug.dev/355732696 tracks this transition.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -885,6 +905,35 @@ details.</p>
             </td>
             <td><p>This is a provided string that defines an exact string to match against. No
 characters are treated as special, or carry special syntax.</p>
+</td>
+        </tr>
+</table>
+
+### TreeNames [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TreeNames data-text="TreeNames"}
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=135)*
+<p>TreeNames are the set of names of fuchsia.inspect.Trees for a component that
+were parsed out of a selector. The hierarchy and property selector portions
+will only be applied to trees that match this set.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="TreeNames.some">
+<td><h3 id="TreeNames.some" class="add-link hide-from-toc">1</h3></td>
+            <td><code>some</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>A specified subset of tree names.</p>
+</td>
+        </tr>
+        <tr id="TreeNames.all">
+<td><h3 id="TreeNames.all" class="add-link hide-from-toc">2</h3></td>
+            <td><code>all</code></td>
+            <td>
+                <code><a class='link' href='#All'>All</a></code>
+            </td>
+            <td><p>All of the available trees. Equivalent to listing all of the names of
+trees.</p>
 </td>
         </tr>
 </table>
