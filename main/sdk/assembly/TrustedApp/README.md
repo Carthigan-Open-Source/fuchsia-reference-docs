@@ -34,4 +34,10 @@ A configuration for a component which depends on TEE-based protocols. Examples i
             <td>Additional protocols which are required for this component to work, and which will be routed from 'parent'</td>
             <td></td>
         </tr>
+        <tr id="additional_required_features">
+            <td><code>additional_required_features</code></td>
+            <td><code><a class='link' href="../TrustedAppFeatures">TrustedAppFeatures</code></td>
+            <td>Additional features required for the component to function.</td>
+            <td>\[object]</td>
+        </tr>
 </table>

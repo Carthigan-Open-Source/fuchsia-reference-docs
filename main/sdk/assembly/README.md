@@ -415,6 +415,10 @@ no description</td>
     <td>A configuration for a component which depends on TEE-based protocols. Examples include components which implement DRM, or authentication services.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/TrustedAppFeatures">TrustedAppFeatures</a></td>
+    <td>no description</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/Type">Type</a></td>
     <td>The type if intl configuration to be used.</td>
 </tr>
