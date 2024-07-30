@@ -63,6 +63,8 @@ toc:
       path: /reference/bazel_sdk/fuchsia_fidl_library.md
     - title: fuchsia_fidl_llcpp_library
       path: /reference/bazel_sdk/fuchsia_fidl_llcpp_library.md
+    - title: fuchsia_find_all_package_resources
+      path: /reference/bazel_sdk/fuchsia_find_all_package_resources.md
     - title: fuchsia_legacy_bundle
       path: /reference/bazel_sdk/fuchsia_legacy_bundle.md
     - title: fuchsia_licenses_classification
