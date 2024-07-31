@@ -2894,6 +2894,15 @@ drivers_documentation:
 - areas:
   - Display
   families: []
+  manufacturer: Intel
+  models: []
+  name: framebuffer-intel-display
+  path: //src/graphics/display/drivers/framebuffer-intel-display
+  short_description: PCI Intel framebuffer display driver
+  supported_system_configurations: []
+- areas:
+  - Display
+  families: []
   manufacturer: ''
   models: []
   name: goldfish-display
@@ -2911,15 +2920,6 @@ drivers_documentation:
   name: intel-i915
   path: //src/graphics/display/drivers/intel-i915
   short_description: PCI Intel display and GPU core driver
-  supported_system_configurations: []
-- areas:
-  - Display
-  families: []
-  manufacturer: Intel
-  models: []
-  name: simple.intel
-  path: //src/graphics/display/drivers/simple-intel
-  short_description: Simple PCI Intel display driver
   supported_system_configurations: []
 - areas:
   - Display
