@@ -2917,8 +2917,8 @@ drivers_documentation:
   - Tiger Lake
   manufacturer: Intel
   models: []
-  name: intel-i915
-  path: //src/graphics/display/drivers/intel-i915
+  name: intel-display
+  path: //src/graphics/display/drivers/intel-display
   short_description: PCI Intel display and GPU core driver
   supported_system_configurations: []
 - areas:
