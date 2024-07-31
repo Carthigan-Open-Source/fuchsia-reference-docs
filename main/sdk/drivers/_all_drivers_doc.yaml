@@ -2887,6 +2887,15 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: framebuffer-bochs-display
+  path: //src/graphics/display/drivers/framebuffer-bochs-display
+  short_description: PCI Bochs framebuffer display driver
+  supported_system_configurations: []
+- areas:
+  - Display
+  families: []
+  manufacturer: ''
+  models: []
   name: goldfish-display
   path: //src/graphics/display/drivers/goldfish-display
   short_description: Goldfish emulation display driver
@@ -2906,19 +2915,10 @@ drivers_documentation:
 - areas:
   - Display
   families: []
-  manufacturer: ''
-  models: []
-  name: simple.bochs
-  path: //src/graphics/display/drivers/simple
-  short_description: Simple PCI Bochs display driver
-  supported_system_configurations: []
-- areas:
-  - Display
-  families: []
   manufacturer: Intel
   models: []
   name: simple.intel
-  path: //src/graphics/display/drivers/simple
+  path: //src/graphics/display/drivers/simple-intel
   short_description: Simple PCI Intel display driver
   supported_system_configurations: []
 - areas:
