@@ -329,7 +329,7 @@ argument below.</p>
             <td><p>Specify offers from the test to the driver test realm.
 The driver test realm will forward these to the driver collections.
 Default: empty</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 22</span></div>
 </td>
         </tr>
         <tr id="RealmArgs.dtr_exposes">
@@ -341,7 +341,7 @@ Default: empty</p>
             <td><p>Specify exposes from the driver test realm to the test.
 The driver test realm will forward these from the driver collections.
 Default: empty</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 22</span></div>
 </td>
         </tr>
 </table>

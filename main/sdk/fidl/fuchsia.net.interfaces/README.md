@@ -246,7 +246,7 @@ the same <code>Address.addr</code> value.</p>
             <td><p>The device class of the interface. Immutable.</p>
 <h1>Deprecation</h1>
 <p>Replaced by <code>port_class</code>. Scheduled for removal in 2025.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 22</span></div>
 </td>
         </tr>
         <tr id="Properties.has_default_ipv4_route">
@@ -283,7 +283,7 @@ the same <code>Address.addr</code> value.</p>
                 <code><a class='link' href='#PortClass'>PortClass</a></code>
             </td>
             <td><p>The port class of the interface. Immutable.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 22</span></div>
 </td>
         </tr>
 </table>
@@ -406,7 +406,7 @@ sent.</p>
 ### PortClass [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PortClass data-text="PortClass"}
 *Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=154)*
 <p>The port class of an interface.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 22</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PortClass.loopback">

@@ -449,7 +449,7 @@ previously published trees.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=20">DEFAULT_TREE_NAME</a></td>
                     <td><code>root</code></td>
                     <td><code>String</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 22</span></div>
 </td>
         </tr>
         <tr id="MAX_NAME_LENGTH">

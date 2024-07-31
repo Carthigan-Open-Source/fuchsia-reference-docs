@@ -627,7 +627,7 @@ hierarchy/property selectors.</p>
 is a soft transition; eventually it will be equivalent to
 TreeNames::some([&quot;root&quot;]), where &quot;root&quot; is the default tree name.
 https://fxbug.dev/355732696 tracks this transition.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 22</span></div>
 </td>
         </tr>
 </table>
@@ -914,7 +914,7 @@ characters are treated as special, or carry special syntax.</p>
 <p>TreeNames are the set of names of fuchsia.inspect.Trees for a component that
 were parsed out of a selector. The hierarchy and property selector portions
 will only be applied to trees that match this set.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 22</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="TreeNames.some">

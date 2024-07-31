@@ -963,7 +963,7 @@ Type: <code>uint16</code>
 <p>Network device class.</p>
 <h1>Deprecation</h1>
 <p>Replaced by <code>PortClass</code>. Scheduled for removal in 2025.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 22</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1081,7 +1081,7 @@ Type: <code>uint16</code>
 <p><em>Note</em>: Device implementers are encouraged to propose additions to this
 enumeration to avoid using ill-fitting variants if there's not a good match
 available.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 22</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

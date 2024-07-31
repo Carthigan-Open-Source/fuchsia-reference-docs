@@ -1539,7 +1539,7 @@ of the ComponentController protocol.</p>
                 <code><a class='link' href='#DiscoveredPayload'>DiscoveredPayload</a></code>
             </td>
             <td><p>Payload for Discovered events.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 22</span></div>
 </td>
         </tr>
         <tr id="EventPayload.destroyed">
