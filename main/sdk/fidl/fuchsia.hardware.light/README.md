@@ -1278,14 +1278,14 @@ Type: <code>uint32</code>
                 <td><code>uint8</code></td>
             <td></td>
         </tr>
-        <tr id="METADATA_TYPE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/metadata.fidl;l=10">METADATA_TYPE</a></td>
+        <tr id="PDEV_METADATA_TYPE_IDENTIFIER">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/metadata.fidl;l=10">PDEV_METADATA_TYPE_IDENTIFIER</a></td>
                 <td>
                     <code>1414022988</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>adcimpl driver metadata type used by the gpio-light platform device. See
-also <a class='link' href='../fuchsia.hardware.light/'>fuchsia.hardware.light</a>/<a class='link' href='../fuchsia.hardware.light/#Metadata'>Metadata</a>.</p>
+            <td><p>Identifies the <a class='link' href='../fuchsia.hardware.light/'>fuchsia.hardware.light</a>/<a class='link' href='../fuchsia.hardware.light/#Metadata'>Metadata</a> instance provided by the light platform
+device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
