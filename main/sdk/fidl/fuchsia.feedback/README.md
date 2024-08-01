@@ -367,9 +367,10 @@ components are interested in knowing why the system just rebooted.</p>
 ## **STRUCTS**
 
 ### Annotation  {#Annotation data-text="Annotation"}
-*Defined in [fuchsia.feedback/annotation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/annotation.fidl;l=8)*
+*Defined in [fuchsia.feedback/annotation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/annotation.fidl;l=23)*
 <p>An annotation and its plain ASCII string key.
 Annotations are short strings, e.g., the board name or the build version.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1234,6 +1235,26 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_ANNOTATION_KEY_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/annotation.fidl;l=8">MAX_ANNOTATION_KEY_LENGTH</a></td>
+                <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>Maximum length for an annotation's key.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="MAX_ANNOTATION_VALUE_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/annotation.fidl;l=12">MAX_ANNOTATION_VALUE_LENGTH</a></td>
+                <td>
+                    <code>1024</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>Maximum length for an annotation's value.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
         <tr id="MAX_CRASH_SIGNATURE_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=32">MAX_CRASH_SIGNATURE_LENGTH</a></td>
                 <td>
