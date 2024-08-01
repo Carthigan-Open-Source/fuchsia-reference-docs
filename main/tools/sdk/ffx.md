@@ -9196,9 +9196,35 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [list](#list) | Retrieves the status of the repository server. If server is running will also return socket address. Note that all repositories under `ffx repository list` will be running as subpaths at the returned address.
 | [start](#start) | Starts the repository server. Note that all repositories listed from `ffx repository list` will be started as subpaths.
 | [status](#status) | Retrieves the status of the repository server. If server is running will also return socket address. Note that all repositories under `ffx repository list` will be running as subpaths at the returned address.
 | [stop](#stop) | Stops the repository server
+
+
+
+
+
+
+
+
+#### list
+
+Retrieves the status of the repository server. If server is running will also return socket address. Note that all repositories under `ffx repository list` will be running as subpaths at the returned address.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx repository server list [--full] [--name <name...>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--full</nobr> | long version of output.
+| <nobr>--name</nobr> | limit output to provided name. This option can appear multiple times
+
+
 
 
 
