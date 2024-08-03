@@ -8172,7 +8172,7 @@ __Subcommands__ | &nbsp;
 | [cat](#cat) | Dump the contents of the <far_file> entry associated with <path> to stdout
 | [create](#create) | Create a FAR file from a directory. WARNING: this will overwrite <output_file> if it exists.
 | [extract](#extract) | Extract <paths> from <far_file> to <output-dir>. WARNING: this may overwrite existing files.
-| [list](#list) | List the entries contained in a FAR file
+| [list](#list) | List the entry paths contained in a FAR file
 
 
 
@@ -8254,7 +8254,7 @@ __Options__ | &nbsp;
 
 #### list
 
-List the entries contained in a FAR file
+List the entry paths contained in a FAR file
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
