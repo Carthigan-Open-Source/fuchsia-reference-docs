@@ -2076,7 +2076,7 @@ Type: <code>uint8</code>
 <td><h3 id="ScreenshotFormat.PNG" class="add-link hide-from-toc">PNG</h3></td>
             <td><code>1</code></td>
             <td><p>Requests tightly packed pixel data which is compressed into PNG format.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
