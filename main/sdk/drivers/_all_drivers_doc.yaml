@@ -800,6 +800,18 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
+  name: ramdisk-v2
+  path: //src/devices/block/drivers/ramdisk
+  short_description: RAM disk driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
   name: sdhci
   path: //src/devices/block/drivers/sdhci
   short_description: SDHCI driver
