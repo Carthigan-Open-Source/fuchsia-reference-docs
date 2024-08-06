@@ -90,6 +90,7 @@ to this protocol.</p>
 to complete their setup to be able to continue with testing should call
 this method, so that the listener can wait until they are ready to
 proceed with testing.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -353,6 +354,39 @@ if the <code>Registry</code> connection closes.</p>
 
 
 #### Response {#Registry.RegisterTouchScreen_Response}
+
+&lt;EMPTY&gt;
+
+## TestAppStatusListener {#TestAppStatusListener}
+*Defined in [fuchsia.ui.test.input/test_app.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/test_app.fidl;l=23)*
+<p>Test suites depend on test app status can listen to this listener.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 23</span></div>
+
+
+### ReportStatus {#TestAppStatusListener.ReportStatus}
+
+<p>Notify that the test app is ready to receive input events.</p>
+<p>Test app authors should call this method when they are ready
+to process input events.</p>
+<p>Test suites should wait for this call before injecting input
+events.</p>
+
+
+
+#### Request {#TestAppStatusListener.ReportStatus_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='#TestAppStatus'>TestAppStatus</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#TestAppStatusListener.ReportStatus_Response}
 
 &lt;EMPTY&gt;
 
@@ -635,13 +669,40 @@ event.</p>
         </tr>
 </table>
 
+### TestAppStatus [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TestAppStatus data-text="TestAppStatus"}
+Type: <code>uint16</code>
+
+*Defined in [fuchsia.ui.test.input/test_app.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/test_app.fidl;l=8)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 23</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="TestAppStatus.HANDLERS_REGISTERED">
+<td><h3 id="TestAppStatus.HANDLERS_REGISTERED" class="add-link hide-from-toc">HANDLERS_REGISTERED</h3></td>
+            <td><code>1</code></td>
+            <td><p>Must of input tests (mouse / touch) only require HANDLERS_REGISTERED.
+HANDLERS_REGISTERED means test app has started and event handlers are
+registered.</p>
+</td>
+        </tr>
+        <tr id="TestAppStatus.ELEMENT_FOCUSED">
+<td><h3 id="TestAppStatus.ELEMENT_FOCUSED" class="add-link hide-from-toc">ELEMENT_FOCUSED</h3></td>
+            <td><code>2</code></td>
+            <td><p>Keyboard related tests may require ELEMENT_FOCUSED status before inject
+key events. For example Chromium related tests, event handler is
+registered to a <textarea>, test suites should inject a touch event to
+move focus to the <textarea> before inject key events.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **TABLES**
 
 ### KeyboardInputListenerReportTextInputRequest  {#KeyboardInputListenerReportTextInputRequest data-text="KeyboardInputListenerReportTextInputRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=61)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=65)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
