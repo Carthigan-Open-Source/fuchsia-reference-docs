@@ -231,55 +231,55 @@ toc:
       path: /reference/assembly/ProductInfoConfig
     - title: packages
       path: /reference/assembly/ProductPackagesConfig
-- title: HfpConfig
-  path: /reference/assembly/HfpConfig
-- title: ReservedFvmVolumeConfig
-  path: /reference/assembly/ReservedFvmVolumeConfig
 - title: AudioCoreConfig
   path: /reference/assembly/AudioCoreConfig
-- title: BluetoothProfilesConfig
-  path: /reference/assembly/BluetoothProfilesConfig
-- title: TrustedApp
-  path: /reference/assembly/TrustedApp
-- title: WlanRoamingMode
-  path: /reference/assembly/WlanRoamingMode
-- title: PolicyConfig
-  path: /reference/assembly/PolicyConfig
-- title: InputDeviceType
-  path: /reference/assembly/InputDeviceType
-- title: OtaConfigs
-  path: /reference/assembly/OtaConfigs
-- title: Snoop
-  path: /reference/assembly/Snoop
 - title: TrustedAppFeatures
   path: /reference/assembly/TrustedAppFeatures
 - title: DriverDetails
   path: /reference/assembly/DriverDetails
-- title: A2dpConfig
-  path: /reference/assembly/A2dpConfig
+- title: PolicyConfig
+  path: /reference/assembly/PolicyConfig
+- title: AvrcpConfig
+  path: /reference/assembly/AvrcpConfig
+- title: OtaConfigs
+  path: /reference/assembly/OtaConfigs
 - title: DataFilesystemFormat
   path: /reference/assembly/DataFilesystemFormat
-- title: BlobFvmVolumeConfig
-  path: /reference/assembly/BlobFvmVolumeConfig
-- title: ProductConfigData
-  path: /reference/assembly/ProductConfigData
-- title: ArchivistPipeline
-  path: /reference/assembly/ArchivistPipeline
+- title: A2dpConfig
+  path: /reference/assembly/A2dpConfig
+- title: FvmVolumeConfig
+  path: /reference/assembly/FvmVolumeConfig
+- title: Snoop
+  path: /reference/assembly/Snoop
 - title: ProductPackageDetails
   path: /reference/assembly/ProductPackageDetails
+- title: WlanRoamingMode
+  path: /reference/assembly/WlanRoamingMode
+- title: UsbPeripheralFunction
+  path: /reference/assembly/UsbPeripheralFunction
+- title: WlanRoamingProfile
+  path: /reference/assembly/WlanRoamingProfile
+- title: ArchivistPipeline
+  path: /reference/assembly/ArchivistPipeline
+- title: InputDeviceType
+  path: /reference/assembly/InputDeviceType
+- title: BlobfsLayout
+  path: /reference/assembly/BlobfsLayout
+- title: TrustedApp
+  path: /reference/assembly/TrustedApp
+- title: HfpConfig
+  path: /reference/assembly/HfpConfig
+- title: ProductConfigData
+  path: /reference/assembly/ProductConfigData
+- title: DataFvmVolumeConfig
+  path: /reference/assembly/DataFvmVolumeConfig
 - title: OOMRebootTimeout
   path: /reference/assembly/OOMRebootTimeout
 - title: PipelineType
   path: /reference/assembly/PipelineType
-- title: BlobfsLayout
-  path: /reference/assembly/BlobfsLayout
-- title: UsbPeripheralFunction
-  path: /reference/assembly/UsbPeripheralFunction
-- title: DataFvmVolumeConfig
-  path: /reference/assembly/DataFvmVolumeConfig
-- title: WlanRoamingProfile
-  path: /reference/assembly/WlanRoamingProfile
-- title: AvrcpConfig
-  path: /reference/assembly/AvrcpConfig
-- title: FvmVolumeConfig
-  path: /reference/assembly/FvmVolumeConfig
+- title: BluetoothProfilesConfig
+  path: /reference/assembly/BluetoothProfilesConfig
+- title: BlobFvmVolumeConfig
+  path: /reference/assembly/BlobFvmVolumeConfig
+- title: ReservedFvmVolumeConfig
+  path: /reference/assembly/ReservedFvmVolumeConfig
