@@ -379,6 +379,14 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.sharedmemory/index">fuchsia.hardware.sharedmemory</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.spiimpl/index">fuchsia.hardware.spiimpl</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.temperature/index">fuchsia.hardware.temperature</a></td>
     <td></td>
 </tr>
