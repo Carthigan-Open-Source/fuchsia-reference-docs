@@ -3,7 +3,7 @@
 
 # fuchsia_test_package
 
-A test variant of fuchsia_package.
+A test variant of fuchsia_test_package
 
 See _fuchsia_test_package for additional arguments.
 
