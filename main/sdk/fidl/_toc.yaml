@@ -275,6 +275,9 @@ toc:
   - title: fuchsia.hardware.rtc
     path: /reference/fidl/fuchsia.hardware.rtc
     version_added: "15"
+  - title: fuchsia.hardware.sdio
+    path: /reference/fidl/fuchsia.hardware.sdio
+    version_added: "HEAD"
   - title: fuchsia.hardware.sdmmc
     path: /reference/fidl/fuchsia.hardware.sdmmc
     version_added: "HEAD"
