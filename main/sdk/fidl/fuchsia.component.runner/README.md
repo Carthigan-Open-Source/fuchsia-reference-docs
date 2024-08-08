@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=202)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=205)*
 <p>A protocol for binding and controlling the lifetime of a component instance
 started using <code>ComponentRunner.Start()</code>. The component manager is the
 intended direct client of this protocol.</p>
@@ -39,6 +39,8 @@ manager may call <code>Kill()</code> without first having called <code>Stop()</c
 <p>Before stopping, a component can optionally use <code>OnEscrow</code> to store some
 state in the framework, to receive those state again the next time it is
 started.</p>
+<p>Before stopping, a component can optionally use <code>OnStopInfo</code> to publish
+information such as the exit code.</p>
 <p>EPITAPH</p>
 <p>This protocol sends a FIDL epitaph to indicate that the component instance
 has been terminated. The component runner is expected to clean up all
@@ -137,6 +139,30 @@ to clients.</p>
         </tr>
 </table>
 
+### OnStopInfo {#ComponentController.OnStopInfo}
+
+<p>Publish information about the execution, before closing the channel.</p>
+<p>The component lifecycle does not transition to <code>Stopped</code> until the
+channel is closed.</p>
+<p>Repeated calls will replace the old value. This is discouraged.</p>
+<p>This event is optional.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+
+#### Response {#ComponentController.OnStopInfo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ComponentStopInfo'>ComponentStopInfo</a></code>
+            </td>
+        </tr>
+</table>
+
 ### Stop {#ComponentController.Stop}
 
 <p>Request to stop the component instance.</p>
@@ -199,7 +225,7 @@ resources are cleaned up.</p>
 ### ComponentControllerOnEscrowRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentControllerOnEscrowRequest data-text="ComponentControllerOnEscrowRequest"}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=245)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=248)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -405,6 +431,29 @@ identify the running component without knowing its moniker.</p>
             <td><p>A dictionary containing data and handles that the component has escrowed
 during its previous execution via <a class='link' href='#ComponentController.OnEscrow'>ComponentController.OnEscrow</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+</table>
+
+### ComponentStopInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentStopInfo data-text="ComponentStopInfo"}
+
+
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=278)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ComponentStopInfo.exit_code">
+<td><h3 id="ComponentStopInfo.exit_code" class="add-link hide-from-toc">1</h3></td>
+            <td><code>exit_code</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>The exit code of the component instance.</p>
+<p>Runner implementors may map their runtime specific exit code concept
+(such as libc exit status) to this field.</p>
+<p>The framework interprets a value of 0 as success, and other values
+as errors. The framework does not make more assumptions about the
+meaning of specific values.</p>
 </td>
         </tr>
 </table>

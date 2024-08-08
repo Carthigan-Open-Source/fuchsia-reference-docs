@@ -186,7 +186,7 @@ currently running.</p>
 </table>
 
 ## EventStream {#EventStream}
-*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=197)*
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=206)*
 <p>Listener for events on the component hierarchy.
 Can't be used outside of the platform.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
@@ -1071,7 +1071,7 @@ the child component is being created must specify
 ### DebugStartedPayload [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DebugStartedPayload data-text="DebugStartedPayload"}
 
 
-*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=153)*
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=162)*
 <p>Payload for DebugStarted events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -1157,7 +1157,7 @@ be created. The other side is sent to the runner in ComponentStartInfo.</p>
 ### Event [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Event data-text="Event"}
 
 
-*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=185)*
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=194)*
 <p>Contains all information about a single event</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -1186,7 +1186,7 @@ be created. The other side is sent to the runner in ComponentStartInfo.</p>
 ### EventHeader  {#EventHeader data-text="EventHeader"}
 
 
-*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=169)*
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=178)*
 <p>A head providing metadata about a target component instance.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -1360,6 +1360,20 @@ the component.</p>
 protocol channel. This is the exit status of the component. The
 possible status values and their meaning are described in the definition
 of the ComponentController protocol.</p>
+</td>
+        </tr>
+        <tr id="StoppedPayload.exit_code">
+<td><h3 id="StoppedPayload.exit_code" class="add-link hide-from-toc">2</h3></td>
+            <td><code>exit_code</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>The exit code of the component instance. Note that not all components
+will stop with an exit code.</p>
+<p>Many program runtimes have the concept of an exit code. Runners may map
+that value to this field when applicable. For example, the ELF runner
+will publish the Zircon process return code here.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
 </table>
