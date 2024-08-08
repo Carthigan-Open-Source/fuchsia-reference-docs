@@ -6,6 +6,119 @@
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
+## **PROTOCOLS**
+
+## Channel {#Channel}
+*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=20)*
+<p>A duplex channel for sending/recieving <a class='link' href='#Packet'>Packet</a>s. This protocol also
+serves as a token to keeping the <code>Channel</code> open. Closing this protocol (and
+the associated <code>socket</code> for BR/EDR channels) will close the underlying
+channel.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### AckReceive {#Channel.AckReceive}
+
+<p>Acknowledge that a received packet from OnReceive has been handled.</p>
+
+
+
+#### Request {#Channel.AckReceive_Request}
+
+&lt;EMPTY&gt;
+
+
+### OnReceive {#Channel.OnReceive}
+
+<p>Event that is sent for each arriving packet from the peer on the
+channel. Servers may stop sending events to limit the number of
+unacknowledged packets, so clients must acknowledge received packets
+as they are received and handled. Additionally, the server may use
+the number of pending unacknowledged packets to inform flow control.
+Maintaining a maximum of 10 unacknowledged packets is recommended.</p>
+
+
+
+
+#### Response {#Channel.OnReceive_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>packet</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr>
+</table>
+
+### Send {#Channel.Send}
+
+<p>Send a single <a class='link' href='#packet'>packet</a> of data over the channel. More than one <code>Send</code>
+can be pending simultaneously, but clients should limit the number of
+pending calls to avoid overflow. <code>Channel</code>s with flow control may cause
+packets to remain pending for an unknown and potentially unbounded
+amount of time.</p>
+
+
+
+#### Request {#Channel.Send_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>packet</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Channel.Send_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Channel_Send_Result'>Channel_Send_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### WatchChannelParameters {#Channel.WatchChannelParameters}
+
+<p>For RFCOMM channels, this will not return and calls will hang
+indefinitely.</p>
+<p>For BR/EDR L2CAP connection-oriented channels this will currently not
+return and calls will hang indefinitely. The initial channel parameters
+are provided in <a class='link' href='../fuchsia.bluetooth.bredr/'>fuchsia.bluetooth.bredr</a>/<a class='link' href='../fuchsia.bluetooth.bredr/#Channel'>Channel</a>.</p>
+<p>For LE L2CAP connection-oriented channels, the first call will
+immediately return the parameters of the remote side of the channel.
+Subsequent calls will hang until the <a class='link' href='#ChannelParameters'>ChannelParameters</a> change, at
+which point it will return the new parameters, including those that have
+not changed.</p>
+
+
+
+#### Request {#Channel.WatchChannelParameters_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Channel.WatchChannelParameters_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Channel_WatchChannelParameters_Result'>Channel_WatchChannelParameters_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
@@ -49,6 +162,11 @@
             <td>No default</td>
         </tr>
 </table>
+
+### Channel_Send_Response  {#Channel_Send_Response data-text="Channel_Send_Response"}
+*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=26)*
+
+&lt;EMPTY&gt;
 
 ### DeviceClass  {#DeviceClass data-text="DeviceClass"}
 *Defined in [fuchsia.bluetooth/device_class.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=13)*
@@ -127,6 +245,24 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
             <td><code>value</code></td>
             <td>
                 <code>int8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Packet  {#Packet data-text="Packet"}
+*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=11)*
+<p>A payload of data sourced from or sent to a protocol or service on the
+remote peer.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Packet.packet">
+            <td><code>packet</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -554,6 +690,47 @@ https://www.bluetooth.com/specifications/assigned-numbers/</p>
         </tr>
 </table>
 
+### ChannelMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ChannelMode data-text="ChannelMode"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=65)*
+<p>The supported channel modes of operation of an L2CAP channel.</p>
+<p>For BR/EDR, this is used to specify preferred and accepted L2CAP channel
+modes.  If the peer rejects a non-BASIC mode, the Bluetooth system will
+attempt to open the channel in BASIC mode instead.</p>
+<p>For LE, this is used to specify the exact channel mode to use, if the
+peer rejects the requested mode, the channel will fail to be established.</p>
+<p>For a description of each mode, see Bluetooth Spec v5.4, Vol 3, Part A, Sec 2.4.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="ChannelMode.BASIC">
+<td><h3 id="ChannelMode.BASIC" class="add-link hide-from-toc">BASIC</h3></td>
+            <td><code>1</code></td>
+            <td><p>BR/EDR only.</p>
+</td>
+        </tr>
+        <tr id="ChannelMode.ENHANCED_RETRANSMISSION">
+<td><h3 id="ChannelMode.ENHANCED_RETRANSMISSION" class="add-link hide-from-toc">ENHANCED_RETRANSMISSION</h3></td>
+            <td><code>2</code></td>
+            <td><p>BR/EDR only.</p>
+</td>
+        </tr>
+        <tr id="ChannelMode.LE_CREDIT_BASED_FLOW_CONTROL">
+<td><h3 id="ChannelMode.LE_CREDIT_BASED_FLOW_CONTROL" class="add-link hide-from-toc">LE_CREDIT_BASED_FLOW_CONTROL</h3></td>
+            <td><code>3</code></td>
+            <td><p>LE only.</p>
+</td>
+        </tr>
+        <tr id="ChannelMode.ENHANCED_CREDIT_BASED_FLOW_CONTROL">
+<td><h3 id="ChannelMode.ENHANCED_CREDIT_BASED_FLOW_CONTROL" class="add-link hide-from-toc">ENHANCED_CREDIT_BASED_FLOW_CONTROL</h3></td>
+            <td><code>4</code></td>
+            <td><p>LE_only.</p>
+</td>
+        </tr>
+</table>
+
 ### ConnectionRole [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConnectionRole data-text="ConnectionRole"}
 Type: <code>uint32</code>
 
@@ -701,6 +878,70 @@ supported yet.</p>
 
 ## **TABLES**
 
+### ChannelParameters  {#ChannelParameters data-text="ChannelParameters"}
+
+
+*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=95)*
+<p>The set of parameters to use or that were used to establish an L2CAP
+connection-oriented channel.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ChannelParameters.channel_mode">
+<td><h3 id="ChannelParameters.channel_mode" class="add-link hide-from-toc">1</h3></td>
+            <td><code>channel_mode</code></td>
+            <td>
+                <code><a class='link' href='#ChannelMode'>ChannelMode</a></code>
+            </td>
+            <td><p>Optional.
+For BR/EDR: If not provided, BASIC will be used.
+For LE: If not provided, LE_CREDIT_BASED_FLOW_CONTROL will be used.</p>
+</td>
+        </tr>
+        <tr id="ChannelParameters.max_rx_packet_size">
+<td><h3 id="ChannelParameters.max_rx_packet_size" class="add-link hide-from-toc">2</h3></td>
+            <td><code>max_rx_packet_size</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Maximum packet size this profile is capable of accepting. Must be &gt;= 48.
+Optional. If not provided, the size will be determined by the Bluetooth
+system. No guarantees are given regarding the size selected.</p>
+</td>
+        </tr>
+        <tr id="ChannelParameters.security_requirements">
+<td><h3 id="ChannelParameters.security_requirements" class="add-link hide-from-toc">3</h3></td>
+            <td><code>security_requirements</code></td>
+            <td>
+                <code><a class='link' href='#SecurityRequirements'>SecurityRequirements</a></code>
+            </td>
+            <td><p>For BR/EDR: Minimum security requirements a link must have before this
+channel can be created. The requirements provided here will be
+attempted with the peer before the channel is established. If a peer
+cannot provide the requirements, the channel is closed.
+Optional. If not provided, then the only security property guaranteed
+is encryption.</p>
+<p>For LE: Unused, must not be present.</p>
+</td>
+        </tr>
+        <tr id="ChannelParameters.flush_timeout">
+<td><h3 id="ChannelParameters.flush_timeout" class="add-link hide-from-toc">4</h3></td>
+            <td><code>flush_timeout</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>For BR/EDR: The flush timeout indicates the maximum amount of time a
+data packet should be buffered in the controller before it is dropped.
+A flush timeout of infinity can be used to mark packets as flushable
+without any particular flush timeout.
+Range: 1ms - 1,279ms (or ∞). Rounded down.
+Optional. If not provided, no flush timeout and packets are not flushable.</p>
+<p>For LE: Unused, must not be present.</p>
+</td>
+        </tr>
+</table>
+
 ### CodecAttributes  {#CodecAttributes data-text="CodecAttributes"}
 
 
@@ -728,6 +969,41 @@ Required.</p>
             </td>
             <td><p>Configuration data.
 Optionally present, as determined by codec being used.</p>
+</td>
+        </tr>
+</table>
+
+### SecurityRequirements  {#SecurityRequirements data-text="SecurityRequirements"}
+
+
+*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=79)*
+<p>Authentication and permission requirements to access an advertised service.
+BR/EDR only.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SecurityRequirements.authentication_required">
+<td><h3 id="SecurityRequirements.authentication_required" class="add-link hide-from-toc">1</h3></td>
+            <td><code>authentication_required</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If present and true, the physical link must be authenticated with
+on-path attacker protection to access this service.  If missing then
+authentication is not required.</p>
+</td>
+        </tr>
+        <tr id="SecurityRequirements.secure_connections_required">
+<td><h3 id="SecurityRequirements.secure_connections_required" class="add-link hide-from-toc">2</h3></td>
+            <td><code>secure_connections_required</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If present and true, the physical link must be encrypted with a Secure
+Connections key to access this service if the host is capable.
+Advertisement will fail if the host does not support Secure Connections.
+See Bluetooth Spec v5.2, Vol 3, Part C, Sec 5.2.2.8.</p>
 </td>
         </tr>
 </table>
@@ -766,6 +1042,50 @@ Required.</p>
 
 
 ## **UNIONS**
+
+### Channel_Send_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_Send_Result data-text="Channel_Send_Result"}
+*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=26)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Channel_Send_Result.response">
+<td><h3 id="Channel_Send_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Channel_Send_Response'>Channel_Send_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Channel_Send_Result.framework_err">
+<td><h3 id="Channel_Send_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Channel_WatchChannelParameters_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_WatchChannelParameters_Result data-text="Channel_WatchChannelParameters_Result"}
+*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=51)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Channel_WatchChannelParameters_Result.response">
+<td><h3 id="Channel_WatchChannelParameters_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ChannelParameters'>ChannelParameters</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Channel_WatchChannelParameters_Result.framework_err">
+<td><h3 id="Channel_WatchChannelParameters_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### CodecId [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CodecId data-text="CodecId"}
 *Defined in [fuchsia.bluetooth/coding_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/coding_format.fidl;l=35)*
