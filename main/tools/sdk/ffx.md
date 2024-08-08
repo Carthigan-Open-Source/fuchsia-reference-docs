@@ -9239,26 +9239,14 @@ Starts the repository server. Note that all repositories listed from `ffx reposi
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx repository server start [--address <address>] [--daemon] [--foreground] [-r <repository>] [--trusted-root <trusted-root>] [--repo-path <repo-path>] [--product-bundle <product-bundle>] [--alias <alias...>] [--storage-type <storage-type>] [--alias-conflict-mode <alias-conflict-mode>] [--port-path <port-path>] [--no-device] [--refresh-metadata]
+Usage:  ffx repository server start [--address <address>]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--address</nobr> | address on which to start the repository. Note that this can be either IPV4 or IPV6. For example, \[::]:8083 or 127.0.0.1:8083 Default is read from config `repository.server.listen` or `\[::]:8083` if not set.
-| <nobr>--daemon</nobr> | run server in as part of the ffx daemon. This is the default mode. This switch is mutually exclusive with --foreground.
-| <nobr>--foreground</nobr> | run server in as a foreground process.
-| <nobr>-r, --repository</nobr> | register this repository. Default is `devhost`.
-| <nobr>--trusted-root</nobr> | path to the root metadata that was used to sign the repository TUF metadata. This establishes the root of trust for this repository. If the TUF metadata was not signed by this root metadata, running this command will result in an error. Default is to use 1.root.json from the repository.
-| <nobr>--repo-path</nobr> | location of the package repo. Default is given by the build directory obtained from the ffx context.
-| <nobr>--product-bundle</nobr> | location of product bundle.
-| <nobr>--alias</nobr> | set up a rewrite rule mapping each `alias` host to the repository identified by `name`.
-| <nobr>--storage-type</nobr> | enable persisting this repository across reboots. Default is `Ephemeral`.
-| <nobr>--alias-conflict-mode</nobr> | resolution mechanism when alias registrations conflict. Must be either `error-out` or `replace`. Default is `replace`.
-| <nobr>--port-path</nobr> | location to write server port information to, in case port dynamically instantiated.
-| <nobr>--no-device</nobr> | if true, will not register repositories to device. Default is `false`.
-| <nobr>--refresh-metadata</nobr> | refresh repository metadata during startup. Note that this is not necessary if package-tool runs in the background taking care of it, e.g. as part of `fx serve`. Default is `false`.
+| <nobr>--address</nobr> | address on which to start the repository. Note that this can be either IPV4 or IPV6. For example, \[::]:8083 or 127.0.0.1:8083
 
 
 
