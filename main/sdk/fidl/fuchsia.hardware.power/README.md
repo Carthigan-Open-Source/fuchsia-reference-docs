@@ -262,7 +262,7 @@ a dependent of this power domain.</p>
 </table>
 
 ## PowerTokenProvider {#PowerTokenProvider}
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=116)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=120)*
 
 
 ### GetToken {#PowerTokenProvider.GetToken}
@@ -408,7 +408,7 @@ power element this token is associated with.</p>
 &lt;EMPTY&gt;
 
 ### PowerTokenProvider_GetToken_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerTokenProvider_GetToken_Response data-text="PowerTokenProvider_GetToken_Response"}
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=120)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=124)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -935,7 +935,7 @@ an element that the other element depends upon.</p>
                 <code>string[63]</code>
             </td>
             <td><p>The parent element's access token should be available from a
-<code>PowerTokenProvider</code> capability in the incoming namespace and should
+<code>fuchsia.hardware.power/PowerTokenProvider</code> capability in the incoming namespace and should
 provide this same string in the <code>GetToken</code> response.</p>
 </td>
         </tr>
@@ -949,10 +949,20 @@ provide this same string in the <code>GetToken</code> response.</p>
 be obtained from the appropriate SAG-related protocol.</p>
 </td>
         </tr>
+        <tr id="ParentElement.instance_name">
+<td><h3 id="ParentElement.instance_name" class="add-link hide-from-toc">3</h3></td>
+            <td><code>instance_name</code></td>
+            <td>
+                <code>string[63]</code>
+            </td>
+            <td><p>The parent element's access token should be available from
+<code>/svc/fuchsia.hardware.power.PowerTokenProvider/{instance_name}</code>.</p>
+</td>
+        </tr>
 </table>
 
 ### PowerTokenProvider_GetToken_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerTokenProvider_GetToken_Result data-text="PowerTokenProvider_GetToken_Result"}
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=120)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=124)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PowerTokenProvider_GetToken_Result.response">
@@ -1036,11 +1046,11 @@ enough.</p>
 
 ### PowerTokenService {#PowerTokenService data-text="PowerTokenService"}
 
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=127)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=131)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="token_provider">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=128">token_provider</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=132">token_provider</a></td>
             <td>
                 <code>fuchsia.hardware.power/PowerTokenProvider</code>
             </td>
