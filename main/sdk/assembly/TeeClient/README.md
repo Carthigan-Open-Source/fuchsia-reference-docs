@@ -1,4 +1,4 @@
-# TrustedApp
+# TeeClient
 
 A configuration for a component which depends on TEE-based protocols. Examples include components which implement DRM, or authentication services.
 
@@ -36,7 +36,7 @@ A configuration for a component which depends on TEE-based protocols. Examples i
         </tr>
         <tr id="additional_required_features">
             <td><code>additional_required_features</code></td>
-            <td><code><a class='link' href="../TrustedAppFeatures">TrustedAppFeatures</code></td>
+            <td><code><a class='link' href="../TeeClientFeatures">TeeClientFeatures</code></td>
             <td>Additional features required for the component to function.</td>
             <td>\[object]</td>
         </tr>

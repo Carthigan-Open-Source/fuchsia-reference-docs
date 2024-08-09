@@ -1,4 +1,4 @@
-# TrustedAppFeatures
+# TeeClientFeatures
 
 no description
 

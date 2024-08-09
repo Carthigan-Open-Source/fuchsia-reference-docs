@@ -399,6 +399,14 @@ no description</td>
     <td>Platform configuration options for storage support.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/TeeClient">TeeClient</a></td>
+    <td>A configuration for a component which depends on TEE-based protocols. Examples include components which implement DRM, or authentication services.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/TeeClientFeatures">TeeClientFeatures</a></td>
+    <td>no description</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/TestFuzzingConfig">TestFuzzingConfig</a></td>
     <td>Platform configuration options for driver load testing.</td>
 </tr>
@@ -409,14 +417,6 @@ no description</td>
 <tr>
     <td><a href="/reference/assembly/TimekeeperConfig">TimekeeperConfig</a></td>
     <td>Platform configuration options for the input area.</td>
-</tr>
-<tr>
-    <td><a href="/reference/assembly/TrustedApp">TrustedApp</a></td>
-    <td>A configuration for a component which depends on TEE-based protocols. Examples include components which implement DRM, or authentication services.</td>
-</tr>
-<tr>
-    <td><a href="/reference/assembly/TrustedAppFeatures">TrustedAppFeatures</a></td>
-    <td>no description</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/Type">Type</a></td>

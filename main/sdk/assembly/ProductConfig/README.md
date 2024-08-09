@@ -7,6 +7,12 @@ The Product-provided configuration details.
         <tr id="trusted_apps">
             <td><code>trusted_apps</code></td>
             <td><code>vector</code></td>
+            <td>Components which depend on trusted applications running in the TEE. Deprecated: Please use `tee_clients` instead.</td>
+            <td></td>
+        </tr>
+        <tr id="tee_clients">
+            <td><code>tee_clients</code></td>
+            <td><code>vector</code></td>
             <td>Components which depend on trusted applications running in the TEE.</td>
             <td></td>
         </tr>
