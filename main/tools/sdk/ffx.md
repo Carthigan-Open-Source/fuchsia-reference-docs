@@ -9298,13 +9298,14 @@ Stops the repository server
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx repository server stop
+Usage:  ffx repository server stop [--all] [name]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+| <nobr>--all</nobr> | stop all repository servers.
 
 
 
