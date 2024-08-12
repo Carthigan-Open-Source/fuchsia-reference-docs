@@ -18,7 +18,7 @@ Platform configuration options for enabling development support.
         </tr>
         <tr id="include_netsvc">
             <td><code>include_netsvc</code></td>
-            <td><code>\[bool]</code></td>
+            <td><code>bool</code></td>
             <td>Override netsvc inclusion on the target.
 
 Follows the same resolution as `enabled` if absent.</td>
