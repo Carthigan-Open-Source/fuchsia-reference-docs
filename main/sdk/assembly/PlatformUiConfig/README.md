@@ -64,24 +64,6 @@ Platform configuration options for the UI area.
             <td></td>
             <td></td>
         </tr>
-        <tr id="display_mode_vertical_resolution_px_range">
-            <td><code>display_mode_vertical_resolution_px_range</code></td>
-            <td><code><a class='link' href="../UnsignedIntegerRangeInclusive">UnsignedIntegerRangeInclusive</code></td>
-            <td>The constraints on the display mode vertical resolution, in pixels.</td>
-            <td>\[object]</td>
-        </tr>
-        <tr id="display_mode_refresh_rate_millihertz_range">
-            <td><code>display_mode_refresh_rate_millihertz_range</code></td>
-            <td><code><a class='link' href="../UnsignedIntegerRangeInclusive">UnsignedIntegerRangeInclusive</code></td>
-            <td>The constraints on the display mode refresh rate, in millihertz (10^-3 Hz).</td>
-            <td>\[object]</td>
-        </tr>
-        <tr id="display_mode_horizontal_resolution_px_range">
-            <td><code>display_mode_horizontal_resolution_px_range</code></td>
-            <td><code><a class='link' href="../UnsignedIntegerRangeInclusive">UnsignedIntegerRangeInclusive</code></td>
-            <td>The constraints on the display mode horizontal resolution, in pixels.</td>
-            <td>\[object]</td>
-        </tr>
         <tr id="display_mode">
             <td><code>display_mode</code></td>
             <td><code><a class='link' href="../DisplayModeConfig">DisplayModeConfig</code></td>
