@@ -17,11 +17,8 @@ usage: fx serve [-v] [-l host[:port]] [-c version] [--no-device] [--name NAME]
 This command supports:
  - incremental package publishing. If enabled, it will auto-publish packages as they
    are created or modified.
- - foreground repository serving. If enabled, the repository server and device registration
-   flows will be ran as a foreground process.
 
 To enable incremental package serving, run "fx --enable=incremental serve ..."
-To enable foreground repository serving, run "fx --enable=foreground_repo_server serve ..."
 ```
 
 [serve source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/serve)
