@@ -101,6 +101,8 @@ toc:
       path: /reference/bazel_sdk/fuchsia_partitions_configuration.md
     - title: fuchsia_platform_artifacts
       path: /reference/bazel_sdk/fuchsia_platform_artifacts.md
+    - title: fuchsia_post_processing_script
+      path: /reference/bazel_sdk/fuchsia_post_processing_script.md
     - title: fuchsia_prebuilt_assembly_developer_overrides
       path: /reference/bazel_sdk/fuchsia_prebuilt_assembly_developer_overrides.md
     - title: fuchsia_prebuilt_board_input_bundle
