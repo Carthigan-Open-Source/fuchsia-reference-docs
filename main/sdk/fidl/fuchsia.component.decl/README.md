@@ -1331,6 +1331,19 @@ this component.</p>
 See <a class='link' href='#Availability'>Availability</a>.</p>
 </td>
         </tr>
+        <tr id="ExposeConfiguration.source_dictionary">
+<td><h3 id="ExposeConfiguration.source_dictionary" class="add-link hide-from-toc">6</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>(Optional) Path in a dictionary provided by <code>source</code> which contains <code>source_name</code>.
+If this field is absent, <code>source_name</code> identifies a capability directly routed
+by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
+dictionary.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### ExposeDictionary  {#ExposeDictionary data-text="ExposeDictionary"}
@@ -1870,6 +1883,19 @@ either <code>required</code> or <code>optional</code> availability. If set to <c
 target must use or offer the capability with <code>optional</code> availability.
 The <code>same_as_target</code> value causes this offer's availability to match the
 availability set in the target.</p>
+</td>
+        </tr>
+        <tr id="OfferConfiguration.source_dictionary">
+<td><h3 id="OfferConfiguration.source_dictionary" class="add-link hide-from-toc">6</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code><a class='link' href='#dictionary_path'>dictionary_path</a></code>
+            </td>
+            <td><p>(Optional) Path in a dictionary provided by <code>source</code> which contains <code>source_name</code>.
+If this field is absent, <code>source_name</code> identifies a capability directly routed
+by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
+dictionary.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
 </table>
@@ -2946,6 +2972,19 @@ key in the <code>config</code> schema, then this type must match that type.</p>
             </td>
             <td><p>(Optional): If this is set, this is the value that will be provided via routing
 if the capability is successfully routed from void.</p>
+</td>
+        </tr>
+        <tr id="UseConfiguration.source_dictionary">
+<td><h3 id="UseConfiguration.source_dictionary" class="add-link hide-from-toc">7</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code><a class='link' href='#dictionary_path'>dictionary_path</a></code>
+            </td>
+            <td><p>(Optional) Path in a dictionary provided by <code>source</code> which contains <code>source_name</code>.
+If this field is absent, <code>source_name</code> identifies a capability directly routed
+by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
+dictionary.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
 </table>
