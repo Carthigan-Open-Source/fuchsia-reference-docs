@@ -9,13 +9,13 @@
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=205)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=221)*
 <p>A protocol for binding and controlling the lifetime of a component instance
 started using <code>ComponentRunner.Start()</code>. The component manager is the
 intended direct client of this protocol.</p>
 <p>When the controlled component instance terminates or becomes inaccessible
 for any reason, the server closes the connection with an epitaph.</p>
-<p>LIFECYCLE</p>
+<h1>Lifecycle</h1>
 <p>A component may exist in one of two states: <code>Started</code>, or <code>Stopped</code>. The
 component is <code>Started</code> from the time <code>ComponentRunner.Start()</code> is called
 until the ComponentRunner closes the ComponentController handle. The
@@ -24,14 +24,12 @@ component then transitions to <code>Stopped</code>.</p>
 steps:</p>
 <ol>
 <li>Component manager calls <code>Stop()</code> to indicate that the ComponentRunner
-should stop a component's execution and close this connection with an
-epitaph.</li>
+should stop a component's execution and send the <code>OnStop</code> event.</li>
 <li>If after some time the ComponentController is not closed, component
 manager calls <code>Kill()</code> to indicate that the ComponentRunner must halt a
-component's execution immediately, and then close this connection with
-an epitaph. The component manager may wait some period of time after
-calling <code>Kill()</code> before closing the ComponentController channel, but
-makes no guarantees it will wait or for how long.</li>
+component's execution immediately, and then send the <code>OnStop</code> event.
+The component manager may wait some period of time after calling <code>Kill()</code>
+before sending <code>OnStop</code>, but makes no guarantees it will wait or for how long.</li>
 </ol>
 <p>Component manager first waits for the ComponentController to close, and
 then tears down the namespace it hosts for the stopped component. Component
@@ -39,13 +37,26 @@ manager may call <code>Kill()</code> without first having called <code>Stop()</c
 <p>Before stopping, a component can optionally use <code>OnEscrow</code> to store some
 state in the framework, to receive those state again the next time it is
 started.</p>
-<p>Before stopping, a component can optionally use <code>OnStopInfo</code> to publish
-information such as the exit code.</p>
-<p>EPITAPH</p>
-<p>This protocol sends a FIDL epitaph to indicate that the component instance
-has been terminated. The component runner is expected to clean up all
-resources attributed to the component before closing the connection.</p>
-<p>The following epitaphs may be sent by the server on error:</p>
+<p>When the component stops, the runner should send an <code>OnStop</code> event
+instead of just closing the channel, to report the component's termination status
+(see below) and (optionally) an exit code. Once the runner has sent <code>OnStop</code>
+it is free to close [ComponentRunner]; the component framework will close
+its end of the channel when it receives this event.</p>
+<h2>Legacy</h2>
+<p>Instead of sending <code>OnStop</code>, it is also legal for a runner to close the channel
+with with an epitaph equal to the termination status, but this is a legacy method
+for backward compatibility that's no longer recommended.</p>
+<h1>Termination status</h1>
+<p>The termination status indicates the component's final disposition in the eyes of
+the runner.</p>
+<p>Note that termination status is <em>not</em> synonymous with a component's exit code.
+A component's exit code, which is optional for a runner to report, is an
+integer that represents the program's own return code. For example, for ELF
+components, it is the value returned by main(). The termination status is
+the <em>runner</em>'s status code for the component's termination, which may capture
+failure modes that occur in the context of the runner itself rather than the
+program.</p>
+<p>The following termination statuses may be sent by the server on error:</p>
 <ul>
 <li><code>ZX_OK</code>: The component exited successfully, typically because the
 component was asked to stop or it decided independently to exit.</li>
@@ -139,19 +150,20 @@ to clients.</p>
         </tr>
 </table>
 
-### OnStopInfo {#ComponentController.OnStopInfo}
+### OnStop {#ComponentController.OnStop}
 
-<p>Publish information about the execution, before closing the channel.</p>
-<p>The component lifecycle does not transition to <code>Stopped</code> until the
-channel is closed.</p>
-<p>Repeated calls will replace the old value. This is discouraged.</p>
-<p>This event is optional.</p>
+<p>Report that the component has stopped, with data about its termination. This will
+cause the component to make a lifecycle transition to <code>Stopped</code>.</p>
+<p>Once the runner has sent <code>OnStop</code> it is free to close this [ComponentRunner]; the
+component framework will close its end of the channel when it receives this event.</p>
+<p>Alternatively, a runner may close the controller channel without this event to signal
+component stop, but this method is legacy and no longer recommended.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 
 
-#### Response {#ComponentController.OnStopInfo_Response}
+#### Response {#ComponentController.OnStop_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -225,7 +237,7 @@ resources are cleaned up.</p>
 ### ComponentControllerOnEscrowRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentControllerOnEscrowRequest data-text="ComponentControllerOnEscrowRequest"}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=248)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=264)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -438,22 +450,31 @@ during its previous execution via <a class='link' href='#ComponentController.OnE
 ### ComponentStopInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentStopInfo data-text="ComponentStopInfo"}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=278)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=294)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ComponentStopInfo.termination_status">
+<td><h3 id="ComponentStopInfo.termination_status" class="add-link hide-from-toc">1</h3></td>
+            <td><code>termination_status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td><p>The component's termination status, as documented on [ComponentRunner] above.</p>
+<p>The caller should set this field. If it is absent, the framework will assume
+a value of ZX_OK.</p>
+</td>
+        </tr>
         <tr id="ComponentStopInfo.exit_code">
-<td><h3 id="ComponentStopInfo.exit_code" class="add-link hide-from-toc">1</h3></td>
+<td><h3 id="ComponentStopInfo.exit_code" class="add-link hide-from-toc">2</h3></td>
             <td><code>exit_code</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td><p>The exit code of the component instance.</p>
+            <td><p>(Optional) The exit code of the component instance.</p>
 <p>Runner implementors may map their runtime specific exit code concept
-(such as libc exit status) to this field.</p>
-<p>The framework interprets a value of 0 as success, and other values
-as errors. The framework does not make more assumptions about the
-meaning of specific values.</p>
+(such as libc exit status) to this field. Or they may choose to
+leave this blank.</p>
 </td>
         </tr>
 </table>
