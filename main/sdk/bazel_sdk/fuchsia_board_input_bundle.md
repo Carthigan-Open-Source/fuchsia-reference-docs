@@ -17,6 +17,7 @@ Generates a board input bundle.
 | cpu_manager_config | Path to cpu_manager configuration | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | power_manager_config | Path to power_manager configuration | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | power_metrics_recorder_config | Path to power_metrics_recorder configuration | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
+| system_power_mode_config | Path to system power mode configuration | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | thermal_config | Path to thermal configuration | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | thread_roles | Path to thread role configuration files | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 
