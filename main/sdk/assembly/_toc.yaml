@@ -225,55 +225,55 @@ toc:
       path: /reference/assembly/ProductInfoConfig
     - title: packages
       path: /reference/assembly/ProductPackagesConfig
-- title: OtaConfigs
-  path: /reference/assembly/OtaConfigs
-- title: DataFvmVolumeConfig
-  path: /reference/assembly/DataFvmVolumeConfig
-- title: A2dpConfig
-  path: /reference/assembly/A2dpConfig
 - title: PolicyConfig
   path: /reference/assembly/PolicyConfig
-- title: InputDeviceType
-  path: /reference/assembly/InputDeviceType
-- title: ProductPackageDetails
-  path: /reference/assembly/ProductPackageDetails
-- title: Snoop
-  path: /reference/assembly/Snoop
-- title: TeeClient
-  path: /reference/assembly/TeeClient
-- title: DataFilesystemFormat
-  path: /reference/assembly/DataFilesystemFormat
-- title: AvrcpConfig
-  path: /reference/assembly/AvrcpConfig
 - title: FvmVolumeConfig
   path: /reference/assembly/FvmVolumeConfig
-- title: PipelineType
-  path: /reference/assembly/PipelineType
-- title: BlobFvmVolumeConfig
-  path: /reference/assembly/BlobFvmVolumeConfig
-- title: HfpConfig
-  path: /reference/assembly/HfpConfig
 - title: DriverDetails
   path: /reference/assembly/DriverDetails
+- title: TeeClient
+  path: /reference/assembly/TeeClient
+- title: InputDeviceType
+  path: /reference/assembly/InputDeviceType
+- title: AudioCoreConfig
+  path: /reference/assembly/AudioCoreConfig
 - title: BluetoothProfilesConfig
   path: /reference/assembly/BluetoothProfilesConfig
 - title: ReservedFvmVolumeConfig
   path: /reference/assembly/ReservedFvmVolumeConfig
 - title: TeeClientFeatures
   path: /reference/assembly/TeeClientFeatures
-- title: ArchivistPipeline
-  path: /reference/assembly/ArchivistPipeline
 - title: BlobfsLayout
   path: /reference/assembly/BlobfsLayout
+- title: WlanRoamingMode
+  path: /reference/assembly/WlanRoamingMode
+- title: DataFilesystemFormat
+  path: /reference/assembly/DataFilesystemFormat
+- title: PipelineType
+  path: /reference/assembly/PipelineType
+- title: Snoop
+  path: /reference/assembly/Snoop
+- title: WlanRoamingProfile
+  path: /reference/assembly/WlanRoamingProfile
+- title: A2dpConfig
+  path: /reference/assembly/A2dpConfig
+- title: HfpConfig
+  path: /reference/assembly/HfpConfig
+- title: ProductPackageDetails
+  path: /reference/assembly/ProductPackageDetails
+- title: BlobFvmVolumeConfig
+  path: /reference/assembly/BlobFvmVolumeConfig
+- title: OtaConfigs
+  path: /reference/assembly/OtaConfigs
+- title: DataFvmVolumeConfig
+  path: /reference/assembly/DataFvmVolumeConfig
 - title: ProductConfigData
   path: /reference/assembly/ProductConfigData
 - title: UsbPeripheralFunction
   path: /reference/assembly/UsbPeripheralFunction
+- title: AvrcpConfig
+  path: /reference/assembly/AvrcpConfig
+- title: ArchivistPipeline
+  path: /reference/assembly/ArchivistPipeline
 - title: OOMRebootTimeout
   path: /reference/assembly/OOMRebootTimeout
-- title: AudioCoreConfig
-  path: /reference/assembly/AudioCoreConfig
-- title: WlanRoamingProfile
-  path: /reference/assembly/WlanRoamingProfile
-- title: WlanRoamingMode
-  path: /reference/assembly/WlanRoamingMode
