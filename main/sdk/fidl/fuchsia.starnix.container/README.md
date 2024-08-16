@@ -120,6 +120,43 @@ as components with the <code>starnix_container</code> runner.</p>
 </table>
 
 
+## SocketTunnel {#SocketTunnel}
+*Defined in [fuchsia.starnix.container/socket_tunnel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/socket_tunnel.fidl;l=12)*
+<p>Open a socket on the remote end with a provided label,
+and return a zx::handle to the socket for local client.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### OpenSocket {#SocketTunnel.OpenSocket}
+
+
+
+
+#### Request {#SocketTunnel.OpenSocket_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#SocketTunnelOpenSocketRequest'>SocketTunnelOpenSocketRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#SocketTunnel.OpenSocket_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#SocketTunnel_OpenSocket_Result'>SocketTunnel_OpenSocket_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
@@ -337,6 +374,40 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### SocketTunnelOpenSocketRequest  {#SocketTunnelOpenSocketRequest data-text="SocketTunnelOpenSocketRequest"}
+
+
+*Defined in [fuchsia.starnix.container/socket_tunnel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/socket_tunnel.fidl;l=13)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SocketTunnelOpenSocketRequest.socket_label">
+<td><h3 id="SocketTunnelOpenSocketRequest.socket_label" class="add-link hide-from-toc">1</h3></td>
+            <td><code>socket_label</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### SocketTunnel_OpenSocket_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SocketTunnel_OpenSocket_Response data-text="SocketTunnel_OpenSocket_Response"}
+
+
+*Defined in [fuchsia.starnix.container/socket_tunnel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/socket_tunnel.fidl;l=15)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SocketTunnel_OpenSocket_Response.client_socket">
+<td><h3 id="SocketTunnel_OpenSocket_Response.client_socket" class="add-link hide-from-toc">1</h3></td>
+            <td><code>client_socket</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### VmoReference  {#VmoReference data-text="VmoReference"}
 
 
@@ -460,5 +531,43 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### SocketTunnel_OpenSocket_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SocketTunnel_OpenSocket_Result data-text="SocketTunnel_OpenSocket_Result"}
+*Defined in [fuchsia.starnix.container/socket_tunnel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/socket_tunnel.fidl;l=15)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="SocketTunnel_OpenSocket_Result.response">
+<td><h3 id="SocketTunnel_OpenSocket_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#SocketTunnel_OpenSocket_Response'>SocketTunnel_OpenSocket_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SocketTunnel_OpenSocket_Result.framework_err">
+<td><h3 id="SocketTunnel_OpenSocket_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 
+
+
+## **SERVICES**
+
+### SocketTunnelService {#SocketTunnelService data-text="SocketTunnelService"}
+
+*Defined in [fuchsia.starnix.container/socket_tunnel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/socket_tunnel.fidl;l=23)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="socket_tunnel">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/socket_tunnel.fidl;l=24">socket_tunnel</a></td>
+            <td>
+                <code>fuchsia.starnix.container/SocketTunnel</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
