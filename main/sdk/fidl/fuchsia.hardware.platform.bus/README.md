@@ -8,6 +8,46 @@
 
 ## **PROTOCOLS**
 
+## Iommu {#Iommu}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=206)*
+
+
+### GetBti {#Iommu.GetBti}
+
+
+
+
+#### Request {#Iommu.GetBti_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>iommu_index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>bti_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Iommu.GetBti_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Iommu_GetBti_Result'>Iommu_GetBti_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## PlatformBus {#PlatformBus}
 *Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=161)*
 
@@ -260,6 +300,21 @@ driver hosts.</p>
 
 
 ## **STRUCTS**
+
+### Iommu_GetBti_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Iommu_GetBti_Response data-text="Iommu_GetBti_Response"}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=210)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Iommu_GetBti_Response.bti">
+            <td><code>bti</code></td>
+            <td>
+                <code>handle&lt;bti&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### PlatformBus_AddCompositeNodeSpec_Response  {#PlatformBus_AddCompositeNodeSpec_Response data-text="PlatformBus_AddCompositeNodeSpec_Response"}
 *Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=201)*
@@ -758,6 +813,28 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 
 ## **UNIONS**
 
+### Iommu_GetBti_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Iommu_GetBti_Result data-text="Iommu_GetBti_Result"}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=210)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Iommu_GetBti_Result.response">
+<td><h3 id="Iommu_GetBti_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Iommu_GetBti_Response'>Iommu_GetBti_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Iommu_GetBti_Result.err">
+<td><h3 id="Iommu_GetBti_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### PlatformBus_AddCompositeNodeSpec_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PlatformBus_AddCompositeNodeSpec_Result data-text="PlatformBus_AddCompositeNodeSpec_Result"}
 *Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=201)*
 <table>
@@ -918,13 +995,20 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=204)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=215)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="platform_bus">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=205">platform_bus</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=216">platform_bus</a></td>
             <td>
                 <code>fuchsia.hardware.platform.bus/PlatformBus</code>
+            </td>
+            <td>Driver</td>
+        </tr>
+        <tr id="iommu">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=217">iommu</a></td>
+            <td>
+                <code>fuchsia.hardware.platform.bus/Iommu</code>
             </td>
             <td>Driver</td>
         </tr>
