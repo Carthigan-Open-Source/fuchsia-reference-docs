@@ -690,7 +690,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/</p>
         </tr>
 </table>
 
-### ChannelMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ChannelMode data-text="ChannelMode"}
+### ChannelMode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ChannelMode data-text="ChannelMode"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=65)*
