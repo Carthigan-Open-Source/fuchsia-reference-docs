@@ -27,7 +27,8 @@ provided to the kernel.
 
 zx_status_t zx_system_create_processor_power_level_transition_handler(
     zx_handle_t resource,
-    uint64_t options,
+    uint32_t options,
+    zx_processor_power_control_t control,
     zx_handle_t* out_port);
 ```
 
@@ -52,8 +53,8 @@ the port.
 
 `options` must be 0.
 
-`control_interface` tells the scheduler that this OPP trasition handler will execute requests
-                    for that interface.
+`control` specifies which power level control interface this handler services.
+          Must be `PROCESSOR_POWER_CONTROL_CPU_DRIVER`.
 
 `out_port` must ve a valid pointer. On success provides
 

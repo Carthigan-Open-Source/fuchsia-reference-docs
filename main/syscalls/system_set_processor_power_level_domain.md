@@ -25,6 +25,7 @@ zx_status_t zx_system_set_processor_power_level_domain(
     zx_handle_t resource,
     uint64_t options,
     const zx_cpu_set_t* cpus,
+    uint64_t power_domain_id,
     const zx_processor_power_level_t* power_levels,
     size_t num_power_levels,
     const zx_processor_power_level_transition_t* transitions,
