@@ -2413,6 +2413,7 @@ __Subcommands__ | &nbsp;
 | [migration](#migration) | controls netstack selection for migration from netstack2 to netstack3
 | [neigh](#neigh) | commands for neighbor tables
 | [route](#route) | commands for routing tables
+| [rule](#rule) | commands for policy-based-routing rules
 
 
 
@@ -7819,7 +7820,7 @@ __Subcommands__ | &nbsp;
 ----------- | ------
 | [add](#add) | adds a route to the route table
 | [del](#del) | deletes a route from the route table
-| [list](#list) | lists devices (supports ffx machine output)
+| [list](#list) | lists routes (supports ffx machine output)
 
 
 
@@ -7886,11 +7887,60 @@ __Options__ | &nbsp;
 
 #### list
 
-lists devices (supports ffx machine output)
+lists routes (supports ffx machine output)
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 Usage:  ffx net route list
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### rule
+
+commands for policy-based-routing rules
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net rule [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [list](#list) | lists rules (supports ffx machine output)
+
+
+
+
+
+
+
+
+#### list
+
+lists rules (supports ffx machine output)
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net rule list
 
 ```
 
