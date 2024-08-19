@@ -284,6 +284,44 @@ be present on the peripheral.</p>
         </tr>
 </table>
 
+### ListenL2cap {#Central.ListenL2cap}
+
+<p>Register a listener for incoming channels. The registry will assign a
+PSM value that is unique for the local device, as well as open a
+<a class='link' href='#ChannelListener'>ChannelListener</a> for accepting incoming channels. In the unlikely
+event that all PSMs have been assigned, this call will fail with
+<code>ZX_ERR_NO_RESOURCES</code>.</p>
+<p>Note that the method of service discovery or advertising is defined by
+the service or protocol, so it is the responsibility of the caller to
+communicate the assigned PSM to any clients.</p>
+
+
+
+#### Request {#Central.ListenL2cap_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ChannelListenerRegistryListenL2capRequest'>ChannelListenerRegistryListenL2capRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Central.ListenL2cap_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ChannelListenerRegistry_ListenL2cap_Result'>ChannelListenerRegistry_ListenL2cap_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### OnDeviceDiscovered {#Central.OnDeviceDiscovered}
 
 <p>Called for each peripheral/broadcaster that is discovered during a scan session. <code>rssi</code>
@@ -447,6 +485,92 @@ should generally filter results by at least one of <code>filter.service_uuids</c
 &lt;EMPTY&gt;
 
 
+## ChannelListener {#ChannelListener}
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=33)*
+<p>Represents a service or protocol that accepts incoming channel requests.
+Incoming channel requests for the associated PSM will be connected via this
+protocol. Closing this protocol will also cease accepting any incoming
+channel requests, but existing established channels will not be affected.
+Additionally, once this protocol is closed the implementation is free to
+reuse the PSM that was previously assigned for this instance.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### Accept {#ChannelListener.Accept}
+
+
+
+
+#### Request {#ChannelListener.Accept_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>channel</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Channel'>Channel</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#ChannelListener.Accept_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ChannelListener_Accept_Result'>ChannelListener_Accept_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+## ChannelListenerRegistry {#ChannelListenerRegistry}
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=48)*
+<p>Represents the ability to register and accept incoming connections on
+connection oriented channels.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### ListenL2cap {#ChannelListenerRegistry.ListenL2cap}
+
+<p>Register a listener for incoming channels. The registry will assign a
+PSM value that is unique for the local device, as well as open a
+<a class='link' href='#ChannelListener'>ChannelListener</a> for accepting incoming channels. In the unlikely
+event that all PSMs have been assigned, this call will fail with
+<code>ZX_ERR_NO_RESOURCES</code>.</p>
+<p>Note that the method of service discovery or advertising is defined by
+the service or protocol, so it is the responsibility of the caller to
+communicate the assigned PSM to any clients.</p>
+
+
+
+#### Request {#ChannelListenerRegistry.ListenL2cap_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ChannelListenerRegistryListenL2capRequest'>ChannelListenerRegistryListenL2capRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#ChannelListenerRegistry.ListenL2cap_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ChannelListenerRegistry_ListenL2cap_Result'>ChannelListenerRegistry_ListenL2cap_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## CodecDelay {#CodecDelay}
 *Defined in [fuchsia.bluetooth.le/codec_delay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/codec_delay.fidl;l=13)*
 <p>This protocol allows us to retrieve controller local delay values. It is not intended to be
@@ -521,6 +645,26 @@ values, connection_stream will be closed with a ZX_ERR_INVALID_ARGS epitaph.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ConnectionAcceptCisRequest'>ConnectionAcceptCisRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### ConnectL2cap {#Connection.ConnectL2cap}
+
+<p>Connect to an L2CAP LE connection-oriented channel.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Connection.ConnectL2cap_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ConnectionConnectL2capRequest'>ConnectionConnectL2capRequest</a></code>
             </td>
         </tr>
 </table>
@@ -744,6 +888,44 @@ recommended before calling <code>Advertise</code> again.</li>
         </tr>
 </table>
 
+### ListenL2cap {#Peripheral.ListenL2cap}
+
+<p>Register a listener for incoming channels. The registry will assign a
+PSM value that is unique for the local device, as well as open a
+<a class='link' href='#ChannelListener'>ChannelListener</a> for accepting incoming channels. In the unlikely
+event that all PSMs have been assigned, this call will fail with
+<code>ZX_ERR_NO_RESOURCES</code>.</p>
+<p>Note that the method of service discovery or advertising is defined by
+the service or protocol, so it is the responsibility of the caller to
+communicate the assigned PSM to any clients.</p>
+
+
+
+#### Request {#Peripheral.ListenL2cap_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ChannelListenerRegistryListenL2capRequest'>ChannelListenerRegistryListenL2capRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Peripheral.ListenL2cap_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ChannelListenerRegistry_ListenL2cap_Result'>ChannelListenerRegistry_ListenL2cap_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### OnPeerConnected {#Peripheral.OnPeerConnected}
 
 <p>Event delivered when a remote LE central initiates a connection to this Peripheral when
@@ -961,6 +1143,11 @@ These are full URIs (they are encoded/decoded automatically)</p>
         </tr>
 </table>
 
+### ChannelListener_Accept_Response  {#ChannelListener_Accept_Response data-text="ChannelListener_Accept_Response"}
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=36)*
+
+&lt;EMPTY&gt;
+
 ### IsochronousStream_SetupDataPath_Response  {#IsochronousStream_SetupDataPath_Response data-text="IsochronousStream_SetupDataPath_Response"}
 *Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=118)*
 
@@ -1014,12 +1201,12 @@ These are full URIs (they are encoded/decoded automatically)</p>
 </table>
 
 ### Peripheral_Advertise_Response  {#Peripheral_Advertise_Response data-text="Peripheral_Advertise_Response"}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=171)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=176)*
 
 &lt;EMPTY&gt;
 
 ### Peripheral_StartAdvertising_Response  {#Peripheral_StartAdvertising_Response data-text="Peripheral_StartAdvertising_Response"}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=197)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=202)*
 
 &lt;EMPTY&gt;
 
@@ -1343,6 +1530,42 @@ parameters.</p>
 
 ## **TABLES**
 
+### AcceptedChannelParameters  {#AcceptedChannelParameters data-text="AcceptedChannelParameters"}
+
+
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=14)*
+<p>The set of parameters for accepting a channel when listening for new channel
+connections.</p>
+<p>See <a class='link' href='../ChannelListenerRegistry/'>ChannelListenerRegistry</a>/<a class='link' href='../ChannelListenerRegistry/#ListenL2cap'>ListenL2cap</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="AcceptedChannelParameters.accepted_channel_modes">
+<td><h3 id="AcceptedChannelParameters.accepted_channel_modes" class="add-link hide-from-toc">1</h3></td>
+            <td><code>accepted_channel_modes</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#ChannelMode'>ChannelMode</a>&gt;</code>
+            </td>
+            <td><p>All channel modes that should be accepted while listening. Must contain
+at least one channel mode or the call will fail with
+<code>ZX_ERR_INVALID_ARGS</code>.
+Required.</p>
+</td>
+        </tr>
+        <tr id="AcceptedChannelParameters.max_packet_size">
+<td><h3 id="AcceptedChannelParameters.max_packet_size" class="add-link hide-from-toc">2</h3></td>
+            <td><code>max_packet_size</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Maximum supported packet size for receiving.
+Optional. If not provided, the size will be determined by the Bluetooth
+system. No guarantees are given regarding the size selected.</p>
+</td>
+        </tr>
+</table>
+
 ### AdvertisingData  {#AdvertisingData data-text="AdvertisingData"}
 
 
@@ -1505,6 +1728,52 @@ advertising.</p>
 pre-Bluetooth 5.0 devices. See field descriptions within AdvertisingProcedure for more
 information.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+</table>
+
+### ChannelListenerRegistryListenL2capRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ChannelListenerRegistryListenL2capRequest data-text="ChannelListenerRegistryListenL2capRequest"}
+
+
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=58)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ChannelListenerRegistryListenL2capRequest.parameters">
+<td><h3 id="ChannelListenerRegistryListenL2capRequest.parameters" class="add-link hide-from-toc">1</h3></td>
+            <td><code>parameters</code></td>
+            <td>
+                <code><a class='link' href='#AcceptedChannelParameters'>AcceptedChannelParameters</a></code>
+            </td>
+            <td><p>Accepted parameters for the local side of the channel.</p>
+</td>
+        </tr>
+        <tr id="ChannelListenerRegistryListenL2capRequest.listener">
+<td><h3 id="ChannelListenerRegistryListenL2capRequest.listener" class="add-link hide-from-toc">2</h3></td>
+            <td><code>listener</code></td>
+            <td>
+                <code><a class='link' href='#ChannelListener'>ChannelListener</a></code>
+            </td>
+            <td><p>The channel listener protocol to open.</p>
+</td>
+        </tr>
+</table>
+
+### ChannelListenerRegistry_ListenL2cap_Response  {#ChannelListenerRegistry_ListenL2cap_Response data-text="ChannelListenerRegistry_ListenL2cap_Response"}
+
+
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=63)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ChannelListenerRegistry_ListenL2cap_Response.psm">
+<td><h3 id="ChannelListenerRegistry_ListenL2cap_Response.psm" class="add-link hide-from-toc">1</h3></td>
+            <td><code>psm</code></td>
+            <td>
+                <code><a class='link' href='#Psm'>Psm</a></code>
+            </td>
+            <td><p>PSM assigned by the registry. Guaranteed to be in the <code>DYNAMIC</code>
+range of PSM values.</p>
 </td>
         </tr>
 </table>
@@ -1727,6 +1996,42 @@ IsochronousStream::OnCisEstablished() on this channel. Required.</p>
 <p>If the client end of this channel is closed, requests of the corresponding CIG/CIS
 combination will be rejected until/unless another call is made to AcceptCis() with
 the same CIG/CIS parameters.</p>
+</td>
+        </tr>
+</table>
+
+### ConnectionConnectL2capRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ConnectionConnectL2capRequest data-text="ConnectionConnectL2capRequest"}
+
+
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=138)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ConnectionConnectL2capRequest.parameters">
+<td><h3 id="ConnectionConnectL2capRequest.parameters" class="add-link hide-from-toc">1</h3></td>
+            <td><code>parameters</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#ChannelParameters'>ChannelParameters</a></code>
+            </td>
+            <td><p>Parameters for the local side of the channel.</p>
+</td>
+        </tr>
+        <tr id="ConnectionConnectL2capRequest.channel">
+<td><h3 id="ConnectionConnectL2capRequest.channel" class="add-link hide-from-toc">2</h3></td>
+            <td><code>channel</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Channel'>Channel</a>&gt;</code>
+            </td>
+            <td><p>The channel protocol to open.</p>
+</td>
+        </tr>
+        <tr id="ConnectionConnectL2capRequest.psm">
+<td><h3 id="ConnectionConnectL2capRequest.psm" class="add-link hide-from-toc">3</h3></td>
+            <td><code>psm</code></td>
+            <td>
+                <code><a class='link' href='#Psm'>Psm</a></code>
+            </td>
+            <td><p>The PSM of the remote side to connect to.</p>
 </td>
         </tr>
 </table>
@@ -2214,6 +2519,50 @@ and not supported.</p>
         </tr>
 </table>
 
+### ChannelListenerRegistry_ListenL2cap_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ChannelListenerRegistry_ListenL2cap_Result data-text="ChannelListenerRegistry_ListenL2cap_Result"}
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=63)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ChannelListenerRegistry_ListenL2cap_Result.response">
+<td><h3 id="ChannelListenerRegistry_ListenL2cap_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ChannelListenerRegistry_ListenL2cap_Response'>ChannelListenerRegistry_ListenL2cap_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ChannelListenerRegistry_ListenL2cap_Result.err">
+<td><h3 id="ChannelListenerRegistry_ListenL2cap_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### ChannelListener_Accept_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ChannelListener_Accept_Result data-text="ChannelListener_Accept_Result"}
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=36)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ChannelListener_Accept_Result.response">
+<td><h3 id="ChannelListener_Accept_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ChannelListener_Accept_Response'>ChannelListener_Accept_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ChannelListener_Accept_Result.framework_err">
+<td><h3 id="ChannelListener_Accept_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### CodecDelay_GetCodecLocalDelayRange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CodecDelay_GetCodecLocalDelayRange_Result data-text="CodecDelay_GetCodecLocalDelayRange_Result"}
 *Defined in [fuchsia.bluetooth.le/codec_delay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/codec_delay.fidl;l=31)*
 <table>
@@ -2289,7 +2638,7 @@ and not supported.</p>
 </table>
 
 ### Peripheral_Advertise_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Peripheral_Advertise_Result data-text="Peripheral_Advertise_Result"}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=171)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=176)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Peripheral_Advertise_Result.response">
@@ -2311,7 +2660,7 @@ and not supported.</p>
 </table>
 
 ### Peripheral_StartAdvertising_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Peripheral_StartAdvertising_Result data-text="Peripheral_StartAdvertising_Result"}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=197)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=202)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Peripheral_StartAdvertising_Result.response">
@@ -2361,5 +2710,21 @@ and not supported.</p>
                 </td>
                 <td><code>uint16</code></td>
             <td></td>
+        </tr>
+</table>
+
+## **ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="Psm">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=43">Psm</a></td>
+            <td>
+                <code>uint16</code></td>
+            <td><p>An identifier for a service that accepts connection-oriented channel
+connections. Referred to as a (simplified) protocol/service multiplexer
+in the Bluetooth specification.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
 </table>
