@@ -30,7 +30,7 @@ The unified binary provides space savings for space-constrained products, tradin
             <td>Number of threads used by the network stack.
 
 Platform default will be used if unspecified.</td>
-            <td>1</td>
+            <td>4</td>
         </tr>
         <tr id="netstack_config_path">
             <td><code>netstack_config_path</code></td>
