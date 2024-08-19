@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Binder {#Binder}
-*Defined in [fuchsia.component/binder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/binder.fidl;l=20)*
+*Defined in [fuchsia.component/binder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/binder.fidl;l=17)*
 <p>A framework-provided protocol that allows components that use it to bind to
 the component that exposes it. The act of connecting to this protocol will
 trigger the bind. Thus, this protocol contains no methods. For more details
@@ -19,8 +19,6 @@ https://fuchsia.dev/fuchsia-src/concepts/components/v2/lifecycle#binding.</p>
 will be started if it's not already running. Upon a failure to start, the
 component framework will close the server end of the channel with a
 zx.Status epitaph.</p>
-<p>Note: The component doesn't need to serve this protocol, it is implemented
-by the framework.</p>
 
 
 ## ChildIterator {#ChildIterator}

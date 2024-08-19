@@ -872,7 +872,7 @@ store.</li>
 
 ## Receiver {#Receiver}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=512)*
-<p>A receiver is served by clients and allows them to receive channels
+<p>A receiver is served by components and allows them to receive channels
 from the framework.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
