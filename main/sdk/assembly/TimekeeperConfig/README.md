@@ -4,6 +4,12 @@ Platform configuration options for the input area.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="utc_start_at_startup_when_invalid_rtc">
+            <td><code>utc_start_at_startup_when_invalid_rtc</code></td>
+            <td><code>bool</code></td>
+            <td>If set, the UTC clock will be started if we attempt to read the RTC, but the reading of the RTC is known invalid.</td>
+            <td></td>
+        </tr>
         <tr id="time_source_endpoint_url">
             <td><code>time_source_endpoint_url</code></td>
             <td><code>string</code></td>
