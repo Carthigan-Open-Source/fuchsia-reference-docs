@@ -17,48 +17,34 @@ channel.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
-### AckReceive {#Channel.AckReceive}
+### Receive {#Channel.Receive}
 
-<p>Acknowledge that a received packet from OnReceive has been handled.</p>
+<p>Hanging get that waits for inbound packets. Only one <code>Receive</code>
+may be pending at a time.</p>
 
 
 
-#### Request {#Channel.AckReceive_Request}
+#### Request {#Channel.Receive_Request}
 
 &lt;EMPTY&gt;
 
 
-### OnReceive {#Channel.OnReceive}
-
-<p>Event that is sent for each arriving packet from the peer on the
-channel. Servers may stop sending events to limit the number of
-unacknowledged packets, so clients must acknowledge received packets
-as they are received and handled. Additionally, the server may use
-the number of pending unacknowledged packets to inform flow control.
-Maintaining a maximum of 10 unacknowledged packets is recommended.</p>
-
-
-
-
-#### Response {#Channel.OnReceive_Response}
+#### Response {#Channel.Receive_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>packet</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code>vector&lt;uint8&gt;</code>
+                <code><a class='link' href='#Channel_Receive_Result'>Channel_Receive_Result</a></code>
             </td>
         </tr>
 </table>
 
 ### Send {#Channel.Send}
 
-<p>Send a single <a class='link' href='#packet'>packet</a> of data over the channel. More than one <code>Send</code>
-can be pending simultaneously, but clients should limit the number of
-pending calls to avoid overflow. <code>Channel</code>s with flow control may cause
-packets to remain pending for an unknown and potentially unbounded
-amount of time.</p>
+<p>Send multiple packets of data over the channel. Only one <code>Send</code>
+may be pending at a time.</p>
 
 
 
@@ -67,9 +53,9 @@ amount of time.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>packet</code></td>
+            <td><code>packets</code></td>
             <td>
-                <code>vector&lt;uint8&gt;</code>
+                <code>vector&lt;<a class='link' href='#Packet'>Packet</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -163,8 +149,23 @@ not changed.</p>
         </tr>
 </table>
 
+### Channel_Receive_Response  {#Channel_Receive_Response data-text="Channel_Receive_Response"}
+*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=29)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Channel_Receive_Response.packets">
+            <td><code>packets</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Packet'>Packet</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Channel_Send_Response  {#Channel_Send_Response data-text="Channel_Send_Response"}
-*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=26)*
+*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=25)*
 
 &lt;EMPTY&gt;
 
@@ -693,7 +694,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/</p>
 ### ChannelMode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ChannelMode data-text="ChannelMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=65)*
+*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=59)*
 <p>The supported channel modes of operation of an L2CAP channel.</p>
 <p>For BR/EDR, this is used to specify preferred and accepted L2CAP channel
 modes.  If the peer rejects a non-BASIC mode, the Bluetooth system will
@@ -881,7 +882,7 @@ supported yet.</p>
 ### ChannelParameters  {#ChannelParameters data-text="ChannelParameters"}
 
 
-*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=95)*
+*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=89)*
 <p>The set of parameters to use or that were used to establish an L2CAP
 connection-oriented channel.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -976,7 +977,7 @@ Optionally present, as determined by codec being used.</p>
 ### SecurityRequirements  {#SecurityRequirements data-text="SecurityRequirements"}
 
 
-*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=79)*
+*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=73)*
 <p>Authentication and permission requirements to access an advertised service.
 BR/EDR only.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -1043,8 +1044,30 @@ Required.</p>
 
 ## **UNIONS**
 
+### Channel_Receive_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_Receive_Result data-text="Channel_Receive_Result"}
+*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=29)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Channel_Receive_Result.response">
+<td><h3 id="Channel_Receive_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Channel_Receive_Response'>Channel_Receive_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Channel_Receive_Result.framework_err">
+<td><h3 id="Channel_Receive_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Channel_Send_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_Send_Result data-text="Channel_Send_Result"}
-*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=26)*
+*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=25)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Channel_Send_Result.response">
@@ -1066,7 +1089,7 @@ Required.</p>
 </table>
 
 ### Channel_WatchChannelParameters_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_WatchChannelParameters_Result data-text="Channel_WatchChannelParameters_Result"}
-*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=51)*
+*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=45)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Channel_WatchChannelParameters_Result.response">
