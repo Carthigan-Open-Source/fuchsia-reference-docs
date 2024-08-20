@@ -75,6 +75,8 @@ toc:
   path: /reference/tools/fx/cmd/rust-3p-outdated.md
 - title: "rustdoc"
   path: /reference/tools/fx/cmd/rustdoc.md
+- title: "rustdoc-link"
+  path: /reference/tools/fx/cmd/rustdoc-link.md
 - title: "rustfmt"
   path: /reference/tools/fx/cmd/rustfmt.md
 - title: "set-relay"
