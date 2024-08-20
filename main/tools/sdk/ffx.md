@@ -6,7 +6,7 @@
 
  -->
 
-# ffx
+# ffx {#ffx}
 
 Fuchsia's developer tool
 
@@ -35,21 +35,21 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [component](#component) | Discover and manage components
-| [config](#config) | View and switch default and user configurations
-| [daemon](#daemon) | Interact with/control the ffx daemon
-| [debug](#debug) | Start a debugging session.
-| [doctor](#doctor) | Run common checks for the ffx tool and host environment
-| [emu](#emu) | Start and manage Fuchsia emulators.
-| [net](#net) | View and manage target network configuration
-| [package](#package) | Create and publish Fuchsia packages
-| [platform](#platform) | Manage platform build prerequisites
-| [product](#product) | Discover and access product bundle metadata and image data.
-| [repository](#repository) | Inspect and manage package repositories
-| [sdk](#sdk) | Modify or query the installed SDKs
-| [session](#session) | Control the session component.
-| [target](#target) | Interact with a target device or emulator
-| [version](#version) | Print out ffx tool and daemon versions
+| [component](#ffx_component) | Discover and manage components
+| [config](#ffx_config) | View and switch default and user configurations
+| [daemon](#ffx_daemon) | Interact with/control the ffx daemon
+| [debug](#ffx_debug) | Start a debugging session.
+| [doctor](#ffx_doctor) | Run common checks for the ffx tool and host environment
+| [emu](#ffx_emu) | Start and manage Fuchsia emulators.
+| [net](#ffx_net) | View and manage target network configuration
+| [package](#ffx_package) | Create and publish Fuchsia packages
+| [platform](#ffx_platform) | Manage platform build prerequisites
+| [product](#ffx_product) | Discover and access product bundle metadata and image data.
+| [repository](#ffx_repository) | Inspect and manage package repositories
+| [sdk](#ffx_sdk) | Modify or query the installed SDKs
+| [session](#ffx_session) | Control the session component.
+| [target](#ffx_target) | Interact with a target device or emulator
+| [version](#ffx_version) | Print out ffx tool and daemon versions
 
 
 
@@ -58,7 +58,7 @@ __Subcommands__ | &nbsp;
 
 
 
-## component
+## component {#ffx_component}
 
 Discover and manage components
 
@@ -75,24 +75,24 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [capability](#capability) | Lists component instances that reference a capability
-| [collection](#collection) | Manages collections in the component topology
-| [copy](#copy) | copies files to/from directories associated with a component. 
-| [create](#create) | Creates a dynamic component instance, adding it to the collection designated by <moniker>
-| [debug](#debug) | Debug a running component with zxdb.
-| [destroy](#destroy) | Destroys a dynamic component instance, removing it from the collection designated by <moniker>
-| [doctor](#doctor) | Perform diagnostic checks on a component at runtime.
-| [explore](#explore) | Spawns a shell scoped to a component instance.
-| [graph](#graph) | Outputs a Graphviz dot graph for the components in the component topology. Children of unresolved components are not included in this list.
-| [list](#list) | Lists components in the component topology. Children of unresolved components are not included in this list.
-| [reload](#reload) | Recursively stops, unresolves, and starts a component instance, updating the code and topology while preserving resources
-| [resolve](#resolve) | Resolves a component instance
-| [route](#route) | Perform capability routing on a component at runtime.
-| [run](#run) | Creates and starts a component instance in an existing collection
-| [show](#show) | Shows detailed information about a component instance
-| [start](#start) | Starts a component
-| [stop](#stop) | Stops a component instance
-| [storage](#storage) | Manages storage capabilities of components
+| [capability](#ffx_component_capability) | Lists component instances that reference a capability
+| [collection](#ffx_component_collection) | Manages collections in the component topology
+| [copy](#ffx_component_copy) | copies files to/from directories associated with a component. 
+| [create](#ffx_component_create) | Creates a dynamic component instance, adding it to the collection designated by <moniker>
+| [debug](#ffx_component_debug) | Debug a running component with zxdb.
+| [destroy](#ffx_component_destroy) | Destroys a dynamic component instance, removing it from the collection designated by <moniker>
+| [doctor](#ffx_component_doctor) | Perform diagnostic checks on a component at runtime.
+| [explore](#ffx_component_explore) | Spawns a shell scoped to a component instance.
+| [graph](#ffx_component_graph) | Outputs a Graphviz dot graph for the components in the component topology. Children of unresolved components are not included in this list.
+| [list](#ffx_component_list) | Lists components in the component topology. Children of unresolved components are not included in this list.
+| [reload](#ffx_component_reload) | Recursively stops, unresolves, and starts a component instance, updating the code and topology while preserving resources
+| [resolve](#ffx_component_resolve) | Resolves a component instance
+| [route](#ffx_component_route) | Perform capability routing on a component at runtime.
+| [run](#ffx_component_run) | Creates and starts a component instance in an existing collection
+| [show](#ffx_component_show) | Shows detailed information about a component instance
+| [start](#ffx_component_start) | Starts a component
+| [stop](#ffx_component_stop) | Stops a component instance
+| [storage](#ffx_component_storage) | Manages storage capabilities of components
 
 
 
@@ -101,7 +101,7 @@ __Subcommands__ | &nbsp;
 
 
 
-### capability
+### capability {#ffx_component_capability}
 
 Lists component instances that reference a capability
 
@@ -131,7 +131,7 @@ __Examples__
 
 
 
-### collection
+### collection {#ffx_component_collection}
 
 Manages collections in the component topology
 
@@ -148,8 +148,8 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [list](#list) | List all collections in the component topology
-| [show](#show) | Shows detailed information about a collection in the component topology
+| [list](#ffx_component_collection_list) | List all collections in the component topology
+| [show](#ffx_component_collection_show) | Shows detailed information about a collection in the component topology
 
 
 
@@ -158,7 +158,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### list
+#### list {#ffx_component_collection_list}
 
 List all collections in the component topology
 
@@ -181,7 +181,7 @@ __Options__ | &nbsp;
 
 
 
-#### show
+#### show {#ffx_component_collection_show}
 
 Shows detailed information about a collection in the component topology
 
@@ -204,7 +204,7 @@ __Options__ | &nbsp;
 
 
 
-### copy
+### copy {#ffx_component_copy}
 
 copies files to/from directories associated with a component. 
 Paths may be any combination of local or remote paths.
@@ -256,7 +256,7 @@ __Notes__
 
 
 
-### create
+### create {#ffx_component_create}
 
 Creates a dynamic component instance, adding it to the collection designated by <moniker>
 
@@ -290,7 +290,7 @@ __Notes__
 
 
 
-### debug
+### debug {#ffx_component_debug}
 
 Debug a running component with zxdb.
 
@@ -330,7 +330,7 @@ __Notes__
 
 
 
-### destroy
+### destroy {#ffx_component_destroy}
 
 Destroys a dynamic component instance, removing it from the collection designated by <moniker>
 
@@ -363,7 +363,7 @@ __Notes__
 
 
 
-### doctor
+### doctor {#ffx_component_doctor}
 
 Perform diagnostic checks on a component at runtime.
 
@@ -397,7 +397,7 @@ This will run checks on the capabilities configuration of the component, checkin
 
 
 
-### explore
+### explore {#ffx_component_explore}
 
 Spawns a shell scoped to a component instance.
 
@@ -471,7 +471,7 @@ naming collisions can occur if multiple packages share a package or binary name.
 
 
 
-### graph
+### graph {#ffx_component_graph}
 
 Outputs a Graphviz dot graph for the components in the component topology. Children of unresolved components are not included in this list.
 
@@ -527,7 +527,7 @@ __Examples__
 
 
 
-### list
+### list {#ffx_component_list}
 
 Lists components in the component topology. Children of unresolved components are not included in this list.
 
@@ -579,7 +579,7 @@ __Examples__
 
 
 
-### reload
+### reload {#ffx_component_reload}
 
 Recursively stops, unresolves, and starts a component instance, updating the code and topology while preserving resources
 
@@ -612,7 +612,7 @@ __Notes__
 
 
 
-### resolve
+### resolve {#ffx_component_resolve}
 
 Resolves a component instance
 
@@ -642,7 +642,7 @@ __Examples__
 
 
 
-### route
+### route {#ffx_component_route}
 
 Perform capability routing on a component at runtime.
 
@@ -696,7 +696,7 @@ any used or exposed capability matching *fuchsia.pkg*.
 
 
 
-### run
+### run {#ffx_component_run}
 
 Creates and starts a component instance in an existing collection
 within the component topology.
@@ -739,7 +739,7 @@ To learn more about running components, see https://fuchsia.dev/go/components/ru
 
 
 
-### show
+### show {#ffx_component_show}
 
 Shows detailed information about a component instance
 
@@ -776,7 +776,7 @@ __Notes__
 
 
 
-### start
+### start {#ffx_component_start}
 
 Starts a component
 
@@ -814,7 +814,7 @@ __Notes__
 
 
 
-### stop
+### stop {#ffx_component_stop}
 
 Stops a component instance
 
@@ -847,7 +847,7 @@ __Notes__
 
 
 
-### storage
+### storage {#ffx_component_storage}
 
 Manages storage capabilities of components
 
@@ -866,11 +866,11 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [copy](#copy) | Copy files to/from a component's storage. If the file already exists at the destination it is overwritten.
-| [delete](#delete) | Delete files from a component's storage.
-| [delete-all](#delete-all) | Delete the contents of the storage for a specific component.
-| [list](#list) | List the contents of a component's storage.
-| [make-directory](#make-directory) | Create a new directory in a component's storage. If the directory already exists, this operation is a no-op.
+| [copy](#ffx_component_storage_copy) | Copy files to/from a component's storage. If the file already exists at the destination it is overwritten.
+| [delete](#ffx_component_storage_delete) | Delete files from a component's storage.
+| [delete-all](#ffx_component_storage_delete-all) | Delete the contents of the storage for a specific component.
+| [list](#ffx_component_storage_list) | List the contents of a component's storage.
+| [make-directory](#ffx_component_storage_make-directory) | Create a new directory in a component's storage. If the directory already exists, this operation is a no-op.
 
 
 
@@ -879,7 +879,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### copy
+#### copy {#ffx_component_storage_copy}
 
 Copy files to/from a component's storage. If the file already exists at the destination it is overwritten.
 
@@ -918,7 +918,7 @@ To learn about component instance IDs, see https://fuchsia.dev/go/components/ins
 
 
 
-#### delete
+#### delete {#ffx_component_storage_delete}
 
 Delete files from a component's storage.
 
@@ -953,7 +953,7 @@ To learn about component instance IDs, see https://fuchsia.dev/go/components/ins
 
 
 
-#### delete-all
+#### delete-all {#ffx_component_storage_delete-all}
 
 Delete the contents of the storage for a specific component.
 
@@ -985,7 +985,7 @@ Note: although unusual, the user may specify internal instance IDs in the monike
 
 
 
-#### list
+#### list {#ffx_component_storage_list}
 
 List the contents of a component's storage.
 
@@ -1028,7 +1028,7 @@ To learn about component instance IDs, see https://fuchsia.dev/go/components/ins
 
 
 
-#### make-directory
+#### make-directory {#ffx_component_storage_make-directory}
 
 Create a new directory in a component's storage. If the directory already exists, this operation is a no-op.
 
@@ -1067,7 +1067,7 @@ To learn about component instance IDs, see https://fuchsia.dev/go/components/ins
 
 
 
-## config
+## config {#ffx_config}
 
 View and switch default and user configurations
 
@@ -1084,13 +1084,13 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [add](#add) | add config value the end of an array
-| [analytics](#analytics) | enable or disable analytics
-| [check-ssh-keys](#check-ssh-keys) | check the ssh key configuration and create keys if needed.
-| [env](#env) | list environment settings
-| [get](#get) | display config values
-| [remove](#remove) | remove config for a given level
-| [set](#set) | set config settings
+| [add](#ffx_config_add) | add config value the end of an array
+| [analytics](#ffx_config_analytics) | enable or disable analytics
+| [check-ssh-keys](#ffx_config_check-ssh-keys) | check the ssh key configuration and create keys if needed.
+| [env](#ffx_config_env) | list environment settings
+| [get](#ffx_config_get) | display config values
+| [remove](#ffx_config_remove) | remove config for a given level
+| [set](#ffx_config_set) | set config settings
 
 
 
@@ -1099,7 +1099,7 @@ __Subcommands__ | &nbsp;
 
 
 
-### add
+### add {#ffx_config_add}
 
 add config value the end of an array
 
@@ -1127,7 +1127,7 @@ __Notes__
 
 
 
-### analytics
+### analytics {#ffx_config_analytics}
 
 enable or disable analytics
 
@@ -1144,10 +1144,10 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [disable](#disable) | disable analytics
-| [enable](#enable) | enable basic (redacted) analytics
-| [enable-enhanced](#enable-enhanced) | enable enhanced analytics (Googlers only)
-| [show](#show) | show analytics
+| [disable](#ffx_config_analytics_disable) | disable analytics
+| [enable](#ffx_config_analytics_enable) | enable basic (redacted) analytics
+| [enable-enhanced](#ffx_config_analytics_enable-enhanced) | enable enhanced analytics (Googlers only)
+| [show](#ffx_config_analytics_show) | show analytics
 
 
 
@@ -1156,7 +1156,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### disable
+#### disable {#ffx_config_analytics_disable}
 
 disable analytics
 
@@ -1179,7 +1179,7 @@ __Options__ | &nbsp;
 
 
 
-#### enable
+#### enable {#ffx_config_analytics_enable}
 
 enable basic (redacted) analytics
 
@@ -1202,7 +1202,7 @@ __Options__ | &nbsp;
 
 
 
-#### enable-enhanced
+#### enable-enhanced {#ffx_config_analytics_enable-enhanced}
 
 enable enhanced analytics (Googlers only)
 
@@ -1225,7 +1225,7 @@ __Options__ | &nbsp;
 
 
 
-#### show
+#### show {#ffx_config_analytics_show}
 
 show analytics
 
@@ -1248,7 +1248,7 @@ __Options__ | &nbsp;
 
 
 
-### check-ssh-keys
+### check-ssh-keys {#ffx_config_check-ssh-keys}
 
 check the ssh key configuration and create keys if needed.
 
@@ -1271,7 +1271,7 @@ __Options__ | &nbsp;
 
 
 
-### env
+### env {#ffx_config_env}
 
 list environment settings
 
@@ -1288,8 +1288,8 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [get](#get) | list environment for a given level
-| [set](#set) | set environment settings
+| [get](#ffx_config_env_get) | list environment for a given level
+| [set](#ffx_config_env_set) | set environment settings
 
 
 
@@ -1298,7 +1298,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### get
+#### get {#ffx_config_env_get}
 
 list environment for a given level
 
@@ -1321,7 +1321,7 @@ __Options__ | &nbsp;
 
 
 
-#### set
+#### set {#ffx_config_env_set}
 
 set environment settings
 
@@ -1346,7 +1346,7 @@ __Options__ | &nbsp;
 
 
 
-### get
+### get {#ffx_config_get}
 
 display config values
 
@@ -1375,7 +1375,7 @@ __Errors__ | &nbsp;
 | 2 | No value found
 
 
-### remove
+### remove {#ffx_config_remove}
 
 remove config for a given level
 
@@ -1403,7 +1403,7 @@ __Notes__
 
 
 
-### set
+### set {#ffx_config_set}
 
 set config settings
 
@@ -1428,7 +1428,7 @@ __Options__ | &nbsp;
 
 
 
-## daemon
+## daemon {#ffx_daemon}
 
 Interact with/control the ffx daemon
 
@@ -1445,13 +1445,13 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [crash](#crash) | crash the daemon
-| [echo](#echo) | run echo test against the daemon
-| [hang](#hang) | hang the daemon
-| [log](#log) | Dumps the daemon log
-| [socket](#socket) | query information about the daemon socket without connecting to it
-| [start](#start) | run as daemon -- normally unnecessary, as the daemon is automatically started on demand. Used primarily for debugging
-| [stop](#stop) | stops a running daemon
+| [crash](#ffx_daemon_crash) | crash the daemon
+| [echo](#ffx_daemon_echo) | run echo test against the daemon
+| [hang](#ffx_daemon_hang) | hang the daemon
+| [log](#ffx_daemon_log) | Dumps the daemon log
+| [socket](#ffx_daemon_socket) | query information about the daemon socket without connecting to it
+| [start](#ffx_daemon_start) | run as daemon -- normally unnecessary, as the daemon is automatically started on demand. Used primarily for debugging
+| [stop](#ffx_daemon_stop) | stops a running daemon
 
 
 
@@ -1460,7 +1460,7 @@ __Subcommands__ | &nbsp;
 
 
 
-### crash
+### crash {#ffx_daemon_crash}
 
 crash the daemon
 
@@ -1483,7 +1483,7 @@ __Options__ | &nbsp;
 
 
 
-### echo
+### echo {#ffx_daemon_echo}
 
 run echo test against the daemon
 
@@ -1506,7 +1506,7 @@ __Options__ | &nbsp;
 
 
 
-### hang
+### hang {#ffx_daemon_hang}
 
 hang the daemon
 
@@ -1529,7 +1529,7 @@ __Options__ | &nbsp;
 
 
 
-### log
+### log {#ffx_daemon_log}
 
 Dumps the daemon log
 
@@ -1554,7 +1554,7 @@ __Options__ | &nbsp;
 
 
 
-### socket
+### socket {#ffx_daemon_socket}
 
 query information about the daemon socket without connecting to it
 
@@ -1577,7 +1577,7 @@ __Options__ | &nbsp;
 
 
 
-### start
+### start {#ffx_daemon_start}
 
 run as daemon -- normally unnecessary, as the daemon is automatically started on demand. Used primarily for debugging
 
@@ -1602,7 +1602,7 @@ __Options__ | &nbsp;
 
 
 
-### stop
+### stop {#ffx_daemon_stop}
 
 stops a running daemon
 
@@ -1628,7 +1628,7 @@ __Options__ | &nbsp;
 
 
 
-## debug
+## debug {#ffx_debug}
 
 Start a debugging session.
 
@@ -1645,13 +1645,13 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [connect](#connect) | start the debugger and connect to the target
-| [core](#core) | start the debugger and open a minidump
-| [crash](#crash) | catch a crashing process on the target
-| [fidl](#fidl) | monitor FIDL traffic on the target
-| [limbo](#limbo) | control the process limbo on the target
-| [symbol-index](#symbol-index) | manage symbol sources used by other debug commands
-| [symbolize](#symbolize) | symbolize backtraces in markup format
+| [connect](#ffx_debug_connect) | start the debugger and connect to the target
+| [core](#ffx_debug_core) | start the debugger and open a minidump
+| [crash](#ffx_debug_crash) | catch a crashing process on the target
+| [fidl](#ffx_debug_fidl) | monitor FIDL traffic on the target
+| [limbo](#ffx_debug_limbo) | control the process limbo on the target
+| [symbol-index](#ffx_debug_symbol-index) | manage symbol sources used by other debug commands
+| [symbolize](#ffx_debug_symbolize) | symbolize backtraces in markup format
 
 
 
@@ -1660,7 +1660,7 @@ __Subcommands__ | &nbsp;
 
 
 
-### connect
+### connect {#ffx_debug_connect}
 
 start the debugger and connect to the target
 
@@ -1688,7 +1688,7 @@ __Options__ | &nbsp;
 
 
 
-### core
+### core {#ffx_debug_core}
 
 start the debugger and open a minidump
 
@@ -1712,7 +1712,7 @@ __Options__ | &nbsp;
 
 
 
-### crash
+### crash {#ffx_debug_crash}
 
 catch a crashing process on the target
 
@@ -1735,7 +1735,7 @@ __Options__ | &nbsp;
 
 
 
-### fidl
+### fidl {#ffx_debug_fidl}
 
 monitor FIDL traffic on the target
 
@@ -1777,7 +1777,7 @@ __Options__ | &nbsp;
 
 
 
-### limbo
+### limbo {#ffx_debug_limbo}
 
 control the process limbo on the target
 
@@ -1794,11 +1794,11 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [disable](#disable) | disable the process limbo. Will free any pending processes waiting in it.
-| [enable](#enable) | enable the process limbo. It will now begin to capture crashing processes.
-| [list](#list) | lists the processes currently waiting on limbo. The limbo must be active.
-| [release](#release) | release a process from limbo. The limbo must be active.
-| [status](#status) | query the status of the process limbo.
+| [disable](#ffx_debug_limbo_disable) | disable the process limbo. Will free any pending processes waiting in it.
+| [enable](#ffx_debug_limbo_enable) | enable the process limbo. It will now begin to capture crashing processes.
+| [list](#ffx_debug_limbo_list) | lists the processes currently waiting on limbo. The limbo must be active.
+| [release](#ffx_debug_limbo_release) | release a process from limbo. The limbo must be active.
+| [status](#ffx_debug_limbo_status) | query the status of the process limbo.
 
 
 
@@ -1807,7 +1807,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### disable
+#### disable {#ffx_debug_limbo_disable}
 
 disable the process limbo. Will free any pending processes waiting in it.
 
@@ -1830,7 +1830,7 @@ __Options__ | &nbsp;
 
 
 
-#### enable
+#### enable {#ffx_debug_limbo_enable}
 
 enable the process limbo. It will now begin to capture crashing processes.
 
@@ -1853,7 +1853,7 @@ __Options__ | &nbsp;
 
 
 
-#### list
+#### list {#ffx_debug_limbo_list}
 
 lists the processes currently waiting on limbo. The limbo must be active.
 
@@ -1876,7 +1876,7 @@ __Options__ | &nbsp;
 
 
 
-#### release
+#### release {#ffx_debug_limbo_release}
 
 release a process from limbo. The limbo must be active.
 
@@ -1899,7 +1899,7 @@ __Options__ | &nbsp;
 
 
 
-#### status
+#### status {#ffx_debug_limbo_status}
 
 query the status of the process limbo.
 
@@ -1922,7 +1922,7 @@ __Options__ | &nbsp;
 
 
 
-### symbol-index
+### symbol-index {#ffx_debug_symbol-index}
 
 manage symbol sources used by other debug commands
 
@@ -1939,10 +1939,10 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [add](#add) | add a path or url to the symbol index
-| [clean](#clean) | remove all non-existent paths
-| [list](#list) | show the content in symbol index
-| [remove](#remove) | remove a path from the symbol index
+| [add](#ffx_debug_symbol-index_add) | add a path or url to the symbol index
+| [clean](#ffx_debug_symbol-index_clean) | remove all non-existent paths
+| [list](#ffx_debug_symbol-index_list) | show the content in symbol index
+| [remove](#ffx_debug_symbol-index_remove) | remove a path from the symbol index
 
 
 
@@ -1955,7 +1955,7 @@ symbol files.</pre>
 
 
 
-#### add
+#### add {#ffx_debug_symbol-index_add}
 
 add a path or url to the symbol index
 
@@ -1989,7 +1989,7 @@ build directory.</pre>
 
 
 
-#### clean
+#### clean {#ffx_debug_symbol-index_clean}
 
 remove all non-existent paths
 
@@ -2016,7 +2016,7 @@ collection.</pre>
 
 
 
-#### list
+#### list {#ffx_debug_symbol-index_list}
 
 show the content in symbol index
 
@@ -2040,7 +2040,7 @@ __Options__ | &nbsp;
 
 
 
-#### remove
+#### remove {#ffx_debug_symbol-index_remove}
 
 remove a path from the symbol index
 
@@ -2070,7 +2070,7 @@ __Notes__
 
 
 
-### symbolize
+### symbolize {#ffx_debug_symbolize}
 
 symbolize backtraces in markup format
 
@@ -2095,7 +2095,7 @@ __Options__ | &nbsp;
 
 
 
-## doctor
+## doctor {#ffx_doctor}
 
 Run common checks for the ffx tool and host environment
 
@@ -2151,7 +2151,7 @@ the daemon, and restarts the daemon if there is no connection. The default
 
 
 
-## emu
+## emu {#ffx_emu}
 
 Start and manage Fuchsia emulators.
 
@@ -2168,11 +2168,11 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [console](#console) | \[EXPERIMENTAL] Connect to a running Fuchsia emulator's console.
-| [list](#list) | List running Fuchsia emulators.
-| [show](#show) | Show Fuchsia emulator details.
-| [start](#start) | Start the Fuchsia emulator.
-| [stop](#stop) | Shut down a running Fuchsia emulator.
+| [console](#ffx_emu_console) | \[EXPERIMENTAL] Connect to a running Fuchsia emulator's console.
+| [list](#ffx_emu_list) | List running Fuchsia emulators.
+| [show](#ffx_emu_show) | Show Fuchsia emulator details.
+| [start](#ffx_emu_start) | Start the Fuchsia emulator.
+| [stop](#ffx_emu_stop) | Shut down a running Fuchsia emulator.
 
 
 
@@ -2194,7 +2194,7 @@ https://fuchsia.dev/fuchsia-src/get-started/set_up_femu.</pre>
 
 
 
-### console
+### console {#ffx_emu_console}
 
 \[EXPERIMENTAL] Connect to a running Fuchsia emulator's console.
 
@@ -2227,7 +2227,7 @@ ffx emu console fuchsia-emulator --console-type serial</pre>
 
 
 
-### list
+### list {#ffx_emu_list}
 
 List running Fuchsia emulators.
 
@@ -2251,7 +2251,7 @@ __Options__ | &nbsp;
 
 
 
-### show
+### show {#ffx_emu_show}
 
 Show Fuchsia emulator details.
 
@@ -2279,7 +2279,7 @@ __Options__ | &nbsp;
 
 
 
-### start
+### start {#ffx_emu_start}
 
 Start the Fuchsia emulator.
 
@@ -2343,7 +2343,7 @@ for more information.</pre>
 
 
 
-### stop
+### stop {#ffx_emu_stop}
 
 Shut down a running Fuchsia emulator.
 
@@ -2385,7 +2385,7 @@ without the --persist flag.</pre>
 
 
 
-## net
+## net {#ffx_net}
 
 View and manage target network configuration
 
@@ -2403,17 +2403,17 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [dhcp](#dhcp) | commands for an interfaces dhcp client
-| [dhcpd](#dhcpd) | commands to control a dhcp server
-| [dns](#dns) | commands to control the dns resolver
-| [filter](#filter) | commands for configuring packet filtering
-| [filter-deprecated](#filter-deprecated) | commands for configuring packet filtering with the deprecated API
-| [if](#if) | commands for network interfaces
-| [log](#log) | commands for logging
-| [migration](#migration) | controls netstack selection for migration from netstack2 to netstack3
-| [neigh](#neigh) | commands for neighbor tables
-| [route](#route) | commands for routing tables
-| [rule](#rule) | commands for policy-based-routing rules
+| [dhcp](#ffx_net_dhcp) | commands for an interfaces dhcp client
+| [dhcpd](#ffx_net_dhcpd) | commands to control a dhcp server
+| [dns](#ffx_net_dns) | commands to control the dns resolver
+| [filter](#ffx_net_filter) | commands for configuring packet filtering
+| [filter-deprecated](#ffx_net_filter-deprecated) | commands for configuring packet filtering with the deprecated API
+| [if](#ffx_net_if) | commands for network interfaces
+| [log](#ffx_net_log) | commands for logging
+| [migration](#ffx_net_migration) | controls netstack selection for migration from netstack2 to netstack3
+| [neigh](#ffx_net_neigh) | commands for neighbor tables
+| [route](#ffx_net_route) | commands for routing tables
+| [rule](#ffx_net_rule) | commands for policy-based-routing rules
 
 
 
@@ -2422,7 +2422,7 @@ __Subcommands__ | &nbsp;
 
 
 
-### dhcp
+### dhcp {#ffx_net_dhcp}
 
 commands for an interfaces dhcp client
 
@@ -2439,8 +2439,8 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [start](#start) | starts a dhcp client on the interface
-| [stop](#stop) | stops the dhcp client on the interface
+| [start](#ffx_net_dhcp_start) | starts a dhcp client on the interface
+| [stop](#ffx_net_dhcp_stop) | stops the dhcp client on the interface
 
 
 
@@ -2449,7 +2449,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### start
+#### start {#ffx_net_dhcp_start}
 
 starts a dhcp client on the interface
 
@@ -2472,7 +2472,7 @@ __Options__ | &nbsp;
 
 
 
-#### stop
+#### stop {#ffx_net_dhcp_stop}
 
 stops the dhcp client on the interface
 
@@ -2495,7 +2495,7 @@ __Options__ | &nbsp;
 
 
 
-### dhcpd
+### dhcpd {#ffx_net_dhcpd}
 
 commands to control a dhcp server
 
@@ -2512,13 +2512,13 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [clear-leases](#clear-leases) | A primary command to clear the leases maintained by dhcpd.
-| [get](#get) | A primary command to retrieve the value of a DHCP option or server parameter.
-| [list](#list) | A primary command to list the values of all DHCP options or server parameters.
-| [reset](#reset) | A primary command to reset the values of all DHCP options or server parameters.
-| [set](#set) | A primary command to set the value of a DHCP option or server parameter.
-| [start](#start) | A primary command to start the DHCP server.
-| [stop](#stop) | A primary command to stop the DHCP server.
+| [clear-leases](#ffx_net_dhcpd_clear-leases) | A primary command to clear the leases maintained by dhcpd.
+| [get](#ffx_net_dhcpd_get) | A primary command to retrieve the value of a DHCP option or server parameter.
+| [list](#ffx_net_dhcpd_list) | A primary command to list the values of all DHCP options or server parameters.
+| [reset](#ffx_net_dhcpd_reset) | A primary command to reset the values of all DHCP options or server parameters.
+| [set](#ffx_net_dhcpd_set) | A primary command to set the value of a DHCP option or server parameter.
+| [start](#ffx_net_dhcpd_start) | A primary command to start the DHCP server.
+| [stop](#ffx_net_dhcpd_stop) | A primary command to stop the DHCP server.
 
 
 
@@ -2527,7 +2527,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### clear-leases
+#### clear-leases {#ffx_net_dhcpd_clear-leases}
 
 A primary command to clear the leases maintained by dhcpd.
 
@@ -2550,7 +2550,7 @@ __Options__ | &nbsp;
 
 
 
-#### get
+#### get {#ffx_net_dhcpd_get}
 
 A primary command to retrieve the value of a DHCP option or server parameter.
 
@@ -2567,8 +2567,8 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [option](#option) | A secondary command indicating a DHCP option argument.
-| [parameter](#parameter) | A secondary command indicating a server parameter argument.
+| [option](#ffx_net_dhcpd_get_option) | A secondary command indicating a DHCP option argument.
+| [parameter](#ffx_net_dhcpd_get_parameter) | A secondary command indicating a server parameter argument.
 
 
 
@@ -2577,7 +2577,7 @@ __Subcommands__ | &nbsp;
 
 
 
-##### option
+##### option {#ffx_net_dhcpd_get_option}
 
 A secondary command indicating a DHCP option argument.
 
@@ -2594,71 +2594,71 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [all-subnets-local](#all-subnets-local) | Flag indicating if all subnets of the connected network have the same MTU.
-| [arp-cache-timeout](#arp-cache-timeout) | Timeout for ARP cache entries.
-| [boot-file-size](#boot-file-size) | Size of the default boot image for the client.
-| [bootfile-name](#bootfile-name) | Bootfile name for the client.
-| [broadcast-address](#broadcast-address) | Broadcast address of the client's subnet.
-| [cookie-server](#cookie-server) | RFC 865 Cookie servers available to the client.
-| [default-finger-server](#default-finger-server) | Default Finger servers available to the client.
-| [default-ip-ttl](#default-ip-ttl) | Default time-to-live to use on outgoing IP datagrams.
-| [default-irc-server](#default-irc-server) | Default IRC servers available to the client.
-| [default-www-server](#default-www-server) | Default WWW servers available to the client.
-| [domain-name](#domain-name) | Domain name of the client.
-| [domain-name-server](#domain-name-server) | Domain Name System servers available to the client.
-| [ethernet-encapsulation](#ethernet-encapsulation) | Flag specifying whether the client should use Ethernet v2 or IEEE 802.3 encapsulation.
-| [extensions-path](#extensions-path) | Path name to a TFTP-retrievable file containing vendor-extension information.
-| [host-name](#host-name) | Name of the client.
-| [impress-server](#impress-server) | Imagen Impress servers available to the client.
-| [interface-mtu](#interface-mtu) | MTU for the client's interface.
-| [ip-forwarding](#ip-forwarding) | Flag enabling/disabling IP layer packet forwarding.
-| [log-server](#log-server) | MIT-LCS UDP Log servers available to the client.
-| [lpr-server](#lpr-server) | RFC 1179 Line Printer servers available to the client.
-| [mask-supplier](#mask-supplier) | Flag indicating whether the client should respond to subnet mask discovery requests via ICMP.
-| [max-datagram-reassembly-size](#max-datagram-reassembly-size) | Maximum sized datagram that the client should be able to reassemble.
-| [max-message-size](#max-message-size) | Maximum length of a DHCP message that the participant is willing to accept.
-| [merit-dump-file](#merit-dump-file) | Path name of a core dump file.
-| [mobile-ip-home-agent](#mobile-ip-home-agent) | Mobile IP home agents available to the client.
-| [name-server](#name-server) | IEN 116 Name servers available to the client.
-| [net-bios-over-tcpip-distribution-server](#net-bios-over-tcpip-distribution-server) | NetBIOS datagram distribution servers available to the client.
-| [net-bios-over-tcpip-name-server](#net-bios-over-tcpip-name-server) | NetBIOS name servers available to the client.
-| [net-bios-over-tcpip-node-type](#net-bios-over-tcpip-node-type) | The NetBIOS node type which should be used by the client.
-| [net-bios-over-tcpip-scope](#net-bios-over-tcpip-scope) | NetBIOS scope parameter for the client.
-| [network-information-servers](#network-information-servers) | Network Information Service servers available to the client.
-| [network-information-service-domain](#network-information-service-domain) | Name of the client's Network Information Service domain.
-| [network-information-service-plus-domain](#network-information-service-plus-domain) | Network Information System+ domain name.
-| [network-information-service-plus-servers](#network-information-service-plus-servers) | Network Information System+ servers available to the client.
-| [network-time-protocol-servers](#network-time-protocol-servers) | Network Time Protocol servers available to the client.
-| [nntp-server](#nntp-server) | NNTP servers available to the client.
-| [non-local-source-routing](#non-local-source-routing) | Flag enabling/disabling forwarding of IP packets with non-local source routes.
-| [path-mtu-aging-timeout](#path-mtu-aging-timeout) | Timeout to use when aging Path MTU values.
-| [path-mtu-plateau-table](#path-mtu-plateau-table) | Table of MTU sizes for Path MTU Discovery.
-| [perform-mask-discovery](#perform-mask-discovery) | Flag indicating whether the client should perform subnet mask discovery via ICMP.
-| [perform-router-discovery](#perform-router-discovery) | Flag indicating whether the client should solicit routers using Router Discovery.
-| [policy-filter](#policy-filter) | Policy filters for non-local source routing.
-| [pop3-server](#pop3-server) | POP3 servers available to the client.
-| [rebinding-time-value](#rebinding-time-value) | Time interval from address assignment at which the client transitions to a Rebinding state.
-| [renewal-time-value](#renewal-time-value) | Time interval from address assignment at which the client transitions to a Renewing state.
-| [resource-location-server](#resource-location-server) | RFC 887 Resource Location servers available to the client.
-| [root-path](#root-path) | Path name to a TFTP-retrievable file containing vendor-extension information.
-| [router](#router) | The routers within a client's subnet.
-| [router-solicitation-address](#router-solicitation-address) | Destination address for Router Solicitation requests.
-| [smtp-server](#smtp-server) | SMTP servers available to the client.
-| [static-route](#static-route) | Static Routes which the client should put in its routing cache.
-| [stda-server](#stda-server) | StreetTalk Directory Assistance servers available to the client.
-| [street-talk-server](#street-talk-server) | StreetTalk servers available to the client.
-| [subnet-mask](#subnet-mask) | The client's subnet mask.
-| [swap-server](#swap-server) | Address of the client's swap server.
-| [tcp-default-ttl](#tcp-default-ttl) | Default time-to-live for outgoing TCP segments.
-| [tcp-keepalive-garbage](#tcp-keepalive-garbage) | Flag specifying whether the client should send TCP keepalive messages with an octet of garbage.
-| [tcp-keepalive-interval](#tcp-keepalive-interval) | Interval the client should wait before sending a TCP keepalive message.
-| [tftp-server-name](#tftp-server-name) | TFTP server available to the client.
-| [time-offset](#time-offset) | The client's offset from UTC.
-| [time-server](#time-server) | Time Protocol servers available to the client.
-| [trailer-encapsulation](#trailer-encapsulation) | Flag specifying whether the client should negotiate the use of trailers in ARP.
-| [vendor-specific-information](#vendor-specific-information) | Option for exchanging vendor-specific information between the DHCP client and DHCP server.
-| [x-window-system-display-manager](#x-window-system-display-manager) | X window System Display Manager systems available to the client.
-| [x-window-system-font-server](#x-window-system-font-server) | X Window System Font servers available to the client.
+| [all-subnets-local](#ffx_net_dhcpd_get_option_all-subnets-local) | Flag indicating if all subnets of the connected network have the same MTU.
+| [arp-cache-timeout](#ffx_net_dhcpd_get_option_arp-cache-timeout) | Timeout for ARP cache entries.
+| [boot-file-size](#ffx_net_dhcpd_get_option_boot-file-size) | Size of the default boot image for the client.
+| [bootfile-name](#ffx_net_dhcpd_get_option_bootfile-name) | Bootfile name for the client.
+| [broadcast-address](#ffx_net_dhcpd_get_option_broadcast-address) | Broadcast address of the client's subnet.
+| [cookie-server](#ffx_net_dhcpd_get_option_cookie-server) | RFC 865 Cookie servers available to the client.
+| [default-finger-server](#ffx_net_dhcpd_get_option_default-finger-server) | Default Finger servers available to the client.
+| [default-ip-ttl](#ffx_net_dhcpd_get_option_default-ip-ttl) | Default time-to-live to use on outgoing IP datagrams.
+| [default-irc-server](#ffx_net_dhcpd_get_option_default-irc-server) | Default IRC servers available to the client.
+| [default-www-server](#ffx_net_dhcpd_get_option_default-www-server) | Default WWW servers available to the client.
+| [domain-name](#ffx_net_dhcpd_get_option_domain-name) | Domain name of the client.
+| [domain-name-server](#ffx_net_dhcpd_get_option_domain-name-server) | Domain Name System servers available to the client.
+| [ethernet-encapsulation](#ffx_net_dhcpd_get_option_ethernet-encapsulation) | Flag specifying whether the client should use Ethernet v2 or IEEE 802.3 encapsulation.
+| [extensions-path](#ffx_net_dhcpd_get_option_extensions-path) | Path name to a TFTP-retrievable file containing vendor-extension information.
+| [host-name](#ffx_net_dhcpd_get_option_host-name) | Name of the client.
+| [impress-server](#ffx_net_dhcpd_get_option_impress-server) | Imagen Impress servers available to the client.
+| [interface-mtu](#ffx_net_dhcpd_get_option_interface-mtu) | MTU for the client's interface.
+| [ip-forwarding](#ffx_net_dhcpd_get_option_ip-forwarding) | Flag enabling/disabling IP layer packet forwarding.
+| [log-server](#ffx_net_dhcpd_get_option_log-server) | MIT-LCS UDP Log servers available to the client.
+| [lpr-server](#ffx_net_dhcpd_get_option_lpr-server) | RFC 1179 Line Printer servers available to the client.
+| [mask-supplier](#ffx_net_dhcpd_get_option_mask-supplier) | Flag indicating whether the client should respond to subnet mask discovery requests via ICMP.
+| [max-datagram-reassembly-size](#ffx_net_dhcpd_get_option_max-datagram-reassembly-size) | Maximum sized datagram that the client should be able to reassemble.
+| [max-message-size](#ffx_net_dhcpd_get_option_max-message-size) | Maximum length of a DHCP message that the participant is willing to accept.
+| [merit-dump-file](#ffx_net_dhcpd_get_option_merit-dump-file) | Path name of a core dump file.
+| [mobile-ip-home-agent](#ffx_net_dhcpd_get_option_mobile-ip-home-agent) | Mobile IP home agents available to the client.
+| [name-server](#ffx_net_dhcpd_get_option_name-server) | IEN 116 Name servers available to the client.
+| [net-bios-over-tcpip-distribution-server](#ffx_net_dhcpd_get_option_net-bios-over-tcpip-distribution-server) | NetBIOS datagram distribution servers available to the client.
+| [net-bios-over-tcpip-name-server](#ffx_net_dhcpd_get_option_net-bios-over-tcpip-name-server) | NetBIOS name servers available to the client.
+| [net-bios-over-tcpip-node-type](#ffx_net_dhcpd_get_option_net-bios-over-tcpip-node-type) | The NetBIOS node type which should be used by the client.
+| [net-bios-over-tcpip-scope](#ffx_net_dhcpd_get_option_net-bios-over-tcpip-scope) | NetBIOS scope parameter for the client.
+| [network-information-servers](#ffx_net_dhcpd_get_option_network-information-servers) | Network Information Service servers available to the client.
+| [network-information-service-domain](#ffx_net_dhcpd_get_option_network-information-service-domain) | Name of the client's Network Information Service domain.
+| [network-information-service-plus-domain](#ffx_net_dhcpd_get_option_network-information-service-plus-domain) | Network Information System+ domain name.
+| [network-information-service-plus-servers](#ffx_net_dhcpd_get_option_network-information-service-plus-servers) | Network Information System+ servers available to the client.
+| [network-time-protocol-servers](#ffx_net_dhcpd_get_option_network-time-protocol-servers) | Network Time Protocol servers available to the client.
+| [nntp-server](#ffx_net_dhcpd_get_option_nntp-server) | NNTP servers available to the client.
+| [non-local-source-routing](#ffx_net_dhcpd_get_option_non-local-source-routing) | Flag enabling/disabling forwarding of IP packets with non-local source routes.
+| [path-mtu-aging-timeout](#ffx_net_dhcpd_get_option_path-mtu-aging-timeout) | Timeout to use when aging Path MTU values.
+| [path-mtu-plateau-table](#ffx_net_dhcpd_get_option_path-mtu-plateau-table) | Table of MTU sizes for Path MTU Discovery.
+| [perform-mask-discovery](#ffx_net_dhcpd_get_option_perform-mask-discovery) | Flag indicating whether the client should perform subnet mask discovery via ICMP.
+| [perform-router-discovery](#ffx_net_dhcpd_get_option_perform-router-discovery) | Flag indicating whether the client should solicit routers using Router Discovery.
+| [policy-filter](#ffx_net_dhcpd_get_option_policy-filter) | Policy filters for non-local source routing.
+| [pop3-server](#ffx_net_dhcpd_get_option_pop3-server) | POP3 servers available to the client.
+| [rebinding-time-value](#ffx_net_dhcpd_get_option_rebinding-time-value) | Time interval from address assignment at which the client transitions to a Rebinding state.
+| [renewal-time-value](#ffx_net_dhcpd_get_option_renewal-time-value) | Time interval from address assignment at which the client transitions to a Renewing state.
+| [resource-location-server](#ffx_net_dhcpd_get_option_resource-location-server) | RFC 887 Resource Location servers available to the client.
+| [root-path](#ffx_net_dhcpd_get_option_root-path) | Path name to a TFTP-retrievable file containing vendor-extension information.
+| [router](#ffx_net_dhcpd_get_option_router) | The routers within a client's subnet.
+| [router-solicitation-address](#ffx_net_dhcpd_get_option_router-solicitation-address) | Destination address for Router Solicitation requests.
+| [smtp-server](#ffx_net_dhcpd_get_option_smtp-server) | SMTP servers available to the client.
+| [static-route](#ffx_net_dhcpd_get_option_static-route) | Static Routes which the client should put in its routing cache.
+| [stda-server](#ffx_net_dhcpd_get_option_stda-server) | StreetTalk Directory Assistance servers available to the client.
+| [street-talk-server](#ffx_net_dhcpd_get_option_street-talk-server) | StreetTalk servers available to the client.
+| [subnet-mask](#ffx_net_dhcpd_get_option_subnet-mask) | The client's subnet mask.
+| [swap-server](#ffx_net_dhcpd_get_option_swap-server) | Address of the client's swap server.
+| [tcp-default-ttl](#ffx_net_dhcpd_get_option_tcp-default-ttl) | Default time-to-live for outgoing TCP segments.
+| [tcp-keepalive-garbage](#ffx_net_dhcpd_get_option_tcp-keepalive-garbage) | Flag specifying whether the client should send TCP keepalive messages with an octet of garbage.
+| [tcp-keepalive-interval](#ffx_net_dhcpd_get_option_tcp-keepalive-interval) | Interval the client should wait before sending a TCP keepalive message.
+| [tftp-server-name](#ffx_net_dhcpd_get_option_tftp-server-name) | TFTP server available to the client.
+| [time-offset](#ffx_net_dhcpd_get_option_time-offset) | The client's offset from UTC.
+| [time-server](#ffx_net_dhcpd_get_option_time-server) | Time Protocol servers available to the client.
+| [trailer-encapsulation](#ffx_net_dhcpd_get_option_trailer-encapsulation) | Flag specifying whether the client should negotiate the use of trailers in ARP.
+| [vendor-specific-information](#ffx_net_dhcpd_get_option_vendor-specific-information) | Option for exchanging vendor-specific information between the DHCP client and DHCP server.
+| [x-window-system-display-manager](#ffx_net_dhcpd_get_option_x-window-system-display-manager) | X window System Display Manager systems available to the client.
+| [x-window-system-font-server](#ffx_net_dhcpd_get_option_x-window-system-font-server) | X Window System Font servers available to the client.
 
 
 
@@ -2667,7 +2667,7 @@ __Subcommands__ | &nbsp;
 
 
 
-###### all-subnets-local
+###### all-subnets-local {#ffx_net_dhcpd_get_option_all-subnets-local}
 
 Flag indicating if all subnets of the connected network have the same MTU.
 
@@ -2691,7 +2691,7 @@ __Options__ | &nbsp;
 
 
 
-###### arp-cache-timeout
+###### arp-cache-timeout {#ffx_net_dhcpd_get_option_arp-cache-timeout}
 
 Timeout for ARP cache entries.
 
@@ -2715,7 +2715,7 @@ __Options__ | &nbsp;
 
 
 
-###### boot-file-size
+###### boot-file-size {#ffx_net_dhcpd_get_option_boot-file-size}
 
 Size of the default boot image for the client.
 
@@ -2739,7 +2739,7 @@ __Options__ | &nbsp;
 
 
 
-###### bootfile-name
+###### bootfile-name {#ffx_net_dhcpd_get_option_bootfile-name}
 
 Bootfile name for the client.
 
@@ -2763,7 +2763,7 @@ __Options__ | &nbsp;
 
 
 
-###### broadcast-address
+###### broadcast-address {#ffx_net_dhcpd_get_option_broadcast-address}
 
 Broadcast address of the client's subnet.
 
@@ -2787,7 +2787,7 @@ __Options__ | &nbsp;
 
 
 
-###### cookie-server
+###### cookie-server {#ffx_net_dhcpd_get_option_cookie-server}
 
 RFC 865 Cookie servers available to the client.
 
@@ -2811,7 +2811,7 @@ __Options__ | &nbsp;
 
 
 
-###### default-finger-server
+###### default-finger-server {#ffx_net_dhcpd_get_option_default-finger-server}
 
 Default Finger servers available to the client.
 
@@ -2835,7 +2835,7 @@ __Options__ | &nbsp;
 
 
 
-###### default-ip-ttl
+###### default-ip-ttl {#ffx_net_dhcpd_get_option_default-ip-ttl}
 
 Default time-to-live to use on outgoing IP datagrams.
 
@@ -2859,7 +2859,7 @@ __Options__ | &nbsp;
 
 
 
-###### default-irc-server
+###### default-irc-server {#ffx_net_dhcpd_get_option_default-irc-server}
 
 Default IRC servers available to the client.
 
@@ -2883,7 +2883,7 @@ __Options__ | &nbsp;
 
 
 
-###### default-www-server
+###### default-www-server {#ffx_net_dhcpd_get_option_default-www-server}
 
 Default WWW servers available to the client.
 
@@ -2907,7 +2907,7 @@ __Options__ | &nbsp;
 
 
 
-###### domain-name
+###### domain-name {#ffx_net_dhcpd_get_option_domain-name}
 
 Domain name of the client.
 
@@ -2931,7 +2931,7 @@ __Options__ | &nbsp;
 
 
 
-###### domain-name-server
+###### domain-name-server {#ffx_net_dhcpd_get_option_domain-name-server}
 
 Domain Name System servers available to the client.
 
@@ -2955,7 +2955,7 @@ __Options__ | &nbsp;
 
 
 
-###### ethernet-encapsulation
+###### ethernet-encapsulation {#ffx_net_dhcpd_get_option_ethernet-encapsulation}
 
 Flag specifying whether the client should use Ethernet v2 or IEEE 802.3 encapsulation.
 
@@ -2979,7 +2979,7 @@ __Options__ | &nbsp;
 
 
 
-###### extensions-path
+###### extensions-path {#ffx_net_dhcpd_get_option_extensions-path}
 
 Path name to a TFTP-retrievable file containing vendor-extension information.
 
@@ -3003,7 +3003,7 @@ __Options__ | &nbsp;
 
 
 
-###### host-name
+###### host-name {#ffx_net_dhcpd_get_option_host-name}
 
 Name of the client.
 
@@ -3027,7 +3027,7 @@ __Options__ | &nbsp;
 
 
 
-###### impress-server
+###### impress-server {#ffx_net_dhcpd_get_option_impress-server}
 
 Imagen Impress servers available to the client.
 
@@ -3051,7 +3051,7 @@ __Options__ | &nbsp;
 
 
 
-###### interface-mtu
+###### interface-mtu {#ffx_net_dhcpd_get_option_interface-mtu}
 
 MTU for the client's interface.
 
@@ -3075,7 +3075,7 @@ __Options__ | &nbsp;
 
 
 
-###### ip-forwarding
+###### ip-forwarding {#ffx_net_dhcpd_get_option_ip-forwarding}
 
 Flag enabling/disabling IP layer packet forwarding.
 
@@ -3099,7 +3099,7 @@ __Options__ | &nbsp;
 
 
 
-###### log-server
+###### log-server {#ffx_net_dhcpd_get_option_log-server}
 
 MIT-LCS UDP Log servers available to the client.
 
@@ -3123,7 +3123,7 @@ __Options__ | &nbsp;
 
 
 
-###### lpr-server
+###### lpr-server {#ffx_net_dhcpd_get_option_lpr-server}
 
 RFC 1179 Line Printer servers available to the client.
 
@@ -3147,7 +3147,7 @@ __Options__ | &nbsp;
 
 
 
-###### mask-supplier
+###### mask-supplier {#ffx_net_dhcpd_get_option_mask-supplier}
 
 Flag indicating whether the client should respond to subnet mask discovery requests via ICMP.
 
@@ -3171,7 +3171,7 @@ __Options__ | &nbsp;
 
 
 
-###### max-datagram-reassembly-size
+###### max-datagram-reassembly-size {#ffx_net_dhcpd_get_option_max-datagram-reassembly-size}
 
 Maximum sized datagram that the client should be able to reassemble.
 
@@ -3195,7 +3195,7 @@ __Options__ | &nbsp;
 
 
 
-###### max-message-size
+###### max-message-size {#ffx_net_dhcpd_get_option_max-message-size}
 
 Maximum length of a DHCP message that the participant is willing to accept.
 
@@ -3219,7 +3219,7 @@ __Options__ | &nbsp;
 
 
 
-###### merit-dump-file
+###### merit-dump-file {#ffx_net_dhcpd_get_option_merit-dump-file}
 
 Path name of a core dump file.
 
@@ -3243,7 +3243,7 @@ __Options__ | &nbsp;
 
 
 
-###### mobile-ip-home-agent
+###### mobile-ip-home-agent {#ffx_net_dhcpd_get_option_mobile-ip-home-agent}
 
 Mobile IP home agents available to the client.
 
@@ -3267,7 +3267,7 @@ __Options__ | &nbsp;
 
 
 
-###### name-server
+###### name-server {#ffx_net_dhcpd_get_option_name-server}
 
 IEN 116 Name servers available to the client.
 
@@ -3291,7 +3291,7 @@ __Options__ | &nbsp;
 
 
 
-###### net-bios-over-tcpip-distribution-server
+###### net-bios-over-tcpip-distribution-server {#ffx_net_dhcpd_get_option_net-bios-over-tcpip-distribution-server}
 
 NetBIOS datagram distribution servers available to the client.
 
@@ -3315,7 +3315,7 @@ __Options__ | &nbsp;
 
 
 
-###### net-bios-over-tcpip-name-server
+###### net-bios-over-tcpip-name-server {#ffx_net_dhcpd_get_option_net-bios-over-tcpip-name-server}
 
 NetBIOS name servers available to the client.
 
@@ -3339,7 +3339,7 @@ __Options__ | &nbsp;
 
 
 
-###### net-bios-over-tcpip-node-type
+###### net-bios-over-tcpip-node-type {#ffx_net_dhcpd_get_option_net-bios-over-tcpip-node-type}
 
 The NetBIOS node type which should be used by the client.
 
@@ -3356,10 +3356,10 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [b-node](#b-node) | A B node type.
-| [h-node](#h-node) | A H node type.
-| [m-node](#m-node) | A M node type.
-| [p-node](#p-node) | A P node type.
+| [b-node](#ffx_net_dhcpd_get_option_net-bios-over-tcpip-node-type_b-node) | A B node type.
+| [h-node](#ffx_net_dhcpd_get_option_net-bios-over-tcpip-node-type_h-node) | A H node type.
+| [m-node](#ffx_net_dhcpd_get_option_net-bios-over-tcpip-node-type_m-node) | A M node type.
+| [p-node](#ffx_net_dhcpd_get_option_net-bios-over-tcpip-node-type_p-node) | A P node type.
 
 
 
@@ -3368,7 +3368,7 @@ __Subcommands__ | &nbsp;
 
 
 
-####### b-node
+####### b-node {#ffx_net_dhcpd_get_option_net-bios-over-tcpip-node-type_b-node}
 
 A B node type.
 
@@ -3391,7 +3391,7 @@ __Options__ | &nbsp;
 
 
 
-####### h-node
+####### h-node {#ffx_net_dhcpd_get_option_net-bios-over-tcpip-node-type_h-node}
 
 A H node type.
 
@@ -3414,7 +3414,7 @@ __Options__ | &nbsp;
 
 
 
-####### m-node
+####### m-node {#ffx_net_dhcpd_get_option_net-bios-over-tcpip-node-type_m-node}
 
 A M node type.
 
@@ -3437,7 +3437,7 @@ __Options__ | &nbsp;
 
 
 
-####### p-node
+####### p-node {#ffx_net_dhcpd_get_option_net-bios-over-tcpip-node-type_p-node}
 
 A P node type.
 
@@ -3460,7 +3460,7 @@ __Options__ | &nbsp;
 
 
 
-###### net-bios-over-tcpip-scope
+###### net-bios-over-tcpip-scope {#ffx_net_dhcpd_get_option_net-bios-over-tcpip-scope}
 
 NetBIOS scope parameter for the client.
 
@@ -3484,7 +3484,7 @@ __Options__ | &nbsp;
 
 
 
-###### network-information-servers
+###### network-information-servers {#ffx_net_dhcpd_get_option_network-information-servers}
 
 Network Information Service servers available to the client.
 
@@ -3508,7 +3508,7 @@ __Options__ | &nbsp;
 
 
 
-###### network-information-service-domain
+###### network-information-service-domain {#ffx_net_dhcpd_get_option_network-information-service-domain}
 
 Name of the client's Network Information Service domain.
 
@@ -3532,7 +3532,7 @@ __Options__ | &nbsp;
 
 
 
-###### network-information-service-plus-domain
+###### network-information-service-plus-domain {#ffx_net_dhcpd_get_option_network-information-service-plus-domain}
 
 Network Information System+ domain name.
 
@@ -3556,7 +3556,7 @@ __Options__ | &nbsp;
 
 
 
-###### network-information-service-plus-servers
+###### network-information-service-plus-servers {#ffx_net_dhcpd_get_option_network-information-service-plus-servers}
 
 Network Information System+ servers available to the client.
 
@@ -3580,7 +3580,7 @@ __Options__ | &nbsp;
 
 
 
-###### network-time-protocol-servers
+###### network-time-protocol-servers {#ffx_net_dhcpd_get_option_network-time-protocol-servers}
 
 Network Time Protocol servers available to the client.
 
@@ -3604,7 +3604,7 @@ __Options__ | &nbsp;
 
 
 
-###### nntp-server
+###### nntp-server {#ffx_net_dhcpd_get_option_nntp-server}
 
 NNTP servers available to the client.
 
@@ -3628,7 +3628,7 @@ __Options__ | &nbsp;
 
 
 
-###### non-local-source-routing
+###### non-local-source-routing {#ffx_net_dhcpd_get_option_non-local-source-routing}
 
 Flag enabling/disabling forwarding of IP packets with non-local source routes.
 
@@ -3652,7 +3652,7 @@ __Options__ | &nbsp;
 
 
 
-###### path-mtu-aging-timeout
+###### path-mtu-aging-timeout {#ffx_net_dhcpd_get_option_path-mtu-aging-timeout}
 
 Timeout to use when aging Path MTU values.
 
@@ -3676,7 +3676,7 @@ __Options__ | &nbsp;
 
 
 
-###### path-mtu-plateau-table
+###### path-mtu-plateau-table {#ffx_net_dhcpd_get_option_path-mtu-plateau-table}
 
 Table of MTU sizes for Path MTU Discovery.
 
@@ -3700,7 +3700,7 @@ __Options__ | &nbsp;
 
 
 
-###### perform-mask-discovery
+###### perform-mask-discovery {#ffx_net_dhcpd_get_option_perform-mask-discovery}
 
 Flag indicating whether the client should perform subnet mask discovery via ICMP.
 
@@ -3724,7 +3724,7 @@ __Options__ | &nbsp;
 
 
 
-###### perform-router-discovery
+###### perform-router-discovery {#ffx_net_dhcpd_get_option_perform-router-discovery}
 
 Flag indicating whether the client should solicit routers using Router Discovery.
 
@@ -3748,7 +3748,7 @@ __Options__ | &nbsp;
 
 
 
-###### policy-filter
+###### policy-filter {#ffx_net_dhcpd_get_option_policy-filter}
 
 Policy filters for non-local source routing.
 
@@ -3772,7 +3772,7 @@ __Options__ | &nbsp;
 
 
 
-###### pop3-server
+###### pop3-server {#ffx_net_dhcpd_get_option_pop3-server}
 
 POP3 servers available to the client.
 
@@ -3796,7 +3796,7 @@ __Options__ | &nbsp;
 
 
 
-###### rebinding-time-value
+###### rebinding-time-value {#ffx_net_dhcpd_get_option_rebinding-time-value}
 
 Time interval from address assignment at which the client transitions to a Rebinding state.
 
@@ -3820,7 +3820,7 @@ __Options__ | &nbsp;
 
 
 
-###### renewal-time-value
+###### renewal-time-value {#ffx_net_dhcpd_get_option_renewal-time-value}
 
 Time interval from address assignment at which the client transitions to a Renewing state.
 
@@ -3844,7 +3844,7 @@ __Options__ | &nbsp;
 
 
 
-###### resource-location-server
+###### resource-location-server {#ffx_net_dhcpd_get_option_resource-location-server}
 
 RFC 887 Resource Location servers available to the client.
 
@@ -3868,7 +3868,7 @@ __Options__ | &nbsp;
 
 
 
-###### root-path
+###### root-path {#ffx_net_dhcpd_get_option_root-path}
 
 Path name to a TFTP-retrievable file containing vendor-extension information.
 
@@ -3892,7 +3892,7 @@ __Options__ | &nbsp;
 
 
 
-###### router
+###### router {#ffx_net_dhcpd_get_option_router}
 
 The routers within a client's subnet.
 
@@ -3916,7 +3916,7 @@ __Options__ | &nbsp;
 
 
 
-###### router-solicitation-address
+###### router-solicitation-address {#ffx_net_dhcpd_get_option_router-solicitation-address}
 
 Destination address for Router Solicitation requests.
 
@@ -3940,7 +3940,7 @@ __Options__ | &nbsp;
 
 
 
-###### smtp-server
+###### smtp-server {#ffx_net_dhcpd_get_option_smtp-server}
 
 SMTP servers available to the client.
 
@@ -3964,7 +3964,7 @@ __Options__ | &nbsp;
 
 
 
-###### static-route
+###### static-route {#ffx_net_dhcpd_get_option_static-route}
 
 Static Routes which the client should put in its routing cache.
 
@@ -3988,7 +3988,7 @@ __Options__ | &nbsp;
 
 
 
-###### stda-server
+###### stda-server {#ffx_net_dhcpd_get_option_stda-server}
 
 StreetTalk Directory Assistance servers available to the client.
 
@@ -4012,7 +4012,7 @@ __Options__ | &nbsp;
 
 
 
-###### street-talk-server
+###### street-talk-server {#ffx_net_dhcpd_get_option_street-talk-server}
 
 StreetTalk servers available to the client.
 
@@ -4036,7 +4036,7 @@ __Options__ | &nbsp;
 
 
 
-###### subnet-mask
+###### subnet-mask {#ffx_net_dhcpd_get_option_subnet-mask}
 
 The client's subnet mask.
 
@@ -4060,7 +4060,7 @@ __Options__ | &nbsp;
 
 
 
-###### swap-server
+###### swap-server {#ffx_net_dhcpd_get_option_swap-server}
 
 Address of the client's swap server.
 
@@ -4084,7 +4084,7 @@ __Options__ | &nbsp;
 
 
 
-###### tcp-default-ttl
+###### tcp-default-ttl {#ffx_net_dhcpd_get_option_tcp-default-ttl}
 
 Default time-to-live for outgoing TCP segments.
 
@@ -4108,7 +4108,7 @@ __Options__ | &nbsp;
 
 
 
-###### tcp-keepalive-garbage
+###### tcp-keepalive-garbage {#ffx_net_dhcpd_get_option_tcp-keepalive-garbage}
 
 Flag specifying whether the client should send TCP keepalive messages with an octet of garbage.
 
@@ -4132,7 +4132,7 @@ __Options__ | &nbsp;
 
 
 
-###### tcp-keepalive-interval
+###### tcp-keepalive-interval {#ffx_net_dhcpd_get_option_tcp-keepalive-interval}
 
 Interval the client should wait before sending a TCP keepalive message.
 
@@ -4156,7 +4156,7 @@ __Options__ | &nbsp;
 
 
 
-###### tftp-server-name
+###### tftp-server-name {#ffx_net_dhcpd_get_option_tftp-server-name}
 
 TFTP server available to the client.
 
@@ -4180,7 +4180,7 @@ __Options__ | &nbsp;
 
 
 
-###### time-offset
+###### time-offset {#ffx_net_dhcpd_get_option_time-offset}
 
 The client's offset from UTC.
 
@@ -4204,7 +4204,7 @@ __Options__ | &nbsp;
 
 
 
-###### time-server
+###### time-server {#ffx_net_dhcpd_get_option_time-server}
 
 Time Protocol servers available to the client.
 
@@ -4228,7 +4228,7 @@ __Options__ | &nbsp;
 
 
 
-###### trailer-encapsulation
+###### trailer-encapsulation {#ffx_net_dhcpd_get_option_trailer-encapsulation}
 
 Flag specifying whether the client should negotiate the use of trailers in ARP.
 
@@ -4252,7 +4252,7 @@ __Options__ | &nbsp;
 
 
 
-###### vendor-specific-information
+###### vendor-specific-information {#ffx_net_dhcpd_get_option_vendor-specific-information}
 
 Option for exchanging vendor-specific information between the DHCP client and DHCP server.
 
@@ -4276,7 +4276,7 @@ __Options__ | &nbsp;
 
 
 
-###### x-window-system-display-manager
+###### x-window-system-display-manager {#ffx_net_dhcpd_get_option_x-window-system-display-manager}
 
 X window System Display Manager systems available to the client.
 
@@ -4300,7 +4300,7 @@ __Options__ | &nbsp;
 
 
 
-###### x-window-system-font-server
+###### x-window-system-font-server {#ffx_net_dhcpd_get_option_x-window-system-font-server}
 
 X Window System Font servers available to the client.
 
@@ -4324,7 +4324,7 @@ __Options__ | &nbsp;
 
 
 
-##### parameter
+##### parameter {#ffx_net_dhcpd_get_parameter}
 
 A secondary command indicating a server parameter argument.
 
@@ -4341,13 +4341,13 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [address-pool](#address-pool) | The pool of addresses which the DHCP server manages.
-| [arp-probe](#arp-probe) | Enables server behavior where the server ARPs an IP address prior to issuing it in a lease.
-| [bound-device-names](#bound-device-names) | The names of the network devices on which the server will listen.
-| [ip-addrs](#ip-addrs) | The IPv4 addresses to which the server is bound.
-| [lease-length](#lease-length) | The duration of leases offered by the server.
-| [permitted-macs](#permitted-macs) | The client MAC addresses which the server will issue leases to.
-| [statically-assigned-addrs](#statically-assigned-addrs) | Addresses in the AddressPool which will only be leased to specified clients. Assigned addresses will be paired with hosts in order, e.g. hosts (A, B, C) and addresses (1, 2, 3) pair as ((A, 1), (B, 2), (C, 3)).
+| [address-pool](#ffx_net_dhcpd_get_parameter_address-pool) | The pool of addresses which the DHCP server manages.
+| [arp-probe](#ffx_net_dhcpd_get_parameter_arp-probe) | Enables server behavior where the server ARPs an IP address prior to issuing it in a lease.
+| [bound-device-names](#ffx_net_dhcpd_get_parameter_bound-device-names) | The names of the network devices on which the server will listen.
+| [ip-addrs](#ffx_net_dhcpd_get_parameter_ip-addrs) | The IPv4 addresses to which the server is bound.
+| [lease-length](#ffx_net_dhcpd_get_parameter_lease-length) | The duration of leases offered by the server.
+| [permitted-macs](#ffx_net_dhcpd_get_parameter_permitted-macs) | The client MAC addresses which the server will issue leases to.
+| [statically-assigned-addrs](#ffx_net_dhcpd_get_parameter_statically-assigned-addrs) | Addresses in the AddressPool which will only be leased to specified clients. Assigned addresses will be paired with hosts in order, e.g. hosts (A, B, C) and addresses (1, 2, 3) pair as ((A, 1), (B, 2), (C, 3)).
 
 
 
@@ -4356,7 +4356,7 @@ __Subcommands__ | &nbsp;
 
 
 
-###### address-pool
+###### address-pool {#ffx_net_dhcpd_get_parameter_address-pool}
 
 The pool of addresses which the DHCP server manages.
 
@@ -4382,7 +4382,7 @@ __Options__ | &nbsp;
 
 
 
-###### arp-probe
+###### arp-probe {#ffx_net_dhcpd_get_parameter_arp-probe}
 
 Enables server behavior where the server ARPs an IP address prior to issuing it in a lease.
 
@@ -4406,7 +4406,7 @@ __Options__ | &nbsp;
 
 
 
-###### bound-device-names
+###### bound-device-names {#ffx_net_dhcpd_get_parameter_bound-device-names}
 
 The names of the network devices on which the server will listen.
 
@@ -4429,7 +4429,7 @@ __Options__ | &nbsp;
 
 
 
-###### ip-addrs
+###### ip-addrs {#ffx_net_dhcpd_get_parameter_ip-addrs}
 
 The IPv4 addresses to which the server is bound.
 
@@ -4453,7 +4453,7 @@ __Options__ | &nbsp;
 
 
 
-###### lease-length
+###### lease-length {#ffx_net_dhcpd_get_parameter_lease-length}
 
 The duration of leases offered by the server.
 
@@ -4478,7 +4478,7 @@ __Options__ | &nbsp;
 
 
 
-###### permitted-macs
+###### permitted-macs {#ffx_net_dhcpd_get_parameter_permitted-macs}
 
 The client MAC addresses which the server will issue leases to.
 
@@ -4502,7 +4502,7 @@ __Options__ | &nbsp;
 
 
 
-###### statically-assigned-addrs
+###### statically-assigned-addrs {#ffx_net_dhcpd_get_parameter_statically-assigned-addrs}
 
 Addresses in the AddressPool which will only be leased to specified clients. Assigned addresses will be paired with hosts in order, e.g. hosts (A, B, C) and addresses (1, 2, 3) pair as ((A, 1), (B, 2), (C, 3)).
 
@@ -4527,7 +4527,7 @@ __Options__ | &nbsp;
 
 
 
-#### list
+#### list {#ffx_net_dhcpd_list}
 
 A primary command to list the values of all DHCP options or server parameters.
 
@@ -4544,8 +4544,8 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [option](#option) | Perform the command on DHCP options.
-| [parameter](#parameter) | Perform the command on server parameters.
+| [option](#ffx_net_dhcpd_list_option) | Perform the command on DHCP options.
+| [parameter](#ffx_net_dhcpd_list_parameter) | Perform the command on server parameters.
 
 
 
@@ -4554,7 +4554,7 @@ __Subcommands__ | &nbsp;
 
 
 
-##### option
+##### option {#ffx_net_dhcpd_list_option}
 
 Perform the command on DHCP options.
 
@@ -4577,7 +4577,7 @@ __Options__ | &nbsp;
 
 
 
-##### parameter
+##### parameter {#ffx_net_dhcpd_list_parameter}
 
 Perform the command on server parameters.
 
@@ -4600,7 +4600,7 @@ __Options__ | &nbsp;
 
 
 
-#### reset
+#### reset {#ffx_net_dhcpd_reset}
 
 A primary command to reset the values of all DHCP options or server parameters.
 
@@ -4617,8 +4617,8 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [option](#option) | Perform the command on DHCP options.
-| [parameter](#parameter) | Perform the command on server parameters.
+| [option](#ffx_net_dhcpd_reset_option) | Perform the command on DHCP options.
+| [parameter](#ffx_net_dhcpd_reset_parameter) | Perform the command on server parameters.
 
 
 
@@ -4627,7 +4627,7 @@ __Subcommands__ | &nbsp;
 
 
 
-##### option
+##### option {#ffx_net_dhcpd_reset_option}
 
 Perform the command on DHCP options.
 
@@ -4650,7 +4650,7 @@ __Options__ | &nbsp;
 
 
 
-##### parameter
+##### parameter {#ffx_net_dhcpd_reset_parameter}
 
 Perform the command on server parameters.
 
@@ -4673,7 +4673,7 @@ __Options__ | &nbsp;
 
 
 
-#### set
+#### set {#ffx_net_dhcpd_set}
 
 A primary command to set the value of a DHCP option or server parameter.
 
@@ -4690,8 +4690,8 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [option](#option) | A secondary command indicating a DHCP option argument.
-| [parameter](#parameter) | A secondary command indicating a server parameter argument.
+| [option](#ffx_net_dhcpd_set_option) | A secondary command indicating a DHCP option argument.
+| [parameter](#ffx_net_dhcpd_set_parameter) | A secondary command indicating a server parameter argument.
 
 
 
@@ -4700,7 +4700,7 @@ __Subcommands__ | &nbsp;
 
 
 
-##### option
+##### option {#ffx_net_dhcpd_set_option}
 
 A secondary command indicating a DHCP option argument.
 
@@ -4717,71 +4717,71 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [all-subnets-local](#all-subnets-local) | Flag indicating if all subnets of the connected network have the same MTU.
-| [arp-cache-timeout](#arp-cache-timeout) | Timeout for ARP cache entries.
-| [boot-file-size](#boot-file-size) | Size of the default boot image for the client.
-| [bootfile-name](#bootfile-name) | Bootfile name for the client.
-| [broadcast-address](#broadcast-address) | Broadcast address of the client's subnet.
-| [cookie-server](#cookie-server) | RFC 865 Cookie servers available to the client.
-| [default-finger-server](#default-finger-server) | Default Finger servers available to the client.
-| [default-ip-ttl](#default-ip-ttl) | Default time-to-live to use on outgoing IP datagrams.
-| [default-irc-server](#default-irc-server) | Default IRC servers available to the client.
-| [default-www-server](#default-www-server) | Default WWW servers available to the client.
-| [domain-name](#domain-name) | Domain name of the client.
-| [domain-name-server](#domain-name-server) | Domain Name System servers available to the client.
-| [ethernet-encapsulation](#ethernet-encapsulation) | Flag specifying whether the client should use Ethernet v2 or IEEE 802.3 encapsulation.
-| [extensions-path](#extensions-path) | Path name to a TFTP-retrievable file containing vendor-extension information.
-| [host-name](#host-name) | Name of the client.
-| [impress-server](#impress-server) | Imagen Impress servers available to the client.
-| [interface-mtu](#interface-mtu) | MTU for the client's interface.
-| [ip-forwarding](#ip-forwarding) | Flag enabling/disabling IP layer packet forwarding.
-| [log-server](#log-server) | MIT-LCS UDP Log servers available to the client.
-| [lpr-server](#lpr-server) | RFC 1179 Line Printer servers available to the client.
-| [mask-supplier](#mask-supplier) | Flag indicating whether the client should respond to subnet mask discovery requests via ICMP.
-| [max-datagram-reassembly-size](#max-datagram-reassembly-size) | Maximum sized datagram that the client should be able to reassemble.
-| [max-message-size](#max-message-size) | Maximum length of a DHCP message that the participant is willing to accept.
-| [merit-dump-file](#merit-dump-file) | Path name of a core dump file.
-| [mobile-ip-home-agent](#mobile-ip-home-agent) | Mobile IP home agents available to the client.
-| [name-server](#name-server) | IEN 116 Name servers available to the client.
-| [net-bios-over-tcpip-distribution-server](#net-bios-over-tcpip-distribution-server) | NetBIOS datagram distribution servers available to the client.
-| [net-bios-over-tcpip-name-server](#net-bios-over-tcpip-name-server) | NetBIOS name servers available to the client.
-| [net-bios-over-tcpip-node-type](#net-bios-over-tcpip-node-type) | The NetBIOS node type which should be used by the client.
-| [net-bios-over-tcpip-scope](#net-bios-over-tcpip-scope) | NetBIOS scope parameter for the client.
-| [network-information-servers](#network-information-servers) | Network Information Service servers available to the client.
-| [network-information-service-domain](#network-information-service-domain) | Name of the client's Network Information Service domain.
-| [network-information-service-plus-domain](#network-information-service-plus-domain) | Network Information System+ domain name.
-| [network-information-service-plus-servers](#network-information-service-plus-servers) | Network Information System+ servers available to the client.
-| [network-time-protocol-servers](#network-time-protocol-servers) | Network Time Protocol servers available to the client.
-| [nntp-server](#nntp-server) | NNTP servers available to the client.
-| [non-local-source-routing](#non-local-source-routing) | Flag enabling/disabling forwarding of IP packets with non-local source routes.
-| [path-mtu-aging-timeout](#path-mtu-aging-timeout) | Timeout to use when aging Path MTU values.
-| [path-mtu-plateau-table](#path-mtu-plateau-table) | Table of MTU sizes for Path MTU Discovery.
-| [perform-mask-discovery](#perform-mask-discovery) | Flag indicating whether the client should perform subnet mask discovery via ICMP.
-| [perform-router-discovery](#perform-router-discovery) | Flag indicating whether the client should solicit routers using Router Discovery.
-| [policy-filter](#policy-filter) | Policy filters for non-local source routing.
-| [pop3-server](#pop3-server) | POP3 servers available to the client.
-| [rebinding-time-value](#rebinding-time-value) | Time interval from address assignment at which the client transitions to a Rebinding state.
-| [renewal-time-value](#renewal-time-value) | Time interval from address assignment at which the client transitions to a Renewing state.
-| [resource-location-server](#resource-location-server) | RFC 887 Resource Location servers available to the client.
-| [root-path](#root-path) | Path name to a TFTP-retrievable file containing vendor-extension information.
-| [router](#router) | The routers within a client's subnet.
-| [router-solicitation-address](#router-solicitation-address) | Destination address for Router Solicitation requests.
-| [smtp-server](#smtp-server) | SMTP servers available to the client.
-| [static-route](#static-route) | Static Routes which the client should put in its routing cache.
-| [stda-server](#stda-server) | StreetTalk Directory Assistance servers available to the client.
-| [street-talk-server](#street-talk-server) | StreetTalk servers available to the client.
-| [subnet-mask](#subnet-mask) | The client's subnet mask.
-| [swap-server](#swap-server) | Address of the client's swap server.
-| [tcp-default-ttl](#tcp-default-ttl) | Default time-to-live for outgoing TCP segments.
-| [tcp-keepalive-garbage](#tcp-keepalive-garbage) | Flag specifying whether the client should send TCP keepalive messages with an octet of garbage.
-| [tcp-keepalive-interval](#tcp-keepalive-interval) | Interval the client should wait before sending a TCP keepalive message.
-| [tftp-server-name](#tftp-server-name) | TFTP server available to the client.
-| [time-offset](#time-offset) | The client's offset from UTC.
-| [time-server](#time-server) | Time Protocol servers available to the client.
-| [trailer-encapsulation](#trailer-encapsulation) | Flag specifying whether the client should negotiate the use of trailers in ARP.
-| [vendor-specific-information](#vendor-specific-information) | Option for exchanging vendor-specific information between the DHCP client and DHCP server.
-| [x-window-system-display-manager](#x-window-system-display-manager) | X window System Display Manager systems available to the client.
-| [x-window-system-font-server](#x-window-system-font-server) | X Window System Font servers available to the client.
+| [all-subnets-local](#ffx_net_dhcpd_set_option_all-subnets-local) | Flag indicating if all subnets of the connected network have the same MTU.
+| [arp-cache-timeout](#ffx_net_dhcpd_set_option_arp-cache-timeout) | Timeout for ARP cache entries.
+| [boot-file-size](#ffx_net_dhcpd_set_option_boot-file-size) | Size of the default boot image for the client.
+| [bootfile-name](#ffx_net_dhcpd_set_option_bootfile-name) | Bootfile name for the client.
+| [broadcast-address](#ffx_net_dhcpd_set_option_broadcast-address) | Broadcast address of the client's subnet.
+| [cookie-server](#ffx_net_dhcpd_set_option_cookie-server) | RFC 865 Cookie servers available to the client.
+| [default-finger-server](#ffx_net_dhcpd_set_option_default-finger-server) | Default Finger servers available to the client.
+| [default-ip-ttl](#ffx_net_dhcpd_set_option_default-ip-ttl) | Default time-to-live to use on outgoing IP datagrams.
+| [default-irc-server](#ffx_net_dhcpd_set_option_default-irc-server) | Default IRC servers available to the client.
+| [default-www-server](#ffx_net_dhcpd_set_option_default-www-server) | Default WWW servers available to the client.
+| [domain-name](#ffx_net_dhcpd_set_option_domain-name) | Domain name of the client.
+| [domain-name-server](#ffx_net_dhcpd_set_option_domain-name-server) | Domain Name System servers available to the client.
+| [ethernet-encapsulation](#ffx_net_dhcpd_set_option_ethernet-encapsulation) | Flag specifying whether the client should use Ethernet v2 or IEEE 802.3 encapsulation.
+| [extensions-path](#ffx_net_dhcpd_set_option_extensions-path) | Path name to a TFTP-retrievable file containing vendor-extension information.
+| [host-name](#ffx_net_dhcpd_set_option_host-name) | Name of the client.
+| [impress-server](#ffx_net_dhcpd_set_option_impress-server) | Imagen Impress servers available to the client.
+| [interface-mtu](#ffx_net_dhcpd_set_option_interface-mtu) | MTU for the client's interface.
+| [ip-forwarding](#ffx_net_dhcpd_set_option_ip-forwarding) | Flag enabling/disabling IP layer packet forwarding.
+| [log-server](#ffx_net_dhcpd_set_option_log-server) | MIT-LCS UDP Log servers available to the client.
+| [lpr-server](#ffx_net_dhcpd_set_option_lpr-server) | RFC 1179 Line Printer servers available to the client.
+| [mask-supplier](#ffx_net_dhcpd_set_option_mask-supplier) | Flag indicating whether the client should respond to subnet mask discovery requests via ICMP.
+| [max-datagram-reassembly-size](#ffx_net_dhcpd_set_option_max-datagram-reassembly-size) | Maximum sized datagram that the client should be able to reassemble.
+| [max-message-size](#ffx_net_dhcpd_set_option_max-message-size) | Maximum length of a DHCP message that the participant is willing to accept.
+| [merit-dump-file](#ffx_net_dhcpd_set_option_merit-dump-file) | Path name of a core dump file.
+| [mobile-ip-home-agent](#ffx_net_dhcpd_set_option_mobile-ip-home-agent) | Mobile IP home agents available to the client.
+| [name-server](#ffx_net_dhcpd_set_option_name-server) | IEN 116 Name servers available to the client.
+| [net-bios-over-tcpip-distribution-server](#ffx_net_dhcpd_set_option_net-bios-over-tcpip-distribution-server) | NetBIOS datagram distribution servers available to the client.
+| [net-bios-over-tcpip-name-server](#ffx_net_dhcpd_set_option_net-bios-over-tcpip-name-server) | NetBIOS name servers available to the client.
+| [net-bios-over-tcpip-node-type](#ffx_net_dhcpd_set_option_net-bios-over-tcpip-node-type) | The NetBIOS node type which should be used by the client.
+| [net-bios-over-tcpip-scope](#ffx_net_dhcpd_set_option_net-bios-over-tcpip-scope) | NetBIOS scope parameter for the client.
+| [network-information-servers](#ffx_net_dhcpd_set_option_network-information-servers) | Network Information Service servers available to the client.
+| [network-information-service-domain](#ffx_net_dhcpd_set_option_network-information-service-domain) | Name of the client's Network Information Service domain.
+| [network-information-service-plus-domain](#ffx_net_dhcpd_set_option_network-information-service-plus-domain) | Network Information System+ domain name.
+| [network-information-service-plus-servers](#ffx_net_dhcpd_set_option_network-information-service-plus-servers) | Network Information System+ servers available to the client.
+| [network-time-protocol-servers](#ffx_net_dhcpd_set_option_network-time-protocol-servers) | Network Time Protocol servers available to the client.
+| [nntp-server](#ffx_net_dhcpd_set_option_nntp-server) | NNTP servers available to the client.
+| [non-local-source-routing](#ffx_net_dhcpd_set_option_non-local-source-routing) | Flag enabling/disabling forwarding of IP packets with non-local source routes.
+| [path-mtu-aging-timeout](#ffx_net_dhcpd_set_option_path-mtu-aging-timeout) | Timeout to use when aging Path MTU values.
+| [path-mtu-plateau-table](#ffx_net_dhcpd_set_option_path-mtu-plateau-table) | Table of MTU sizes for Path MTU Discovery.
+| [perform-mask-discovery](#ffx_net_dhcpd_set_option_perform-mask-discovery) | Flag indicating whether the client should perform subnet mask discovery via ICMP.
+| [perform-router-discovery](#ffx_net_dhcpd_set_option_perform-router-discovery) | Flag indicating whether the client should solicit routers using Router Discovery.
+| [policy-filter](#ffx_net_dhcpd_set_option_policy-filter) | Policy filters for non-local source routing.
+| [pop3-server](#ffx_net_dhcpd_set_option_pop3-server) | POP3 servers available to the client.
+| [rebinding-time-value](#ffx_net_dhcpd_set_option_rebinding-time-value) | Time interval from address assignment at which the client transitions to a Rebinding state.
+| [renewal-time-value](#ffx_net_dhcpd_set_option_renewal-time-value) | Time interval from address assignment at which the client transitions to a Renewing state.
+| [resource-location-server](#ffx_net_dhcpd_set_option_resource-location-server) | RFC 887 Resource Location servers available to the client.
+| [root-path](#ffx_net_dhcpd_set_option_root-path) | Path name to a TFTP-retrievable file containing vendor-extension information.
+| [router](#ffx_net_dhcpd_set_option_router) | The routers within a client's subnet.
+| [router-solicitation-address](#ffx_net_dhcpd_set_option_router-solicitation-address) | Destination address for Router Solicitation requests.
+| [smtp-server](#ffx_net_dhcpd_set_option_smtp-server) | SMTP servers available to the client.
+| [static-route](#ffx_net_dhcpd_set_option_static-route) | Static Routes which the client should put in its routing cache.
+| [stda-server](#ffx_net_dhcpd_set_option_stda-server) | StreetTalk Directory Assistance servers available to the client.
+| [street-talk-server](#ffx_net_dhcpd_set_option_street-talk-server) | StreetTalk servers available to the client.
+| [subnet-mask](#ffx_net_dhcpd_set_option_subnet-mask) | The client's subnet mask.
+| [swap-server](#ffx_net_dhcpd_set_option_swap-server) | Address of the client's swap server.
+| [tcp-default-ttl](#ffx_net_dhcpd_set_option_tcp-default-ttl) | Default time-to-live for outgoing TCP segments.
+| [tcp-keepalive-garbage](#ffx_net_dhcpd_set_option_tcp-keepalive-garbage) | Flag specifying whether the client should send TCP keepalive messages with an octet of garbage.
+| [tcp-keepalive-interval](#ffx_net_dhcpd_set_option_tcp-keepalive-interval) | Interval the client should wait before sending a TCP keepalive message.
+| [tftp-server-name](#ffx_net_dhcpd_set_option_tftp-server-name) | TFTP server available to the client.
+| [time-offset](#ffx_net_dhcpd_set_option_time-offset) | The client's offset from UTC.
+| [time-server](#ffx_net_dhcpd_set_option_time-server) | Time Protocol servers available to the client.
+| [trailer-encapsulation](#ffx_net_dhcpd_set_option_trailer-encapsulation) | Flag specifying whether the client should negotiate the use of trailers in ARP.
+| [vendor-specific-information](#ffx_net_dhcpd_set_option_vendor-specific-information) | Option for exchanging vendor-specific information between the DHCP client and DHCP server.
+| [x-window-system-display-manager](#ffx_net_dhcpd_set_option_x-window-system-display-manager) | X window System Display Manager systems available to the client.
+| [x-window-system-font-server](#ffx_net_dhcpd_set_option_x-window-system-font-server) | X Window System Font servers available to the client.
 
 
 
@@ -4790,7 +4790,7 @@ __Subcommands__ | &nbsp;
 
 
 
-###### all-subnets-local
+###### all-subnets-local {#ffx_net_dhcpd_set_option_all-subnets-local}
 
 Flag indicating if all subnets of the connected network have the same MTU.
 
@@ -4814,7 +4814,7 @@ __Options__ | &nbsp;
 
 
 
-###### arp-cache-timeout
+###### arp-cache-timeout {#ffx_net_dhcpd_set_option_arp-cache-timeout}
 
 Timeout for ARP cache entries.
 
@@ -4838,7 +4838,7 @@ __Options__ | &nbsp;
 
 
 
-###### boot-file-size
+###### boot-file-size {#ffx_net_dhcpd_set_option_boot-file-size}
 
 Size of the default boot image for the client.
 
@@ -4862,7 +4862,7 @@ __Options__ | &nbsp;
 
 
 
-###### bootfile-name
+###### bootfile-name {#ffx_net_dhcpd_set_option_bootfile-name}
 
 Bootfile name for the client.
 
@@ -4886,7 +4886,7 @@ __Options__ | &nbsp;
 
 
 
-###### broadcast-address
+###### broadcast-address {#ffx_net_dhcpd_set_option_broadcast-address}
 
 Broadcast address of the client's subnet.
 
@@ -4910,7 +4910,7 @@ __Options__ | &nbsp;
 
 
 
-###### cookie-server
+###### cookie-server {#ffx_net_dhcpd_set_option_cookie-server}
 
 RFC 865 Cookie servers available to the client.
 
@@ -4934,7 +4934,7 @@ __Options__ | &nbsp;
 
 
 
-###### default-finger-server
+###### default-finger-server {#ffx_net_dhcpd_set_option_default-finger-server}
 
 Default Finger servers available to the client.
 
@@ -4958,7 +4958,7 @@ __Options__ | &nbsp;
 
 
 
-###### default-ip-ttl
+###### default-ip-ttl {#ffx_net_dhcpd_set_option_default-ip-ttl}
 
 Default time-to-live to use on outgoing IP datagrams.
 
@@ -4982,7 +4982,7 @@ __Options__ | &nbsp;
 
 
 
-###### default-irc-server
+###### default-irc-server {#ffx_net_dhcpd_set_option_default-irc-server}
 
 Default IRC servers available to the client.
 
@@ -5006,7 +5006,7 @@ __Options__ | &nbsp;
 
 
 
-###### default-www-server
+###### default-www-server {#ffx_net_dhcpd_set_option_default-www-server}
 
 Default WWW servers available to the client.
 
@@ -5030,7 +5030,7 @@ __Options__ | &nbsp;
 
 
 
-###### domain-name
+###### domain-name {#ffx_net_dhcpd_set_option_domain-name}
 
 Domain name of the client.
 
@@ -5054,7 +5054,7 @@ __Options__ | &nbsp;
 
 
 
-###### domain-name-server
+###### domain-name-server {#ffx_net_dhcpd_set_option_domain-name-server}
 
 Domain Name System servers available to the client.
 
@@ -5078,7 +5078,7 @@ __Options__ | &nbsp;
 
 
 
-###### ethernet-encapsulation
+###### ethernet-encapsulation {#ffx_net_dhcpd_set_option_ethernet-encapsulation}
 
 Flag specifying whether the client should use Ethernet v2 or IEEE 802.3 encapsulation.
 
@@ -5102,7 +5102,7 @@ __Options__ | &nbsp;
 
 
 
-###### extensions-path
+###### extensions-path {#ffx_net_dhcpd_set_option_extensions-path}
 
 Path name to a TFTP-retrievable file containing vendor-extension information.
 
@@ -5126,7 +5126,7 @@ __Options__ | &nbsp;
 
 
 
-###### host-name
+###### host-name {#ffx_net_dhcpd_set_option_host-name}
 
 Name of the client.
 
@@ -5150,7 +5150,7 @@ __Options__ | &nbsp;
 
 
 
-###### impress-server
+###### impress-server {#ffx_net_dhcpd_set_option_impress-server}
 
 Imagen Impress servers available to the client.
 
@@ -5174,7 +5174,7 @@ __Options__ | &nbsp;
 
 
 
-###### interface-mtu
+###### interface-mtu {#ffx_net_dhcpd_set_option_interface-mtu}
 
 MTU for the client's interface.
 
@@ -5198,7 +5198,7 @@ __Options__ | &nbsp;
 
 
 
-###### ip-forwarding
+###### ip-forwarding {#ffx_net_dhcpd_set_option_ip-forwarding}
 
 Flag enabling/disabling IP layer packet forwarding.
 
@@ -5222,7 +5222,7 @@ __Options__ | &nbsp;
 
 
 
-###### log-server
+###### log-server {#ffx_net_dhcpd_set_option_log-server}
 
 MIT-LCS UDP Log servers available to the client.
 
@@ -5246,7 +5246,7 @@ __Options__ | &nbsp;
 
 
 
-###### lpr-server
+###### lpr-server {#ffx_net_dhcpd_set_option_lpr-server}
 
 RFC 1179 Line Printer servers available to the client.
 
@@ -5270,7 +5270,7 @@ __Options__ | &nbsp;
 
 
 
-###### mask-supplier
+###### mask-supplier {#ffx_net_dhcpd_set_option_mask-supplier}
 
 Flag indicating whether the client should respond to subnet mask discovery requests via ICMP.
 
@@ -5294,7 +5294,7 @@ __Options__ | &nbsp;
 
 
 
-###### max-datagram-reassembly-size
+###### max-datagram-reassembly-size {#ffx_net_dhcpd_set_option_max-datagram-reassembly-size}
 
 Maximum sized datagram that the client should be able to reassemble.
 
@@ -5318,7 +5318,7 @@ __Options__ | &nbsp;
 
 
 
-###### max-message-size
+###### max-message-size {#ffx_net_dhcpd_set_option_max-message-size}
 
 Maximum length of a DHCP message that the participant is willing to accept.
 
@@ -5342,7 +5342,7 @@ __Options__ | &nbsp;
 
 
 
-###### merit-dump-file
+###### merit-dump-file {#ffx_net_dhcpd_set_option_merit-dump-file}
 
 Path name of a core dump file.
 
@@ -5366,7 +5366,7 @@ __Options__ | &nbsp;
 
 
 
-###### mobile-ip-home-agent
+###### mobile-ip-home-agent {#ffx_net_dhcpd_set_option_mobile-ip-home-agent}
 
 Mobile IP home agents available to the client.
 
@@ -5390,7 +5390,7 @@ __Options__ | &nbsp;
 
 
 
-###### name-server
+###### name-server {#ffx_net_dhcpd_set_option_name-server}
 
 IEN 116 Name servers available to the client.
 
@@ -5414,7 +5414,7 @@ __Options__ | &nbsp;
 
 
 
-###### net-bios-over-tcpip-distribution-server
+###### net-bios-over-tcpip-distribution-server {#ffx_net_dhcpd_set_option_net-bios-over-tcpip-distribution-server}
 
 NetBIOS datagram distribution servers available to the client.
 
@@ -5438,7 +5438,7 @@ __Options__ | &nbsp;
 
 
 
-###### net-bios-over-tcpip-name-server
+###### net-bios-over-tcpip-name-server {#ffx_net_dhcpd_set_option_net-bios-over-tcpip-name-server}
 
 NetBIOS name servers available to the client.
 
@@ -5462,7 +5462,7 @@ __Options__ | &nbsp;
 
 
 
-###### net-bios-over-tcpip-node-type
+###### net-bios-over-tcpip-node-type {#ffx_net_dhcpd_set_option_net-bios-over-tcpip-node-type}
 
 The NetBIOS node type which should be used by the client.
 
@@ -5479,10 +5479,10 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [b-node](#b-node) | A B node type.
-| [h-node](#h-node) | A H node type.
-| [m-node](#m-node) | A M node type.
-| [p-node](#p-node) | A P node type.
+| [b-node](#ffx_net_dhcpd_set_option_net-bios-over-tcpip-node-type_b-node) | A B node type.
+| [h-node](#ffx_net_dhcpd_set_option_net-bios-over-tcpip-node-type_h-node) | A H node type.
+| [m-node](#ffx_net_dhcpd_set_option_net-bios-over-tcpip-node-type_m-node) | A M node type.
+| [p-node](#ffx_net_dhcpd_set_option_net-bios-over-tcpip-node-type_p-node) | A P node type.
 
 
 
@@ -5491,7 +5491,7 @@ __Subcommands__ | &nbsp;
 
 
 
-####### b-node
+####### b-node {#ffx_net_dhcpd_set_option_net-bios-over-tcpip-node-type_b-node}
 
 A B node type.
 
@@ -5514,7 +5514,7 @@ __Options__ | &nbsp;
 
 
 
-####### h-node
+####### h-node {#ffx_net_dhcpd_set_option_net-bios-over-tcpip-node-type_h-node}
 
 A H node type.
 
@@ -5537,7 +5537,7 @@ __Options__ | &nbsp;
 
 
 
-####### m-node
+####### m-node {#ffx_net_dhcpd_set_option_net-bios-over-tcpip-node-type_m-node}
 
 A M node type.
 
@@ -5560,7 +5560,7 @@ __Options__ | &nbsp;
 
 
 
-####### p-node
+####### p-node {#ffx_net_dhcpd_set_option_net-bios-over-tcpip-node-type_p-node}
 
 A P node type.
 
@@ -5583,7 +5583,7 @@ __Options__ | &nbsp;
 
 
 
-###### net-bios-over-tcpip-scope
+###### net-bios-over-tcpip-scope {#ffx_net_dhcpd_set_option_net-bios-over-tcpip-scope}
 
 NetBIOS scope parameter for the client.
 
@@ -5607,7 +5607,7 @@ __Options__ | &nbsp;
 
 
 
-###### network-information-servers
+###### network-information-servers {#ffx_net_dhcpd_set_option_network-information-servers}
 
 Network Information Service servers available to the client.
 
@@ -5631,7 +5631,7 @@ __Options__ | &nbsp;
 
 
 
-###### network-information-service-domain
+###### network-information-service-domain {#ffx_net_dhcpd_set_option_network-information-service-domain}
 
 Name of the client's Network Information Service domain.
 
@@ -5655,7 +5655,7 @@ __Options__ | &nbsp;
 
 
 
-###### network-information-service-plus-domain
+###### network-information-service-plus-domain {#ffx_net_dhcpd_set_option_network-information-service-plus-domain}
 
 Network Information System+ domain name.
 
@@ -5679,7 +5679,7 @@ __Options__ | &nbsp;
 
 
 
-###### network-information-service-plus-servers
+###### network-information-service-plus-servers {#ffx_net_dhcpd_set_option_network-information-service-plus-servers}
 
 Network Information System+ servers available to the client.
 
@@ -5703,7 +5703,7 @@ __Options__ | &nbsp;
 
 
 
-###### network-time-protocol-servers
+###### network-time-protocol-servers {#ffx_net_dhcpd_set_option_network-time-protocol-servers}
 
 Network Time Protocol servers available to the client.
 
@@ -5727,7 +5727,7 @@ __Options__ | &nbsp;
 
 
 
-###### nntp-server
+###### nntp-server {#ffx_net_dhcpd_set_option_nntp-server}
 
 NNTP servers available to the client.
 
@@ -5751,7 +5751,7 @@ __Options__ | &nbsp;
 
 
 
-###### non-local-source-routing
+###### non-local-source-routing {#ffx_net_dhcpd_set_option_non-local-source-routing}
 
 Flag enabling/disabling forwarding of IP packets with non-local source routes.
 
@@ -5775,7 +5775,7 @@ __Options__ | &nbsp;
 
 
 
-###### path-mtu-aging-timeout
+###### path-mtu-aging-timeout {#ffx_net_dhcpd_set_option_path-mtu-aging-timeout}
 
 Timeout to use when aging Path MTU values.
 
@@ -5799,7 +5799,7 @@ __Options__ | &nbsp;
 
 
 
-###### path-mtu-plateau-table
+###### path-mtu-plateau-table {#ffx_net_dhcpd_set_option_path-mtu-plateau-table}
 
 Table of MTU sizes for Path MTU Discovery.
 
@@ -5823,7 +5823,7 @@ __Options__ | &nbsp;
 
 
 
-###### perform-mask-discovery
+###### perform-mask-discovery {#ffx_net_dhcpd_set_option_perform-mask-discovery}
 
 Flag indicating whether the client should perform subnet mask discovery via ICMP.
 
@@ -5847,7 +5847,7 @@ __Options__ | &nbsp;
 
 
 
-###### perform-router-discovery
+###### perform-router-discovery {#ffx_net_dhcpd_set_option_perform-router-discovery}
 
 Flag indicating whether the client should solicit routers using Router Discovery.
 
@@ -5871,7 +5871,7 @@ __Options__ | &nbsp;
 
 
 
-###### policy-filter
+###### policy-filter {#ffx_net_dhcpd_set_option_policy-filter}
 
 Policy filters for non-local source routing.
 
@@ -5895,7 +5895,7 @@ __Options__ | &nbsp;
 
 
 
-###### pop3-server
+###### pop3-server {#ffx_net_dhcpd_set_option_pop3-server}
 
 POP3 servers available to the client.
 
@@ -5919,7 +5919,7 @@ __Options__ | &nbsp;
 
 
 
-###### rebinding-time-value
+###### rebinding-time-value {#ffx_net_dhcpd_set_option_rebinding-time-value}
 
 Time interval from address assignment at which the client transitions to a Rebinding state.
 
@@ -5943,7 +5943,7 @@ __Options__ | &nbsp;
 
 
 
-###### renewal-time-value
+###### renewal-time-value {#ffx_net_dhcpd_set_option_renewal-time-value}
 
 Time interval from address assignment at which the client transitions to a Renewing state.
 
@@ -5967,7 +5967,7 @@ __Options__ | &nbsp;
 
 
 
-###### resource-location-server
+###### resource-location-server {#ffx_net_dhcpd_set_option_resource-location-server}
 
 RFC 887 Resource Location servers available to the client.
 
@@ -5991,7 +5991,7 @@ __Options__ | &nbsp;
 
 
 
-###### root-path
+###### root-path {#ffx_net_dhcpd_set_option_root-path}
 
 Path name to a TFTP-retrievable file containing vendor-extension information.
 
@@ -6015,7 +6015,7 @@ __Options__ | &nbsp;
 
 
 
-###### router
+###### router {#ffx_net_dhcpd_set_option_router}
 
 The routers within a client's subnet.
 
@@ -6039,7 +6039,7 @@ __Options__ | &nbsp;
 
 
 
-###### router-solicitation-address
+###### router-solicitation-address {#ffx_net_dhcpd_set_option_router-solicitation-address}
 
 Destination address for Router Solicitation requests.
 
@@ -6063,7 +6063,7 @@ __Options__ | &nbsp;
 
 
 
-###### smtp-server
+###### smtp-server {#ffx_net_dhcpd_set_option_smtp-server}
 
 SMTP servers available to the client.
 
@@ -6087,7 +6087,7 @@ __Options__ | &nbsp;
 
 
 
-###### static-route
+###### static-route {#ffx_net_dhcpd_set_option_static-route}
 
 Static Routes which the client should put in its routing cache.
 
@@ -6111,7 +6111,7 @@ __Options__ | &nbsp;
 
 
 
-###### stda-server
+###### stda-server {#ffx_net_dhcpd_set_option_stda-server}
 
 StreetTalk Directory Assistance servers available to the client.
 
@@ -6135,7 +6135,7 @@ __Options__ | &nbsp;
 
 
 
-###### street-talk-server
+###### street-talk-server {#ffx_net_dhcpd_set_option_street-talk-server}
 
 StreetTalk servers available to the client.
 
@@ -6159,7 +6159,7 @@ __Options__ | &nbsp;
 
 
 
-###### subnet-mask
+###### subnet-mask {#ffx_net_dhcpd_set_option_subnet-mask}
 
 The client's subnet mask.
 
@@ -6183,7 +6183,7 @@ __Options__ | &nbsp;
 
 
 
-###### swap-server
+###### swap-server {#ffx_net_dhcpd_set_option_swap-server}
 
 Address of the client's swap server.
 
@@ -6207,7 +6207,7 @@ __Options__ | &nbsp;
 
 
 
-###### tcp-default-ttl
+###### tcp-default-ttl {#ffx_net_dhcpd_set_option_tcp-default-ttl}
 
 Default time-to-live for outgoing TCP segments.
 
@@ -6231,7 +6231,7 @@ __Options__ | &nbsp;
 
 
 
-###### tcp-keepalive-garbage
+###### tcp-keepalive-garbage {#ffx_net_dhcpd_set_option_tcp-keepalive-garbage}
 
 Flag specifying whether the client should send TCP keepalive messages with an octet of garbage.
 
@@ -6255,7 +6255,7 @@ __Options__ | &nbsp;
 
 
 
-###### tcp-keepalive-interval
+###### tcp-keepalive-interval {#ffx_net_dhcpd_set_option_tcp-keepalive-interval}
 
 Interval the client should wait before sending a TCP keepalive message.
 
@@ -6279,7 +6279,7 @@ __Options__ | &nbsp;
 
 
 
-###### tftp-server-name
+###### tftp-server-name {#ffx_net_dhcpd_set_option_tftp-server-name}
 
 TFTP server available to the client.
 
@@ -6303,7 +6303,7 @@ __Options__ | &nbsp;
 
 
 
-###### time-offset
+###### time-offset {#ffx_net_dhcpd_set_option_time-offset}
 
 The client's offset from UTC.
 
@@ -6327,7 +6327,7 @@ __Options__ | &nbsp;
 
 
 
-###### time-server
+###### time-server {#ffx_net_dhcpd_set_option_time-server}
 
 Time Protocol servers available to the client.
 
@@ -6351,7 +6351,7 @@ __Options__ | &nbsp;
 
 
 
-###### trailer-encapsulation
+###### trailer-encapsulation {#ffx_net_dhcpd_set_option_trailer-encapsulation}
 
 Flag specifying whether the client should negotiate the use of trailers in ARP.
 
@@ -6375,7 +6375,7 @@ __Options__ | &nbsp;
 
 
 
-###### vendor-specific-information
+###### vendor-specific-information {#ffx_net_dhcpd_set_option_vendor-specific-information}
 
 Option for exchanging vendor-specific information between the DHCP client and DHCP server.
 
@@ -6399,7 +6399,7 @@ __Options__ | &nbsp;
 
 
 
-###### x-window-system-display-manager
+###### x-window-system-display-manager {#ffx_net_dhcpd_set_option_x-window-system-display-manager}
 
 X window System Display Manager systems available to the client.
 
@@ -6423,7 +6423,7 @@ __Options__ | &nbsp;
 
 
 
-###### x-window-system-font-server
+###### x-window-system-font-server {#ffx_net_dhcpd_set_option_x-window-system-font-server}
 
 X Window System Font servers available to the client.
 
@@ -6447,7 +6447,7 @@ __Options__ | &nbsp;
 
 
 
-##### parameter
+##### parameter {#ffx_net_dhcpd_set_parameter}
 
 A secondary command indicating a server parameter argument.
 
@@ -6464,13 +6464,13 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [address-pool](#address-pool) | The pool of addresses which the DHCP server manages.
-| [arp-probe](#arp-probe) | Enables server behavior where the server ARPs an IP address prior to issuing it in a lease.
-| [bound-device-names](#bound-device-names) | The names of the network devices on which the server will listen.
-| [ip-addrs](#ip-addrs) | The IPv4 addresses to which the server is bound.
-| [lease-length](#lease-length) | The duration of leases offered by the server.
-| [permitted-macs](#permitted-macs) | The client MAC addresses which the server will issue leases to.
-| [statically-assigned-addrs](#statically-assigned-addrs) | Addresses in the AddressPool which will only be leased to specified clients. Assigned addresses will be paired with hosts in order, e.g. hosts (A, B, C) and addresses (1, 2, 3) pair as ((A, 1), (B, 2), (C, 3)).
+| [address-pool](#ffx_net_dhcpd_set_parameter_address-pool) | The pool of addresses which the DHCP server manages.
+| [arp-probe](#ffx_net_dhcpd_set_parameter_arp-probe) | Enables server behavior where the server ARPs an IP address prior to issuing it in a lease.
+| [bound-device-names](#ffx_net_dhcpd_set_parameter_bound-device-names) | The names of the network devices on which the server will listen.
+| [ip-addrs](#ffx_net_dhcpd_set_parameter_ip-addrs) | The IPv4 addresses to which the server is bound.
+| [lease-length](#ffx_net_dhcpd_set_parameter_lease-length) | The duration of leases offered by the server.
+| [permitted-macs](#ffx_net_dhcpd_set_parameter_permitted-macs) | The client MAC addresses which the server will issue leases to.
+| [statically-assigned-addrs](#ffx_net_dhcpd_set_parameter_statically-assigned-addrs) | Addresses in the AddressPool which will only be leased to specified clients. Assigned addresses will be paired with hosts in order, e.g. hosts (A, B, C) and addresses (1, 2, 3) pair as ((A, 1), (B, 2), (C, 3)).
 
 
 
@@ -6479,7 +6479,7 @@ __Subcommands__ | &nbsp;
 
 
 
-###### address-pool
+###### address-pool {#ffx_net_dhcpd_set_parameter_address-pool}
 
 The pool of addresses which the DHCP server manages.
 
@@ -6505,7 +6505,7 @@ __Options__ | &nbsp;
 
 
 
-###### arp-probe
+###### arp-probe {#ffx_net_dhcpd_set_parameter_arp-probe}
 
 Enables server behavior where the server ARPs an IP address prior to issuing it in a lease.
 
@@ -6529,7 +6529,7 @@ __Options__ | &nbsp;
 
 
 
-###### bound-device-names
+###### bound-device-names {#ffx_net_dhcpd_set_parameter_bound-device-names}
 
 The names of the network devices on which the server will listen.
 
@@ -6552,7 +6552,7 @@ __Options__ | &nbsp;
 
 
 
-###### ip-addrs
+###### ip-addrs {#ffx_net_dhcpd_set_parameter_ip-addrs}
 
 The IPv4 addresses to which the server is bound.
 
@@ -6576,7 +6576,7 @@ __Options__ | &nbsp;
 
 
 
-###### lease-length
+###### lease-length {#ffx_net_dhcpd_set_parameter_lease-length}
 
 The duration of leases offered by the server.
 
@@ -6601,7 +6601,7 @@ __Options__ | &nbsp;
 
 
 
-###### permitted-macs
+###### permitted-macs {#ffx_net_dhcpd_set_parameter_permitted-macs}
 
 The client MAC addresses which the server will issue leases to.
 
@@ -6625,7 +6625,7 @@ __Options__ | &nbsp;
 
 
 
-###### statically-assigned-addrs
+###### statically-assigned-addrs {#ffx_net_dhcpd_set_parameter_statically-assigned-addrs}
 
 Addresses in the AddressPool which will only be leased to specified clients. Assigned addresses will be paired with hosts in order, e.g. hosts (A, B, C) and addresses (1, 2, 3) pair as ((A, 1), (B, 2), (C, 3)).
 
@@ -6650,7 +6650,7 @@ __Options__ | &nbsp;
 
 
 
-#### start
+#### start {#ffx_net_dhcpd_start}
 
 A primary command to start the DHCP server.
 
@@ -6673,7 +6673,7 @@ __Options__ | &nbsp;
 
 
 
-#### stop
+#### stop {#ffx_net_dhcpd_stop}
 
 A primary command to stop the DHCP server.
 
@@ -6696,7 +6696,7 @@ __Options__ | &nbsp;
 
 
 
-### dns
+### dns {#ffx_net_dns}
 
 commands to control the dns resolver
 
@@ -6713,7 +6713,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [lookup](#lookup) | performs dns resolution on the specified hostname
+| [lookup](#ffx_net_dns_lookup) | performs dns resolution on the specified hostname
 
 
 
@@ -6722,7 +6722,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### lookup
+#### lookup {#ffx_net_dns_lookup}
 
 performs dns resolution on the specified hostname
 
@@ -6748,7 +6748,7 @@ __Options__ | &nbsp;
 
 
 
-### filter
+### filter {#ffx_net_filter}
 
 commands for configuring packet filtering
 
@@ -6765,7 +6765,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [list](#list) | A command to list filtering configuration.
+| [list](#ffx_net_filter_list) | A command to list filtering configuration.
 
 
 
@@ -6774,7 +6774,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### list
+#### list {#ffx_net_filter_list}
 
 A command to list filtering configuration.
 
@@ -6797,7 +6797,7 @@ __Options__ | &nbsp;
 
 
 
-### filter-deprecated
+### filter-deprecated {#ffx_net_filter-deprecated}
 
 commands for configuring packet filtering with the deprecated API
 
@@ -6814,12 +6814,12 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [get-nat-rules](#get-nat-rules) | gets nat rules
-| [get-rdr-rules](#get-rdr-rules) | gets rdr rules
-| [get-rules](#get-rules) | gets filter rules
-| [set-nat-rules](#set-nat-rules) | sets nat rules (see the netfilter::parser library for the NAT rules format)
-| [set-rdr-rules](#set-rdr-rules) | sets rdr rules (see the netfilter::parser library for the RDR rules format)
-| [set-rules](#set-rules) | sets filter rules (see the netfilter::parser library for the rules format)
+| [get-nat-rules](#ffx_net_filter-deprecated_get-nat-rules) | gets nat rules
+| [get-rdr-rules](#ffx_net_filter-deprecated_get-rdr-rules) | gets rdr rules
+| [get-rules](#ffx_net_filter-deprecated_get-rules) | gets filter rules
+| [set-nat-rules](#ffx_net_filter-deprecated_set-nat-rules) | sets nat rules (see the netfilter::parser library for the NAT rules format)
+| [set-rdr-rules](#ffx_net_filter-deprecated_set-rdr-rules) | sets rdr rules (see the netfilter::parser library for the RDR rules format)
+| [set-rules](#ffx_net_filter-deprecated_set-rules) | sets filter rules (see the netfilter::parser library for the rules format)
 
 
 
@@ -6828,7 +6828,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### get-nat-rules
+#### get-nat-rules {#ffx_net_filter-deprecated_get-nat-rules}
 
 gets nat rules
 
@@ -6851,7 +6851,7 @@ __Options__ | &nbsp;
 
 
 
-#### get-rdr-rules
+#### get-rdr-rules {#ffx_net_filter-deprecated_get-rdr-rules}
 
 gets rdr rules
 
@@ -6874,7 +6874,7 @@ __Options__ | &nbsp;
 
 
 
-#### get-rules
+#### get-rules {#ffx_net_filter-deprecated_get-rules}
 
 gets filter rules
 
@@ -6897,7 +6897,7 @@ __Options__ | &nbsp;
 
 
 
-#### set-nat-rules
+#### set-nat-rules {#ffx_net_filter-deprecated_set-nat-rules}
 
 sets nat rules (see the netfilter::parser library for the NAT rules format)
 
@@ -6920,7 +6920,7 @@ __Options__ | &nbsp;
 
 
 
-#### set-rdr-rules
+#### set-rdr-rules {#ffx_net_filter-deprecated_set-rdr-rules}
 
 sets rdr rules (see the netfilter::parser library for the RDR rules format)
 
@@ -6943,7 +6943,7 @@ __Options__ | &nbsp;
 
 
 
-#### set-rules
+#### set-rules {#ffx_net_filter-deprecated_set-rules}
 
 sets filter rules (see the netfilter::parser library for the rules format)
 
@@ -6966,7 +6966,7 @@ __Options__ | &nbsp;
 
 
 
-### if
+### if {#ffx_net_if}
 
 commands for network interfaces
 
@@ -6983,15 +6983,15 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [addr](#addr) | commands for updating network interface addresses
-| [bridge](#bridge) | creates a bridge between network interfaces
-| [disable](#disable) | disables a network interface
-| [enable](#enable) | enables a network interface
-| [get](#get) | queries a network interface
-| [igmp](#igmp) | get or set IGMP configuration
-| [ip-forward](#ip-forward) | get or set IP forwarding for an interface
-| [list](#list) | lists network interfaces (supports ffx machine output)
-| [mld](#mld) | get or set MLD configuration
+| [addr](#ffx_net_if_addr) | commands for updating network interface addresses
+| [bridge](#ffx_net_if_bridge) | creates a bridge between network interfaces
+| [disable](#ffx_net_if_disable) | disables a network interface
+| [enable](#ffx_net_if_enable) | enables a network interface
+| [get](#ffx_net_if_get) | queries a network interface
+| [igmp](#ffx_net_if_igmp) | get or set IGMP configuration
+| [ip-forward](#ffx_net_if_ip-forward) | get or set IP forwarding for an interface
+| [list](#ffx_net_if_list) | lists network interfaces (supports ffx machine output)
+| [mld](#ffx_net_if_mld) | get or set MLD configuration
 
 
 
@@ -7000,7 +7000,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### addr
+#### addr {#ffx_net_if_addr}
 
 commands for updating network interface addresses
 
@@ -7017,9 +7017,9 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [add](#add) | adds an address to the network interface
-| [del](#del) | deletes an address from the network interface
-| [wait](#wait) | waits for an address to be assigned on the network interface. by default waits for any address; if --ipv6 is specified, waits for an IPv6 address.
+| [add](#ffx_net_if_addr_add) | adds an address to the network interface
+| [del](#ffx_net_if_addr_del) | deletes an address from the network interface
+| [wait](#ffx_net_if_addr_wait) | waits for an address to be assigned on the network interface. by default waits for any address; if --ipv6 is specified, waits for an IPv6 address.
 
 
 
@@ -7028,7 +7028,7 @@ __Subcommands__ | &nbsp;
 
 
 
-##### add
+##### add {#ffx_net_if_addr_add}
 
 adds an address to the network interface
 
@@ -7052,7 +7052,7 @@ __Options__ | &nbsp;
 
 
 
-##### del
+##### del {#ffx_net_if_addr_del}
 
 deletes an address from the network interface
 
@@ -7075,7 +7075,7 @@ __Options__ | &nbsp;
 
 
 
-##### wait
+##### wait {#ffx_net_if_addr_wait}
 
 waits for an address to be assigned on the network interface. by default waits for any address; if --ipv6 is specified, waits for an IPv6 address.
 
@@ -7099,7 +7099,7 @@ __Options__ | &nbsp;
 
 
 
-#### bridge
+#### bridge {#ffx_net_if_bridge}
 
 creates a bridge between network interfaces
 
@@ -7122,7 +7122,7 @@ __Options__ | &nbsp;
 
 
 
-#### disable
+#### disable {#ffx_net_if_disable}
 
 disables a network interface
 
@@ -7145,7 +7145,7 @@ __Options__ | &nbsp;
 
 
 
-#### enable
+#### enable {#ffx_net_if_enable}
 
 enables a network interface
 
@@ -7168,7 +7168,7 @@ __Options__ | &nbsp;
 
 
 
-#### get
+#### get {#ffx_net_if_get}
 
 queries a network interface
 
@@ -7191,7 +7191,7 @@ __Options__ | &nbsp;
 
 
 
-#### igmp
+#### igmp {#ffx_net_if_igmp}
 
 get or set IGMP configuration
 
@@ -7208,8 +7208,8 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [get](#get) | get IGMP configuration for an interface
-| [set](#set) | set IGMP configuration for an interface
+| [get](#ffx_net_if_igmp_get) | get IGMP configuration for an interface
+| [set](#ffx_net_if_igmp_set) | set IGMP configuration for an interface
 
 
 
@@ -7218,7 +7218,7 @@ __Subcommands__ | &nbsp;
 
 
 
-##### get
+##### get {#ffx_net_if_igmp_get}
 
 get IGMP configuration for an interface
 
@@ -7241,7 +7241,7 @@ __Options__ | &nbsp;
 
 
 
-##### set
+##### set {#ffx_net_if_igmp_set}
 
 set IGMP configuration for an interface
 
@@ -7265,7 +7265,7 @@ __Options__ | &nbsp;
 
 
 
-#### ip-forward
+#### ip-forward {#ffx_net_if_ip-forward}
 
 get or set IP forwarding for an interface
 
@@ -7282,8 +7282,8 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [get](#get) | get IP forwarding for an interface
-| [set](#set) | set IP forwarding for an interface
+| [get](#ffx_net_if_ip-forward_get) | get IP forwarding for an interface
+| [set](#ffx_net_if_ip-forward_set) | set IP forwarding for an interface
 
 
 
@@ -7292,7 +7292,7 @@ __Subcommands__ | &nbsp;
 
 
 
-##### get
+##### get {#ffx_net_if_ip-forward_get}
 
 get IP forwarding for an interface
 
@@ -7315,7 +7315,7 @@ __Options__ | &nbsp;
 
 
 
-##### set
+##### set {#ffx_net_if_ip-forward_set}
 
 set IP forwarding for an interface
 
@@ -7338,7 +7338,7 @@ __Options__ | &nbsp;
 
 
 
-#### list
+#### list {#ffx_net_if_list}
 
 lists network interfaces (supports ffx machine output)
 
@@ -7361,7 +7361,7 @@ __Options__ | &nbsp;
 
 
 
-#### mld
+#### mld {#ffx_net_if_mld}
 
 get or set MLD configuration
 
@@ -7378,8 +7378,8 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [get](#get) | get MLD configuration for an interface
-| [set](#set) | set MLD configuration for an interface
+| [get](#ffx_net_if_mld_get) | get MLD configuration for an interface
+| [set](#ffx_net_if_mld_set) | set MLD configuration for an interface
 
 
 
@@ -7388,7 +7388,7 @@ __Subcommands__ | &nbsp;
 
 
 
-##### get
+##### get {#ffx_net_if_mld_get}
 
 get MLD configuration for an interface
 
@@ -7411,7 +7411,7 @@ __Options__ | &nbsp;
 
 
 
-##### set
+##### set {#ffx_net_if_mld_set}
 
 set MLD configuration for an interface
 
@@ -7435,7 +7435,7 @@ __Options__ | &nbsp;
 
 
 
-### log
+### log {#ffx_net_log}
 
 commands for logging
 
@@ -7452,7 +7452,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [set-packets](#set-packets) | log packets to stdout
+| [set-packets](#ffx_net_log_set-packets) | log packets to stdout
 
 
 
@@ -7461,7 +7461,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### set-packets
+#### set-packets {#ffx_net_log_set-packets}
 
 log packets to stdout
 
@@ -7484,7 +7484,7 @@ __Options__ | &nbsp;
 
 
 
-### migration
+### migration {#ffx_net_migration}
 
 controls netstack selection for migration from netstack2 to netstack3
 
@@ -7501,9 +7501,9 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [clear](#clear) | clears netstack version for migration configuration.
-| [get](#get) | prints the currently configured netstack version for migration.
-| [set](#set) | sets the netstack version at next boot to |ns2| or |ns3|.
+| [clear](#ffx_net_migration_clear) | clears netstack version for migration configuration.
+| [get](#ffx_net_migration_get) | prints the currently configured netstack version for migration.
+| [set](#ffx_net_migration_set) | sets the netstack version at next boot to |ns2| or |ns3|.
 
 
 
@@ -7512,7 +7512,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### clear
+#### clear {#ffx_net_migration_clear}
 
 clears netstack version for migration configuration.
 
@@ -7535,7 +7535,7 @@ __Options__ | &nbsp;
 
 
 
-#### get
+#### get {#ffx_net_migration_get}
 
 prints the currently configured netstack version for migration.
 
@@ -7558,7 +7558,7 @@ __Options__ | &nbsp;
 
 
 
-#### set
+#### set {#ffx_net_migration_set}
 
 sets the netstack version at next boot to |ns2| or |ns3|.
 
@@ -7581,7 +7581,7 @@ __Options__ | &nbsp;
 
 
 
-### neigh
+### neigh {#ffx_net_neigh}
 
 commands for neighbor tables
 
@@ -7598,12 +7598,12 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [add](#add) | adds an entry to the neighbor table
-| [clear](#clear) | removes all entries associated with a network interface from the neighbor table
-| [config](#config) | commands for the Neighbor Unreachability Detection configuration
-| [del](#del) | removes an entry from the neighbor table
-| [list](#list) | lists neighbor table entries (supports ffx machine output)
-| [watch](#watch) | watches neighbor table entries for state changes (supports ffx machine output)
+| [add](#ffx_net_neigh_add) | adds an entry to the neighbor table
+| [clear](#ffx_net_neigh_clear) | removes all entries associated with a network interface from the neighbor table
+| [config](#ffx_net_neigh_config) | commands for the Neighbor Unreachability Detection configuration
+| [del](#ffx_net_neigh_del) | removes an entry from the neighbor table
+| [list](#ffx_net_neigh_list) | lists neighbor table entries (supports ffx machine output)
+| [watch](#ffx_net_neigh_watch) | watches neighbor table entries for state changes (supports ffx machine output)
 
 
 
@@ -7612,7 +7612,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### add
+#### add {#ffx_net_neigh_add}
 
 adds an entry to the neighbor table
 
@@ -7635,7 +7635,7 @@ __Options__ | &nbsp;
 
 
 
-#### clear
+#### clear {#ffx_net_neigh_clear}
 
 removes all entries associated with a network interface from the neighbor table
 
@@ -7658,7 +7658,7 @@ __Options__ | &nbsp;
 
 
 
-#### config
+#### config {#ffx_net_neigh_config}
 
 commands for the Neighbor Unreachability Detection configuration
 
@@ -7675,8 +7675,8 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [get](#get) | returns the current NUD configuration options for the provided interface
-| [update](#update) | updates the current NUD configuration options for the provided interface
+| [get](#ffx_net_neigh_config_get) | returns the current NUD configuration options for the provided interface
+| [update](#ffx_net_neigh_config_update) | updates the current NUD configuration options for the provided interface
 
 
 
@@ -7685,7 +7685,7 @@ __Subcommands__ | &nbsp;
 
 
 
-##### get
+##### get {#ffx_net_neigh_config_get}
 
 returns the current NUD configuration options for the provided interface
 
@@ -7708,7 +7708,7 @@ __Options__ | &nbsp;
 
 
 
-##### update
+##### update {#ffx_net_neigh_config_update}
 
 updates the current NUD configuration options for the provided interface
 
@@ -7732,7 +7732,7 @@ __Options__ | &nbsp;
 
 
 
-#### del
+#### del {#ffx_net_neigh_del}
 
 removes an entry from the neighbor table
 
@@ -7755,7 +7755,7 @@ __Options__ | &nbsp;
 
 
 
-#### list
+#### list {#ffx_net_neigh_list}
 
 lists neighbor table entries (supports ffx machine output)
 
@@ -7778,7 +7778,7 @@ __Options__ | &nbsp;
 
 
 
-#### watch
+#### watch {#ffx_net_neigh_watch}
 
 watches neighbor table entries for state changes (supports ffx machine output)
 
@@ -7801,7 +7801,7 @@ __Options__ | &nbsp;
 
 
 
-### route
+### route {#ffx_net_route}
 
 commands for routing tables
 
@@ -7818,9 +7818,9 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [add](#add) | adds a route to the route table
-| [del](#del) | deletes a route from the route table
-| [list](#list) | lists routes (supports ffx machine output)
+| [add](#ffx_net_route_add) | adds a route to the route table
+| [del](#ffx_net_route_del) | deletes a route from the route table
+| [list](#ffx_net_route_list) | lists routes (supports ffx machine output)
 
 
 
@@ -7829,7 +7829,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### add
+#### add {#ffx_net_route_add}
 
 adds a route to the route table
 
@@ -7857,7 +7857,7 @@ __Options__ | &nbsp;
 
 
 
-#### del
+#### del {#ffx_net_route_del}
 
 deletes a route from the route table
 
@@ -7885,7 +7885,7 @@ __Options__ | &nbsp;
 
 
 
-#### list
+#### list {#ffx_net_route_list}
 
 lists routes (supports ffx machine output)
 
@@ -7908,7 +7908,7 @@ __Options__ | &nbsp;
 
 
 
-### rule
+### rule {#ffx_net_rule}
 
 commands for policy-based-routing rules
 
@@ -7925,7 +7925,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [list](#list) | lists rules (supports ffx machine output)
+| [list](#ffx_net_rule_list) | lists rules (supports ffx machine output)
 
 
 
@@ -7934,7 +7934,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### list
+#### list {#ffx_net_rule_list}
 
 lists rules (supports ffx machine output)
 
@@ -7957,7 +7957,7 @@ __Options__ | &nbsp;
 
 
 
-## package
+## package {#ffx_package}
 
 Create and publish Fuchsia packages
 
@@ -7974,10 +7974,10 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [archive](#archive) | Archive Fuchsia packages
-| [build](#build) | Builds a package.
-| [far](#far) | Work with Fuchsia Archive Format (FAR) files
-| [file-hash](#file-hash) | Compute the merkle tree root hash of one or more files.
+| [archive](#ffx_package_archive) | Archive Fuchsia packages
+| [build](#ffx_package_build) | Builds a package.
+| [far](#ffx_package_far) | Work with Fuchsia Archive Format (FAR) files
+| [file-hash](#ffx_package_file-hash) | Compute the merkle tree root hash of one or more files.
 
 
 
@@ -7986,7 +7986,7 @@ __Subcommands__ | &nbsp;
 
 
 
-### archive
+### archive {#ffx_package_archive}
 
 Archive Fuchsia packages
 
@@ -8003,12 +8003,12 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [add](#add) | add a file (<file_to_add>) to an existing package archive (<archive>), overwriting the archive
-| [cat](#cat) | write the contents of <far_path> inside the Fuchsia package archive file to stdout
-| [create](#create) | create a package archive from a package_manifest.json
-| [extract](#extract) | extract the contents of <far_path> inside the Fuchsia package archive file to the output directory
-| [list](#list) | List the contents of Fuchia package archive file
-| [remove](#remove) | remove a file (<file_to_remove>) from an existing package archive (<archive>), placing the resulting archive in <output>
+| [add](#ffx_package_archive_add) | add a file (<file_to_add>) to an existing package archive (<archive>), overwriting the archive
+| [cat](#ffx_package_archive_cat) | write the contents of <far_path> inside the Fuchsia package archive file to stdout
+| [create](#ffx_package_archive_create) | create a package archive from a package_manifest.json
+| [extract](#ffx_package_archive_extract) | extract the contents of <far_path> inside the Fuchsia package archive file to the output directory
+| [list](#ffx_package_archive_list) | List the contents of Fuchia package archive file
+| [remove](#ffx_package_archive_remove) | remove a file (<file_to_remove>) from an existing package archive (<archive>), placing the resulting archive in <output>
 
 
 
@@ -8017,7 +8017,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### add
+#### add {#ffx_package_archive_add}
 
 add a file (<file_to_add>) to an existing package archive (<archive>), overwriting the archive
 
@@ -8045,7 +8045,7 @@ __Options__ | &nbsp;
 
 
 
-#### cat
+#### cat {#ffx_package_archive_cat}
 
 write the contents of <far_path> inside the Fuchsia package archive file to stdout
 
@@ -8068,7 +8068,7 @@ __Options__ | &nbsp;
 
 
 
-#### create
+#### create {#ffx_package_archive_create}
 
 create a package archive from a package_manifest.json
 
@@ -8094,7 +8094,7 @@ __Options__ | &nbsp;
 
 
 
-#### extract
+#### extract {#ffx_package_archive_extract}
 
 extract the contents of <far_path> inside the Fuchsia package archive file to the output directory
 
@@ -8121,7 +8121,7 @@ __Options__ | &nbsp;
 
 
 
-#### list
+#### list {#ffx_package_archive_list}
 
 List the contents of Fuchia package archive file
 
@@ -8145,7 +8145,7 @@ __Options__ | &nbsp;
 
 
 
-#### remove
+#### remove {#ffx_package_archive_remove}
 
 remove a file (<file_to_remove>) from an existing package archive (<archive>), placing the resulting archive in <output>
 
@@ -8171,7 +8171,7 @@ __Options__ | &nbsp;
 
 
 
-### build
+### build {#ffx_package_build}
 
 Builds a package.
 
@@ -8202,7 +8202,7 @@ __Options__ | &nbsp;
 
 
 
-### far
+### far {#ffx_package_far}
 
 Work with Fuchsia Archive Format (FAR) files
 
@@ -8219,10 +8219,10 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [cat](#cat) | Dump the contents of the <far_file> entry associated with <path> to stdout
-| [create](#create) | Create a FAR file from a directory. WARNING: this will overwrite <output_file> if it exists.
-| [extract](#extract) | Extract <paths> from <far_file> to <output-dir>. WARNING: this may overwrite existing files.
-| [list](#list) | List the entry paths contained in a FAR file
+| [cat](#ffx_package_far_cat) | Dump the contents of the <far_file> entry associated with <path> to stdout
+| [create](#ffx_package_far_create) | Create a FAR file from a directory. WARNING: this will overwrite <output_file> if it exists.
+| [extract](#ffx_package_far_extract) | Extract <paths> from <far_file> to <output-dir>. WARNING: this may overwrite existing files.
+| [list](#ffx_package_far_list) | List the entry paths contained in a FAR file
 
 
 
@@ -8231,7 +8231,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### cat
+#### cat {#ffx_package_far_cat}
 
 Dump the contents of the <far_file> entry associated with <path> to stdout
 
@@ -8254,7 +8254,7 @@ __Options__ | &nbsp;
 
 
 
-#### create
+#### create {#ffx_package_far_create}
 
 Create a FAR file from a directory. WARNING: this will overwrite <output_file> if it exists.
 
@@ -8277,7 +8277,7 @@ __Options__ | &nbsp;
 
 
 
-#### extract
+#### extract {#ffx_package_far_extract}
 
 Extract <paths> from <far_file> to <output-dir>. WARNING: this may overwrite existing files.
 
@@ -8302,7 +8302,7 @@ __Options__ | &nbsp;
 
 
 
-#### list
+#### list {#ffx_package_far_list}
 
 List the entry paths contained in a FAR file
 
@@ -8326,7 +8326,7 @@ __Options__ | &nbsp;
 
 
 
-### file-hash
+### file-hash {#ffx_package_file-hash}
 
 Compute the merkle tree root hash of one or more files.
 
@@ -8349,7 +8349,7 @@ __Options__ | &nbsp;
 
 
 
-## platform
+## platform {#ffx_platform}
 
 Manage platform build prerequisites
 
@@ -8366,7 +8366,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [preflight](#preflight) | Evaluate suitability for building and running Fuchsia
+| [preflight](#ffx_platform_preflight) | Evaluate suitability for building and running Fuchsia
 
 
 
@@ -8375,7 +8375,7 @@ __Subcommands__ | &nbsp;
 
 
 
-### preflight
+### preflight {#ffx_platform_preflight}
 
 Evaluate suitability for building and running Fuchsia
 
@@ -8399,7 +8399,7 @@ __Options__ | &nbsp;
 
 
 
-## product
+## product {#ffx_product}
 
 Discover and access product bundle metadata and image data.
 
@@ -8416,15 +8416,15 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [create](#create) | Create a Product Bundle using the outputs of Product Assembly.
-| [download](#download) | Download Product Bundle from GCS.
-| [get-artifacts](#get-artifacts) | Get the paths of a group of artifacts inside a Product Bundle.
-| [get-image-path](#get-image-path) | Get the path of an image inside a Product Bundle based on type and slot.
-| [get-repository](#get-repository) | Get the info of repository inside a Product Bundle.
-| [get-version](#get-version) | Get the product version of a Product Bundle.
-| [list](#list) | List all available products for a specific SDK version.
-| [lookup](#lookup) | Retrieve image data.
-| [show](#show) | Display a list of details from within a product bundle.
+| [create](#ffx_product_create) | Create a Product Bundle using the outputs of Product Assembly.
+| [download](#ffx_product_download) | Download Product Bundle from GCS.
+| [get-artifacts](#ffx_product_get-artifacts) | Get the paths of a group of artifacts inside a Product Bundle.
+| [get-image-path](#ffx_product_get-image-path) | Get the path of an image inside a Product Bundle based on type and slot.
+| [get-repository](#ffx_product_get-repository) | Get the info of repository inside a Product Bundle.
+| [get-version](#ffx_product_get-version) | Get the product version of a Product Bundle.
+| [list](#ffx_product_list) | List all available products for a specific SDK version.
+| [lookup](#ffx_product_lookup) | Retrieve image data.
+| [show](#ffx_product_show) | Display a list of details from within a product bundle.
 
 
 
@@ -8433,7 +8433,7 @@ __Subcommands__ | &nbsp;
 
 
 
-### create
+### create {#ffx_product_create}
 
 Create a Product Bundle using the outputs of Product Assembly.
 
@@ -8471,7 +8471,7 @@ __Options__ | &nbsp;
 
 
 
-### download
+### download {#ffx_product_download}
 
 Download Product Bundle from GCS.
 
@@ -8523,7 +8523,7 @@ __Examples__
 
 
 
-### get-artifacts
+### get-artifacts {#ffx_product_get-artifacts}
 
 Get the paths of a group of artifacts inside a Product Bundle.
 
@@ -8548,7 +8548,7 @@ __Options__ | &nbsp;
 
 
 
-### get-image-path
+### get-image-path {#ffx_product_get-image-path}
 
 Get the path of an image inside a Product Bundle based on type and slot.
 
@@ -8575,7 +8575,7 @@ __Options__ | &nbsp;
 
 
 
-### get-repository
+### get-repository {#ffx_product_get-repository}
 
 Get the info of repository inside a Product Bundle.
 
@@ -8598,7 +8598,7 @@ __Options__ | &nbsp;
 
 
 
-### get-version
+### get-version {#ffx_product_get-version}
 
 Get the product version of a Product Bundle.
 
@@ -8621,7 +8621,7 @@ __Options__ | &nbsp;
 
 
 
-### list
+### list {#ffx_product_list}
 
 List all available products for a specific SDK version.
 
@@ -8672,7 +8672,7 @@ __Examples__
 
 
 
-### lookup
+### lookup {#ffx_product_lookup}
 
 Retrieve image data.
 
@@ -8706,7 +8706,7 @@ __Examples__
 
 
 
-### show
+### show {#ffx_product_show}
 
 Display a list of details from within a product bundle.
 
@@ -8731,7 +8731,7 @@ __Options__ | &nbsp;
 
 
 
-## repository
+## repository {#ffx_repository}
 
 Inspect and manage package repositories
 
@@ -8748,16 +8748,16 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [add](#add) | Make the daemon aware of specific product bundle repositories
-| [add-from-pm](#add-from-pm) | Make the daemon aware of a specific pm-built repository
-| [create](#create) | Create a repository.
-| [default](#default) | Manage the default repository
-| [list](#list) | List all repositories
-| [package](#package) | List the packages inside a repository
-| [publish](#publish) | Publish packages.
-| [remove](#remove) | 
-| [serve](#serve) | serve repositories and product bundles, and register repositories to device
-| [server](#server) | Inspect and manage the repository server
+| [add](#ffx_repository_add) | Make the daemon aware of specific product bundle repositories
+| [add-from-pm](#ffx_repository_add-from-pm) | Make the daemon aware of a specific pm-built repository
+| [create](#ffx_repository_create) | Create a repository.
+| [default](#ffx_repository_default) | Manage the default repository
+| [list](#ffx_repository_list) | List all repositories
+| [package](#ffx_repository_package) | List the packages inside a repository
+| [publish](#ffx_repository_publish) | Publish packages.
+| [remove](#ffx_repository_remove) | 
+| [serve](#ffx_repository_serve) | serve repositories and product bundles, and register repositories to device
+| [server](#ffx_repository_server) | Inspect and manage the repository server
 
 
 
@@ -8766,7 +8766,7 @@ __Subcommands__ | &nbsp;
 
 
 
-### add
+### add {#ffx_repository_add}
 
 Make the daemon aware of specific product bundle repositories
 
@@ -8790,7 +8790,7 @@ __Options__ | &nbsp;
 
 
 
-### add-from-pm
+### add-from-pm {#ffx_repository_add-from-pm}
 
 Make the daemon aware of a specific pm-built repository
 
@@ -8815,7 +8815,7 @@ __Options__ | &nbsp;
 
 
 
-### create
+### create {#ffx_repository_create}
 
 Create a repository.
 
@@ -8840,7 +8840,7 @@ __Options__ | &nbsp;
 
 
 
-### default
+### default {#ffx_repository_default}
 
 Manage the default repository
 
@@ -8857,9 +8857,9 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [get](#get) | Get the default configured repository
-| [set](#set) | Set the default repository
-| [unset](#unset) | Clears the default configured repository
+| [get](#ffx_repository_default_get) | Get the default configured repository
+| [set](#ffx_repository_default_set) | Set the default repository
+| [unset](#ffx_repository_default_unset) | Clears the default configured repository
 
 
 __Examples__
@@ -8884,7 +8884,7 @@ repository is designated by a `*` next to the name. This is an alias for the
 
 
 
-#### get
+#### get {#ffx_repository_default_get}
 
 Get the default configured repository
 
@@ -8911,7 +8911,7 @@ Returns an empty string if no default is configured.</pre>
 
 
 
-#### set
+#### set {#ffx_repository_default_set}
 
 Set the default repository
 
@@ -8959,7 +8959,7 @@ with a `*` in the output list.</pre>
 
 
 
-#### unset
+#### unset {#ffx_repository_default_unset}
 
 Clears the default configured repository
 
@@ -9003,7 +9003,7 @@ __Notes__
 
 
 
-### list
+### list {#ffx_repository_list}
 
 List all repositories
 
@@ -9026,7 +9026,7 @@ __Options__ | &nbsp;
 
 
 
-### package
+### package {#ffx_repository_package}
 
 List the packages inside a repository
 
@@ -9043,9 +9043,9 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [extract-archive](#extract-archive) | Extract a package archive from the repository
-| [list](#list) | Inspect and manage package repositories
-| [show](#show) | Inspect content of a package
+| [extract-archive](#ffx_repository_package_extract-archive) | Extract a package archive from the repository
+| [list](#ffx_repository_package_list) | Inspect and manage package repositories
+| [show](#ffx_repository_package_show) | Inspect content of a package
 
 
 
@@ -9054,7 +9054,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### extract-archive
+#### extract-archive {#ffx_repository_package_extract-archive}
 
 Extract a package archive from the repository
 
@@ -9079,7 +9079,7 @@ __Options__ | &nbsp;
 
 
 
-#### list
+#### list {#ffx_repository_package_list}
 
 Inspect and manage package repositories
 
@@ -9105,7 +9105,7 @@ __Options__ | &nbsp;
 
 
 
-#### show
+#### show {#ffx_repository_package_show}
 
 Inspect content of a package
 
@@ -9131,7 +9131,7 @@ __Options__ | &nbsp;
 
 
 
-### publish
+### publish {#ffx_repository_publish}
 
 Publish packages.
 
@@ -9172,7 +9172,7 @@ __Options__ | &nbsp;
 
 
 
-### remove
+### remove {#ffx_repository_remove}
 
 
 
@@ -9195,7 +9195,7 @@ __Options__ | &nbsp;
 
 
 
-### serve
+### serve {#ffx_repository_serve}
 
 serve repositories and product bundles, and register repositories to device
 
@@ -9229,7 +9229,7 @@ __Options__ | &nbsp;
 
 
 
-### server
+### server {#ffx_repository_server}
 
 Inspect and manage the repository server
 
@@ -9246,10 +9246,10 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [list](#list) | Retrieves the status of the repository server. If server is running will also return socket address. Note that all repositories under `ffx repository list` will be running as subpaths at the returned address.
-| [start](#start) | Starts the repository server. Note that all repositories listed from `ffx repository list` will be started as subpaths.
-| [status](#status) | Retrieves the status of the repository server. If server is running will also return socket address. Note that all repositories under `ffx repository list` will be running as subpaths at the returned address.
-| [stop](#stop) | Stops the repository server
+| [list](#ffx_repository_server_list) | Retrieves the status of the repository server. If server is running will also return socket address. Note that all repositories under `ffx repository list` will be running as subpaths at the returned address.
+| [start](#ffx_repository_server_start) | Starts the repository server. Note that all repositories listed from `ffx repository list` will be started as subpaths.
+| [status](#ffx_repository_server_status) | Retrieves the status of the repository server. If server is running will also return socket address. Note that all repositories under `ffx repository list` will be running as subpaths at the returned address.
+| [stop](#ffx_repository_server_stop) | Stops the repository server
 
 
 
@@ -9258,7 +9258,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### list
+#### list {#ffx_repository_server_list}
 
 Retrieves the status of the repository server. If server is running will also return socket address. Note that all repositories under `ffx repository list` will be running as subpaths at the returned address.
 
@@ -9283,7 +9283,7 @@ __Options__ | &nbsp;
 
 
 
-#### start
+#### start {#ffx_repository_server_start}
 
 Starts the repository server. Note that all repositories listed from `ffx repository list` will be started as subpaths.
 
@@ -9320,7 +9320,7 @@ __Options__ | &nbsp;
 
 
 
-#### status
+#### status {#ffx_repository_server_status}
 
 Retrieves the status of the repository server. If server is running will also return socket address. Note that all repositories under `ffx repository list` will be running as subpaths at the returned address.
 
@@ -9343,7 +9343,7 @@ __Options__ | &nbsp;
 
 
 
-#### stop
+#### stop {#ffx_repository_server_stop}
 
 Stops the repository server
 
@@ -9367,7 +9367,7 @@ __Options__ | &nbsp;
 
 
 
-## sdk
+## sdk {#ffx_sdk}
 
 Modify or query the installed SDKs
 
@@ -9384,10 +9384,10 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [populate-path](#populate-path) | Populates the given path with symlinks to the `fuchsha-sdk-run` tool to run project-specific sdk tools
-| [run](#run) | Run a host tool from the active sdk
-| [set](#set) | Set sdk-related configuration options
-| [version](#version) | Retrieve the version of the current SDK
+| [populate-path](#ffx_sdk_populate-path) | Populates the given path with symlinks to the `fuchsha-sdk-run` tool to run project-specific sdk tools
+| [run](#ffx_sdk_run) | Run a host tool from the active sdk
+| [set](#ffx_sdk_set) | Set sdk-related configuration options
+| [version](#ffx_sdk_version) | Retrieve the version of the current SDK
 
 
 
@@ -9396,7 +9396,7 @@ __Subcommands__ | &nbsp;
 
 
 
-### populate-path
+### populate-path {#ffx_sdk_populate-path}
 
 Populates the given path with symlinks to the `fuchsha-sdk-run` tool to run project-specific sdk tools
 
@@ -9419,7 +9419,7 @@ __Options__ | &nbsp;
 
 
 
-### run
+### run {#ffx_sdk_run}
 
 Run a host tool from the active sdk
 
@@ -9442,7 +9442,7 @@ __Options__ | &nbsp;
 
 
 
-### set
+### set {#ffx_sdk_set}
 
 Set sdk-related configuration options
 
@@ -9459,7 +9459,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [root](#root) | Sets the path to the root of the preferred SDK
+| [root](#ffx_sdk_set_root) | Sets the path to the root of the preferred SDK
 
 
 
@@ -9468,7 +9468,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### root
+#### root {#ffx_sdk_set_root}
 
 Sets the path to the root of the preferred SDK
 
@@ -9491,7 +9491,7 @@ __Options__ | &nbsp;
 
 
 
-### version
+### version {#ffx_sdk_version}
 
 Retrieve the version of the current SDK
 
@@ -9514,7 +9514,7 @@ __Options__ | &nbsp;
 
 
 
-## session
+## session {#ffx_session}
 
 Control the session component.
 
@@ -9531,14 +9531,14 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [add](#add) | Add an element to the current session.
-| [drop-power-lease](#drop-power-lease) | Drop the power lease reserved for the current session component.
-| [launch](#launch) | Launch a session component.
-| [remove](#remove) | Remove an element from the current session.
-| [restart](#restart) | Restart the current session component.
-| [show](#show) | Show information about the current session
-| [start](#start) | Start the default session component.
-| [stop](#stop) | Stop the session component.
+| [add](#ffx_session_add) | Add an element to the current session.
+| [drop-power-lease](#ffx_session_drop-power-lease) | Drop the power lease reserved for the current session component.
+| [launch](#ffx_session_launch) | Launch a session component.
+| [remove](#ffx_session_remove) | Remove an element from the current session.
+| [restart](#ffx_session_restart) | Restart the current session component.
+| [show](#ffx_session_show) | Show information about the current session
+| [start](#ffx_session_start) | Start the default session component.
+| [stop](#ffx_session_stop) | Stop the session component.
 
 
 
@@ -9550,7 +9550,7 @@ __Notes__
 
 
 
-### add
+### add {#ffx_session_add}
 
 Add an element to the current session.
 
@@ -9586,7 +9586,7 @@ __Examples__
 
 
 
-### drop-power-lease
+### drop-power-lease {#ffx_session_drop-power-lease}
 
 Drop the power lease reserved for the current session component.
 
@@ -9612,7 +9612,7 @@ __Notes__
 
 
 
-### launch
+### launch {#ffx_session_launch}
 
 Launch a session component.
 
@@ -9644,7 +9644,7 @@ __Examples__
 
 
 
-### remove
+### remove {#ffx_session_remove}
 
 Remove an element from the current session.
 
@@ -9670,7 +9670,7 @@ __Options__ | &nbsp;
 
 
 
-### restart
+### restart {#ffx_session_restart}
 
 Restart the current session component.
 
@@ -9696,7 +9696,7 @@ __Notes__
 
 
 
-### show
+### show {#ffx_session_show}
 
 Show information about the current session
 
@@ -9719,7 +9719,7 @@ __Options__ | &nbsp;
 
 
 
-### start
+### start {#ffx_session_start}
 
 Start the default session component.
 
@@ -9745,7 +9745,7 @@ __Notes__
 
 
 
-### stop
+### stop {#ffx_session_stop}
 
 Stop the session component.
 
@@ -9768,7 +9768,7 @@ __Options__ | &nbsp;
 
 
 
-## target
+## target {#ffx_target}
 
 Interact with a target device or emulator
 
@@ -9785,26 +9785,26 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [add](#add) | Make the daemon aware of a specific target
-| [bootloader](#bootloader) | Communicates with the bootloader
-| [clear-preferred-ssh-address](#clear-preferred-ssh-address) | Clears a previously configured SSH address
-| [default](#default) | Manage the default target
-| [echo](#echo) | run echo test against the target
-| [flash](#flash) | Flash an image to a target device
-| [get-ssh-address](#get-ssh-address) | Get the target's ssh address
-| [get-time](#get-time) | Returns the current time in the system monotonic clock.
-| [list](#list) | List all targets
-| [off](#off) | Powers off a target
-| [reboot](#reboot) | Reboots a target
-| [remove](#remove) | Make the daemon forget a specific target
-| [repository](#repository) | Interact with target repository registration
-| [screenshot](#screenshot) | Takes a screenshot of the target
-| [set-preferred-ssh-address](#set-preferred-ssh-address) | Sets the preferred SSH address
-| [show](#show) | Display relevant information for the target
-| [snapshot](#snapshot) | Takes a snapshot of the target's state
-| [ssh](#ssh) | SSH to a target device
-| [update](#update) | Update base system software on target
-| [wait](#wait) | Wait until able to establish a remote control connection to the target.
+| [add](#ffx_target_add) | Make the daemon aware of a specific target
+| [bootloader](#ffx_target_bootloader) | Communicates with the bootloader
+| [clear-preferred-ssh-address](#ffx_target_clear-preferred-ssh-address) | Clears a previously configured SSH address
+| [default](#ffx_target_default) | Manage the default target
+| [echo](#ffx_target_echo) | run echo test against the target
+| [flash](#ffx_target_flash) | Flash an image to a target device
+| [get-ssh-address](#ffx_target_get-ssh-address) | Get the target's ssh address
+| [get-time](#ffx_target_get-time) | Returns the current time in the system monotonic clock.
+| [list](#ffx_target_list) | List all targets
+| [off](#ffx_target_off) | Powers off a target
+| [reboot](#ffx_target_reboot) | Reboots a target
+| [remove](#ffx_target_remove) | Make the daemon forget a specific target
+| [repository](#ffx_target_repository) | Interact with target repository registration
+| [screenshot](#ffx_target_screenshot) | Takes a screenshot of the target
+| [set-preferred-ssh-address](#ffx_target_set-preferred-ssh-address) | Sets the preferred SSH address
+| [show](#ffx_target_show) | Display relevant information for the target
+| [snapshot](#ffx_target_snapshot) | Takes a snapshot of the target's state
+| [ssh](#ffx_target_ssh) | SSH to a target device
+| [update](#ffx_target_update) | Update base system software on target
+| [wait](#ffx_target_wait) | Wait until able to establish a remote control connection to the target.
 
 
 
@@ -9824,7 +9824,7 @@ target.</pre>
 
 
 
-### add
+### add {#ffx_target_add}
 
 Make the daemon aware of a specific target
 
@@ -9877,7 +9877,7 @@ connectivity error is encountered), the target will also be removed.
 
 
 
-### bootloader
+### bootloader {#ffx_target_bootloader}
 
 Communicates with the bootloader
 
@@ -9898,10 +9898,10 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [boot](#boot) | RAM boots a fastboot target.
-| [info](#info) | Prints fastboot variables for target.
-| [lock](#lock) | Locks a fastboot target.
-| [unlock](#unlock) | Unlocks a fastboot target.
+| [boot](#ffx_target_bootloader_boot) | RAM boots a fastboot target.
+| [info](#ffx_target_bootloader_info) | Prints fastboot variables for target.
+| [lock](#ffx_target_bootloader_lock) | Locks a fastboot target.
+| [unlock](#ffx_target_bootloader_unlock) | Unlocks a fastboot target.
 
 
 
@@ -9910,7 +9910,7 @@ __Subcommands__ | &nbsp;
 
 
 
-#### boot
+#### boot {#ffx_target_bootloader_boot}
 
 RAM boots a fastboot target.
 
@@ -9937,7 +9937,7 @@ only used if zbi and vbmeta files are not present
 
 
 
-#### info
+#### info {#ffx_target_bootloader_info}
 
 Prints fastboot variables for target.
 
@@ -9960,7 +9960,7 @@ __Options__ | &nbsp;
 
 
 
-#### lock
+#### lock {#ffx_target_bootloader_lock}
 
 Locks a fastboot target.
 
@@ -9983,7 +9983,7 @@ __Options__ | &nbsp;
 
 
 
-#### unlock
+#### unlock {#ffx_target_bootloader_unlock}
 
 Unlocks a fastboot target.
 
@@ -10008,7 +10008,7 @@ __Options__ | &nbsp;
 
 
 
-### clear-preferred-ssh-address
+### clear-preferred-ssh-address {#ffx_target_clear-preferred-ssh-address}
 
 Clears a previously configured SSH address
 
@@ -10038,7 +10038,7 @@ logic.</pre>
 
 
 
-### default
+### default {#ffx_target_default}
 
 Manage the default target
 
@@ -10055,9 +10055,9 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [get](#get) | Get the default configured target
-| [set](#set) | Set the default target
-| [unset](#unset) | Clears the default configured target
+| [get](#ffx_target_default_get) | Get the default configured target
+| [set](#ffx_target_default_set) | Set the default target
+| [unset](#ffx_target_default_unset) | Clears the default configured target
 
 
 __Examples__
@@ -10082,7 +10082,7 @@ target is designated by a `*` next to the name. This is an alias for the
 
 
 
-#### get
+#### get {#ffx_target_default_get}
 
 Get the default configured target
 
@@ -10111,7 +10111,7 @@ Returns an empty string if no default is configured.</pre>
 
 
 
-#### set
+#### set {#ffx_target_default_set}
 
 Set the default target
 
@@ -10159,7 +10159,7 @@ with a `*` in the output list.</pre>
 
 
 
-#### unset
+#### unset {#ffx_target_default_unset}
 
 Clears the default configured target
 
@@ -10203,7 +10203,7 @@ __Notes__
 
 
 
-### echo
+### echo {#ffx_target_echo}
 
 run echo test against the target
 
@@ -10227,7 +10227,7 @@ __Options__ | &nbsp;
 
 
 
-### flash
+### flash {#ffx_target_flash}
 
 Flash an image to a target device
 
@@ -10289,7 +10289,7 @@ The format for the `--oem-stage` parameter is a comma separated pair:
 
 
 
-### get-ssh-address
+### get-ssh-address {#ffx_target_get-ssh-address}
 
 Get the target's ssh address
 
@@ -10324,7 +10324,7 @@ __Errors__ | &nbsp;
 | 2 | Unable to get ssh address from target
 
 
-### get-time
+### get-time {#ffx_target_get-time}
 
 Returns the current time in the system monotonic clock.
 This is the number of nanoseconds since the system was powered on.
@@ -10360,7 +10360,7 @@ __Examples__
 
 
 
-### list
+### list {#ffx_target_list}
 
 List all targets
 
@@ -10436,7 +10436,7 @@ __Errors__ | &nbsp;
 | 2 | If a nodename is supplied, an error code of 2 will be returned if the nodename cannot be resolved
 
 
-### off
+### off {#ffx_target_off}
 
 Powers off a target
 
@@ -10470,7 +10470,7 @@ __Errors__ | &nbsp;
 | 1 | Timeout while powering off target.
 
 
-### reboot
+### reboot {#ffx_target_reboot}
 
 Reboots a target
 
@@ -10510,7 +10510,7 @@ __Errors__ | &nbsp;
 | 1 | Timeout while powering off target.
 
 
-### remove
+### remove {#ffx_target_remove}
 
 Make the daemon forget a specific target
 
@@ -10549,7 +10549,7 @@ for best results, copy the exact address from ffx target list.</pre>
 
 
 
-### repository
+### repository {#ffx_target_repository}
 
 Interact with target repository registration
 
@@ -10566,9 +10566,9 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [deregister](#deregister) | Make the target forget a specific repository
-| [list](#list) | List all the repositories on a target
-| [register](#register) | Make the target aware of a specific repository
+| [deregister](#ffx_target_repository_deregister) | Make the target forget a specific repository
+| [list](#ffx_target_repository_list) | List all the repositories on a target
+| [register](#ffx_target_repository_register) | Make the target aware of a specific repository
 
 
 
@@ -10583,7 +10583,7 @@ __Notes__
 
 
 
-#### deregister
+#### deregister {#ffx_target_repository_deregister}
 
 Make the target forget a specific repository
 
@@ -10607,7 +10607,7 @@ __Options__ | &nbsp;
 
 
 
-#### list
+#### list {#ffx_target_repository_list}
 
 List all the repositories on a target
 
@@ -10630,7 +10630,7 @@ __Options__ | &nbsp;
 
 
 
-#### register
+#### register {#ffx_target_repository_register}
 
 Make the target aware of a specific repository
 
@@ -10657,7 +10657,7 @@ __Options__ | &nbsp;
 
 
 
-### screenshot
+### screenshot {#ffx_target_screenshot}
 
 Takes a screenshot of the target
 
@@ -10699,7 +10699,7 @@ The screenshot file name is `screenshot.<format>`.</pre>
 
 
 
-### set-preferred-ssh-address
+### set-preferred-ssh-address {#ffx_target_set-preferred-ssh-address}
 
 Sets the preferred SSH address
 
@@ -10742,7 +10742,7 @@ version changes or restarts.</pre>
 
 
 
-### show
+### show {#ffx_target_show}
 
 Display relevant information for the target
 
@@ -10782,7 +10782,7 @@ __Errors__ | &nbsp;
 | 1 | Timeout retrieving target information.
 
 
-### snapshot
+### snapshot {#ffx_target_snapshot}
 
 Takes a snapshot of the target's state
 
@@ -10825,7 +10825,7 @@ Snapshot contents:
 
 
 
-### ssh
+### ssh {#ffx_target_ssh}
 
 SSH to a target device
 
@@ -10861,7 +10861,7 @@ To ssh and run a command:
 
 
 
-### update
+### update {#ffx_target_update}
 
 Update base system software on target
 
@@ -10878,9 +10878,9 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [channel](#channel) | View and manage update channels
-| [check-now](#check-now) | Check and perform the system update operation
-| [force-install](#force-install) | Trigger the system updater manually
+| [channel](#ffx_target_update_channel) | View and manage update channels
+| [check-now](#ffx_target_update_check-now) | Check and perform the system update operation
+| [force-install](#ffx_target_update_force-install) | Trigger the system updater manually
 
 
 
@@ -10892,7 +10892,7 @@ __Notes__
 
 
 
-#### channel
+#### channel {#ffx_target_update_channel}
 
 View and manage update channels
 
@@ -10909,10 +10909,10 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [get-current](#get-current) | Return the currently configured update channel
-| [get-next](#get-next) | Return the next or target update channel
-| [list](#list) | List the known update channels
-| [set](#set) | Sets the update channel
+| [get-current](#ffx_target_update_channel_get-current) | Return the currently configured update channel
+| [get-next](#ffx_target_update_channel_get-next) | Return the next or target update channel
+| [list](#ffx_target_update_channel_list) | List the known update channels
+| [set](#ffx_target_update_channel_set) | Sets the update channel
 
 
 
@@ -10926,7 +10926,7 @@ system.</pre>
 
 
 
-##### get-current
+##### get-current {#ffx_target_update_channel_get-current}
 
 Return the currently configured update channel
 
@@ -10955,7 +10955,7 @@ __Errors__ | &nbsp;
 | 1 | Timeout while getting update channel.
 
 
-##### get-next
+##### get-next {#ffx_target_update_channel_get-next}
 
 Return the next or target update channel
 
@@ -10986,7 +10986,7 @@ __Errors__ | &nbsp;
 | 1 | Timeout while getting update channel.
 
 
-##### list
+##### list {#ffx_target_update_channel_list}
 
 List the known update channels
 
@@ -11017,7 +11017,7 @@ __Errors__ | &nbsp;
 | 1 | Timeout while getting list of update channel.
 
 
-##### set
+##### set {#ffx_target_update_channel_set}
 
 Sets the update channel
 
@@ -11063,7 +11063,7 @@ __Errors__ | &nbsp;
 | 1 | Timeout while setting update channel.
 
 
-#### check-now
+#### check-now {#ffx_target_update_check-now}
 
 Check and perform the system update operation
 
@@ -11106,7 +11106,7 @@ a separate service has initiated a check for update.</pre>
 
 
 
-#### force-install
+#### force-install {#ffx_target_update_force-install}
 
 Trigger the system updater manually
 
@@ -11155,7 +11155,7 @@ after update has been successfully applied.</pre>
 
 
 
-### wait
+### wait {#ffx_target_wait}
 
 Wait until able to establish a remote control connection to the target.
 
@@ -11183,7 +11183,7 @@ __Errors__ | &nbsp;
 | 1 | Timeout while getting ssh address
 
 
-## version
+## version {#ffx_version}
 
 Print out ffx tool and daemon versions
 
