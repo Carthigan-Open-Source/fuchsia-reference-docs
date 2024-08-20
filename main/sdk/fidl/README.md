@@ -632,7 +632,14 @@
 </tr>
 <tr>
     <td><a href="fuchsia.power.metrics/index">fuchsia.power.metrics</a></td>
-    <td></td>
+    <td> This library defines a protocol for test clients to communicate with the metrics recorder,
+ specifying:
+ - Metrics type: e.g., temperature, CPU, GPU, network, power.
+ - Test duration.
+ - Sampling rate.
+ - Record processed statistics: minimum, maximum, and average values.
+ - Statistic processing interval (if applicable).
+</td>
 </tr>
 <tr>
     <td><a href="fuchsia.power.profile/index">fuchsia.power.profile</a></td>
