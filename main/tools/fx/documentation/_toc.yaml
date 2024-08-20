@@ -7,7 +7,5 @@ toc:
   path: /reference/tools/fx/cmd/fidldoc.md
 - title: "move-docs"
   path: /reference/tools/fx/cmd/move-docs.md
-- title: "rustdoc-link"
-  path: /reference/tools/fx/cmd/rustdoc-link.md
 - title: "rustdoc"
   path: /reference/tools/fx/cmd/rustdoc.md
