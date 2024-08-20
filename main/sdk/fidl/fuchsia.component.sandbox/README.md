@@ -871,7 +871,7 @@ store.</li>
 </table>
 
 ## Receiver {#Receiver}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=512)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=510)*
 <p>A receiver is served by components and allows them to receive channels
 from the framework.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -897,7 +897,7 @@ from the framework.</p>
 
 
 ## Router {#Router}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=502)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=500)*
 <p>A router allows a client to request a capability.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1205,7 +1205,7 @@ instance or component manager's instance.</p>
 </table>
 
 ### ProtocolPayload [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProtocolPayload data-text="ProtocolPayload"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=519)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=517)*
 <p>Contains a protocol open request.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1222,7 +1222,7 @@ instance or component manager's instance.</p>
 </table>
 
 ### Router_Route_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Router_Route_Response data-text="Router_Route_Response"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=503)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=501)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1432,7 +1432,7 @@ not be cloned.</p>
 ### RouterError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RouterError data-text="RouterError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=491)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=489)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -1463,17 +1463,8 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="RouteRequest.availability">
-<td><h3 id="RouteRequest.availability" class="add-link hide-from-toc">1</h3></td>
-            <td><code>availability</code></td>
-            <td>
-                <code><a class='link' href='#Availability'>Availability</a></code>
-            </td>
-            <td><p>The requested availability for this capability.</p>
-</td>
-        </tr>
         <tr id="RouteRequest.requesting">
-<td><h3 id="RouteRequest.requesting" class="add-link hide-from-toc">2</h3></td>
+<td><h3 id="RouteRequest.requesting" class="add-link hide-from-toc">1</h3></td>
             <td><code>requesting</code></td>
             <td>
                 <code><a class='link' href='#InstanceToken'>InstanceToken</a></code>
@@ -1482,7 +1473,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
         <tr id="RouteRequest.metadata">
-<td><h3 id="RouteRequest.metadata" class="add-link hide-from-toc">3</h3></td>
+<td><h3 id="RouteRequest.metadata" class="add-link hide-from-toc">2</h3></td>
             <td><code>metadata</code></td>
             <td>
                 <code><a class='link' href='#DictionaryRef'>DictionaryRef</a></code>
@@ -2168,7 +2159,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Router_Route_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Router_Route_Result data-text="Router_Route_Result"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=503)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=501)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Router_Route_Result.response">
