@@ -223,6 +223,10 @@ let relative = path.make_relative_to_dir("some/path")?; assert_eq!( relative, Fi
     <td>Platform configuration options for the input area.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/LocationConfig">LocationConfig</a></td>
+    <td>Platform configuration options for the location services</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/MdnsConfig">MdnsConfig</a></td>
     <td>Platform configuration options to use for the mdns area.</td>
 </tr>

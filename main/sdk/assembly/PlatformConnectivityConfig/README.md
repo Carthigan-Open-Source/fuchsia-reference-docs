@@ -40,4 +40,10 @@ Platform configuration options for the connectivity area.
             <td></td>
             <td>\[object]</td>
         </tr>
+        <tr id="location">
+            <td><code>location</code></td>
+            <td><code><a class='link' href="../LocationConfig">LocationConfig</code></td>
+            <td></td>
+            <td>\[object]</td>
+        </tr>
 </table>
