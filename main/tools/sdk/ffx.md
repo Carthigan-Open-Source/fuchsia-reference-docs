@@ -7975,6 +7975,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [archive](#ffx_package_archive) | Archive Fuchsia packages
+| [blob](#ffx_package_blob) | Work with Fuchsia blob files.
 | [build](#ffx_package_build) | Builds a package.
 | [far](#ffx_package_far) | Work with Fuchsia Archive Format (FAR) files
 | [file-hash](#ffx_package_file-hash) | Compute the merkle tree root hash of one or more files.
@@ -8161,6 +8162,108 @@ __Options__ | &nbsp;
 | <nobr>-a, --archive</nobr> | package archive
 | <nobr>-f, --file-to-remove</nobr> | file to add to the package archive
 | <nobr>-o, --output</nobr> | file to add to the package archive
+
+
+
+
+
+
+
+
+
+
+### blob {#ffx_package_blob}
+
+Work with Fuchsia blob files.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package blob [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [compress](#ffx_package_blob_compress) | Compress one or more blobs
+| [decompress](#ffx_package_blob_decompress) | Decompress one or more blobs
+| [hash](#ffx_package_blob_hash) | Compute the merkle tree root hash of one or more delivery blobs or uncompressed blobs.
+
+
+
+
+
+
+
+
+#### compress {#ffx_package_blob_compress}
+
+Compress one or more blobs
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package blob compress [-t <type>] -o <output> [--hash-as-name] [paths...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-t, --type</nobr> | delivery blob type
+| <nobr>-o, --output</nobr> | output compressed blobs into this directory
+| <nobr>--hash-as-name</nobr> | use the merkle root of each file as its output name
+
+
+
+
+
+
+
+
+
+
+#### decompress {#ffx_package_blob_decompress}
+
+Decompress one or more blobs
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package blob decompress -o <output> [paths...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-o, --output</nobr> | output decompressed blobs into this directory
+
+
+
+
+
+
+
+
+
+
+#### hash {#ffx_package_blob_hash}
+
+Compute the merkle tree root hash of one or more delivery blobs or uncompressed blobs.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package blob hash [-u] [paths...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-u, --uncompressed</nobr> | blobs are uncompressed instead of delivery blobs
 
 
 
