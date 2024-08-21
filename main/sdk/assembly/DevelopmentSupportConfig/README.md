@@ -10,6 +10,12 @@ Platform configuration options for enabling development support.
             <td></td>
             <td></td>
         </tr>
+        <tr id="tools">
+            <td><code>tools</code></td>
+            <td><code><a class='link' href="../ToolsConfig">ToolsConfig</code></td>
+            <td>Tools to enable along with development support</td>
+            <td>\[object]</td>
+        </tr>
         <tr id="include_sl4f">
             <td><code>include_sl4f</code></td>
             <td><code>bool</code></td>

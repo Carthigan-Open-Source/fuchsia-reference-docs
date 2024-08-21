@@ -89,6 +89,10 @@ These control security and behavioral settings within the platform, and can chan
     <td>Configuration options for the component policy.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/ConnectivityToolsConfig">ConnectivityToolsConfig</a></td>
+    <td>Platform-provided tools for development and debugging connectivity.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/DataFilesystemFormat">DataFilesystemFormat</a></td>
     <td>The data format to use inside the fvm.</td>
 </tr>
@@ -421,6 +425,10 @@ no description</td>
 <tr>
     <td><a href="/reference/assembly/TimekeeperConfig">TimekeeperConfig</a></td>
     <td>Platform configuration options for the input area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ToolsConfig">ToolsConfig</a></td>
+    <td>Platform-provided tools for development and debugging.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/Type">Type</a></td>
