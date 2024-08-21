@@ -4315,7 +4315,7 @@ that the secure heap is acceptable via <code>heap_permitted</code>, or specify
 ### BufferUsage  {#BufferUsage data-text="BufferUsage"}
 
 
-*Defined in [fuchsia.sysmem2/usages.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=8)*
+*Defined in [fuchsia.sysmem2/usages.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=9)*
 <p>Describes how a client will access the contents of a buffer.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
 
@@ -4372,6 +4372,224 @@ usages.fidl.</p>
                 <code>uint32</code>
             </td>
             <td><p>If set, holds video usage bits. See <code>VIDEO_USAGE_*</code> bits in usages.fidl.</p>
+</td>
+        </tr>
+</table>
+
+### Config  {#Config data-text="Config"}
+
+
+*Defined in [fuchsia.sysmem2/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/config.fidl;l=37)*
+<p>This type is fidl::Persist()'ed in the sysmem_config.persistent_fidl file
+within the sysmem domain config by the assembly tool, and read by the sysmem
+driver.</p>
+<p>Normally json[5] would be preferable for config, but we generate this config
+in rust using FIDL types (to avoid repetition and to take advantage of FIDL
+rust codegen), and there's no json schema for FIDL types.</p>
+<p>Currently there is no mechanism to change anything in this config at runtime
+or from boot to boot. This config is static per run of the assembly tool.</p>
+<p>See src/lib/assembly/config_schema/src/platform_config/sysmem_config.rs for
+aspects of sysmem config which are specified directly inline in board info
+or assembly platform config. The two parts of sysmem config don't
+(currently) overlap. The config here is for aspects of sysmem config which
+would be too verbose for direct inclusion in board info or assembly platform
+config. In addition, some/most of the pixel format cost entries are
+programmatically generated (as of this comment).</p>
+<p>Prior to aggregation by assembly tool, there are multiple .persistent_fidl
+files each storing its own Config instance. The board info and assembly
+platform config lists the input persistent_fidl files, with board info
+logically before assembly platform config. The overall list of files is
+processed, which allows later files to override/replace info in prior files.</p>
+<p>Because this type is only intended for use with persistent fidl, where the
+length of a serialized instance isn't bounded, we don't bound the internal
+vector element counts.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Config.format_costs">
+<td><h3 id="Config.format_costs" class="add-link hide-from-toc">1</h3></td>
+            <td><code>format_costs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#FormatCostEntry'>FormatCostEntry</a>&gt;</code>
+            </td>
+            <td><p>This is the ordered list of FormatCost entries which will be considered
+by sysmem when breaking ties among formats supported by all participants
+of a buffer collection.</p>
+<p>During config aggregation, if a later entry has matching FormatCostKey,
+the earlier entry is omitted/removed. This allows later files to
+override entries in earlier files, and allows files specified in
+assembly platform config to override entries in files specified in the
+board info.</p>
+<p>This vector will normally not have any two entries with matching
+pixel_format, pixel_format_modifier, and buffer_usage_bits in the Config
+instance loaded from sysmem_config.persistent_fidl by sysmem. If somehow
+two entries do match in those fields, sysmem can ignore all but one of
+the entries chosen arbitrarily.</p>
+</td>
+        </tr>
+</table>
+
+### FormatCostEntry  {#FormatCostEntry data-text="FormatCostEntry"}
+
+
+*Defined in [fuchsia.sysmem2/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/config.fidl;l=118)*
+<p>A FormatCostEntry can be used to influence which PixelFormatAndModifier is
+chosen for a buffer collection, optionally taking BufferUsage into account.</p>
+<p>The default cost is f32::MAX, so any specified cost with a non-MAX value
+will prefer the specified format over any formats that don't have any
+FormatCost entry.</p>
+<p>Entries which have the same pixel_format, pixel_format_modifier, and
+required_usage_bits as a previous entry will override that previous entry.
+For matching purposes, an absent pixel_format_modifier matches LINEAR, and
+an absent required_buffer_usage_bits matches all-0 usage bits.</p>
+<p>Board info sysmem_defaults entries are logically before platform sysmem
+entries.</p>
+<p>Sysmem uses the resulting aggregated list of FormatCostEntry(s) when
+breaking ties among the set of formats which are supported by all
+participants of a buffer collection. For each mutually-supported format,
+entries with non-matching format are ignored, and entries with extra
+buffer_usage_bits set are ignored. Among the remaining entries, the entry
+with the most usage bits in common with the aggregated participant usages is
+selected to determine the cost (if a tie, the later entry wins). Then the
+format with the lowest cost is chosen. If it's still a tie (equal cost), the
+tie is broken arbitrarily but not randomly.</p>
+<p>This is not intended as a mechanism to disallow selection of a format that
+is supported by all participants of a buffer collection. If a participant
+claims support for a format but fails to handle that format correctly, it
+should be fixed to handle that format correctly or changed to stop claiming
+support for that format.</p>
+<p>This mechanism is intended to influence format selection toward more
+efficient formats with better performance, lower memory bandwidth usage,
+etc, for a given set of usage bits, taking into account quirks that may be
+unique to a given board or overall platform config.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="FormatCostEntry.key">
+<td><h3 id="FormatCostEntry.key" class="add-link hide-from-toc">1</h3></td>
+            <td><code>key</code></td>
+            <td>
+                <code><a class='link' href='#FormatCostKey'>FormatCostKey</a></code>
+            </td>
+            <td><p>Must be set. If two entries have logically equal key (after field
+defaults are applied), the later entry will override the earlier entry.</p>
+</td>
+        </tr>
+        <tr id="FormatCostEntry.cost">
+<td><h3 id="FormatCostEntry.cost" class="add-link hide-from-toc">2</h3></td>
+            <td><code>cost</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>Must be set. Lower costs win, but see also FormatCostKey fields re.
+filtering entries by format and usage bits first.</p>
+<p>When two entries (each with format supported by all the participants of
+a buffer collection) have different costs, the lower cost entry (and its
+format) is chosen.</p>
+<p>For non-test scenarios, only use cost values &gt; 0.0 (typically at least
+1.0 as of this comment), with 0.0 and negative values reserved for
+testing.</p>
+</td>
+        </tr>
+</table>
+
+### FormatCostKey  {#FormatCostKey data-text="FormatCostKey"}
+
+
+*Defined in [fuchsia.sysmem2/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/config.fidl;l=141)*
+<p>Entries which have the same pixel_format, pixel_format_modifier, and
+required_usage_bits as a previous entry will override that previous entry.
+For matching purposes, an absent pixel_format_modifier matches LINEAR, and
+an absent required_buffer_usage_bits matches all-0 usage bits.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="FormatCostKey.pixel_format">
+<td><h3 id="FormatCostKey.pixel_format" class="add-link hide-from-toc">1</h3></td>
+            <td><code>pixel_format</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormat'>PixelFormat</a></code>
+            </td>
+            <td><p>The pixel_format and pixel_format_modifier are the format to which this
+FormatCost entry applies.</p>
+<p>Must be set.</p>
+</td>
+        </tr>
+        <tr id="FormatCostKey.pixel_format_modifier">
+<td><h3 id="FormatCostKey.pixel_format_modifier" class="add-link hide-from-toc">2</h3></td>
+            <td><code>pixel_format_modifier</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormatModifier'>PixelFormatModifier</a></code>
+            </td>
+            <td><p>The pixel_format and pixel_format_modifier are the format to which this
+FormatCost entry applies.</p>
+<p>Un-set is equivalent to LINEAR.</p>
+</td>
+        </tr>
+        <tr id="FormatCostKey.buffer_usage_bits">
+<td><h3 id="FormatCostKey.buffer_usage_bits" class="add-link hide-from-toc">3</h3></td>
+            <td><code>buffer_usage_bits</code></td>
+            <td>
+                <code><a class='link' href='#BufferUsage'>BufferUsage</a></code>
+            </td>
+            <td><p>If set, this entry is only considered if the buffer collection has at
+least these usage bits set.</p>
+<p>The buffer collection has an aggregated BufferUsage which is the union
+of per-participant BufferUsage bits. FormatCost entries with additional
+set bits are ignored. Among the rest, the one with matching format and
+the most usage bits set determines the cost of that format for that
+buffer collection.</p>
+<p>Then the lowest-cost format is chosen for that buffer collection among
+the formats that are mutually suppored by all the participants of that
+buffer collection.</p>
+<p>The main intent of this field is to allow &quot;waving off&quot; a format that
+works, but doesn't perform well, for a particular combination of usages.
+In that case the cost can be set high when the problematic combination
+of usage bits is set. The format will still be chosen if this format is
+the only mutually-supported format among the participants of the buffer
+collection.</p>
+<p>Un-set is equivalent to zero usage bits set, meaning the entry applies
+to the format unless another entry with more specific usage applies.</p>
+<p>It can be reasonable in some cases for all entries to omit this field,
+when/if format selection based on format cost alone, ignoring usage, is
+sufficient.</p>
+</td>
+        </tr>
+</table>
+
+### FormatCosts  {#FormatCosts data-text="FormatCosts"}
+
+
+*Defined in [fuchsia.sysmem2/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/config.fidl;l=74)*
+<p>This is the root of the persistent fidl in a format costs file. The format
+costs files are read by the assembly tool and merged into the single
+sysmem_config.persistent_fidl file in the sysmem domain config (see Config
+above).</p>
+<p>Normally json[5] would be preferable for config, but we generate this config
+in rust using FIDL types (to avoid repetition and to take advantage of FIDL
+rust codegen), and there's no json schema for FIDL types.</p>
+<p>While the resulting sysmem_config.persistent_fidl is a single file that can
+contain multiple aspects of sysmem config, in contrast a format costs file
+contains only format costs. We don't mind having more separate files during
+the build, but it's nice to get sysmem's domain config down to a single file
+on-device.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="FormatCosts.format_costs">
+<td><h3 id="FormatCosts.format_costs" class="add-link hide-from-toc">1</h3></td>
+            <td><code>format_costs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#FormatCostEntry'>FormatCostEntry</a>&gt;</code>
+            </td>
+            <td><p>This is a chunk of entries that'll end up in
+['fuchsia.sysmem2.Config.format_costs'] (see above) unless overriden by
+later entries (either in this same vector or in later-processed files
+during aggregation by the assembly tool).</p>
 </td>
         </tr>
 </table>
@@ -5351,7 +5569,7 @@ that case sysmem will eventually complain loudly via syslog (currently
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="CPU_USAGE_READ">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=39">CPU_USAGE_READ</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=41">CPU_USAGE_READ</a></td>
                 <td>
                     <code>1</code>
                 </td>
@@ -5360,7 +5578,7 @@ that case sysmem will eventually complain loudly via syslog (currently
 </td>
         </tr>
         <tr id="CPU_USAGE_READ_OFTEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=41">CPU_USAGE_READ_OFTEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=43">CPU_USAGE_READ_OFTEN</a></td>
                 <td>
                     <code>2</code>
                 </td>
@@ -5369,7 +5587,7 @@ that case sysmem will eventually complain loudly via syslog (currently
 </td>
         </tr>
         <tr id="CPU_USAGE_WRITE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=43">CPU_USAGE_WRITE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=45">CPU_USAGE_WRITE</a></td>
                 <td>
                     <code>4</code>
                 </td>
@@ -5378,7 +5596,7 @@ that case sysmem will eventually complain loudly via syslog (currently
 </td>
         </tr>
         <tr id="CPU_USAGE_WRITE_OFTEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=45">CPU_USAGE_WRITE_OFTEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=47">CPU_USAGE_WRITE_OFTEN</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -5387,7 +5605,7 @@ that case sysmem will eventually complain loudly via syslog (currently
 </td>
         </tr>
         <tr id="DISPLAY_USAGE_CURSOR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=91">DISPLAY_USAGE_CURSOR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=93">DISPLAY_USAGE_CURSOR</a></td>
                 <td>
                     <code>2</code>
                 </td>
@@ -5396,7 +5614,7 @@ that case sysmem will eventually complain loudly via syslog (currently
 </td>
         </tr>
         <tr id="DISPLAY_USAGE_LAYER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=89">DISPLAY_USAGE_LAYER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=91">DISPLAY_USAGE_LAYER</a></td>
                 <td>
                     <code>1</code>
                 </td>
@@ -5496,7 +5714,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="NONE_USAGE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=34">NONE_USAGE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=36">NONE_USAGE</a></td>
                 <td>
                     <code>1</code>
                 </td>
@@ -5505,7 +5723,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VIDEO_USAGE_CAPTURE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=100">VIDEO_USAGE_CAPTURE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=102">VIDEO_USAGE_CAPTURE</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -5514,7 +5732,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VIDEO_USAGE_DECRYPTOR_OUTPUT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=106">VIDEO_USAGE_DECRYPTOR_OUTPUT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=108">VIDEO_USAGE_DECRYPTOR_OUTPUT</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -5523,7 +5741,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VIDEO_USAGE_HW_DECODER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=96">VIDEO_USAGE_HW_DECODER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=98">VIDEO_USAGE_HW_DECODER</a></td>
                 <td>
                     <code>1</code>
                 </td>
@@ -5532,7 +5750,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VIDEO_USAGE_HW_DECODER_INTERNAL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=110">VIDEO_USAGE_HW_DECODER_INTERNAL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=112">VIDEO_USAGE_HW_DECODER_INTERNAL</a></td>
                 <td>
                     <code>32</code>
                 </td>
@@ -5541,7 +5759,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VIDEO_USAGE_HW_ENCODER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=98">VIDEO_USAGE_HW_ENCODER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=100">VIDEO_USAGE_HW_ENCODER</a></td>
                 <td>
                     <code>2</code>
                 </td>
@@ -5550,7 +5768,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_INDEX_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=81">VULKAN_BUFFER_USAGE_INDEX_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=83">VULKAN_BUFFER_USAGE_INDEX_BUFFER</a></td>
                 <td>
                     <code>4194304</code>
                 </td>
@@ -5559,7 +5777,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_INDIRECT_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=85">VULKAN_BUFFER_USAGE_INDIRECT_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=87">VULKAN_BUFFER_USAGE_INDIRECT_BUFFER</a></td>
                 <td>
                     <code>16777216</code>
                 </td>
@@ -5568,7 +5786,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_STORAGE_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=79">VULKAN_BUFFER_USAGE_STORAGE_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=81">VULKAN_BUFFER_USAGE_STORAGE_BUFFER</a></td>
                 <td>
                     <code>2097152</code>
                 </td>
@@ -5577,7 +5795,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=75">VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=77">VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER</a></td>
                 <td>
                     <code>524288</code>
                 </td>
@@ -5586,7 +5804,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_TRANSFER_DST">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=71">VULKAN_BUFFER_USAGE_TRANSFER_DST</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=73">VULKAN_BUFFER_USAGE_TRANSFER_DST</a></td>
                 <td>
                     <code>131072</code>
                 </td>
@@ -5595,7 +5813,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_TRANSFER_SRC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=69">VULKAN_BUFFER_USAGE_TRANSFER_SRC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=71">VULKAN_BUFFER_USAGE_TRANSFER_SRC</a></td>
                 <td>
                     <code>65536</code>
                 </td>
@@ -5604,7 +5822,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_UNIFORM_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=77">VULKAN_BUFFER_USAGE_UNIFORM_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=79">VULKAN_BUFFER_USAGE_UNIFORM_BUFFER</a></td>
                 <td>
                     <code>1048576</code>
                 </td>
@@ -5613,7 +5831,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=73">VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=75">VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER</a></td>
                 <td>
                     <code>262144</code>
                 </td>
@@ -5622,7 +5840,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_VERTEX_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=83">VULKAN_BUFFER_USAGE_VERTEX_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=85">VULKAN_BUFFER_USAGE_VERTEX_BUFFER</a></td>
                 <td>
                     <code>8388608</code>
                 </td>
@@ -5631,7 +5849,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=58">VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=60">VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -5640,7 +5858,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=64">VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=66">VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT</a></td>
                 <td>
                     <code>128</code>
                 </td>
@@ -5649,7 +5867,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_SAMPLED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=54">VULKAN_IMAGE_USAGE_SAMPLED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=56">VULKAN_IMAGE_USAGE_SAMPLED</a></td>
                 <td>
                     <code>4</code>
                 </td>
@@ -5658,7 +5876,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=60">VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=62">VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT</a></td>
                 <td>
                     <code>32</code>
                 </td>
@@ -5667,7 +5885,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_STORAGE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=56">VULKAN_IMAGE_USAGE_STORAGE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=58">VULKAN_IMAGE_USAGE_STORAGE</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -5676,7 +5894,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_TRANSFER_DST">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=52">VULKAN_IMAGE_USAGE_TRANSFER_DST</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=54">VULKAN_IMAGE_USAGE_TRANSFER_DST</a></td>
                 <td>
                     <code>2</code>
                 </td>
@@ -5685,7 +5903,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_TRANSFER_SRC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=50">VULKAN_IMAGE_USAGE_TRANSFER_SRC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=52">VULKAN_IMAGE_USAGE_TRANSFER_SRC</a></td>
                 <td>
                     <code>1</code>
                 </td>
@@ -5694,7 +5912,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=62">VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=64">VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT</a></td>
                 <td>
                     <code>64</code>
                 </td>
