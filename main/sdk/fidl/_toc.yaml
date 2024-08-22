@@ -44,6 +44,9 @@ toc:
   - title: fuchsia.bluetooth.a2dp
     path: /reference/fidl/fuchsia.bluetooth.a2dp
     version_added: "7"
+  - title: fuchsia.bluetooth.bredr
+    path: /reference/fidl/fuchsia.bluetooth.bredr
+    version_added: "NEXT"
   - title: fuchsia.bluetooth.fastpair
     path: /reference/fidl/fuchsia.bluetooth.fastpair
     version_added: "10"
@@ -52,10 +55,13 @@ toc:
     version_added: "7"
   - title: fuchsia.bluetooth.gatt2
     path: /reference/fidl/fuchsia.bluetooth.gatt2
-    version_added: "HEAD"
+    version_added: "NEXT"
   - title: fuchsia.bluetooth.hfp
     path: /reference/fidl/fuchsia.bluetooth.hfp
     version_added: "7"
+  - title: fuchsia.bluetooth.host
+    path: /reference/fidl/fuchsia.bluetooth.host
+    version_added: "NEXT"
   - title: fuchsia.bluetooth.le
     path: /reference/fidl/fuchsia.bluetooth.le
     version_added: "7"
@@ -212,6 +218,9 @@ toc:
   - title: fuchsia.hardware.audio.signalprocessing
     path: /reference/fidl/fuchsia.hardware.audio.signalprocessing
     version_added: "7"
+  - title: fuchsia.hardware.bluetooth
+    path: /reference/fidl/fuchsia.hardware.bluetooth
+    version_added: "NEXT"
   - title: fuchsia.hardware.clock
     path: /reference/fidl/fuchsia.hardware.clock
     version_added: "22"

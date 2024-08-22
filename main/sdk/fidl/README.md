@@ -58,6 +58,11 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.bluetooth.bredr/index">fuchsia.bluetooth.bredr</a></td>
+    <td> Libraries for advertising, searching for, and connecting to BR/EDR Bluetooth profiles.
+</td>
+</tr>
+<tr>
     <td><a href="fuchsia.bluetooth.fastpair/index">fuchsia.bluetooth.fastpair</a></td>
     <td></td>
 </tr>
@@ -71,6 +76,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.bluetooth.hfp/index">fuchsia.bluetooth.hfp</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.bluetooth.host/index">fuchsia.bluetooth.host</a></td>
     <td></td>
 </tr>
 <tr>
@@ -283,6 +292,11 @@
 <tr>
     <td><a href="fuchsia.hardware.audio.signalprocessing/index">fuchsia.hardware.audio.signalprocessing</a></td>
     <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.bluetooth/index">fuchsia.hardware.bluetooth</a></td>
+    <td> APIs for interacting with Bluetooth vendor and transport drivers.
+</td>
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.clock/index">fuchsia.hardware.clock</a></td>

@@ -14,7 +14,7 @@
 serves as a token to keeping the <code>Channel</code> open. Closing this protocol (and
 the associated <code>socket</code> for BR/EDR channels) will close the underlying
 channel.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 ### Receive {#Channel.Receive}
@@ -256,7 +256,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 *Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=11)*
 <p>A payload of data sourced from or sent to a protocol or service on the
 remote peer.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -645,7 +645,7 @@ Type: <code>uint8</code>
 *Defined in [fuchsia.bluetooth/coding_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/coding_format.fidl;l=9)*
 <p>Coding Format, as specified by the Bluetooth SIG (see Assigned Numbers document for values):
 https://www.bluetooth.com/specifications/assigned-numbers/</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -702,7 +702,7 @@ attempt to open the channel in BASIC mode instead.</p>
 <p>For LE, this is used to specify the exact channel mode to use, if the
 peer rejects the requested mode, the channel will fail to be established.</p>
 <p>For a description of each mode, see Bluetooth Spec v5.4, Vol 3, Part A, Sec 2.4.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -885,7 +885,7 @@ supported yet.</p>
 *Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=89)*
 <p>The set of parameters to use or that were used to establish an L2CAP
 connection-oriented channel.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -980,7 +980,7 @@ Optionally present, as determined by codec being used.</p>
 *Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=73)*
 <p>Authentication and permission requirements to access an advertised service.
 BR/EDR only.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
