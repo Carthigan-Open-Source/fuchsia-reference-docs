@@ -2575,41 +2575,6 @@ server propagation of zx_status_t failures.</li>
         </tr>
 </table>
 
-### GetDynamicSecureHeaps {#SecureMem.GetDynamicSecureHeaps}
-
-<p>Gets information about any secure heaps whose physical pages are not
-configured by the TEE, but by sysmem.</p>
-<p>Sysmem should only call this once. Returning zero heaps is not a
-failure.</p>
-<p>Errors:</p>
-<ul>
-<li>ZX_ERR_BAD_STATE - called more than once.</li>
-<li>ZX_ERR_INTERNAL - generic internal error (such as in communication
-with TEE which doesn't generate zx_status_t errors).</li>
-<li>other errors are allowed; any other errors should be treated the same
-as ZX_ERR_INTERNAL.</li>
-</ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
-
-
-
-#### Request {#SecureMem.GetDynamicSecureHeaps_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#SecureMem.GetDynamicSecureHeaps_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#SecureMem_GetDynamicSecureHeaps_Result'>SecureMem_GetDynamicSecureHeaps_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### GetPhysicalSecureHeapProperties {#SecureMem.GetPhysicalSecureHeapProperties}
 
 <p>This request from sysmem to the securemem driver gets the properties of
@@ -2654,9 +2619,8 @@ completes.</p>
 range is configured via the TEE.</p>
 <p>Presently, these will be fixed physical addresses and lengths, with the
 location plumbed via the TEE.</p>
-<p>This is preferred over ['fuchsia.hardware.sysmem.Sysmem/RegisterHeap']
-when there isn't any special heap-specific per-VMO setup or teardown
-required.</p>
+<p>This is preferred over RegisterHeap() when there isn't any special
+heap-specific per-VMO setup or teardown required.</p>
 <p>The physical range must be secured/protected by the TEE before the
 securemem driver responds to this request with success.</p>
 <p>Sysmem should only call this once.  Returning zero heaps is not a
@@ -2666,8 +2630,8 @@ failure.</p>
 <li>ZX_ERR_BAD_STATE - called more than once.</li>
 <li>ZX_ERR_INTERNAL - generic internal error (such as in communication
 with TEE which doesn't generate zx_status_t errors).</li>
-<li>other errors are allowed; any other errors should be treated the same
-as ZX_ERR_INTERNAL.</li>
+<li>other errors are possible, such as from communication failures or
+server propagation of zx_status_t failures</li>
 </ul>
 
 
@@ -3930,17 +3894,17 @@ Parametric pixel formats may require additional properties.</p>
 </table>
 
 ### SecureMem_AddSecureHeapPhysicalRange_Response  {#SecureMem_AddSecureHeapPhysicalRange_Response data-text="SecureMem_AddSecureHeapPhysicalRange_Response"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=128)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=110)*
 
 &lt;EMPTY&gt;
 
 ### SecureMem_DeleteSecureHeapPhysicalRange_Response  {#SecureMem_DeleteSecureHeapPhysicalRange_Response data-text="SecureMem_DeleteSecureHeapPhysicalRange_Response"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=170)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=152)*
 
 &lt;EMPTY&gt;
 
 ### SecureMem_GetPhysicalSecureHeapProperties_Response  {#SecureMem_GetPhysicalSecureHeapProperties_Response data-text="SecureMem_GetPhysicalSecureHeapProperties_Response"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=87)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=69)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3955,7 +3919,7 @@ Parametric pixel formats may require additional properties.</p>
 </table>
 
 ### SecureMem_GetPhysicalSecureHeaps_Response  {#SecureMem_GetPhysicalSecureHeaps_Response data-text="SecureMem_GetPhysicalSecureHeaps_Response"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=51)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=50)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3970,12 +3934,12 @@ Parametric pixel formats may require additional properties.</p>
 </table>
 
 ### SecureMem_ModifySecureHeapPhysicalRange_Response  {#SecureMem_ModifySecureHeapPhysicalRange_Response data-text="SecureMem_ModifySecureHeapPhysicalRange_Response"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=215)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=197)*
 
 &lt;EMPTY&gt;
 
 ### SecureMem_ZeroSubRange_Response  {#SecureMem_ZeroSubRange_Response data-text="SecureMem_ZeroSubRange_Response"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=236)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=218)*
 
 &lt;EMPTY&gt;
 
@@ -4436,28 +4400,10 @@ the sysmem client must not set format_modifier_value.</p>
         </tr>
 </table>
 
-### DynamicSecureHeap  {#DynamicSecureHeap data-text="DynamicSecureHeap"}
-
-
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=323)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="DynamicSecureHeap.heap">
-<td><h3 id="DynamicSecureHeap.heap" class="add-link hide-from-toc">1</h3></td>
-            <td><code>heap</code></td>
-            <td>
-                <code><a class='link' href='#HeapType'>HeapType</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### SecureHeapAndRange  {#SecureHeapAndRange data-text="SecureHeapAndRange"}
 
 
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=311)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=293)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4482,7 +4428,7 @@ the sysmem client must not set format_modifier_value.</p>
 ### SecureHeapAndRangeModification  {#SecureHeapAndRangeModification data-text="SecureHeapAndRangeModification"}
 
 
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=316)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=298)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4515,7 +4461,7 @@ the sysmem client must not set format_modifier_value.</p>
 ### SecureHeapAndRanges  {#SecureHeapAndRanges data-text="SecureHeapAndRanges"}
 
 
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=296)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=278)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4545,7 +4491,7 @@ overlapping).</p>
 ### SecureHeapProperties  {#SecureHeapProperties data-text="SecureHeapProperties"}
 
 
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=239)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=221)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4625,7 +4571,7 @@ may ZX_PANIC().</p>
 ### SecureHeapRange  {#SecureHeapRange data-text="SecureHeapRange"}
 
 
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=288)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=270)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4652,7 +4598,7 @@ may ZX_PANIC().</p>
 ### SecureHeapsAndRanges  {#SecureHeapsAndRanges data-text="SecureHeapsAndRanges"}
 
 
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=307)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=289)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4661,23 +4607,6 @@ may ZX_PANIC().</p>
             <td><code>heaps</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SecureHeapAndRanges'>SecureHeapAndRanges</a>&gt;[32]</code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### SecureMem_GetDynamicSecureHeaps_Response  {#SecureMem_GetDynamicSecureHeaps_Response data-text="SecureMem_GetDynamicSecureHeaps_Response"}
-
-
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=68)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="SecureMem_GetDynamicSecureHeaps_Response.heaps">
-<td><h3 id="SecureMem_GetDynamicSecureHeaps_Response.heaps" class="add-link hide-from-toc">1</h3></td>
-            <td><code>heaps</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#DynamicSecureHeap'>DynamicSecureHeap</a>&gt;[32]</code>
             </td>
             <td></td>
         </tr>
@@ -4709,7 +4638,7 @@ may ZX_PANIC().</p>
 </table>
 
 ### SecureMem_AddSecureHeapPhysicalRange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_AddSecureHeapPhysicalRange_Result data-text="SecureMem_AddSecureHeapPhysicalRange_Result"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=128)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=110)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SecureMem_AddSecureHeapPhysicalRange_Result.response">
@@ -4731,7 +4660,7 @@ may ZX_PANIC().</p>
 </table>
 
 ### SecureMem_DeleteSecureHeapPhysicalRange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_DeleteSecureHeapPhysicalRange_Result data-text="SecureMem_DeleteSecureHeapPhysicalRange_Result"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=170)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=152)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SecureMem_DeleteSecureHeapPhysicalRange_Result.response">
@@ -4752,30 +4681,8 @@ may ZX_PANIC().</p>
         </tr>
 </table>
 
-### SecureMem_GetDynamicSecureHeaps_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_GetDynamicSecureHeaps_Result data-text="SecureMem_GetDynamicSecureHeaps_Result"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=68)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="SecureMem_GetDynamicSecureHeaps_Result.response">
-<td><h3 id="SecureMem_GetDynamicSecureHeaps_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#SecureMem_GetDynamicSecureHeaps_Response'>SecureMem_GetDynamicSecureHeaps_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="SecureMem_GetDynamicSecureHeaps_Result.err">
-<td><h3 id="SecureMem_GetDynamicSecureHeaps_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### SecureMem_GetPhysicalSecureHeapProperties_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_GetPhysicalSecureHeapProperties_Result data-text="SecureMem_GetPhysicalSecureHeapProperties_Result"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=87)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=69)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SecureMem_GetPhysicalSecureHeapProperties_Result.response">
@@ -4797,7 +4704,7 @@ may ZX_PANIC().</p>
 </table>
 
 ### SecureMem_GetPhysicalSecureHeaps_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_GetPhysicalSecureHeaps_Result data-text="SecureMem_GetPhysicalSecureHeaps_Result"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=51)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=50)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SecureMem_GetPhysicalSecureHeaps_Result.response">
@@ -4819,7 +4726,7 @@ may ZX_PANIC().</p>
 </table>
 
 ### SecureMem_ModifySecureHeapPhysicalRange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_ModifySecureHeapPhysicalRange_Result data-text="SecureMem_ModifySecureHeapPhysicalRange_Result"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=215)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=197)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SecureMem_ModifySecureHeapPhysicalRange_Result.response">
@@ -4841,7 +4748,7 @@ may ZX_PANIC().</p>
 </table>
 
 ### SecureMem_ZeroSubRange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_ZeroSubRange_Result data-text="SecureMem_ZeroSubRange_Result"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=236)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=218)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SecureMem_ZeroSubRange_Result.response">
@@ -5231,7 +5138,7 @@ protocols.</p>
             <td></td>
         </tr>
         <tr id="MAX_HEAPS_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=285">MAX_HEAPS_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=267">MAX_HEAPS_COUNT</a></td>
                 <td>
                     <code>32</code>
                 </td>
@@ -5239,7 +5146,7 @@ protocols.</p>
             <td></td>
         </tr>
         <tr id="MAX_RANGES_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=286">MAX_RANGES_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=268">MAX_RANGES_COUNT</a></td>
                 <td>
                     <code>128</code>
                 </td>
