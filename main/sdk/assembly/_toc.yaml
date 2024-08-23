@@ -235,55 +235,55 @@ toc:
       path: /reference/assembly/ProductInfoConfig
     - title: packages
       path: /reference/assembly/ProductPackagesConfig
-- title: Snoop
-  path: /reference/assembly/Snoop
-- title: WlanRoamingProfile
-  path: /reference/assembly/WlanRoamingProfile
-- title: InputDeviceType
-  path: /reference/assembly/InputDeviceType
-- title: TeeClientFeatures
-  path: /reference/assembly/TeeClientFeatures
 - title: ReservedFvmVolumeConfig
   path: /reference/assembly/ReservedFvmVolumeConfig
-- title: DataFvmVolumeConfig
-  path: /reference/assembly/DataFvmVolumeConfig
-- title: HfpConfig
-  path: /reference/assembly/HfpConfig
-- title: ArchivistPipeline
-  path: /reference/assembly/ArchivistPipeline
+- title: OOMRebootTimeout
+  path: /reference/assembly/OOMRebootTimeout
+- title: BlobfsLayout
+  path: /reference/assembly/BlobfsLayout
 - title: ProductPackageDetails
   path: /reference/assembly/ProductPackageDetails
-- title: BluetoothProfilesConfig
-  path: /reference/assembly/BluetoothProfilesConfig
+- title: Snoop
+  path: /reference/assembly/Snoop
+- title: A2dpConfig
+  path: /reference/assembly/A2dpConfig
+- title: ArchivistPipeline
+  path: /reference/assembly/ArchivistPipeline
 - title: AudioCoreConfig
   path: /reference/assembly/AudioCoreConfig
-- title: FvmVolumeConfig
-  path: /reference/assembly/FvmVolumeConfig
-- title: PipelineType
-  path: /reference/assembly/PipelineType
+- title: BluetoothProfilesConfig
+  path: /reference/assembly/BluetoothProfilesConfig
+- title: TeeClient
+  path: /reference/assembly/TeeClient
+- title: OtaConfigs
+  path: /reference/assembly/OtaConfigs
 - title: UsbPeripheralFunction
   path: /reference/assembly/UsbPeripheralFunction
+- title: DataFvmVolumeConfig
+  path: /reference/assembly/DataFvmVolumeConfig
+- title: WlanRoamingProfile
+  path: /reference/assembly/WlanRoamingProfile
+- title: PipelineType
+  path: /reference/assembly/PipelineType
+- title: InputDeviceType
+  path: /reference/assembly/InputDeviceType
+- title: HfpConfig
+  path: /reference/assembly/HfpConfig
+- title: DataFilesystemFormat
+  path: /reference/assembly/DataFilesystemFormat
+- title: DriverDetails
+  path: /reference/assembly/DriverDetails
+- title: TeeClientFeatures
+  path: /reference/assembly/TeeClientFeatures
 - title: PolicyConfig
   path: /reference/assembly/PolicyConfig
 - title: WlanRoamingMode
   path: /reference/assembly/WlanRoamingMode
-- title: DriverDetails
-  path: /reference/assembly/DriverDetails
-- title: AvrcpConfig
-  path: /reference/assembly/AvrcpConfig
-- title: BlobfsLayout
-  path: /reference/assembly/BlobfsLayout
-- title: OtaConfigs
-  path: /reference/assembly/OtaConfigs
-- title: ProductConfigData
-  path: /reference/assembly/ProductConfigData
 - title: BlobFvmVolumeConfig
   path: /reference/assembly/BlobFvmVolumeConfig
-- title: OOMRebootTimeout
-  path: /reference/assembly/OOMRebootTimeout
-- title: TeeClient
-  path: /reference/assembly/TeeClient
-- title: A2dpConfig
-  path: /reference/assembly/A2dpConfig
-- title: DataFilesystemFormat
-  path: /reference/assembly/DataFilesystemFormat
+- title: FvmVolumeConfig
+  path: /reference/assembly/FvmVolumeConfig
+- title: ProductConfigData
+  path: /reference/assembly/ProductConfigData
+- title: AvrcpConfig
+  path: /reference/assembly/AvrcpConfig
