@@ -10,6 +10,12 @@ Platform configuration options for storage support.
             <td>Enables storage-host.  See RFC (https://fxrev.dev/1077832) for details.</td>
             <td></td>
         </tr>
+        <tr id="mutable_storage_garbage_collection">
+            <td><code>mutable_storage_garbage_collection</code></td>
+            <td><code>bool</code></td>
+            <td>Enable the automatic garbage collection of mutable storage.</td>
+            <td></td>
+        </tr>
         <tr id="live_usb_enabled">
             <td><code>live_usb_enabled</code></td>
             <td><code>bool</code></td>
