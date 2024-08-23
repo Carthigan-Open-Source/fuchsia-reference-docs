@@ -2471,7 +2471,7 @@ invoked, otherwise the service will will close the connection.</p>
 
 
 ## StreamProcessor {#StreamProcessor}
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=507)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=514)*
 <p>Overview of operation:</p>
 <ol>
 <li>Create</li>
@@ -5985,7 +5985,7 @@ required by HFP Spec v1.8.</p>
 ### Packet  {#Packet data-text="Packet"}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=301)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=308)*
 <p>A Packet represents a chunk of input or output data to or from a stream
 processor.</p>
 <p>stream processor output:</p>
@@ -6169,7 +6169,7 @@ true, indicates the packet is part of a key frame.</p>
 ### PacketHeader  {#PacketHeader data-text="PacketHeader"}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=248)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=255)*
 <p>PacketHeader</p>
 <p>When referring to a free packet, we use PacketHeader alone instead of
 Packet, since while a packet is free it doesn't really have meaningful
@@ -6222,7 +6222,7 @@ behavior.</p>
 ### StreamBufferConstraints  {#StreamBufferConstraints data-text="StreamBufferConstraints"}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=20)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=21)*
 <p>This struct conveys the buffer_constraints_version_ordinal.</p>
 <p>Historically this table conveyed more fields than it currently does, but
 those fields are all deprecated in favor of using sysmem instead.</p>
@@ -6356,7 +6356,7 @@ stale, so there would be no benefit to disallowing even values).</p>
 ### StreamBufferPartialSettings [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StreamBufferPartialSettings data-text="StreamBufferPartialSettings"}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=195)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=196)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6400,7 +6400,8 @@ buffers again using the same buffer_constraints_version_ordinal.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p><b>DEPRECATED </b>- Ignore. Obsolete.</p></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>DEPRECATED </b>- Ignore. Obsolete.</p></td>
         </tr>
         <tr id="StreamBufferPartialSettings.packet_count_for_server">
 <td><h3 id="StreamBufferPartialSettings.packet_count_for_server" class="add-link hide-from-toc">4</h3></td>
@@ -6408,7 +6409,8 @@ buffers again using the same buffer_constraints_version_ordinal.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p></td>
         </tr>
         <tr id="StreamBufferPartialSettings.packet_count_for_client">
 <td><h3 id="StreamBufferPartialSettings.packet_count_for_client" class="add-link hide-from-toc">5</h3></td>
@@ -6416,7 +6418,8 @@ buffers again using the same buffer_constraints_version_ordinal.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p></td>
         </tr>
         <tr id="StreamBufferPartialSettings.sysmem_token">
 <td><h3 id="StreamBufferPartialSettings.sysmem_token" class="add-link hide-from-toc">6</h3></td>
@@ -6424,12 +6427,22 @@ buffers again using the same buffer_constraints_version_ordinal.</p>
             <td>
                 <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+</td>
+        </tr>
+        <tr id="StreamBufferPartialSettings.sysmem2_token">
+<td><h3 id="StreamBufferPartialSettings.sysmem2_token" class="add-link hide-from-toc">7</h3></td>
+            <td><code>sysmem2_token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a></code>
+            </td>
             <td><p>The client end of a BufferCollectionToken channel, which the
 StreamProcessor will use to deliver constraints to sysmem and learn of
 buffers allocated by sysmem.</p>
 <p>The client guarantees that the token is already known to sysmem (via
 BufferCollectionToken.Sync(), BufferCollection.Sync(), or
 BufferCollectionEvents.OnDuplicatedTokensKnownByServer()).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -6437,7 +6450,7 @@ BufferCollectionEvents.OnDuplicatedTokensKnownByServer()).</p>
 ### StreamBufferSettings  {#StreamBufferSettings data-text="StreamBufferSettings"}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1117)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1124)*
 <p>Deprecated.  Use SetStreamBufferPartialSettings() and
 StreamBufferPartialSettings instead.</p>
 <p><b>DEPRECATED </b>- Ignore. Use SetStreamBufferPartialSettings instead.</p>
@@ -6496,7 +6509,7 @@ StreamBufferPartialSettings instead.</p>
 ### StreamOutputConstraints  {#StreamOutputConstraints data-text="StreamOutputConstraints"}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=71)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=72)*
 <p>The stream-processor-controlled output configuration, including both
 StreamBufferConstraints for the output and FormatDetails for the output.</p>
 
@@ -6567,7 +6580,7 @@ deliver more output data until after output buffers have been configured
 ### StreamOutputFormat  {#StreamOutputFormat data-text="StreamOutputFormat"}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=119)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=120)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
