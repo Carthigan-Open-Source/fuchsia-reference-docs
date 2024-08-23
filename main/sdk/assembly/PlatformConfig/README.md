@@ -102,12 +102,6 @@ SetUI is added to the platform config on all Standard systems.</td>
             <td>Platform configuration options for internationalization.</td>
             <td>\[object]</td>
         </tr>
-        <tr id="input_groups">
-            <td><code>input_groups</code></td>
-            <td><code><a class='link' href="../InputGroupsConfig">InputGroupsConfig</code></td>
-            <td>Opaque groups of inputs that many products tend to include, but have not been organized into more specific features.</td>
-            <td>\[object]</td>
-        </tr>
         <tr id="icu">
             <td><code>icu</code></td>
             <td><code><a class='link' href="../ICUConfig">ICUConfig</code></td>

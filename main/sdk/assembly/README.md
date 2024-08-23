@@ -227,10 +227,6 @@ let relative = path.make_relative_to_dir("some/path")?; assert_eq!( relative, Fi
     <td>Options for input devices that may be supported.</td>
 </tr>
 <tr>
-    <td><a href="/reference/assembly/InputGroupsConfig">InputGroupsConfig</a></td>
-    <td>Platform configuration options for the opaque input groups.</td>
-</tr>
-<tr>
     <td><a href="/reference/assembly/IntlConfig">IntlConfig</a></td>
     <td>Platform configuration options for the input area.</td>
 </tr>
