@@ -40,4 +40,16 @@ The product options for configuring the filesystem. The options include which fi
             <td>If format_data_on_corruption is true (the default), fshost formats minfs partition on finding it corrupted.  Set to false to keep the devices in a corrupted state which might be of help to debug issues.</td>
             <td>true</td>
         </tr>
+        <tr id="blobfs_write_compression_algorithm">
+            <td><code>blobfs_write_compression_algorithm</code></td>
+            <td><code><a class='link' href="../BlobfsWriteCompressionAlgorithm">BlobfsWriteCompressionAlgorithm</code></td>
+            <td>The compression algorithm that blobfs should use for writing blobs at runtime. If unset, an internally defined system default is used.</td>
+            <td></td>
+        </tr>
+        <tr id="blobfs_cache_eviction_policy">
+            <td><code>blobfs_cache_eviction_policy</code></td>
+            <td><code><a class='link' href="../BlobfsCacheEvictionPolicy">BlobfsCacheEvictionPolicy</code></td>
+            <td>Controls blobfs' eviction strategy for pager-backed blobs with no open handles or VMO clones. If unset, an internally defined system default is used.</td>
+            <td></td>
+        </tr>
 </table>

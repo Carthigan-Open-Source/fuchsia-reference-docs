@@ -34,6 +34,12 @@ Platform configuration options for storage support.
             <td></td>
             <td>\[object]</td>
         </tr>
+        <tr id="disable_automount">
+            <td><code>disable_automount</code></td>
+            <td><code>\[bool]</code></td>
+            <td>If unset, an internally defined system default is used.</td>
+            <td></td>
+        </tr>
         <tr id="component_id_index">
             <td><code>component_id_index</code></td>
             <td><code><a class='link' href="../ComponentIdIndexConfig">ComponentIdIndexConfig</code></td>

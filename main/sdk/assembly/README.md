@@ -45,8 +45,16 @@ The audio stack to use in the platform.</td>
     <td>Configuration options for a blob filesystem.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/BlobfsCacheEvictionPolicy">BlobfsCacheEvictionPolicy</a></td>
+    <td>Eviction policies for blob cache management.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/BlobfsLayout">BlobfsLayout</a></td>
     <td>The internal layout of blobfs.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/BlobfsWriteCompressionAlgorithm">BlobfsWriteCompressionAlgorithm</a></td>
+    <td>Compression algorithms</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/BluetoothConfig">BluetoothConfig</a></td>
