@@ -1352,7 +1352,7 @@ will stop with an exit code.</p>
 <p>Many program runtimes have the concept of an exit code. Runners may map
 that value to this field when applicable. For example, the ELF runner
 will publish the Zircon process return code here.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
