@@ -5,6 +5,9 @@
 
 Creates a Fuchsia component that can be added to a test package.
 
+See fuchsia_component for more information.
+
+
 ## **PARAMETERS**
 
 

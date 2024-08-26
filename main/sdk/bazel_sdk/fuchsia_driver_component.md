@@ -5,6 +5,9 @@
 
 Creates a Fuchsia component that can be registered as a driver.
 
+See fuchsia_component for more information.
+
+
 ## **PARAMETERS**
 
 
