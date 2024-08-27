@@ -28,7 +28,7 @@ Usage: fserve [options]
   -help
     	Show the usage message
   -image string
-    	Specify the GCS file name for prebuild packages.
+    	Specify the GCS file name for prebuilt packages.
   -kill
     	Kills any existing package manager server.
   -level value
