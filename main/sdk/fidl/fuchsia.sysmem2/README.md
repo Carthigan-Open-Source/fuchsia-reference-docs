@@ -4800,7 +4800,7 @@ processed, which allows later files to override/replace info in prior files.</p>
 <p>Because this type is only intended for use with persistent fidl, where the
 length of a serialized instance isn't bounded, we don't bound the internal
 vector element counts.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 23</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4878,7 +4878,7 @@ support for that format.</p>
 efficient formats with better performance, lower memory bandwidth usage,
 etc, for a given set of usage bits, taking into account quirks that may be
 unique to a given board or overall platform config.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 23</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4918,7 +4918,7 @@ testing.</p>
 required_usage_bits as a previous entry will override that previous entry.
 For matching purposes, an absent pixel_format_modifier matches LINEAR, and
 an absent required_buffer_usage_bits matches all-0 usage bits.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 23</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4991,7 +4991,7 @@ contain multiple aspects of sysmem config, in contrast a format costs file
 contains only format costs. We don't mind having more separate files during
 the build, but it's nice to get sysmem's domain config down to a single file
 on-device.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 23</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>

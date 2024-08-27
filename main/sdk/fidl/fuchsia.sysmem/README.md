@@ -11,7 +11,7 @@
 ## Allocator {#Allocator}
 *Defined in [fuchsia.sysmem/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/allocator.fidl;l=13)*
 <p>Allocates system memory buffers.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
 ### AllocateNonSharedCollection {#Allocator.AllocateNonSharedCollection}
@@ -124,7 +124,7 @@ this message allows the library to still accept the sysmem(1) Allocator
 temporarily.</p>
 <p>The info set via <code>SetDebugClientInfo</code> (if any) is copied to the sysmem2
 <code>Allocator</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 
 
@@ -264,7 +264,7 @@ out) before allocating a new BufferCollection, to help control physical
 memory fragmentation and avoid overlap of buffer allocation lifetimes for
 the old and new collections. Collections can be large enough that it's worth
 avoiding allocation overlap (in time).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
 ### AttachLifetimeTracking {#BufferCollection.AttachLifetimeTracking}
@@ -493,7 +493,7 @@ doesn't trigger or propagate failure.</p>
 
 ### GetAuxBuffers {#BufferCollection.GetAuxBuffers}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 23</span> <span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
 
 
 
@@ -700,7 +700,7 @@ buffer_index.</p>
 
 ### SetConstraintsAuxBuffers {#BufferCollection.SetConstraintsAuxBuffers}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 23</span> <span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
 
 
 
@@ -1014,7 +1014,7 @@ applied to the whole group can be achieved with a token for this purpose
 as a direct parent of the group.</p>
 <p>group_request - the server end of a BufferCollectionTokenGroup channel
 to be served by sysmem.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 9</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 9</span></div>
 
 
 
@@ -1070,7 +1070,7 @@ attenuation should be applied.</p>
 <p><code>token_request</code> is the server end of a BufferCollectionToken channel.
 The client end of this channel acts as another participant in creating the
 shared BufferCollection.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
 
@@ -1115,7 +1115,7 @@ attenuate the rights available to a participant. This does not allow a
 participant to gain rights that the participant doesn't already have.
 The value ZX_RIGHT_SAME_RIGHTS can be used to specify that no
 attenuation should be applied.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
 
@@ -1386,7 +1386,7 @@ additional token (node).  This way, the additional token (node) that is
 a direct child of the group has BufferCollection.AttachToken() which can
 be used to replace the failed dispensable token.</p>
 <p>SetDispensable() on an already-dispensable token is idempotent.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
 
@@ -1570,7 +1570,7 @@ logical buffer collection failure (or sub-tree failure if using
 SetDispensable() or AttachToken() and the BufferCollectionTokenGroup is part
 of a sub-tree under such a node that doesn't propagate failure to its
 parent).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 9</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 9</span></div>
 
 
 ### AllChildrenPresent {#BufferCollectionTokenGroup.AllChildrenPresent}
@@ -2022,7 +2022,7 @@ dispatching code doesn't permit async processing of requests, which we want
 for proper functioning of at least the BufferCollection interface since
 that interface has requests that don't complete until the devhost has
 constraints from other participants.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 9</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 23</span> <span class="fidl-attribute fidl-version">Deprecated: 9</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
 ### Connect {#DriverConnector.Connect}
@@ -2066,7 +2066,7 @@ will close).</p>
 
 ## Node {#Node}
 *Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=27)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 9</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 9</span></div>
 
 
 ### Close {#Node.Close}
@@ -2431,7 +2431,7 @@ physical memory.  Presently, fixed-location secure heaps are configured via
 TEE, as the plumbing goes from the bootloader to the TEE.  However, this
 protocol intentionally doesn't care which heaps are dynamically-allocated
 and which are fixed-location.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
 ### AddSecureHeapPhysicalRange {#SecureMem.AddSecureHeapPhysicalRange}
@@ -2907,7 +2907,7 @@ BufferCollectionConstraints) are retained.</p>
 
 ### BufferCollectionConstraintsAuxBuffers  {#BufferCollectionConstraintsAuxBuffers data-text="BufferCollectionConstraintsAuxBuffers"}
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=119)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 9</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 23</span> <span class="fidl-attribute fidl-version">Deprecated: 9</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3003,7 +3003,7 @@ This property is only present when the buffers are backed by VMOs.</p>
 ### BufferCollectionInfo_2 [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionInfo_2 data-text="BufferCollectionInfo_2"}
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=163)*
 <p>Information about a buffer collection and its buffers.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3169,7 +3169,7 @@ memory is allocated on should leave this field 0.</p>
 
 ### BufferMemorySettings  {#BufferMemorySettings data-text="BufferMemorySettings"}
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=293)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3346,7 +3346,7 @@ Defaults to 1 if not specified.</p>
                 <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
             </td>
             <td><p>Pixel format.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
             <td>No default</td>
         </tr>
@@ -3356,7 +3356,7 @@ Defaults to 1 if not specified.</p>
                 <code><a class='link' href='#ColorSpace'>ColorSpace</a></code>
             </td>
             <td><p>Color space.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
             <td>No default</td>
         </tr>
@@ -3365,7 +3365,7 @@ Defaults to 1 if not specified.</p>
             <td>
                 <code>[4]</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
             <td>No default</td>
         </tr>
@@ -3765,7 +3765,7 @@ consumer may determine the actual pixel_aspect_ratio by OOB means.</p>
 *Defined in [fuchsia.sysmem/image_formats_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats_deprecated.fidl;l=36)*
 <p>This type is deprecated without a direct replacement (intentionally), as
 fuchsia.images2 doesn't require describing each plane separately.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3793,7 +3793,7 @@ Only meaningful for linear buffer formats.</p>
 ### ImageSpec  {#ImageSpec data-text="ImageSpec"}
 *Defined in [fuchsia.sysmem/image_formats_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats_deprecated.fidl;l=47)*
 <p>Describes constraints for allocating images of some desired form.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3951,7 +3951,7 @@ Parametric pixel formats may require additional properties.</p>
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=190)*
 <p>There is no current replacement for this type, but if your use case needs
 incremental buffer allocation within a single collection, please reach out.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3980,7 +3980,7 @@ allocate new buffers.  When a new buffer is allocated its settings can
 differ from the rest of the buffers in the collection, and the single
 buffer's settings are delivered via OnSingleBufferAllocated() using this
 struct:</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4017,7 +4017,7 @@ buffers.</p>
 
 ### VmoBuffer [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VmoBuffer data-text="VmoBuffer"}
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=146)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4060,7 +4060,7 @@ the CPU is running in secure mode (or similar).  In contrast, device-local
 memory that isn't reachable from the CPU is CoherencyDomain Inaccessible,
 even if it's possible to cause a device (physical or virtual) to copy the
 data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -4417,7 +4417,7 @@ the sysmem client must not set format_modifier_value.</p>
 
 
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=300)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4443,7 +4443,7 @@ the sysmem client must not set format_modifier_value.</p>
 
 
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=306)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4477,7 +4477,7 @@ the sysmem client must not set format_modifier_value.</p>
 
 
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=283)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4508,7 +4508,7 @@ overlapping).</p>
 
 
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=222)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4589,7 +4589,7 @@ may ZX_PANIC().</p>
 
 
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=274)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4617,7 +4617,7 @@ may ZX_PANIC().</p>
 
 
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=295)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4795,84 +4795,84 @@ may ZX_PANIC().</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=126">FORMAT_MODIFIER_ARM_AFBC_16X16</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=123">FORMAT_MODIFIER_ARM_AFBC_16X16</a></td>
                 <td>
                     <code>576460752303423489</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=153">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=144">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV</a></td>
                 <td>
                     <code>576460752303423601</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=158">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=149">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE</a></td>
                 <td>
                     <code>576460752303427697</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=170">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=161">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER</a></td>
                 <td>
                     <code>576460752303435889</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=164">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=155">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER</a></td>
                 <td>
                     <code>576460752303431793</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_TE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=136">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=130">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
                 <td>
                     <code>576460752303427585</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=147">FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=138">FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER</a></td>
                 <td>
                     <code>576460752303431697</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=128">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=125">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
                 <td>
                     <code>576460752303423490</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8_TE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=141">FORMAT_MODIFIER_ARM_AFBC_32X8_TE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=132">FORMAT_MODIFIER_ARM_AFBC_32X8_TE</a></td>
                 <td>
                     <code>576460752303427586</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_BCH_BIT">
@@ -4881,16 +4881,16 @@ may ZX_PANIC().</p>
                     <code>2048</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_LINEAR_TE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=131">FORMAT_MODIFIER_ARM_LINEAR_TE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=128">FORMAT_MODIFIER_ARM_LINEAR_TE</a></td>
                 <td>
                     <code>576460752303427584</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_SPARSE_BIT">
@@ -4899,7 +4899,7 @@ may ZX_PANIC().</p>
                     <code>64</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT">
@@ -4908,7 +4908,7 @@ may ZX_PANIC().</p>
                     <code>32</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_TE_BIT">
@@ -4917,16 +4917,16 @@ may ZX_PANIC().</p>
                     <code>4096</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_TILED_HEADER_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=121">FORMAT_MODIFIER_ARM_TILED_HEADER_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=118">FORMAT_MODIFIER_ARM_TILED_HEADER_BIT</a></td>
                 <td>
                     <code>8192</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_YUV_BIT">
@@ -4935,16 +4935,16 @@ may ZX_PANIC().</p>
                     <code>16</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_GOOGLE_GOLDFISH_OPTIMAL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=181">FORMAT_MODIFIER_GOOGLE_GOLDFISH_OPTIMAL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=172">FORMAT_MODIFIER_GOOGLE_GOLDFISH_OPTIMAL</a></td>
                 <td>
                     <code>648518346341351425</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_INTEL_CCS_BIT">
@@ -4953,7 +4953,7 @@ may ZX_PANIC().</p>
                     <code>16777216</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_INTEL_I915_X_TILED">
@@ -4962,7 +4962,7 @@ may ZX_PANIC().</p>
                     <code>72057594037927937</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_INTEL_I915_YF_TILED">
@@ -4971,7 +4971,7 @@ may ZX_PANIC().</p>
                     <code>72057594037927939</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_INTEL_I915_YF_TILED_CCS">
@@ -4980,7 +4980,7 @@ may ZX_PANIC().</p>
                     <code>72057594054705155</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_INTEL_I915_Y_TILED">
@@ -4989,7 +4989,7 @@ may ZX_PANIC().</p>
                     <code>72057594037927938</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_INTEL_I915_Y_TILED_CCS">
@@ -4998,7 +4998,7 @@ may ZX_PANIC().</p>
                     <code>72057594054705154</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_INVALID">
@@ -5007,7 +5007,7 @@ may ZX_PANIC().</p>
                     <code><a class='link' href='#FORMAT_MODIFIER_VALUE_RESERVED'>FORMAT_MODIFIER_VALUE_RESERVED</a></code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_LINEAR">
@@ -5016,7 +5016,7 @@ may ZX_PANIC().</p>
                     <code>0</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_NONE">
@@ -5025,7 +5025,7 @@ may ZX_PANIC().</p>
                     <code>0</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VALUE_RESERVED">
@@ -5034,7 +5034,7 @@ may ZX_PANIC().</p>
                     <code>72057594037927935</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_AMD">
@@ -5043,7 +5043,7 @@ may ZX_PANIC().</p>
                     <code>144115188075855872</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_ARM">
@@ -5052,7 +5052,7 @@ may ZX_PANIC().</p>
                     <code>576460752303423488</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_BROADCOM">
@@ -5061,7 +5061,7 @@ may ZX_PANIC().</p>
                     <code>504403158265495552</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_GOOGLE">
@@ -5072,7 +5072,7 @@ may ZX_PANIC().</p>
                 <td><code>uint64</code></td>
             <td><p>This meaning of this value is deprecated. Use fuchsia.images2.FORMAT_MODIFIER_VENDOR_GOOGLE
 instead which has a different value.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_INTEL">
@@ -5081,7 +5081,7 @@ instead which has a different value.</p>
                     <code>72057594037927936</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_NONE">
@@ -5090,7 +5090,7 @@ instead which has a different value.</p>
                     <code>0</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_NVIDIA">
@@ -5099,7 +5099,7 @@ instead which has a different value.</p>
                     <code>216172782113783808</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_QCOM">
@@ -5108,7 +5108,7 @@ instead which has a different value.</p>
                     <code>360287970189639680</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_SAMSUNG">
@@ -5117,7 +5117,7 @@ instead which has a different value.</p>
                     <code>288230376151711744</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_VIVANTE">
@@ -5126,7 +5126,7 @@ instead which has a different value.</p>
                     <code>432345564227567616</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS">
@@ -5167,7 +5167,7 @@ considered in aggregation attempts to a separate maximum that is not
 settable via these protocols.  The maximum number of total nodes in a sysmem
 token tree is limited to a separate maximum that is not settable via these
 protocols.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 9</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 9</span></div>
 </td>
         </tr>
         <tr id="MAX_COUNT_DUPLICATES">
@@ -5176,7 +5176,7 @@ protocols.</p>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES">
@@ -5193,7 +5193,7 @@ protocols.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="MAX_RANGES_COUNT">
@@ -5202,88 +5202,88 @@ protocols.</p>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_INDEX_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=107">VULKAN_BUFFER_USAGE_INDEX_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=101">VULKAN_BUFFER_USAGE_INDEX_BUFFER</a></td>
                 <td>
                     <code>4194304</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_INDIRECT_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=111">VULKAN_BUFFER_USAGE_INDIRECT_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=105">VULKAN_BUFFER_USAGE_INDIRECT_BUFFER</a></td>
                 <td>
                     <code>16777216</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_STORAGE_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=105">VULKAN_BUFFER_USAGE_STORAGE_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=99">VULKAN_BUFFER_USAGE_STORAGE_BUFFER</a></td>
                 <td>
                     <code>2097152</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=101">VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=95">VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER</a></td>
                 <td>
                     <code>524288</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_TRANSFER_DST">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=91">VULKAN_BUFFER_USAGE_TRANSFER_DST</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=85">VULKAN_BUFFER_USAGE_TRANSFER_DST</a></td>
                 <td>
                     <code>131072</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_TRANSFER_SRC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=89">VULKAN_BUFFER_USAGE_TRANSFER_SRC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=83">VULKAN_BUFFER_USAGE_TRANSFER_SRC</a></td>
                 <td>
                     <code>65536</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_UNIFORM_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=103">VULKAN_BUFFER_USAGE_UNIFORM_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=97">VULKAN_BUFFER_USAGE_UNIFORM_BUFFER</a></td>
                 <td>
                     <code>1048576</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=96">VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=90">VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER</a></td>
                 <td>
                     <code>262144</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_VERTEX_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=109">VULKAN_BUFFER_USAGE_VERTEX_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=103">VULKAN_BUFFER_USAGE_VERTEX_BUFFER</a></td>
                 <td>
                     <code>8388608</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT">
@@ -5292,16 +5292,16 @@ protocols.</p>
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=60">VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=57">VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT</a></td>
                 <td>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_SAMPLED">
@@ -5310,16 +5310,16 @@ protocols.</p>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=53">VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=50">VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT</a></td>
                 <td>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_STORAGE">
@@ -5328,7 +5328,7 @@ protocols.</p>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_TRANSFER_DST">
@@ -5337,7 +5337,7 @@ protocols.</p>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_TRANSFER_SRC">
@@ -5346,16 +5346,16 @@ protocols.</p>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=58">VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=55">VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT</a></td>
                 <td>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="cpuUsageRead">
@@ -5364,7 +5364,7 @@ protocols.</p>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="cpuUsageReadOften">
@@ -5373,7 +5373,7 @@ protocols.</p>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="cpuUsageWrite">
@@ -5382,7 +5382,7 @@ protocols.</p>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="cpuUsageWriteOften">
@@ -5391,25 +5391,25 @@ protocols.</p>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="displayUsageCursor">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=117">displayUsageCursor</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=111">displayUsageCursor</a></td>
                 <td>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="displayUsageLayer">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=115">displayUsageLayer</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=109">displayUsageLayer</a></td>
                 <td>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="noneUsage">
@@ -5418,133 +5418,133 @@ protocols.</p>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="videoUsageCapture">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=133">videoUsageCapture</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=127">videoUsageCapture</a></td>
                 <td>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="videoUsageDecryptorOutput">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=148">videoUsageDecryptorOutput</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=142">videoUsageDecryptorOutput</a></td>
                 <td>
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="videoUsageHwDecoder">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=122">videoUsageHwDecoder</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=116">videoUsageHwDecoder</a></td>
                 <td>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="videoUsageHwDecoderInternal">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=153">videoUsageHwDecoderInternal</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=147">videoUsageHwDecoderInternal</a></td>
                 <td>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="videoUsageHwEncoder">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=124">videoUsageHwEncoder</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=118">videoUsageHwEncoder</a></td>
                 <td>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="videoUsageHwProtected">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=131">videoUsageHwProtected</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=125">videoUsageHwProtected</a></td>
                 <td>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="vulkanUsageColorAttachment">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=72">vulkanUsageColorAttachment</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=69">vulkanUsageColorAttachment</a></td>
                 <td>
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="vulkanUsageInputAttachment">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=84">vulkanUsageInputAttachment</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=78">vulkanUsageInputAttachment</a></td>
                 <td>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="vulkanUsageSampled">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=68">vulkanUsageSampled</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=65">vulkanUsageSampled</a></td>
                 <td>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="vulkanUsageStencilAttachment">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=77">vulkanUsageStencilAttachment</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=71">vulkanUsageStencilAttachment</a></td>
                 <td>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="vulkanUsageStorage">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=70">vulkanUsageStorage</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=67">vulkanUsageStorage</a></td>
                 <td>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="vulkanUsageTransferDst">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=66">vulkanUsageTransferDst</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=63">vulkanUsageTransferDst</a></td>
                 <td>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="vulkanUsageTransferSrc">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=64">vulkanUsageTransferSrc</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=61">vulkanUsageTransferSrc</a></td>
                 <td>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="vulkanUsageTransientAttachment">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=82">vulkanUsageTransientAttachment</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=76">vulkanUsageTransientAttachment</a></td>
                 <td>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
 </table>

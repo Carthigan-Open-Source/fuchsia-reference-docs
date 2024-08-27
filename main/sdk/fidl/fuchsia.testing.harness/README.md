@@ -24,7 +24,7 @@ testing. By running this test suite with different proxies that initialize
 different filesystems, we can use the same suite to validate each system.</p>
 <p>WARNING: RealmProxy will soon be deprecated. Prefer to return a
 fuchsia.component.sandbox.DictionaryRef and install that into your namespace.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 23</span></div>
 
 
 ### ConnectToNamedProtocol {#RealmProxy.ConnectToNamedProtocol}
@@ -302,7 +302,7 @@ version.</p>
             <td><p>The maximum number of characters allowed in a FIDL protocol name.
 This is set to the maximum length of filesystem node name because
 we generally use the filesystem for protocol discovery.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 23</span></div>
 </td>
         </tr>
 </table>

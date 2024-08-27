@@ -426,7 +426,7 @@ the driver test realm. This will be used to discover drivers that the test
 wants to provide to the driver test realm. Drivers can be both in the test
 component package, or a subpackage of the test component package.
 Default: empty</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 23</span></div>
 </td>
         </tr>
         <tr id="RealmArgs.driver_index_stop_timeout_millis">

@@ -1,9 +1,9 @@
 toc:
 - versioning:
     library_name: fidl
-    versions: ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "20", "22", "HEAD"]
+    versions: ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "20", "22", "23", "HEAD"]
     selector_label: API Level
-    default_version: "22"
+    default_version: "23"
 - title: Overview
   path: /reference/fidl/README.md
 - title: API
@@ -46,7 +46,7 @@ toc:
     version_added: "7"
   - title: fuchsia.bluetooth.bredr
     path: /reference/fidl/fuchsia.bluetooth.bredr
-    version_added: "NEXT"
+    version_added: "23"
   - title: fuchsia.bluetooth.fastpair
     path: /reference/fidl/fuchsia.bluetooth.fastpair
     version_added: "10"
@@ -55,13 +55,13 @@ toc:
     version_added: "7"
   - title: fuchsia.bluetooth.gatt2
     path: /reference/fidl/fuchsia.bluetooth.gatt2
-    version_added: "NEXT"
+    version_added: "23"
   - title: fuchsia.bluetooth.hfp
     path: /reference/fidl/fuchsia.bluetooth.hfp
     version_added: "7"
   - title: fuchsia.bluetooth.host
     path: /reference/fidl/fuchsia.bluetooth.host
-    version_added: "NEXT"
+    version_added: "23"
   - title: fuchsia.bluetooth.le
     path: /reference/fidl/fuchsia.bluetooth.le
     version_added: "7"
@@ -220,7 +220,7 @@ toc:
     version_added: "7"
   - title: fuchsia.hardware.bluetooth
     path: /reference/fidl/fuchsia.hardware.bluetooth
-    version_added: "NEXT"
+    version_added: "23"
   - title: fuchsia.hardware.clock
     path: /reference/fidl/fuchsia.hardware.clock
     version_added: "22"

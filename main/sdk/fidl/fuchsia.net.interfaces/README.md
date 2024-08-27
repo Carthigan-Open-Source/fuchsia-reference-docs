@@ -246,7 +246,7 @@ the same <code>Address.addr</code> value.</p>
             <td><p>The device class of the interface. Immutable.</p>
 <h1>Deprecation</h1>
 <p>Replaced by <code>port_class</code>. Scheduled for removal in 2025.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 22</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 23</span> <span class="fidl-attribute fidl-version">Deprecated: 22</span></div>
 </td>
         </tr>
         <tr id="Properties.has_default_ipv4_route">

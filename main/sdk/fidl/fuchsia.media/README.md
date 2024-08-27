@@ -6400,7 +6400,7 @@ buffers again using the same buffer_constraints_version_ordinal.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 <p><b>DEPRECATED </b>- Ignore. Obsolete.</p></td>
         </tr>
         <tr id="StreamBufferPartialSettings.packet_count_for_server">
@@ -6409,7 +6409,7 @@ buffers again using the same buffer_constraints_version_ordinal.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 <p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p></td>
         </tr>
         <tr id="StreamBufferPartialSettings.packet_count_for_client">
@@ -6418,7 +6418,7 @@ buffers again using the same buffer_constraints_version_ordinal.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 <p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p></td>
         </tr>
         <tr id="StreamBufferPartialSettings.sysmem_token">
@@ -6427,7 +6427,7 @@ buffers again using the same buffer_constraints_version_ordinal.</p>
             <td>
                 <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="StreamBufferPartialSettings.sysmem2_token">
@@ -6442,7 +6442,7 @@ buffers allocated by sysmem.</p>
 <p>The client guarantees that the token is already known to sysmem (via
 BufferCollectionToken.Sync(), BufferCollection.Sync(), or
 BufferCollectionEvents.OnDuplicatedTokensKnownByServer()).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 23</span></div>
 </td>
         </tr>
 </table>

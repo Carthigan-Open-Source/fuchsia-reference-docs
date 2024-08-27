@@ -659,7 +659,7 @@ Exceeding those rights causes an access denied error to be transmitted in the
 <li>error <code>ZX_ERR_ACCESS_DENIED</code> if the requested rights exceeds what is allowed.</li>
 <li>error <code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 23</span></div>
 
 
 
@@ -2108,7 +2108,7 @@ an optimization to avoid an additional round trip.</p>
 <li>error <code>ZX_ERR_ACCESS_DENIED</code> if the requested rights exceeds what is allowed.</li>
 <li>error <code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 23</span></div>
 
 
 
@@ -6979,7 +6979,7 @@ always update this if this is the only attribute being updated.</p>
 
 *Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=150)*
 <p>Options used when opening a node.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 23</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>

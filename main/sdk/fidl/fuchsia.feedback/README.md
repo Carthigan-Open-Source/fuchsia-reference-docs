@@ -370,7 +370,7 @@ components are interested in knowing why the system just rebooted.</p>
 *Defined in [fuchsia.feedback/annotation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/annotation.fidl;l=23)*
 <p>An annotation and its plain ASCII string key.
 Annotations are short strings, e.g., the board name or the build version.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 23</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1242,7 +1242,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>Maximum length for an annotation's key.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 23</span></div>
 </td>
         </tr>
         <tr id="MAX_ANNOTATION_VALUE_LENGTH">
@@ -1252,7 +1252,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>Maximum length for an annotation's value.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 23</span></div>
 </td>
         </tr>
         <tr id="MAX_CRASH_SIGNATURE_LENGTH">

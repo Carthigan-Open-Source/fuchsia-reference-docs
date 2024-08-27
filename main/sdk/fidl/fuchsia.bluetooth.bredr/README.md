@@ -4,7 +4,7 @@
 # fuchsia.bluetooth.bredr
 
 <p>Libraries for advertising, searching for, and connecting to BR/EDR Bluetooth profiles.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 23</span></div>
 
 
 ## **PROTOCOLS**
