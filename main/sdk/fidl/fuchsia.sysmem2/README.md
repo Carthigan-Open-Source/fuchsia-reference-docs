@@ -551,7 +551,7 @@ return.</li>
 attempted allocation yet. This means that WaitForAllBuffersAllocated
 would not respond quickly.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
