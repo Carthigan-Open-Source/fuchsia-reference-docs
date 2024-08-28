@@ -63,6 +63,10 @@ The audio stack to use in the platform.</td>
 Platform configuration options for Bluetooth. The default platform configuration does not include any Bluetooth packages.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/BluetoothCoreConfig">BluetoothCoreConfig</a></td>
+    <td>Platform configuration for Bluetooth core features.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/BluetoothProfilesConfig">BluetoothProfilesConfig</a></td>
     <td>Platform configuration to enable Bluetooth profiles.</td>
 </tr>
