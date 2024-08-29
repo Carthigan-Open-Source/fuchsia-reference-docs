@@ -465,12 +465,12 @@ priority, this defines a global order for all installed rules.</p>
 </td>
             <td>No default</td>
         </tr>
-        <tr id="InstalledRuleV4.selector">
-            <td><code>selector</code></td>
+        <tr id="InstalledRuleV4.matcher">
+            <td><code>matcher</code></td>
             <td>
-                <code><a class='link' href='#RuleSelectorV4'>RuleSelectorV4</a></code>
+                <code><a class='link' href='#RuleMatcherV4'>RuleMatcherV4</a></code>
             </td>
-            <td><p>The selector part of the rule, the rule is a no-op if the selector does
+            <td><p>The matcher part of the rule, the rule is a no-op if the matcher does
 not match the packet.</p>
 </td>
             <td>No default</td>
@@ -480,7 +480,7 @@ not match the packet.</p>
             <td>
                 <code><a class='link' href='#RuleAction'>RuleAction</a></code>
             </td>
-            <td><p>The action part of the rule that describes what to do if the selector
+            <td><p>The action part of the rule that describes what to do if the matcher
 matches the packet.</p>
 </td>
             <td>No default</td>
@@ -514,12 +514,12 @@ priority, this defines a global order for all installed rules.</p>
 </td>
             <td>No default</td>
         </tr>
-        <tr id="InstalledRuleV6.selector">
-            <td><code>selector</code></td>
+        <tr id="InstalledRuleV6.matcher">
+            <td><code>matcher</code></td>
             <td>
-                <code><a class='link' href='#RuleSelectorV6'>RuleSelectorV6</a></code>
+                <code><a class='link' href='#RuleMatcherV6'>RuleMatcherV6</a></code>
             </td>
-            <td><p>The selector part of the rule, the rule is a no-op if the selector does
+            <td><p>The matcher part of the rule, the rule is a no-op if the matcher does
 not match the packet.</p>
 </td>
             <td>No default</td>
@@ -529,7 +529,7 @@ not match the packet.</p>
             <td>
                 <code><a class='link' href='#RuleAction'>RuleAction</a></code>
             </td>
-            <td><p>The action part of the rule that describes what to do if the selector
+            <td><p>The action part of the rule that describes what to do if the matcher
 matches the packet.</p>
 </td>
             <td>No default</td>
@@ -762,19 +762,19 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### BaseSelector  {#BaseSelector data-text="BaseSelector"}
+### BaseMatcher  {#BaseMatcher data-text="BaseMatcher"}
 
 
 *Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=70)*
-<p>The common selector that can be applied to both IPv4 and IPv6 packets.</p>
-<p>A selector matches a packet if all of the present fields match the
+<p>The common matcher that can be matched to both IPv4 and IPv6 packets.</p>
+<p>A matcher matches a packet if all of the present fields match the
 corresponding properties.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="BaseSelector.locally_generated">
-<td><h3 id="BaseSelector.locally_generated" class="add-link hide-from-toc">1</h3></td>
+        <tr id="BaseMatcher.locally_generated">
+<td><h3 id="BaseMatcher.locally_generated" class="add-link hide-from-toc">1</h3></td>
             <td><code>locally_generated</code></td>
             <td>
                 <code>bool</code>
@@ -782,31 +782,31 @@ corresponding properties.</p>
             <td><p>Matches the packet iff the packet was locally generated.</p>
 </td>
         </tr>
-        <tr id="BaseSelector.bound_device">
-<td><h3 id="BaseSelector.bound_device" class="add-link hide-from-toc">2</h3></td>
+        <tr id="BaseMatcher.bound_device">
+<td><h3 id="BaseMatcher.bound_device" class="add-link hide-from-toc">2</h3></td>
             <td><code>bound_device</code></td>
             <td>
-                <code><a class='link' href='#InterfaceSelector'>InterfaceSelector</a></code>
+                <code><a class='link' href='#InterfaceMatcher'>InterfaceMatcher</a></code>
             </td>
             <td><p>Matches the packet iff the packet is sent with <code>SO_BINDTODEVICE</code>.</p>
 </td>
         </tr>
-        <tr id="BaseSelector.mark_1_selector">
-<td><h3 id="BaseSelector.mark_1_selector" class="add-link hide-from-toc">3</h3></td>
-            <td><code>mark_1_selector</code></td>
+        <tr id="BaseMatcher.mark_1">
+<td><h3 id="BaseMatcher.mark_1" class="add-link hide-from-toc">3</h3></td>
+            <td><code>mark_1</code></td>
             <td>
-                <code><a class='link' href='#MarkSelector'>MarkSelector</a></code>
+                <code><a class='link' href='#MarkMatcher'>MarkMatcher</a></code>
             </td>
-            <td><p>The selector for the MARK_1 domain.</p>
+            <td><p>Matches the MARK_1 domain.</p>
 </td>
         </tr>
-        <tr id="BaseSelector.mark_2_selector">
-<td><h3 id="BaseSelector.mark_2_selector" class="add-link hide-from-toc">4</h3></td>
-            <td><code>mark_2_selector</code></td>
+        <tr id="BaseMatcher.mark_2">
+<td><h3 id="BaseMatcher.mark_2" class="add-link hide-from-toc">4</h3></td>
+            <td><code>mark_2</code></td>
             <td>
-                <code><a class='link' href='#MarkSelector'>MarkSelector</a></code>
+                <code><a class='link' href='#MarkMatcher'>MarkMatcher</a></code>
             </td>
-            <td><p>The selector for the MARK_2 domain.</p>
+            <td><p>Matches for the MARK_2 domain.</p>
 </td>
         </tr>
 </table>
@@ -997,19 +997,19 @@ the system's routing table.</p>
         </tr>
 </table>
 
-### RuleSelectorV4  {#RuleSelectorV4 data-text="RuleSelectorV4"}
+### RuleMatcherV4  {#RuleMatcherV4 data-text="RuleMatcherV4"}
 
 
 *Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=174)*
-<p>The selector part of the rule that is used to match packets.</p>
-<p>A selector matches a packet if all of the present fields match the
+<p>The matcher part of the rule that is used to match packets.</p>
+<p>A matcher matches a packet if all of the present fields match the
 corresponding properties.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="RuleSelectorV4.from">
-<td><h3 id="RuleSelectorV4.from" class="add-link hide-from-toc">1</h3></td>
+        <tr id="RuleMatcherV4.from">
+<td><h3 id="RuleMatcherV4.from" class="add-link hide-from-toc">1</h3></td>
             <td><code>from</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4AddressWithPrefix'>Ipv4AddressWithPrefix</a></code>
@@ -1017,30 +1017,30 @@ corresponding properties.</p>
             <td><p>Matches whether the source address of the packet is from the subnet.</p>
 </td>
         </tr>
-        <tr id="RuleSelectorV4.base">
-<td><h3 id="RuleSelectorV4.base" class="add-link hide-from-toc">2</h3></td>
+        <tr id="RuleMatcherV4.base">
+<td><h3 id="RuleMatcherV4.base" class="add-link hide-from-toc">2</h3></td>
             <td><code>base</code></td>
             <td>
-                <code><a class='link' href='#BaseSelector'>BaseSelector</a></code>
+                <code><a class='link' href='#BaseMatcher'>BaseMatcher</a></code>
             </td>
-            <td><p>The rest of the selectors that is common between IP versions.</p>
+            <td><p>The rest of the matcher that is common between IP versions.</p>
 </td>
         </tr>
 </table>
 
-### RuleSelectorV6  {#RuleSelectorV6 data-text="RuleSelectorV6"}
+### RuleMatcherV6  {#RuleMatcherV6 data-text="RuleMatcherV6"}
 
 
 *Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=174)*
-<p>The selector part of the rule that is used to match packets.</p>
-<p>A selector matches a packet if all of the present fields match the
+<p>The matcher part of the rule that is used to match packets.</p>
+<p>A matcher matches a packet if all of the present fields match the
 corresponding properties.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="RuleSelectorV6.from">
-<td><h3 id="RuleSelectorV6.from" class="add-link hide-from-toc">1</h3></td>
+        <tr id="RuleMatcherV6.from">
+<td><h3 id="RuleMatcherV6.from" class="add-link hide-from-toc">1</h3></td>
             <td><code>from</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv6AddressWithPrefix'>Ipv6AddressWithPrefix</a></code>
@@ -1048,13 +1048,13 @@ corresponding properties.</p>
             <td><p>Matches whether the source address of the packet is from the subnet.</p>
 </td>
         </tr>
-        <tr id="RuleSelectorV6.base">
-<td><h3 id="RuleSelectorV6.base" class="add-link hide-from-toc">2</h3></td>
+        <tr id="RuleMatcherV6.base">
+<td><h3 id="RuleMatcherV6.base" class="add-link hide-from-toc">2</h3></td>
             <td><code>base</code></td>
             <td>
-                <code><a class='link' href='#BaseSelector'>BaseSelector</a></code>
+                <code><a class='link' href='#BaseMatcher'>BaseMatcher</a></code>
             </td>
-            <td><p>The rest of the selectors that is common between IP versions.</p>
+            <td><p>The rest of the matchers that is common between IP versions.</p>
 </td>
         </tr>
 </table>
@@ -1228,14 +1228,14 @@ received.</p>
         </tr>
 </table>
 
-### InterfaceSelector [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InterfaceSelector data-text="InterfaceSelector"}
+### InterfaceMatcher [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InterfaceMatcher data-text="InterfaceMatcher"}
 *Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=56)*
-<p>Selector that matches on the originating interface of the outgoing packet.</p>
+<p>Matches on the originating interface of the outgoing packet.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="InterfaceSelector.device_name">
-<td><h3 id="InterfaceSelector.device_name" class="add-link hide-from-toc">1</h3></td>
+        <tr id="InterfaceMatcher.device_name">
+<td><h3 id="InterfaceMatcher.device_name" class="add-link hide-from-toc">1</h3></td>
             <td><code>device_name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#Name'>Name</a></code>
@@ -1247,14 +1247,14 @@ the rule to be chosen.</p>
         </tr>
 </table>
 
-### MarkSelector [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MarkSelector data-text="MarkSelector"}
+### MarkMatcher [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MarkMatcher data-text="MarkMatcher"}
 *Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=38)*
-<p>A selector to be used against the mark value.</p>
+<p>Matches the mark value of a packet.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="MarkSelector.unmarked">
-<td><h3 id="MarkSelector.unmarked" class="add-link hide-from-toc">1</h3></td>
+        <tr id="MarkMatcher.unmarked">
+<td><h3 id="MarkMatcher.unmarked" class="add-link hide-from-toc">1</h3></td>
             <td><code>unmarked</code></td>
             <td>
                 <code><a class='link' href='#Unmarked'>Unmarked</a></code>
@@ -1262,8 +1262,8 @@ the rule to be chosen.</p>
             <td><p>This mark domain does not have a mark.</p>
 </td>
         </tr>
-        <tr id="MarkSelector.marked">
-<td><h3 id="MarkSelector.marked" class="add-link hide-from-toc">2</h3></td>
+        <tr id="MarkMatcher.marked">
+<td><h3 id="MarkMatcher.marked" class="add-link hide-from-toc">2</h3></td>
             <td><code>marked</code></td>
             <td>
                 <code><a class='link' href='#Marked'>Marked</a></code>
@@ -1329,7 +1329,7 @@ the next hop is the gateway.</p>
 
 ### RuleAction [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RuleAction data-text="RuleAction"}
 *Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=25)*
-<p>Actions of a rule if the selector matches.</p>
+<p>Actions of a rule if the matcher matches.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
