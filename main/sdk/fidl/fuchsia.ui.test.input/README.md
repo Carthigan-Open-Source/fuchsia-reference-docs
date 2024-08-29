@@ -270,6 +270,44 @@ if the <code>Registry</code> connection closes.</p>
 
 &lt;EMPTY&gt;
 
+### RegisterKeyboardAndGetDeviceInfo {#Registry.RegisterKeyboardAndGetDeviceInfo}
+
+<p>Enables the client to inject keyboard events using the corresponding
+client end to <code>device</code>. Returns device_id of the created device.</p>
+<p>Clients are allowed at most one in-flight call at a time. Subsequent
+calls must wait until the acknowledgment returns. Non-compliance
+results in channel closure.</p>
+<p>The <code>fuchsia.ui.test.input.Keyboard</code> channel will remain open even
+if the <code>Registry</code> connection closes.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Registry.RegisterKeyboardAndGetDeviceInfo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#RegistryRegisterKeyboardAndGetDeviceInfoRequest'>RegistryRegisterKeyboardAndGetDeviceInfoRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Registry.RegisterKeyboardAndGetDeviceInfo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#RegistryRegisterKeyboardAndGetDeviceInfoResponse'>RegistryRegisterKeyboardAndGetDeviceInfoResponse</a></code>
+            </td>
+        </tr>
+</table>
+
 ### RegisterMediaButtonsDevice {#Registry.RegisterMediaButtonsDevice}
 
 <p>Enables the client to inject media buttons events using the
@@ -298,6 +336,44 @@ even if the <code>Registry</code> connection closes.</p>
 #### Response {#Registry.RegisterMediaButtonsDevice_Response}
 
 &lt;EMPTY&gt;
+
+### RegisterMediaButtonsDeviceAndGetDeviceInfo {#Registry.RegisterMediaButtonsDeviceAndGetDeviceInfo}
+
+<p>Enables the client to inject media buttons events using the
+corresponding client end to <code>device</code>. Returns device_id of the created device.</p>
+<p>Clients are allowed at most one in-flight call at a time. Subsequent
+calls must wait until the acknowledgment returns. Non-compliance
+results in channel closure.</p>
+<p>The <code>fuchsia.ui.test.input.MediaButtonsDevice</code> channel will remain open
+even if the <code>Registry</code> connection closes.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Registry.RegisterMediaButtonsDeviceAndGetDeviceInfo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoRequest'>RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Registry.RegisterMediaButtonsDeviceAndGetDeviceInfo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoResponse'>RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoResponse</a></code>
+            </td>
+        </tr>
+</table>
 
 ### RegisterMouse {#Registry.RegisterMouse}
 
@@ -328,6 +404,44 @@ if the <code>Registry</code> connection closes.</p>
 
 &lt;EMPTY&gt;
 
+### RegisterMouseAndGetDeviceInfo {#Registry.RegisterMouseAndGetDeviceInfo}
+
+<p>Enables the client to inject mouse events using the corresponding
+client end to <code>device</code>. Returns device_id of the created device.</p>
+<p>Clients are allowed at most one in-flight call at a time. Subsequent
+calls must wait until the acknowledgment returns. Non-compliance
+results in channel closure.</p>
+<p>The <code>fuchsia.ui.test.input.Mouse</code> channel will remain open even
+if the <code>Registry</code> connection closes.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Registry.RegisterMouseAndGetDeviceInfo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#RegistryRegisterMouseAndGetDeviceInfoRequest'>RegistryRegisterMouseAndGetDeviceInfoRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Registry.RegisterMouseAndGetDeviceInfo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#RegistryRegisterMouseAndGetDeviceInfoResponse'>RegistryRegisterMouseAndGetDeviceInfoResponse</a></code>
+            </td>
+        </tr>
+</table>
+
 ### RegisterTouchScreen {#Registry.RegisterTouchScreen}
 
 <p>Enables the client to inject touch events using the corresponding
@@ -356,6 +470,44 @@ if the <code>Registry</code> connection closes.</p>
 #### Response {#Registry.RegisterTouchScreen_Response}
 
 &lt;EMPTY&gt;
+
+### RegisterTouchScreenAndGetDeviceInfo {#Registry.RegisterTouchScreenAndGetDeviceInfo}
+
+<p>Enables the client to inject touch events using the corresponding
+client end to <code>device</code>. Returns device_id of the created device.</p>
+<p>Clients are allowed at most one in-flight call at a time. Subsequent
+calls must wait until the acknowledgment returns. Non-compliance
+results in channel closure.</p>
+<p>The <code>fuchsia.ui.test.input.TouchScreen</code> channel will remain open even
+if the <code>Registry</code> connection closes.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Registry.RegisterTouchScreenAndGetDeviceInfo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#RegistryRegisterTouchScreenAndGetDeviceInfoRequest'>RegistryRegisterTouchScreenAndGetDeviceInfoRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Registry.RegisterTouchScreenAndGetDeviceInfo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#RegistryRegisterTouchScreenAndGetDeviceInfoResponse'>RegistryRegisterTouchScreenAndGetDeviceInfoResponse</a></code>
+            </td>
+        </tr>
+</table>
 
 ## TestAppStatusListener {#TestAppStatusListener}
 *Defined in [fuchsia.ui.test.input/test_app.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/test_app.fidl;l=23)*
@@ -968,10 +1120,44 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
         </tr>
 </table>
 
+### RegistryRegisterKeyboardAndGetDeviceInfoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterKeyboardAndGetDeviceInfoRequest data-text="RegistryRegisterKeyboardAndGetDeviceInfoRequest"}
+
+
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=129)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="RegistryRegisterKeyboardAndGetDeviceInfoRequest.device">
+<td><h3 id="RegistryRegisterKeyboardAndGetDeviceInfoRequest.device" class="add-link hide-from-toc">1</h3></td>
+            <td><code>device</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Keyboard'>Keyboard</a>&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### RegistryRegisterKeyboardAndGetDeviceInfoResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterKeyboardAndGetDeviceInfoResponse data-text="RegistryRegisterKeyboardAndGetDeviceInfoResponse"}
+
+
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=131)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="RegistryRegisterKeyboardAndGetDeviceInfoResponse.device_id">
+<td><h3 id="RegistryRegisterKeyboardAndGetDeviceInfoResponse.device_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>device_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### RegistryRegisterKeyboardRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterKeyboardRequest data-text="RegistryRegisterKeyboardRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=80)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=115)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -985,10 +1171,44 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
         </tr>
 </table>
 
+### RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoRequest data-text="RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoRequest"}
+
+
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=100)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoRequest.device">
+<td><h3 id="RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoRequest.device" class="add-link hide-from-toc">1</h3></td>
+            <td><code>device</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#MediaButtonsDevice'>MediaButtonsDevice</a>&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoResponse data-text="RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoResponse"}
+
+
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=102)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoResponse.device_id">
+<td><h3 id="RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoResponse.device_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>device_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### RegistryRegisterMediaButtonsDeviceRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMediaButtonsDeviceRequest data-text="RegistryRegisterMediaButtonsDeviceRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=67)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=86)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1002,10 +1222,44 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
         </tr>
 </table>
 
+### RegistryRegisterMouseAndGetDeviceInfoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMouseAndGetDeviceInfoRequest data-text="RegistryRegisterMouseAndGetDeviceInfoRequest"}
+
+
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=158)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="RegistryRegisterMouseAndGetDeviceInfoRequest.device">
+<td><h3 id="RegistryRegisterMouseAndGetDeviceInfoRequest.device" class="add-link hide-from-toc">1</h3></td>
+            <td><code>device</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Mouse'>Mouse</a>&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### RegistryRegisterMouseAndGetDeviceInfoResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMouseAndGetDeviceInfoResponse data-text="RegistryRegisterMouseAndGetDeviceInfoResponse"}
+
+
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=160)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="RegistryRegisterMouseAndGetDeviceInfoResponse.device_id">
+<td><h3 id="RegistryRegisterMouseAndGetDeviceInfoResponse.device_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>device_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### RegistryRegisterMouseRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMouseRequest data-text="RegistryRegisterMouseRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=93)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=144)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1014,6 +1268,49 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
             <td><code>device</code></td>
             <td>
                 <code>server_end&lt;<a class='link' href='#Mouse'>Mouse</a>&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### RegistryRegisterTouchScreenAndGetDeviceInfoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterTouchScreenAndGetDeviceInfoRequest data-text="RegistryRegisterTouchScreenAndGetDeviceInfoRequest"}
+
+
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=68)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="RegistryRegisterTouchScreenAndGetDeviceInfoRequest.device">
+<td><h3 id="RegistryRegisterTouchScreenAndGetDeviceInfoRequest.device" class="add-link hide-from-toc">1</h3></td>
+            <td><code>device</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#TouchScreen'>TouchScreen</a>&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="RegistryRegisterTouchScreenAndGetDeviceInfoRequest.coordinate_unit">
+<td><h3 id="RegistryRegisterTouchScreenAndGetDeviceInfoRequest.coordinate_unit" class="add-link hide-from-toc">2</h3></td>
+            <td><code>coordinate_unit</code></td>
+            <td>
+                <code><a class='link' href='#CoordinateUnit'>CoordinateUnit</a></code>
+            </td>
+            <td><p>Indicates the coordinate space in which to describe touch events.</p>
+</td>
+        </tr>
+</table>
+
+### RegistryRegisterTouchScreenAndGetDeviceInfoResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterTouchScreenAndGetDeviceInfoResponse data-text="RegistryRegisterTouchScreenAndGetDeviceInfoResponse"}
+
+
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=73)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="RegistryRegisterTouchScreenAndGetDeviceInfoResponse.device_id">
+<td><h3 id="RegistryRegisterTouchScreenAndGetDeviceInfoResponse.device_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>device_id</code></td>
+            <td>
+                <code>uint32</code>
             </td>
             <td></td>
         </tr>
