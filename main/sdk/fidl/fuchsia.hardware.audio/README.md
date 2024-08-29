@@ -1163,9 +1163,9 @@ channel must be closed with an error <code>ZX_ERR_BAD_STATE</code> returned.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>delay_info</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#DelayInfo'>DelayInfo</a></code>
+                <code><a class='link' href='#RingBuffer_WatchDelayInfo_Result'>RingBuffer_WatchDelayInfo_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1845,6 +1845,21 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
             <td><code>set_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RingBuffer_WatchDelayInfo_Response  {#RingBuffer_WatchDelayInfo_Response data-text="RingBuffer_WatchDelayInfo_Response"}
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=468)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="RingBuffer_WatchDelayInfo_Response.delay_info">
+            <td><code>delay_info</code></td>
+            <td>
+                <code><a class='link' href='#DelayInfo'>DelayInfo</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -3363,6 +3378,28 @@ notification updates to recover the hardware's clock.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### RingBuffer_WatchDelayInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_WatchDelayInfo_Result data-text="RingBuffer_WatchDelayInfo_Result"}
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=468)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="RingBuffer_WatchDelayInfo_Result.response">
+<td><h3 id="RingBuffer_WatchDelayInfo_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RingBuffer_WatchDelayInfo_Response'>RingBuffer_WatchDelayInfo_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="RingBuffer_WatchDelayInfo_Result.framework_err">
+<td><h3 id="RingBuffer_WatchDelayInfo_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>

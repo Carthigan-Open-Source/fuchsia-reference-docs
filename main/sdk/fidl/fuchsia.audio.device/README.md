@@ -419,9 +419,9 @@ method is called again while there is already a pending <code>WatchTopology</cod
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>topology_id</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#TopologyId'>TopologyId</a></code>
+                <code><a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#Reader_WatchTopology_Result'>Reader_WatchTopology_Result</a></code>
             </td>
         </tr>
 </table>
@@ -665,9 +665,9 @@ method is called again while there is already a pending <code>WatchTopology</cod
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>topology_id</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#TopologyId'>TopologyId</a></code>
+                <code><a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#Reader_WatchTopology_Result'>Reader_WatchTopology_Result</a></code>
             </td>
         </tr>
 </table>

@@ -165,9 +165,9 @@ method is called again while there is already a pending <code>WatchTopology</cod
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>topology_id</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#TopologyId'>TopologyId</a></code>
+                <code><a class='link' href='#Reader_WatchTopology_Result'>Reader_WatchTopology_Result</a></code>
             </td>
         </tr>
 </table>
@@ -396,9 +396,9 @@ method is called again while there is already a pending <code>WatchTopology</cod
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>topology_id</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#TopologyId'>TopologyId</a></code>
+                <code><a class='link' href='#Reader_WatchTopology_Result'>Reader_WatchTopology_Result</a></code>
             </td>
         </tr>
 </table>
@@ -455,6 +455,21 @@ arrangements.</p>
             <td><code>topologies</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Topology'>Topology</a>&gt;[64]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Reader_WatchTopology_Response  {#Reader_WatchTopology_Response data-text="Reader_WatchTopology_Response"}
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=483)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Reader_WatchTopology_Response.topology_id">
+            <td><code>topology_id</code></td>
+            <td>
+                <code><a class='link' href='#TopologyId'>TopologyId</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1913,6 +1928,28 @@ To define multiple possible pipelines, return more <code>Topology</code> entries
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Reader_WatchTopology_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reader_WatchTopology_Result data-text="Reader_WatchTopology_Result"}
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=483)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Reader_WatchTopology_Result.response">
+<td><h3 id="Reader_WatchTopology_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Reader_WatchTopology_Response'>Reader_WatchTopology_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Reader_WatchTopology_Result.framework_err">
+<td><h3 id="Reader_WatchTopology_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
