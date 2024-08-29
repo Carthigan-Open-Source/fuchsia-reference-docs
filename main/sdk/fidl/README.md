@@ -405,6 +405,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.spmi/index">fuchsia.hardware.spmi</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.temperature/index">fuchsia.hardware.temperature</a></td>
     <td></td>
 </tr>

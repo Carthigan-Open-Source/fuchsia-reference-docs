@@ -1,0 +1,345 @@
+<link rel="stylesheet" href="../style.css" />
+
+[TOC]
+# fuchsia.hardware.spmi
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+## **PROTOCOLS**
+
+## Device {#Device}
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=36)*
+<p>Each instance of <code>Device</code> represents a target/secondary SPMI device on a SPMI bus.
+To support multiple SPMI devices, multiple nodes must be instantiated.</p>
+
+
+### ExtendedRegisterReadLong {#Device.ExtendedRegisterReadLong}
+
+<p>Issue one Extended Register Read Long SPMI command to the SPMI device.
+Used to read from a 16 bit SPMI register space. Up to 8 bytes can be read at a time.
+When successful, it returns <code>size_bytes</code> in <code>data</code> read from <code>address</code> in the device.</p>
+
+
+
+#### Request {#Device.ExtendedRegisterReadLong_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>address</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>size_bytes</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Device.ExtendedRegisterReadLong_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_ExtendedRegisterReadLong_Result'>Device_ExtendedRegisterReadLong_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### ExtendedRegisterWriteLong {#Device.ExtendedRegisterWriteLong}
+
+<p>Issue one Extended Register Write Long SPMI command to the SPMI device.
+Used to write to a 16 bit SPMI register space. Up to 8 bytes can be written at a time.
+When this command is successful, <code>data</code> will be written to <code>address</code> in the device.</p>
+
+
+
+#### Request {#Device.ExtendedRegisterWriteLong_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>address</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8]</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Device.ExtendedRegisterWriteLong_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_ExtendedRegisterWriteLong_Result'>Device_ExtendedRegisterWriteLong_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetProperties {#Device.GetProperties}
+
+<p>Get the properties of the SPMI device.</p>
+
+
+
+#### Request {#Device.GetProperties_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Device.GetProperties_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetProperties_Result'>Device_GetProperties_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+
+## **STRUCTS**
+
+### Device_ExtendedRegisterReadLong_Response  {#Device_ExtendedRegisterReadLong_Response data-text="Device_ExtendedRegisterReadLong_Response"}
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=43)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Device_ExtendedRegisterReadLong_Response.data">
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Device_ExtendedRegisterWriteLong_Response  {#Device_ExtendedRegisterWriteLong_Response data-text="Device_ExtendedRegisterWriteLong_Response"}
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=53)*
+
+&lt;EMPTY&gt;
+
+
+## **ENUMS**
+
+### DriverError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DriverError data-text="DriverError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=14)*
+<p>Errors that this driver may return.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="DriverError.INTERNAL">
+<td><h3 id="DriverError.INTERNAL" class="add-link hide-from-toc">INTERNAL</h3></td>
+            <td><code>1</code></td>
+            <td><p>The driver encountered an otherwise unspecified error while performing the operation.</p>
+</td>
+        </tr>
+        <tr id="DriverError.NOT_SUPPORTED">
+<td><h3 id="DriverError.NOT_SUPPORTED" class="add-link hide-from-toc">NOT_SUPPORTED</h3></td>
+            <td><code>2</code></td>
+            <td><p>The operation is not implemented, supported, or enabled.</p>
+</td>
+        </tr>
+        <tr id="DriverError.INVALID_ARGS">
+<td><h3 id="DriverError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
+            <td><code>3</code></td>
+            <td><p>An argument is invalid.</p>
+</td>
+        </tr>
+        <tr id="DriverError.BAD_STATE">
+<td><h3 id="DriverError.BAD_STATE" class="add-link hide-from-toc">BAD_STATE</h3></td>
+            <td><code>4</code></td>
+            <td><p>The operation failed because the current state of the driver does not allow it, or a
+precondition of the operation is not satisfied.</p>
+</td>
+        </tr>
+        <tr id="DriverError.IO_REFUSED">
+<td><h3 id="DriverError.IO_REFUSED" class="add-link hide-from-toc">IO_REFUSED</h3></td>
+            <td><code>5</code></td>
+            <td><p>The device returned a NACK (negative Acknowledgment).
+The client may retry the operation after a NACK was sent for instance due to a parity error.</p>
+</td>
+        </tr>
+</table>
+
+
+## **TABLES**
+
+### Device_GetProperties_Response  {#Device_GetProperties_Response data-text="Device_GetProperties_Response"}
+
+
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=56)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_GetProperties_Response.sid">
+<td><h3 id="Device_GetProperties_Response.sid" class="add-link hide-from-toc">1</h3></td>
+            <td><code>sid</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Unique SPMI target/secondary identifier, corresponds to the SPMI specification sid.
+Up to 16 secondaries are identifed with an id from 0 to 15 inclusive.</p>
+<p>Required.</p>
+</td>
+        </tr>
+        <tr id="Device_GetProperties_Response.name">
+<td><h3 id="Device_GetProperties_Response.name" class="add-link hide-from-toc">2</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+            <td><p>User friendly string for the device name. If not set, the device name is unknown.
+If included, this string must be non-empty.</p>
+<p>Optional.</p>
+</td>
+        </tr>
+</table>
+
+
+## **UNIONS**
+
+### Device_ExtendedRegisterReadLong_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_ExtendedRegisterReadLong_Result data-text="Device_ExtendedRegisterReadLong_Result"}
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=43)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_ExtendedRegisterReadLong_Result.response">
+<td><h3 id="Device_ExtendedRegisterReadLong_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_ExtendedRegisterReadLong_Response'>Device_ExtendedRegisterReadLong_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_ExtendedRegisterReadLong_Result.err">
+<td><h3 id="Device_ExtendedRegisterReadLong_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DriverError'>DriverError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_ExtendedRegisterReadLong_Result.framework_err">
+<td><h3 id="Device_ExtendedRegisterReadLong_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Device_ExtendedRegisterWriteLong_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_ExtendedRegisterWriteLong_Result data-text="Device_ExtendedRegisterWriteLong_Result"}
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=53)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_ExtendedRegisterWriteLong_Result.response">
+<td><h3 id="Device_ExtendedRegisterWriteLong_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_ExtendedRegisterWriteLong_Response'>Device_ExtendedRegisterWriteLong_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_ExtendedRegisterWriteLong_Result.err">
+<td><h3 id="Device_ExtendedRegisterWriteLong_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DriverError'>DriverError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_ExtendedRegisterWriteLong_Result.framework_err">
+<td><h3 id="Device_ExtendedRegisterWriteLong_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Device_GetProperties_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetProperties_Result data-text="Device_GetProperties_Result"}
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=56)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_GetProperties_Result.response">
+<td><h3 id="Device_GetProperties_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetProperties_Response'>Device_GetProperties_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_GetProperties_Result.framework_err">
+<td><h3 id="Device_GetProperties_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_EXTENDED_LONG_TRANSFER_SIZE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=11">MAX_EXTENDED_LONG_TRANSFER_SIZE</a></td>
+                <td>
+                    <code>8</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum number of bytes that can be read or written in a single Extended Long SPMI command.</p>
+</td>
+        </tr>
+        <tr id="MAX_SPMI_NAME_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=8">MAX_SPMI_NAME_LEN</a></td>
+                <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Maximum length of the SPMI device name.</p>
+</td>
+        </tr>
+</table>
+
+## **SERVICES**
+
+### Service {#Service data-text="Service"}
+
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=71)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="device">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=72">device</a></td>
+            <td>
+                <code>fuchsia.hardware.spmi/Device</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>

@@ -296,6 +296,9 @@ toc:
   - title: fuchsia.hardware.spiimpl
     path: /reference/fidl/fuchsia.hardware.spiimpl
     version_added: "HEAD"
+  - title: fuchsia.hardware.spmi
+    path: /reference/fidl/fuchsia.hardware.spmi
+    version_added: "HEAD"
   - title: fuchsia.hardware.temperature
     path: /reference/fidl/fuchsia.hardware.temperature
     version_added: "11"
