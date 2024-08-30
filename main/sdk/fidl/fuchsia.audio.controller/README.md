@@ -423,12 +423,22 @@ and the system monotonic clock.</p>
 processing enabled.</p>
 </td>
         </tr>
+        <tr id="PlayerPlayRequest.active_channels_bitmask">
+<td><h3 id="PlayerPlayRequest.active_channels_bitmask" class="add-link hide-from-toc">4</h3></td>
+            <td><code>active_channels_bitmask</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Channels to enable during playback.</p>
+<p>Optional. If not specified, the active-channels configuration is not changed.</p>
+</td>
+        </tr>
 </table>
 
 ### Player_Play_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Player_Play_Response data-text="Player_Play_Response"}
 
 
-*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=66)*
+*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=71)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -797,7 +807,7 @@ monotonic clock.</p>
 </table>
 
 ### Player_Play_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Player_Play_Result data-text="Player_Play_Result"}
-*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=66)*
+*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=71)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Player_Play_Result.response">
