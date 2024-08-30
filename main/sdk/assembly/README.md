@@ -133,10 +133,6 @@ These control security and behavioral settings within the platform, and can chan
     <td>Platform configuration options for driver framework support.</td>
 </tr>
 <tr>
-    <td><a href="/reference/assembly/DriverHostCrashPolicy">DriverHostCrashPolicy</a></td>
-    <td>Configuration options for how to act when a driver host crashes.</td>
-</tr>
-<tr>
     <td><a href="/reference/assembly/ExampleConfig">ExampleConfig</a></td>
     <td>This struct configures the example subsystem which is used for documentation and testing. The example subsystem is only configured when the example enabled option is set.</td>
 </tr>
