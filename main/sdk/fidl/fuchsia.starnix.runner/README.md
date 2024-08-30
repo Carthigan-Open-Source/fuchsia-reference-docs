@@ -168,7 +168,7 @@ Type: <code>uint32</code>
 <td><h3 id="ManagerSuspendContainerRequest.wake_event" class="add-link hide-from-toc">3</h3></td>
             <td><code>wake_event</code></td>
             <td>
-                <code>handle&lt;eventpair&gt;</code>
+                <code>handle&lt;event&gt;</code>
             </td>
             <td></td>
         </tr>
