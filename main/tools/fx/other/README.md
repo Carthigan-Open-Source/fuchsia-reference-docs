@@ -8,6 +8,7 @@ Command | Description
 [flash-remote](../cmd/flash-remote.md) | Remotely build, fetch and flash a Fuchsia image onto a device, see https://fuchsia.dev/fuchsia-src/development/sdk/ffx/flash-a-device
 [jq](../cmd/jq.md) | jq is a utility for manipulating JSON on the command-line.
 [list-usb-disks](../cmd/list-usb-disks.md) | list attached usb disks
+[local-publish-platform](../cmd/local-publish-platform.md) | Release platform artifacts to local CIPD instances.
 [merge-package-config](../cmd/merge-package-config.md) | 
 [metrics](../cmd/metrics.md) | manage collection of metrics in fx tools
 [multi](../cmd/multi.md) | Run an `fx` command across multiple build directories.
