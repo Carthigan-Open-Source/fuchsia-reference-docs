@@ -97,6 +97,10 @@ These control security and behavioral settings within the platform, and can chan
     <td>Platform configuration options for the component id index which describes consistent storage IDs to use for component monikers. If the monikers change, the IDs can stay consistent, ensuring that the storage does not need to be migrated to a new location.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/ComponentInitialInterest">ComponentInitialInterest</a></td>
+    <td>The initial log interest that a component should receive upon starting up.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/ComponentPolicyConfig">ComponentPolicyConfig</a></td>
     <td>Configuration options for the component policy.</td>
 </tr>
@@ -233,6 +237,10 @@ let relative = path.make_relative_to_dir("some/path")?; assert_eq!( relative, Fi
 <tr>
     <td><a href="/reference/assembly/LocationConfig">LocationConfig</a></td>
     <td>Platform configuration options for the location services</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/LogSeverity">LogSeverity</a></td>
+    <td>no description</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/MdnsConfig">MdnsConfig</a></td>
@@ -451,6 +459,12 @@ no description</td>
     <td>Failed to generate docs for complex UpdateChecker enum: b/332348955
 
 The UpdateChecker enum represents the particular implementation of the update-checker tool on the target that the `update` package depends on</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/UrlOrMoniker">UrlOrMoniker</a></td>
+    <td>Failed to generate docs for complex UrlOrMoniker enum: b/332348955
+
+no description</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/UsbConfig">UsbConfig</a></td>

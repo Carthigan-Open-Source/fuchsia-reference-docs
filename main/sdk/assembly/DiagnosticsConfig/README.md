@@ -16,6 +16,12 @@ Diagnostics configuration options for the diagnostics area.
             <td></td>
             <td>\[object]</td>
         </tr>
+        <tr id="component_log_initial_interests">
+            <td><code>component_log_initial_interests</code></td>
+            <td><code>vector</code></td>
+            <td>The set of log levels components will receive as their initial interest.</td>
+            <td></td>
+        </tr>
         <tr id="archivist_pipelines">
             <td><code>archivist_pipelines</code></td>
             <td><code>vector</code></td>
