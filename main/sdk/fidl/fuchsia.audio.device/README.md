@@ -2799,6 +2799,14 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="Control_CodecStart_Result.framework_err">
+<td><h3 id="Control_CodecStart_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### Control_CodecStop_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Control_CodecStop_Result data-text="Control_CodecStop_Result"}
@@ -2818,6 +2826,14 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ControlCodecStopError'>ControlCodecStopError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Control_CodecStop_Result.framework_err">
+<td><h3 id="Control_CodecStop_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
@@ -2843,6 +2859,14 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="Control_CreateRingBuffer_Result.framework_err">
+<td><h3 id="Control_CreateRingBuffer_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### Control_Reset_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Control_Reset_Result data-text="Control_Reset_Result"}
@@ -2862,6 +2886,14 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ControlResetError'>ControlResetError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Control_Reset_Result.framework_err">
+<td><h3 id="Control_Reset_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
@@ -2887,6 +2919,14 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="Control_SetDaiFormat_Result.framework_err">
+<td><h3 id="Control_SetDaiFormat_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### Control_SetGain_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Control_SetGain_Result data-text="Control_SetGain_Result"}
@@ -2906,6 +2946,14 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ControlSetGainError'>ControlSetGainError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Control_SetGain_Result.framework_err">
+<td><h3 id="Control_SetGain_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
