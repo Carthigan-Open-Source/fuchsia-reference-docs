@@ -237,6 +237,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.driver.metadata/index">fuchsia.driver.metadata</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.driver.registrar/index">fuchsia.driver.registrar</a></td>
     <td></td>
 </tr>

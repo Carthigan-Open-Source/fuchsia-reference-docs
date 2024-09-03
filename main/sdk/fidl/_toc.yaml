@@ -176,6 +176,9 @@ toc:
   - title: fuchsia.driver.legacy
     path: /reference/fidl/fuchsia.driver.legacy
     version_added: "17"
+  - title: fuchsia.driver.metadata
+    path: /reference/fidl/fuchsia.driver.metadata
+    version_added: "HEAD"
   - title: fuchsia.driver.registrar
     path: /reference/fidl/fuchsia.driver.registrar
     version_added: "17"
