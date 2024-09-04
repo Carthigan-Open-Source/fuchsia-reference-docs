@@ -2777,6 +2777,14 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="ControlCreator_Create_Result.framework_err">
+<td><h3 id="ControlCreator_Create_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### Control_CodecStart_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Control_CodecStart_Result data-text="Control_CodecStart_Result"}
@@ -3027,6 +3035,14 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="Observer_GetReferenceClock_Result.framework_err">
+<td><h3 id="Observer_GetReferenceClock_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### Observer_WatchGainState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Observer_WatchGainState_Result data-text="Observer_WatchGainState_Result"}
@@ -3046,6 +3062,14 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ObserverWatchGainStateError'>ObserverWatchGainStateError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Observer_WatchGainState_Result.framework_err">
+<td><h3 id="Observer_WatchGainState_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
@@ -3071,6 +3095,14 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="Observer_WatchPlugState_Result.framework_err">
+<td><h3 id="Observer_WatchPlugState_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### Provider_AddDevice_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Provider_AddDevice_Result data-text="Provider_AddDevice_Result"}
@@ -3090,6 +3122,14 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ProviderAddDeviceError'>ProviderAddDeviceError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Provider_AddDevice_Result.framework_err">
+<td><h3 id="Provider_AddDevice_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
@@ -3115,6 +3155,14 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="Registry_CreateObserver_Result.framework_err">
+<td><h3 id="Registry_CreateObserver_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### Registry_WatchDeviceRemoved_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Registry_WatchDeviceRemoved_Result data-text="Registry_WatchDeviceRemoved_Result"}
@@ -3134,6 +3182,14 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RegistryWatchDeviceRemovedError'>RegistryWatchDeviceRemovedError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Registry_WatchDeviceRemoved_Result.framework_err">
+<td><h3 id="Registry_WatchDeviceRemoved_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
@@ -3159,6 +3215,14 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="Registry_WatchDevicesAdded_Result.framework_err">
+<td><h3 id="Registry_WatchDevicesAdded_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### RingBuffer_SetActiveChannels_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_SetActiveChannels_Result data-text="RingBuffer_SetActiveChannels_Result"}
@@ -3178,6 +3242,14 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RingBufferSetActiveChannelsError'>RingBufferSetActiveChannelsError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="RingBuffer_SetActiveChannels_Result.framework_err">
+<td><h3 id="RingBuffer_SetActiveChannels_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
@@ -3203,6 +3275,14 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="RingBuffer_Start_Result.framework_err">
+<td><h3 id="RingBuffer_Start_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### RingBuffer_Stop_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_Stop_Result data-text="RingBuffer_Stop_Result"}
@@ -3225,6 +3305,14 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="RingBuffer_Stop_Result.framework_err">
+<td><h3 id="RingBuffer_Stop_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### RingBuffer_WatchDelayInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_WatchDelayInfo_Result data-text="RingBuffer_WatchDelayInfo_Result"}
@@ -3244,6 +3332,14 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RingBufferWatchDelayInfoError'>RingBufferWatchDelayInfoError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="RingBuffer_WatchDelayInfo_Result.framework_err">
+<td><h3 id="RingBuffer_WatchDelayInfo_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
