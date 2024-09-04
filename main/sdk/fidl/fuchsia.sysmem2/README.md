@@ -6538,7 +6538,7 @@ that case sysmem will eventually complain loudly via syslog (currently
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="CPU_USAGE_READ">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=41">CPU_USAGE_READ</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=50">CPU_USAGE_READ</a></td>
                 <td>
                     <code>1</code>
                 </td>
@@ -6547,7 +6547,7 @@ that case sysmem will eventually complain loudly via syslog (currently
 </td>
         </tr>
         <tr id="CPU_USAGE_READ_OFTEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=43">CPU_USAGE_READ_OFTEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=52">CPU_USAGE_READ_OFTEN</a></td>
                 <td>
                     <code>2</code>
                 </td>
@@ -6556,7 +6556,7 @@ that case sysmem will eventually complain loudly via syslog (currently
 </td>
         </tr>
         <tr id="CPU_USAGE_WRITE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=45">CPU_USAGE_WRITE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=54">CPU_USAGE_WRITE</a></td>
                 <td>
                     <code>4</code>
                 </td>
@@ -6565,7 +6565,7 @@ that case sysmem will eventually complain loudly via syslog (currently
 </td>
         </tr>
         <tr id="CPU_USAGE_WRITE_OFTEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=47">CPU_USAGE_WRITE_OFTEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=56">CPU_USAGE_WRITE_OFTEN</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -6574,7 +6574,7 @@ that case sysmem will eventually complain loudly via syslog (currently
 </td>
         </tr>
         <tr id="DISPLAY_USAGE_CURSOR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=93">DISPLAY_USAGE_CURSOR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=102">DISPLAY_USAGE_CURSOR</a></td>
                 <td>
                     <code>2</code>
                 </td>
@@ -6583,7 +6583,7 @@ that case sysmem will eventually complain loudly via syslog (currently
 </td>
         </tr>
         <tr id="DISPLAY_USAGE_LAYER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=91">DISPLAY_USAGE_LAYER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=100">DISPLAY_USAGE_LAYER</a></td>
                 <td>
                     <code>1</code>
                 </td>
@@ -6709,8 +6709,17 @@ is limited to a separate maximum that is not settable via these protocols.</p>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
 </td>
         </tr>
+        <tr id="NONE_USAGE_PERMIT_ALLOCATION">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=45">NONE_USAGE_PERMIT_ALLOCATION</a></td>
+                <td>
+                    <code>2</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
         <tr id="VIDEO_USAGE_CAPTURE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=102">VIDEO_USAGE_CAPTURE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=111">VIDEO_USAGE_CAPTURE</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -6719,7 +6728,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VIDEO_USAGE_DECRYPTOR_OUTPUT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=108">VIDEO_USAGE_DECRYPTOR_OUTPUT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=117">VIDEO_USAGE_DECRYPTOR_OUTPUT</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -6728,7 +6737,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VIDEO_USAGE_HW_DECODER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=98">VIDEO_USAGE_HW_DECODER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=107">VIDEO_USAGE_HW_DECODER</a></td>
                 <td>
                     <code>1</code>
                 </td>
@@ -6737,7 +6746,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VIDEO_USAGE_HW_DECODER_INTERNAL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=112">VIDEO_USAGE_HW_DECODER_INTERNAL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=121">VIDEO_USAGE_HW_DECODER_INTERNAL</a></td>
                 <td>
                     <code>32</code>
                 </td>
@@ -6746,7 +6755,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VIDEO_USAGE_HW_ENCODER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=100">VIDEO_USAGE_HW_ENCODER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=109">VIDEO_USAGE_HW_ENCODER</a></td>
                 <td>
                     <code>2</code>
                 </td>
@@ -6755,7 +6764,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_INDEX_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=83">VULKAN_BUFFER_USAGE_INDEX_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=92">VULKAN_BUFFER_USAGE_INDEX_BUFFER</a></td>
                 <td>
                     <code>4194304</code>
                 </td>
@@ -6764,7 +6773,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_INDIRECT_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=87">VULKAN_BUFFER_USAGE_INDIRECT_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=96">VULKAN_BUFFER_USAGE_INDIRECT_BUFFER</a></td>
                 <td>
                     <code>16777216</code>
                 </td>
@@ -6773,7 +6782,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_STORAGE_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=81">VULKAN_BUFFER_USAGE_STORAGE_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=90">VULKAN_BUFFER_USAGE_STORAGE_BUFFER</a></td>
                 <td>
                     <code>2097152</code>
                 </td>
@@ -6782,7 +6791,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=77">VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=86">VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER</a></td>
                 <td>
                     <code>524288</code>
                 </td>
@@ -6791,7 +6800,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_TRANSFER_DST">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=73">VULKAN_BUFFER_USAGE_TRANSFER_DST</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=82">VULKAN_BUFFER_USAGE_TRANSFER_DST</a></td>
                 <td>
                     <code>131072</code>
                 </td>
@@ -6800,7 +6809,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_TRANSFER_SRC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=71">VULKAN_BUFFER_USAGE_TRANSFER_SRC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=80">VULKAN_BUFFER_USAGE_TRANSFER_SRC</a></td>
                 <td>
                     <code>65536</code>
                 </td>
@@ -6809,7 +6818,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_UNIFORM_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=79">VULKAN_BUFFER_USAGE_UNIFORM_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=88">VULKAN_BUFFER_USAGE_UNIFORM_BUFFER</a></td>
                 <td>
                     <code>1048576</code>
                 </td>
@@ -6818,7 +6827,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=75">VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=84">VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER</a></td>
                 <td>
                     <code>262144</code>
                 </td>
@@ -6827,7 +6836,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_BUFFER_USAGE_VERTEX_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=85">VULKAN_BUFFER_USAGE_VERTEX_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=94">VULKAN_BUFFER_USAGE_VERTEX_BUFFER</a></td>
                 <td>
                     <code>8388608</code>
                 </td>
@@ -6836,7 +6845,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=60">VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=69">VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -6845,7 +6854,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=66">VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=75">VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT</a></td>
                 <td>
                     <code>128</code>
                 </td>
@@ -6854,7 +6863,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_SAMPLED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=56">VULKAN_IMAGE_USAGE_SAMPLED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=65">VULKAN_IMAGE_USAGE_SAMPLED</a></td>
                 <td>
                     <code>4</code>
                 </td>
@@ -6863,7 +6872,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=62">VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=71">VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT</a></td>
                 <td>
                     <code>32</code>
                 </td>
@@ -6872,7 +6881,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_STORAGE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=58">VULKAN_IMAGE_USAGE_STORAGE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=67">VULKAN_IMAGE_USAGE_STORAGE</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -6881,7 +6890,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_TRANSFER_DST">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=54">VULKAN_IMAGE_USAGE_TRANSFER_DST</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=63">VULKAN_IMAGE_USAGE_TRANSFER_DST</a></td>
                 <td>
                     <code>2</code>
                 </td>
@@ -6890,7 +6899,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_TRANSFER_SRC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=52">VULKAN_IMAGE_USAGE_TRANSFER_SRC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=61">VULKAN_IMAGE_USAGE_TRANSFER_SRC</a></td>
                 <td>
                     <code>1</code>
                 </td>
@@ -6899,7 +6908,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
 </td>
         </tr>
         <tr id="VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=64">VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=73">VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT</a></td>
                 <td>
                     <code>64</code>
                 </td>
