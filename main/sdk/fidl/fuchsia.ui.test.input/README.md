@@ -877,6 +877,15 @@ move focus to the <textarea> before inject key events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
+        <tr id="KeyboardInputListenerReportTextInputRequest.device_id">
+<td><h3 id="KeyboardInputListenerReportTextInputRequest.device_id" class="add-link hide-from-toc">3</h3></td>
+            <td><code>device_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### KeyboardSimulateKeyEventRequest  {#KeyboardSimulateKeyEventRequest data-text="KeyboardSimulateKeyEventRequest"}
@@ -1041,6 +1050,15 @@ coordinates.</p>
                 <code>float64</code>
             </td>
             <td><p>The vertical wheel scroll delta in physical pixels.</p>
+</td>
+        </tr>
+        <tr id="MouseInputListenerReportMouseInputRequest.device_id">
+<td><h3 id="MouseInputListenerReportMouseInputRequest.device_id" class="add-link hide-from-toc">10</h3></td>
+            <td><code>device_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -1419,6 +1437,15 @@ listener are free to agree on an arbitrary value.</p>
 is sent in a separate call to <code>ReportTouchInput()</code>, and the callee
 is responsible for assembling the fingers as needed</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+</td>
+        </tr>
+        <tr id="TouchInputListenerReportTouchInputRequest.device_id">
+<td><h3 id="TouchInputListenerReportTouchInputRequest.device_id" class="add-link hide-from-toc">8</h3></td>
+            <td><code>device_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
