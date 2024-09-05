@@ -148,7 +148,7 @@ Command | Category | Description
 [extract-pprof](cmd/extract-pprof.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Extract pprof data from inspect.json
 [extract-zbi](cmd/extract-zbi.md) | [Other](other/README.md) | 
 [fastboot](cmd/fastboot.md) | [Device management](device_management/README.md) | interact directly with a device's bootloader via the fastboot protocol
-[ffx](cmd/ffx.md) | [Other](other/README.md) | execute ffx - future fx
+[ffx](cmd/ffx.md) | [Other](other/README.md) | execute ffx - developer tools for fuchsia devices.
 [fidlcat](cmd/fidlcat.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Deprecated, please use "ffx debug fidl"
 [fidldoc](cmd/fidldoc.md) | [Documentation](documentation/README.md) | generate documentation for FIDL
 [fidltags](cmd/fidltags.md) | [Other](other/README.md) | generate tags for .fidl files

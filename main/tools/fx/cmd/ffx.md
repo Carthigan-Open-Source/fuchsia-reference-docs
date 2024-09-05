@@ -1,6 +1,6 @@
 # fx ffx
 
-execute ffx - future fx
+execute ffx - developer tools for fuchsia devices.
 
 ```none
 See fx ffx help for more information.
