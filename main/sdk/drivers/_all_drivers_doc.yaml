@@ -1840,17 +1840,6 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: sysmem
-  path: //src/devices/sysmem/drivers/sysmem
-  short_description: Sysmem shared memory driver
-  supported_system_configurations: []
-- areas:
-  - Misc
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
   name: optee
   path: //src/devices/tee/drivers/optee
   short_description: Optee driver
