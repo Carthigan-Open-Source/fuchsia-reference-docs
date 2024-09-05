@@ -447,6 +447,10 @@ no description</td>
     <td>Platform-provided tools for development and debugging.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/TrustedApp">TrustedApp</a></td>
+    <td>Configuration for how to run a trusted application in Fuchsia.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/Type">Type</a></td>
     <td>The type if intl configuration to be used.</td>
 </tr>
