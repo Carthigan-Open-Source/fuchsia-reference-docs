@@ -43,6 +43,8 @@ toc:
   path: /reference/tools/fx/cmd/ninja.md
 - title: "ninjatrace2json"
   path: /reference/tools/fx/cmd/ninjatrace2json.md
+- title: "rbe"
+  path: /reference/tools/fx/cmd/rbe.md
 - title: "repro"
   path: /reference/tools/fx/cmd/repro.md
 - title: "run-in-build-dir"

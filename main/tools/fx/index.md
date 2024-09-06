@@ -82,6 +82,7 @@ Command | Category | Description
 [pave-zedboot](cmd/pave-zedboot.md) | [Software delivery](software_delivery/README.md) | run bootserver for paving zedboot
 [pave-zedboot-remote](cmd/pave-zedboot-remote.md) | [Other](other/README.md) | Remotely build, fetch and pave zedboot
 [qemu](cmd/qemu.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | start fuchsia in qemu with a FVM disk
+[rbe](cmd/rbe.md) | [Build](build/README.md) | check remote build configuration
 [reboot](cmd/reboot.md) | [Device management](device_management/README.md) | reboot a target fuchsia system
 [repro](cmd/repro.md) | [Build](build/README.md) | Locally replicate the result of infra builds and tests
 [rfc](cmd/rfc.md) | [Source tree](source_tree/README.md) | Scaffold new RFCs
