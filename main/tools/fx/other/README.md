@@ -29,6 +29,7 @@ Command | Description
 [ffx](../cmd/ffx.md) | execute ffx - developer tools for fuchsia devices.
 [fidltags](../cmd/fidltags.md) | generate tags for .fidl files
 [find-owner](../cmd/find-owner.md) | 
+[flash-kola](../cmd/flash-kola.md) | Flash Fuchsia onto a Kola board that has an unmodified bootloader. Install the user's public SSH
 [gce](../cmd/gce.md) | Google Compute Engine commands
 [gen-cargo](../cmd/gen-cargo.md) | Runs a Rust helper script inside the fx environment
 [init-partition-tables](../cmd/init-partition-tables.md) | run bootserver for initializing partition tables
