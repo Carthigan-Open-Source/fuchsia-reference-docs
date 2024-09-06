@@ -340,6 +340,35 @@ when the reads are completed.</p>
         </tr>
 </table>
 
+## PowerElementProvider {#PowerElementProvider}
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=502)*
+<p>This protocol is used to retrieve information on the power levels that this driver provides.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### GetPowerGoals {#PowerElementProvider.GetPowerGoals}
+
+<p>Retrieve a list of power goals that the hardware can attempt to achieve.</p>
+
+
+
+#### Request {#PowerElementProvider.GetPowerGoals_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#PowerElementProvider.GetPowerGoals_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PowerElementProvider_GetPowerGoals_Result'>PowerElementProvider_GetPowerGoals_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Primary {#Primary}
 *Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=229)*
 <p>If a system driver error occurs, or if the client sends a message that the client should have
@@ -1134,6 +1163,21 @@ descending order of preference.</p>
         </tr>
 </table>
 
+### PowerElementProvider_GetPowerGoals_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerElementProvider_GetPowerGoals_Response data-text="PowerElementProvider_GetPowerGoals_Response"}
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=504)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="PowerElementProvider_GetPowerGoals_Response.goals">
+            <td><code>goals</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#PowerGoal'>PowerGoal</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 ## **ENUMS**
 
@@ -1185,6 +1229,36 @@ Type: <code>uint32</code>
             <td><code>12</code></td>
             <td><p>A sync object backed by a Zircon event or VMO.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
+</td>
+        </tr>
+</table>
+
+### PowerGoalType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PowerGoalType data-text="PowerGoalType"}
+Type: <code>uint64</code>
+
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=477)*
+<p>Each element of this enum represents a high-level goal of a specific power state.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="PowerGoalType.ON_READY_FOR_WORK">
+<td><h3 id="PowerGoalType.ON_READY_FOR_WORK" class="add-link hide-from-toc">ON_READY_FOR_WORK</h3></td>
+            <td><code>1</code></td>
+            <td><p>The hardware is powered on, but idle and ready to immediately process work.</p>
+</td>
+        </tr>
+        <tr id="PowerGoalType.HIGH_PERFORMANCE">
+<td><h3 id="PowerGoalType.HIGH_PERFORMANCE" class="add-link hide-from-toc">HIGH_PERFORMANCE</h3></td>
+            <td><code>2</code></td>
+            <td><p>The hardware is in a high-performance state for gaming or other intensive activities.</p>
+</td>
+        </tr>
+        <tr id="PowerGoalType.SUSTAINED_PERFORMANCE">
+<td><h3 id="PowerGoalType.SUSTAINED_PERFORMANCE" class="add-link hide-from-toc">SUSTAINED_PERFORMANCE</h3></td>
+            <td><code>3</code></td>
+            <td><p>The hardware is in a mode that provides a consistent level of performance for a long period
+of time.</p>
 </td>
         </tr>
 </table>
@@ -1352,6 +1426,37 @@ src/graphics/lib/magma/include/magma/magma_common_defs.h</p>
                 <code><a class='link' href='#ResultFlags'>ResultFlags</a></code>
             </td>
             <td><p>Required.</p>
+</td>
+        </tr>
+</table>
+
+### PowerGoal [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerGoal data-text="PowerGoal"}
+
+
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=490)*
+<p>This table represents a specific power goal. The client must acquire a lease on the token to
+activate the state.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="PowerGoal.type">
+<td><h3 id="PowerGoal.type" class="add-link hide-from-toc">1</h3></td>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#PowerGoalType'>PowerGoalType</a></code>
+            </td>
+            <td><p>Required.</p>
+</td>
+        </tr>
+        <tr id="PowerGoal.token">
+<td><h3 id="PowerGoal.token" class="add-link hide-from-toc">2</h3></td>
+            <td><code>token</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+            <td><p>Required. The fuchsia.power.broker.DependencyToken that must be leased at level 1 to achieve
+the goal.</p>
 </td>
         </tr>
 </table>
@@ -1536,6 +1641,28 @@ src/graphics/lib/magma/include/magma/magma_common_defs.h</p>
             <td><code>vmo_semaphore</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### PowerElementProvider_GetPowerGoals_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerElementProvider_GetPowerGoals_Result data-text="PowerElementProvider_GetPowerGoals_Result"}
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=504)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="PowerElementProvider_GetPowerGoals_Result.response">
+<td><h3 id="PowerElementProvider_GetPowerGoals_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#PowerElementProvider_GetPowerGoals_Response'>PowerElementProvider_GetPowerGoals_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PowerElementProvider_GetPowerGoals_Result.framework_err">
+<td><h3 id="PowerElementProvider_GetPowerGoals_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
