@@ -20,7 +20,9 @@
 </tr>
 <tr>
     <td><a href="/reference/assembly/AssemblyConfig">AssemblyConfig</a></td>
-    <td>Configuration for a Product Assembly operation.  This is a high-level operation that takes a more abstract description of what is desired in the assembled product images, and then generates the complete Image Assembly configuration (`crate::config::ImageAssemblyConfig`) from that.</td>
+    <td>Configuration for a Product Assembly operation.
+
+This is a high-level operation that takes a more abstract description of what is desired in the assembled product images, and then generates the complete Image Assembly configuration (`crate::config::ImageAssemblyConfig`) from that.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/AudioConfig">AudioConfig</a></td>
@@ -94,7 +96,9 @@ These control security and behavioral settings within the platform, and can chan
 </tr>
 <tr>
     <td><a href="/reference/assembly/ComponentIdIndexConfig">ComponentIdIndexConfig</a></td>
-    <td>Platform configuration options for the component id index which describes consistent storage IDs to use for component monikers. If the monikers change, the IDs can stay consistent, ensuring that the storage does not need to be migrated to a new location.</td>
+    <td>Platform configuration options for the component id index
+
+Platform configuration options for the component id index which describes consistent storage IDs to use for component monikers. If the monikers change, the IDs can stay consistent, ensuring that the storage does not need to be migrated to a new location.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/ComponentInitialInterest">ComponentInitialInterest</a></td>
@@ -330,7 +334,9 @@ no description</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/PlatformSysmemConfig">PlatformSysmemConfig</a></td>
-    <td>Platform configuration options for sysmem. This config exists in both board and platform configs, to allow board config to override static defaults, and to allow platform config to override board config.</td>
+    <td>Platform configuration options for sysmem.
+
+This config exists in both board and platform configs, to allow board config to override static defaults, and to allow platform config to override board config.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/PlatformUiConfig">PlatformUiConfig</a></td>

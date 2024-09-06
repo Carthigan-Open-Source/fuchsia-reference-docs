@@ -1,6 +1,8 @@
 # PlatformSysmemConfig
 
-Platform configuration options for sysmem. This config exists in both board and platform configs, to allow board config to override static defaults, and to allow platform config to override board config.
+Platform configuration options for sysmem.
+
+This config exists in both board and platform configs, to allow board config to override static defaults, and to allow platform config to override board config.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
