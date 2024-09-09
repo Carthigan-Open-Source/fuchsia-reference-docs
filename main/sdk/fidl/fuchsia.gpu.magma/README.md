@@ -346,6 +346,39 @@ when the reads are completed.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
+### GetClockSpeedLevel {#PowerElementProvider.GetClockSpeedLevel}
+
+<p>Get a power level that represents the GPU clock being set to at least a target frequency.
+The power level may allow the GPU to idle or turn off, as long as the clock frequency
+remains the same.</p>
+
+
+
+#### Request {#PowerElementProvider.GetClockSpeedLevel_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PowerElementProviderGetClockSpeedLevelRequest'>PowerElementProviderGetClockSpeedLevelRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#PowerElementProvider.GetClockSpeedLevel_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PowerElementProvider_GetClockSpeedLevel_Result'>PowerElementProvider_GetClockSpeedLevel_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetPowerGoals {#PowerElementProvider.GetPowerGoals}
 
 <p>Retrieve a list of power goals that the hardware can attempt to achieve.</p>
@@ -365,6 +398,37 @@ when the reads are completed.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#PowerElementProvider_GetPowerGoals_Result'>PowerElementProvider_GetPowerGoals_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### SetClockLimit {#PowerElementProvider.SetClockLimit}
+
+<p>Limit the clock to at most a specific frequency.</p>
+
+
+
+#### Request {#PowerElementProvider.SetClockLimit_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PowerElementProviderSetClockLimitRequest'>PowerElementProviderSetClockLimitRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#PowerElementProvider.SetClockLimit_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PowerElementProvider_SetClockLimit_Result'>PowerElementProvider_SetClockLimit_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1430,6 +1494,119 @@ src/graphics/lib/magma/include/magma/magma_common_defs.h</p>
         </tr>
 </table>
 
+### PowerElementProviderGetClockSpeedLevelRequest  {#PowerElementProviderGetClockSpeedLevelRequest data-text="PowerElementProviderGetClockSpeedLevelRequest"}
+
+
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=511)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="PowerElementProviderGetClockSpeedLevelRequest.hz">
+<td><h3 id="PowerElementProviderGetClockSpeedLevelRequest.hz" class="add-link hide-from-toc">1</h3></td>
+            <td><code>hz</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Required. The target frequency.</p>
+</td>
+        </tr>
+        <tr id="PowerElementProviderGetClockSpeedLevelRequest.allow_max">
+<td><h3 id="PowerElementProviderGetClockSpeedLevelRequest.allow_max" class="add-link hide-from-toc">2</h3></td>
+            <td><code>allow_max</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true and <code>hz</code> is greater than the maximum clock frequency, then the level
+corresponding to the greatest supported frequency will be returned. If not true (or not
+specified), this call will return <code>ZX_ERR_OUT_OF_RANGE</code> if <code>hz</code> is greater than the
+maximum clock frequency.</p>
+</td>
+        </tr>
+</table>
+
+### PowerElementProviderSetClockLimitRequest  {#PowerElementProviderSetClockLimitRequest data-text="PowerElementProviderSetClockLimitRequest"}
+
+
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=535)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="PowerElementProviderSetClockLimitRequest.hz">
+<td><h3 id="PowerElementProviderSetClockLimitRequest.hz" class="add-link hide-from-toc">1</h3></td>
+            <td><code>hz</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Required. The target frequency</p>
+</td>
+        </tr>
+</table>
+
+### PowerElementProvider_GetClockSpeedLevel_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerElementProvider_GetClockSpeedLevel_Response data-text="PowerElementProvider_GetClockSpeedLevel_Response"}
+
+
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=519)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="PowerElementProvider_GetClockSpeedLevel_Response.token">
+<td><h3 id="PowerElementProvider_GetClockSpeedLevel_Response.token" class="add-link hide-from-toc">1</h3></td>
+            <td><code>token</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+            <td><p>Required. The fuchsia.power.broker.DependencyToken that must be leased.</p>
+</td>
+        </tr>
+        <tr id="PowerElementProvider_GetClockSpeedLevel_Response.level">
+<td><h3 id="PowerElementProvider_GetClockSpeedLevel_Response.level" class="add-link hide-from-toc">2</h3></td>
+            <td><code>level</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Required. The level to lease <code>token</code> at.</p>
+</td>
+        </tr>
+        <tr id="PowerElementProvider_GetClockSpeedLevel_Response.actual_hz">
+<td><h3 id="PowerElementProvider_GetClockSpeedLevel_Response.actual_hz" class="add-link hide-from-toc">3</h3></td>
+            <td><code>actual_hz</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Required. The target frequency that the level represents. If <code>allow_max==false' (or allow_max isn't set) then this must be &gt;= </code>hz<code>; otherwise, it can be any value relative to </code>hz`.</p>
+</td>
+        </tr>
+</table>
+
+### PowerElementProvider_SetClockLimit_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerElementProvider_SetClockLimit_Response data-text="PowerElementProvider_SetClockLimit_Response"}
+
+
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=538)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="PowerElementProvider_SetClockLimit_Response.handle">
+<td><h3 id="PowerElementProvider_SetClockLimit_Response.handle" class="add-link hide-from-toc">1</h3></td>
+            <td><code>handle</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td><p>Required. A handle representing this request; the clock limit will be honored as long as
+the handle is open.</p>
+</td>
+        </tr>
+        <tr id="PowerElementProvider_SetClockLimit_Response.actual_hz">
+<td><h3 id="PowerElementProvider_SetClockLimit_Response.actual_hz" class="add-link hide-from-toc">2</h3></td>
+            <td><code>actual_hz</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Required. The actual frequency the clock is limited to. This may be more or less than
+<code>hz</code>.</p>
+</td>
+        </tr>
+</table>
+
 ### PowerGoal [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerGoal data-text="PowerGoal"}
 
 
@@ -1646,6 +1823,36 @@ the goal.</p>
         </tr>
 </table>
 
+### PowerElementProvider_GetClockSpeedLevel_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerElementProvider_GetClockSpeedLevel_Result data-text="PowerElementProvider_GetClockSpeedLevel_Result"}
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=519)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="PowerElementProvider_GetClockSpeedLevel_Result.response">
+<td><h3 id="PowerElementProvider_GetClockSpeedLevel_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#PowerElementProvider_GetClockSpeedLevel_Response'>PowerElementProvider_GetClockSpeedLevel_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PowerElementProvider_GetClockSpeedLevel_Result.err">
+<td><h3 id="PowerElementProvider_GetClockSpeedLevel_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PowerElementProvider_GetClockSpeedLevel_Result.framework_err">
+<td><h3 id="PowerElementProvider_GetClockSpeedLevel_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### PowerElementProvider_GetPowerGoals_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerElementProvider_GetPowerGoals_Result data-text="PowerElementProvider_GetPowerGoals_Result"}
 *Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=504)*
 <table>
@@ -1660,6 +1867,36 @@ the goal.</p>
         </tr>
         <tr id="PowerElementProvider_GetPowerGoals_Result.framework_err">
 <td><h3 id="PowerElementProvider_GetPowerGoals_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### PowerElementProvider_SetClockLimit_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerElementProvider_SetClockLimit_Result data-text="PowerElementProvider_SetClockLimit_Result"}
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=538)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="PowerElementProvider_SetClockLimit_Result.response">
+<td><h3 id="PowerElementProvider_SetClockLimit_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#PowerElementProvider_SetClockLimit_Response'>PowerElementProvider_SetClockLimit_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PowerElementProvider_SetClockLimit_Result.err">
+<td><h3 id="PowerElementProvider_SetClockLimit_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PowerElementProvider_SetClockLimit_Result.framework_err">
+<td><h3 id="PowerElementProvider_SetClockLimit_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
