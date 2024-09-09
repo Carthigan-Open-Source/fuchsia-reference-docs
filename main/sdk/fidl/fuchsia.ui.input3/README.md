@@ -874,6 +874,16 @@ is actuated or not. <code>LockState.CAPS_LOCK</code> can be active even if the
 Caps Lock key is not currently actuated.</p>
 </td>
         </tr>
+        <tr id="KeyEvent.device_id">
+<td><h3 id="KeyEvent.device_id" class="add-link hide-from-toc">8</h3></td>
+            <td><code>device_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Identifies the device originating this event.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 
