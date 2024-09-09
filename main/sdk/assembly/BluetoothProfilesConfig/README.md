@@ -4,6 +4,12 @@ Platform configuration to enable Bluetooth profiles.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="map">
+            <td><code>map</code></td>
+            <td><code><a class='link' href="../MapConfig">MapConfig</code></td>
+            <td>Specifies the configuration for `bt-map`.</td>
+            <td>\[object]</td>
+        </tr>
         <tr id="hfp">
             <td><code>hfp</code></td>
             <td><code><a class='link' href="../HfpConfig">HfpConfig</code></td>

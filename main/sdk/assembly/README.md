@@ -247,6 +247,10 @@ let relative = path.make_relative_to_dir("some/path")?; assert_eq!( relative, Fi
     <td>no description</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/MapConfig">MapConfig</a></td>
+    <td>Configuration options for Bluetooth message access profile (bt-map) client equipment role.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/MdnsConfig">MdnsConfig</a></td>
     <td>Platform configuration options to use for the mdns area.</td>
 </tr>
