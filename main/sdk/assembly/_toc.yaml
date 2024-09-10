@@ -245,67 +245,67 @@ toc:
       path: /reference/assembly/ProductInfoConfig
     - title: packages
       path: /reference/assembly/ProductPackagesConfig
-- title: WlanRoamingMode
-  path: /reference/assembly/WlanRoamingMode
-- title: ReservedFvmVolumeConfig
-  path: /reference/assembly/ReservedFvmVolumeConfig
+- title: MapConfig
+  path: /reference/assembly/MapConfig
+- title: PipelineType
+  path: /reference/assembly/PipelineType
+- title: BlobfsLayout
+  path: /reference/assembly/BlobfsLayout
+- title: AvrcpConfig
+  path: /reference/assembly/AvrcpConfig
+- title: UrlOrMoniker
+  path: /reference/assembly/UrlOrMoniker
+- title: TeeClient
+  path: /reference/assembly/TeeClient
+- title: DataFilesystemFormat
+  path: /reference/assembly/DataFilesystemFormat
 - title: OOMRebootTimeout
   path: /reference/assembly/OOMRebootTimeout
-- title: InputDeviceType
-  path: /reference/assembly/InputDeviceType
+- title: ProductPackageDetails
+  path: /reference/assembly/ProductPackageDetails
+- title: AudioCoreConfig
+  path: /reference/assembly/AudioCoreConfig
+- title: A2dpConfig
+  path: /reference/assembly/A2dpConfig
+- title: ArchivistPipeline
+  path: /reference/assembly/ArchivistPipeline
 - title: ProductConfigData
   path: /reference/assembly/ProductConfigData
 - title: PolicyConfig
   path: /reference/assembly/PolicyConfig
-- title: AudioCoreConfig
-  path: /reference/assembly/AudioCoreConfig
-- title: TeeClientFeatures
-  path: /reference/assembly/TeeClientFeatures
-- title: BluetoothProfilesConfig
-  path: /reference/assembly/BluetoothProfilesConfig
-- title: BlobFvmVolumeConfig
-  path: /reference/assembly/BlobFvmVolumeConfig
-- title: BlobfsLayout
-  path: /reference/assembly/BlobfsLayout
-- title: FvmVolumeConfig
-  path: /reference/assembly/FvmVolumeConfig
-- title: BluetoothCoreConfig
-  path: /reference/assembly/BluetoothCoreConfig
-- title: LogSeverity
-  path: /reference/assembly/LogSeverity
+- title: Snoop
+  path: /reference/assembly/Snoop
+- title: UsbPeripheralFunction
+  path: /reference/assembly/UsbPeripheralFunction
 - title: ComponentInitialInterest
   path: /reference/assembly/ComponentInitialInterest
-- title: UrlOrMoniker
-  path: /reference/assembly/UrlOrMoniker
-- title: ArchivistPipeline
-  path: /reference/assembly/ArchivistPipeline
-- title: MapConfig
-  path: /reference/assembly/MapConfig
-- title: OtaConfigs
-  path: /reference/assembly/OtaConfigs
+- title: WlanRoamingMode
+  path: /reference/assembly/WlanRoamingMode
+- title: LogSeverity
+  path: /reference/assembly/LogSeverity
+- title: BluetoothCoreConfig
+  path: /reference/assembly/BluetoothCoreConfig
 - title: DriverDetails
   path: /reference/assembly/DriverDetails
 - title: TrustedApp
   path: /reference/assembly/TrustedApp
-- title: TeeClient
-  path: /reference/assembly/TeeClient
-- title: ProductPackageDetails
-  path: /reference/assembly/ProductPackageDetails
-- title: HfpConfig
-  path: /reference/assembly/HfpConfig
-- title: PipelineType
-  path: /reference/assembly/PipelineType
 - title: DataFvmVolumeConfig
   path: /reference/assembly/DataFvmVolumeConfig
-- title: AvrcpConfig
-  path: /reference/assembly/AvrcpConfig
-- title: DataFilesystemFormat
-  path: /reference/assembly/DataFilesystemFormat
-- title: Snoop
-  path: /reference/assembly/Snoop
 - title: WlanRoamingProfile
   path: /reference/assembly/WlanRoamingProfile
-- title: A2dpConfig
-  path: /reference/assembly/A2dpConfig
-- title: UsbPeripheralFunction
-  path: /reference/assembly/UsbPeripheralFunction
+- title: TeeClientFeatures
+  path: /reference/assembly/TeeClientFeatures
+- title: BluetoothProfilesConfig
+  path: /reference/assembly/BluetoothProfilesConfig
+- title: InputDeviceType
+  path: /reference/assembly/InputDeviceType
+- title: OtaConfigs
+  path: /reference/assembly/OtaConfigs
+- title: HfpConfig
+  path: /reference/assembly/HfpConfig
+- title: FvmVolumeConfig
+  path: /reference/assembly/FvmVolumeConfig
+- title: BlobFvmVolumeConfig
+  path: /reference/assembly/BlobFvmVolumeConfig
+- title: ReservedFvmVolumeConfig
+  path: /reference/assembly/ReservedFvmVolumeConfig
