@@ -4,7 +4,7 @@ Flash Fuchsia onto a Kola board that has an unmodified bootloader. Install the u
 
 ```none
 usage: fx flash-kola [serial_console_path]
- e.g.: fx flash-kola /dev/ttyUSB1
+ e.g.: fx flash-kola /tmp/pontis/serial-10c4-ea60
 ```
 
 [flash-kola source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/flash-kola)
