@@ -1,41 +1,41 @@
 toc:
-- title: fidlcat
-  path: "/reference/tools/sdk/fidlcat.md"
-- title: funnel
-  path: "/reference/tools/sdk/funnel.md"
-- title: blobfs-compression
-  path: "/reference/tools/sdk/blobfs-compression.md"
+- title: fidlc
+  path: "/reference/tools/sdk/fidlc.md"
 - title: zxdb
   path: "/reference/tools/sdk/zxdb.md"
-- title: zbi
-  path: "/reference/tools/sdk/zbi.md"
-- title: fserve
-  path: "/reference/tools/sdk/fserve.md"
-- title: pm
-  path: "/reference/tools/sdk/pm.md"
+- title: fpublish
+  path: "/reference/tools/sdk/fpublish.md"
 - title: Ffx
   path: "/reference/tools/sdk/ffx.md"
 - title: fssh
   path: "/reference/tools/sdk/fssh.md"
-- title: fidlgen_rust
-  path: "/reference/tools/sdk/fidlgen_rust.md"
-- title: fpublish
-  path: "/reference/tools/sdk/fpublish.md"
-- title: cmc
-  path: "/reference/tools/sdk/cmc.md"
+- title: funnel
+  path: "/reference/tools/sdk/funnel.md"
 - title: fidlgen_hlcpp
   path: "/reference/tools/sdk/fidlgen_hlcpp.md"
-- title: fidl-format
-  path: "/reference/tools/sdk/fidl-format.md"
-- title: minfs
-  path: "/reference/tools/sdk/minfs.md"
-- title: fidlc
-  path: "/reference/tools/sdk/fidlc.md"
+- title: cmc
+  path: "/reference/tools/sdk/cmc.md"
+- title: pm
+  path: "/reference/tools/sdk/pm.md"
 - title: bootserver
   path: "/reference/tools/sdk/bootserver.md"
-- title: symbolizer
-  path: "/reference/tools/sdk/symbolizer.md"
-- title: configc
-  path: "/reference/tools/sdk/configc.md"
+- title: fserve
+  path: "/reference/tools/sdk/fserve.md"
+- title: fidlgen_rust
+  path: "/reference/tools/sdk/fidlgen_rust.md"
 - title: fidlgen_cpp
   path: "/reference/tools/sdk/fidlgen_cpp.md"
+- title: configc
+  path: "/reference/tools/sdk/configc.md"
+- title: zbi
+  path: "/reference/tools/sdk/zbi.md"
+- title: fidl-format
+  path: "/reference/tools/sdk/fidl-format.md"
+- title: fidlcat
+  path: "/reference/tools/sdk/fidlcat.md"
+- title: symbolizer
+  path: "/reference/tools/sdk/symbolizer.md"
+- title: blobfs-compression
+  path: "/reference/tools/sdk/blobfs-compression.md"
+- title: minfs
+  path: "/reference/tools/sdk/minfs.md"
