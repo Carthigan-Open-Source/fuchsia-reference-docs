@@ -109,7 +109,7 @@ Connection should be used.</p>
 connection.</p>
 </li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
@@ -493,7 +493,7 @@ protocol. Closing this protocol will also cease accepting any incoming
 channel requests, but existing established channels will not be affected.
 Additionally, once this protocol is closed the implementation is free to
 reuse the PSM that was previously assigned for this instance.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 ### Accept {#ChannelListener.Accept}
@@ -530,7 +530,7 @@ reuse the PSM that was previously assigned for this instance.</p>
 *Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=48)*
 <p>Represents the ability to register and accept incoming connections on
 connection oriented channels.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 ### ListenL2cap {#ChannelListenerRegistry.ListenL2cap}
@@ -575,7 +575,7 @@ communicate the assigned PSM to any clients.</p>
 *Defined in [fuchsia.bluetooth.le/codec_delay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/codec_delay.fidl;l=13)*
 <p>This protocol allows us to retrieve controller local delay values. It is not intended to be
 used stand-alone, but to be composed into protocols that need access to this information.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 ### GetCodecLocalDelayRange {#CodecDelay.GetCodecLocalDelayRange}
@@ -633,7 +633,7 @@ must have a combination of CIG/CIS values that is unique to this connection.</p>
 will be closed with a ZX_ERR_NOT_SUPPORTED epitaph.</p>
 <p>If we are already waiting for another connection with the same combination of CIG/CIS
 values, connection_stream will be closed with a ZX_ERR_INVALID_ARGS epitaph.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
@@ -653,7 +653,7 @@ values, connection_stream will be closed with a ZX_ERR_INVALID_ARGS epitaph.</p>
 ### ConnectL2cap {#Connection.ConnectL2cap}
 
 <p>Connect to an L2CAP LE connection-oriented channel.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
@@ -712,7 +712,7 @@ Returns ZX_ERR_INTERNAL for all other failures.</p>
 <li><code>ZX_ERR_ALREADY_BOUND</code>: A Client server has already been bound in this Connection
 protocol. The existing Client should be used.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
@@ -731,7 +731,7 @@ protocol. The existing Client should be used.</li>
 
 ## IsochronousStream {#IsochronousStream}
 *Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=81)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 ### OnEstablished {#IsochronousStream.OnEstablished}
@@ -1456,7 +1456,7 @@ Type: <code>uint8</code>
 
 *Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=68)*
 <p>Flags indicating validity of data received from an isochronous channel.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1537,7 +1537,7 @@ parameters.</p>
 <p>The set of parameters for accepting a channel when listening for new channel
 connections.</p>
 <p>See <a class='link' href='../ChannelListenerRegistry/'>ChannelListenerRegistry</a>/<a class='link' href='../ChannelListenerRegistry/#ListenL2cap'>ListenL2cap</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1727,7 +1727,7 @@ advertising.</p>
 <p>If not present, we default to legacy advertising to maintain optimal compatibility with
 pre-Bluetooth 5.0 devices. See field descriptions within AdvertisingProcedure for more
 information.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -1783,7 +1783,7 @@ range of PSM values.</p>
 
 *Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=30)*
 <p>Established configuration for a single CIS.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1858,7 +1858,7 @@ Peripheral to the Central.</p>
 
 *Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=11)*
 <p>Parameters related to a single direction of transmission in an established CIS.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2488,7 +2488,7 @@ reported can specify an empty filter.</p>
 
 ### AdvertisingProcedure [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AdvertisingProcedure data-text="AdvertisingProcedure"}
 *Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=50)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="AdvertisingProcedure.legacy">
@@ -2724,7 +2724,7 @@ and not supported.</p>
             <td><p>An identifier for a service that accepts connection-oriented channel
 connections. Referred to as a (simplified) protocol/service multiplexer
 in the Bluetooth specification.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
