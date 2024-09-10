@@ -433,6 +433,10 @@ no description</td>
     <td>Platform-provided tools for the development and debugging of storage.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/SystemRecovery">SystemRecovery</a></td>
+    <td>Which system recovery implementation to include in the image</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/TeeClient">TeeClient</a></td>
     <td>A configuration for a component which depends on TEE-based protocols. Examples include components which implement DRM, or authentication services.</td>
 </tr>
