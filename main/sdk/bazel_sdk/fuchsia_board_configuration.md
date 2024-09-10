@@ -14,6 +14,7 @@ A board configuration that takes a dict for the filesystems config.
 | filesystems | - | `{}` |
 | platform | - | `{}` |
 | kernel | - | `{}` |
+| hardware_info | - | `{}` |
 | kwargs | - | - |
 
 
