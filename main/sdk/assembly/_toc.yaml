@@ -237,67 +237,67 @@ toc:
       path: /reference/assembly/ProductInfoConfig
     - title: packages
       path: /reference/assembly/ProductPackagesConfig
-- title: ProductConfigData
-  path: /reference/assembly/ProductConfigData
-- title: TrustedApp
-  path: /reference/assembly/TrustedApp
-- title: ComponentInitialInterest
-  path: /reference/assembly/ComponentInitialInterest
-- title: AvrcpConfig
-  path: /reference/assembly/AvrcpConfig
-- title: PipelineType
-  path: /reference/assembly/PipelineType
-- title: TeeClient
-  path: /reference/assembly/TeeClient
-- title: UrlOrMoniker
-  path: /reference/assembly/UrlOrMoniker
 - title: BlobFvmVolumeConfig
   path: /reference/assembly/BlobFvmVolumeConfig
+- title: TrustedApp
+  path: /reference/assembly/TrustedApp
+- title: A2dpConfig
+  path: /reference/assembly/A2dpConfig
+- title: ProductPackageDetails
+  path: /reference/assembly/ProductPackageDetails
 - title: MapConfig
   path: /reference/assembly/MapConfig
-- title: WlanRoamingMode
-  path: /reference/assembly/WlanRoamingMode
-- title: HfpConfig
-  path: /reference/assembly/HfpConfig
-- title: ArchivistPipeline
-  path: /reference/assembly/ArchivistPipeline
-- title: DataFvmVolumeConfig
-  path: /reference/assembly/DataFvmVolumeConfig
-- title: ReservedFvmVolumeConfig
-  path: /reference/assembly/ReservedFvmVolumeConfig
+- title: AvrcpConfig
+  path: /reference/assembly/AvrcpConfig
 - title: BluetoothCoreConfig
   path: /reference/assembly/BluetoothCoreConfig
+- title: TeeClientFeatures
+  path: /reference/assembly/TeeClientFeatures
 - title: OOMRebootTimeout
   path: /reference/assembly/OOMRebootTimeout
-- title: AudioCoreConfig
-  path: /reference/assembly/AudioCoreConfig
-- title: OtaConfigs
-  path: /reference/assembly/OtaConfigs
-- title: PolicyConfig
-  path: /reference/assembly/PolicyConfig
+- title: ArchivistPipeline
+  path: /reference/assembly/ArchivistPipeline
+- title: TeeClient
+  path: /reference/assembly/TeeClient
 - title: WlanRoamingProfile
   path: /reference/assembly/WlanRoamingProfile
+- title: ProductConfigData
+  path: /reference/assembly/ProductConfigData
+- title: PolicyConfig
+  path: /reference/assembly/PolicyConfig
+- title: OtaConfigs
+  path: /reference/assembly/OtaConfigs
+- title: ReservedFvmVolumeConfig
+  path: /reference/assembly/ReservedFvmVolumeConfig
+- title: UrlOrMoniker
+  path: /reference/assembly/UrlOrMoniker
+- title: FvmVolumeConfig
+  path: /reference/assembly/FvmVolumeConfig
+- title: BluetoothProfilesConfig
+  path: /reference/assembly/BluetoothProfilesConfig
+- title: HfpConfig
+  path: /reference/assembly/HfpConfig
+- title: InputDeviceType
+  path: /reference/assembly/InputDeviceType
+- title: AudioCoreConfig
+  path: /reference/assembly/AudioCoreConfig
 - title: DriverDetails
   path: /reference/assembly/DriverDetails
 - title: DataFilesystemFormat
   path: /reference/assembly/DataFilesystemFormat
-- title: Snoop
-  path: /reference/assembly/Snoop
-- title: InputDeviceType
-  path: /reference/assembly/InputDeviceType
-- title: BlobfsLayout
-  path: /reference/assembly/BlobfsLayout
-- title: ProductPackageDetails
-  path: /reference/assembly/ProductPackageDetails
-- title: LogSeverity
-  path: /reference/assembly/LogSeverity
 - title: UsbPeripheralFunction
   path: /reference/assembly/UsbPeripheralFunction
-- title: TeeClientFeatures
-  path: /reference/assembly/TeeClientFeatures
-- title: BluetoothProfilesConfig
-  path: /reference/assembly/BluetoothProfilesConfig
-- title: FvmVolumeConfig
-  path: /reference/assembly/FvmVolumeConfig
-- title: A2dpConfig
-  path: /reference/assembly/A2dpConfig
+- title: DataFvmVolumeConfig
+  path: /reference/assembly/DataFvmVolumeConfig
+- title: Snoop
+  path: /reference/assembly/Snoop
+- title: PipelineType
+  path: /reference/assembly/PipelineType
+- title: LogSeverity
+  path: /reference/assembly/LogSeverity
+- title: BlobfsLayout
+  path: /reference/assembly/BlobfsLayout
+- title: WlanRoamingMode
+  path: /reference/assembly/WlanRoamingMode
+- title: ComponentInitialInterest
+  path: /reference/assembly/ComponentInitialInterest
