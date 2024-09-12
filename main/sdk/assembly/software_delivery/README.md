@@ -34,10 +34,4 @@ A representative struct of all the configurable details of the software delivery
             <td></td>
             <td></td>
         </tr>
-        <tr id="health_checks">
-            <td><code>health_checks</code></td>
-            <td><code><a class='link' href="../HealthChecks">HealthChecks</code></td>
-            <td></td>
-            <td>\[object]</td>
-        </tr>
 </table>

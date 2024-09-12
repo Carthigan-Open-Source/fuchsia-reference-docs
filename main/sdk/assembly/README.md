@@ -211,10 +211,6 @@ let relative = path.make_relative_to_dir("some/path")?; assert_eq!( relative, Fi
     <td>Platform configuration options for the graphics are.</td>
 </tr>
 <tr>
-    <td><a href="/reference/assembly/HealthChecks">HealthChecks</a></td>
-    <td>Allows the product owner to choose which of the components that have implemented health checks to verify.</td>
-</tr>
-<tr>
     <td><a href="/reference/assembly/HfpConfig">HfpConfig</a></td>
     <td>Configuration options for Bluetooth hands free calling (bt-hfp).</td>
 </tr>
