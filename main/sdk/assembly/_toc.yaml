@@ -235,67 +235,67 @@ toc:
       path: /reference/assembly/ProductInfoConfig
     - title: packages
       path: /reference/assembly/ProductPackagesConfig
-- title: ProductPackageDetails
-  path: /reference/assembly/ProductPackageDetails
-- title: PipelineType
-  path: /reference/assembly/PipelineType
-- title: LogSeverity
-  path: /reference/assembly/LogSeverity
-- title: InputDeviceType
-  path: /reference/assembly/InputDeviceType
-- title: FvmVolumeConfig
-  path: /reference/assembly/FvmVolumeConfig
-- title: OOMRebootTimeout
-  path: /reference/assembly/OOMRebootTimeout
-- title: BlobfsLayout
-  path: /reference/assembly/BlobfsLayout
-- title: HfpConfig
-  path: /reference/assembly/HfpConfig
-- title: WlanRoamingProfile
-  path: /reference/assembly/WlanRoamingProfile
-- title: TeeClient
-  path: /reference/assembly/TeeClient
-- title: UsbPeripheralFunction
-  path: /reference/assembly/UsbPeripheralFunction
-- title: DataFilesystemFormat
-  path: /reference/assembly/DataFilesystemFormat
-- title: BluetoothCoreConfig
-  path: /reference/assembly/BluetoothCoreConfig
-- title: ArchivistPipeline
-  path: /reference/assembly/ArchivistPipeline
-- title: WlanRoamingMode
-  path: /reference/assembly/WlanRoamingMode
-- title: DataFvmVolumeConfig
-  path: /reference/assembly/DataFvmVolumeConfig
-- title: MapConfig
-  path: /reference/assembly/MapConfig
-- title: A2dpConfig
-  path: /reference/assembly/A2dpConfig
-- title: TeeClientFeatures
-  path: /reference/assembly/TeeClientFeatures
-- title: BluetoothProfilesConfig
-  path: /reference/assembly/BluetoothProfilesConfig
 - title: Snoop
   path: /reference/assembly/Snoop
+- title: OtaConfigs
+  path: /reference/assembly/OtaConfigs
+- title: UrlOrMoniker
+  path: /reference/assembly/UrlOrMoniker
 - title: ReservedFvmVolumeConfig
   path: /reference/assembly/ReservedFvmVolumeConfig
+- title: WlanRoamingProfile
+  path: /reference/assembly/WlanRoamingProfile
+- title: InputDeviceType
+  path: /reference/assembly/InputDeviceType
+- title: WlanRoamingMode
+  path: /reference/assembly/WlanRoamingMode
+- title: LogSeverity
+  path: /reference/assembly/LogSeverity
+- title: BlobFvmVolumeConfig
+  path: /reference/assembly/BlobFvmVolumeConfig
+- title: PolicyConfig
+  path: /reference/assembly/PolicyConfig
+- title: UsbPeripheralFunction
+  path: /reference/assembly/UsbPeripheralFunction
+- title: TeeClient
+  path: /reference/assembly/TeeClient
 - title: ProductConfigData
   path: /reference/assembly/ProductConfigData
 - title: AvrcpConfig
   path: /reference/assembly/AvrcpConfig
-- title: PolicyConfig
-  path: /reference/assembly/PolicyConfig
-- title: OtaConfigs
-  path: /reference/assembly/OtaConfigs
+- title: DataFilesystemFormat
+  path: /reference/assembly/DataFilesystemFormat
 - title: DriverDetails
   path: /reference/assembly/DriverDetails
+- title: DataFvmVolumeConfig
+  path: /reference/assembly/DataFvmVolumeConfig
+- title: ProductPackageDetails
+  path: /reference/assembly/ProductPackageDetails
+- title: HfpConfig
+  path: /reference/assembly/HfpConfig
+- title: FvmVolumeConfig
+  path: /reference/assembly/FvmVolumeConfig
+- title: BluetoothCoreConfig
+  path: /reference/assembly/BluetoothCoreConfig
+- title: ArchivistPipeline
+  path: /reference/assembly/ArchivistPipeline
+- title: TeeClientFeatures
+  path: /reference/assembly/TeeClientFeatures
+- title: MapConfig
+  path: /reference/assembly/MapConfig
 - title: AudioCoreConfig
   path: /reference/assembly/AudioCoreConfig
-- title: BlobFvmVolumeConfig
-  path: /reference/assembly/BlobFvmVolumeConfig
+- title: OOMRebootTimeout
+  path: /reference/assembly/OOMRebootTimeout
+- title: PipelineType
+  path: /reference/assembly/PipelineType
+- title: BluetoothProfilesConfig
+  path: /reference/assembly/BluetoothProfilesConfig
 - title: TrustedApp
   path: /reference/assembly/TrustedApp
-- title: UrlOrMoniker
-  path: /reference/assembly/UrlOrMoniker
+- title: A2dpConfig
+  path: /reference/assembly/A2dpConfig
+- title: BlobfsLayout
+  path: /reference/assembly/BlobfsLayout
 - title: ComponentInitialInterest
   path: /reference/assembly/ComponentInitialInterest
