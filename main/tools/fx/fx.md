@@ -52,7 +52,7 @@ Global fx options: fx [OPTION]  ...
             (default=disabled, current=disabled)
             Use the old Dart implementation of fx test rather than the new Python one.
       legacy_fxstatus
-            (default=enabled, current=enabled)
+            (default=disabled, current=disabled)
             
 ```
 
