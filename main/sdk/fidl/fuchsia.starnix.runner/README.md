@@ -12,6 +12,31 @@
 *Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=10)*
 
 
+### ProxyWakeChannel {#Manager.ProxyWakeChannel}
+
+<p>Creates a pass-through proxy that forwards messages between the <code>container_channel</code> and the
+<code>remote_channel</code>.</p>
+<p>If any messages arrive on <code>remote_channel</code> while the container is suspended via
+<code>SuspendContainer</code>, the container will be resumed and <code>resume_event</code> will be signaled with
+<code>ZX_EVENT_SIGNALED</code>. Any suspend call that is made while that signal is present on
+<code>resume_event</code> will wake immediately. The container is responsible for clearing
+<code>ZX_EVENT_SIGNALED</code>.</p>
+
+
+
+#### Request {#Manager.ProxyWakeChannel_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ManagerProxyWakeChannelRequest'>ManagerProxyWakeChannelRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ### Resume {#Manager.Resume}
 
 <p>Resumes all suspended Starnix kernels.</p>
@@ -116,7 +141,7 @@ encountered when suspending the container's processes.</p>
 ### SuspendError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SuspendError data-text="SuspendError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=33)*
+*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=56)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -134,6 +159,52 @@ Type: <code>uint32</code>
 
 
 ## **TABLES**
+
+### ManagerProxyWakeChannelRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ManagerProxyWakeChannelRequest data-text="ManagerProxyWakeChannelRequest"}
+
+
+*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=40)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ManagerProxyWakeChannelRequest.container_job">
+<td><h3 id="ManagerProxyWakeChannelRequest.container_job" class="add-link hide-from-toc">1</h3></td>
+            <td><code>container_job</code></td>
+            <td>
+                <code>handle&lt;job&gt;</code>
+            </td>
+            <td><p>The job of the container that holds the other end of <code>container_channel</code>.</p>
+</td>
+        </tr>
+        <tr id="ManagerProxyWakeChannelRequest.container_channel">
+<td><h3 id="ManagerProxyWakeChannelRequest.container_channel" class="add-link hide-from-toc">2</h3></td>
+            <td><code>container_channel</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+            <td><p>The channel endpoint that is connected to the container.</p>
+</td>
+        </tr>
+        <tr id="ManagerProxyWakeChannelRequest.remote_channel">
+<td><h3 id="ManagerProxyWakeChannelRequest.remote_channel" class="add-link hide-from-toc">3</h3></td>
+            <td><code>remote_channel</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+            <td><p>The channel endpoint that is connected to a component outside the container.</p>
+</td>
+        </tr>
+        <tr id="ManagerProxyWakeChannelRequest.resume_event">
+<td><h3 id="ManagerProxyWakeChannelRequest.resume_event" class="add-link hide-from-toc">4</h3></td>
+            <td><code>resume_event</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td><p>The event that will be signaled when a message appears on <code>container_channel</code> while the
+container is suspended.</p>
+</td>
+        </tr>
+</table>
 
 ### ManagerResumeRequest  {#ManagerResumeRequest data-text="ManagerResumeRequest"}
 
