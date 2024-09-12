@@ -5480,6 +5480,37 @@ set to true, the resulting bytes_per_row_divisor will be a multiple of
 to 4, the resulting <code>bytes_per_row_divisor</code> will be a multiple of 12.</p>
 </td>
         </tr>
+        <tr id="ImageFormatConstraints.is_alpha_present">
+<td><h3 id="ImageFormatConstraints.is_alpha_present" class="add-link hide-from-toc">17</h3></td>
+            <td><code>is_alpha_present</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If unset, any A channel of any format in this ImageFormatConstraints is
+is ignored or not ignored according to semantics conveyed out of band.</p>
+<p>If set to false, the A channel of any format in this
+ImageFormatConstraints is arbitrary values that don't mean anything.
+Producers don't need to ensure any particular values in the A channel
+and consumers should ignore the A channel. This is the same thing as
+calling the 'A' channel 'X' instead.</p>
+<p>If set to true, the A channel of any format in this
+ImageFormatConstraints is set to meaningful values. A producer should
+fill out the A values, and a consumer should pay attention to the A
+values as appropriate.</p>
+<p>If set values of this field don't match for the same pixel format and
+modifier, that format and modifier will be eliminated from
+consideration.</p>
+<p>A participant that knows that the semantics of the A channel are
+conveyed via out of band means can leave this field un-set, even if the
+out of band means is already known to specify alpha present or not
+present, but in this situation it's also ok to fill out this field for
+informational / debugging purposes.</p>
+<p>If no participant sets this field, the default is un-set.</p>
+<p>If the format chosen for allocation doesn't have an A channel, this
+field will be un-set in the allocation result.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### NodeIsAlternateForRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodeIsAlternateForRequest data-text="NodeIsAlternateForRequest"}
