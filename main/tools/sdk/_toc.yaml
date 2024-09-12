@@ -1,41 +1,41 @@
 toc:
-- title: zxdb
-  path: "/reference/tools/sdk/zxdb.md"
-- title: fserve
-  path: "/reference/tools/sdk/fserve.md"
-- title: symbolizer
-  path: "/reference/tools/sdk/symbolizer.md"
+- title: fidlcat
+  path: "/reference/tools/sdk/fidlcat.md"
+- title: configc
+  path: "/reference/tools/sdk/configc.md"
 - title: fidlgen_hlcpp
   path: "/reference/tools/sdk/fidlgen_hlcpp.md"
-- title: zbi
-  path: "/reference/tools/sdk/zbi.md"
+- title: fidl-format
+  path: "/reference/tools/sdk/fidl-format.md"
 - title: fssh
   path: "/reference/tools/sdk/fssh.md"
 - title: bootserver
   path: "/reference/tools/sdk/bootserver.md"
-- title: configc
-  path: "/reference/tools/sdk/configc.md"
-- title: Ffx
-  path: "/reference/tools/sdk/ffx.md"
-- title: fidlcat
-  path: "/reference/tools/sdk/fidlcat.md"
-- title: fpublish
-  path: "/reference/tools/sdk/fpublish.md"
-- title: fidlgen_cpp
-  path: "/reference/tools/sdk/fidlgen_cpp.md"
-- title: minfs
-  path: "/reference/tools/sdk/minfs.md"
-- title: fidlgen_rust
-  path: "/reference/tools/sdk/fidlgen_rust.md"
-- title: cmc
-  path: "/reference/tools/sdk/cmc.md"
 - title: funnel
   path: "/reference/tools/sdk/funnel.md"
-- title: pm
-  path: "/reference/tools/sdk/pm.md"
-- title: fidl-format
-  path: "/reference/tools/sdk/fidl-format.md"
-- title: fidlc
-  path: "/reference/tools/sdk/fidlc.md"
+- title: symbolizer
+  path: "/reference/tools/sdk/symbolizer.md"
 - title: blobfs-compression
   path: "/reference/tools/sdk/blobfs-compression.md"
+- title: Ffx
+  path: "/reference/tools/sdk/ffx.md"
+- title: zbi
+  path: "/reference/tools/sdk/zbi.md"
+- title: fidlgen_rust
+  path: "/reference/tools/sdk/fidlgen_rust.md"
+- title: pm
+  path: "/reference/tools/sdk/pm.md"
+- title: fserve
+  path: "/reference/tools/sdk/fserve.md"
+- title: fidlc
+  path: "/reference/tools/sdk/fidlc.md"
+- title: minfs
+  path: "/reference/tools/sdk/minfs.md"
+- title: zxdb
+  path: "/reference/tools/sdk/zxdb.md"
+- title: fpublish
+  path: "/reference/tools/sdk/fpublish.md"
+- title: cmc
+  path: "/reference/tools/sdk/cmc.md"
+- title: fidlgen_cpp
+  path: "/reference/tools/sdk/fidlgen_cpp.md"
