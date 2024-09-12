@@ -237,67 +237,67 @@ toc:
       path: /reference/assembly/ProductInfoConfig
     - title: packages
       path: /reference/assembly/ProductPackagesConfig
-- title: DataFilesystemFormat
-  path: /reference/assembly/DataFilesystemFormat
-- title: PipelineType
-  path: /reference/assembly/PipelineType
-- title: ArchivistPipeline
-  path: /reference/assembly/ArchivistPipeline
 - title: HfpConfig
   path: /reference/assembly/HfpConfig
-- title: BluetoothCoreConfig
-  path: /reference/assembly/BluetoothCoreConfig
-- title: InputDeviceType
-  path: /reference/assembly/InputDeviceType
-- title: BlobfsLayout
-  path: /reference/assembly/BlobfsLayout
-- title: WlanRoamingMode
-  path: /reference/assembly/WlanRoamingMode
-- title: PolicyConfig
-  path: /reference/assembly/PolicyConfig
-- title: OOMRebootTimeout
-  path: /reference/assembly/OOMRebootTimeout
-- title: BluetoothProfilesConfig
-  path: /reference/assembly/BluetoothProfilesConfig
-- title: FvmVolumeConfig
-  path: /reference/assembly/FvmVolumeConfig
-- title: LogSeverity
-  path: /reference/assembly/LogSeverity
-- title: OtaConfigs
-  path: /reference/assembly/OtaConfigs
+- title: PipelineType
+  path: /reference/assembly/PipelineType
 - title: TrustedApp
   path: /reference/assembly/TrustedApp
-- title: ProductConfigData
-  path: /reference/assembly/ProductConfigData
-- title: ProductPackageDetails
-  path: /reference/assembly/ProductPackageDetails
-- title: BlobFvmVolumeConfig
-  path: /reference/assembly/BlobFvmVolumeConfig
+- title: PolicyConfig
+  path: /reference/assembly/PolicyConfig
+- title: DataFilesystemFormat
+  path: /reference/assembly/DataFilesystemFormat
 - title: ReservedFvmVolumeConfig
   path: /reference/assembly/ReservedFvmVolumeConfig
+- title: ArchivistPipeline
+  path: /reference/assembly/ArchivistPipeline
+- title: WlanRoamingProfile
+  path: /reference/assembly/WlanRoamingProfile
+- title: OtaConfigs
+  path: /reference/assembly/OtaConfigs
+- title: LogSeverity
+  path: /reference/assembly/LogSeverity
+- title: DriverDetails
+  path: /reference/assembly/DriverDetails
+- title: InputDeviceType
+  path: /reference/assembly/InputDeviceType
+- title: ProductPackageDetails
+  path: /reference/assembly/ProductPackageDetails
+- title: FvmVolumeConfig
+  path: /reference/assembly/FvmVolumeConfig
+- title: ProductConfigData
+  path: /reference/assembly/ProductConfigData
+- title: A2dpConfig
+  path: /reference/assembly/A2dpConfig
+- title: BluetoothCoreConfig
+  path: /reference/assembly/BluetoothCoreConfig
+- title: AudioCoreConfig
+  path: /reference/assembly/AudioCoreConfig
+- title: AvrcpConfig
+  path: /reference/assembly/AvrcpConfig
+- title: MapConfig
+  path: /reference/assembly/MapConfig
+- title: BluetoothProfilesConfig
+  path: /reference/assembly/BluetoothProfilesConfig
+- title: TeeClient
+  path: /reference/assembly/TeeClient
+- title: OOMRebootTimeout
+  path: /reference/assembly/OOMRebootTimeout
+- title: WlanRoamingMode
+  path: /reference/assembly/WlanRoamingMode
+- title: BlobFvmVolumeConfig
+  path: /reference/assembly/BlobFvmVolumeConfig
 - title: UsbPeripheralFunction
   path: /reference/assembly/UsbPeripheralFunction
 - title: ComponentInitialInterest
   path: /reference/assembly/ComponentInitialInterest
-- title: AvrcpConfig
-  path: /reference/assembly/AvrcpConfig
-- title: A2dpConfig
-  path: /reference/assembly/A2dpConfig
-- title: UrlOrMoniker
-  path: /reference/assembly/UrlOrMoniker
-- title: AudioCoreConfig
-  path: /reference/assembly/AudioCoreConfig
 - title: Snoop
   path: /reference/assembly/Snoop
 - title: DataFvmVolumeConfig
   path: /reference/assembly/DataFvmVolumeConfig
+- title: BlobfsLayout
+  path: /reference/assembly/BlobfsLayout
+- title: UrlOrMoniker
+  path: /reference/assembly/UrlOrMoniker
 - title: TeeClientFeatures
   path: /reference/assembly/TeeClientFeatures
-- title: DriverDetails
-  path: /reference/assembly/DriverDetails
-- title: MapConfig
-  path: /reference/assembly/MapConfig
-- title: TeeClient
-  path: /reference/assembly/TeeClient
-- title: WlanRoamingProfile
-  path: /reference/assembly/WlanRoamingProfile
