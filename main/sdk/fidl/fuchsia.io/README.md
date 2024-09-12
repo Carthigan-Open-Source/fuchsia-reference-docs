@@ -7160,9 +7160,9 @@ if <code>Flags.FLAG_SEND_REPRESENTATION</code> is not set.</p>
             <td>
                 <code><a class='link' href='#MutableNodeAttributes'>MutableNodeAttributes</a></code>
             </td>
-            <td><p>Request a set of attributes to be set atomically when creating a new object. Has no effect
-if neither <code>Flags.FLAG_MAYBE_CREATE</code> nor <code>Flags.FLAG_MUST_CREATE</code> are set, or if an object
-already exists.</p>
+            <td><p>Request a set of attributes to be set atomically when creating a new object. Requests will
+fail with <code>ZX_ERR_INVALID_ARGS</code> if neither <code>Flags.FLAG_MAYBE_CREATE</code> nor
+<code>Flags.FLAG_MUST_CREATE</code> are set (i.e. the creation is mode is Never).</p>
 </td>
         </tr>
 </table>
