@@ -125,11 +125,6 @@ encountered when suspending the container's processes.</p>
 
 ## **STRUCTS**
 
-### Manager_SuspendContainer_Response  {#Manager_SuspendContainer_Response data-text="Manager_SuspendContainer_Response"}
-*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=30)*
-
-&lt;EMPTY&gt;
-
 ### Manager_Suspend_Response  {#Manager_Suspend_Response data-text="Manager_Suspend_Response"}
 *Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=13)*
 
@@ -141,7 +136,7 @@ encountered when suspending the container's processes.</p>
 ### SuspendError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SuspendError data-text="SuspendError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=56)*
+*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=62)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -163,7 +158,7 @@ Type: <code>uint32</code>
 ### ManagerProxyWakeChannelRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ManagerProxyWakeChannelRequest data-text="ManagerProxyWakeChannelRequest"}
 
 
-*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=40)*
+*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=46)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -228,7 +223,8 @@ container is suspended.</p>
             <td>
                 <code>handle&lt;job&gt;</code>
             </td>
-            <td></td>
+            <td><p>The job of the container to suspend.</p>
+</td>
         </tr>
         <tr id="ManagerSuspendContainerRequest.wake_locks">
 <td><h3 id="ManagerSuspendContainerRequest.wake_locks" class="add-link hide-from-toc">2</h3></td>
@@ -236,7 +232,9 @@ container is suspended.</p>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
-            <td></td>
+            <td><p>The event that is used to signal whether or not there are any active wake locks
+in the container.</p>
+</td>
         </tr>
         <tr id="ManagerSuspendContainerRequest.wake_event">
 <td><h3 id="ManagerSuspendContainerRequest.wake_event" class="add-link hide-from-toc">3</h3></td>
@@ -244,7 +242,8 @@ container is suspended.</p>
             <td>
                 <code>handle&lt;event&gt;</code>
             </td>
-            <td></td>
+            <td><p>The event that will be signaled when the container should resume.</p>
+</td>
         </tr>
 </table>
 
@@ -257,11 +256,30 @@ container is suspended.</p>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
 </table>
 
+### Manager_SuspendContainer_Response  {#Manager_SuspendContainer_Response data-text="Manager_SuspendContainer_Response"}
+
+
+*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=31)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Manager_SuspendContainer_Response.suspend_time">
+<td><h3 id="Manager_SuspendContainer_Response.suspend_time" class="add-link hide-from-toc">1</h3></td>
+            <td><code>suspend_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>The amount of time spent in the suspend state.</p>
+<p>It is used for tracking suspend stats in the Starnix kernel.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **UNIONS**
 
 ### Manager_SuspendContainer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_SuspendContainer_Result data-text="Manager_SuspendContainer_Result"}
-*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=30)*
+*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=31)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Manager_SuspendContainer_Result.response">
