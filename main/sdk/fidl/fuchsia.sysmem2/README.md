@@ -328,7 +328,7 @@ token(s) to other participants.</li>
 </table>
 
 ## BufferCollection {#BufferCollection}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=711)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=742)*
 <p><a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection'>BufferCollection</a> is a connection directly from a
 participant to sysmem re. a buffer collection; often the buffer collection
 is shared with other participants which have their own <code>BufferCollection</code>
@@ -422,6 +422,44 @@ it'll typically be in the range 0-2.</li>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#BufferCollectionAttachLifetimeTrackingRequest'>BufferCollectionAttachLifetimeTrackingRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### AttachNodeTracking {#BufferCollection.AttachNodeTracking}
+
+<p>The server_end will be closed after this <code>Node</code> and any child nodes have
+have released their buffer counts, making those counts available for
+reservation by a different <code>Node</code> via
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection.AttachToken'>BufferCollection.AttachToken</a>.</p>
+<p>The <code>Node</code> buffer counts may not be released until the entire tree of
+<code>Node</code>(s) is closed or failed, because
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection.Release'>BufferCollection.Release</a> followed by channel close
+does not immediately un-reserve the <code>Node</code> buffer counts. Instead, the
+<code>Node</code> buffer counts remain reserved until the orphaned node is later
+cleaned up.</p>
+<p>If the <code>Node</code> exceeds a fairly large number of attached eventpair server
+ends, a log message will indicate this and the <code>Node</code> (and the
+appropriate) sub-tree will fail.</p>
+<p>The <code>server_end</code> will remain open when
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#Allocator.BindSharedCollection'>Allocator.BindSharedCollection</a> converts a
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a> into a
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection'>BufferCollection</a>.</p>
+<p>This message can also be used with a
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#BufferCollection.AttachNodeTracking_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#NodeAttachNodeTrackingRequest'>NodeAttachNodeTrackingRequest</a></code>
             </td>
         </tr>
 </table>
@@ -1200,7 +1238,7 @@ any sub-tree of tokens derived from the attached token.</li>
 </table>
 
 ## BufferCollectionToken {#BufferCollectionToken}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=464)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=495)*
 <p>A <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a> is not a buffer collection, but
 rather is a way to identify a specific potential shared buffer collection,
 and a way to distribute that potential shared buffer collection to
@@ -1211,6 +1249,44 @@ buffers.</p>
 <code>eventpair</code> (pair) because this way we can detect error conditions like a
 participant failing mid-create.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
+
+
+### AttachNodeTracking {#BufferCollectionToken.AttachNodeTracking}
+
+<p>The server_end will be closed after this <code>Node</code> and any child nodes have
+have released their buffer counts, making those counts available for
+reservation by a different <code>Node</code> via
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection.AttachToken'>BufferCollection.AttachToken</a>.</p>
+<p>The <code>Node</code> buffer counts may not be released until the entire tree of
+<code>Node</code>(s) is closed or failed, because
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection.Release'>BufferCollection.Release</a> followed by channel close
+does not immediately un-reserve the <code>Node</code> buffer counts. Instead, the
+<code>Node</code> buffer counts remain reserved until the orphaned node is later
+cleaned up.</p>
+<p>If the <code>Node</code> exceeds a fairly large number of attached eventpair server
+ends, a log message will indicate this and the <code>Node</code> (and the
+appropriate) sub-tree will fail.</p>
+<p>The <code>server_end</code> will remain open when
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#Allocator.BindSharedCollection'>Allocator.BindSharedCollection</a> converts a
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a> into a
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection'>BufferCollection</a>.</p>
+<p>This message can also be used with a
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#BufferCollectionToken.AttachNodeTracking_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#NodeAttachNodeTrackingRequest'>NodeAttachNodeTrackingRequest</a></code>
+            </td>
+        </tr>
+</table>
 
 
 ### CreateBufferCollectionTokenGroup {#BufferCollectionToken.CreateBufferCollectionTokenGroup}
@@ -2009,7 +2085,7 @@ the sync step and can create multiple tokens at once.</p>
 </table>
 
 ## BufferCollectionTokenGroup {#BufferCollectionTokenGroup}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1055)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1086)*
 <p>The sysmem implementation is consistent with a logical / conceptual model of
 allocation / logical allocation as follows:</p>
 <p>As usual, a logical allocation considers either the root and all nodes with
@@ -2110,6 +2186,44 @@ subtree failure.</p>
 #### Request {#BufferCollectionTokenGroup.AllChildrenPresent_Request}
 
 &lt;EMPTY&gt;
+
+
+### AttachNodeTracking {#BufferCollectionTokenGroup.AttachNodeTracking}
+
+<p>The server_end will be closed after this <code>Node</code> and any child nodes have
+have released their buffer counts, making those counts available for
+reservation by a different <code>Node</code> via
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection.AttachToken'>BufferCollection.AttachToken</a>.</p>
+<p>The <code>Node</code> buffer counts may not be released until the entire tree of
+<code>Node</code>(s) is closed or failed, because
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection.Release'>BufferCollection.Release</a> followed by channel close
+does not immediately un-reserve the <code>Node</code> buffer counts. Instead, the
+<code>Node</code> buffer counts remain reserved until the orphaned node is later
+cleaned up.</p>
+<p>If the <code>Node</code> exceeds a fairly large number of attached eventpair server
+ends, a log message will indicate this and the <code>Node</code> (and the
+appropriate) sub-tree will fail.</p>
+<p>The <code>server_end</code> will remain open when
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#Allocator.BindSharedCollection'>Allocator.BindSharedCollection</a> converts a
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a> into a
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection'>BufferCollection</a>.</p>
+<p>This message can also be used with a
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#BufferCollectionTokenGroup.AttachNodeTracking_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#NodeAttachNodeTrackingRequest'>NodeAttachNodeTrackingRequest</a></code>
+            </td>
+        </tr>
+</table>
 
 
 ### CreateChild {#BufferCollectionTokenGroup.CreateChild}
@@ -2753,6 +2867,44 @@ by <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link
 to a <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection'>BufferCollection</a> channel.</p>
 <p>Epitaphs are not used in this protocol.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
+
+
+### AttachNodeTracking {#Node.AttachNodeTracking}
+
+<p>The server_end will be closed after this <code>Node</code> and any child nodes have
+have released their buffer counts, making those counts available for
+reservation by a different <code>Node</code> via
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection.AttachToken'>BufferCollection.AttachToken</a>.</p>
+<p>The <code>Node</code> buffer counts may not be released until the entire tree of
+<code>Node</code>(s) is closed or failed, because
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection.Release'>BufferCollection.Release</a> followed by channel close
+does not immediately un-reserve the <code>Node</code> buffer counts. Instead, the
+<code>Node</code> buffer counts remain reserved until the orphaned node is later
+cleaned up.</p>
+<p>If the <code>Node</code> exceeds a fairly large number of attached eventpair server
+ends, a log message will indicate this and the <code>Node</code> (and the
+appropriate) sub-tree will fail.</p>
+<p>The <code>server_end</code> will remain open when
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#Allocator.BindSharedCollection'>Allocator.BindSharedCollection</a> converts a
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a> into a
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection'>BufferCollection</a>.</p>
+<p>This message can also be used with a
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Node.AttachNodeTracking_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#NodeAttachNodeTrackingRequest'>NodeAttachNodeTrackingRequest</a></code>
+            </td>
+        </tr>
+</table>
 
 
 ### GetBufferCollectionId {#Node.GetBufferCollectionId}
@@ -3669,7 +3821,7 @@ server propagation of failures.</li>
 ## **STRUCTS**
 
 ### BufferCollection_CheckAllBuffersAllocated_Response  {#BufferCollection_CheckAllBuffersAllocated_Response data-text="BufferCollection_CheckAllBuffersAllocated_Response"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=786)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=817)*
 
 &lt;EMPTY&gt;
 
@@ -4059,7 +4211,7 @@ duplicate via this field.</p>
 ### BufferCollectionAttachLifetimeTrackingRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionAttachLifetimeTrackingRequest data-text="BufferCollectionAttachLifetimeTrackingRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=959)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=990)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4084,7 +4236,7 @@ duplicate via this field.</p>
 ### BufferCollectionAttachTokenRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionAttachTokenRequest data-text="BufferCollectionAttachTokenRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=887)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=918)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4349,7 +4501,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferCollectionSetConstraintsRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionSetConstraintsRequest data-text="BufferCollectionSetConstraintsRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=733)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=764)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4366,7 +4518,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferCollectionTokenCreateBufferCollectionTokenGroupRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenCreateBufferCollectionTokenGroupRequest data-text="BufferCollectionTokenCreateBufferCollectionTokenGroupRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=683)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=714)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4383,7 +4535,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferCollectionTokenDuplicateRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenDuplicateRequest data-text="BufferCollectionTokenDuplicateRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=565)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=596)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4408,7 +4560,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferCollectionTokenDuplicateSyncRequest  {#BufferCollectionTokenDuplicateSyncRequest data-text="BufferCollectionTokenDuplicateSyncRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=509)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=540)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4425,7 +4577,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferCollectionTokenGroupCreateChildRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenGroupCreateChildRequest data-text="BufferCollectionTokenGroupCreateChildRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1083)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1114)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4452,7 +4604,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferCollectionTokenGroupCreateChildrenSyncRequest  {#BufferCollectionTokenGroupCreateChildrenSyncRequest data-text="BufferCollectionTokenGroupCreateChildrenSyncRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1121)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1152)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4469,7 +4621,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferCollectionTokenGroup_CreateChildrenSync_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenGroup_CreateChildrenSync_Response data-text="BufferCollectionTokenGroup_CreateChildrenSync_Response"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1123)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1154)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4486,7 +4638,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferCollectionToken_DuplicateSync_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionToken_DuplicateSync_Response data-text="BufferCollectionToken_DuplicateSync_Response"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=511)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=542)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4503,7 +4655,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferCollection_WaitForAllBuffersAllocated_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollection_WaitForAllBuffersAllocated_Response data-text="BufferCollection_WaitForAllBuffersAllocated_Response"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=770)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=801)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -5513,6 +5665,26 @@ field will be un-set in the allocation result.</p>
         </tr>
 </table>
 
+### NodeAttachNodeTrackingRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodeAttachNodeTrackingRequest data-text="NodeAttachNodeTrackingRequest"}
+
+
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=474)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="NodeAttachNodeTrackingRequest.server_end">
+<td><h3 id="NodeAttachNodeTrackingRequest.server_end" class="add-link hide-from-toc">1</h3></td>
+            <td><code>server_end</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td><p>This field must be set. This evenpair end will be closed after the
+<code>Node</code> is closed or failed and the node's buffer counts are no
+longer in effect in the logical buffer collection.</p>
+</td>
+        </tr>
+</table>
+
 ### NodeIsAlternateForRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodeIsAlternateForRequest data-text="NodeIsAlternateForRequest"}
 
 
@@ -6153,7 +6325,7 @@ that case sysmem will eventually complain loudly via syslog (currently
 </table>
 
 ### BufferCollectionTokenGroup_CreateChildrenSync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenGroup_CreateChildrenSync_Result data-text="BufferCollectionTokenGroup_CreateChildrenSync_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1123)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1154)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BufferCollectionTokenGroup_CreateChildrenSync_Result.response">
@@ -6175,7 +6347,7 @@ that case sysmem will eventually complain loudly via syslog (currently
 </table>
 
 ### BufferCollectionToken_DuplicateSync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionToken_DuplicateSync_Result data-text="BufferCollectionToken_DuplicateSync_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=511)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=542)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BufferCollectionToken_DuplicateSync_Result.response">
@@ -6197,7 +6369,7 @@ that case sysmem will eventually complain loudly via syslog (currently
 </table>
 
 ### BufferCollection_CheckAllBuffersAllocated_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BufferCollection_CheckAllBuffersAllocated_Result data-text="BufferCollection_CheckAllBuffersAllocated_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=786)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=817)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BufferCollection_CheckAllBuffersAllocated_Result.response">
@@ -6227,7 +6399,7 @@ that case sysmem will eventually complain loudly via syslog (currently
 </table>
 
 ### BufferCollection_WaitForAllBuffersAllocated_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollection_WaitForAllBuffersAllocated_Result data-text="BufferCollection_WaitForAllBuffersAllocated_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=770)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=801)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BufferCollection_WaitForAllBuffersAllocated_Result.response">
