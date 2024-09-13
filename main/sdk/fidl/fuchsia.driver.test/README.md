@@ -56,15 +56,15 @@ test package.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>context</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component.resolution/'>fuchsia.component.resolution</a>/<a class='link' href='../fuchsia.component.resolution/#Context'>Context</a></code>
+                <code><a class='link' href='#Internal_GetTestResolutionContext_Result'>Internal_GetTestResolutionContext_Result</a></code>
             </td>
         </tr>
 </table>
 
 ## Realm {#Realm}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=167)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=179)*
 <p>This protocol is for the DriverTestRealm. It is an integration test
 framework for drivers.</p>
 
@@ -170,6 +170,21 @@ the DriverTestRealm.</p>
         </tr>
 </table>
 
+### Internal_GetTestResolutionContext_Response  {#Internal_GetTestResolutionContext_Response data-text="Internal_GetTestResolutionContext_Response"}
+*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=24)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Internal_GetTestResolutionContext_Response.context">
+            <td><code>context</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component.resolution/'>fuchsia.component.resolution</a>/<a class='link' href='../fuchsia.component.resolution/#Context'>Context</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Offer  {#Offer data-text="Offer"}
 *Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=33)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -195,7 +210,7 @@ the DriverTestRealm.</p>
 </table>
 
 ### Realm_Start_Response  {#Realm_Start_Response data-text="Realm_Start_Response"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=175)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=187)*
 
 &lt;EMPTY&gt;
 
@@ -449,6 +464,10 @@ Default: empty</p>
 the driver test realm. This will be used to discover drivers that the test
 wants to provide to the driver test realm. Drivers can be both in the test
 component package, or a subpackage of the test component package.
+By default all drivers discovered that don't also exist in the |boot| directory
+will be considered to be base drivers.
+Use |boot_driver_components| to provide a list of drivers that should be
+boot drivers.
 Default: empty</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 23</span></div>
 </td>
@@ -478,6 +497,20 @@ this to do anything meaningful.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
+        <tr id="RealmArgs.boot_driver_components">
+<td><h3 id="RealmArgs.boot_driver_components" class="add-link hide-from-toc">19</h3></td>
+            <td><code>boot_driver_components</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>The list of driver component names that should be considered as boot drivers.
+Boot drivers are started in the boot-drivers collection which has more
+capabilities available to it.
+Entries should be the component name (eg: &quot;my_driver_component.cm&quot;).
+Default: empty</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 
@@ -505,8 +538,30 @@ this to do anything meaningful.</p>
         </tr>
 </table>
 
+### Internal_GetTestResolutionContext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Internal_GetTestResolutionContext_Result data-text="Internal_GetTestResolutionContext_Result"}
+*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=24)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Internal_GetTestResolutionContext_Result.response">
+<td><h3 id="Internal_GetTestResolutionContext_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Internal_GetTestResolutionContext_Response'>Internal_GetTestResolutionContext_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Internal_GetTestResolutionContext_Result.err">
+<td><h3 id="Internal_GetTestResolutionContext_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Realm_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_Start_Result data-text="Realm_Start_Result"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=175)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=187)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_Start_Result.response">
