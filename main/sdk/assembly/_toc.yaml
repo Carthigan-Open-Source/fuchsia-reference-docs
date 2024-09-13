@@ -239,67 +239,67 @@ toc:
       path: /reference/assembly/ProductInfoConfig
     - title: packages
       path: /reference/assembly/ProductPackagesConfig
-- title: PipelineType
-  path: /reference/assembly/PipelineType
-- title: BlobfsLayout
-  path: /reference/assembly/BlobfsLayout
-- title: OOMRebootTimeout
-  path: /reference/assembly/OOMRebootTimeout
-- title: BluetoothProfilesConfig
-  path: /reference/assembly/BluetoothProfilesConfig
-- title: OtaConfigs
-  path: /reference/assembly/OtaConfigs
-- title: ReservedFvmVolumeConfig
-  path: /reference/assembly/ReservedFvmVolumeConfig
-- title: ProductConfigData
-  path: /reference/assembly/ProductConfigData
-- title: AudioCoreConfig
-  path: /reference/assembly/AudioCoreConfig
-- title: ArchivistPipeline
-  path: /reference/assembly/ArchivistPipeline
-- title: FvmVolumeConfig
-  path: /reference/assembly/FvmVolumeConfig
-- title: BluetoothCoreConfig
-  path: /reference/assembly/BluetoothCoreConfig
 - title: ComponentInitialInterest
   path: /reference/assembly/ComponentInitialInterest
-- title: DataFvmVolumeConfig
-  path: /reference/assembly/DataFvmVolumeConfig
+- title: PolicyConfig
+  path: /reference/assembly/PolicyConfig
+- title: UrlOrMoniker
+  path: /reference/assembly/UrlOrMoniker
+- title: AudioCoreConfig
+  path: /reference/assembly/AudioCoreConfig
+- title: FvmVolumeConfig
+  path: /reference/assembly/FvmVolumeConfig
+- title: ArchivistPipeline
+  path: /reference/assembly/ArchivistPipeline
+- title: ReservedFvmVolumeConfig
+  path: /reference/assembly/ReservedFvmVolumeConfig
+- title: TrustedApp
+  path: /reference/assembly/TrustedApp
+- title: TeeClientFeatures
+  path: /reference/assembly/TeeClientFeatures
+- title: BluetoothProfilesConfig
+  path: /reference/assembly/BluetoothProfilesConfig
+- title: UsbPeripheralFunction
+  path: /reference/assembly/UsbPeripheralFunction
+- title: OtaConfigs
+  path: /reference/assembly/OtaConfigs
+- title: DataFilesystemFormat
+  path: /reference/assembly/DataFilesystemFormat
+- title: AvrcpConfig
+  path: /reference/assembly/AvrcpConfig
 - title: InputDeviceType
   path: /reference/assembly/InputDeviceType
 - title: A2dpConfig
   path: /reference/assembly/A2dpConfig
-- title: TeeClientFeatures
-  path: /reference/assembly/TeeClientFeatures
-- title: UrlOrMoniker
-  path: /reference/assembly/UrlOrMoniker
-- title: TeeClient
-  path: /reference/assembly/TeeClient
 - title: ProductPackageDetails
   path: /reference/assembly/ProductPackageDetails
-- title: PolicyConfig
-  path: /reference/assembly/PolicyConfig
 - title: MapConfig
   path: /reference/assembly/MapConfig
-- title: LogSeverity
-  path: /reference/assembly/LogSeverity
-- title: WlanRoamingMode
-  path: /reference/assembly/WlanRoamingMode
-- title: WlanRoamingProfile
-  path: /reference/assembly/WlanRoamingProfile
-- title: AvrcpConfig
-  path: /reference/assembly/AvrcpConfig
-- title: DriverDetails
-  path: /reference/assembly/DriverDetails
-- title: TrustedApp
-  path: /reference/assembly/TrustedApp
 - title: HfpConfig
   path: /reference/assembly/HfpConfig
 - title: Snoop
   path: /reference/assembly/Snoop
+- title: WlanRoamingProfile
+  path: /reference/assembly/WlanRoamingProfile
+- title: WlanRoamingMode
+  path: /reference/assembly/WlanRoamingMode
+- title: OOMRebootTimeout
+  path: /reference/assembly/OOMRebootTimeout
+- title: BlobfsLayout
+  path: /reference/assembly/BlobfsLayout
+- title: ProductConfigData
+  path: /reference/assembly/ProductConfigData
+- title: TeeClient
+  path: /reference/assembly/TeeClient
+- title: DriverDetails
+  path: /reference/assembly/DriverDetails
+- title: DataFvmVolumeConfig
+  path: /reference/assembly/DataFvmVolumeConfig
+- title: PipelineType
+  path: /reference/assembly/PipelineType
+- title: BluetoothCoreConfig
+  path: /reference/assembly/BluetoothCoreConfig
 - title: BlobFvmVolumeConfig
   path: /reference/assembly/BlobFvmVolumeConfig
-- title: DataFilesystemFormat
-  path: /reference/assembly/DataFilesystemFormat
-- title: UsbPeripheralFunction
-  path: /reference/assembly/UsbPeripheralFunction
+- title: LogSeverity
+  path: /reference/assembly/LogSeverity
