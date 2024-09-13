@@ -46,7 +46,7 @@ ZX_LOG_RECORD_MAX so that it may fit in the `data` field of `zx_log_record_t`.
 
 ## Return value
 
-`zx_debuglog_read()` returns `ZX_OK` on success. In the event of failure,
+`zx_debuglog_write()` returns `ZX_OK` on success. In the event of failure,
 a negative error value is returned.
 
 ## Errors
