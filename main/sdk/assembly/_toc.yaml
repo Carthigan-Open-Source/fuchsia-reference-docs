@@ -239,67 +239,67 @@ toc:
       path: /reference/assembly/ProductInfoConfig
     - title: packages
       path: /reference/assembly/ProductPackagesConfig
-- title: ProductConfigData
-  path: /reference/assembly/ProductConfigData
-- title: DataFilesystemFormat
-  path: /reference/assembly/DataFilesystemFormat
-- title: LogSeverity
-  path: /reference/assembly/LogSeverity
 - title: MapConfig
   path: /reference/assembly/MapConfig
-- title: WlanRoamingProfile
-  path: /reference/assembly/WlanRoamingProfile
-- title: BluetoothProfilesConfig
-  path: /reference/assembly/BluetoothProfilesConfig
-- title: UrlOrMoniker
-  path: /reference/assembly/UrlOrMoniker
-- title: AvrcpConfig
-  path: /reference/assembly/AvrcpConfig
-- title: A2dpConfig
-  path: /reference/assembly/A2dpConfig
-- title: InputDeviceType
-  path: /reference/assembly/InputDeviceType
 - title: WlanRoamingMode
   path: /reference/assembly/WlanRoamingMode
-- title: ProductPackageDetails
-  path: /reference/assembly/ProductPackageDetails
-- title: BluetoothCoreConfig
-  path: /reference/assembly/BluetoothCoreConfig
-- title: PipelineType
-  path: /reference/assembly/PipelineType
-- title: OtaConfigs
-  path: /reference/assembly/OtaConfigs
 - title: ArchivistPipeline
   path: /reference/assembly/ArchivistPipeline
+- title: DataFvmVolumeConfig
+  path: /reference/assembly/DataFvmVolumeConfig
+- title: AvrcpConfig
+  path: /reference/assembly/AvrcpConfig
+- title: BluetoothCoreConfig
+  path: /reference/assembly/BluetoothCoreConfig
+- title: TeeClient
+  path: /reference/assembly/TeeClient
+- title: LogSeverity
+  path: /reference/assembly/LogSeverity
+- title: OtaConfigs
+  path: /reference/assembly/OtaConfigs
+- title: BlobFvmVolumeConfig
+  path: /reference/assembly/BlobFvmVolumeConfig
 - title: DriverDetails
   path: /reference/assembly/DriverDetails
-- title: TrustedApp
-  path: /reference/assembly/TrustedApp
+- title: WlanRoamingProfile
+  path: /reference/assembly/WlanRoamingProfile
 - title: FvmVolumeConfig
   path: /reference/assembly/FvmVolumeConfig
 - title: PolicyConfig
   path: /reference/assembly/PolicyConfig
-- title: ReservedFvmVolumeConfig
-  path: /reference/assembly/ReservedFvmVolumeConfig
-- title: BlobfsLayout
-  path: /reference/assembly/BlobfsLayout
-- title: TeeClientFeatures
-  path: /reference/assembly/TeeClientFeatures
-- title: DataFvmVolumeConfig
-  path: /reference/assembly/DataFvmVolumeConfig
-- title: BlobFvmVolumeConfig
-  path: /reference/assembly/BlobFvmVolumeConfig
-- title: AudioCoreConfig
-  path: /reference/assembly/AudioCoreConfig
-- title: ComponentInitialInterest
-  path: /reference/assembly/ComponentInitialInterest
-- title: OOMRebootTimeout
-  path: /reference/assembly/OOMRebootTimeout
-- title: TeeClient
-  path: /reference/assembly/TeeClient
-- title: Snoop
-  path: /reference/assembly/Snoop
+- title: TrustedApp
+  path: /reference/assembly/TrustedApp
 - title: HfpConfig
   path: /reference/assembly/HfpConfig
+- title: ReservedFvmVolumeConfig
+  path: /reference/assembly/ReservedFvmVolumeConfig
+- title: BluetoothProfilesConfig
+  path: /reference/assembly/BluetoothProfilesConfig
+- title: ComponentInitialInterest
+  path: /reference/assembly/ComponentInitialInterest
+- title: ProductConfigData
+  path: /reference/assembly/ProductConfigData
+- title: ProductPackageDetails
+  path: /reference/assembly/ProductPackageDetails
+- title: AudioCoreConfig
+  path: /reference/assembly/AudioCoreConfig
+- title: TeeClientFeatures
+  path: /reference/assembly/TeeClientFeatures
+- title: BlobfsLayout
+  path: /reference/assembly/BlobfsLayout
 - title: UsbPeripheralFunction
   path: /reference/assembly/UsbPeripheralFunction
+- title: OOMRebootTimeout
+  path: /reference/assembly/OOMRebootTimeout
+- title: InputDeviceType
+  path: /reference/assembly/InputDeviceType
+- title: DataFilesystemFormat
+  path: /reference/assembly/DataFilesystemFormat
+- title: PipelineType
+  path: /reference/assembly/PipelineType
+- title: A2dpConfig
+  path: /reference/assembly/A2dpConfig
+- title: Snoop
+  path: /reference/assembly/Snoop
+- title: UrlOrMoniker
+  path: /reference/assembly/UrlOrMoniker
