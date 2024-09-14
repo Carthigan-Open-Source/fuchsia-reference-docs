@@ -36,7 +36,7 @@ The audio stack to use in the platform.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/AvrcpConfig">AvrcpConfig</a></td>
-    <td>Configuration options for Bluetooth media controls (bt-avrcp).</td>
+    <td>Configuration options for Bluetooth media info and controls (bt-avrcp).</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/BatteryConfig">BatteryConfig</a></td>
@@ -211,8 +211,16 @@ let relative = path.make_relative_to_dir("some/path")?; assert_eq!( relative, Fi
     <td>Platform configuration options for the graphics are.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/HfpAudioGatewayFeature">HfpAudioGatewayFeature</a></td>
+    <td>HFP Audio Gateway Features See HFP v1.9 Page 100 for details.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/HfpCodecId">HfpCodecId</a></td>
+    <td>Codec IDs defined by the Bluetooth HFP Specification See HFP v1.9 Appendix B</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/HfpConfig">HfpConfig</a></td>
-    <td>Configuration options for Bluetooth hands free calling (bt-hfp).</td>
+    <td>Configuration options for Bluetooth hands free (bt-hfp).</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/ICUConfig">ICUConfig</a></td>
