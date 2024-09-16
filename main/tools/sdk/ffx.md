@@ -6765,7 +6765,275 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [create](#ffx_net_filter_create) | A command to create new filtering resources
 | [list](#ffx_net_filter_list) | A command to list filtering configuration.
+| [remove](#ffx_net_filter_remove) | A command to remove existing filtering resources
+
+
+
+
+
+
+
+
+#### create {#ffx_net_filter_create}
+
+A command to create new filtering resources
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net filter create --controller <controller> [--idempotent] [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--controller</nobr> | the name of the controller to create (or connect to, if existing)
+| <nobr>--idempotent</nobr> | whether the resource creation should be idempotent, i.e. succeed even if the resource already exists
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [namespace](#ffx_net_filter_create_namespace) | A command to specify a filtering namespace
+| [routine](#ffx_net_filter_create_routine) | A command to specify a filtering routine
+| [rule](#ffx_net_filter_create_rule) | A command to specify a filtering rule
+
+
+
+
+
+
+
+
+##### namespace {#ffx_net_filter_create_namespace}
+
+A command to specify a filtering namespace
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net filter create namespace --name <name> [--domain <domain>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--name</nobr> | the name of the namespace
+| <nobr>--domain</nobr> | the IP domain of the namespace
+
+
+
+
+
+
+
+
+
+
+##### routine {#ffx_net_filter_create_routine}
+
+A command to specify a filtering routine
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net filter create routine --namespace <namespace> --name <name> --type <type> [--hook <hook>] [--priority <priority>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--namespace</nobr> | the namespace that contains the routine
+| <nobr>--name</nobr> | the name of the routine
+| <nobr>--type</nobr> | the type of the routine (IP or NAT)
+| <nobr>--hook</nobr> | the hook on which the routine is installed (optional)
+| <nobr>--priority</nobr> | the priority of the routine on its hook (optional)
+
+
+
+
+
+
+
+
+
+
+##### rule {#ffx_net_filter_create_rule}
+
+A command to specify a filtering rule
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net filter create rule --namespace <namespace> --routine <routine> --index <index> [--in-interface <in-interface>] [--out-interface <out-interface>] [--src-addr <src-addr>] [--dst-addr <dst-addr>] [--transport-protocol <transport-protocol>] [--src-port <src-port>] [--dst-port <dst-port>] [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--namespace</nobr> | the namespace that contains the rule
+| <nobr>--routine</nobr> | the routine that contains the rule
+| <nobr>--index</nobr> | the index of the rule
+| <nobr>--in-interface</nobr> | a matcher for the ingress interface of the packet (optional) Accepted formats are any of "id:<numeric>" | "name:<string>" | "class:<string>".
+| <nobr>--out-interface</nobr> | a matcher for the egress interface of the packet (optional) Accepted formats are any of "id:<numeric>" | "name:<string>" | "class:<string>".
+| <nobr>--src-addr</nobr> | a matcher for the source address of the packet (optional) Accepted formats are any of "subnet:<subnet>" | "range:<min-addr>..=<max-addr>". Can be prefixed with a `!` for inverse match.
+| <nobr>--dst-addr</nobr> | a matcher for the destination address of the packet (optional) Accepted formats are any of "subnet:<subnet>" | "range:<min-addr>..=<max-addr>". Can be prefixed with a `!` for inverse match.
+| <nobr>--transport-protocol</nobr> | a matcher for the transport protocol of the packet (optional) Accepted protocols are "tcp" | "udp" | "icmp" | "icmpv6".
+| <nobr>--src-port</nobr> | a matcher for the source port of the packet (optional) Must be accompanied by a transport protocol matcher for either TCP or UDP. Accepted format is "<min>..=<max>". Can be prefixed with a `!` for inverse match.
+| <nobr>--dst-port</nobr> | a matcher for the destination port of the packet (optional) Must be accompanied by a transport protocol matcher for either TCP or UDP. Accepted format is "<min>..=<max>". Can be prefixed with a `!` for inverse match.
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [accept](#ffx_net_filter_create_rule_accept) | The `fuchsia.net.filter/Action.Accept` action.
+| [drop](#ffx_net_filter_create_rule_drop) | The `fuchsia.net.filter/Action.Drop` action.
+| [jump](#ffx_net_filter_create_rule_jump) | The `fuchsia.net.filter/Action.Jump` action.
+| [redirect](#ffx_net_filter_create_rule_redirect) | The `fuchsia.net.filter/Action.Redirect` action. The destination port range to which to redirect the packet is optional, but --min-dst-port and --max-dst-port must either both be specified, or neither.
+| [return](#ffx_net_filter_create_rule_return) | The `fuchsia.net.filter/Action.Return` action.
+| [tproxy](#ffx_net_filter_create_rule_tproxy) | The `fuchsia.net.filter/Action.TransparentProxy` action. Both --addr and --port are optional, but at least one must be specified.
+
+
+
+
+
+
+
+
+###### accept {#ffx_net_filter_create_rule_accept}
+
+The `fuchsia.net.filter/Action.Accept` action.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net filter create rule accept
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+###### drop {#ffx_net_filter_create_rule_drop}
+
+The `fuchsia.net.filter/Action.Drop` action.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net filter create rule drop
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+###### jump {#ffx_net_filter_create_rule_jump}
+
+The `fuchsia.net.filter/Action.Jump` action.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net filter create rule jump target
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+###### redirect {#ffx_net_filter_create_rule_redirect}
+
+The `fuchsia.net.filter/Action.Redirect` action. The destination port range to which to redirect the packet is optional, but --min-dst-port and --max-dst-port must either both be specified, or neither.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net filter create rule redirect [--min-dst-port <min-dst-port>] [--max-dst-port <max-dst-port>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--min-dst-port</nobr> | the minimum destination port used to rewrite the packet (optional)
+| <nobr>--max-dst-port</nobr> | the maximum destination port used to rewrite the packet (optional)
+
+
+
+
+
+
+
+
+
+
+###### return {#ffx_net_filter_create_rule_return}
+
+The `fuchsia.net.filter/Action.Return` action.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net filter create rule return
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+###### tproxy {#ffx_net_filter_create_rule_tproxy}
+
+The `fuchsia.net.filter/Action.TransparentProxy` action. Both --addr and --port are optional, but at least one must be specified.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net filter create rule tproxy [--addr <addr>] [--port <port>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--addr</nobr> | the bound address of the local socket to redirect the packet to (optional)
+| <nobr>--port</nobr> | the bound port of the local socket to redirect the packet to (optional, must be nonzero)
+
+
 
 
 
@@ -6787,6 +7055,111 @@ Usage:  ffx net filter list
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+#### remove {#ffx_net_filter_remove}
+
+A command to remove existing filtering resources
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net filter remove --controller <controller> [--idempotent] [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--controller</nobr> | the name of the controller that owns the resource
+| <nobr>--idempotent</nobr> | whether the resource removal should be idempotent, i.e. succeed even if the resource does not exist
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [namespace](#ffx_net_filter_remove_namespace) | A command to identify a filtering namespace
+| [routine](#ffx_net_filter_remove_routine) | A command to identify a filtering routine
+| [rule](#ffx_net_filter_remove_rule) | A command to identify a filtering rule
+
+
+
+
+
+
+
+
+##### namespace {#ffx_net_filter_remove_namespace}
+
+A command to identify a filtering namespace
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net filter remove namespace --name <name>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--name</nobr> | the name of the namespace
+
+
+
+
+
+
+
+
+
+
+##### routine {#ffx_net_filter_remove_routine}
+
+A command to identify a filtering routine
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net filter remove routine --namespace <namespace> --name <name>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--namespace</nobr> | the namespace that contains the routine
+| <nobr>--name</nobr> | the name of the routine
+
+
+
+
+
+
+
+
+
+
+##### rule {#ffx_net_filter_remove_rule}
+
+A command to identify a filtering rule
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net filter remove rule --namespace <namespace> --routine <routine> --index <index>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--namespace</nobr> | the namespace that contains the rule
+| <nobr>--routine</nobr> | the routine that contains the rule
+| <nobr>--index</nobr> | the index of the rule
 
 
 
