@@ -243,71 +243,71 @@ toc:
       path: /reference/assembly/ProductInfoConfig
     - title: packages
       path: /reference/assembly/ProductPackagesConfig
-- title: AudioCoreConfig
-  path: /reference/assembly/AudioCoreConfig
-- title: ComponentInitialInterest
-  path: /reference/assembly/ComponentInitialInterest
-- title: HfpConfig
-  path: /reference/assembly/HfpConfig
 - title: TeeClient
   path: /reference/assembly/TeeClient
-- title: BluetoothProfilesConfig
-  path: /reference/assembly/BluetoothProfilesConfig
-- title: HfpAudioGatewayFeature
-  path: /reference/assembly/HfpAudioGatewayFeature
-- title: TeeClientFeatures
-  path: /reference/assembly/TeeClientFeatures
-- title: BluetoothCoreConfig
-  path: /reference/assembly/BluetoothCoreConfig
-- title: BlobFvmVolumeConfig
-  path: /reference/assembly/BlobFvmVolumeConfig
-- title: BlobfsLayout
-  path: /reference/assembly/BlobfsLayout
-- title: ProductConfigData
-  path: /reference/assembly/ProductConfigData
 - title: WlanRoamingMode
   path: /reference/assembly/WlanRoamingMode
-- title: A2dpConfig
-  path: /reference/assembly/A2dpConfig
-- title: PolicyConfig
-  path: /reference/assembly/PolicyConfig
-- title: MapConfig
-  path: /reference/assembly/MapConfig
-- title: Snoop
-  path: /reference/assembly/Snoop
-- title: OtaConfigs
-  path: /reference/assembly/OtaConfigs
 - title: ArchivistPipeline
   path: /reference/assembly/ArchivistPipeline
-- title: FvmVolumeConfig
-  path: /reference/assembly/FvmVolumeConfig
-- title: HfpCodecId
-  path: /reference/assembly/HfpCodecId
-- title: PipelineType
-  path: /reference/assembly/PipelineType
 - title: UsbPeripheralFunction
   path: /reference/assembly/UsbPeripheralFunction
-- title: TrustedApp
-  path: /reference/assembly/TrustedApp
+- title: LogSeverity
+  path: /reference/assembly/LogSeverity
 - title: DataFvmVolumeConfig
   path: /reference/assembly/DataFvmVolumeConfig
 - title: WlanRoamingProfile
   path: /reference/assembly/WlanRoamingProfile
-- title: UrlOrMoniker
-  path: /reference/assembly/UrlOrMoniker
+- title: AudioCoreConfig
+  path: /reference/assembly/AudioCoreConfig
+- title: Snoop
+  path: /reference/assembly/Snoop
+- title: OtaConfigs
+  path: /reference/assembly/OtaConfigs
+- title: HfpConfig
+  path: /reference/assembly/HfpConfig
+- title: A2dpConfig
+  path: /reference/assembly/A2dpConfig
+- title: HfpCodecId
+  path: /reference/assembly/HfpCodecId
+- title: MapConfig
+  path: /reference/assembly/MapConfig
+- title: TrustedApp
+  path: /reference/assembly/TrustedApp
 - title: DriverDetails
   path: /reference/assembly/DriverDetails
-- title: ProductPackageDetails
-  path: /reference/assembly/ProductPackageDetails
-- title: LogSeverity
-  path: /reference/assembly/LogSeverity
-- title: AvrcpConfig
-  path: /reference/assembly/AvrcpConfig
+- title: ComponentInitialInterest
+  path: /reference/assembly/ComponentInitialInterest
+- title: BlobfsLayout
+  path: /reference/assembly/BlobfsLayout
 - title: OOMRebootTimeout
   path: /reference/assembly/OOMRebootTimeout
+- title: ProductConfigData
+  path: /reference/assembly/ProductConfigData
+- title: BluetoothProfilesConfig
+  path: /reference/assembly/BluetoothProfilesConfig
+- title: AvrcpConfig
+  path: /reference/assembly/AvrcpConfig
 - title: InputDeviceType
   path: /reference/assembly/InputDeviceType
-- title: ReservedFvmVolumeConfig
-  path: /reference/assembly/ReservedFvmVolumeConfig
+- title: BlobFvmVolumeConfig
+  path: /reference/assembly/BlobFvmVolumeConfig
 - title: DataFilesystemFormat
   path: /reference/assembly/DataFilesystemFormat
+- title: PolicyConfig
+  path: /reference/assembly/PolicyConfig
+- title: BluetoothCoreConfig
+  path: /reference/assembly/BluetoothCoreConfig
+- title: ProductPackageDetails
+  path: /reference/assembly/ProductPackageDetails
+- title: HfpAudioGatewayFeature
+  path: /reference/assembly/HfpAudioGatewayFeature
+- title: UrlOrMoniker
+  path: /reference/assembly/UrlOrMoniker
+- title: PipelineType
+  path: /reference/assembly/PipelineType
+- title: FvmVolumeConfig
+  path: /reference/assembly/FvmVolumeConfig
+- title: TeeClientFeatures
+  path: /reference/assembly/TeeClientFeatures
+- title: ReservedFvmVolumeConfig
+  path: /reference/assembly/ReservedFvmVolumeConfig
