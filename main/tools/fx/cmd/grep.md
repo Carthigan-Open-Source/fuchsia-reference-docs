@@ -15,6 +15,7 @@ Narrow your search to specific file types:
   go: Go source files
   dart: Dart source files
   fidl: FIDL source files
+  proto: protobuf source files
   service, config: Services configuration files
   cm, manifest: Component manifest files
   gn: GN build files
