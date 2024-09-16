@@ -753,7 +753,7 @@ compatible with overnet.</p>
 </table>
 
 ## RouteValidator {#RouteValidator}
-*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=92)*
+*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=112)*
 
 
 ### Route {#RouteValidator.Route}
@@ -1272,7 +1272,7 @@ is exited we expect the system will reboot.</p>
 </table>
 
 ### RouteTarget  {#RouteTarget data-text="RouteTarget"}
-*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=69)*
+*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=89)*
 <p>A capability in a target component to route to the source.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
@@ -1301,7 +1301,7 @@ from it.</p>
 </table>
 
 ### RouteValidator_Route_Response  {#RouteValidator_Route_Response data-text="RouteValidator_Route_Response"}
-*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=127)*
+*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=147)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1316,7 +1316,7 @@ from it.</p>
 </table>
 
 ### RouteValidator_Validate_Response  {#RouteValidator_Validate_Response data-text="RouteValidator_Validate_Response"}
-*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=102)*
+*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=122)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1874,10 +1874,42 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### RouteOutcome [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RouteOutcome data-text="RouteOutcome"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=58)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="RouteOutcome.SUCCESS">
+<td><h3 id="RouteOutcome.SUCCESS" class="add-link hide-from-toc">SUCCESS</h3></td>
+            <td><code>1</code></td>
+            <td><p>Routing succeeded and returned a capability.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="RouteOutcome.VOID">
+<td><h3 id="RouteOutcome.VOID" class="add-link hide-from-toc">VOID</h3></td>
+            <td><code>2</code></td>
+            <td><p>Routing terminated in a <code>void</code> source. This is a form of success but it's exposed as
+its own state so tooling can report it.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="RouteOutcome.FAILED">
+<td><h3 id="RouteOutcome.FAILED" class="add-link hide-from-toc">FAILED</h3></td>
+            <td><code>3</code></td>
+            <td><p>Routing failed. This will be the state iff <code>RouteReport.error</code> is set.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+</table>
+
 ### RouteValidatorError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RouteValidatorError data-text="RouteValidatorError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=80)*
+*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=100)*
 <p>Errors for RouteValidator</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
@@ -2265,12 +2297,22 @@ This field is not present if routing succeeded.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
+        <tr id="RouteReport.outcome">
+<td><h3 id="RouteReport.outcome" class="add-link hide-from-toc">7</h3></td>
+            <td><code>outcome</code></td>
+            <td>
+                <code><a class='link' href='#RouteOutcome'>RouteOutcome</a></code>
+            </td>
+            <td><p>The overall outcome of routing.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### ServiceInstance  {#ServiceInstance data-text="ServiceInstance"}
 
 
-*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=55)*
+*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=75)*
 <p>Metadata about a service instance.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
@@ -2725,7 +2767,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### RouteValidator_Route_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RouteValidator_Route_Result data-text="RouteValidator_Route_Result"}
-*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=127)*
+*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=147)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RouteValidator_Route_Result.response">
@@ -2747,7 +2789,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### RouteValidator_Validate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RouteValidator_Validate_Result data-text="RouteValidator_Validate_Result"}
-*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=102)*
+*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=122)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RouteValidator_Validate_Result.response">
