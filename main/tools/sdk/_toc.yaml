@@ -1,41 +1,41 @@
 toc:
-- title: bootserver
-  path: "/reference/tools/sdk/bootserver.md"
-- title: fidlcat
-  path: "/reference/tools/sdk/fidlcat.md"
-- title: fidlgen_rust
-  path: "/reference/tools/sdk/fidlgen_rust.md"
-- title: blobfs-compression
-  path: "/reference/tools/sdk/blobfs-compression.md"
-- title: symbolizer
-  path: "/reference/tools/sdk/symbolizer.md"
-- title: cmc
-  path: "/reference/tools/sdk/cmc.md"
-- title: zxdb
-  path: "/reference/tools/sdk/zxdb.md"
-- title: zbi
-  path: "/reference/tools/sdk/zbi.md"
 - title: Ffx
   path: "/reference/tools/sdk/ffx.md"
-- title: fidl-format
-  path: "/reference/tools/sdk/fidl-format.md"
+- title: fserve
+  path: "/reference/tools/sdk/fserve.md"
 - title: fidlc
   path: "/reference/tools/sdk/fidlc.md"
-- title: fidlgen_hlcpp
-  path: "/reference/tools/sdk/fidlgen_hlcpp.md"
+- title: cmc
+  path: "/reference/tools/sdk/cmc.md"
 - title: funnel
   path: "/reference/tools/sdk/funnel.md"
-- title: configc
-  path: "/reference/tools/sdk/configc.md"
-- title: minfs
-  path: "/reference/tools/sdk/minfs.md"
-- title: fssh
-  path: "/reference/tools/sdk/fssh.md"
 - title: pm
   path: "/reference/tools/sdk/pm.md"
 - title: fidlgen_cpp
   path: "/reference/tools/sdk/fidlgen_cpp.md"
+- title: blobfs-compression
+  path: "/reference/tools/sdk/blobfs-compression.md"
+- title: fidlgen_hlcpp
+  path: "/reference/tools/sdk/fidlgen_hlcpp.md"
+- title: symbolizer
+  path: "/reference/tools/sdk/symbolizer.md"
+- title: minfs
+  path: "/reference/tools/sdk/minfs.md"
+- title: zbi
+  path: "/reference/tools/sdk/zbi.md"
+- title: fssh
+  path: "/reference/tools/sdk/fssh.md"
+- title: configc
+  path: "/reference/tools/sdk/configc.md"
+- title: bootserver
+  path: "/reference/tools/sdk/bootserver.md"
+- title: fidlgen_rust
+  path: "/reference/tools/sdk/fidlgen_rust.md"
+- title: zxdb
+  path: "/reference/tools/sdk/zxdb.md"
+- title: fidlcat
+  path: "/reference/tools/sdk/fidlcat.md"
 - title: fpublish
   path: "/reference/tools/sdk/fpublish.md"
-- title: fserve
-  path: "/reference/tools/sdk/fserve.md"
+- title: fidl-format
+  path: "/reference/tools/sdk/fidl-format.md"
