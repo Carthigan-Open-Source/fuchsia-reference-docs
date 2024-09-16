@@ -17,7 +17,9 @@ Narrow your search to specific file types:
   fidl: FIDL source files
   service, config: Services configuration files
   cm, manifest: Component manifest files
-  gn, build: GN build files
+  gn: GN build files
+  bzl: Bazel build files
+  build: GN and Bazel build files
   md, doc: Documentation source files
 
 The following example searches both C++ and Python files for 'tcgetattr':
