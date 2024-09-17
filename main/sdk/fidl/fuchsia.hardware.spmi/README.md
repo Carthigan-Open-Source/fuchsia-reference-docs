@@ -186,6 +186,34 @@ The client may retry the operation after a NACK was sent for instance due to a p
 
 ## **TABLES**
 
+### ControllerInfo  {#ControllerInfo data-text="ControllerInfo"}
+
+
+*Defined in [fuchsia.hardware.spmi/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/metadata.fidl;l=32)*
+<p>'SPMI'</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ControllerInfo.id">
+<td><h3 id="ControllerInfo.id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Board-specific controller ID. Optional.</p>
+</td>
+        </tr>
+        <tr id="ControllerInfo.targets">
+<td><h3 id="ControllerInfo.targets" class="add-link hide-from-toc">2</h3></td>
+            <td><code>targets</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#TargetInfo'>TargetInfo</a>&gt;[16]</code>
+            </td>
+            <td><p>SPMI target devices on this bus. Optional.</p>
+</td>
+        </tr>
+</table>
+
 ### Device_GetProperties_Response  {#Device_GetProperties_Response data-text="Device_GetProperties_Response"}
 
 
@@ -213,6 +241,80 @@ Up to 16 secondaries are identifed with an id from 0 to 15 inclusive.</p>
             <td><p>User friendly string for the device name. If not set, the device name is unknown.
 If included, this string must be non-empty.</p>
 <p>Optional.</p>
+</td>
+        </tr>
+</table>
+
+### SubTargetInfo  {#SubTargetInfo data-text="SubTargetInfo"}
+
+
+*Defined in [fuchsia.hardware.spmi/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/metadata.fidl;l=10)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SubTargetInfo.address">
+<td><h3 id="SubTargetInfo.address" class="add-link hide-from-toc">1</h3></td>
+            <td><code>address</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>The SPMI base register address. Accesses to this sub-target will be restricted to the range
+[0, <code>size</code>) and offset by <code>address</code>. Required.</p>
+</td>
+        </tr>
+        <tr id="SubTargetInfo.size">
+<td><h3 id="SubTargetInfo.size" class="add-link hide-from-toc">2</h3></td>
+            <td><code>size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The size of the SPMI register region accessible to this sub-target. The sum of <code>address</code> and
+<code>size</code> must be less than or equal to 65536. Required.</p>
+</td>
+        </tr>
+        <tr id="SubTargetInfo.name">
+<td><h3 id="SubTargetInfo.name" class="add-link hide-from-toc">3</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+            <td><p>The name of this sub-target. Optional.</p>
+</td>
+        </tr>
+</table>
+
+### TargetInfo  {#TargetInfo data-text="TargetInfo"}
+
+
+*Defined in [fuchsia.hardware.spmi/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/metadata.fidl;l=21)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="TargetInfo.id">
+<td><h3 id="TargetInfo.id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>id</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>SPMI target ID in [0, <code>MAX_TARGETS</code>), unique for this controller. Required.</p>
+</td>
+        </tr>
+        <tr id="TargetInfo.sub_targets">
+<td><h3 id="TargetInfo.sub_targets" class="add-link hide-from-toc">2</h3></td>
+            <td><code>sub_targets</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SubTargetInfo'>SubTargetInfo</a>&gt;[65536]</code>
+            </td>
+            <td><p>Sub-target register regions within this target. Optional.</p>
+</td>
+        </tr>
+        <tr id="TargetInfo.name">
+<td><h3 id="TargetInfo.name" class="add-link hide-from-toc">3</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+            <td><p>The name of this target. Optional.</p>
 </td>
         </tr>
 </table>
@@ -308,6 +410,15 @@ If included, this string must be non-empty.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="CONTROLLER_INFO_METADATA_TYPE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/metadata.fidl;l=31">CONTROLLER_INFO_METADATA_TYPE</a></td>
+                <td>
+                    <code>1229803603</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p><code>ControllerInfo</code> is passed to SPMI controller drivers via metadata.</p>
+</td>
+        </tr>
         <tr id="MAX_EXTENDED_LONG_TRANSFER_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=11">MAX_EXTENDED_LONG_TRANSFER_SIZE</a></td>
                 <td>
@@ -325,6 +436,22 @@ If included, this string must be non-empty.</p>
                 <td><code>uint32</code></td>
             <td><p>Maximum length of the SPMI device name.</p>
 </td>
+        </tr>
+        <tr id="MAX_SUB_TARGETS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/metadata.fidl;l=8">MAX_SUB_TARGETS</a></td>
+                <td>
+                    <code>65536</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+        <tr id="MAX_TARGETS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/metadata.fidl;l=7">MAX_TARGETS</a></td>
+                <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
         </tr>
 </table>
 
