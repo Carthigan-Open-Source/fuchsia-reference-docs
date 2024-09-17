@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Context {#Context}
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=241)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=242)*
 <p>Manages browsing state (e.g. LocalStorage, cookies, etc) associated with a set of <a class='link' href='#Frame'>Frame</a>.</p>
 
 
@@ -1144,7 +1144,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
 &lt;EMPTY&gt;
 
 ## FrameHost {#FrameHost}
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=313)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=314)*
 <p>Used by <a class='link' href='#Context'>Context</a> clients to delegate <a class='link' href='#Frame'>Frame</a> hosting capabilities to selected peers.</p>
 
 
@@ -1459,7 +1459,7 @@ the acknowledgement callback is invoked.</p>
 ## **STRUCTS**
 
 ### Context_GetRemoteDebuggingPort_Response  {#Context_GetRemoteDebuggingPort_Response data-text="Context_GetRemoteDebuggingPort_Response"}
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=274)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=275)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1546,7 +1546,7 @@ specified <a class='link' href='#InputTypes'>InputTypes</a>.</p>
 ### AutoplayPolicy [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AutoplayPolicy data-text="AutoplayPolicy"}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=322)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=323)*
 <p>Specifies the policy for automatic (non user-initiated) playback of video and audio content.</p>
 
 <table>
@@ -2027,7 +2027,8 @@ e.g. &quot;/&quot; allows access from all paths.</p>
 <p>The following services are recommended to be present in order to allow CPU scheduling
 profiles to be applied to threads to tune their performance, especially for media rendering.</p>
 <ul>
-<li><a class='link' href='#fuchsia.media.ProfileProvider'>fuchsia.media.ProfileProvider</a></li>
+<li><a class='link' href='#fuchsia.media.ProfileProvider'>fuchsia.media.ProfileProvider</a> (requirement will be removed in 2025)</li>
+<li><a class='link' href='#fuchsia.scheduler.RoleManager'>fuchsia.scheduler.RoleManager</a></li>
 </ul>
 <p>The following services must be present in order to render web content in a Scenic view
 using <a class='link' href='#Frame.CreateView'>Frame.CreateView</a>, <a class='link' href='#Frame.CreateViewWithViewRef'>Frame.CreateViewWithViewRef</a> or <a class='link' href='#Frame.CreateView2'>Frame.CreateView2</a>]:</p>
@@ -2190,7 +2191,7 @@ not exceed the specified size.</p>
 ### CreateFrameParams [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateFrameParams data-text="CreateFrameParams"}
 
 
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=280)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=281)*
 <p>Parameters specifying the configuration for a new <a class='link' href='#Frame'>Frame</a>.</p>
 
 <table>
@@ -2856,7 +2857,7 @@ Requests are allowed by default.</p>
 ## **UNIONS**
 
 ### Context_GetRemoteDebuggingPort_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Context_GetRemoteDebuggingPort_Result data-text="Context_GetRemoteDebuggingPort_Result"}
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=274)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=275)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Context_GetRemoteDebuggingPort_Result.response">
