@@ -2006,64 +2006,6 @@ validity first if the token isn't already known to be (is/was) valid.</p>
 
 &lt;EMPTY&gt;
 
-## DriverConnector {#DriverConnector}
-*Defined in [fuchsia.sysmem/driver_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/driver_connector.fidl;l=26)*
-<p>Once a channel with this interface is established to a driver (typically in
-advance), this interface allows asynchronously sending the server end of an
-Allocator channel which will be served by the driver.</p>
-<p>For now, the only FIDL interface directly served via normal devhost FIDL
-dispatching code by the sysmem driver is this interface.  Other sysmem
-interfaces are served by separate dispatching code primarily because we want
-to be able to establish channels async by sending the server channel toward
-the driver without needing a round-trip open and without managing the channel
-as a file descriptor.</p>
-<p>A secondary current reason tracked by https://fxbug.dev/42108063 is that the current devhost
-dispatching code doesn't permit async processing of requests, which we want
-for proper functioning of at least the BufferCollection interface since
-that interface has requests that don't complete until the devhost has
-constraints from other participants.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 23</span> <span class="fidl-attribute fidl-version">Deprecated: 9</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
-
-
-### Connect {#DriverConnector.Connect}
-
-<p>This one-way message sends in the server end of an Allocator channel.</p>
-<p><code>allocator_request</code> will be served by the sysmem driver (or the channel
-will close).</p>
-
-
-
-#### Request {#DriverConnector.Connect_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>allocator_request</code></td>
-            <td>
-                <code>server_end&lt;<a class='link' href='#Allocator'>Allocator</a>&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
-### SetAuxServiceDirectory {#DriverConnector.SetAuxServiceDirectory}
-
-
-
-
-#### Request {#DriverConnector.SetAuxServiceDirectory_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>service_directory</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ## Node {#Node}
 *Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=27)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 9</span></div>
