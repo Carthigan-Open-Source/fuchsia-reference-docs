@@ -257,6 +257,9 @@ __OPTIONS:__
             depfile for includes
 
             If specified, include paths will be listed here, delimited by newlines.
+    -f, --features <features>...
+            The set of non-standard features to compile with. Only applies to CML files.
+
     -p, --includepath <includepath>...
             base paths for resolving includes \[default: ]
 
