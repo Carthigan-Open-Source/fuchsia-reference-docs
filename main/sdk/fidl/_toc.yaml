@@ -215,6 +215,9 @@ toc:
   - title: fuchsia.hardware.adc
     path: /reference/fidl/fuchsia.hardware.adc
     version_added: "7"
+  - title: fuchsia.hardware.adcimpl
+    path: /reference/fidl/fuchsia.hardware.adcimpl
+    version_added: "HEAD"
   - title: fuchsia.hardware.audio
     path: /reference/fidl/fuchsia.hardware.audio
     version_added: "7"

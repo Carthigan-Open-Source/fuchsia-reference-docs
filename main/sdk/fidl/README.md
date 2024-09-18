@@ -290,6 +290,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.adcimpl/index">fuchsia.hardware.adcimpl</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.audio/index">fuchsia.hardware.audio</a></td>
     <td></td>
 </tr>
