@@ -401,7 +401,19 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.serial/index">fuchsia.hardware.serial</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.serialimpl/index">fuchsia.hardware.serialimpl</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.sharedmemory/index">fuchsia.hardware.sharedmemory</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.spi/index">fuchsia.hardware.spi</a></td>
     <td></td>
 </tr>
 <tr>

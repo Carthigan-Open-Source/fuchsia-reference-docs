@@ -9,6 +9,91 @@
 
 ## **STRUCTS**
 
+### BssDescription  {#BssDescription data-text="BssDescription"}
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=296)*
+<p>Type corresponding to a BSSDescription defined by IEEE Std 802.11-2020 6.3.3.3.2</p>
+<p>This type only includes explicit fields for information frequently required
+from a BSSDescription. All other fields are left in a raw buffer of IEs as
+received in an advertisement from the AP, e.g., from a Beacon or Probe
+Response frame.</p>
+<p>The inclusion of a raw buffer of IEs ensures this type always includes all
+the information an AP advertises, no matter the version of Fuchsia the
+advertisement was received in.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="BssDescription.bssid">
+            <td><code>bssid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="BssDescription.bss_type">
+            <td><code>bss_type</code></td>
+            <td>
+                <code><a class='link' href='#BssType'>BssType</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="BssDescription.beacon_period">
+            <td><code>beacon_period</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="BssDescription.capability_info">
+            <td><code>capability_info</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityInfo'>CapabilityInfo</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="BssDescription.ies">
+            <td><code>ies</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td><p>Buffer of IEs as received in an advertisement. E.g., from a Beacon
+or Probe Response frame.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="BssDescription.channel">
+            <td><code>channel</code></td>
+            <td>
+                <code><a class='link' href='#WlanChannel'>WlanChannel</a></code>
+            </td>
+            <td><p>Channel information for this BSS.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="BssDescription.rssi_dbm">
+            <td><code>rssi_dbm</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td><p>The running average of received signal strength indicator in units of dBm.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="BssDescription.snr_db">
+            <td><code>snr_db</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td><p>The running average of snr in units of dB.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### DataPlaneExtension  {#DataPlaneExtension data-text="DataPlaneExtension"}
 *Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=51)*
 <p>Indicates where the data plane is implemented.
@@ -1221,6 +1306,16 @@ Some parameters are distinctively for Rx only, and some are Tx only.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="CapabilityInfo">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=283">CapabilityInfo</a></td>
+            <td>
+                <code>uint16</code></td>
+            <td><p>Corresponds to the Capability Information field defined by IEEE Std 802.11-2020, 9.4.1.4.
+This contains subfields that indicate support for requested or optional capabilities.</p>
+<p>TODO(https://fxbug.dev/367315525) Consider making this a bitfield.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
         <tr id="WlanSoftmacHardwareCapability">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=209">WlanSoftmacHardwareCapability</a></td>
             <td>

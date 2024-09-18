@@ -293,8 +293,17 @@ toc:
   - title: fuchsia.hardware.sdmmc
     path: /reference/fidl/fuchsia.hardware.sdmmc
     version_added: "HEAD"
+  - title: fuchsia.hardware.serial
+    path: /reference/fidl/fuchsia.hardware.serial
+    version_added: "HEAD"
+  - title: fuchsia.hardware.serialimpl
+    path: /reference/fidl/fuchsia.hardware.serialimpl
+    version_added: "HEAD"
   - title: fuchsia.hardware.sharedmemory
     path: /reference/fidl/fuchsia.hardware.sharedmemory
+    version_added: "HEAD"
+  - title: fuchsia.hardware.spi
+    path: /reference/fidl/fuchsia.hardware.spi
     version_added: "HEAD"
   - title: fuchsia.hardware.spiimpl
     path: /reference/fidl/fuchsia.hardware.spiimpl
