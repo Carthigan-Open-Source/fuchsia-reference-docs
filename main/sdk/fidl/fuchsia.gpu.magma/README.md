@@ -2091,3 +2091,26 @@ often is a bitvector representing whether each performance counter is enabled or
             <td></td>
         </tr>
 </table>
+
+## **SERVICES**
+
+### Service {#Service data-text="Service"}
+
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=549)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="device">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=550">device</a></td>
+            <td>
+                <code>fuchsia.gpu.magma/Device</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+        <tr id="power_element_provider">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=551">power_element_provider</a></td>
+            <td>
+                <code>fuchsia.gpu.magma/PowerElementProvider</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
