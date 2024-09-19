@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.buildinfo/buildinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buildinfo/buildinfo.fidl;l=32)*
+*Defined in [fuchsia.buildinfo/buildinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buildinfo/buildinfo.fidl;l=43)*
 <p>Returns build information about a Fuchsia system.</p>
 
 
@@ -89,6 +89,29 @@ latest_commit_date.</p>
             <td><p>The timestamp of the most recent commit to the integration repository
 (specifically, the &quot;CommitDate&quot; field) formatted in strict ISO 8601 format in
 the UTC timezone. Example: &quot;2019-03-28T15:42:20+00:00&quot;</p>
+</td>
+        </tr>
+        <tr id="BuildInfo.platform_version">
+<td><h3 id="BuildInfo.platform_version" class="add-link hide-from-toc">5</h3></td>
+            <td><code>platform_version</code></td>
+            <td>
+                <code>string[100]</code>
+            </td>
+            <td><p>The version of the Fuchsia platform included in the build.
+Provided by Assembly from platform artifacts.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="BuildInfo.product_version">
+<td><h3 id="BuildInfo.product_version" class="add-link hide-from-toc">6</h3></td>
+            <td><code>product_version</code></td>
+            <td>
+                <code>string[100]</code>
+            </td>
+            <td><p>The product version of this build.
+Provided in Assembly product configuration.
+Defaults to the same value as <code>version</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
 </table>
