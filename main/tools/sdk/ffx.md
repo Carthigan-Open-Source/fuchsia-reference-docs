@@ -9231,7 +9231,7 @@ __Subcommands__ | &nbsp;
 | [list](#ffx_repository_list) | List all repositories
 | [package](#ffx_repository_package) | List the packages inside a repository
 | [publish](#ffx_repository_publish) | Publish packages.
-| [remove](#ffx_repository_remove) | 
+| [remove](#ffx_repository_remove) | Remove repository from deamon server configuration.
 | [serve](#ffx_repository_serve) | serve repositories and product bundles, and register repositories to device
 | [server](#ffx_repository_server) | Inspect and manage the repository server
 
@@ -9650,17 +9650,18 @@ __Options__ | &nbsp;
 
 ### remove {#ffx_repository_remove}
 
-
+Remove repository from deamon server configuration.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx repository remove name
+Usage:  ffx repository remove [--all] [name]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+| <nobr>--all</nobr> | remove all repositories
 
 
 
