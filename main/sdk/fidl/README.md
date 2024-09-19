@@ -900,6 +900,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.wlan.fullmac/index">fuchsia.wlan.fullmac</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.wlan.ieee80211/index">fuchsia.wlan.ieee80211</a></td>
     <td></td>
 </tr>

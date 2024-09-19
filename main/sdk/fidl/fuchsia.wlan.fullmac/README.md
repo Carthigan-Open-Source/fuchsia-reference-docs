@@ -1,0 +1,3852 @@
+<link rel="stylesheet" href="../style.css" />
+
+[TOC]
+# fuchsia.wlan.fullmac
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+## **PROTOCOLS**
+
+## WlanFullmacImpl {#WlanFullmacImpl}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=522)*
+<p>Protocol definition for communication from the platform to the fullmac
+vendor driver.</p>
+
+
+### AssocResp {#WlanFullmacImpl.AssocResp}
+
+
+
+
+#### Request {#WlanFullmacImpl.AssocResp_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImplAssocRespRequest'>WlanFullmacImplAssocRespRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImpl.AssocResp_Response}
+
+&lt;EMPTY&gt;
+
+### AuthResp {#WlanFullmacImpl.AuthResp}
+
+
+
+
+#### Request {#WlanFullmacImpl.AuthResp_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImplAuthRespRequest'>WlanFullmacImplAuthRespRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImpl.AuthResp_Response}
+
+&lt;EMPTY&gt;
+
+### Connect {#WlanFullmacImpl.Connect}
+
+
+
+
+#### Request {#WlanFullmacImpl.Connect_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImplConnectRequest'>WlanFullmacImplConnectRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImpl.Connect_Response}
+
+&lt;EMPTY&gt;
+
+### Deauth {#WlanFullmacImpl.Deauth}
+
+
+
+
+#### Request {#WlanFullmacImpl.Deauth_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImplDeauthRequest'>WlanFullmacImplDeauthRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImpl.Deauth_Response}
+
+&lt;EMPTY&gt;
+
+### DelKeys {#WlanFullmacImpl.DelKeys}
+
+
+
+
+#### Request {#WlanFullmacImpl.DelKeys_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImplDelKeysRequest'>WlanFullmacImplDelKeysRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImpl.DelKeys_Response}
+
+&lt;EMPTY&gt;
+
+### Disassoc {#WlanFullmacImpl.Disassoc}
+
+
+
+
+#### Request {#WlanFullmacImpl.Disassoc_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImplDisassocRequest'>WlanFullmacImplDisassocRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImpl.Disassoc_Response}
+
+&lt;EMPTY&gt;
+
+### EapolTx {#WlanFullmacImpl.EapolTx}
+
+
+
+
+#### Request {#WlanFullmacImpl.EapolTx_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImplEapolTxRequest'>WlanFullmacImplEapolTxRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImpl.EapolTx_Response}
+
+&lt;EMPTY&gt;
+
+### GetIfaceCounterStats {#WlanFullmacImpl.GetIfaceCounterStats}
+
+
+
+
+#### Request {#WlanFullmacImpl.GetIfaceCounterStats_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#WlanFullmacImpl.GetIfaceCounterStats_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImpl_GetIfaceCounterStats_Result'>WlanFullmacImpl_GetIfaceCounterStats_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetIfaceHistogramStats {#WlanFullmacImpl.GetIfaceHistogramStats}
+
+
+
+
+#### Request {#WlanFullmacImpl.GetIfaceHistogramStats_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#WlanFullmacImpl.GetIfaceHistogramStats_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImpl_GetIfaceHistogramStats_Result'>WlanFullmacImpl_GetIfaceHistogramStats_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### OnLinkStateChanged {#WlanFullmacImpl.OnLinkStateChanged}
+
+
+
+
+#### Request {#WlanFullmacImpl.OnLinkStateChanged_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>online</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImpl.OnLinkStateChanged_Response}
+
+&lt;EMPTY&gt;
+
+### Query {#WlanFullmacImpl.Query}
+
+
+
+
+#### Request {#WlanFullmacImpl.Query_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#WlanFullmacImpl.Query_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImpl_Query_Result'>WlanFullmacImpl_Query_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### QueryMacSublayerSupport {#WlanFullmacImpl.QueryMacSublayerSupport}
+
+
+
+
+#### Request {#WlanFullmacImpl.QueryMacSublayerSupport_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#WlanFullmacImpl.QueryMacSublayerSupport_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImpl_QueryMacSublayerSupport_Result'>WlanFullmacImpl_QueryMacSublayerSupport_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### QuerySecuritySupport {#WlanFullmacImpl.QuerySecuritySupport}
+
+
+
+
+#### Request {#WlanFullmacImpl.QuerySecuritySupport_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#WlanFullmacImpl.QuerySecuritySupport_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImpl_QuerySecuritySupport_Result'>WlanFullmacImpl_QuerySecuritySupport_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### QuerySpectrumManagementSupport {#WlanFullmacImpl.QuerySpectrumManagementSupport}
+
+
+
+
+#### Request {#WlanFullmacImpl.QuerySpectrumManagementSupport_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#WlanFullmacImpl.QuerySpectrumManagementSupport_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImpl_QuerySpectrumManagementSupport_Result'>WlanFullmacImpl_QuerySpectrumManagementSupport_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### Reconnect {#WlanFullmacImpl.Reconnect}
+
+
+
+
+#### Request {#WlanFullmacImpl.Reconnect_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImplReconnectRequest'>WlanFullmacImplReconnectRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImpl.Reconnect_Response}
+
+&lt;EMPTY&gt;
+
+### Reset {#WlanFullmacImpl.Reset}
+
+
+
+
+#### Request {#WlanFullmacImpl.Reset_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImplResetRequest'>WlanFullmacImplResetRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImpl.Reset_Response}
+
+&lt;EMPTY&gt;
+
+### SaeFrameTx {#WlanFullmacImpl.SaeFrameTx}
+
+
+
+
+#### Request {#WlanFullmacImpl.SaeFrameTx_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>frame</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacSaeFrame'>WlanFullmacSaeFrame</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImpl.SaeFrameTx_Response}
+
+&lt;EMPTY&gt;
+
+### SaeHandshakeResp {#WlanFullmacImpl.SaeHandshakeResp}
+
+
+
+
+#### Request {#WlanFullmacImpl.SaeHandshakeResp_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacSaeHandshakeResp'>WlanFullmacSaeHandshakeResp</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImpl.SaeHandshakeResp_Response}
+
+&lt;EMPTY&gt;
+
+### SetKeys {#WlanFullmacImpl.SetKeys}
+
+
+
+
+#### Request {#WlanFullmacImpl.SetKeys_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImplSetKeysRequest'>WlanFullmacImplSetKeysRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImpl.SetKeys_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacSetKeysResp'>WlanFullmacSetKeysResp</a></code>
+            </td>
+        </tr>
+</table>
+
+### SetMulticastPromisc {#WlanFullmacImpl.SetMulticastPromisc}
+
+
+
+
+#### Request {#WlanFullmacImpl.SetMulticastPromisc_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>enable</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImpl.SetMulticastPromisc_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImpl_SetMulticastPromisc_Result'>WlanFullmacImpl_SetMulticastPromisc_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### Start {#WlanFullmacImpl.Start}
+
+
+
+
+#### Request {#WlanFullmacImpl.Start_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>ifc</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImplIfc'>WlanFullmacImplIfc</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImpl.Start_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImpl_Start_Result'>WlanFullmacImpl_Start_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### StartBss {#WlanFullmacImpl.StartBss}
+
+
+
+
+#### Request {#WlanFullmacImpl.StartBss_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImplStartBssRequest'>WlanFullmacImplStartBssRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImpl.StartBss_Response}
+
+&lt;EMPTY&gt;
+
+### StartScan {#WlanFullmacImpl.StartScan}
+
+
+
+
+#### Request {#WlanFullmacImpl.StartScan_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImplStartScanRequest'>WlanFullmacImplStartScanRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImpl.StartScan_Response}
+
+&lt;EMPTY&gt;
+
+### Stop {#WlanFullmacImpl.Stop}
+
+
+
+
+#### Request {#WlanFullmacImpl.Stop_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#WlanFullmacImpl.Stop_Response}
+
+&lt;EMPTY&gt;
+
+### StopBss {#WlanFullmacImpl.StopBss}
+
+
+
+
+#### Request {#WlanFullmacImpl.StopBss_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImplStopBssRequest'>WlanFullmacImplStopBssRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImpl.StopBss_Response}
+
+&lt;EMPTY&gt;
+
+### WmmStatusReq {#WlanFullmacImpl.WmmStatusReq}
+
+
+
+
+#### Request {#WlanFullmacImpl.WmmStatusReq_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#WlanFullmacImpl.WmmStatusReq_Response}
+
+&lt;EMPTY&gt;
+
+## WlanFullmacImplIfc {#WlanFullmacImplIfc}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=408)*
+<p>Protocol definition for communication from the fullmac vendor driver to the platform.</p>
+
+
+### AssocInd {#WlanFullmacImplIfc.AssocInd}
+
+
+
+
+#### Request {#WlanFullmacImplIfc.AssocInd_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacAssocInd'>WlanFullmacAssocInd</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.AssocInd_Response}
+
+&lt;EMPTY&gt;
+
+### AuthInd {#WlanFullmacImplIfc.AuthInd}
+
+
+
+
+#### Request {#WlanFullmacImplIfc.AuthInd_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacAuthInd'>WlanFullmacAuthInd</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.AuthInd_Response}
+
+&lt;EMPTY&gt;
+
+### ConnectConf {#WlanFullmacImplIfc.ConnectConf}
+
+
+
+
+#### Request {#WlanFullmacImplIfc.ConnectConf_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacConnectConfirm'>WlanFullmacConnectConfirm</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.ConnectConf_Response}
+
+&lt;EMPTY&gt;
+
+### DeauthConf {#WlanFullmacImplIfc.DeauthConf}
+
+
+
+
+#### Request {#WlanFullmacImplIfc.DeauthConf_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImplIfcDeauthConfRequest'>WlanFullmacImplIfcDeauthConfRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.DeauthConf_Response}
+
+&lt;EMPTY&gt;
+
+### DeauthInd {#WlanFullmacImplIfc.DeauthInd}
+
+
+
+
+#### Request {#WlanFullmacImplIfc.DeauthInd_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>ind</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacDeauthIndication'>WlanFullmacDeauthIndication</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.DeauthInd_Response}
+
+&lt;EMPTY&gt;
+
+### DisassocConf {#WlanFullmacImplIfc.DisassocConf}
+
+
+
+
+#### Request {#WlanFullmacImplIfc.DisassocConf_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacDisassocConfirm'>WlanFullmacDisassocConfirm</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.DisassocConf_Response}
+
+&lt;EMPTY&gt;
+
+### DisassocInd {#WlanFullmacImplIfc.DisassocInd}
+
+
+
+
+#### Request {#WlanFullmacImplIfc.DisassocInd_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>ind</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacDisassocIndication'>WlanFullmacDisassocIndication</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.DisassocInd_Response}
+
+&lt;EMPTY&gt;
+
+### EapolConf {#WlanFullmacImplIfc.EapolConf}
+
+
+
+
+#### Request {#WlanFullmacImplIfc.EapolConf_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacEapolConfirm'>WlanFullmacEapolConfirm</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.EapolConf_Response}
+
+&lt;EMPTY&gt;
+
+### EapolInd {#WlanFullmacImplIfc.EapolInd}
+
+
+
+
+#### Request {#WlanFullmacImplIfc.EapolInd_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>ind</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacEapolIndication'>WlanFullmacEapolIndication</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.EapolInd_Response}
+
+&lt;EMPTY&gt;
+
+### OnChannelSwitch {#WlanFullmacImplIfc.OnChannelSwitch}
+
+
+
+
+#### Request {#WlanFullmacImplIfc.OnChannelSwitch_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>ind</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacChannelSwitchInfo'>WlanFullmacChannelSwitchInfo</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.OnChannelSwitch_Response}
+
+&lt;EMPTY&gt;
+
+### OnPmkAvailable {#WlanFullmacImplIfc.OnPmkAvailable}
+
+
+
+
+#### Request {#WlanFullmacImplIfc.OnPmkAvailable_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacPmkInfo'>WlanFullmacPmkInfo</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.OnPmkAvailable_Response}
+
+&lt;EMPTY&gt;
+
+### OnScanEnd {#WlanFullmacImplIfc.OnScanEnd}
+
+
+
+
+#### Request {#WlanFullmacImplIfc.OnScanEnd_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>end</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacScanEnd'>WlanFullmacScanEnd</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.OnScanEnd_Response}
+
+&lt;EMPTY&gt;
+
+### OnScanResult {#WlanFullmacImplIfc.OnScanResult}
+
+
+
+
+#### Request {#WlanFullmacImplIfc.OnScanResult_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacScanResult'>WlanFullmacScanResult</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.OnScanResult_Response}
+
+&lt;EMPTY&gt;
+
+### OnWmmStatusResp {#WlanFullmacImplIfc.OnWmmStatusResp}
+
+
+
+
+#### Request {#WlanFullmacImplIfc.OnWmmStatusResp_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>wmm_params</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanWmmParameters'>WlanWmmParameters</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.OnWmmStatusResp_Response}
+
+&lt;EMPTY&gt;
+
+### RoamResultInd {#WlanFullmacImplIfc.RoamResultInd}
+
+<p>Report the result of a fullmac-initiated roam attempt.</p>
+
+
+
+#### Request {#WlanFullmacImplIfc.RoamResultInd_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImplIfcRoamResultIndRequest'>WlanFullmacImplIfcRoamResultIndRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.RoamResultInd_Response}
+
+&lt;EMPTY&gt;
+
+### RoamStartInd {#WlanFullmacImplIfc.RoamStartInd}
+
+<p>Report that a fullmac-initiated roam attempt is in progress.
+Fullmac must send this start indication for all roam attempts.</p>
+
+
+
+#### Request {#WlanFullmacImplIfc.RoamStartInd_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImplIfcRoamStartIndRequest'>WlanFullmacImplIfcRoamStartIndRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.RoamStartInd_Response}
+
+&lt;EMPTY&gt;
+
+### SaeFrameRx {#WlanFullmacImplIfc.SaeFrameRx}
+
+
+
+
+#### Request {#WlanFullmacImplIfc.SaeFrameRx_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>frame</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacSaeFrame'>WlanFullmacSaeFrame</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.SaeFrameRx_Response}
+
+&lt;EMPTY&gt;
+
+### SaeHandshakeInd {#WlanFullmacImplIfc.SaeHandshakeInd}
+
+
+
+
+#### Request {#WlanFullmacImplIfc.SaeHandshakeInd_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>ind</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacSaeHandshakeInd'>WlanFullmacSaeHandshakeInd</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.SaeHandshakeInd_Response}
+
+&lt;EMPTY&gt;
+
+### SignalReport {#WlanFullmacImplIfc.SignalReport}
+
+
+
+
+#### Request {#WlanFullmacImplIfc.SignalReport_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>ind</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacSignalReportIndication'>WlanFullmacSignalReportIndication</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.SignalReport_Response}
+
+&lt;EMPTY&gt;
+
+### StartConf {#WlanFullmacImplIfc.StartConf}
+
+
+
+
+#### Request {#WlanFullmacImplIfc.StartConf_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacStartConfirm'>WlanFullmacStartConfirm</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.StartConf_Response}
+
+&lt;EMPTY&gt;
+
+### StopConf {#WlanFullmacImplIfc.StopConf}
+
+
+
+
+#### Request {#WlanFullmacImplIfc.StopConf_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacStopConfirm'>WlanFullmacStopConfirm</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfc.StopConf_Response}
+
+&lt;EMPTY&gt;
+
+## WlanFullmacImplIfcBanjo {#WlanFullmacImplIfcBanjo}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=515)*
+
+
+### AssocInd {#WlanFullmacImplIfcBanjo.AssocInd}
+
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.AssocInd_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacAssocInd'>WlanFullmacAssocInd</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.AssocInd_Response}
+
+&lt;EMPTY&gt;
+
+### AuthInd {#WlanFullmacImplIfcBanjo.AuthInd}
+
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.AuthInd_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacAuthInd'>WlanFullmacAuthInd</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.AuthInd_Response}
+
+&lt;EMPTY&gt;
+
+### ConnectConf {#WlanFullmacImplIfcBanjo.ConnectConf}
+
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.ConnectConf_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacConnectConfirm'>WlanFullmacConnectConfirm</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.ConnectConf_Response}
+
+&lt;EMPTY&gt;
+
+### DeauthConf {#WlanFullmacImplIfcBanjo.DeauthConf}
+
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.DeauthConf_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImplIfcDeauthConfRequest'>WlanFullmacImplIfcDeauthConfRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.DeauthConf_Response}
+
+&lt;EMPTY&gt;
+
+### DeauthInd {#WlanFullmacImplIfcBanjo.DeauthInd}
+
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.DeauthInd_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>ind</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacDeauthIndication'>WlanFullmacDeauthIndication</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.DeauthInd_Response}
+
+&lt;EMPTY&gt;
+
+### DisassocConf {#WlanFullmacImplIfcBanjo.DisassocConf}
+
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.DisassocConf_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacDisassocConfirm'>WlanFullmacDisassocConfirm</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.DisassocConf_Response}
+
+&lt;EMPTY&gt;
+
+### DisassocInd {#WlanFullmacImplIfcBanjo.DisassocInd}
+
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.DisassocInd_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>ind</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacDisassocIndication'>WlanFullmacDisassocIndication</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.DisassocInd_Response}
+
+&lt;EMPTY&gt;
+
+### EapolConf {#WlanFullmacImplIfcBanjo.EapolConf}
+
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.EapolConf_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacEapolConfirm'>WlanFullmacEapolConfirm</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.EapolConf_Response}
+
+&lt;EMPTY&gt;
+
+### EapolInd {#WlanFullmacImplIfcBanjo.EapolInd}
+
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.EapolInd_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>ind</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacEapolIndication'>WlanFullmacEapolIndication</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.EapolInd_Response}
+
+&lt;EMPTY&gt;
+
+### OnChannelSwitch {#WlanFullmacImplIfcBanjo.OnChannelSwitch}
+
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.OnChannelSwitch_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>ind</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacChannelSwitchInfo'>WlanFullmacChannelSwitchInfo</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.OnChannelSwitch_Response}
+
+&lt;EMPTY&gt;
+
+### OnPmkAvailable {#WlanFullmacImplIfcBanjo.OnPmkAvailable}
+
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.OnPmkAvailable_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacPmkInfo'>WlanFullmacPmkInfo</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.OnPmkAvailable_Response}
+
+&lt;EMPTY&gt;
+
+### OnScanEnd {#WlanFullmacImplIfcBanjo.OnScanEnd}
+
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.OnScanEnd_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>end</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacScanEnd'>WlanFullmacScanEnd</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.OnScanEnd_Response}
+
+&lt;EMPTY&gt;
+
+### OnScanResult {#WlanFullmacImplIfcBanjo.OnScanResult}
+
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.OnScanResult_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacScanResult'>WlanFullmacScanResult</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.OnScanResult_Response}
+
+&lt;EMPTY&gt;
+
+### OnWmmStatusResp {#WlanFullmacImplIfcBanjo.OnWmmStatusResp}
+
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.OnWmmStatusResp_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>wmm_params</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanWmmParameters'>WlanWmmParameters</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.OnWmmStatusResp_Response}
+
+&lt;EMPTY&gt;
+
+### RoamResultInd {#WlanFullmacImplIfcBanjo.RoamResultInd}
+
+<p>Report the result of a fullmac-initiated roam attempt.</p>
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.RoamResultInd_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImplIfcRoamResultIndRequest'>WlanFullmacImplIfcRoamResultIndRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.RoamResultInd_Response}
+
+&lt;EMPTY&gt;
+
+### RoamStartInd {#WlanFullmacImplIfcBanjo.RoamStartInd}
+
+<p>Report that a fullmac-initiated roam attempt is in progress.
+Fullmac must send this start indication for all roam attempts.</p>
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.RoamStartInd_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImplIfcRoamStartIndRequest'>WlanFullmacImplIfcRoamStartIndRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.RoamStartInd_Response}
+
+&lt;EMPTY&gt;
+
+### SaeFrameRx {#WlanFullmacImplIfcBanjo.SaeFrameRx}
+
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.SaeFrameRx_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>frame</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacSaeFrame'>WlanFullmacSaeFrame</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.SaeFrameRx_Response}
+
+&lt;EMPTY&gt;
+
+### SaeHandshakeInd {#WlanFullmacImplIfcBanjo.SaeHandshakeInd}
+
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.SaeHandshakeInd_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>ind</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacSaeHandshakeInd'>WlanFullmacSaeHandshakeInd</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.SaeHandshakeInd_Response}
+
+&lt;EMPTY&gt;
+
+### SignalReport {#WlanFullmacImplIfcBanjo.SignalReport}
+
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.SignalReport_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>ind</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacSignalReportIndication'>WlanFullmacSignalReportIndication</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.SignalReport_Response}
+
+&lt;EMPTY&gt;
+
+### StartConf {#WlanFullmacImplIfcBanjo.StartConf}
+
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.StartConf_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacStartConfirm'>WlanFullmacStartConfirm</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.StartConf_Response}
+
+&lt;EMPTY&gt;
+
+### StopConf {#WlanFullmacImplIfcBanjo.StopConf}
+
+
+
+
+#### Request {#WlanFullmacImplIfcBanjo.StopConf_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacStopConfirm'>WlanFullmacStopConfirm</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImplIfcBanjo.StopConf_Response}
+
+&lt;EMPTY&gt;
+
+
+## **STRUCTS**
+
+### WlanFullmacAntennaId  {#WlanFullmacAntennaId data-text="WlanFullmacAntennaId"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=269)*
+<p>Identifier for antenna.</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacAntennaId.freq">
+            <td><code>freq</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacAntennaFreq'>WlanFullmacAntennaFreq</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacAntennaId.index">
+            <td><code>index</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>0 indexed antenna number of freq.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacAssocInd  {#WlanFullmacAssocInd data-text="WlanFullmacAssocInd"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=32)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacAssocInd.peer_sta_address">
+            <td><code>peer_sta_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacAssocInd.listen_interval">
+            <td><code>listen_interval</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacAssocInd.ssid">
+            <td><code>ssid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#CSsid'>CSsid</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacAssocInd.rsne">
+            <td><code>rsne</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[257]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacAssocInd.vendor_ie">
+            <td><code>vendor_ie</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[514]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacAuthInd  {#WlanFullmacAuthInd data-text="WlanFullmacAuthInd"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=27)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacAuthInd.peer_sta_address">
+            <td><code>peer_sta_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacAuthInd.auth_type">
+            <td><code>auth_type</code></td>
+            <td>
+                <code><a class='link' href='#WlanAuthType'>WlanAuthType</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacBandCapability  {#WlanFullmacBandCapability data-text="WlanFullmacBandCapability"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=190)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacBandCapability.band">
+            <td><code>band</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanBand'>WlanBand</a></code>
+            </td>
+            <td><p>The values of this struct apply to the band indicated in this field.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacBandCapability.basic_rate_count">
+            <td><code>basic_rate_count</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Basic rates supported in units of 500 kbit/s (as defined in
+IEEE Std 802.11-2016, 9.4.2.3), e.g., 0x02 represents 1 Mbps.
+The value returned by this type indicates all the non-HT rates
+the device supports transmitting and receiving.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacBandCapability.basic_rate_list">
+            <td><code>basic_rate_list</code></td>
+            <td>
+                <code>uint8[12]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacBandCapability.ht_supported">
+            <td><code>ht_supported</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If the device supports the HT PHY mode in this band, then ht_supported is
+set to true, and the value in ht_caps indicates the capabilities. Otherwise,
+ht_supported is set to false.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacBandCapability.ht_caps">
+            <td><code>ht_caps</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#HtCapabilities'>HtCapabilities</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacBandCapability.vht_supported">
+            <td><code>vht_supported</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If the device supports the VHT PHY mode in this band, then vht_supported is
+set to true, and the value in vht_caps indicates the capabilities. Otherwise,
+vht_supported is set to false.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacBandCapability.vht_caps">
+            <td><code>vht_caps</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#VhtCapabilities'>VhtCapabilities</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacBandCapability.operating_channel_count">
+            <td><code>operating_channel_count</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>A list of operating channels considered valid by hardware, in the context of
+regulatory information known to the device driver, at the time of its
+construction during iface creation. In this context, an operating channel
+means a channel which APs may transmit Beacon frames on in the current
+regulatory domain.</p>
+<p>This list should be used to determine efficacy of subsequent requests to
+scan a subset of channels using the iface, or to determine which operating
+channel to use when starting an AP.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacBandCapability.operating_channel_list">
+            <td><code>operating_channel_list</code></td>
+            <td>
+                <code>uint8[256]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacChannelSwitchInfo  {#WlanFullmacChannelSwitchInfo data-text="WlanFullmacChannelSwitchInfo"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=397)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacChannelSwitchInfo.new_channel">
+            <td><code>new_channel</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacConnectConfirm  {#WlanFullmacConnectConfirm data-text="WlanFullmacConnectConfirm"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=90)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacConnectConfirm.peer_sta_address">
+            <td><code>peer_sta_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacConnectConfirm.result_code">
+            <td><code>result_code</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#StatusCode'>StatusCode</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacConnectConfirm.association_id">
+            <td><code>association_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacConnectConfirm.association_ies">
+            <td><code>association_ies</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacDeauthIndication  {#WlanFullmacDeauthIndication data-text="WlanFullmacDeauthIndication"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=108)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacDeauthIndication.peer_sta_address">
+            <td><code>peer_sta_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacDeauthIndication.reason_code">
+            <td><code>reason_code</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#ReasonCode'>ReasonCode</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacDeauthIndication.locally_initiated">
+            <td><code>locally_initiated</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>locally_initiated is true if deauth is initiated from the device,
+and is false if it's initiated remotely (e.g. due to deauth frame)</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacDisassocConfirm  {#WlanFullmacDisassocConfirm data-text="WlanFullmacDisassocConfirm"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=129)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacDisassocConfirm.status">
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacDisassocIndication  {#WlanFullmacDisassocIndication data-text="WlanFullmacDisassocIndication"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=133)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacDisassocIndication.peer_sta_address">
+            <td><code>peer_sta_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacDisassocIndication.reason_code">
+            <td><code>reason_code</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#ReasonCode'>ReasonCode</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacDisassocIndication.locally_initiated">
+            <td><code>locally_initiated</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>locally_initiated is true if diassoc is initiated from the device,
+and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacEapolConfirm  {#WlanFullmacEapolConfirm data-text="WlanFullmacEapolConfirm"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=167)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacEapolConfirm.result_code">
+            <td><code>result_code</code></td>
+            <td>
+                <code><a class='link' href='#WlanEapolResult'>WlanEapolResult</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacEapolConfirm.dst_addr">
+            <td><code>dst_addr</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td><p>This value corresponds to the dst_addr in the EapolTxRequest we're confirming.
+IEEE 802.11-2016 does not include this field, but we need it to disambiguate
+if multiple EAPoL handshakes are ongoing.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacEapolIndication  {#WlanFullmacEapolIndication data-text="WlanFullmacEapolIndication"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=180)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacEapolIndication.src_addr">
+            <td><code>src_addr</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacEapolIndication.dst_addr">
+            <td><code>dst_addr</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacEapolIndication.data">
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacHistBucket  {#WlanFullmacHistBucket data-text="WlanFullmacHistBucket"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=240)*
+<p>Histogram bucket.</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacHistBucket.bucket_index">
+            <td><code>bucket_index</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Index into a lookup table for each histogram type. The lookup table for each type is
+described below in the comments for each type.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacHistBucket.num_samples">
+            <td><code>num_samples</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The count of samples in the bucket.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacIfaceCounterStats  {#WlanFullmacIfaceCounterStats data-text="WlanFullmacIfaceCounterStats"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=375)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacIfaceCounterStats.rx_unicast_total">
+            <td><code>rx_unicast_total</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacIfaceCounterStats.rx_unicast_drop">
+            <td><code>rx_unicast_drop</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacIfaceCounterStats.rx_multicast">
+            <td><code>rx_multicast</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacIfaceCounterStats.tx_total">
+            <td><code>tx_total</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacIfaceCounterStats.tx_drop">
+            <td><code>tx_drop</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacImpl_GetIfaceCounterStats_Response  {#WlanFullmacImpl_GetIfaceCounterStats_Response data-text="WlanFullmacImpl_GetIfaceCounterStats_Response"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=643)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacImpl_GetIfaceCounterStats_Response.stats">
+            <td><code>stats</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacIfaceCounterStats'>WlanFullmacIfaceCounterStats</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacImpl_GetIfaceHistogramStats_Response  {#WlanFullmacImpl_GetIfaceHistogramStats_Response data-text="WlanFullmacImpl_GetIfaceHistogramStats_Response"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=646)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacImpl_GetIfaceHistogramStats_Response.stats">
+            <td><code>stats</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacIfaceHistogramStats'>WlanFullmacIfaceHistogramStats</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacImpl_QueryMacSublayerSupport_Response  {#WlanFullmacImpl_QueryMacSublayerSupport_Response data-text="WlanFullmacImpl_QueryMacSublayerSupport_Response"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=536)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacImpl_QueryMacSublayerSupport_Response.resp">
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#MacSublayerSupport'>MacSublayerSupport</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacImpl_QuerySecuritySupport_Response  {#WlanFullmacImpl_QuerySecuritySupport_Response data-text="WlanFullmacImpl_QuerySecuritySupport_Response"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=539)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacImpl_QuerySecuritySupport_Response.resp">
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#SecuritySupport'>SecuritySupport</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacImpl_QuerySpectrumManagementSupport_Response  {#WlanFullmacImpl_QuerySpectrumManagementSupport_Response data-text="WlanFullmacImpl_QuerySpectrumManagementSupport_Response"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=542)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacImpl_QuerySpectrumManagementSupport_Response.resp">
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#SpectrumManagementSupport'>SpectrumManagementSupport</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacImpl_Query_Response  {#WlanFullmacImpl_Query_Response data-text="WlanFullmacImpl_Query_Response"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=533)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacImpl_Query_Response.info">
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacQueryInfo'>WlanFullmacQueryInfo</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacImpl_SetMulticastPromisc_Response  {#WlanFullmacImpl_SetMulticastPromisc_Response data-text="WlanFullmacImpl_SetMulticastPromisc_Response"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=660)*
+
+&lt;EMPTY&gt;
+
+### WlanFullmacImpl_Start_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WlanFullmacImpl_Start_Response data-text="WlanFullmacImpl_Start_Response"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=527)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacImpl_Start_Response.sme_channel">
+            <td><code>sme_channel</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacNoiseFloorHistogram  {#WlanFullmacNoiseFloorHistogram data-text="WlanFullmacNoiseFloorHistogram"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=283)*
+<p>Histogram for noise floor samples.</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacNoiseFloorHistogram.hist_scope">
+            <td><code>hist_scope</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacHistScope'>WlanFullmacHistScope</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacNoiseFloorHistogram.antenna_id">
+            <td><code>antenna_id</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacAntennaId'>WlanFullmacAntennaId</a></code>
+            </td>
+            <td><p>If hist_scope is PER_ANTENNA, antenna_id must be provided.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacNoiseFloorHistogram.noise_floor_samples">
+            <td><code>noise_floor_samples</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#WlanFullmacHistBucket'>WlanFullmacHistBucket</a>&gt;[255]</code>
+            </td>
+            <td><p>Sparse histogram of noise floor of current channel in dBm. Each sample's bucket_index is an
+index into this list of dBm values: [-255, -254, ... -1]. For example, if
+noise_floor_samples contains a WlanFullmacHistBucket with bucket_index = 165 and num_samples =
+50, that means there were 50 frames counted that had a noise floor of -90 dBm.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacNoiseFloorHistogram.invalid_samples">
+            <td><code>invalid_samples</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Count of invalid samples encountered, if any.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacPmkInfo  {#WlanFullmacPmkInfo data-text="WlanFullmacPmkInfo"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=401)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacPmkInfo.pmk">
+            <td><code>pmk</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacPmkInfo.pmkid">
+            <td><code>pmkid</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacQueryInfo  {#WlanFullmacQueryInfo data-text="WlanFullmacQueryInfo"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=226)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacQueryInfo.sta_addr">
+            <td><code>sta_addr</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacQueryInfo.role">
+            <td><code>role</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanMacRole'>WlanMacRole</a></code>
+            </td>
+            <td><p>WLAN_MAC_ROLE_*</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacQueryInfo.band_cap_list">
+            <td><code>band_cap_list</code></td>
+            <td>
+                <code>[16]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacQueryInfo.band_cap_count">
+            <td><code>band_cap_count</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacRssiHistogram  {#WlanFullmacRssiHistogram data-text="WlanFullmacRssiHistogram"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=331)*
+<p>Histogram for received signal strength indicator (RSSI).</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacRssiHistogram.hist_scope">
+            <td><code>hist_scope</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacHistScope'>WlanFullmacHistScope</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacRssiHistogram.antenna_id">
+            <td><code>antenna_id</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacAntennaId'>WlanFullmacAntennaId</a></code>
+            </td>
+            <td><p>If hist_scope is PER_ANTENNA, antenna_id must be provided.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacRssiHistogram.rssi_samples">
+            <td><code>rssi_samples</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#WlanFullmacHistBucket'>WlanFullmacHistBucket</a>&gt;[255]</code>
+            </td>
+            <td><p>Sparse histogram of RSSI of AP in dBm. Each sample's bucket_index is an index
+into this list of dBm values: [-255, -254, ... -1]. For example, if rssi_samples
+contains a WlanFullmacHistBucket with bucket_index = 225 and num_samples = 50, that means
+there were 50 frames counted that had a signal level of -30 dBm.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacRssiHistogram.invalid_samples">
+            <td><code>invalid_samples</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Count of invalid samples encountered, if any.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacRssiStats  {#WlanFullmacRssiStats data-text="WlanFullmacRssiStats"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=234)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacRssiStats.hist">
+            <td><code>hist</code></td>
+            <td>
+                <code>vector&lt;uint64&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacRxRateIndexHistogram  {#WlanFullmacRxRateIndexHistogram data-text="WlanFullmacRxRateIndexHistogram"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=297)*
+<p>Histogram for received data rate.</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacRxRateIndexHistogram.hist_scope">
+            <td><code>hist_scope</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacHistScope'>WlanFullmacHistScope</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacRxRateIndexHistogram.antenna_id">
+            <td><code>antenna_id</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacAntennaId'>WlanFullmacAntennaId</a></code>
+            </td>
+            <td><p>If hist_scope is PER_ANTENNA, antenna_id must be provided.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacRxRateIndexHistogram.rx_rate_index_samples">
+            <td><code>rx_rate_index_samples</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#WlanFullmacHistBucket'>WlanFullmacHistBucket</a>&gt;[196]</code>
+            </td>
+            <td><p>Sparse histogram of count of received frames for each rate. Each sample's bucket_index is an
+index into this lookup table:
+0-3: B-MCS 0-3
+4-11: G-MCS 0-7
+12-27: N-MCS 0-15 (BW20)
+28-43: N-MCS 0-15 (BW40)
+44-59: N-MCS 0-15 (BW20:SGI)
+60-75: N-MCS 0-15 (BW40:SGI)
+76-85: AC-MCS 0-9 (VHT:BW20:NSS1)
+86-95: AC-MCS 0-9 (VHT:BW20:NSS2)
+96-105: AC-MCS 0-9 (VHT:BW40:NSS1)
+106-115: AC-MCS 0-9 (VHT:BW40:NSS2)
+116-125: AC-MCS 0-9 (VHT:BW80:NSS1)
+126-135: AC-MCS 0-9 (VHT:BW80:NSS2)
+136-145: AC-MCS 0-9 (VHT:BW20:NSS1:SGI)
+146-155: AC-MCS 0-9 (VHT:BW20:NSS2:SGI)
+156-165: AC-MCS 0-9 (VHT:BW40:NSS1:SGI)
+166-175: AC-MCS 0-9 (VHT:BW40:NSS2:SGI)
+176-185: AC-MCS 0-9 (VHT:BW80:NSS1:SGI)
+186-195: AC-MCS 0-9 (VHT:BW80:NSS2:SGI)</p>
+<p>For example, if rx_rate_index_samples contains a WlanFullmacHistBucket with bucket_index = 75
+and num_samples = 50, that means there were 50 frames counted that had a rate corresponding
+to N-MCS 15 (BW40:SGI).</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacRxRateIndexHistogram.invalid_samples">
+            <td><code>invalid_samples</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Count of invalid samples encountered, if any.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacSaeFrame  {#WlanFullmacSaeFrame data-text="WlanFullmacSaeFrame"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=61)*
+<p>This struct is sent in both directions, containing the information of SAE authentication
+frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacSaeFrame.peer_sta_address">
+            <td><code>peer_sta_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacSaeFrame.status_code">
+            <td><code>status_code</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#StatusCode'>StatusCode</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacSaeFrame.seq_num">
+            <td><code>seq_num</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacSaeFrame.sae_fields">
+            <td><code>sae_fields</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacSaeHandshakeInd  {#WlanFullmacSaeHandshakeInd data-text="WlanFullmacSaeHandshakeInd"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=186)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacSaeHandshakeInd.peer_sta_address">
+            <td><code>peer_sta_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacSaeHandshakeResp  {#WlanFullmacSaeHandshakeResp data-text="WlanFullmacSaeHandshakeResp"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=54)*
+<p>This struct is sent from SME to wlanif, indicating the result of SAE handshake process.</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacSaeHandshakeResp.peer_sta_address">
+            <td><code>peer_sta_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacSaeHandshakeResp.status_code">
+            <td><code>status_code</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#StatusCode'>StatusCode</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacScanEnd  {#WlanFullmacScanEnd data-text="WlanFullmacScanEnd"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=85)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacScanEnd.txn_id">
+            <td><code>txn_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacScanEnd.code">
+            <td><code>code</code></td>
+            <td>
+                <code><a class='link' href='#WlanScanResult'>WlanScanResult</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacScanResult  {#WlanFullmacScanResult data-text="WlanFullmacScanResult"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=68)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacScanResult.txn_id">
+            <td><code>txn_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacScanResult.timestamp_nanos">
+            <td><code>timestamp_nanos</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacScanResult.bss">
+            <td><code>bss</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#BssDescription'>BssDescription</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacSetKeysResp  {#WlanFullmacSetKeysResp data-text="WlanFullmacSetKeysResp"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=43)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacSetKeysResp.statuslist">
+            <td><code>statuslist</code></td>
+            <td>
+                <code>vector&lt;int32&gt;[4]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacSignalReportIndication  {#WlanFullmacSignalReportIndication data-text="WlanFullmacSignalReportIndication"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=175)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacSignalReportIndication.rssi_dbm">
+            <td><code>rssi_dbm</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacSignalReportIndication.snr_db">
+            <td><code>snr_db</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacSnrHistogram  {#WlanFullmacSnrHistogram data-text="WlanFullmacSnrHistogram"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=345)*
+<p>Histogram for signal to noise ratio (SNR).</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacSnrHistogram.hist_scope">
+            <td><code>hist_scope</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacHistScope'>WlanFullmacHistScope</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacSnrHistogram.antenna_id">
+            <td><code>antenna_id</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacAntennaId'>WlanFullmacAntennaId</a></code>
+            </td>
+            <td><p>If hist_scope is PER_ANTENNA, antenna_id must be provided.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacSnrHistogram.snr_samples">
+            <td><code>snr_samples</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#WlanFullmacHistBucket'>WlanFullmacHistBucket</a>&gt;[256]</code>
+            </td>
+            <td><p>Sparse histogram of signal to noise ratio in dB. Each sample's bucket_index is an index
+into this list of dB values: [0, 1, ... 255]. For example, if snr_samples contains a
+WlanFullmacHistBucket with value = 60 and num_samples = 50, that means there were 50 frames
+counted that had a SNR of 60 dB.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanFullmacSnrHistogram.invalid_samples">
+            <td><code>invalid_samples</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Count of invalid samples encountered, if any.</p>
+</td>
+            <td>0</td>
+        </tr>
+</table>
+
+### WlanFullmacStartConfirm  {#WlanFullmacStartConfirm data-text="WlanFullmacStartConfirm"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=148)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacStartConfirm.result_code">
+            <td><code>result_code</code></td>
+            <td>
+                <code><a class='link' href='#WlanStartResult'>WlanStartResult</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacStopConfirm  {#WlanFullmacStopConfirm data-text="WlanFullmacStopConfirm"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=158)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacStopConfirm.result_code">
+            <td><code>result_code</code></td>
+            <td>
+                <code><a class='link' href='#WlanStopResult'>WlanStopResult</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+## **ENUMS**
+
+### WlanAssocResult [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanAssocResult data-text="WlanAssocResult"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=116)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="WlanAssocResult.SUCCESS">
+<td><h3 id="WlanAssocResult.SUCCESS" class="add-link hide-from-toc">SUCCESS</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanAssocResult.REFUSED_REASON_UNSPECIFIED">
+<td><h3 id="WlanAssocResult.REFUSED_REASON_UNSPECIFIED" class="add-link hide-from-toc">REFUSED_REASON_UNSPECIFIED</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanAssocResult.REFUSED_NOT_AUTHENTICATED">
+<td><h3 id="WlanAssocResult.REFUSED_NOT_AUTHENTICATED" class="add-link hide-from-toc">REFUSED_NOT_AUTHENTICATED</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanAssocResult.REFUSED_CAPABILITIES_MISMATCH">
+<td><h3 id="WlanAssocResult.REFUSED_CAPABILITIES_MISMATCH" class="add-link hide-from-toc">REFUSED_CAPABILITIES_MISMATCH</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanAssocResult.REFUSED_EXTERNAL_REASON">
+<td><h3 id="WlanAssocResult.REFUSED_EXTERNAL_REASON" class="add-link hide-from-toc">REFUSED_EXTERNAL_REASON</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanAssocResult.REFUSED_AP_OUT_OF_MEMORY">
+<td><h3 id="WlanAssocResult.REFUSED_AP_OUT_OF_MEMORY" class="add-link hide-from-toc">REFUSED_AP_OUT_OF_MEMORY</h3></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanAssocResult.REFUSED_BASIC_RATES_MISMATCH">
+<td><h3 id="WlanAssocResult.REFUSED_BASIC_RATES_MISMATCH" class="add-link hide-from-toc">REFUSED_BASIC_RATES_MISMATCH</h3></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanAssocResult.REJECTED_EMERGENCY_SERVICES_NOT_SUPPORTED">
+<td><h3 id="WlanAssocResult.REJECTED_EMERGENCY_SERVICES_NOT_SUPPORTED" class="add-link hide-from-toc">REJECTED_EMERGENCY_SERVICES_NOT_SUPPORTED</h3></td>
+            <td><code>7</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanAssocResult.REFUSED_TEMPORARILY">
+<td><h3 id="WlanAssocResult.REFUSED_TEMPORARILY" class="add-link hide-from-toc">REFUSED_TEMPORARILY</h3></td>
+            <td><code>8</code></td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanAuthResult [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanAuthResult data-text="WlanAuthResult"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=99)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="WlanAuthResult.SUCCESS">
+<td><h3 id="WlanAuthResult.SUCCESS" class="add-link hide-from-toc">SUCCESS</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanAuthResult.REFUSED">
+<td><h3 id="WlanAuthResult.REFUSED" class="add-link hide-from-toc">REFUSED</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanAuthResult.ANTI_CLOGGING_TOKEN_REQUIRED">
+<td><h3 id="WlanAuthResult.ANTI_CLOGGING_TOKEN_REQUIRED" class="add-link hide-from-toc">ANTI_CLOGGING_TOKEN_REQUIRED</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanAuthResult.FINITE_CYCLIC_GROUP_NOT_SUPPORTED">
+<td><h3 id="WlanAuthResult.FINITE_CYCLIC_GROUP_NOT_SUPPORTED" class="add-link hide-from-toc">FINITE_CYCLIC_GROUP_NOT_SUPPORTED</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanAuthResult.REJECTED">
+<td><h3 id="WlanAuthResult.REJECTED" class="add-link hide-from-toc">REJECTED</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanAuthResult.FAILURE_TIMEOUT">
+<td><h3 id="WlanAuthResult.FAILURE_TIMEOUT" class="add-link hide-from-toc">FAILURE_TIMEOUT</h3></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanAuthType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanAuthType data-text="WlanAuthType"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=20)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="WlanAuthType.OPEN_SYSTEM">
+<td><h3 id="WlanAuthType.OPEN_SYSTEM" class="add-link hide-from-toc">OPEN_SYSTEM</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanAuthType.SHARED_KEY">
+<td><h3 id="WlanAuthType.SHARED_KEY" class="add-link hide-from-toc">SHARED_KEY</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanAuthType.FAST_BSS_TRANSITION">
+<td><h3 id="WlanAuthType.FAST_BSS_TRANSITION" class="add-link hide-from-toc">FAST_BSS_TRANSITION</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanAuthType.SAE">
+<td><h3 id="WlanAuthType.SAE" class="add-link hide-from-toc">SAE</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanEapolResult [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanEapolResult data-text="WlanEapolResult"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=162)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="WlanEapolResult.SUCCESS">
+<td><h3 id="WlanEapolResult.SUCCESS" class="add-link hide-from-toc">SUCCESS</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanEapolResult.TRANSMISSION_FAILURE">
+<td><h3 id="WlanEapolResult.TRANSMISSION_FAILURE" class="add-link hide-from-toc">TRANSMISSION_FAILURE</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacAntennaFreq [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanFullmacAntennaFreq data-text="WlanFullmacAntennaFreq"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=261)*
+<p>Antenna frequency.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="WlanFullmacAntennaFreq.ANTENNA_2_G">
+<td><h3 id="WlanFullmacAntennaFreq.ANTENNA_2_G" class="add-link hide-from-toc">ANTENNA_2_G</h3></td>
+            <td><code>1</code></td>
+            <td><p>2.4 GHz.</p>
+</td>
+        </tr>
+        <tr id="WlanFullmacAntennaFreq.ANTENNA_5_G">
+<td><h3 id="WlanFullmacAntennaFreq.ANTENNA_5_G" class="add-link hide-from-toc">ANTENNA_5_G</h3></td>
+            <td><code>2</code></td>
+            <td><p>5 GHz.</p>
+</td>
+        </tr>
+</table>
+
+### WlanFullmacHistScope [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanFullmacHistScope data-text="WlanFullmacHistScope"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=277)*
+<p>The scope of the histogram, e.g. if the histogram contains data for the entire station, or has
+data for just a single antenna.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="WlanFullmacHistScope.STATION">
+<td><h3 id="WlanFullmacHistScope.STATION" class="add-link hide-from-toc">STATION</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacHistScope.PER_ANTENNA">
+<td><h3 id="WlanFullmacHistScope.PER_ANTENNA" class="add-link hide-from-toc">PER_ANTENNA</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanScanResult [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanScanResult data-text="WlanScanResult"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=76)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="WlanScanResult.SUCCESS">
+<td><h3 id="WlanScanResult.SUCCESS" class="add-link hide-from-toc">SUCCESS</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanScanResult.NOT_SUPPORTED">
+<td><h3 id="WlanScanResult.NOT_SUPPORTED" class="add-link hide-from-toc">NOT_SUPPORTED</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanScanResult.INVALID_ARGS">
+<td><h3 id="WlanScanResult.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanScanResult.INTERNAL_ERROR">
+<td><h3 id="WlanScanResult.INTERNAL_ERROR" class="add-link hide-from-toc">INTERNAL_ERROR</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanScanResult.SHOULD_WAIT">
+<td><h3 id="WlanScanResult.SHOULD_WAIT" class="add-link hide-from-toc">SHOULD_WAIT</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanScanResult.CANCELED_BY_DRIVER_OR_FIRMWARE">
+<td><h3 id="WlanScanResult.CANCELED_BY_DRIVER_OR_FIRMWARE" class="add-link hide-from-toc">CANCELED_BY_DRIVER_OR_FIRMWARE</h3></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanScanType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanScanType data-text="WlanScanType"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=11)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="WlanScanType.ACTIVE">
+<td><h3 id="WlanScanType.ACTIVE" class="add-link hide-from-toc">ACTIVE</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanScanType.PASSIVE">
+<td><h3 id="WlanScanType.PASSIVE" class="add-link hide-from-toc">PASSIVE</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanStartResult [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanStartResult data-text="WlanStartResult"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=141)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="WlanStartResult.SUCCESS">
+<td><h3 id="WlanStartResult.SUCCESS" class="add-link hide-from-toc">SUCCESS</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanStartResult.BSS_ALREADY_STARTED_OR_JOINED">
+<td><h3 id="WlanStartResult.BSS_ALREADY_STARTED_OR_JOINED" class="add-link hide-from-toc">BSS_ALREADY_STARTED_OR_JOINED</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanStartResult.RESET_REQUIRED_BEFORE_START">
+<td><h3 id="WlanStartResult.RESET_REQUIRED_BEFORE_START" class="add-link hide-from-toc">RESET_REQUIRED_BEFORE_START</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanStartResult.NOT_SUPPORTED">
+<td><h3 id="WlanStartResult.NOT_SUPPORTED" class="add-link hide-from-toc">NOT_SUPPORTED</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanStopResult [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanStopResult data-text="WlanStopResult"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=152)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="WlanStopResult.SUCCESS">
+<td><h3 id="WlanStopResult.SUCCESS" class="add-link hide-from-toc">SUCCESS</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanStopResult.BSS_ALREADY_STOPPED">
+<td><h3 id="WlanStopResult.BSS_ALREADY_STOPPED" class="add-link hide-from-toc">BSS_ALREADY_STOPPED</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanStopResult.INTERNAL_ERROR">
+<td><h3 id="WlanStopResult.INTERNAL_ERROR" class="add-link hide-from-toc">INTERNAL_ERROR</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+</table>
+
+
+## **TABLES**
+
+### DeleteKeyDescriptor  {#DeleteKeyDescriptor data-text="DeleteKeyDescriptor"}
+
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=47)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DeleteKeyDescriptor.key_id">
+<td><h3 id="DeleteKeyDescriptor.key_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>key_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DeleteKeyDescriptor.key_type">
+<td><h3 id="DeleteKeyDescriptor.key_type" class="add-link hide-from-toc">2</h3></td>
+            <td><code>key_type</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanKeyType'>WlanKeyType</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DeleteKeyDescriptor.address">
+<td><h3 id="DeleteKeyDescriptor.address" class="add-link hide-from-toc">3</h3></td>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacIfaceHistogramStats  {#WlanFullmacIfaceHistogramStats data-text="WlanFullmacIfaceHistogramStats"}
+
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=384)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacIfaceHistogramStats.noise_floor_histograms">
+<td><h3 id="WlanFullmacIfaceHistogramStats.noise_floor_histograms" class="add-link hide-from-toc">1</h3></td>
+            <td><code>noise_floor_histograms</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#WlanFullmacNoiseFloorHistogram'>WlanFullmacNoiseFloorHistogram</a>&gt;[8]</code>
+            </td>
+            <td><p>Noise floor histogram(s).</p>
+</td>
+        </tr>
+        <tr id="WlanFullmacIfaceHistogramStats.rssi_histograms">
+<td><h3 id="WlanFullmacIfaceHistogramStats.rssi_histograms" class="add-link hide-from-toc">2</h3></td>
+            <td><code>rssi_histograms</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#WlanFullmacRssiHistogram'>WlanFullmacRssiHistogram</a>&gt;[8]</code>
+            </td>
+            <td><p>Received signal strength indicator (RSSI) histogram(s).</p>
+</td>
+        </tr>
+        <tr id="WlanFullmacIfaceHistogramStats.rx_rate_index_histograms">
+<td><h3 id="WlanFullmacIfaceHistogramStats.rx_rate_index_histograms" class="add-link hide-from-toc">3</h3></td>
+            <td><code>rx_rate_index_histograms</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#WlanFullmacRxRateIndexHistogram'>WlanFullmacRxRateIndexHistogram</a>&gt;[8]</code>
+            </td>
+            <td><p>Received rate index histogram(s).</p>
+</td>
+        </tr>
+        <tr id="WlanFullmacIfaceHistogramStats.snr_histograms">
+<td><h3 id="WlanFullmacIfaceHistogramStats.snr_histograms" class="add-link hide-from-toc">4</h3></td>
+            <td><code>snr_histograms</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#WlanFullmacSnrHistogram'>WlanFullmacSnrHistogram</a>&gt;[8]</code>
+            </td>
+            <td><p>Signal to noise ratio (SNR) histogram(s).</p>
+</td>
+        </tr>
+</table>
+
+### WlanFullmacImplAssocRespRequest  {#WlanFullmacImplAssocRespRequest data-text="WlanFullmacImplAssocRespRequest"}
+
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=603)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImplAssocRespRequest.peer_sta_address">
+<td><h3 id="WlanFullmacImplAssocRespRequest.peer_sta_address" class="add-link hide-from-toc">1</h3></td>
+            <td><code>peer_sta_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImplAssocRespRequest.result_code">
+<td><h3 id="WlanFullmacImplAssocRespRequest.result_code" class="add-link hide-from-toc">2</h3></td>
+            <td><code>result_code</code></td>
+            <td>
+                <code><a class='link' href='#WlanAssocResult'>WlanAssocResult</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImplAssocRespRequest.association_id">
+<td><h3 id="WlanFullmacImplAssocRespRequest.association_id" class="add-link hide-from-toc">3</h3></td>
+            <td><code>association_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacImplAuthRespRequest  {#WlanFullmacImplAuthRespRequest data-text="WlanFullmacImplAuthRespRequest"}
+
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=595)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImplAuthRespRequest.peer_sta_address">
+<td><h3 id="WlanFullmacImplAuthRespRequest.peer_sta_address" class="add-link hide-from-toc">1</h3></td>
+            <td><code>peer_sta_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImplAuthRespRequest.result_code">
+<td><h3 id="WlanFullmacImplAuthRespRequest.result_code" class="add-link hide-from-toc">2</h3></td>
+            <td><code>result_code</code></td>
+            <td>
+                <code><a class='link' href='#WlanAuthResult'>WlanAuthResult</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacImplConnectRequest  {#WlanFullmacImplConnectRequest data-text="WlanFullmacImplConnectRequest"}
+
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=573)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImplConnectRequest.selected_bss">
+<td><h3 id="WlanFullmacImplConnectRequest.selected_bss" class="add-link hide-from-toc">1</h3></td>
+            <td><code>selected_bss</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#BssDescription'>BssDescription</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImplConnectRequest.connect_failure_timeout">
+<td><h3 id="WlanFullmacImplConnectRequest.connect_failure_timeout" class="add-link hide-from-toc">2</h3></td>
+            <td><code>connect_failure_timeout</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Timeout specified in beacon interval.</p>
+</td>
+        </tr>
+        <tr id="WlanFullmacImplConnectRequest.auth_type">
+<td><h3 id="WlanFullmacImplConnectRequest.auth_type" class="add-link hide-from-toc">3</h3></td>
+            <td><code>auth_type</code></td>
+            <td>
+                <code><a class='link' href='#WlanAuthType'>WlanAuthType</a></code>
+            </td>
+            <td><p>Additional parameters specific to the authentication exchange.</p>
+</td>
+        </tr>
+        <tr id="WlanFullmacImplConnectRequest.sae_password">
+<td><h3 id="WlanFullmacImplConnectRequest.sae_password" class="add-link hide-from-toc">4</h3></td>
+            <td><code>sae_password</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td><p>sae_password is ignored except when SAE_DRIVER_AUTH is enabled and the
+auth_type is SAE.</p>
+</td>
+        </tr>
+        <tr id="WlanFullmacImplConnectRequest.wep_key">
+<td><h3 id="WlanFullmacImplConnectRequest.wep_key" class="add-link hide-from-toc">5</h3></td>
+            <td><code>wep_key</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanKeyConfig'>WlanKeyConfig</a></code>
+            </td>
+            <td><p>WEP key used in the authentication exchange. Only included for WEP security type.</p>
+</td>
+        </tr>
+        <tr id="WlanFullmacImplConnectRequest.security_ie">
+<td><h3 id="WlanFullmacImplConnectRequest.security_ie" class="add-link hide-from-toc">6</h3></td>
+            <td><code>security_ie</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[257]</code>
+            </td>
+            <td><p>Additional parameters specific to the association exchange.</p>
+</td>
+        </tr>
+</table>
+
+### WlanFullmacImplDeauthRequest  {#WlanFullmacImplDeauthRequest data-text="WlanFullmacImplDeauthRequest"}
+
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=599)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImplDeauthRequest.peer_sta_address">
+<td><h3 id="WlanFullmacImplDeauthRequest.peer_sta_address" class="add-link hide-from-toc">1</h3></td>
+            <td><code>peer_sta_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImplDeauthRequest.reason_code">
+<td><h3 id="WlanFullmacImplDeauthRequest.reason_code" class="add-link hide-from-toc">2</h3></td>
+            <td><code>reason_code</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#ReasonCode'>ReasonCode</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacImplDelKeysRequest  {#WlanFullmacImplDelKeysRequest data-text="WlanFullmacImplDelKeysRequest"}
+
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=633)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImplDelKeysRequest.keylist">
+<td><h3 id="WlanFullmacImplDelKeysRequest.keylist" class="add-link hide-from-toc">1</h3></td>
+            <td><code>keylist</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DeleteKeyDescriptor'>DeleteKeyDescriptor</a>&gt;[4]</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacImplDisassocRequest  {#WlanFullmacImplDisassocRequest data-text="WlanFullmacImplDisassocRequest"}
+
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=608)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImplDisassocRequest.peer_sta_address">
+<td><h3 id="WlanFullmacImplDisassocRequest.peer_sta_address" class="add-link hide-from-toc">1</h3></td>
+            <td><code>peer_sta_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImplDisassocRequest.reason_code">
+<td><h3 id="WlanFullmacImplDisassocRequest.reason_code" class="add-link hide-from-toc">2</h3></td>
+            <td><code>reason_code</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#ReasonCode'>ReasonCode</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacImplEapolTxRequest  {#WlanFullmacImplEapolTxRequest data-text="WlanFullmacImplEapolTxRequest"}
+
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=636)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImplEapolTxRequest.src_addr">
+<td><h3 id="WlanFullmacImplEapolTxRequest.src_addr" class="add-link hide-from-toc">1</h3></td>
+            <td><code>src_addr</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImplEapolTxRequest.dst_addr">
+<td><h3 id="WlanFullmacImplEapolTxRequest.dst_addr" class="add-link hide-from-toc">2</h3></td>
+            <td><code>dst_addr</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImplEapolTxRequest.data">
+<td><h3 id="WlanFullmacImplEapolTxRequest.data" class="add-link hide-from-toc">3</h3></td>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacImplIfcDeauthConfRequest  {#WlanFullmacImplIfcDeauthConfRequest data-text="WlanFullmacImplIfcDeauthConfRequest"}
+
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=461)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImplIfcDeauthConfRequest.peer_sta_address">
+<td><h3 id="WlanFullmacImplIfcDeauthConfRequest.peer_sta_address" class="add-link hide-from-toc">1</h3></td>
+            <td><code>peer_sta_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacImplIfcRoamResultIndRequest  {#WlanFullmacImplIfcRoamResultIndRequest data-text="WlanFullmacImplIfcRoamResultIndRequest"}
+
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=438)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImplIfcRoamResultIndRequest.selected_bssid">
+<td><h3 id="WlanFullmacImplIfcRoamResultIndRequest.selected_bssid" class="add-link hide-from-toc">1</h3></td>
+            <td><code>selected_bssid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td><p>BSSID of the target BSS. Required.</p>
+</td>
+        </tr>
+        <tr id="WlanFullmacImplIfcRoamResultIndRequest.status_code">
+<td><h3 id="WlanFullmacImplIfcRoamResultIndRequest.status_code" class="add-link hide-from-toc">2</h3></td>
+            <td><code>status_code</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#StatusCode'>StatusCode</a></code>
+            </td>
+            <td><p>Result of the roam attempt. Required.</p>
+</td>
+        </tr>
+        <tr id="WlanFullmacImplIfcRoamResultIndRequest.original_association_maintained">
+<td><h3 id="WlanFullmacImplIfcRoamResultIndRequest.original_association_maintained" class="add-link hide-from-toc">3</h3></td>
+            <td><code>original_association_maintained</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the original BSS association has been maintained through the roam attempt. Required.
+A successful roam always incurs disassociation from the original BSS, so if <code>status_code</code> is
+success then this field must be set to false; a roam failure typically incurs disassociation
+from the original BSS, but may not in some cases (e.g. in some Fast BSS Transition scenarios).</p>
+</td>
+        </tr>
+        <tr id="WlanFullmacImplIfcRoamResultIndRequest.target_bss_authenticated">
+<td><h3 id="WlanFullmacImplIfcRoamResultIndRequest.target_bss_authenticated" class="add-link hide-from-toc">4</h3></td>
+            <td><code>target_bss_authenticated</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the client is authenticated with the target BSS. If <code>status_code</code> is success, then
+this field must be set to true; if the roam attempt failed, this field may be true or false.
+This allows higher layers to decide how to clean up connection state after a failed roam
+attempt.</p>
+</td>
+        </tr>
+        <tr id="WlanFullmacImplIfcRoamResultIndRequest.association_id">
+<td><h3 id="WlanFullmacImplIfcRoamResultIndRequest.association_id" class="add-link hide-from-toc">5</h3></td>
+            <td><code>association_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Association ID for this association with the AP. Required if <code>status_code</code> is success.</p>
+</td>
+        </tr>
+        <tr id="WlanFullmacImplIfcRoamResultIndRequest.association_ies">
+<td><h3 id="WlanFullmacImplIfcRoamResultIndRequest.association_ies" class="add-link hide-from-toc">6</h3></td>
+            <td><code>association_ies</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td><p>IEs for this association with the AP. Required if <code>status_code</code> is success.</p>
+</td>
+        </tr>
+</table>
+
+### WlanFullmacImplIfcRoamStartIndRequest  {#WlanFullmacImplIfcRoamStartIndRequest data-text="WlanFullmacImplIfcRoamStartIndRequest"}
+
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=421)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImplIfcRoamStartIndRequest.selected_bssid">
+<td><h3 id="WlanFullmacImplIfcRoamStartIndRequest.selected_bssid" class="add-link hide-from-toc">1</h3></td>
+            <td><code>selected_bssid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td><p>BSSID of the target BSS. Required.</p>
+</td>
+        </tr>
+        <tr id="WlanFullmacImplIfcRoamStartIndRequest.selected_bss">
+<td><h3 id="WlanFullmacImplIfcRoamStartIndRequest.selected_bss" class="add-link hide-from-toc">2</h3></td>
+            <td><code>selected_bss</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#BssDescription'>BssDescription</a></code>
+            </td>
+            <td><p>Full BSS description of the target BSS. Required.
+If the data in BssDescription is incorrect or incomplete, the roam cannot succeed,
+because higher layers will not be able to complete required actions (e.g. SAE).</p>
+</td>
+        </tr>
+        <tr id="WlanFullmacImplIfcRoamStartIndRequest.original_association_maintained">
+<td><h3 id="WlanFullmacImplIfcRoamStartIndRequest.original_association_maintained" class="add-link hide-from-toc">3</h3></td>
+            <td><code>original_association_maintained</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the original BSS association has been maintained at the start of a roam attempt.
+Required. 802.11 dictates that a STA can only be associated with a single BSS, so a roam
+attempt typically incurs disassociation at the start of the roam attempt. However,
+802.11 also provides a mechanism (i.e. Fast BSS Transition) that allows a device to
+maintain association with the original BSS while establishing authentication with the
+target BSS, in order to avoid losing the original association if authentication with the
+target BSS fails.</p>
+</td>
+        </tr>
+</table>
+
+### WlanFullmacImplReconnectRequest  {#WlanFullmacImplReconnectRequest data-text="WlanFullmacImplReconnectRequest"}
+
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=592)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImplReconnectRequest.peer_sta_address">
+<td><h3 id="WlanFullmacImplReconnectRequest.peer_sta_address" class="add-link hide-from-toc">1</h3></td>
+            <td><code>peer_sta_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacImplResetRequest  {#WlanFullmacImplResetRequest data-text="WlanFullmacImplResetRequest"}
+
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=612)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImplResetRequest.sta_address">
+<td><h3 id="WlanFullmacImplResetRequest.sta_address" class="add-link hide-from-toc">1</h3></td>
+            <td><code>sta_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImplResetRequest.set_default_mib">
+<td><h3 id="WlanFullmacImplResetRequest.set_default_mib" class="add-link hide-from-toc">2</h3></td>
+            <td><code>set_default_mib</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacImplSetKeysRequest  {#WlanFullmacImplSetKeysRequest data-text="WlanFullmacImplSetKeysRequest"}
+
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=628)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImplSetKeysRequest.keylist">
+<td><h3 id="WlanFullmacImplSetKeysRequest.keylist" class="add-link hide-from-toc">1</h3></td>
+            <td><code>keylist</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanKeyConfig'>WlanKeyConfig</a>&gt;[4]</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacImplStartBssRequest  {#WlanFullmacImplStartBssRequest data-text="WlanFullmacImplStartBssRequest"}
+
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=616)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImplStartBssRequest.ssid">
+<td><h3 id="WlanFullmacImplStartBssRequest.ssid" class="add-link hide-from-toc">1</h3></td>
+            <td><code>ssid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#CSsid'>CSsid</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImplStartBssRequest.bss_type">
+<td><h3 id="WlanFullmacImplStartBssRequest.bss_type" class="add-link hide-from-toc">2</h3></td>
+            <td><code>bss_type</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#BssType'>BssType</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImplStartBssRequest.beacon_period">
+<td><h3 id="WlanFullmacImplStartBssRequest.beacon_period" class="add-link hide-from-toc">3</h3></td>
+            <td><code>beacon_period</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImplStartBssRequest.dtim_period">
+<td><h3 id="WlanFullmacImplStartBssRequest.dtim_period" class="add-link hide-from-toc">4</h3></td>
+            <td><code>dtim_period</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImplStartBssRequest.channel">
+<td><h3 id="WlanFullmacImplStartBssRequest.channel" class="add-link hide-from-toc">5</h3></td>
+            <td><code>channel</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImplStartBssRequest.rsne">
+<td><h3 id="WlanFullmacImplStartBssRequest.rsne" class="add-link hide-from-toc">6</h3></td>
+            <td><code>rsne</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[257]</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImplStartBssRequest.vendor_ie">
+<td><h3 id="WlanFullmacImplStartBssRequest.vendor_ie" class="add-link hide-from-toc">7</h3></td>
+            <td><code>vendor_ie</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[514]</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacImplStartScanRequest  {#WlanFullmacImplStartScanRequest data-text="WlanFullmacImplStartScanRequest"}
+
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=547)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImplStartScanRequest.txn_id">
+<td><h3 id="WlanFullmacImplStartScanRequest.txn_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>txn_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Unique transaction id (will be indicated in corresponding scan results).</p>
+</td>
+        </tr>
+        <tr id="WlanFullmacImplStartScanRequest.scan_type">
+<td><h3 id="WlanFullmacImplStartScanRequest.scan_type" class="add-link hide-from-toc">2</h3></td>
+            <td><code>scan_type</code></td>
+            <td>
+                <code><a class='link' href='#WlanScanType'>WlanScanType</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImplStartScanRequest.channels">
+<td><h3 id="WlanFullmacImplStartScanRequest.channels" class="add-link hide-from-toc">3</h3></td>
+            <td><code>channels</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[256]</code>
+            </td>
+            <td><p>List of channels to scan on. An empty list of channels will cause a
+scan request to immediately return a WlanFullmacScanEnd with code INVALID_ARGS.</p>
+<p>Invalid channel numbers will be silently ignored. The validity of a channel
+number depends on the current regulatory region, and a FullMAC driver cannot
+always determine the region setting. This is especially the case when
+firmware changes the region setting dynamically.</p>
+</td>
+        </tr>
+        <tr id="WlanFullmacImplStartScanRequest.ssids">
+<td><h3 id="WlanFullmacImplStartScanRequest.ssids" class="add-link hide-from-toc">4</h3></td>
+            <td><code>ssids</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#CSsid'>CSsid</a>&gt;</code>
+            </td>
+            <td><p>List of SSIDs to scan for. An empty list of ssids is the same as specifying
+a list containing only the wildcard SSID.</p>
+<p>There is no limit on the number of SSIDs specified. A large number of
+SSIDs may result in extended scan times because of hardware limitations on
+the number of SSIDs permitted per scan request and the technical limitation
+in IEEE 802.11-2016 that limits the number of SSIDs in a single Probe Request
+frame to ieee80211.SSID_LIST_MAX SSIDs.</p>
+</td>
+        </tr>
+        <tr id="WlanFullmacImplStartScanRequest.min_channel_time">
+<td><h3 id="WlanFullmacImplStartScanRequest.min_channel_time" class="add-link hide-from-toc">5</h3></td>
+            <td><code>min_channel_time</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Minimum amount of time in msecs spent on a channel during scan.</p>
+</td>
+        </tr>
+        <tr id="WlanFullmacImplStartScanRequest.max_channel_time">
+<td><h3 id="WlanFullmacImplStartScanRequest.max_channel_time" class="add-link hide-from-toc">6</h3></td>
+            <td><code>max_channel_time</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Maximum amount of time in msecs spent on a channel during scan.</p>
+</td>
+        </tr>
+</table>
+
+### WlanFullmacImplStopBssRequest  {#WlanFullmacImplStopBssRequest data-text="WlanFullmacImplStopBssRequest"}
+
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=625)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImplStopBssRequest.ssid">
+<td><h3 id="WlanFullmacImplStopBssRequest.ssid" class="add-link hide-from-toc">1</h3></td>
+            <td><code>ssid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#CSsid'>CSsid</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+
+## **UNIONS**
+
+### WlanFullmacImpl_GetIfaceCounterStats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanFullmacImpl_GetIfaceCounterStats_Result data-text="WlanFullmacImpl_GetIfaceCounterStats_Result"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=643)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImpl_GetIfaceCounterStats_Result.response">
+<td><h3 id="WlanFullmacImpl_GetIfaceCounterStats_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImpl_GetIfaceCounterStats_Response'>WlanFullmacImpl_GetIfaceCounterStats_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImpl_GetIfaceCounterStats_Result.err">
+<td><h3 id="WlanFullmacImpl_GetIfaceCounterStats_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacImpl_GetIfaceHistogramStats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanFullmacImpl_GetIfaceHistogramStats_Result data-text="WlanFullmacImpl_GetIfaceHistogramStats_Result"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=646)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImpl_GetIfaceHistogramStats_Result.response">
+<td><h3 id="WlanFullmacImpl_GetIfaceHistogramStats_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImpl_GetIfaceHistogramStats_Response'>WlanFullmacImpl_GetIfaceHistogramStats_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImpl_GetIfaceHistogramStats_Result.err">
+<td><h3 id="WlanFullmacImpl_GetIfaceHistogramStats_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacImpl_QueryMacSublayerSupport_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanFullmacImpl_QueryMacSublayerSupport_Result data-text="WlanFullmacImpl_QueryMacSublayerSupport_Result"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=536)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImpl_QueryMacSublayerSupport_Result.response">
+<td><h3 id="WlanFullmacImpl_QueryMacSublayerSupport_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImpl_QueryMacSublayerSupport_Response'>WlanFullmacImpl_QueryMacSublayerSupport_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImpl_QueryMacSublayerSupport_Result.err">
+<td><h3 id="WlanFullmacImpl_QueryMacSublayerSupport_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacImpl_QuerySecuritySupport_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanFullmacImpl_QuerySecuritySupport_Result data-text="WlanFullmacImpl_QuerySecuritySupport_Result"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=539)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImpl_QuerySecuritySupport_Result.response">
+<td><h3 id="WlanFullmacImpl_QuerySecuritySupport_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImpl_QuerySecuritySupport_Response'>WlanFullmacImpl_QuerySecuritySupport_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImpl_QuerySecuritySupport_Result.err">
+<td><h3 id="WlanFullmacImpl_QuerySecuritySupport_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacImpl_QuerySpectrumManagementSupport_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanFullmacImpl_QuerySpectrumManagementSupport_Result data-text="WlanFullmacImpl_QuerySpectrumManagementSupport_Result"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=542)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImpl_QuerySpectrumManagementSupport_Result.response">
+<td><h3 id="WlanFullmacImpl_QuerySpectrumManagementSupport_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImpl_QuerySpectrumManagementSupport_Response'>WlanFullmacImpl_QuerySpectrumManagementSupport_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImpl_QuerySpectrumManagementSupport_Result.err">
+<td><h3 id="WlanFullmacImpl_QuerySpectrumManagementSupport_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacImpl_Query_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanFullmacImpl_Query_Result data-text="WlanFullmacImpl_Query_Result"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=533)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImpl_Query_Result.response">
+<td><h3 id="WlanFullmacImpl_Query_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImpl_Query_Response'>WlanFullmacImpl_Query_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImpl_Query_Result.err">
+<td><h3 id="WlanFullmacImpl_Query_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacImpl_SetMulticastPromisc_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanFullmacImpl_SetMulticastPromisc_Result data-text="WlanFullmacImpl_SetMulticastPromisc_Result"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=660)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImpl_SetMulticastPromisc_Result.response">
+<td><h3 id="WlanFullmacImpl_SetMulticastPromisc_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImpl_SetMulticastPromisc_Response'>WlanFullmacImpl_SetMulticastPromisc_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImpl_SetMulticastPromisc_Result.err">
+<td><h3 id="WlanFullmacImpl_SetMulticastPromisc_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacImpl_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WlanFullmacImpl_Start_Result data-text="WlanFullmacImpl_Start_Result"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=527)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImpl_Start_Result.response">
+<td><h3 id="WlanFullmacImpl_Start_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImpl_Start_Response'>WlanFullmacImpl_Start_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImpl_Start_Result.err">
+<td><h3 id="WlanFullmacImpl_Start_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="WLAN_FULLMAC_MAX_HISTOGRAMS_PER_TYPE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=362">WLAN_FULLMAC_MAX_HISTOGRAMS_PER_TYPE</a></td>
+                <td>
+                    <code>8</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>For each histogram type (e.g. RSSI), there can be multiple histograms up to this limit. For
+example, an interface might have 1 histogram for station-wide RSSI, but also 1 for each of the
+antennas used by the interface.</p>
+</td>
+        </tr>
+        <tr id="WLAN_FULLMAC_MAX_NOISE_FLOOR_SAMPLES">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=252">WLAN_FULLMAC_MAX_NOISE_FLOOR_SAMPLES</a></td>
+                <td>
+                    <code>255</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>All histograms have a fixed number of buckets. To save space, each histogram type
+uses a vector to hold only non-empty buckets (a sparse histogram), with these constants as the
+max size of each vector.
+Noise floor values range from -255 to -1 dBm.</p>
+</td>
+        </tr>
+        <tr id="WLAN_FULLMAC_MAX_RSSI_SAMPLES">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=256">WLAN_FULLMAC_MAX_RSSI_SAMPLES</a></td>
+                <td>
+                    <code>255</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>RSSI values range from -255 to -1 dBm.</p>
+</td>
+        </tr>
+        <tr id="WLAN_FULLMAC_MAX_RX_RATE_INDEX_SAMPLES">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=254">WLAN_FULLMAC_MAX_RX_RATE_INDEX_SAMPLES</a></td>
+                <td>
+                    <code>196</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>Size of RX_RATE_INDEX lookup table (see comments in RxRateIndexHistogram).</p>
+</td>
+        </tr>
+        <tr id="WLAN_FULLMAC_MAX_SNR_SAMPLES">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=258">WLAN_FULLMAC_MAX_SNR_SAMPLES</a></td>
+                <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td><p>SNR values range from 0 to 255 dB.</p>
+</td>
+        </tr>
+        <tr id="WLAN_FULLMAC_NUM_RATES_AC">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=372">WLAN_FULLMAC_NUM_RATES_AC</a></td>
+                <td>
+                    <code>120</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>The number of 802.11AC rates in the WlanFullmacRxRateIndexHistogram lookup table.</p>
+</td>
+        </tr>
+        <tr id="WLAN_FULLMAC_NUM_RATES_B">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=366">WLAN_FULLMAC_NUM_RATES_B</a></td>
+                <td>
+                    <code>4</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>The number of 802.11B rates in the WlanFullmacRxRateIndexHistogram lookup table.</p>
+</td>
+        </tr>
+        <tr id="WLAN_FULLMAC_NUM_RATES_G">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=368">WLAN_FULLMAC_NUM_RATES_G</a></td>
+                <td>
+                    <code>8</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>The number of 802.11G rates in the WlanFullmacRxRateIndexHistogram lookup table.</p>
+</td>
+        </tr>
+        <tr id="WLAN_FULLMAC_NUM_RATES_N">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=370">WLAN_FULLMAC_NUM_RATES_N</a></td>
+                <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>The number of 802.11N rates in the WlanFullmacRxRateIndexHistogram lookup table.</p>
+</td>
+        </tr>
+        <tr id="WLAN_MAX_KEYLIST_SIZE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=41">WLAN_MAX_KEYLIST_SIZE</a></td>
+                <td>
+                    <code>4</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+        <tr id="WLAN_VIE_MAX_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=18">WLAN_VIE_MAX_LEN</a></td>
+                <td>
+                    <code>514</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Max length for vendor IEs to be added to the association request. This is currently
+used for WPA.</p>
+</td>
+        </tr>
+</table>
+
+## **SERVICES**
+
+### Service {#Service data-text="Service"}
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=682)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="wlan_fullmac_impl">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=683">wlan_fullmac_impl</a></td>
+            <td>
+                <code>fuchsia.wlan.fullmac/WlanFullmacImpl</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
