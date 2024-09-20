@@ -1446,6 +1446,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [crash](#ffx_daemon_crash) | crash the daemon
+| [disconnect](#ffx_daemon_disconnect) | Disconnect from a target
 | [echo](#ffx_daemon_echo) | run echo test against the daemon
 | [hang](#ffx_daemon_hang) | hang the daemon
 | [log](#ffx_daemon_log) | Dumps the daemon log
@@ -1479,6 +1480,34 @@ __Options__ | &nbsp;
 
 
 
+
+
+
+
+### disconnect {#ffx_daemon_disconnect}
+
+Disconnect from a target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx daemon disconnect
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+__Notes__
+
+* <pre>Tells the daemon to disconnect from the specified target.
+Useful when the client knows the connection is no longer valid, e.g.
+in a test in which the target has been rebooted.</pre>
 
 
 
