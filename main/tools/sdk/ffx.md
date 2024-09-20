@@ -35,21 +35,1382 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [agis](#ffx_agis) | Agis Service
+| [assembly](#ffx_assembly) | Assemble images
+| [audio](#ffx_audio) | Interact with the audio subsystem.
+| [auth](#ffx_auth) | Generate Fuchsia authorization credentials.
+| [bluetooth](#ffx_bluetooth) | Issue a command to Sapphire, the Bluetooth system.
 | [component](#ffx_component) | Discover and manage components
 | [config](#ffx_config) | View and switch default and user configurations
+| [coverage](#ffx_coverage) | Show coverage from test outputs
 | [daemon](#ffx_daemon) | Interact with/control the ffx daemon
 | [debug](#ffx_debug) | Start a debugging session.
 | [doctor](#ffx_doctor) | Run common checks for the ffx tool and host environment
+| [driver](#ffx_driver) | Support driver development workflows
+| [echo](#ffx_echo) | run echo test against the daemon
+| [efi](#ffx_efi) | Manipulate efi partition
 | [emu](#ffx_emu) | Start and manage Fuchsia emulators.
+| [fuzz](#ffx_fuzz) | Start and manage fuzzers.
+| [inspect](#ffx_inspect) | Query data exposed by components via the Inspect API.
+| [log](#ffx_log) | Display logs from a target device
 | [net](#ffx_net) | View and manage target network configuration
 | [package](#ffx_package) | Create and publish Fuchsia packages
 | [platform](#ffx_platform) | Manage platform build prerequisites
+| [power](#ffx_power) | Control system power features
+| [process](#ffx_process) | Processes related commands
 | [product](#ffx_product) | Discover and access product bundle metadata and image data.
+| [profile](#ffx_profile) | Profile run-time information from various subsystems
+| [profiler](#ffx_profiler) | Interact with the profiling subsystem.
 | [repository](#ffx_repository) | Inspect and manage package repositories
+| [scrutiny](#ffx_scrutiny) | Audit the security of Fuchsia
 | [sdk](#ffx_sdk) | Modify or query the installed SDKs
 | [session](#ffx_session) | Control the session component.
+| [setui](#ffx_setui) | Modify and query settings.
+| [starnix](#ffx_starnix) | Control starnix containers
+| [storage](#ffx_storage) | Manage Fuchsia Filesystems.
 | [target](#ffx_target) | Interact with a target device or emulator
+| [target-package](#ffx_target-package) | Interact with the target's packaging system
+| [test](#ffx_test) | Run test suite
+| [trace](#ffx_trace) | Tracing is a tool that allows you to collect, aggregate, and visualize diagnostic tracing information from both userspace processes and the Zircon kernel on a Fuchsia device.
+| [triage](#ffx_triage) | Analyze Logs and Inspect in snapshots to find problems.
 | [version](#ffx_version) | Print out ffx tool and daemon versions
+| [wlan](#ffx_wlan) | Developer tool for manipulating WLAN state.
+
+
+
+
+
+
+
+
+## agis {#ffx_agis}
+
+Agis Service
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx agis [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [listen](#ffx_agis_listen) | initiate listening on |global_id|
+| [register](#ffx_agis_register) | register a process with AGIS for tracing
+| [shutdown](#ffx_agis_shutdown) | shutdown all listeners
+| [vtcs](#ffx_agis_vtcs) | list all vulkan traceable components
+
+
+
+
+
+
+
+
+### listen {#ffx_agis_listen}
+
+initiate listening on |global_id|
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx agis listen global_id
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### register {#ffx_agis_register}
+
+register a process with AGIS for tracing
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx agis register id process_koid process_name
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### shutdown {#ffx_agis_shutdown}
+
+shutdown all listeners
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx agis shutdown
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### vtcs {#ffx_agis_vtcs}
+
+list all vulkan traceable components
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx agis vtcs
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+## assembly {#ffx_assembly}
+
+Assemble images
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx assembly [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [board-input-bundle](#ffx_assembly_board-input-bundle) | Arguments for creating a Board Input Bundle for use by Assembly.
+| [create-system](#ffx_assembly_create-system) | create the system images.
+| [create-update](#ffx_assembly_create-update) | construct an UpdatePackage using images and package.
+| [product](#ffx_assembly_product) | Arguments for performing a high-level product assembly operation.
+| [size-check](#ffx_assembly_size-check) | Perform size checks (on packages or product based on the sub-command).
+
+
+
+
+
+
+
+
+### board-input-bundle {#ffx_assembly_board-input-bundle}
+
+Arguments for creating a Board Input Bundle for use by Assembly.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx assembly board-input-bundle --outdir <outdir> [--depfile <depfile>] [--drivers <drivers>] [--base-packages <base-packages...>] [--bootfs-packages <bootfs-packages...>] [--cpu-manager-config <cpu-manager-config>] [--energy-model-config <energy-model-config>] [--kernel-boot-args <kernel-boot-args...>] [--power-manager-config <power-manager-config>] [--power-metrics-recorder-config <power-metrics-recorder-config>] [--system-power-mode-config <system-power-mode-config>] [--thermal-config <thermal-config>] [--thread-roles <thread-roles...>] [--sysmem-format-costs-config <sysmem-format-costs-config...>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--outdir</nobr> | the directory to write the board input bundle to.
+| <nobr>--depfile</nobr> | the path to write a depfile to, which contains all the files read in the process of creating the bundle.  The output file listed in the depfile is '$outdir/board_input_bundle.json'.
+| <nobr>--drivers</nobr> | the path to the file that describes all the drivers to add to the bundle. The format of this file is a json list of dictionaries that specify the following fields: 1) 'package': The path to the package manifest 2) 'set': The package set that it belongs to ("bootfs" or "base") 3) 'components': A list of the driver components in this pacakge.
+| <nobr>--base-packages</nobr> | the paths to package manifests for all packages to add to the base package set.
+| <nobr>--bootfs-packages</nobr> | the paths to package manifests for all packages to add to the bootfs package set.
+| <nobr>--cpu-manager-config</nobr> | cpu-manager configuration
+| <nobr>--energy-model-config</nobr> | energy model configuration for processor power management
+| <nobr>--kernel-boot-args</nobr> | arguments to pass to the kernel on boot
+| <nobr>--power-manager-config</nobr> | power-manager configuration
+| <nobr>--power-metrics-recorder-config</nobr> | power metrics recorder configuration
+| <nobr>--system-power-mode-config</nobr> | system power modes configuration
+| <nobr>--thermal-config</nobr> | thermal management configuration
+| <nobr>--thread-roles</nobr> | thread role configuration files
+| <nobr>--sysmem-format-costs-config</nobr> | sysmem format costs configuration files Each file's content bytes are a persistent fidl fuchsia.sysmem2.FormatCosts. Normally json\[5] would be preferable for config, but we generate this config in rust using FIDL types (to avoid repetition and to take advantage of FIDL rust codegen), and there's no json schema for FIDL types.
+
+
+
+
+
+
+
+
+
+
+### create-system {#ffx_assembly_create-system}
+
+create the system images.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx assembly create-system --image-assembly-config <image-assembly-config> [--include-account] --outdir <outdir> [--gendir <gendir>] [--base-package-name <base-package-name>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--image-assembly-config</nobr> | the configuration file that specifies the packages, binaries, and settings specific to the product being assembled.
+| <nobr>--include-account</nobr> | whether to include an account partition in the FVMs.
+| <nobr>--outdir</nobr> | the directory to write assembled outputs to.
+| <nobr>--gendir</nobr> | the directory to write generated intermediate files to.
+| <nobr>--base-package-name</nobr> | name to give the Base Package. This is useful if you must publish multiple base packages to the same TUF repository.
+
+
+
+
+
+
+
+
+
+
+### create-update {#ffx_assembly_create-update}
+
+construct an UpdatePackage using images and package.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx assembly create-update --partitions <partitions> [--system-a <system-a>] [--system-r <system-r>] --board-name <board-name> --version-file <version-file> --epoch <epoch> [--rewrite-default-repo <rewrite-default-repo>] [--subpackage-blobs-package-name <subpackage-blobs-package-name>] [--update-package-name <update-package-name>] --outdir <outdir> [--gendir <gendir>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--partitions</nobr> | path to a partitions config, which specifies where in the partition table the images are put.
+| <nobr>--system-a</nobr> | path to an images manifest, which specifies images to put in slot A.
+| <nobr>--system-r</nobr> | path to an images manifest, which specifies images to put in slot R.
+| <nobr>--board-name</nobr> | name of the board. Fuchsia will reject an Update Package with a different board name.
+| <nobr>--version-file</nobr> | file containing the version of the Fuchsia system.
+| <nobr>--epoch</nobr> | backstop OTA version. Fuchsia will reject updates with a lower epoch.
+| <nobr>--rewrite-default-repo</nobr> | rewrite package repository URLs to use this package URL hostname.
+| <nobr>--subpackage-blobs-package-name</nobr> | name to give the Subpackage Blobs Package. This is currently only used by OTA tests to allow publishing multiple subpackage blob packages to the same amber repository without naming collisions.
+| <nobr>--update-package-name</nobr> | name to give the Update Package. This is currently only used by OTA tests to allow publishing multiple update packages to the same amber repository without naming collisions.
+| <nobr>--outdir</nobr> | directory to write the UpdatePackage.
+| <nobr>--gendir</nobr> | directory to write intermediate files.
+
+
+
+
+
+
+
+
+
+
+### product {#ffx_assembly_product}
+
+Arguments for performing a high-level product assembly operation.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx assembly product --product <product> --board-info <board-info> --outdir <outdir> [--gendir <gendir>] --input-bundles-dir <input-bundles-dir> [--legacy-bundle <legacy-bundle>] [--package-validation <package-validation>] [--custom-kernel-aib <custom-kernel-aib>] [--developer-overrides <developer-overrides>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--product</nobr> | the configuration file that describes the product assembly to perform.
+| <nobr>--board-info</nobr> | the file containing information about the board that the product is being assembled to run on.
+| <nobr>--outdir</nobr> | the directory to write assembled outputs to.
+| <nobr>--gendir</nobr> | the directory to write generated intermediate files to.
+| <nobr>--input-bundles-dir</nobr> | the directory in which to find the platform assembly input bundles
+| <nobr>--legacy-bundle</nobr> | the path to the legacy assembly input bundle directory
+| <nobr>--package-validation</nobr> | disable validation of the assembly's packages
+| <nobr>--custom-kernel-aib</nobr> | path to an AIB containing a customized kernel zbi to use instead of the one in the platform AIBs.
+| <nobr>--developer-overrides</nobr> | path to a file specifying developer-level overrides for assembly.
+
+
+
+
+
+
+
+
+
+
+### size-check {#ffx_assembly_size-check}
+
+Perform size checks (on packages or product based on the sub-command).
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx assembly size-check [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [package](#ffx_assembly_size-check_package) | Measure package sizes and verify they fit in the specified budgets. Exit status is 2 when one or more budgets are exceeded, and 1 when a failure prevented the budget verification to happen.
+| [product](#ffx_assembly_size-check_product) | (Not implemented yet) Check that the set of all blobs included in the product fit in the blobfs capacity.
+
+
+
+
+
+
+
+
+#### package {#ffx_assembly_size-check_package}
+
+Measure package sizes and verify they fit in the specified budgets. Exit status is 2 when one or more budgets are exceeded, and 1 when a failure prevented the budget verification to happen.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx assembly size-check package --budgets <budgets> [--blob-sizes <blob-sizes...>] [--blobfs-layout <blobfs-layout>] [--gerrit-output <gerrit-output>] [-v] [--verbose-json-output <verbose-json-output>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--budgets</nobr> | path to a JSON file containing the list of size budgets. Each size budget has a `name`, a `size` which is the maximum number of bytes, and `packages` a list of path to manifest files.
+| <nobr>--blob-sizes</nobr> | path to a `blobs.json` file. It provides the size of each blob composing the package on device.
+| <nobr>--blobfs-layout</nobr> | the layout of blobs in blobfs.
+| <nobr>--gerrit-output</nobr> | path where to write the verification report, in JSON format.
+| <nobr>-v, --verbose</nobr> | show the storage consumption of each component broken down by package regardless of whether the component exceeded its budget.
+| <nobr>--verbose-json-output</nobr> | path where to write the verbose JSON output.
+
+
+
+
+
+
+
+
+
+
+#### product {#ffx_assembly_size-check_product}
+
+(Not implemented yet) Check that the set of all blobs included in the product fit in the blobfs capacity.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx assembly size-check product [--auth <auth>] --assembly-manifest <assembly-manifest> [--base-assembly-manifest <base-assembly-manifest>] [-v] [--visualization-dir <visualization-dir>] [--gerrit-output <gerrit-output>] [--size-breakdown-output <size-breakdown-output>] [--blobfs-creep-budget <blobfs-creep-budget>] [--platform-resources-budget <platform-resources-budget>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--auth</nobr> | use specific auth mode for oauth2 (see examples; default: pkce).
+| <nobr>--assembly-manifest</nobr> | path to assembly_manifest.json.
+| <nobr>--base-assembly-manifest</nobr> | path to the bast assembly_manifest.json which will be used to compare with the current assembly_manifest.json to produce a diff.
+| <nobr>-v, --verbose</nobr> | whether to show the verbose output.
+| <nobr>--visualization-dir</nobr> | path to the directory where HTML visualization should be stored.
+| <nobr>--gerrit-output</nobr> | path where to write the gerrit size report.
+| <nobr>--size-breakdown-output</nobr> | path where to write the size breakdown.
+| <nobr>--blobfs-creep-budget</nobr> | maximum amount that the size of blobfs can increase in one CL. This value is propagated to the gerrit size report.
+| <nobr>--platform-resources-budget</nobr> | maximum amount of bytes the platform resources can consume.
+
+
+
+
+
+
+
+
+
+
+## audio {#ffx_audio}
+
+Interact with the audio subsystem.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [device](#ffx_audio_device) | Interact directly with device hardware.
+| [gen](#ffx_audio_gen) | Generate an audio signal. Outputs a WAV file written to stdout.
+| [list-devices](#ffx_audio_list-devices) | Prints all available audio devices on target
+| [play](#ffx_audio_play) | Reads a WAV file from stdin and sends the audio data to audio_core AudioRenderer API.
+| [record](#ffx_audio_record) | Records audio data from audio_core AudioCapturer API and outputs a WAV file to stdout.
+
+
+__Examples__
+
+
+<pre>Generate a 5s long audio signal with 440Hz frequency and write to a file: 
+	$ ffx audio gen sine --frequency 440 --duration 5s --format 48000,uint8,1ch > ~/sine.wav 
+
+Play a wav file using audio_core API: 
+	$ cat ~/sine.wav | ffx audio play 
+
+Record audio signal to a file using audio_core API: 
+	$ ffx audio record --duration 1s --format 48000,uint8,1ch > ~/recording.wav
+
+List available audio devices on target: 
+	$ ffx audio device list
+
+Print information about a specific audio device on target: 
+	$ ffx audio device --name 3d99d780 info
+
+Play a wav file directly to device hardware: 
+	$ cat ~/sine.wav | ffx audio device play
+</pre>
+
+
+
+__Notes__
+
+* <pre>Format parameters: Some commands take a --format=<format> argument for describing audio PCM format.
+The <format> argument has the pattern: <SampleRate>,<SampleType>,<Channels>
+        SampleRate: Integer
+        SampleType options: uint8, int16, int32, float32
+        Channels: <uint>ch
+
+    example: --format=48000,float32,2ch</pre>
+
+
+
+
+### device {#ffx_audio_device}
+
+Interact directly with device hardware.
+
+The flags on the device command filter the list of available devices.
+
+Commands that operate on a single device pick the first matching device,
+after filtering. For example, if the target has only one device, and no
+filter flags are provided, `ffx audio device` will use that device by default.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio device [--name <name>] [--token-id <token-id>] [--direction <direction>] [--type <type>] [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--name</nobr> | device devfs node name. e.g. 3d99d780 for the devfs path /dev/class/audio-input/3d99d780.
+| <nobr>--token-id</nobr> | device token ID, for a device in the audio device registry. Only applies if the audio device registry is available on the target.
+| <nobr>--direction</nobr> | device direction. Accepted values: input, output. Play and record will use output and input respectively by default.
+| <nobr>--type</nobr> | device type. Accepted values: StreamConfig, Composite.
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [agc](#ffx_audio_device_agc) | Request to enable or disable automatic gain control for the stream.
+| [gain](#ffx_audio_device_gain) | Request to set the gain of the stream, in decibels.
+| [info](#ffx_audio_device_info) | Show information about a specific audio device.
+| [list](#ffx_audio_device_list) | Lists audio devices.
+| [mute](#ffx_audio_device_mute) | Request to mute a stream.
+| [play](#ffx_audio_device_play) | Send audio data directly to device ring buffer.
+| [record](#ffx_audio_device_record) | Capture audio data directly from ring buffer.
+| [reset](#ffx_audio_device_reset) | Reset device hardware.
+| [set](#ffx_audio_device_set) | Set a device property.
+| [start](#ffx_audio_device_start) | Start device hardware.
+| [stop](#ffx_audio_device_stop) | Stop device hardware.
+| [unmute](#ffx_audio_device_unmute) | Request to unmute a stream.
+
+
+__Examples__
+
+
+<pre>Show information about a specific device:
+
+    $ ffx audio device --name 3d99d780 --direction input info
+
+Show information about a specific device in the audio device registry:
+
+    $ ffx audio device --token-id 1 info
+
+Play a WAV file directly to device hardware:
+
+    $ cat ~/sine.wav | ffx audio device --name a70075f2 play
+    $ ffx audio device --name a70075f2 play --file ~/sine.wav
+
+Record a WAV file directly from device hardware:
+
+    $ ffx audio device --name 3d99d780 record --format 48000,uint8,1ch --duration 1s
+
+Mute the stream of an output device:
+
+    $ ffx audio device --name a70075f2 --direction output mute
+
+Set the gain of an output device to -20 dB:
+
+    $ ffx audio device --name a70075f2 --direction output gain -20
+
+Turn AGC on for an input device:
+
+    $ ffx audio device --name 3d99d780 --direction input agc on</pre>
+
+
+
+
+
+
+
+#### agc {#ffx_audio_device_agc}
+
+Request to enable or disable automatic gain control for the stream.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio device agc enable
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+#### gain {#ffx_audio_device_gain}
+
+Request to set the gain of the stream, in decibels.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio device gain --gain <gain>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--gain</nobr> | gain, in decibels, to set the stream to.
+
+
+
+
+
+
+
+
+
+
+#### info {#ffx_audio_device_info}
+
+Show information about a specific audio device.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio device info
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>ffx audio device --type StreamConfig --direction input info</pre>
+
+
+
+
+
+
+
+#### list {#ffx_audio_device_list}
+
+Lists audio devices.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio device list
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>ffx audio device --type StreamConfig list</pre>
+
+
+
+
+
+
+
+#### mute {#ffx_audio_device_mute}
+
+Request to mute a stream.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio device mute
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+#### play {#ffx_audio_device_play}
+
+Send audio data directly to device ring buffer.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio device play [--file <file>] [--element-id <element-id>] [--channels <channels>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--file</nobr> | file in WAV format containing audio signal. If not specified, ffx command will read from stdin.
+| <nobr>--element-id</nobr> | signal processing element ID, for an Endpoint element of type RingBuffer
+| <nobr>--channels</nobr> | bitmask of channels to activate (deactivate the others). If not specified, activate all channels present in the playback format
+
+
+
+
+
+
+
+
+
+
+#### record {#ffx_audio_device_record}
+
+Capture audio data directly from ring buffer.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio device record [--duration <duration>] --format <format> [--element-id <element-id>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--duration</nobr> | duration of output signal. Examples: 5ms or 3s. If not specified, press ENTER to stop recording.
+| <nobr>--format</nobr> | output format (see 'ffx audio help' for more information).
+| <nobr>--element-id</nobr> | signal processing element ID, for an Endpoint element of type RingBuffer
+
+
+
+
+
+
+
+
+
+
+#### reset {#ffx_audio_device_reset}
+
+Reset device hardware.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio device reset
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+#### set {#ffx_audio_device_set}
+
+Set a device property.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio device set [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [dai-format](#ffx_audio_device_set_dai-format) | Set the DAI format of device or signal processing element.
+
+
+
+
+
+
+
+
+##### dai-format {#ffx_audio_device_set_dai-format}
+
+Set the DAI format of device or signal processing element.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio device set dai-format [--element-id <element-id>] format
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--element-id</nobr> | signal processing element ID, for an Endpoint element of type Dai
+
+
+
+
+__Examples__
+
+
+<pre>Set the DAI format for a specific Dai Endpoint signal processing element:
+
+    $ ffx audio device set dai-format --element-id 2 48000,2ch,0x3,pcm_signed,16in16,i2s</pre>
+
+
+
+__Notes__
+
+* <pre>This command accepts a DAI format as a comma separated string:
+
+<FrameRate>,<NumChannels>,<ChannelsToUseBitmask>,<DaiSampleFormat>,<SampleSize>,<DaiFrameFormat>
+
+Where:
+    <FrameRate>: integer frame rate in Hz, e.g. 48000
+    <NumChannels>ch: number of channels, e.g. 2ch
+    <ChannelsToUseBitmask>: bitmask for channels that are in use,
+        as a hexadecimal number prefixed with 0x,
+        e.g. 0x3 for the first two channels, usually stereo left/right
+    <DaiSampleFormat>: sample format, one of:
+        pdm, pcm_signed, pcm_unsigned, pcm_float
+    <SampleSize>: sample and slot size in bits as: <ValidBits>in<TotalBits>
+        e.g. 16in32 for 16 valid sample bits in a 32 bit slot
+    <DaiFrameFormat>: frame format, either:
+        a standard format, one of:
+            none, i2s, stereo_left, stereo_right, tdm1, tdm2, tdm3
+        or a custom format:
+                custom:<Justification>;<Clocking>;<FrameSyncOffset>;<FrameSyncSize>
+            where:
+            <Justification>: justification of samples within a slot, one of:
+                left_justified, right_justified
+            <Clocking>: clocking of data samples, one of:
+                raising_sclk, falling_sclk
+            <FrameSyncOffset>: number of sclks between the beginning of a
+                frame sync change and audio samples.
+                e.g. 1 for i2s, 0 for left justified
+            <FrameSyncSize>: number of sclks that the frame sync is high.
+                e.g. 1
+
+Examples:
+    48000,2ch,0x3,pcm_signed,16in32,i2s
+    96000,1ch,0x1,pcm_float,32in32,custom:right_justified;falling_sclk;-1;0</pre>
+
+
+
+
+#### start {#ffx_audio_device_start}
+
+Start device hardware.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio device start
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+#### stop {#ffx_audio_device_stop}
+
+Stop device hardware.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio device stop
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+#### unmute {#ffx_audio_device_unmute}
+
+Request to unmute a stream.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio device unmute
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### gen {#ffx_audio_gen}
+
+Generate an audio signal. Outputs a WAV file written to stdout.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio gen [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [pink-noise](#ffx_audio_gen_pink-noise) | Generate pink noise.
+| [sawtooth](#ffx_audio_gen_sawtooth) | Generate a sawtooth wave signal.
+| [sine](#ffx_audio_gen_sine) | Generate a sine wave signal.
+| [square](#ffx_audio_gen_square) | Generate a square wave signal.
+| [triangle](#ffx_audio_gen_triangle) | Generate a triangle wave signal.
+| [white-noise](#ffx_audio_gen_white-noise) | Generate white noise.
+
+
+__Examples__
+
+
+<pre>ffx audio gen sine --duration 5ms --frequency 440 --amplitude 0.5 --format 48000,int16,2ch</pre>
+
+
+
+
+
+
+
+#### pink-noise {#ffx_audio_gen_pink-noise}
+
+Generate pink noise.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio gen pink-noise --duration <duration> [--amplitude <amplitude>] --format <format>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--duration</nobr> | duration of output signal. Examples: 5ms or 3s.
+| <nobr>--amplitude</nobr> | signal amplitude in range \[0, 1.0]. Default: 1.0.
+| <nobr>--format</nobr> | output format (see 'ffx audio help' for more information).
+
+
+
+
+
+
+
+
+
+
+#### sawtooth {#ffx_audio_gen_sawtooth}
+
+Generate a sawtooth wave signal.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio gen sawtooth --duration <duration> --frequency <frequency> [--amplitude <amplitude>] --format <format>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--duration</nobr> | duration of output signal. Examples: 5ms or 3s.
+| <nobr>--frequency</nobr> | frequency of output wave in Hz.
+| <nobr>--amplitude</nobr> | signal amplitude in range \[0, 1.0]. Default: 1.0.
+| <nobr>--format</nobr> | output format (see 'ffx audio help' for more information).
+
+
+
+
+
+
+
+
+
+
+#### sine {#ffx_audio_gen_sine}
+
+Generate a sine wave signal.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio gen sine --duration <duration> --frequency <frequency> [--amplitude <amplitude>] --format <format>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--duration</nobr> | duration of output signal. Examples: 5ms or 3s.
+| <nobr>--frequency</nobr> | frequency of output wave in Hz.
+| <nobr>--amplitude</nobr> | signal amplitude in range \[0, 1.0]. Default: 1.0.
+| <nobr>--format</nobr> | output format (see 'ffx audio help' for more information).
+
+
+
+
+
+
+
+
+
+
+#### square {#ffx_audio_gen_square}
+
+Generate a square wave signal.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio gen square --duration <duration> --frequency <frequency> [--amplitude <amplitude>] [--duty-cycle <duty-cycle>] --format <format>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--duration</nobr> | duration of output signal. Examples: 5ms or 3s.
+| <nobr>--frequency</nobr> | frequency of output wave in Hz.
+| <nobr>--amplitude</nobr> | signal amplitude in range \[0, 1.0]. Default: 1.0.
+| <nobr>--duty-cycle</nobr> | duty cycle in range \[0, 1.0]. Default: 0.5.
+| <nobr>--format</nobr> | output format (see 'ffx audio help' for more information).
+
+
+
+
+
+
+
+
+
+
+#### triangle {#ffx_audio_gen_triangle}
+
+Generate a triangle wave signal.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio gen triangle --duration <duration> --frequency <frequency> [--amplitude <amplitude>] --format <format>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--duration</nobr> | duration of output signal. Examples: 5ms or 3s.
+| <nobr>--frequency</nobr> | frequency of output wave in Hz.
+| <nobr>--amplitude</nobr> | signal amplitude in range \[0, 1.0]. Default: 1.0.
+| <nobr>--format</nobr> | output format (see 'ffx audio help' for more information).
+
+
+
+
+
+
+
+
+
+
+#### white-noise {#ffx_audio_gen_white-noise}
+
+Generate white noise.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio gen white-noise --duration <duration> [--amplitude <amplitude>] --format <format>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--duration</nobr> | duration of output signal. Examples: 5ms or 3s.
+| <nobr>--amplitude</nobr> | signal amplitude in range \[0, 1.0]. Default: 1.0.
+| <nobr>--format</nobr> | output format (see 'ffx audio help' for more information).
+
+
+
+
+
+
+
+
+
+
+### list-devices {#ffx_audio_list-devices}
+
+Prints all available audio devices on target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio list-devices
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>$ ffx audio list-devices
+$ ffx audio --machine json list-devices</pre>
+
+
+
+
+
+
+
+### play {#ffx_audio_play}
+
+Reads a WAV file from stdin and sends the audio data to audio_core AudioRenderer API.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio play [--usage <usage>] [--buffer-size <buffer-size>] [--packet-count <packet-count>] [--gain <gain>] [--mute <mute>] [--clock <clock>] [--file <file>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--usage</nobr> | purpose of the stream being used to render audio.Accepted values: BACKGROUND, MEDIA, SYSTEM-AGENT, COMMUNICATION, INTERRUPTION,ULTRASOUND. Default: MEDIA.
+| <nobr>--buffer-size</nobr> | buffer size (bytes) to allocate on device VMO.Used to send audio data from ffx tool to AudioRenderer.Defaults to size to hold 1 second of audio data.
+| <nobr>--packet-count</nobr> | how many packets to use when sending data to an AudioRenderer.Defaults to 4 packets.
+| <nobr>--gain</nobr> | gain (decibels) for the renderer. Default: 0 dB
+| <nobr>--mute</nobr> | mute the renderer. Default: false
+| <nobr>--clock</nobr> | explicitly set the renderer's reference clock. By default,SetReferenceClock is not called, which leads to a flexible clock. Options include: 'flexible', 'monotonic', and 'custom,<rate adjustment>,<offset>' where rate adjustment and offset are integers. To set offset without rate adjustment, pass 0in place of rate adjustment.
+| <nobr>--file</nobr> | file in WAV format containing audio signal. If not specified,ffx command will read from stdin.
+
+
+
+
+__Examples__
+
+
+<pre>$ ffx audio gen sine --duration 1s --frequency 440 --amplitude 0.5 --format 48000,int16,2ch | ffx audio play 
+$ ffx audio play --file ~/path/to/sine.wav</pre>
+
+
+
+
+
+
+
+### record {#ffx_audio_record}
+
+Records audio data from audio_core AudioCapturer API and outputs a WAV file to stdout.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx audio record [--duration <duration>] --format <format> [--usage <usage>] [--buffer-size <buffer-size>] [--clock <clock>] [--gain <gain>] [--mute <mute>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--duration</nobr> | duration of output signal. Examples: 5ms or 3s. If not specified,press ENTER to stop recording.
+| <nobr>--format</nobr> | output format (see 'ffx audio help' for more information).
+| <nobr>--usage</nobr> | purpose of the stream being recorded.Accepted values: BACKGROUND, FOREGROUND, SYSTEM-AGENT, COMMUNICATION, ULTRASOUND,or LOOPBACK. Default: COMMUNICATION.
+| <nobr>--buffer-size</nobr> | buffer size (bytes) to allocate on device VMO.Used to retrieve audio data from AudioCapturer.Defaults to size to hold 1 second of audio data.
+| <nobr>--clock</nobr> | explicitly set the capturer's reference clock. By default,SetReferenceClock is not called, which leads to a flexible clock. Options include: 'flexible', 'monotonic', and 'custom,<rate adjustment>,<offset>' where rate adjustment and offset are integers. To set offset without rate adjustment, pass 0in place of rate adjustment.
+| <nobr>--gain</nobr> | gain (decibels) for the capturer. Default: 0 dB
+| <nobr>--mute</nobr> | mute the capturer. Default: false
+
+
+
+
+__Examples__
+
+
+<pre>$ ffx audio record --duration 1s --format 48000,uint8,1ch --usage SYSTEM-AGENT > ~/recording.wav</pre>
+
+
+
+
+
+
+
+## auth {#ffx_auth}
+
+Generate Fuchsia authorization credentials.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx auth [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [generate](#ffx_auth_generate) | Generates authorization credentials for private Fuchsia artifacts
+
+
+
+
+
+
+
+
+### generate {#ffx_auth_generate}
+
+Generates authorization credentials for private Fuchsia artifacts
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx auth generate [--auth <auth>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--auth</nobr> | choice of authentication flow, defaults to pkce which should be acceptable for most users.
+
+
+
+
+__Examples__
+
+
+<pre>ffx auth generate</pre>
+
+
+
+
+
+
+
+## bluetooth {#ffx_bluetooth}
+
+Issue a command to Sapphire, the Bluetooth system.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [pandora](#ffx_bluetooth_pandora) | Start/stop a Pandora gRPC test interface server and bluetooth-rootcanal virtual controller.
+
+
+
+
+
+
+
+
+### pandora {#ffx_bluetooth_pandora}
+
+Start/stop a Pandora gRPC test interface server and bluetooth-rootcanal virtual controller.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth pandora [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [start](#ffx_bluetooth_pandora_start) | Start Pandora server and bluetooth-rootcanal.
+| [stop](#ffx_bluetooth_pandora_stop) | Stop Pandora server and bt-rootcanal if running.
+
+
+__Examples__
+
+
+<pre>ffx bluetooth pandora start --rootcanal-ip 172.16.243.142</pre>
+
+
+
+
+
+
+
+#### start {#ffx_bluetooth_pandora_start}
+
+Start Pandora server and bluetooth-rootcanal.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth pandora start [--grpc-port <grpc-port>] --rootcanal-ip <rootcanal-ip> [--rootcanal-port <rootcanal-port>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--grpc-port</nobr> | the Fuchsia port on which the Pandora server will listen. Default: 8042.
+| <nobr>--rootcanal-ip</nobr> | ip address of the host running the Rootcanal server.
+| <nobr>--rootcanal-port</nobr> | port of Rootcanal server. Default: 6402.
+
+
+
+
+__Examples__
+
+
+<pre>ffx bluetooth pandora start --rootcanal-ip 172.16.243.142</pre>
+
+
+
+
+
+
+
+#### stop {#ffx_bluetooth_pandora_stop}
+
+Stop Pandora server and bt-rootcanal if running.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth pandora stop
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
 
 
 
@@ -1428,6 +2789,36 @@ __Options__ | &nbsp;
 
 
 
+## coverage {#ffx_coverage}
+
+Show coverage from test outputs
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx coverage --test-output-dir <test-output-dir> --clang-dir <clang-dir> [--symbol-index-json <symbol-index-json>] [--export-html <export-html>] [--export-lcov <export-lcov>] [--path-remappings <path-remappings...>] [--compilation-dir <compilation-dir>] [src_files...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--test-output-dir</nobr> | path to ffx test output directory
+| <nobr>--clang-dir</nobr> | path to clang directory, llvm-profdata and llvm-cov are expected in clang_dir/bin
+| <nobr>--symbol-index-json</nobr> | path to symbol index json to load symbol index from
+| <nobr>--export-html</nobr> | directory to export HTML reports to
+| <nobr>--export-lcov</nobr> | path to export LCOV file to
+| <nobr>--path-remappings</nobr> | "<from>,<to>" remapping of source file paths passed through to llvm-cov
+| <nobr>--compilation-dir</nobr> | path to the directory used as a base for relative coverage mapping paths, passed through to llvm-cov
+
+
+
+
+
+
+
+
+
+
 ## daemon {#ffx_daemon}
 
 Interact with/control the ffx daemon
@@ -2180,6 +3571,1237 @@ the daemon, and restarts the daemon if there is no connection. The default
 
 
 
+## driver {#ffx_driver}
+
+Support driver development workflows
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [conformance](#ffx_driver_conformance) | Download or run driver conformance tests.
+| [debug-bind](#ffx_driver_debug-bind) | Allows you to debug bind decisions.
+| [device](#ffx_driver_device) | Performs specified subcommand on device
+| [disable](#ffx_driver_disable) | Disables the given driver, and restart its nodes with rematching.
+| [dump](#ffx_driver_dump) | Dump device tree
+| [i2c](#ffx_driver_i2c) | Perform reads and writes on an I2C device
+| [list](#ffx_driver_list) | List drivers
+| [list-composite-node-specs](#ffx_driver_list-composite-node-specs) | List composite node specs.
+| [list-composites](#ffx_driver_list-composites) | List composites
+| [list-devices](#ffx_driver_list-devices) | List devices
+| [list-hosts](#ffx_driver_list-hosts) | List driver hosts and drivers loaded within them
+| [lspci](#ffx_driver_lspci) | Prints out pci device info
+| [lsusb](#ffx_driver_lsusb) | Print the device tree of the target to stdout
+| [print-input-report](#ffx_driver_print-input-report) | Prints input reports and other information of input devices
+| [register](#ffx_driver_register) | Informs the driver manager that a new driver package is available. The driver manager will cache a copy of the driver
+| [restart](#ffx_driver_restart) | Restart all driver hosts containing the driver specified by driver_path.
+| [run-tool](#ffx_driver_run-tool) | Runs a driver tool executable in the driver_playground.
+| [static-checks](#ffx_driver_static-checks) | Run static checks against a driver file.
+| [test-node](#ffx_driver_test-node) | Commands to interact with test nodes.
+
+
+
+
+
+
+
+
+### conformance {#ffx_driver_conformance}
+
+Download or run driver conformance tests.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver conformance [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [test](#ffx_driver_conformance_test) | Runs driver conformance tests.
+
+
+__Examples__
+
+
+<pre>To run all tests for a given driver:
+
+$ ffx driver conformance test --driver fuchsia-boot:///#driver/my-driver.cm
+
+To run all tests for a given device:
+
+$ ffx driver conformance test --device sys/platform/pt/PCI0/bus/00:05.0/pt/my-device
+
+To run all tests of a given type(s) for a given driver:
+
+$ ffx driver conformance test --driver fuchsia-boot:///#driver/my-driver.cm --types functional,performance
+
+To run an arbitrary test(s) against a given driver:
+
+$ ffx driver conformance test --driver fuchsia-boot:///#driver/my-driver.cm --tests fuchsia-pkg://fuchsia.com/my-test#meta/my-test.cm</pre>
+
+
+
+
+
+
+
+#### test {#ffx_driver_conformance_test}
+
+Runs driver conformance tests.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver conformance test [--device <device>] [--driver <driver>] [--metadata-path <metadata-path>] [--types <types>] [--categories <categories>] [--tests <tests>] [--cache <cache>] [--x64-package <x64-package>] [--arm64-package <arm64-package>] [--driver-source <driver-source>] [--source-host-type <source-host-type>] [--submission-name <submission-name>] [--version <version>] [--automated-only] [--manual-only] [--preview] [--licenses <licenses>] [--generate-submission] [--package-output-dir <package-output-dir>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--device</nobr> | device topological path. e.g. pci-00:05.0-fidl/my-device
+| <nobr>--driver</nobr> | driver libname. e.g. fuchsia-boot:///#driver/my-driver.so
+| <nobr>--metadata-path</nobr> | path to FHCP metadata file.
+| <nobr>--types</nobr> | WIP. comma-separated list of test types. e.g. performance,functional
+| <nobr>--categories</nobr> | comma-separated list of test categories. e.g. imaging::camera,usb
+| <nobr>--tests</nobr> | comma-separated list of test components. e.g. fuchsia-pkg://fuchsia.dev/sometest#meta/sometest.cm,fuchsia-pkg://fuchsia.dev/test2#meta/othertest.cm
+| <nobr>--cache</nobr> | WIP. local directory storing the resources required for offline testing.
+| <nobr>--x64-package</nobr> | path to the x64 driver binary package.
+| <nobr>--arm64-package</nobr> | path to the ARM64 driver binary package.
+| <nobr>--driver-source</nobr> | driver source URL. (ex. Gerrit link).
+| <nobr>--source-host-type</nobr> | host type of the driver source. e.g. gerrit
+| <nobr>--submission-name</nobr> | name of the driver submission. Defaults to driver package URL.
+| <nobr>--version</nobr> | version number of the driver. Must be a URL-safe format.
+| <nobr>--automated-only</nobr> | run only the automated tests.
+| <nobr>--manual-only</nobr> | run only the manual tests.
+| <nobr>--preview</nobr> | only list the tests that would have been run, but do not run the tests.
+| <nobr>--licenses</nobr> | path to the license directory.
+| <nobr>--generate-submission</nobr> | generate submission package. To be used for uploading to the Fuchsia Hardware Portal. Defaults to current working directory. Use `--package-output-dir` to override.
+| <nobr>--package-output-dir</nobr> | save submission package  `package.tar.gz` into the given directory. This will implicitly activate `--generate-submission`.
+
+
+
+
+
+
+
+
+
+
+### debug-bind {#ffx_driver_debug-bind}
+
+Allows you to debug bind decisions.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver debug-bind [-p] [-i] [-s] driver_path device_path
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-p, --print-properties</nobr> | print out the device properties.
+| <nobr>-i, --print-instructions</nobr> | print out the bind program instructions.
+| <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
+
+
+
+
+__Examples__
+
+
+<pre>To debug why a driver did or didn't bind to a particular device:
+
+    $ driver debug-bind '/boot/driver/usb_video.so' 'sys/platform/pci/00:1f.6'</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the bind debugger service
+
+
+### device {#ffx_driver_device}
+
+Performs specified subcommand on device
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver device [-s] [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [bind](#ffx_driver_device_bind) | Binds the driver specified to the specified device.
+| [rebind](#ffx_driver_device_rebind) | Unbinds the driver bound to a device and then attempts to bind a new driver.
+| [unbind](#ffx_driver_device_unbind) | Unbinds the driver bound to the specified device.
+
+
+__Examples__
+
+
+<pre>To unbind a driver
+
+    $ driver device unbind 'sys/platform/pci:00:01.6'</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to open device
+
+
+#### bind {#ffx_driver_device_bind}
+
+Binds the driver specified to the specified device.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver device bind driver_url_suffix device_path
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+#### rebind {#ffx_driver_device_rebind}
+
+Unbinds the driver bound to a device and then attempts to bind a new driver.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver device rebind driver_url_suffix device_path
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+#### unbind {#ffx_driver_device_unbind}
+
+Unbinds the driver bound to the specified device.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver device unbind device_path
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### disable {#ffx_driver_disable}
+
+Disables the given driver, and restart its nodes with rematching.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver disable [-s] url
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
+
+
+
+
+__Examples__
+
+
+<pre>To disable a driver
+
+    $ driver disable 'fuchsia-pkg://fuchsia.com/example_driver#meta/example_driver.cm'
+
+This can also be used with boot drivers, but keep in mind if the driver being disabled is
+critical to the system, the system will become unstable.
+
+    $ driver disable 'fuchsia-boot:///#meta/example_driver.cm'</pre>
+
+
+
+__Notes__
+
+* <pre>After this call, nodes that were bound to the requested driver will either have
+another driver (specifically a fallback driver) bound to them, or the node becomes an unbound node
+ready to bind to a driver later, which is generally done with a register call. If there is a
+fallback driver that might take the place of the driver being disabled, and you want to register
+your own driver for the node, the fallback driver should be disabled as well.</pre>
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
+
+
+### dump {#ffx_driver_dump}
+
+Dump device tree
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver dump [-g] [-s] [device]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-g, --graph</nobr> | output device graph in dot language so that it may be viewed
+| <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
+
+
+
+
+__Examples__
+
+
+<pre>To dump the device tree:
+
+    $ driver dump
+</pre>
+
+
+<pre>To dump the subtree of the device tree under a node:
+
+    $ driver dump my-node-name
+</pre>
+
+
+<pre>To graph device tree:
+
+    $ driver dump --graph | dot -Tpng | display</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
+
+
+### i2c {#ffx_driver_i2c}
+
+Perform reads and writes on an I2C device
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver i2c [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [ping](#ffx_driver_i2c_ping) | Pings all I2C devices found in /dev/class/i2c/
+| [read](#ffx_driver_i2c_read) | Reads a single byte from the address of an I2C device
+| [transact](#ffx_driver_i2c_transact) | Sends a sequence of I2C transactions to an I2C device in the order they are written
+| [write](#ffx_driver_i2c_write) | Writes data to an I2C device
+
+
+
+
+
+
+
+
+#### ping {#ffx_driver_i2c_ping}
+
+Pings all I2C devices found in /dev/class/i2c/
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver i2c ping
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>Ping all I2C devices found in /dev/class/i2c/:
+
+    $ driver i2cutil ping</pre>
+
+
+
+
+
+
+
+#### read {#ffx_driver_i2c_read}
+
+Reads a single byte from the address of an I2C device
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver i2c read device_path [address...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>Read a single byte from the address 0xff04 of the I2C device 000:
+
+    $ driver i2cutil read class/i2c/000 255 4</pre>
+
+
+
+
+
+
+
+#### transact {#ffx_driver_i2c_transact}
+
+Sends a sequence of I2C transactions to an I2C device in the order they are written
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver i2c transact device_path [transactions...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>Send transactions to read 100 bytes, then write the bytes 0xab, 0x02, and 0xff; and then read 4 bytes to I2C device 004:
+
+    $ driver i2cutil transact r 100 w 171 2 255 r 4</pre>
+
+
+
+
+
+
+
+#### write {#ffx_driver_i2c_write}
+
+Writes data to an I2C device
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver i2c write device_path [data...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>Write the bytes 0xab and 0x01 to I2C device 001:
+
+    $ driver i2cutil write class/i2c/001 171 1</pre>
+
+
+
+
+
+
+
+### list {#ffx_driver_list}
+
+List drivers
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver list [-v] [--loaded] [-s]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-v, --verbose</nobr> | list all driver properties
+| <nobr>--loaded</nobr> | only list loaded drivers
+| <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
+
+
+
+
+__Examples__
+
+
+<pre>To list all drivers with properties:
+
+    $ driver list -v
+
+To list only loaded drivers:
+
+    $ driver list --loaded</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
+
+
+### list-composite-node-specs {#ffx_driver_list-composite-node-specs}
+
+List composite node specs.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver list-composite-node-specs [-v] [-n <name>] [-s]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-v, --verbose</nobr> | list all driver properties.
+| <nobr>-n, --name</nobr> | only show the spec with this name.
+| <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
+
+
+
+
+__Examples__
+
+
+<pre>To list all composite node specs with properties:
+
+    $ driver list-composite-node-specs -v
+
+To show a specific composite nod spec, specify a `--name` or `-n` for short:
+
+    $ driver list-composite-node-specs -n example_group</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
+
+
+### list-composites {#ffx_driver_list-composites}
+
+List composites
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver list-composites [-v] [-s]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-v, --verbose</nobr> | list all the properties of a composite.
+| <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
+
+
+
+
+__Examples__
+
+
+<pre>To list all composites:
+
+    $ driver list-composites -v</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
+
+
+### list-devices {#ffx_driver_list-devices}
+
+List devices
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver list-devices [-s] [-v] [--exact] [--fail-on-missing] [device]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
+| <nobr>-v, --verbose</nobr> | list all device properties.
+| <nobr>--exact</nobr> | require an exact match on the device filter, instead of a substring match.
+| <nobr>--fail-on-missing</nobr> | return a non-zero exit code if no matching devices are found.
+
+
+
+
+__Examples__
+
+
+<pre>To list all devices:
+
+    $ driver list-devices -v</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
+
+
+### list-hosts {#ffx_driver_list-hosts}
+
+List driver hosts and drivers loaded within them
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver list-hosts [-s]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
+
+
+
+
+__Examples__
+
+
+<pre>To list all driver hosts:
+
+    $ driver list-hosts</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
+
+
+### lspci {#ffx_driver_lspci}
+
+Prints out pci device info
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver lspci [-v] [-q] [-x] [-n] [-N] [-s <filter>] [--select] [service]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-v, --verbose</nobr> | print verbose device configuration
+| <nobr>-q, --quiet</nobr> | don't print errors found trying to parse the database
+| <nobr>-x, --print-config</nobr> | dump raw configuration space
+| <nobr>-n, --print-numeric</nobr> | print numeric IDs.
+| <nobr>-N, --only-print-numeric</nobr> | only print numeric IDs.
+| <nobr>-s, --filter</nobr> | \[\[<bus>]:]\[slot]\[.\[<func>]]    Show only devices in selected slots
+| <nobr>--select</nobr> | if this exists, the user will be prompted for a component to select.
+
+
+
+
+__Examples__
+
+
+<pre>To show the device tree:
+
+    $ driver lspci</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the device manager service
+
+
+### lsusb {#ffx_driver_lsusb}
+
+Print the device tree of the target to stdout
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver lsusb [-t] [-v] [-c <configuration>] [-d <device>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-t, --tree</nobr> | prints USB device tree
+| <nobr>-v, --verbose</nobr> | verbose output (prints descriptors)
+| <nobr>-c, --configuration</nobr> | prints configuration descriptor for specified configuration (rather than current configuration)
+| <nobr>-d, --device</nobr> | shows only devices with the specified vendor and product ID numbers (in hexadecimal) UsbDevice must be in format vendor\[:product]
+
+
+
+
+__Examples__
+
+
+<pre>To show the device tree:
+
+    $ driver lsusb</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the device manager service
+
+
+### print-input-report {#ffx_driver_print-input-report}
+
+Prints input reports and other information of input devices
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver print-input-report [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [descriptor](#ffx_driver_print-input-report_descriptor) | Prints the descriptors of all input devices
+| [feature](#ffx_driver_print-input-report_feature) | Prints the features of a given input device
+| [get](#ffx_driver_print-input-report_get) | Gets and prints an input report from an input device
+| [read](#ffx_driver_print-input-report_read) | Prints the input reports of all input devices in real-time
+
+
+
+
+
+
+
+
+#### descriptor {#ffx_driver_print-input-report_descriptor}
+
+Prints the descriptors of all input devices
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver print-input-report descriptor [device_path]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>Print the descriptors of all input devices:
+
+    $ driver print-input-report descriptor</pre>
+
+
+<pre>Print the descriptor of input device 001:
+
+    $ driver print-input-report descriptor class/input-report/001</pre>
+
+
+
+
+
+
+
+#### feature {#ffx_driver_print-input-report_feature}
+
+Prints the features of a given input device
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver print-input-report feature device_path
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>Print the features of input device 001:
+
+    $ driver print-input-report feature class/input-report/001</pre>
+
+
+
+
+
+
+
+#### get {#ffx_driver_print-input-report_get}
+
+Gets and prints an input report from an input device
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver print-input-report get device_path device_type
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>Get and print the touch input report of input device 001:
+
+    $ driver print-input-report get class/input-report/001 touch</pre>
+
+
+
+
+
+
+
+#### read {#ffx_driver_print-input-report_read}
+
+Prints the input reports of all input devices in real-time
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver print-input-report read
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>Print the input reports of all input devices in real-time:
+
+    $ driver print-input-report read</pre>
+
+
+
+
+
+
+
+### register {#ffx_driver_register}
+
+Informs the driver manager that a new driver package is available. The driver manager will cache a copy of the driver
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver register [-s] url
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
+
+
+
+
+__Examples__
+
+
+<pre>To register a driver
+
+    $ driver register 'fuchsia-pkg://fuchsia.com/example_driver#meta/example_driver.cm'</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver registrar service
+
+
+### restart {#ffx_driver_restart}
+
+Restart all driver hosts containing the driver specified by driver_path.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver restart [-s] driver_path
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
+
+
+
+
+__Examples__
+
+
+<pre>To restart a driver:
+
+    $ driver restart fuchsia-boot:///#driver/e1000.so</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver manager service
+
+
+### run-tool {#ffx_driver_run-tool}
+
+Runs a driver tool executable in the driver_playground.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver run-tool tool [args...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To run a tool:
+
+    $ driver run-tool fuchsia-pkg://fuchsiasamples.com/eductl#bin/eductl -- fact 5</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver playground service
+
+
+### static-checks {#ffx_driver_static-checks}
+
+Run static checks against a driver file.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver static-checks --driver <driver>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--driver</nobr> | the path to the driver's FAR file
+
+
+
+
+
+
+
+
+
+
+### test-node {#ffx_driver_test-node}
+
+Commands to interact with test nodes.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver test-node [-s] [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [add](#ffx_driver_test-node_add) | Add a test node with a given bind property
+| [remove](#ffx_driver_test-node_remove) | Remove a test node.
+
+
+
+
+
+
+
+
+#### add {#ffx_driver_test-node_add}
+
+Add a test node with a given bind property
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver test-node add name property
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To add a test node to the driver framework:
+
+    $ driver test-node add my-node my-key-string=my-value-string</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
+
+
+#### remove {#ffx_driver_test-node_remove}
+
+Remove a test node.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver test-node remove name
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To remove a test node to the driver framework:
+
+    $ driver test-node remove my-node</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
+
+
+## echo {#ffx_echo}
+
+run echo test against the daemon
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx echo [text]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+## efi {#ffx_efi}
+
+Manipulate efi partition
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx efi [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [create](#ffx_efi_create) | Creates efi partition, copies zircon.bin, bootdata.bin, EFI/BOOT/BOOTX64.EFI, zedboot.bin, etc...
+
+
+
+
+
+
+
+
+### create {#ffx_efi_create}
+
+Creates efi partition, copies zircon.bin, bootdata.bin, EFI/BOOT/BOOTX64.EFI, zedboot.bin, etc...
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx efi create -o <output> [--zircon <zircon>] [--bootdata <bootdata>] [--efi-bootloader <efi-bootloader>] [--zedboot <zedboot>] [--cmdline <cmdline>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-o, --output</nobr> | target file/disk to write EFI partition to
+| <nobr>--zircon</nobr> | optional path to source file for zircon.bin
+| <nobr>--bootdata</nobr> | optional path to source file for bootdata.bin
+| <nobr>--efi-bootloader</nobr> | optional path to source file for EFI/BOOT/BOOTX64.EFI
+| <nobr>--zedboot</nobr> | optional path to a source file for zedboot.bin
+| <nobr>--cmdline</nobr> | optional bootloader cmdline file
+
+
+
+
+
+
+
+
+
+
 ## emu {#ffx_emu}
 
 Start and manage Fuchsia emulators.
@@ -2410,6 +5032,712 @@ shutting down the emulator, for debugging or troubleshooting purposes. The
 working directory will be left in place, and the emulator will be marked
 \[Inactive] in `ffx emu list` results until stop is called for that instance
 without the --persist flag.</pre>
+
+
+
+
+## fuzz {#ffx_fuzz}
+
+Start and manage fuzzers.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx fuzz [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [add](#ffx_fuzz_add) | Adds an input to a fuzzer's corpus.
+| [cleanse](#ffx_fuzz_cleanse) | Clears extraneous bytes from an error input.
+| [fetch](#ffx_fuzz_fetch) | Retrieves the attached fuzzer's corpus.
+| [get](#ffx_fuzz_get) | Gets option(s) from a fuzzer.
+| [list](#ffx_fuzz_list) | Lists available fuzzers.
+| [merge](#ffx_fuzz_merge) | Compacts the attached fuzzer's corpus.
+| [minimize](#ffx_fuzz_minimize) | Reduce the size of an error input.
+| [run](#ffx_fuzz_run) | Generates inputs and fuzz the target.
+| [set](#ffx_fuzz_set) | Sets options on a fuzzer.
+| [shell](#ffx_fuzz_shell) | Starts an interactive fuzzing session.
+| [status](#ffx_fuzz_status) | Gets a fuzzer's execution status.
+| [stop](#ffx_fuzz_stop) | Stops a fuzzer.
+| [try](#ffx_fuzz_try) | Tests a specific input with a fuzzer.
+
+
+
+
+
+
+
+
+### add {#ffx_fuzz_add}
+
+Adds an input to a fuzzer's corpus.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx fuzz add [-o <output>] [-q] [--no-stdout] [--no-stderr] [--no-syslog] [-s] url input
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-o, --output</nobr> | where to send fuzzer logs and artifacts; default is stdout and the current directory
+| <nobr>-q, --quiet</nobr> | if present, suppress non-error output from the ffx tool itself
+| <nobr>--no-stdout</nobr> | disables forwarding standard output from the fuzzer
+| <nobr>--no-stderr</nobr> | disables forwarding standard error from the fuzzer
+| <nobr>--no-syslog</nobr> | disables forwarding system logs from the fuzzer
+| <nobr>-s, --seed</nobr> | add to the seed corpus; default is to add to live corpus
+
+
+
+
+
+
+
+
+
+
+### cleanse {#ffx_fuzz_cleanse}
+
+Clears extraneous bytes from an error input.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx fuzz cleanse [-o <output>] [-q] [--no-stdout] [--no-stderr] [--no-syslog] url input
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-o, --output</nobr> | where to send fuzzer logs and artifacts; default is stdout and the current directory
+| <nobr>-q, --quiet</nobr> | if present, suppress non-error output from the ffx tool itself
+| <nobr>--no-stdout</nobr> | disables forwarding standard output from the fuzzer
+| <nobr>--no-stderr</nobr> | disables forwarding standard error from the fuzzer
+| <nobr>--no-syslog</nobr> | disables forwarding system logs from the fuzzer
+
+
+
+
+
+
+
+
+
+
+### fetch {#ffx_fuzz_fetch}
+
+Retrieves the attached fuzzer's corpus.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx fuzz fetch [-o <output>] [-q] [--no-stdout] [--no-stderr] [--no-syslog] [-s] url
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-o, --output</nobr> | where to send fuzzer logs and artifacts; default is stdout and the current directory
+| <nobr>-q, --quiet</nobr> | if present, suppress non-error output from the ffx tool itself
+| <nobr>--no-stdout</nobr> | disables forwarding standard output from the fuzzer
+| <nobr>--no-stderr</nobr> | disables forwarding standard error from the fuzzer
+| <nobr>--no-syslog</nobr> | disables forwarding system logs from the fuzzer
+| <nobr>-s, --seed</nobr> | fetch the seed corpus; default is to fetch the live corpus
+
+
+
+
+
+
+
+
+
+
+### get {#ffx_fuzz_get}
+
+Gets option(s) from a fuzzer.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx fuzz get [-o <output>] [-q] [--no-stdout] [--no-stderr] [--no-syslog] url [name]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-o, --output</nobr> | where to send fuzzer logs and artifacts; default is stdout and the current directory
+| <nobr>-q, --quiet</nobr> | if present, suppress non-error output from the ffx tool itself
+| <nobr>--no-stdout</nobr> | disables forwarding standard output from the fuzzer
+| <nobr>--no-stderr</nobr> | disables forwarding standard error from the fuzzer
+| <nobr>--no-syslog</nobr> | disables forwarding system logs from the fuzzer
+
+
+
+
+
+
+
+
+
+
+### list {#ffx_fuzz_list}
+
+Lists available fuzzers.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx fuzz list [-j <json-file>] [-p <pattern>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-j, --json-file</nobr> | path to JSON file describing fuzzers; looks for tests.json under $FUCHSIA_DIR by default
+| <nobr>-p, --pattern</nobr> | list all fuzzers matching shell-style glob pattern; default is to list all fuzzers
+
+
+
+
+
+
+
+
+
+
+### merge {#ffx_fuzz_merge}
+
+Compacts the attached fuzzer's corpus.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx fuzz merge [-o <output>] [-q] [--no-stdout] [--no-stderr] [--no-syslog] url
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-o, --output</nobr> | where to send fuzzer logs and artifacts; default is stdout and the current directory
+| <nobr>-q, --quiet</nobr> | if present, suppress non-error output from the ffx tool itself
+| <nobr>--no-stdout</nobr> | disables forwarding standard output from the fuzzer
+| <nobr>--no-stderr</nobr> | disables forwarding standard error from the fuzzer
+| <nobr>--no-syslog</nobr> | disables forwarding system logs from the fuzzer
+
+
+
+
+
+
+
+
+
+
+### minimize {#ffx_fuzz_minimize}
+
+Reduce the size of an error input.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx fuzz minimize [-o <output>] [-q] [--no-stdout] [--no-stderr] [--no-syslog] [-r <runs>] [-t <time>] url input
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-o, --output</nobr> | where to send fuzzer logs and artifacts; default is stdout and the current directory
+| <nobr>-q, --quiet</nobr> | if present, suppress non-error output from the ffx tool itself
+| <nobr>--no-stdout</nobr> | disables forwarding standard output from the fuzzer
+| <nobr>--no-stderr</nobr> | disables forwarding standard error from the fuzzer
+| <nobr>--no-syslog</nobr> | disables forwarding system logs from the fuzzer
+| <nobr>-r, --runs</nobr> | convenient shortcut for "set runs <n>"
+| <nobr>-t, --time</nobr> | convenient shortcut for "set max_total_time <n>"
+
+
+
+
+
+
+
+
+
+
+### run {#ffx_fuzz_run}
+
+Generates inputs and fuzz the target.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx fuzz run [-o <output>] [-q] [--no-stdout] [--no-stderr] [--no-syslog] [-r <runs>] [-t <time>] url
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-o, --output</nobr> | where to send fuzzer logs and artifacts; default is stdout and the current directory
+| <nobr>-q, --quiet</nobr> | if present, suppress non-error output from the ffx tool itself
+| <nobr>--no-stdout</nobr> | disables forwarding standard output from the fuzzer
+| <nobr>--no-stderr</nobr> | disables forwarding standard error from the fuzzer
+| <nobr>--no-syslog</nobr> | disables forwarding system logs from the fuzzer
+| <nobr>-r, --runs</nobr> | convenient shortcut for "set runs <n>"
+| <nobr>-t, --time</nobr> | convenient shortcut for "set max_total_time <n>"
+
+
+
+
+
+
+
+
+
+
+### set {#ffx_fuzz_set}
+
+Sets options on a fuzzer.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx fuzz set [-o <output>] [-q] [--no-stdout] [--no-stderr] [--no-syslog] url name value
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-o, --output</nobr> | where to send fuzzer logs and artifacts; default is stdout and the current directory
+| <nobr>-q, --quiet</nobr> | if present, suppress non-error output from the ffx tool itself
+| <nobr>--no-stdout</nobr> | disables forwarding standard output from the fuzzer
+| <nobr>--no-stderr</nobr> | disables forwarding standard error from the fuzzer
+| <nobr>--no-syslog</nobr> | disables forwarding system logs from the fuzzer
+
+
+
+
+
+
+
+
+
+
+### shell {#ffx_fuzz_shell}
+
+Starts an interactive fuzzing session.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx fuzz shell [-j <json-file>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-j, --json-file</nobr> | path to JSON file describing fuzzers; looks for tests.json under $FUCHSIA_DIR by default
+
+
+
+
+
+
+
+
+
+
+### status {#ffx_fuzz_status}
+
+Gets a fuzzer's execution status.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx fuzz status [-o <output>] [-q] [--no-stdout] [--no-stderr] [--no-syslog] url
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-o, --output</nobr> | where to send fuzzer logs and artifacts; default is stdout and the current directory
+| <nobr>-q, --quiet</nobr> | if present, suppress non-error output from the ffx tool itself
+| <nobr>--no-stdout</nobr> | disables forwarding standard output from the fuzzer
+| <nobr>--no-stderr</nobr> | disables forwarding standard error from the fuzzer
+| <nobr>--no-syslog</nobr> | disables forwarding system logs from the fuzzer
+
+
+
+
+
+
+
+
+
+
+### stop {#ffx_fuzz_stop}
+
+Stops a fuzzer.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx fuzz stop [-q] [url]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-q, --quiet</nobr> | if present, suppress non-error output from the ffx tool itself
+
+
+
+
+
+
+
+
+
+
+### try {#ffx_fuzz_try}
+
+Tests a specific input with a fuzzer.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx fuzz try [-o <output>] [-q] [--no-stdout] [--no-stderr] [--no-syslog] url input
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-o, --output</nobr> | where to send fuzzer logs and artifacts; default is stdout and the current directory
+| <nobr>-q, --quiet</nobr> | if present, suppress non-error output from the ffx tool itself
+| <nobr>--no-stdout</nobr> | disables forwarding standard output from the fuzzer
+| <nobr>--no-stderr</nobr> | disables forwarding standard error from the fuzzer
+| <nobr>--no-syslog</nobr> | disables forwarding system logs from the fuzzer
+
+
+
+
+
+
+
+
+
+
+## inspect {#ffx_inspect}
+
+Query data exposed by components via the Inspect API.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx inspect [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [apply-selectors](#ffx_inspect_apply-selectors) | Apply selectors from a file interactively.
+| [list](#ffx_inspect_list) | Lists all components (relative to the scope where the archivist receives events from) of components that expose inspect.
+| [list-accessors](#ffx_inspect_list-accessors) | Lists all available ArchiveAccessor in the system and their selector for use in "accessor" arguments in other sub-commands.
+| [selectors](#ffx_inspect_selectors) | Lists all available full selectors (component selector + tree selector). If a selector is provided, it’ll only print selectors for that component. If a full selector (component + tree) is provided, it lists all selectors under the given node.
+| [show](#ffx_inspect_show) | Prints the inspect hierarchies that match the given selectors.
+
+
+__Examples__
+
+
+<pre>If you wish to see the JSON format of Inspect, you must pass `--machine json` to the `ffx` command. 
+For example to see the Inspect JSON of all components running in the system, run: 
+
+```
+ffx --machine json inspect show
+```</pre>
+
+
+
+
+
+
+
+### apply-selectors {#ffx_inspect_apply-selectors}
+
+Apply selectors from a file interactively.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx inspect apply-selectors [--snapshot-file <snapshot-file>] [--moniker <moniker>] [--accessor-path <accessor-path>] selector_file
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--snapshot-file</nobr> | path to the inspect json file to read this file contains inspect.json data from snapshot.zip. If not provided, DiagnosticsProvider will be used to get inspect data.
+| <nobr>--moniker</nobr> | moniker of the component to apply the command.
+| <nobr>--accessor-path</nobr> | the path from where to get the ArchiveAccessor connection. If the given path is a directory, the command will look for a `fuchsia.diagnostics.ArchiveAccessor` service file. If the given path is a service file, the command will attempt to connect to it as an ArchiveAccessor.
+
+
+
+
+
+
+
+
+
+
+### list {#ffx_inspect_list}
+
+Lists all components (relative to the scope where the archivist receives events from) of components that expose inspect.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx inspect list [--manifest <manifest>] [--with-url] [--accessor <accessor>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--manifest</nobr> | the name of the manifest file that we are interested in. If this is provided, the output will only contain monikers for components whose url contains the provided name.
+| <nobr>--with-url</nobr> | also print the URL of the component.
+| <nobr>--accessor</nobr> | A selector specifying what `fuchsia.diagnostics.ArchiveAccessor` to connect to. The selector will be in the form of: <moniker>:<directory>:fuchsia.diagnostics.ArchiveAccessorName Typically this is the output of `iquery list-accessors`. For example: `bootstrap/archivist:expose:fuchsia.diagnostics.FeedbackArchiveAccessor` means that the command will connect to the `FeedbackArchiveAccecssor` exposed by `bootstrap/archivist`.
+
+
+
+
+
+
+
+
+
+
+### list-accessors {#ffx_inspect_list-accessors}
+
+Lists all available ArchiveAccessor in the system and their selector for use in "accessor" arguments in other sub-commands.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx inspect list-accessors
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### selectors {#ffx_inspect_selectors}
+
+Lists all available full selectors (component selector + tree selector). If a selector is provided, it’ll only print selectors for that component. If a full selector (component + tree) is provided, it lists all selectors under the given node.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx inspect selectors [--manifest <manifest>] [--accessor <accessor>] [selectors...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--manifest</nobr> | the name of the manifest file that we are interested in. If this is provided, the output will only contain monikers for components whose url contains the provided name.
+| <nobr>--accessor</nobr> | A selector specifying what `fuchsia.diagnostics.ArchiveAccessor` to connect to. The selector will be in the form of: <moniker>:<directory>:fuchsia.diagnostics.ArchiveAccessorName Typically this is the output of `iquery list-accessors`. For example: `bootstrap/archivist:expose:fuchsia.diagnostics.FeedbackArchiveAccessor` means that the command will connect to the `FeedbackArchiveAccecssor` exposed by `bootstrap/archivist`.
+
+
+
+
+
+
+
+
+
+
+### show {#ffx_inspect_show}
+
+Prints the inspect hierarchies that match the given selectors.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx inspect show [--manifest <manifest>] [--accessor <accessor>] [selectors...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--manifest</nobr> | the name of the manifest file that we are interested in. If this is provided, the output will only contain monikers for components whose url contains the provided name.
+| <nobr>--accessor</nobr> | A string specifying what `fuchsia.diagnostics.ArchiveAccessor` to connect to. The selector will be in the form of: <moniker>:<directory>:fuchsia.diagnostics.ArchiveAccessorName Typically this is the output of `iquery list-accessors`. For example: `bootstrap/archivist:expose:fuchsia.diagnostics.FeedbackArchiveAccessor` means that the command will connect to the `FeedbackArchiveAccecssor` exposed by `bootstrap/archivist`.
+
+
+
+
+
+
+
+
+
+
+## log {#ffx_log}
+
+Display logs from a target device
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx log [--filter <filter...>] [--moniker <moniker...>] [--exclude <exclude...>] [--tag <tag...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-monotonic <since-monotonic>] [--until <until>] [--until-monotonic <until-monotonic>] [--hide-tags] [--hide-file] [--no-color] [--show-metadata] [--show-full-moniker] [--clock <clock>] [--raw] [--no-symbolize] [--symbolize <symbolize>] [--select <select...>] [--set-severity <set-severity...>] [--pid <pid>] [--tid <tid>] [--force-select] [--force-set-severity] [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--filter</nobr> | filter for a string in either the message, component or url. May be repeated.
+| <nobr>--moniker</nobr> | filter for a component moniker. May be repeated.
+| <nobr>--exclude</nobr> | exclude a string in either the message, component or url. May be repeated.
+| <nobr>--tag</nobr> | filter for only logs with a given tag. May be repeated.
+| <nobr>--exclude-tags</nobr> | exclude logs with a given tag. May be repeated.
+| <nobr>--severity</nobr> | set the minimum severity. Accepted values (from lower to higher) are: trace, debug, info, warn (or warning), error, fatal. This field is case insensitive.
+| <nobr>--kernel</nobr> | outputs only kernel logs. Overrides any other moniker specified.
+| <nobr>--since</nobr> | show only logs after a certain time (exclusive)
+| <nobr>--since-monotonic</nobr> | show only logs after a certain time (as a monotonic timestamp: seconds from the target's boot time).
+| <nobr>--until</nobr> | show only logs until a certain time (exclusive)
+| <nobr>--until-monotonic</nobr> | show only logs until a certain time (as a monotonic timestamp: seconds since the target's boot time).
+| <nobr>--hide-tags</nobr> | hide the tag field from output (does not exclude any log messages)
+| <nobr>--hide-file</nobr> | hide the file and line number field from output (does not exclude any log messages)
+| <nobr>--no-color</nobr> | disable coloring logs according to severity. Note that you can permanently disable this with `ffx config set log_cmd.color false`
+| <nobr>--show-metadata</nobr> | shows process-id and thread-id in log output
+| <nobr>--show-full-moniker</nobr> | shows the full moniker in log output. By default this is false and only the last segment of the moniker is printed.
+| <nobr>--clock</nobr> | how to display log timestamps. Options are "utc", "local", or "monotonic" (i.e. nanos since target boot). Default is monotonic.
+| <nobr>--raw</nobr> | if provided, logs will not be symbolized
+| <nobr>--no-symbolize</nobr> | if provided, the symbolizer will not be spawned like raw, but actually disables the symbolizer process.
+| <nobr>--symbolize</nobr> | configure symbolization options. Valid options are: - pretty (default): pretty concise symbolization - off: disables all symbolization - classic: traiditional, non-prettified symbolization
+| <nobr>--select</nobr> | DEPRECATED: use --set-severity
+| <nobr>--set-severity</nobr> | configure the log settings on the target device for components matching the given selector. This modifies the minimum log severity level emitted by components during the logging session. Specify using the format <component-selector>#<log-level>, with level as one of FATAL|ERROR|WARN|INFO|DEBUG|TRACE. May be repeated.
+| <nobr>--pid</nobr> | filters by pid
+| <nobr>--tid</nobr> | filters by tid
+| <nobr>--force-select</nobr> | DEPRECATED: use --force-set-severity
+| <nobr>--force-set-severity</nobr> | if enabled, selectors will be passed directly to Archivist without any filtering. If disabled and no matching components are found, the user will be prompted to either enable this or be given a list of selectors to choose from.
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [dump](#ffx_log_dump) | Dumps all log from a given target's session.
+| [watch](#ffx_log_watch) | Watches for and prints logs from a target. Default if no sub-command is specified.
+
+
+__Examples__
+
+
+<pre>Dump the most recent logs and stream new ones as they happen:
+  $ ffx log
+
+Stream new logs starting from the current time, filtering for severity of at least "WARN":
+  $ ffx log --severity warn --since now
+
+Stream logs where the source moniker, component url and message do not include "sys":
+  $ ffx log --exclude sys
+
+Stream ERROR logs with source moniker, component url or message containing either
+"netstack" or "remote-control.cm", but not containing "sys":
+  $ ffx log --severity error --filter netstack --filter remote-control.cm --exclude sys
+
+Dump all available logs where the source moniker, component url, or message contains
+"remote-control":
+  $ ffx log --filter remote-control dump
+
+Dump all logs from the last 30 minutes logged before 5 minutes ago:
+  $ ffx log --since "30m ago" --until "5m ago" dump
+
+Enable DEBUG logs from the "core/audio" component while logs are streaming:
+  $ ffx log --set-severity core/audio#DEBUG</pre>
+
+
+
+__Notes__
+
+* <pre>Logs are retrieve from the target at the moment this command is called.
+
+You may see some additional information attached to the log line:
+
+- `dropped=N`: this means that N logs attributed to the component were dropped when the component
+  wrote to the log socket. This can happen when archivist cannot keep up with the rate of logs being
+  emitted by the component and the component filled the log socket buffer in the kernel.
+
+- `rolled=N`: this means that N logs rolled out from the archivist buffer and ffx never saw them.
+  This can happen when more logs are being ingested by the archivist across all components and the
+  ffx couldn't retrieve them fast enough.
+
+Symbolization is performed in the background using the symbolizer host tool. You can pass
+additional arguments to the symbolizer tool (for example, to add a remote symbol server) using:
+  $ ffx config set proactive_log.symbolize.extra_args "--symbol-server gs://some-url/path --symbol-server gs://some-other-url/path ..."
+
+To learn more about configuring the log viewer, visit https://fuchsia.dev/fuchsia-src/development/tools/ffx/commands/log</pre>
+
+
+
+
+### dump {#ffx_log_dump}
+
+Dumps all log from a given target's session.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx log dump
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### watch {#ffx_log_watch}
+
+Watches for and prints logs from a target. Default if no sub-command is specified.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx log watch
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
 
 
 
@@ -8904,6 +12232,319 @@ __Options__ | &nbsp;
 
 
 
+## power {#ffx_power}
+
+Control system power features
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx power [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [debugcmd](#ffx_power_debugcmd) | Send a debug command to the Power Manager
+| [system-activity](#ffx_power_system-activity) | Manipulate SAG power elements
+
+
+
+
+
+
+
+
+### debugcmd {#ffx_power_debugcmd}
+
+Send a debug command to the Power Manager
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx power debugcmd --node-name <node-name> --command <command> [--args <args...>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--node-name</nobr> | name of target node
+| <nobr>--command</nobr> | debug command to send
+| <nobr>--args</nobr> | arguments for the debug command
+
+
+
+
+
+
+
+
+
+
+### system-activity {#ffx_power_system-activity}
+
+Manipulate SAG power elements
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx power system-activity [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [application-activity](#ffx_power_system-activity_application-activity) | Controls the topology-test-daemon component to manipulate application_activity power element power levels in system_activity_governor.
+
+
+
+
+
+
+
+
+#### application-activity {#ffx_power_system-activity_application-activity}
+
+Controls the topology-test-daemon component to manipulate application_activity power element power levels in system_activity_governor.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx power system-activity application-activity [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [start](#ffx_power_system-activity_application-activity_start) | Start application activity on the target
+| [stop](#ffx_power_system-activity_application-activity_stop) | Stop application activity on the target
+
+
+__Examples__
+
+
+<pre>To change application_activity power level to 1:
+
+    $ ffx power system-activity application-activity start
+
+    To change application_activity power level to 0:
+
+    $ ffx power system-activity application-activity stop</pre>
+
+
+
+__Notes__
+
+* <pre>If the topology-test-daemon component is not available to the target, then this command will not
+work properly.</pre>
+
+
+
+
+##### start {#ffx_power_system-activity_application-activity_start}
+
+Start application activity on the target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx power system-activity application-activity start
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+##### stop {#ffx_power_system-activity_application-activity_stop}
+
+Stop application activity on the target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx power system-activity application-activity stop
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+## process {#ffx_process}
+
+Processes related commands
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx process [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [filter](#ffx_process_filter) | outputs information about the processes that correspond to the koids input
+| [generate-fuchsia-map](#ffx_process_generate-fuchsia-map) | outputs the json required to generate a map of all processes and channels
+| [kill](#ffx_process_kill) | Attempts to kill a process by it's KOID or process name.
+| [list](#ffx_process_list) | outputs a list containing the name and koid of all processes
+| [stack_trace](#ffx_process_stack_trace) | Attempts to get a strack trace a process by it's KOID or process name.
+
+
+
+
+
+
+
+
+### filter {#ffx_process_filter}
+
+outputs information about the processes that correspond to the koids input
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx process filter [process_koids...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### generate-fuchsia-map {#ffx_process_generate-fuchsia-map}
+
+outputs the json required to generate a map of all processes and channels
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx process generate-fuchsia-map
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### kill {#ffx_process_kill}
+
+Attempts to kill a process by it's KOID or process name.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx process kill task_to_kill
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### list {#ffx_process_list}
+
+outputs a list containing the name and koid of all processes
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx process list [--verbose]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--verbose</nobr> | outputs all processes and the kernel objects owned by each of them
+
+
+
+
+
+
+
+
+
+
+### stack_trace {#ffx_process_stack_trace}
+
+Attempts to get a strack trace a process by it's KOID or process name.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx process stack_trace task
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
 ## product {#ffx_product}
 
 Discover and access product bundle metadata and image data.
@@ -9226,6 +12867,908 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--devices</nobr> | list the virtual devices linked to this product bundle.
 | <nobr>--device</nobr> | print the details of a virtual device linked to this product bundle.
+
+
+
+
+
+
+
+
+
+
+## profile {#ffx_profile}
+
+Profile run-time information from various subsystems
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [cpu](#ffx_profile_cpu) | Query CPU-related information
+| [gpu](#ffx_profile_gpu) | Access GPU usage information
+| [heapdump](#ffx_profile_heapdump) | Profile and dump heap memory usage
+| [memory](#ffx_profile_memory) | Query memory related information
+| [network](#ffx_profile_network) | Access network activity information
+| [power](#ffx_profile_power) | Access power-related information
+| [temperature](#ffx_profile_temperature) | Access temperature-related information
+
+
+
+
+
+
+
+
+### cpu {#ffx_profile_cpu}
+
+Query CPU-related information
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile cpu [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [load](#ffx_profile_cpu_load) | Collect and print CPU usage data for the specified time frame, or instruct the metrics-logger component to record the CPU usage data to Inspect, Trace, and/or syslog.
+
+
+
+
+
+
+
+
+#### load {#ffx_profile_cpu_load}
+
+Collect and print CPU usage data for the specified time frame, or instruct the metrics-logger component to record the CPU usage data to Inspect, Trace, and/or syslog.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile cpu load [-d <duration>] [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-d, --duration</nobr> | duration over which to measure and print the CPU load
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [start](#ffx_profile_cpu_load_start) | Start logging on the target
+| [stop](#ffx_profile_cpu_load_stop) | Stop logging on the target
+
+
+__Examples__
+
+
+<pre>1) To measure the CPU load over a two second duration:
+
+    $ ffx profile cpu load --duration 2s
+
+    The measured CPU load from each core is printed in the following format:
+
+        CPU 0: 0.66%
+        CPU 1: 1.56%
+        CPU 2: 0.83%
+        CPU 3: 0.71%
+        Total: 3.76%
+
+    The valid range for each CPU load is \[0-100]%. The "Total" value represents the summation of the load percentages of all CPU cores and is valid in the range \[0-100*\[NUM_CPU]]%.
+
+2) To log CPU load every 500 ms indefinitely:
+
+    $ ffx profile cpu load start --interval 500ms
+
+    Logged samples will be available via iquery under core/metrics-logger and via tracing in the `metrics_logger` category.
+
+3) To log CPU load every 1 second for 30 seconds with output-to-syslog enabled:
+
+    $ ffx profile cpu load start --interval 1s -d 30s --output-to-syslog
+
+    Logged samples will be available in syslog, via iquery under core/metrics-logger and via tracing in the `metrics_logger` category.
+</pre>
+
+
+
+__Notes__
+
+* <pre>Please specify a duration for immediate load display, or alternatively, utilize the start/stop subcommand to instruct the metrics-logger component to record the CPU usage data to Inspect, Trace,and/or syslog.
+If the metrics-logger component is not available to the target, add `--with //src/power/metrics-logger` to fx set.</pre>
+
+
+
+
+##### start {#ffx_profile_cpu_load_start}
+
+Start logging on the target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile cpu load start -s <interval> [--output-to-syslog] [-d <duration>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-s, --interval</nobr> | interval for logging the CPU load
+| <nobr>--output-to-syslog</nobr> | toggle for logging CPU loads to syslog
+| <nobr>-d, --duration</nobr> | duration for which to log; if omitted, logging will continue indefinitely
+
+
+
+
+
+
+
+
+
+
+##### stop {#ffx_profile_cpu_load_stop}
+
+Stop logging on the target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile cpu load stop
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### gpu {#ffx_profile_gpu}
+
+Access GPU usage information
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile gpu [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [usage](#ffx_profile_gpu_usage) | Controls the metrics-logger component to log gpu usage. Logged samples will be available in syslog, via iquery under core/metrics-logger and via tracing in the `metrics_logger` category.
+
+
+
+
+
+
+
+
+#### usage {#ffx_profile_gpu_usage}
+
+Controls the metrics-logger component to log gpu usage. Logged samples will be available in syslog, via iquery under core/metrics-logger and via tracing in the `metrics_logger` category.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile gpu usage [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [start](#ffx_profile_gpu_usage_start) | Start logging on the target
+| [stop](#ffx_profile_gpu_usage_stop) | Stop logging on the target
+
+
+__Examples__
+
+
+<pre>To poll gpu usage every 500 ms indefinitely:
+
+    $ ffx profile gpu usage start --interval 500ms
+
+To poll gpu driver every 1 second for 30 seconds with output-to-syslog enabled:
+
+    $ ffx profile gpu usage start --interval 1s -d 30s --output-to-syslog</pre>
+
+
+
+__Notes__
+
+* <pre>If the metrics-logger component is not available to the target, then this command will not work
+properly. Add --with //src/power/metrics-logger to fx set.</pre>
+
+
+
+
+##### start {#ffx_profile_gpu_usage_start}
+
+Start logging on the target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile gpu usage start -s <interval> [--output-to-syslog] [-d <duration>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-s, --interval</nobr> | interval for polling the GPU driver
+| <nobr>--output-to-syslog</nobr> | toggle for logging samples to syslog
+| <nobr>-d, --duration</nobr> | duration for which to log; if omitted, logging will continue indefinitely
+
+
+
+
+
+
+
+
+
+
+##### stop {#ffx_profile_gpu_usage_stop}
+
+Stop logging on the target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile gpu usage stop
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### heapdump {#ffx_profile_heapdump}
+
+Profile and dump heap memory usage
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile heapdump [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [download](#ffx_profile_heapdump_download) | Download stored snapshot
+| [list](#ffx_profile_heapdump_list) | List stored snapshots
+| [snapshot](#ffx_profile_heapdump_snapshot) | Snapshot current heap memory usage
+
+
+
+
+
+
+
+
+#### download {#ffx_profile_heapdump_download}
+
+Download stored snapshot
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile heapdump download [--collector <collector>] --snapshot-id <snapshot-id> [--with-tags] --output-file <output-file>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--collector</nobr> | moniker of the collector to be queried (default: autodetect)
+| <nobr>--snapshot-id</nobr> | snapshot ID to be downloaded
+| <nobr>--with-tags</nobr> | write per-block metadata (as tags) in the protobuf file
+| <nobr>--output-file</nobr> | output protobuf file
+
+
+
+
+
+
+
+
+
+
+#### list {#ffx_profile_heapdump_list}
+
+List stored snapshots
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile heapdump list [--collector <collector>] [--by-name <by-name>] [--by-koid <by-koid>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--collector</nobr> | moniker of the collector to be queried (default: autodetect)
+| <nobr>--by-name</nobr> | select process by name
+| <nobr>--by-koid</nobr> | select process by koid
+
+
+
+
+
+
+
+
+
+
+#### snapshot {#ffx_profile_heapdump_snapshot}
+
+Snapshot current heap memory usage
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile heapdump snapshot [--collector <collector>] [--by-name <by-name>] [--by-koid <by-koid>] --output-file <output-file> [--with-tags] [--output-contents-dir <output-contents-dir>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--collector</nobr> | moniker of the collector to be queried (default: autodetect)
+| <nobr>--by-name</nobr> | select process by name
+| <nobr>--by-koid</nobr> | select process by koid
+| <nobr>--output-file</nobr> | output protobuf file
+| <nobr>--with-tags</nobr> | write per-block metadata (as tags) in the protobuf file
+| <nobr>--output-contents-dir</nobr> | optional directory to dump each blocks' contents into
+
+
+
+
+
+
+
+
+
+
+### memory {#ffx_profile_memory}
+
+Query memory related information
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile memory [--debug-json] [--process-koids <process-koids...>] [--process-names <process-names...>] [--interval <interval>] [--buckets] [--undigested] [--csv] [--exact-sizes] [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--debug-json</nobr> | outputs the json returned by memory_monitor. For debug purposes only, no garantee is made on the stability of the output of this command.
+| <nobr>--process-koids</nobr> | filters by process koids. Repeatable flag.
+| <nobr>--process-names</nobr> | filters by process names (exact match). Repeatable flag.
+| <nobr>--interval</nobr> | repeats the command at the given interval (in seconds) until terminated.
+| <nobr>--buckets</nobr> | prints a bucketized digest of the memory usage.
+| <nobr>--undigested</nobr> | displays the detailed view of only the undigested memory (memory not part of any bucket) instead of the full memory.
+| <nobr>--csv</nobr> | outputs csv that for every process shows the device uptime in seconds, the process koid, the process name, and the private, scale, and total memory usage. This option is not supported with other output options like --machine.
+| <nobr>--exact-sizes</nobr> | outputs the exact byte sizes, as opposed to a human-friendly format. Does not impact machine oriented outputs, such as CSV and JSON outputs.
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [signal](#ffx_profile_memory_signal) | Signals userspace clients with specified memory pressure level. Clients can use this command to test their response to memory pressure. Does not affect the real memory pressure level on the system, or trigger any kernel reclamation tasks.
+
+
+
+
+
+
+
+
+#### signal {#ffx_profile_memory_signal}
+
+Signals userspace clients with specified memory pressure level. Clients can use this command to test their response to memory pressure. Does not affect the real memory pressure level on the system, or trigger any kernel reclamation tasks.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile memory signal level
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### network {#ffx_profile_network}
+
+Access network activity information
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile network [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [activity](#ffx_profile_network_activity) | Controls the metrics-logger component to log network activity. Logged samples will be available in syslog, via iquery under core/metrics-logger and via tracing in the `metrics_logger` category.
+
+
+
+
+
+
+
+
+#### activity {#ffx_profile_network_activity}
+
+Controls the metrics-logger component to log network activity. Logged samples will be available in syslog, via iquery under core/metrics-logger and via tracing in the `metrics_logger` category.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile network activity [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [start](#ffx_profile_network_activity_start) | Start logging on the target
+| [stop](#ffx_profile_network_activity_stop) | Stop logging on the target
+
+
+__Examples__
+
+
+<pre>To poll network activity every 500 ms indefinitely:
+
+    $ ffx profile network activity start --interval 500ms
+
+To poll network activity every 1 second for 30 seconds with output-to-syslog enabled:
+
+    $ ffx profile network activity start --interval 1s -d 30s --output-to-syslog</pre>
+
+
+
+__Notes__
+
+* <pre>If the metrics-logger component is not available to the target, then this command will not work
+properly. Add --with //src/power/metrics-logger to fx set.</pre>
+
+
+
+
+##### start {#ffx_profile_network_activity_start}
+
+Start logging on the target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile network activity start -s <interval> [--output-to-syslog] [-d <duration>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-s, --interval</nobr> | interval for polling the network activity
+| <nobr>--output-to-syslog</nobr> | toggle for logging samples to syslog
+| <nobr>-d, --duration</nobr> | duration for which to log; if omitted, logging will continue indefinitely
+
+
+
+
+
+
+
+
+
+
+##### stop {#ffx_profile_network_activity_stop}
+
+Stop logging on the target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile network activity stop
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### power {#ffx_profile_power}
+
+Access power-related information
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile power [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [logger](#ffx_profile_power_logger) | Controls the metrics-logger component to log power. Logged power samples will be available in syslog, via iquery under core/metrics-logger and via tracing in the `metrics_logger` category.
+
+
+
+
+
+
+
+
+#### logger {#ffx_profile_power_logger}
+
+Controls the metrics-logger component to log power. Logged power samples will be available in syslog, via iquery under core/metrics-logger and via tracing in the `metrics_logger` category.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile power logger [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [start](#ffx_profile_power_logger_start) | Start logging on the target
+| [stop](#ffx_profile_power_logger_stop) | Stop logging on the target
+
+
+__Examples__
+
+
+<pre>To poll power sensor every 500 ms indefinitely:
+
+    $ ffx profile power logger start --sampling-interval 500ms
+
+To poll power sensor every 500 ms and summarize statistics every 1 second for 30 seconds with output-samples-to-syslog and output-stats-to-syslog enabled:
+
+    $ ffx profile power logger start --sampling-interval 500ms --statistics-interval 1s --output-stats-to-syslog --output-samples-to-syslog -d 30s</pre>
+
+
+
+__Notes__
+
+* <pre>If the metrics-logger component is not available to the target, then this command will not work
+properly. Add --with //src/power/metrics-logger to fx set.</pre>
+
+
+
+
+##### start {#ffx_profile_power_logger_start}
+
+Start logging on the target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile power logger start [-l <statistics-interval>] -s <sampling-interval> [--output-samples-to-syslog] [--output-stats-to-syslog] [-d <duration>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-l, --statistics-interval</nobr> | interval for summarizing statistics; if omitted, statistics is disabled
+| <nobr>-s, --sampling-interval</nobr> | interval for polling the sensor
+| <nobr>--output-samples-to-syslog</nobr> | toggle for logging samples to syslog
+| <nobr>--output-stats-to-syslog</nobr> | toggle for logging statistics to syslog
+| <nobr>-d, --duration</nobr> | duration for which to log; if omitted, logging will continue indefinitely
+
+
+
+
+
+
+
+
+
+
+##### stop {#ffx_profile_power_logger_stop}
+
+Stop logging on the target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile power logger stop
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### temperature {#ffx_profile_temperature}
+
+Access temperature-related information
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile temperature [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [logger](#ffx_profile_temperature_logger) | Controls the metrics-logger component to log temperature. Logged temperature samples will be available in syslog, via iquery under core/metrics-logger and via tracing in the `metrics_logger` category.
+
+
+
+
+
+
+
+
+#### logger {#ffx_profile_temperature_logger}
+
+Controls the metrics-logger component to log temperature. Logged temperature samples will be available in syslog, via iquery under core/metrics-logger and via tracing in the `metrics_logger` category.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile temperature logger [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [start](#ffx_profile_temperature_logger_start) | Start logging on the target
+| [stop](#ffx_profile_temperature_logger_stop) | Stop logging on the target
+
+
+__Examples__
+
+
+<pre>To poll temperature sensor every 500 ms indefinitely:
+
+    $ ffx profile temperature logger start --sampling-interval 500ms
+
+To poll temperature sensor every 500 ms and summarize statistics every 1 second for 30 seconds with output-samples-to-syslog and output-stats-to-syslog enabled:
+
+    $ ffx profile temperature logger start --sampling-interval 500ms --statistics-interval 1s --output-stats-to-syslog --output-samples-to-syslog -d 30s</pre>
+
+
+
+__Notes__
+
+* <pre>If the metrics-logger component is not available to the target, then this command will not work
+properly. Add --with //src/power/metrics-logger to fx set.</pre>
+
+
+
+
+##### start {#ffx_profile_temperature_logger_start}
+
+Start logging on the target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile temperature logger start [-l <statistics-interval>] -s <sampling-interval> [--output-samples-to-syslog] [--output-stats-to-syslog] [-d <duration>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-l, --statistics-interval</nobr> | interval for summarizing statistics; if omitted, statistics is disabled
+| <nobr>-s, --sampling-interval</nobr> | interval for polling the sensor
+| <nobr>--output-samples-to-syslog</nobr> | toggle for logging samples to syslog
+| <nobr>--output-stats-to-syslog</nobr> | toggle for logging statistics to syslog
+| <nobr>-d, --duration</nobr> | duration for which to log; if omitted, logging will continue indefinitely
+
+
+
+
+
+
+
+
+
+
+##### stop {#ffx_profile_temperature_logger_stop}
+
+Stop logging on the target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile temperature logger stop
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+## profiler {#ffx_profiler}
+
+Interact with the profiling subsystem.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profiler [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [attach](#ffx_profiler_attach) | Profile a running task or component
+| [launch](#ffx_profiler_launch) | Record a profile.
+
+
+
+
+
+
+
+
+### attach {#ffx_profiler_attach}
+
+Profile a running task or component
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profiler attach [--url <url>] [--moniker <moniker>] [--pids <pids...>] [--tids <tids...>] [--job-ids <job-ids...>] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--sample-period-us <sample-period-us>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--url</nobr> | url of a component to profile. If there is no matching component, wait for one to appear.
+| <nobr>--moniker</nobr> | moniker of a component to profile. If there is no matching component, the profiler will
+| <nobr>--pids</nobr> | pids to profile
+| <nobr>--tids</nobr> | tids to profile
+| <nobr>--job-ids</nobr> | jobs to profile
+| <nobr>--duration</nobr> | how long to profiler for. If unspecified, will interactively wait until <ENTER> is pressed.
+| <nobr>--output</nobr> | name of output trace file. Defaults to profile.pb.
+| <nobr>--print-stats</nobr> | print stats about how the profiling session went
+| <nobr>--symbolize</nobr> | if false, output the raw sample file instead of attempting to symbolize it
+| <nobr>--pprof-conversion</nobr> | if false, output the raw symbolized sample file instead of attempting to convert to the pprof format. Ignored if --symbolize is false.
+| <nobr>--sample-period-us</nobr> | how frequently to take a sample
+
+
+
+
+
+
+
+
+
+
+### launch {#ffx_profiler_launch}
+
+Record a profile.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profiler launch --url <url> [--moniker <moniker>] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--sample-period-us <sample-period-us>] [--test] [--test-filters <test-filters...>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--url</nobr> | url of a component to launch and profile
+| <nobr>--moniker</nobr> | moniker of a component to attach to and profile. If specified in combination with `--url`, will attempt to launch the component at the given moniker.
+| <nobr>--duration</nobr> | how long in seconds to profile for. If unspecified, will interactively wait until <ENTER> is pressed.
+| <nobr>--output</nobr> | name of output trace file. Defaults to profile.pb.
+| <nobr>--print-stats</nobr> | print stats about how the profiling session went
+| <nobr>--symbolize</nobr> | if false, output the raw sample file instead of attempting to symbolize it
+| <nobr>--pprof-conversion</nobr> | if false, output the raw symbolized sample file instead of attempting to convert to the pprof format. Ignored if --symbolize is false.
+| <nobr>--sample-period-us</nobr> | how frequently to take a sample. This is the time interval between samples, in microseconds. The default is 10,000 microseconds (10 ms).
+| <nobr>--test</nobr> | the package being launched is a test to be launched via test_manager
+| <nobr>--test-filters</nobr> | test case filters to apply to profiled tests
 
 
 
@@ -9875,6 +14418,707 @@ __Options__ | &nbsp;
 
 
 
+## scrutiny {#ffx_scrutiny}
+
+Audit the security of Fuchsia
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [extract](#ffx_scrutiny_extract) | Extracts common Fuchsia file types
+| [list](#ffx_scrutiny_list) | Lists properties about build artifacts
+| [shell](#ffx_scrutiny_shell) | Launch the scrutiny shell
+| [verify](#ffx_scrutiny_verify) | Verify the build
+
+
+
+
+
+
+
+
+### extract {#ffx_scrutiny_extract}
+
+Extracts common Fuchsia file types
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny extract [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [blobfs](#ffx_scrutiny_extract_blobfs) | Extracts a Blobfs block file
+| [fvm](#ffx_scrutiny_extract_fvm) | Extracts a FVM file
+| [package](#ffx_scrutiny_extract_package) | Extracts a Fuchsia package from a Url
+| [structured-config](#ffx_scrutiny_extract_structured-config) | Extracts the structured configuration from Fuchsia build artifacts.
+| [zbi](#ffx_scrutiny_extract_zbi) | Extracts the Zircon Boot Image
+
+
+
+
+
+
+
+
+#### blobfs {#ffx_scrutiny_extract_blobfs}
+
+Extracts a Blobfs block file
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny extract blobfs input output
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To extract a Blobfs block file:
+
+        $ffx scrutiny extract blobfs blob.blk /tmp/blobs</pre>
+
+
+
+__Notes__
+
+* <pre>Extracts a blobfs block file to a specific directory.</pre>
+
+
+
+
+#### fvm {#ffx_scrutiny_extract_fvm}
+
+Extracts a FVM file
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny extract fvm input output
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To extract a FVM file:
+
+        $ffx scrutiny extract fvm fvm.blk /tmp/fvm</pre>
+
+
+
+__Notes__
+
+* <pre>Extracts a FVM to a specific directory.</pre>
+
+
+
+
+#### package {#ffx_scrutiny_extract_package}
+
+Extracts a Fuchsia package from a Url
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny extract package --product-bundle <product-bundle> --url <url> --output <output> [--recovery]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--product-bundle</nobr> | a path to a product bundle that contains the package.
+| <nobr>--url</nobr> | the package url.
+| <nobr>--output</nobr> | the location to write the output artifacts.
+| <nobr>--recovery</nobr> | build scrutiny model based on recovery-mode build artifacts.
+
+
+
+
+__Examples__
+
+
+<pre>To extract a Fuchsia package from a url:
+
+        $ ffx scrutiny extract package --product-bundle $(fx get-build-dir)/obj/build/images/fuchsia/product_bundle --url fuchsia-pkg://fuchsia.com/foo --output /tmp/foo</pre>
+
+
+
+__Notes__
+
+* <pre>Extracts a package to a specific directory.</pre>
+
+
+
+
+#### structured-config {#ffx_scrutiny_extract_structured-config}
+
+Extracts the structured configuration from Fuchsia build artifacts.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny extract structured-config --product-bundle <product-bundle> --build-path <build-path> --depfile <depfile> --output <output> [--recovery]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--product-bundle</nobr> | path to a product bundle.
+| <nobr>--build-path</nobr> | path to the build directory which is used to rebase the paths in the depfile.
+| <nobr>--depfile</nobr> | path to a depfile that should be written for build integration
+| <nobr>--output</nobr> | path to file to which to write the extracted configuration.
+| <nobr>--recovery</nobr> | build scrutiny model based on recovery-mode build artifacts.
+
+
+
+
+
+
+__Notes__
+
+* <pre>Extracts structured configuration</pre>
+
+
+
+
+#### zbi {#ffx_scrutiny_extract_zbi}
+
+Extracts the Zircon Boot Image
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny extract zbi input output
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To extract a Zircon Boot Image:
+
+        $ffx scrutiny extract zbi foo.zbi /tmp/foo</pre>
+
+
+
+__Notes__
+
+* <pre>Extracts a ZBI to a specific directory.</pre>
+
+
+
+
+### list {#ffx_scrutiny_list}
+
+Lists properties about build artifacts
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny list [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [components](#ffx_scrutiny_list_components) | Lists all the components in the build
+| [package](#ffx_scrutiny_list_package) | Lists all the files in a package
+| [packages](#ffx_scrutiny_list_packages) | Lists all the packages in the build
+
+
+
+
+
+
+
+
+#### components {#ffx_scrutiny_list_components}
+
+Lists all the components in the build
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny list components --product-bundle <product-bundle> [--recovery]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--product-bundle</nobr> | path to a product bundle.
+| <nobr>--recovery</nobr> | build scrutiny model based on recovery-mode build artifacts.
+
+
+
+
+__Examples__
+
+
+<pre>To list all the components in the build:
+
+        $ffx scrutiny list components --product-bundle $(fx get-build-dir)/obj/build/images/fuchsia/product_bundle</pre>
+
+
+
+__Notes__
+
+* <pre>Lists all the components in the build in a json format.</pre>
+
+
+
+
+#### package {#ffx_scrutiny_list_package}
+
+Lists all the files in a package
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny list package --product-bundle <product-bundle> --url <url> [--recovery]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--product-bundle</nobr> | path to a product bundle.
+| <nobr>--url</nobr> | fuchsia url to the package.
+| <nobr>--recovery</nobr> | build scrutiny model based on recovery-mode build artifacts.
+
+
+
+
+__Examples__
+
+
+<pre>To list all the files in a package:
+
+        $ ffx scrutiny list package --product-bundle $(fx get-build-dir)/obj/build/images/fuchsia/product_bundle --url fuchsia-pkg://fuchsia.com/foo</pre>
+
+
+
+__Notes__
+
+* <pre>Lists all the package contents in json format.</pre>
+
+
+
+
+#### packages {#ffx_scrutiny_list_packages}
+
+Lists all the packages in the build
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny list packages --product-bundle <product-bundle> [--recovery]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--product-bundle</nobr> | path to a product bundle.
+| <nobr>--recovery</nobr> | build scrutiny model based on recovery-mode build artifacts.
+
+
+
+
+__Examples__
+
+
+<pre>To list all the packages in the build:
+
+        $ffx scrutiny list packages --product-bundle $(fx get-build-dir)/obj/build/images/fuchsia/product_bundle</pre>
+
+
+
+__Notes__
+
+* <pre>Lists all the packages in the build in a json format.</pre>
+
+
+
+
+### shell {#ffx_scrutiny_shell}
+
+Launch the scrutiny shell
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny shell command
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To run commands directly:
+
+    $ ffx scrutiny shell "tool.blobfs.extract --input <path> --output <path>"
+    </pre>
+
+
+
+__Notes__
+
+* <pre>Runs a command in scrutiny. Deprecated for the more specific scrutiny methods.</pre>
+
+
+
+
+### verify {#ffx_scrutiny_verify}
+
+Verify the build
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny verify [--depfile <depfile>] [--stamp <stamp>] [--tmp-dir <tmp-dir>] [--recovery] [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--depfile</nobr> | path to depfile that gathers dependencies during execution.
+| <nobr>--stamp</nobr> | path to stamp file to write to if and only if verification succeeds.
+| <nobr>--tmp-dir</nobr> | path to directory to use for temporary files.
+| <nobr>--recovery</nobr> | build scrutiny model based on recovery-mode build artifacts.
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [bootfs](#ffx_scrutiny_verify_bootfs) | Verifies list of files in bootfs inside a product bundle against a golden file
+| [component-resolvers](#ffx_scrutiny_verify_component-resolvers) | Verifies that component configured to use custom component resolvers are permitted by an allowlist.
+| [kernel-cmdline](#ffx_scrutiny_verify_kernel-cmdline) | Verifies that kernel cmdline arguments match golden files.
+| [pre-signing](#ffx_scrutiny_verify_pre-signing) | Runs assorted checks to ensure a build is okay to sign
+| [route-sources](#ffx_scrutiny_verify_route-sources) | Verifies that routes to designated components are routed from designated sources.
+| [routes](#ffx_scrutiny_verify_routes) | Verifies capability routes in the component tree
+| [static-pkgs](#ffx_scrutiny_verify_static-pkgs) | Check the static packages extracted from the ZBI against golden files
+| [structured-config](#ffx_scrutiny_verify_structured-config) | Verifies component configuration according to configured assertions.
+
+
+
+
+
+
+
+
+#### bootfs {#ffx_scrutiny_verify_bootfs}
+
+Verifies list of files in bootfs inside a product bundle against a golden file
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny verify bootfs --product-bundle <product-bundle> [--golden <golden...>] [--golden-packages <golden-packages...>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--product-bundle</nobr> | absolute or working directory-relative path to a product bundle.
+| <nobr>--golden</nobr> | absolute or working directory-relative path(s) to golden file(s) for verifying bootfs paths.
+| <nobr>--golden-packages</nobr> | absolute or working directory-relative path(s) to golden file(s) for verifying bootfs packages.
+
+
+
+
+__Examples__
+
+
+<pre>To verify bootfs on your current build:
+
+    $ ffx scrutiny verify bootfs \
+        --product-bundle $(fx get-build-dir)/obj/build/images/fuchsia/product_bundle \
+        --golden /path/to/goldens/product.txt \
+        --golden /path/to/goldens/board.txt</pre>
+
+
+
+__Notes__
+
+* <pre>Verifies all file paths in bootfs.</pre>
+
+
+
+
+#### component-resolvers {#ffx_scrutiny_verify_component-resolvers}
+
+Verifies that component configured to use custom component resolvers are permitted by an allowlist.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny verify component-resolvers --product-bundle <product-bundle> --allowlist <allowlist>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--product-bundle</nobr> | absolute or working directory-relative path to a product bundle.
+| <nobr>--allowlist</nobr> | absolute or working directory-relative path to allowlist file that specifies which components may use particular custom component resolvers.
+
+
+
+
+__Examples__
+
+
+<pre>To verify component resolvers on your current eng build:
+
+    $ ffx scrutiny verify component-resolvers --product-bundle $(fx get-build-dir)/obj/build/images/fuchsia/product_bundle --allowlist ../../src/security/policy/component_resolvers_policy.json5</pre>
+
+
+
+__Notes__
+
+* <pre>Verifies all components that use a custom component resolver.</pre>
+
+
+
+
+#### kernel-cmdline {#ffx_scrutiny_verify_kernel-cmdline}
+
+Verifies that kernel cmdline arguments match golden files.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny verify kernel-cmdline --product-bundle <product-bundle> [--golden <golden...>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--product-bundle</nobr> | absolute or working directory-relative path to a product bundle.
+| <nobr>--golden</nobr> | absolute or working directory-relative path(s) to golden files to compare against during verification.
+
+
+
+
+__Examples__
+
+
+<pre>To verify kernel cmdline arguments on your current build:
+
+    $ ffx scrutiny verify kernel-cmdline \
+        --product-bundle $(fx get-build-dir)/obj/build/images/fuchsia/product_bundle \
+        --golden path/to/golden</pre>
+
+
+
+
+
+
+
+#### pre-signing {#ffx_scrutiny_verify_pre-signing}
+
+Runs assorted checks to ensure a build is okay to sign
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny verify pre-signing --policy <policy> --product-bundle <product-bundle> --golden-files-dir <golden-files-dir>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--policy</nobr> | path to a signing validation policy file
+| <nobr>--product-bundle</nobr> | path to the product bundle for the build to validate
+| <nobr>--golden-files-dir</nobr> | path to the directory containing golden files for pre_signing
+
+
+
+
+__Examples__
+
+
+<pre>To run the pre signing checks against a build:
+
+    $ ffx scrutiny verify pre-signing \
+        --product-bundle $(fx get-build-dir)/obj/build/images/fuchsia/product_bundle \
+        --policy path/to/policy_file \
+        --golden_files_dir path/to/goldens/dir</pre>
+
+
+
+
+
+
+
+#### route-sources {#ffx_scrutiny_verify_route-sources}
+
+Verifies that routes to designated components are routed from designated sources.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny verify route-sources --product-bundle <product-bundle> --config <config>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--product-bundle</nobr> | absolute or working directory-relative path to a product bundle.
+| <nobr>--config</nobr> | absolute or working directory-relative path to configuration file that specifies components and their expected route sources.
+
+
+
+
+__Examples__
+
+
+<pre>To verify route sources according to a configuration file on your current build:
+
+    $ ffx scrutiny verify route-sources
+        --product-bundle $(fx get-build-dir)/obj/build/images/fuchsia/product_bundle \
+        --config path/to/verify_route_sources/product.board.json5</pre>
+
+
+
+
+
+
+
+#### routes {#ffx_scrutiny_verify_routes}
+
+Verifies capability routes in the component tree
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny verify routes [--capability-type <capability-type...>] [--response-level <response-level>] --product-bundle <product-bundle> [--component-tree-config <component-tree-config>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--capability-type</nobr> | capability types to verify.
+| <nobr>--response-level</nobr> | response level to report from routes scrutiny plugin.
+| <nobr>--product-bundle</nobr> | absolute or working directory-relative path to a product bundle.
+| <nobr>--component-tree-config</nobr> | absolute or working path-relative path to component tree configuration file that affects how component tree data is gathered.
+
+
+
+
+__Examples__
+
+
+<pre>To verify routes on your current build:
+
+    $ ffx scrutiny verify routes \
+        --product-bundle $(fx get-build-dir)/obj/build/images/fuchsia/product_bundle</pre>
+
+
+
+
+
+
+
+#### static-pkgs {#ffx_scrutiny_verify_static-pkgs}
+
+Check the static packages extracted from the ZBI against golden files
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny verify static-pkgs --product-bundle <product-bundle> [--golden <golden...>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--product-bundle</nobr> | path to a product bundle.
+| <nobr>--golden</nobr> | path(s) to golden file(s) used to verify routes.
+
+
+
+
+__Examples__
+
+
+<pre>To verify static packages on your current build:
+
+        $ ffx scrutiny verify static-pkgs --product-bundle $(fx get-build-dir)/obj/build/images/fuchsia/product_bundle --golden path/to/golden</pre>
+
+
+
+
+
+
+
+#### structured-config {#ffx_scrutiny_verify_structured-config}
+
+Verifies component configuration according to configured assertions.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny verify structured-config --policy <policy> --product-bundle <product-bundle>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--policy</nobr> | absolute or working directory-relative path to a policy file for structured configuration
+| <nobr>--product-bundle</nobr> | path to a product bundle.
+
+
+
+
+
+
+
+
+
+
 ## sdk {#ffx_sdk}
 
 Modify or query the installed SDKs
@@ -10269,6 +15513,877 @@ __Options__ | &nbsp;
 
 
 
+
+
+
+
+
+
+
+## setui {#ffx_setui}
+
+Modify and query settings.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx setui [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [accessibility](#ffx_setui_accessibility) | watch or set accessibility settings
+| [audio](#ffx_setui_audio) | get or set audio settings
+| [display](#ffx_setui_display) | get or set display settings
+| [do_not_disturb](#ffx_setui_do_not_disturb) | get or set DnD settings
+| [factory_reset](#ffx_setui_factory_reset) | get or set factory reset settings
+| [input](#ffx_setui_input) | get or set input settings
+| [intl](#ffx_setui_intl) | get or set internationalization settings
+| [keyboard](#ffx_setui_keyboard) | get or set keyboard settings
+| [light](#ffx_setui_light) | get or set light settings
+| [night_mode](#ffx_setui_night_mode) | get or set night mode settings
+| [privacy](#ffx_setui_privacy) | get or set privacy settings
+| [setup](#ffx_setui_setup) | get or set setup settings
+
+
+
+
+
+
+
+
+### accessibility {#ffx_setui_accessibility}
+
+watch or set accessibility settings
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx setui accessibility [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [add-caption](#ffx_setui_accessibility_add-caption) | add caption options, the configuration for which sources get closed caption and how they look
+| [set](#ffx_setui_accessibility_set) | set other accessibility options
+| [watch](#ffx_setui_accessibility_watch) | watch current accessibility settings
+
+
+
+
+
+
+
+
+#### add-caption {#ffx_setui_accessibility_add-caption}
+
+add caption options, the configuration for which sources get closed caption and how they look
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx setui accessibility add-caption [-m <for-media>] [-t <for-tts>] [-w <window-color>] [-b <background-color>] [-f <font-family>] [-c <font-color>] [-r <relative-size>] [-e <char-edge-style>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-m, --for-media</nobr> | enable closed captions for media sources of audio
+| <nobr>-t, --for-tts</nobr> | enable closed captions for Text-To-Speech sources of audio
+| <nobr>-w, --window-color</nobr> | border color used around the closed captions window. Valid options are red, green, and blue
+| <nobr>-b, --background-color</nobr> | border color used around the closed captions window. Valid options are red, green, and blue
+| <nobr>-f, --font-family</nobr> | font family for captions as specified by 47 CFR §79.102(k). Valid options are unknown, monospaced_serif, proportional_serif, monospaced_sans_serif, proportional_sans_serif, casual, cursive, and small_capitals
+| <nobr>-c, --font-color</nobr> | color of the closed caption text. Valid options are red, green, and blue
+| <nobr>-r, --relative-size</nobr> | size of closed captions text relative to the default captions size, specified in the range \[0.5, 2] as per 47 CFR §79.103(c)(4)
+| <nobr>-e, --char-edge-style</nobr> | edge style for fonts as specified in 47 CFR §79.103(c)(7). Valid options are none, drop_shadow, raised, depressed, outline
+
+
+
+
+
+
+
+
+
+
+#### set {#ffx_setui_accessibility_set}
+
+set other accessibility options
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx setui accessibility set [-a <audio-description>] [-s <screen-reader>] [-i <color-inversion>] [-m <enable-magnification>] [-c <color-correction>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-a, --audio-description</nobr> | when set to 'true', will turn on an audio track for videos that includes a description of what is occurring in the video
+| <nobr>-s, --screen-reader</nobr> | when set to 'true', will read aloud elements of the screen selected by the user
+| <nobr>-i, --color-inversion</nobr> | when set to 'true', will invert the colors on the screen
+| <nobr>-m, --enable-magnification</nobr> | when set to 'true', will interpret triple-taps on the touchscreen as a command to zoom in
+| <nobr>-c, --color-correction</nobr> | configures the type of color-blindness to correct for. Valid options are none, protanomaly, deuteranomaly, and tritanomaly
+
+
+
+
+
+
+
+
+
+
+#### watch {#ffx_setui_accessibility_watch}
+
+watch current accessibility settings
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx setui accessibility watch
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### audio {#ffx_setui_audio}
+
+get or set audio settings
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx setui audio [-t <stream>] [-s <source>] [-l <level>] [-v <volume-muted>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-t, --stream</nobr> | which stream should be modified. Valid options are background, media, interruption, system_agent, and communication
+| <nobr>-s, --source</nobr> | which source is changing the stream. Valid options are user, system, and system_with_feedback
+| <nobr>-l, --level</nobr> | the volume level specified as a float in the range \[0, 1]
+| <nobr>-v, --volume-muted</nobr> | whether or not the volume is muted
+
+
+
+
+
+
+
+
+
+
+### display {#ffx_setui_display}
+
+get or set display settings
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx setui display [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [get](#ffx_setui_display_get) | Get the current display settings.
+| [set](#ffx_setui_display_set) | Sets display settings.
+| [watch](#ffx_setui_display_watch) | Get the current display settings and watch for changes.
+
+
+
+
+
+
+
+
+#### get {#ffx_setui_display_get}
+
+Get the current display settings.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx setui display get [-f <field>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-f, --field</nobr> | choose which display settings field value to return, valid options are auto and brightness
+
+
+
+
+
+
+
+
+
+
+#### set {#ffx_setui_display_set}
+
+Sets display settings.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx setui display set [-b <brightness>] [-o <auto-brightness-level>] [-a <auto-brightness>] [-m <low-light-mode>] [-t <theme>] [-s <screen-enabled>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-b, --brightness</nobr> | the brightness value specified as a float in the range \[0, 1]
+| <nobr>-o, --auto-brightness-level</nobr> | the brightness values used to control auto brightness as a float in the range \[0, 1]
+| <nobr>-a, --auto-brightness</nobr> | when set to 'true', enables auto brightness
+| <nobr>-m, --low-light-mode</nobr> | which low light mode setting to enable. Valid options are enable, disable, and disable_immediately
+| <nobr>-t, --theme</nobr> | which theme to set for the device. Valid options are default, dark, light, darkauto, and lightauto
+| <nobr>-s, --screen-enabled</nobr> | when set to 'true' the screen is enabled
+
+
+
+
+
+
+
+
+
+
+#### watch {#ffx_setui_display_watch}
+
+Get the current display settings and watch for changes.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx setui display watch
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### do_not_disturb {#ffx_setui_do_not_disturb}
+
+get or set DnD settings
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx setui do_not_disturb [-u <user-dnd>] [-n <night-mode-dnd>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-u, --user-dnd</nobr> | when set to 'true', allows the device to enter do not disturb mode
+| <nobr>-n, --night-mode-dnd</nobr> | when set to 'true', forces the device into do not disturb mode
+
+
+
+
+
+
+
+
+
+
+### factory_reset {#ffx_setui_factory_reset}
+
+get or set factory reset settings
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx setui factory_reset [-l <is-local-reset-allowed>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-l, --is-local-reset-allowed</nobr> | when set to 'true', factory reset can be performed on the device
+
+
+
+
+
+
+
+
+
+
+### input {#ffx_setui_input}
+
+get or set input settings
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx setui input [-t <device-type>] [-n <name>] [-s <state>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-t, --device-type</nobr> | the type of input device. Valid options are camera and microphone
+| <nobr>-n, --name</nobr> | the name of the device. Must be unique within a device type
+| <nobr>-s, --state</nobr> | the device state flags, pass a comma separated string of the values available, active, muted, disabled and error. E.g. "-s available,active"
+
+
+
+
+
+
+
+
+
+
+### intl {#ffx_setui_intl}
+
+get or set internationalization settings
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx setui intl [-z <time-zone>] [-u <temperature-unit>] [-l <locales...>] [-h <hour-cycle>] [--clear-locales]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-z, --time-zone</nobr> | a valid timezone matching the data available at https://www.iana.org/time-zones
+| <nobr>-u, --temperature-unit</nobr> | the unit to use for temperature. Valid options are celsius and fahrenheit
+| <nobr>-l, --locales</nobr> | list of locales, separated by spaces, formatted by Unicode BCP-47 Locale Identifier, e.g. en-us
+| <nobr>-h, --hour-cycle</nobr> | the hour cycle to use. Valid options are h11 for 12-hour clock with 0:10 am after midnight, h12 for 12-hour clock with 12:10am after midnight, h23 for 24-hour clock with 0:10 after midnight, and h24 for 24-hour clock with 24:10 after midnight
+| <nobr>--clear-locales</nobr> | if set, this flag will set locales as an empty list. Overrides the locales arguments
+
+
+
+
+
+
+
+
+
+
+### keyboard {#ffx_setui_keyboard}
+
+get or set keyboard settings
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx setui keyboard [-k <keymap>] [-d <autorepeat-delay>] [-p <autorepeat-period>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-k, --keymap</nobr> | keymap selection for the keyboard. Valid options are   - UsQwerty   - FrAzerty   - UsDvorak   - UsColemak
+| <nobr>-d, --autorepeat-delay</nobr> | delay value of autorepeat values for the keyboard. Values should be a positive integer plus an SI time unit. Valid units are s, ms. If this value and autorepeat_period are zero, the autorepeat field of KeyboardSettings will be cleaned as None.
+| <nobr>-p, --autorepeat-period</nobr> | period value of autorepeat values for the keyboard. Values should be a positive integer plus an SI time unit. Valid units are s, ms. If this value and autorepeat_delay are zero, the autorepeat field of KeyboardSettings will be cleaned as None.
+
+
+
+
+
+
+
+
+
+
+### light {#ffx_setui_light}
+
+get or set light settings
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx setui light [-n <name>] [-s <simple...>] [-b <brightness...>] [-r <rgb...>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-n, --name</nobr> | name of a light group to set values for. Required if setting the value of a light group
+| <nobr>-s, --simple</nobr> | repeated parameter for a list of simple on/off values to set for a light group.
+| <nobr>-b, --brightness</nobr> | repeated parameter for a list of floating point brightness values in the range \[0, 1] for a light group
+| <nobr>-r, --rgb</nobr> | repeated parameter for a list of RGB values to set for a light group. Values should be in the range \[0, 1] and specified as a comma-separated list of the red, green, and blue components. Ex. 0.1,0.4,0.23
+
+
+
+
+
+
+
+
+
+
+### night_mode {#ffx_setui_night_mode}
+
+get or set night mode settings
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx setui night_mode [-n <night-mode-enabled>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-n, --night-mode-enabled</nobr> | when 'true', enables night mode
+
+
+
+
+
+
+
+
+
+
+### privacy {#ffx_setui_privacy}
+
+get or set privacy settings
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx setui privacy [-u <user-data-sharing-consent>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-u, --user-data-sharing-consent</nobr> | when 'true', is considered to be user giving consent to have their data shared with product owner, e.g. for metrics collection and crash reporting
+
+
+
+
+
+
+
+
+
+
+### setup {#ffx_setui_setup}
+
+get or set setup settings
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx setui setup [-i <interfaces>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-i, --interfaces</nobr> | a supported group of interfaces, specified as a comma-delimited string of the valid values eth and wifi, e.g. "-i eth,wifi" or "-i wifi"
+
+
+
+
+
+
+
+
+
+
+## starnix {#ffx_starnix}
+
+Control starnix containers
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx starnix [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [adb](#ffx_starnix_adb) | Bridge from host adb to adbd running inside starnix
+| [console](#ffx_starnix_console) | Attach a console to a starnix container
+| [resume](#ffx_starnix_resume) | Resume a Starnix kernel and all the processes running in it
+| [suspend](#ffx_starnix_suspend) | Suspend a Starnix kernel and all the processes running in it
+| [vmo](#ffx_starnix_vmo) | Return all processes that have references to a file backed by a vmo with koid
+
+
+
+
+
+
+
+
+### adb {#ffx_starnix_adb}
+
+Bridge from host adb to adbd running inside starnix
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx starnix adb [--adb <adb>] [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--adb</nobr> | path to the adb client command
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [connect](#ffx_starnix_adb_connect) | directly connect the local adb server to an adbd instance running on the target.
+| [proxy](#ffx_starnix_adb_proxy) | Bridge from host adb to adbd running inside starnix
+
+
+__Examples__
+
+
+<pre>ffx starnix adb proxy</pre>
+
+
+
+
+
+
+
+#### connect {#ffx_starnix_adb_connect}
+
+directly connect the local adb server to an adbd instance running on the target.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx starnix adb connect
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+#### proxy {#ffx_starnix_adb_proxy}
+
+Bridge from host adb to adbd running inside starnix
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx starnix adb proxy [-m <moniker>] [-p <port>] [--no-autoconnect]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-m, --moniker</nobr> | the moniker of the container running adbd (defaults to looking for a container in the current session)
+| <nobr>-p, --port</nobr> | which port to serve the adb server on
+| <nobr>--no-autoconnect</nobr> | disable automatically running "adb connect"
+
+
+
+
+
+
+
+
+
+
+### console {#ffx_starnix_console}
+
+Attach a console to a starnix container
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx starnix console [-m <moniker>] [-e <env...>] argv
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-m, --moniker</nobr> | the moniker of the container in which to create the console (defaults to looking for a container in the current session)
+| <nobr>-e, --env</nobr> | environment variables to pass to the program.
+
+
+
+
+__Examples__
+
+
+<pre>ffx starnix console \[-e ENV=VAL -e ...] program \[argument ...]</pre>
+
+
+
+
+
+
+
+### resume {#ffx_starnix_resume}
+
+Resume a Starnix kernel and all the processes running in it
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx starnix resume
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>ffx starnix resume</pre>
+
+
+
+
+
+
+
+### suspend {#ffx_starnix_suspend}
+
+Suspend a Starnix kernel and all the processes running in it
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx starnix suspend
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>ffx starnix suspend</pre>
+
+
+
+
+
+
+
+### vmo {#ffx_starnix_vmo}
+
+Return all processes that have references to a file backed by a vmo with koid
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx starnix vmo -k <koid>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-k, --koid</nobr> | koid of the vmo to search for references to.
+
+
+
+
+__Examples__
+
+
+<pre>ffx starnix vmo -k 123456</pre>
+
+
+
+
+
+
+
+## storage {#ffx_storage}
+
+Manage Fuchsia Filesystems.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx storage [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [fxfs](#ffx_storage_fxfs) | Interact with fxfs instances.
+
+
+
+
+
+
+
+
+### fxfs {#ffx_storage_fxfs}
+
+Interact with fxfs instances.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx storage fxfs [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [compact](#ffx_storage_fxfs_compact) | Forces a (blocking) compaction of all layer files.
+| [delete_profile](#ffx_storage_fxfs_delete_profile) | Deletes a profile from a named unlocked volume. Fails during active profile record or replay.
+| [stop_profile](#ffx_storage_fxfs_stop_profile) | Blocks while stopping all profile recording and replay activity.
+
+
+
+
+
+
+
+
+#### compact {#ffx_storage_fxfs_compact}
+
+Forces a (blocking) compaction of all layer files.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx storage fxfs compact
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>ffx storage fxfs compact</pre>
+
+
+
+
+
+
+
+#### delete_profile {#ffx_storage_fxfs_delete_profile}
+
+Deletes a profile from a named unlocked volume. Fails during active profile record or replay.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx storage fxfs delete_profile volume profile
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>ffx storage fxfs delete_profile</pre>
+
+
+
+
+
+
+
+#### stop_profile {#ffx_storage_fxfs_stop_profile}
+
+Blocks while stopping all profile recording and replay activity.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx storage fxfs stop_profile
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>ffx storage fxfs stop_profile</pre>
 
 
 
@@ -11691,6 +17806,542 @@ __Errors__ | &nbsp;
 | 1 | Timeout while getting ssh address
 
 
+## target-package {#ffx_target-package}
+
+Interact with the target's packaging system
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target-package [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [explore](#ffx_target-package_explore) | Resolves a package and then spawns a shell with said package loaded into the namespace at /pkg.
+
+
+
+
+
+
+
+
+### explore {#ffx_target-package_explore}
+
+Resolves a package and then spawns a shell with said package loaded into the namespace at /pkg.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target-package explore [--subpackage <subpackage...>] [--tools <tools...>] [-c <command>] [--fuchsia-pkg-resolver <fuchsia-pkg-resolver>] url
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--subpackage</nobr> | the chain of subpackages, if any, of `url` to resolve, in resolution order. If `subpackages` is not empty, the package directory of the final subpackage will be loaded into the shell's namespace at `/pkg`.
+| <nobr>--tools</nobr> | list of URLs of tools packages to include in the shell environment. the PATH variable will be updated to include binaries from these tools packages. repeat `--tools url` for each package to be included. The path preference is given by command line order.
+| <nobr>-c, --command</nobr> | execute a command instead of reading from stdin. the exit code of the command will be forwarded to the host.
+| <nobr>--fuchsia-pkg-resolver</nobr> | the resolver to use when resolving package URLs with scheme "fuchsia-pkg". Possible values are "base" and "full". Defaults to "full".
+
+
+
+
+__Examples__
+
+
+<pre>To explore the update package interactively:
+
+> ffx target-package explore 'fuchsia-pkg://fuchsia.com/update'
+$ ls
+svc
+pkg
+$ exit
+Connection to terminal closed
+
+To run a command directly from the command line:
+> ffx target package explore 'fuchsia-pkg://fuchsia.com/update' -c 'printenv'
+PATH=/.dash/tools/debug-dash-launcher
+PWD=/
+</pre>
+
+
+
+__Notes__
+
+* <pre>The environment contains the following directories:
+* /.dash    User-added and built-in dash tools
+* /pkg      The package directory of the resolved package
+* /svc      Protocols required by the dash shell
+
+If additional binaries are provided via --tools, they will be loaded into .dash/tools/<pkg>/<binary>
+The path is set so that they can be run by name. The path preference is in the command line order
+of the --tools arguments, ending with the built-in dash tools (/.dash/tools/debug-dash-launcher).
+
+--tools URLs may be package or binary URLs. Note that collisions can occur if different URLs have
+the same package and binary names. An error, `NonUniqueBinaryName`, is returned if a binary name
+collision occurs.
+</pre>
+
+
+
+
+## test {#ffx_test}
+
+Run test suite
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx test [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [early-boot-profile](#ffx_test_early-boot-profile) | Manage early boot profiles
+| [list-cases](#ffx_test_list-cases) | List test suite cases
+| [run](#ffx_test_run) | Execute test suites on a target device
+
+
+
+
+__Notes__
+
+* <pre>Run tests or inspect output from a previous test run.</pre>
+
+
+
+
+### early-boot-profile {#ffx_test_early-boot-profile}
+
+Manage early boot profiles
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx test early-boot-profile --output-directory <output-directory>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--output-directory</nobr> | output early boot profile to the specified directory. The produced output is in the format described in https://fuchsia.dev/fuchsia-src/reference/platform-spec/testing/test-output-format
+
+
+
+
+
+
+
+
+
+
+### list-cases {#ffx_test_list-cases}
+
+List test suite cases
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx test list-cases [--realm <realm>] test_url
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--realm</nobr> | the realm to enumerate the test in. This field is optional and takes the form: /path/to/realm:test_collection.
+
+
+
+
+
+
+__Notes__
+
+* <pre>Lists the set of test cases available in a test suite</pre>
+
+
+
+
+### run {#ffx_test_run}
+
+Execute test suites on a target device
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx test run [--test-file <test-file>] [-t <timeout>] [--test-filter <test-filter...>] [--realm <realm>] [--run-disabled] [--parallel <parallel>] [--max-severity-logs <max-severity-logs>] [--continue-on-timeout] [--stop-after-failures <stop-after-failures>] [--count <count>] [--experimental-parallel-execution <experimental-parallel-execution>] [--break-on-failure] [--filter-ansi] [--min-severity-logs <min-severity-logs...>] [--show-full-moniker-in-logs] [--output-directory <output-directory>] [--disable-output-directory] [test_args...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--test-file</nobr> | read test url and options from the specified file instead of from the command line. May not be used in conjunction with `test_args`, `--count`, `--test-filter`, `--run-disabled`, `--parallel`, `--max-severity-logs` This option is currently unstable and the format of the file is subject to change. Using this option requires setting the 'test.experimental_json_input' configuration to true. For current details, see test-list.json format at https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/src/lib/testing/test_list/
+| <nobr>-t, --timeout</nobr> | test suite timeout in seconds.
+| <nobr>--test-filter</nobr> | test case filter. This filter will match based on glob pattern. This option may be specified multiple times. Only test cases matching at least one pattern will be run. Negative filters may be specified by prepending '-' and will exclude matching test cases.
+| <nobr>--realm</nobr> | the realm to run the test in. This field is optional and takes the form: /path/to/realm:test_collection. See https://fuchsia.dev/go/components/non-hermetic-tests
+| <nobr>--run-disabled</nobr> | also execute test cases that have been disabled by the test author.
+| <nobr>--parallel</nobr> | maximum number of test cases to run in parallel. Defaults to a value specified by the test runner.
+| <nobr>--max-severity-logs</nobr> | when set, fails tests that emit logs with a higher severity. For example, if --max-severity-logs WARN is specified, fails any test that produces an ERROR level log.
+| <nobr>--continue-on-timeout</nobr> | continue running unfinished suites if a suite times out. This option is only relevant when multiple suites are run.
+| <nobr>--stop-after-failures</nobr> | stop running unfinished suites after the number of provided failures has occurred. This option is only relevant when multiple suites are run.
+| <nobr>--count</nobr> | number of times to run the test suite. By default run the suite 1 time.
+| <nobr>--experimental-parallel-execution</nobr> | enables experimental parallel test scheduler. The provided number specifies the max number of test suites to run in parallel. If the value provided is 0, a default value will be chosen by the server implementation.
+| <nobr>--break-on-failure</nobr> | enable break_on_failure for supported test runners. Any test case failure causes the test execution to stop and wait for zxdb to attach to debug the failure. When the debugger exits, the process will be released and the suite will be continued. Note: test runners may or may not have the ability to halt a test suite after it has started executing. If there isn't a way to raise an exception for a debugger to catch, the test will run and exit as normal, and will not wait for any debugger interaction.
+| <nobr>--filter-ansi</nobr> | filter ANSI escape sequences from output.
+| <nobr>--min-severity-logs</nobr> | set the minimum log severity printed. This modifies the minimum log severity level emitted by components during the test execution. Specify using the format <component-selector>#<log-level>, or just <log-level> (in which case the severity will apply to all components under the test, including the test component itself) with level as one of FATAL|ERROR|WARN|INFO|DEBUG|TRACE. May be repeated.
+| <nobr>--show-full-moniker-in-logs</nobr> | show the full moniker in unstructured log output.
+| <nobr>--output-directory</nobr> | output test results to the specified directory. The produced output is in the format described in https://fuchsia.dev/fuchsia-src/reference/platform-spec/testing/test-output-format
+| <nobr>--disable-output-directory</nobr> | disable structured output to a directory. Note structured output is disabled by default, unless --output-directory is specified. This option supported an experiment which has been removed. It is now a no-op and will soon be removed.
+
+
+
+
+__Examples__
+
+
+<pre>Run a test suite:
+    $ ffx test run fuchsia-pkg://fuchsia.com/my_test#meta/my_test.cm
+
+Run a test suite in system realm:
+    $ ffx test run --realm /core/testing:system-tests fuchsia-pkg://fuchsia.com/my_test#meta/my_test.cm
+
+Run a test suite and pass arguments to the suite:
+    $ ffx test run fuchsia-pkg://fuchsia.com/my_test#meta/my_test.cm -- arg1 arg2
+
+Run test suites specified in a JSON file (currently unstable):
+    $ ffx test run --test-file test-list.json
+
+Given a suite that contains the test cases 'Foo.Test1', 'Foo.Test2',
+'Bar.Test1', and 'Bar.Test2':
+
+Run test cases that start with 'Foo.' ('Foo.Test1', 'Foo.Test2'):
+    $ ffx test run <suite-url> --test-filter 'Foo.*'
+
+Run test cases that do not start with 'Foo.' ('Bar.Test1', 'Bar.Test2'):
+    $ ffx test run <suite-url> --test-filter '-Foo.*'
+
+Run test cases that start with 'Foo.' and do not end with 'Test1' ('Foo.Test2'):
+    $ ffx test run <suite-url> --test-filter 'Foo.*' --test-filter '-*.Test1'</pre>
+
+
+
+__Notes__
+
+* <pre>Runs test suites implementing the `fuchsia.test.Suite` protocol.
+
+When multiple test suites are run, either through the --count option or through
+--test-file, the default behavior of ffx test is:
+    If any test suite times out, halt execution and do not attempt to run any
+    unstarted suites.
+    If any test suite fails for any other reason, continue to run unstarted
+    suites.</pre>
+
+
+
+
+## trace {#ffx_trace}
+
+Tracing is a tool that allows you to collect, aggregate, and visualize diagnostic tracing information from both userspace processes and the Zircon kernel on a Fuchsia device.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx trace [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [list-categories](#ffx_trace_list-categories) | List the target's known trace categories.
+| [list-category-groups](#ffx_trace_list-category-groups) | List the builtin and custom category groups.
+| [list-providers](#ffx_trace_list-providers) | List the target's trace providers.
+| [start](#ffx_trace_start) | Record a trace.
+| [status](#ffx_trace_status) | Gets status of all running traces.
+| [stop](#ffx_trace_stop) | Stops an active running trace.
+| [symbolize](#ffx_trace_symbolize) | Symbolizes the provided ordinal
+
+
+__Examples__
+
+
+<pre>
+
+\[Quick Start]:
+
+    $ ffx trace start \[--duration <SECONDS> ]
+
+This will record a trace using the default categories, which are suitable for getting a high
+level overview.
+
+This will produce a file `trace.fxt` which can be uploaded to ui.perfetto.dev to be viewed.</pre>
+
+
+
+__Notes__
+
+* <pre>For a full tutorial, visit https://fuchsia.dev/fuchsia-src/development/sdk/ffx/record-traces</pre>
+
+
+
+
+### list-categories {#ffx_trace_list-categories}
+
+List the target's known trace categories.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx trace list-categories
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### list-category-groups {#ffx_trace_list-category-groups}
+
+List the builtin and custom category groups.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx trace list-category-groups
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### list-providers {#ffx_trace_list-providers}
+
+List the target's trace providers.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx trace list-providers
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### start {#ffx_trace_start}
+
+Record a trace.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx trace start [--buffering-mode <buffering-mode>] [--buffer-size <buffer-size>] [--categories <categories>] [--duration <duration>] [--output <output>] [--background] [-v] [--trigger <trigger...>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--buffering-mode</nobr> | the buffering scheme to trace with. Defaults to "oneshot" oneshot:   Writes to the tracing buffer until it is full, then ignores all additional trace events. circular:  Writes to the tracing buffer until its is full, then new events will replace old events. streaming: Forwards tracing events to the trace manager as they arrive. Provides additional            buffer space with the trade off of some overhead due to occasional ipcs to send the            events to the trace manager during the trace.
+| <nobr>--buffer-size</nobr> | size of per-provider trace buffer in MB.  Defaults to 4.
+| <nobr>--categories</nobr> | comma-separated list of categories to enable.  Defaults to "#default". Run `ffx config get trace.category_groups.default` to see what categories are included in #default. A trailing "*" may be used to indicate a prefix match. For example, "kernel*" includes any category that starts with kernel. A name prefixed with # indicates a category group that will be expanded from ffx config within the plugin *before* being sent to trace manager. A category group can either be added to global config by editing data/config.json in the ffx trace plugin, or by using ffx config set to add/edit a user configured category group. Available category groups can be discovered by running `ffx config get -s all trace.category_groups` A category may be limited to a specific trace provider using a '/'. For example --categories "scenic.cm/FrameDropped" will only enable the "FrameDropped" category for the scenic.cm trace provider and no other providers. Categories and category groups may be mixed, for example,     ffx trace start --categories #default,my_category Enables all the default categories as well as "my_category".
+| <nobr>--duration</nobr> | duration of trace capture in seconds.
+| <nobr>--output</nobr> | name of output trace file.  Defaults to trace.fxt.
+| <nobr>--background</nobr> | whether to run the trace in the background. Defaults to false, which means the trace will run in "interactive" mode.
+| <nobr>-v, --verbose</nobr> | increase verbosity of output on trace stop. Defaults to false. This is ignored if duration is not set. Enabling this prints stats from trace providers including the number of records dropped, wrapped buffers count, % of durable buffer used and non durable bytes written.
+| <nobr>--trigger</nobr> | a trigger consists of an alert leading to an action. An alert is written into the code being traced, and an action here is what to do when the alert has happened. The list of supported actions are: 'terminate'. The expected format is "<alert>:<action>" ex:   -trigger "my_alert:terminate" This can be used with a duration, but keep in mind that this introduces a race between whether the alert leads to an action, and when the trace stops from the duration being reached. Triggers can only be used in the background outside of interactive mode.
+
+
+
+
+__Examples__
+
+
+<pre>
+\[Quick Start]:
+
+    $ ffx trace start \[--duration <SECONDS> ]
+
+This will record a trace using the default categories, which are suitable for getting a high
+level overview.
+
+This will produce a file `trace.fxt` which can be uploaded to ui.perfetto.dev to be viewed.
+
+\[Trace Various Categories]:
+
+    $ ffx trace start --categories '#default,flatland:*,temp'
+
+This will record a trace with all the default categories enabled, 'temp' events enabled, and any
+event that starts with 'flatland:'
+
+
+\[Capturing a Sporadic Occurrence]
+
+    $ ffx trace start --buffer-size 64 --buffering-mode circular
+
+This will run the trace with the largest available buffer size, overwriting the old events with new
+ones. When the event occurs press <enter> to stop the trace.
+
+
+\[Automatically Capturing a Sporadic Occurrence with a Trigger]
+
+This approach allows you to automatically stop the trace when the event happens, but the traced
+code must already be set up to write a trigger event.
+
+    $ ffx trace start --buffer-size 64 --buffering-mode circular --trigger '<alert_name>:terminate'
+</pre>
+
+
+
+__Notes__
+
+* <pre>For a full tutorial, visit https://fuchsia.dev/fuchsia-src/development/sdk/ffx/record-traces</pre>
+
+
+
+
+### status {#ffx_trace_status}
+
+Gets status of all running traces.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx trace status
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### stop {#ffx_trace_stop}
+
+Stops an active running trace.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx trace stop [--output <output>] [-v]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--output</nobr> | name of output trace file. Relative or absolute paths are both supported. If this is not supplied (the default), then the default target will be used as the method to stop the trace.
+| <nobr>-v, --verbose</nobr> | increase verbosity of command output. Defaults to false. Enabling this prints stats from trace providers including the number of records dropped, wrapped buffers count, % of durable buffer used and non durable bytes written.
+
+
+
+
+
+
+
+
+
+
+### symbolize {#ffx_trace_symbolize}
+
+Symbolizes the provided ordinal
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx trace symbolize [--ordinal <ordinal>] [--fxt <fxt>] [--outfile <outfile>] [--ir-path <ir-path...>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--ordinal</nobr> | FIDL ordinal to be symbolized.
+| <nobr>--fxt</nobr> | trace file to be symbolized.
+| <nobr>--outfile</nobr> | symbolized file path. Defaults to overwriting the input file.
+| <nobr>--ir-path</nobr> | additional IR files to use for symbolization. Path provided must be absolute or relative to $FUCHSIA_BUILD_DIR. If not provided, only the files listed in $FUCHSIA_BUILD_DIR/all_fidl_json.txt will be checked.
+
+
+
+
+
+
+
+
+
+
+## triage {#ffx_triage}
+
+Analyze Logs and Inspect in snapshots to find problems.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx triage [--config <config...>] [--data <data>] [--tag <tag...>] [--exclude-tag <exclude-tag...>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--config</nobr> | path to config file or dir
+| <nobr>--data</nobr> | path to snapshot.zip or uncompressed dir
+| <nobr>--tag</nobr> | adds an action tags to include
+| <nobr>--exclude-tag</nobr> | adds an action tags to exclude
+
+
+
+
+
+
+
+
+
+
 ## version {#ffx_version}
 
 Print out ffx tool and daemon versions
@@ -11708,6 +18359,757 @@ __Options__ | &nbsp;
 
 
 
+
+
+
+
+
+
+
+## wlan {#ffx_wlan}
+
+Developer tool for manipulating WLAN state.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [ap](#ffx_wlan_ap) | Controls WLAN AP policy API.
+| [client](#ffx_wlan_client) | Controls WLAN client policy API.
+| [deprecated](#ffx_wlan_deprecated) | Controls to-be-deleted WLAN functionality.
+
+
+
+
+
+
+
+
+### ap {#ffx_wlan_ap}
+
+Controls WLAN AP policy API.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan ap [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [listen](#ffx_wlan_ap_listen) | Listens for policy AP updates
+| [start](#ffx_wlan_ap_start) | Start an access point interface
+| [status](#ffx_wlan_ap_status) | Provides the first available AP status update
+| [stop](#ffx_wlan_ap_stop) | Stop an access point interface
+| [stop-all](#ffx_wlan_ap_stop-all) | Stops all active APs
+
+
+
+
+
+
+
+
+#### listen {#ffx_wlan_ap_listen}
+
+Listens for policy AP updates
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan ap listen
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To begin listening for AP events
+
+    $ ffx wlan ap listen</pre>
+
+
+
+
+
+
+
+#### start {#ffx_wlan_ap_start}
+
+Start an access point interface
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan ap start [--ssid <ssid>] [--security-type <security-type>] [--credential-type <credential-type>] [--credential <credential>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--ssid</nobr> | WLAN network name
+| <nobr>--security-type</nobr> | one of None, WEP, WPA, WPA2, WPA3
+| <nobr>--credential-type</nobr> | one of None, PSK, Password
+| <nobr>--credential</nobr> | WLAN Password or PSK
+
+
+
+
+__Examples__
+
+
+<pre>To start an AP
+
+    $ffx wlan ap start
+
+        --ssid TestNetwork
+
+        --security-type wpa2
+
+        --credential-type password
+
+        --credential "Your very secure password here"</pre>
+
+
+
+__Notes__
+
+* <pre>Only one application at a time can interact with the WLAN policy layer.</pre>
+
+
+
+
+#### status {#ffx_wlan_ap_status}
+
+Provides the first available AP status update
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan ap status
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To query current AP status
+
+    $ ffx wlan ap status</pre>
+
+
+
+
+
+
+
+#### stop {#ffx_wlan_ap_stop}
+
+Stop an access point interface
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan ap stop [--ssid <ssid>] [--security-type <security-type>] [--credential-type <credential-type>] [--credential <credential>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--ssid</nobr> | WLAN network name
+| <nobr>--security-type</nobr> | one of None, WEP, WPA, WPA2, WPA3
+| <nobr>--credential-type</nobr> | one of None, PSK, Password
+| <nobr>--credential</nobr> | WLAN Password or PSK
+
+
+
+
+__Examples__
+
+
+<pre>To stop an AP
+
+    $ffx wlan ap stop
+
+        --ssid TestNetwork
+
+        --security-type wpa2
+
+        --credential-type password
+
+        --credential "Your very secure password here"</pre>
+
+
+
+__Notes__
+
+* <pre>Only one application at a time can interact with the WLAN policy layer.</pre>
+
+
+
+
+#### stop-all {#ffx_wlan_ap_stop-all}
+
+Stops all active APs
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan ap stop-all
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To stop all APs
+
+    $ ffx wlan ap stop-all</pre>
+
+
+
+__Notes__
+
+* <pre>Only one application at a time can interact with the WLAN policy layer.</pre>
+
+
+
+
+### client {#ffx_wlan_client}
+
+Controls WLAN client policy API.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan client [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [batch-config](#ffx_wlan_client_batch-config) | Allows WLAN credentials to be extracted and restored.
+| [connect](#ffx_wlan_client_connect) | Connect to the specified WLAN network
+| [list-saved-networks](#ffx_wlan_client_list-saved-networks) | Lists all networks saved by the WLAN policy layer.
+| [listen](#ffx_wlan_client_listen) | Listens for policy client connections updates
+| [remove-network](#ffx_wlan_client_remove-network) | WLAN policy network storage container
+| [save-network](#ffx_wlan_client_save-network) | WLAN policy network storage container
+| [scan](#ffx_wlan_client_scan) | Scan for nearby WLAN networks.
+| [start](#ffx_wlan_client_start) | Allows wlancfg to automate WLAN client operation
+| [status](#ffx_wlan_client_status) | Provides the first available client status update
+| [stop](#ffx_wlan_client_stop) | Stops automated WLAN policy control of client interfaces and
+
+
+
+
+
+
+
+
+#### batch-config {#ffx_wlan_client_batch-config}
+
+Allows WLAN credentials to be extracted and restored.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan client batch-config [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [dump](#ffx_wlan_client_batch-config_dump) | Extracts a structured representation of the device's saved WLAN credentials.
+| [restore](#ffx_wlan_client_batch-config_restore) | Injects a structure representation of WLAN credentials into a device.
+
+
+
+
+
+
+
+
+##### dump {#ffx_wlan_client_batch-config_dump}
+
+Extracts a structured representation of the device's saved WLAN credentials.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan client batch-config dump
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To dump WLAN client configs
+
+    $ ffx wlan client batch-config dump</pre>
+
+
+
+__Notes__
+
+* <pre>Only one application at a time can interact with the WLAN policy layer.</pre>
+
+
+
+
+##### restore {#ffx_wlan_client_batch-config_restore}
+
+Injects a structure representation of WLAN credentials into a device.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan client batch-config restore serialized_config
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To restore WLAN client configs
+
+    $ ffx wlan client batch-config restore <STRUCTURE_CONFIG_DATA></pre>
+
+
+
+__Notes__
+
+* <pre>Only one application at a time can interact with the WLAN policy layer.</pre>
+
+
+
+
+#### connect {#ffx_wlan_client_connect}
+
+Connect to the specified WLAN network
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan client connect [--ssid <ssid>] [--security-type <security-type>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--ssid</nobr> | WLAN network name
+| <nobr>--security-type</nobr> | one of None, WEP, WPA, WPA2, WPA3
+
+
+
+
+__Examples__
+
+
+<pre>To remove a WLAN network
+
+    $ffx wlan client connect
+
+        --ssid TestNetwork
+
+        --security-type wpa2</pre>
+
+
+
+__Notes__
+
+* <pre>Only one application at a time can interact with the WLAN policy layer.</pre>
+
+
+
+
+#### list-saved-networks {#ffx_wlan_client_list-saved-networks}
+
+Lists all networks saved by the WLAN policy layer.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan client list-saved-networks
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To list saved networks
+
+    $ ffx wlan client list-saved-networks</pre>
+
+
+
+__Notes__
+
+* <pre>Only one application at a time can interact with the WLAN policy
+layer.</pre>
+
+
+
+
+#### listen {#ffx_wlan_client_listen}
+
+Listens for policy client connections updates
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan client listen
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To begin listening for client events
+
+    $ ffx wlan client listen</pre>
+
+
+
+
+
+
+
+#### remove-network {#ffx_wlan_client_remove-network}
+
+WLAN policy network storage container
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan client remove-network [--ssid <ssid>] [--security-type <security-type>] [--credential-type <credential-type>] [--credential <credential>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--ssid</nobr> | WLAN network name
+| <nobr>--security-type</nobr> | one of None, WEP, WPA, WPA2, WPA3
+| <nobr>--credential-type</nobr> | one of None, PSK, Password
+| <nobr>--credential</nobr> | WLAN Password or PSK
+
+
+
+
+__Examples__
+
+
+<pre>To remove a WLAN network
+
+    $ffx wlan client remove-network
+
+        --ssid TestNetwork
+
+        --security-type wpa2
+
+        --credential-type password
+
+        --credential "Your very secure password here"</pre>
+
+
+
+__Notes__
+
+* <pre>Only one application at a time can interact with the WLAN policy layer.</pre>
+
+
+
+
+#### save-network {#ffx_wlan_client_save-network}
+
+WLAN policy network storage container
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan client save-network [--ssid <ssid>] [--security-type <security-type>] [--credential-type <credential-type>] [--credential <credential>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--ssid</nobr> | WLAN network name
+| <nobr>--security-type</nobr> | one of None, WEP, WPA, WPA2, WPA3
+| <nobr>--credential-type</nobr> | one of None, PSK, Password
+| <nobr>--credential</nobr> | WLAN Password or PSK
+
+
+
+
+__Examples__
+
+
+<pre>To save a WLAN network
+
+    $ffx wlan client save-network
+
+        --ssid TestNetwork
+
+        --security-type wpa2
+
+        --credential-type password
+
+        --credential "Your very secure password here"</pre>
+
+
+
+__Notes__
+
+* <pre>Only one application at a time can interact with the WLAN policy layer.</pre>
+
+
+
+
+#### scan {#ffx_wlan_client_scan}
+
+Scan for nearby WLAN networks.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan client scan
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To scan
+
+    $ ffx wlan client scan</pre>
+
+
+
+__Notes__
+
+* <pre>Only one application at a time can interact with the WLAN policy
+layer.</pre>
+
+
+
+
+#### start {#ffx_wlan_client_start}
+
+Allows wlancfg to automate WLAN client operation
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan client start
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To start client connections
+
+    $ ffx wlan client start</pre>
+
+
+
+__Notes__
+
+* <pre>Only one application at a time can interact with the WLAN policy
+layer.</pre>
+
+
+
+
+#### status {#ffx_wlan_client_status}
+
+Provides the first available client status update
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan client status
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To query client status
+
+    $ ffx wlan client status</pre>
+
+
+
+
+
+
+
+#### stop {#ffx_wlan_client_stop}
+
+Stops automated WLAN policy control of client interfaces and
+destroys all client interfaces.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan client stop
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To stop client connections
+
+    $ ffx wlan client stop</pre>
+
+
+
+__Notes__
+
+* <pre>Only one application at a time can interact with the WLAN policy
+layer.</pre>
+
+
+
+
+### deprecated {#ffx_wlan_deprecated}
+
+Controls to-be-deleted WLAN functionality.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan deprecated [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [suggest-mac](#ffx_wlan_deprecated_suggest-mac) | Notifies WLAN policy of a MAC address that ought to be used when creating new AP interfaces
+
+
+
+
+
+
+
+
+#### suggest-mac {#ffx_wlan_deprecated_suggest-mac}
+
+Notifies WLAN policy of a MAC address that ought to be used when creating new AP interfaces
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan deprecated suggest-mac mac
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To suggest an AP MAC address
+
+    $ ffx wlan deprecated suggest-mac 01:02:03:04:05:06</pre>
 
 
 
