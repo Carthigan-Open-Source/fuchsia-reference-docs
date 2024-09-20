@@ -136,7 +136,7 @@ encountered when suspending the container's processes.</p>
 ### SuspendError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SuspendError data-text="SuspendError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=60)*
+*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=62)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -158,7 +158,7 @@ Type: <code>uint32</code>
 ### ManagerProxyWakeChannelRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ManagerProxyWakeChannelRequest data-text="ManagerProxyWakeChannelRequest"}
 
 
-*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=44)*
+*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=46)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -236,6 +236,15 @@ container is suspended.</p>
 in the container.</p>
 </td>
         </tr>
+        <tr id="ManagerSuspendContainerRequest.wake_event">
+<td><h3 id="ManagerSuspendContainerRequest.wake_event" class="add-link hide-from-toc">3</h3></td>
+            <td><code>wake_event</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+            <td><p>The event that will be signaled when the container should resume.</p>
+</td>
+        </tr>
 </table>
 
 ### ManagerSuspendRequest  {#ManagerSuspendRequest data-text="ManagerSuspendRequest"}
@@ -250,7 +259,7 @@ in the container.</p>
 ### Manager_SuspendContainer_Response  {#Manager_SuspendContainer_Response data-text="Manager_SuspendContainer_Response"}
 
 
-*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=29)*
+*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=31)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -270,7 +279,7 @@ in the container.</p>
 ## **UNIONS**
 
 ### Manager_SuspendContainer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_SuspendContainer_Result data-text="Manager_SuspendContainer_Result"}
-*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=29)*
+*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=31)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Manager_SuspendContainer_Result.response">
