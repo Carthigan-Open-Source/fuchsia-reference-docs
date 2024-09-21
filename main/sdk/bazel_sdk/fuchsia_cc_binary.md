@@ -19,6 +19,7 @@ The resulting target can be used as a dep in fuchsia_component.
 | clang_root_label | Optionally override the root label of the fuchsia clang repo. | `"@fuchsia_clang"` |
 | tags | Tags to set for all generated targets. This type of target is marked "manual" by default. | `["manual"]` |
 | visibility | The visibility of all generated targets. | `None` |
+| features | The normal bazel meaning. | `[]` |
 | cc_binary_kwargs | Arguments to forward to `cc_binary`. | - |
 
 
