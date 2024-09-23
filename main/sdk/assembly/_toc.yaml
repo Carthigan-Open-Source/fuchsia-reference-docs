@@ -243,71 +243,71 @@ toc:
       path: /reference/assembly/ProductInfoConfig
     - title: packages
       path: /reference/assembly/ProductPackagesConfig
-- title: ProductPackageDetails
-  path: /reference/assembly/ProductPackageDetails
-- title: BluetoothCoreConfig
-  path: /reference/assembly/BluetoothCoreConfig
-- title: HfpCodecId
-  path: /reference/assembly/HfpCodecId
+- title: AvrcpConfig
+  path: /reference/assembly/AvrcpConfig
+- title: Snoop
+  path: /reference/assembly/Snoop
+- title: DriverDetails
+  path: /reference/assembly/DriverDetails
+- title: BlobfsLayout
+  path: /reference/assembly/BlobfsLayout
 - title: DataFvmVolumeConfig
   path: /reference/assembly/DataFvmVolumeConfig
 - title: BlobFvmVolumeConfig
   path: /reference/assembly/BlobFvmVolumeConfig
-- title: HfpAudioGatewayFeature
-  path: /reference/assembly/HfpAudioGatewayFeature
-- title: LogSeverity
-  path: /reference/assembly/LogSeverity
 - title: MapConfig
   path: /reference/assembly/MapConfig
-- title: ComponentInitialInterest
-  path: /reference/assembly/ComponentInitialInterest
+- title: TeeClientFeatures
+  path: /reference/assembly/TeeClientFeatures
+- title: BluetoothProfilesConfig
+  path: /reference/assembly/BluetoothProfilesConfig
+- title: FvmVolumeConfig
+  path: /reference/assembly/FvmVolumeConfig
+- title: UsbPeripheralFunction
+  path: /reference/assembly/UsbPeripheralFunction
+- title: AudioCoreConfig
+  path: /reference/assembly/AudioCoreConfig
+- title: BluetoothCoreConfig
+  path: /reference/assembly/BluetoothCoreConfig
 - title: OtaConfigs
   path: /reference/assembly/OtaConfigs
+- title: UrlOrMoniker
+  path: /reference/assembly/UrlOrMoniker
+- title: TrustedApp
+  path: /reference/assembly/TrustedApp
+- title: DataFilesystemFormat
+  path: /reference/assembly/DataFilesystemFormat
 - title: PolicyConfig
   path: /reference/assembly/PolicyConfig
 - title: TeeClient
   path: /reference/assembly/TeeClient
-- title: DataFilesystemFormat
-  path: /reference/assembly/DataFilesystemFormat
-- title: A2dpConfig
-  path: /reference/assembly/A2dpConfig
-- title: AvrcpConfig
-  path: /reference/assembly/AvrcpConfig
-- title: BluetoothProfilesConfig
-  path: /reference/assembly/BluetoothProfilesConfig
-- title: ReservedFvmVolumeConfig
-  path: /reference/assembly/ReservedFvmVolumeConfig
-- title: InputDeviceType
-  path: /reference/assembly/InputDeviceType
-- title: Snoop
-  path: /reference/assembly/Snoop
-- title: HfpConfig
-  path: /reference/assembly/HfpConfig
-- title: UsbPeripheralFunction
-  path: /reference/assembly/UsbPeripheralFunction
-- title: WlanRoamingMode
-  path: /reference/assembly/WlanRoamingMode
+- title: ComponentInitialInterest
+  path: /reference/assembly/ComponentInitialInterest
 - title: OOMRebootTimeout
   path: /reference/assembly/OOMRebootTimeout
-- title: WlanRoamingProfile
-  path: /reference/assembly/WlanRoamingProfile
+- title: HfpCodecId
+  path: /reference/assembly/HfpCodecId
 - title: PipelineType
   path: /reference/assembly/PipelineType
-- title: BlobfsLayout
-  path: /reference/assembly/BlobfsLayout
-- title: ProductConfigData
-  path: /reference/assembly/ProductConfigData
-- title: FvmVolumeConfig
-  path: /reference/assembly/FvmVolumeConfig
-- title: UrlOrMoniker
-  path: /reference/assembly/UrlOrMoniker
+- title: InputDeviceType
+  path: /reference/assembly/InputDeviceType
 - title: ArchivistPipeline
   path: /reference/assembly/ArchivistPipeline
-- title: AudioCoreConfig
-  path: /reference/assembly/AudioCoreConfig
-- title: TeeClientFeatures
-  path: /reference/assembly/TeeClientFeatures
-- title: DriverDetails
-  path: /reference/assembly/DriverDetails
-- title: TrustedApp
-  path: /reference/assembly/TrustedApp
+- title: ProductPackageDetails
+  path: /reference/assembly/ProductPackageDetails
+- title: WlanRoamingMode
+  path: /reference/assembly/WlanRoamingMode
+- title: ReservedFvmVolumeConfig
+  path: /reference/assembly/ReservedFvmVolumeConfig
+- title: A2dpConfig
+  path: /reference/assembly/A2dpConfig
+- title: WlanRoamingProfile
+  path: /reference/assembly/WlanRoamingProfile
+- title: ProductConfigData
+  path: /reference/assembly/ProductConfigData
+- title: HfpConfig
+  path: /reference/assembly/HfpConfig
+- title: LogSeverity
+  path: /reference/assembly/LogSeverity
+- title: HfpAudioGatewayFeature
+  path: /reference/assembly/HfpAudioGatewayFeature
