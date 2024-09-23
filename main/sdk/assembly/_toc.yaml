@@ -243,71 +243,71 @@ toc:
       path: /reference/assembly/ProductInfoConfig
     - title: packages
       path: /reference/assembly/ProductPackagesConfig
-- title: HfpCodecId
-  path: /reference/assembly/HfpCodecId
-- title: BluetoothProfilesConfig
-  path: /reference/assembly/BluetoothProfilesConfig
+- title: AudioCoreConfig
+  path: /reference/assembly/AudioCoreConfig
 - title: UrlOrMoniker
   path: /reference/assembly/UrlOrMoniker
-- title: DriverDetails
-  path: /reference/assembly/DriverDetails
-- title: A2dpConfig
-  path: /reference/assembly/A2dpConfig
-- title: PipelineType
-  path: /reference/assembly/PipelineType
+- title: WlanRoamingMode
+  path: /reference/assembly/WlanRoamingMode
 - title: ProductConfigData
   path: /reference/assembly/ProductConfigData
 - title: OOMRebootTimeout
   path: /reference/assembly/OOMRebootTimeout
+- title: HfpCodecId
+  path: /reference/assembly/HfpCodecId
 - title: InputDeviceType
   path: /reference/assembly/InputDeviceType
-- title: TrustedApp
-  path: /reference/assembly/TrustedApp
-- title: WlanRoamingMode
-  path: /reference/assembly/WlanRoamingMode
-- title: BlobfsLayout
-  path: /reference/assembly/BlobfsLayout
-- title: ProductPackageDetails
-  path: /reference/assembly/ProductPackageDetails
-- title: DataFvmVolumeConfig
-  path: /reference/assembly/DataFvmVolumeConfig
-- title: TeeClientFeatures
-  path: /reference/assembly/TeeClientFeatures
-- title: LogSeverity
-  path: /reference/assembly/LogSeverity
-- title: OtaConfigs
-  path: /reference/assembly/OtaConfigs
+- title: HfpConfig
+  path: /reference/assembly/HfpConfig
+- title: HfpAudioGatewayFeature
+  path: /reference/assembly/HfpAudioGatewayFeature
+- title: AvrcpConfig
+  path: /reference/assembly/AvrcpConfig
+- title: ArchivistPipeline
+  path: /reference/assembly/ArchivistPipeline
 - title: ReservedFvmVolumeConfig
   path: /reference/assembly/ReservedFvmVolumeConfig
+- title: TeeClientFeatures
+  path: /reference/assembly/TeeClientFeatures
+- title: WlanRoamingProfile
+  path: /reference/assembly/WlanRoamingProfile
 - title: BluetoothCoreConfig
   path: /reference/assembly/BluetoothCoreConfig
 - title: PolicyConfig
   path: /reference/assembly/PolicyConfig
+- title: TrustedApp
+  path: /reference/assembly/TrustedApp
+- title: UsbPeripheralFunction
+  path: /reference/assembly/UsbPeripheralFunction
+- title: OtaConfigs
+  path: /reference/assembly/OtaConfigs
+- title: FvmVolumeConfig
+  path: /reference/assembly/FvmVolumeConfig
+- title: DataFvmVolumeConfig
+  path: /reference/assembly/DataFvmVolumeConfig
+- title: DriverDetails
+  path: /reference/assembly/DriverDetails
+- title: MapConfig
+  path: /reference/assembly/MapConfig
+- title: BlobfsLayout
+  path: /reference/assembly/BlobfsLayout
+- title: ProductPackageDetails
+  path: /reference/assembly/ProductPackageDetails
 - title: DataFilesystemFormat
   path: /reference/assembly/DataFilesystemFormat
 - title: TeeClient
   path: /reference/assembly/TeeClient
-- title: AudioCoreConfig
-  path: /reference/assembly/AudioCoreConfig
 - title: BlobFvmVolumeConfig
   path: /reference/assembly/BlobFvmVolumeConfig
-- title: HfpAudioGatewayFeature
-  path: /reference/assembly/HfpAudioGatewayFeature
-- title: WlanRoamingProfile
-  path: /reference/assembly/WlanRoamingProfile
-- title: UsbPeripheralFunction
-  path: /reference/assembly/UsbPeripheralFunction
-- title: MapConfig
-  path: /reference/assembly/MapConfig
-- title: FvmVolumeConfig
-  path: /reference/assembly/FvmVolumeConfig
 - title: Snoop
   path: /reference/assembly/Snoop
-- title: HfpConfig
-  path: /reference/assembly/HfpConfig
-- title: ArchivistPipeline
-  path: /reference/assembly/ArchivistPipeline
+- title: A2dpConfig
+  path: /reference/assembly/A2dpConfig
+- title: PipelineType
+  path: /reference/assembly/PipelineType
+- title: BluetoothProfilesConfig
+  path: /reference/assembly/BluetoothProfilesConfig
+- title: LogSeverity
+  path: /reference/assembly/LogSeverity
 - title: ComponentInitialInterest
   path: /reference/assembly/ComponentInitialInterest
-- title: AvrcpConfig
-  path: /reference/assembly/AvrcpConfig
