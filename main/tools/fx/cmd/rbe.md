@@ -4,8 +4,10 @@ check remote build configuration
 
 ```none
 usage:
- fx rbe auth
-      Verify authentication to RBE services through reclient and bazel.
+ fx rbe auth [options...]
+     Verify authentication to RBE services through reclient and bazel.
+     Options:
+       -f,--force: Always request a fresh authentication token.
 
 ```
 
