@@ -671,6 +671,9 @@ toc:
   - title: fuchsia.wlan.softmac
     path: /reference/fidl/fuchsia.wlan.softmac
     version_added: "15"
+  - title: fuchsia.wm
+    path: /reference/fidl/fuchsia.wm
+    version_added: "HEAD"
   - title: zx
     path: /reference/fidl/zx
     version_added: "7"
