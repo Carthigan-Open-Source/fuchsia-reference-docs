@@ -339,6 +339,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.network.driver/index">fuchsia.hardware.network.driver</a></td>
+    <td> Generic Network Device interface.</td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.pci/index">fuchsia.hardware.pci</a></td>
     <td></td>
 </tr>
@@ -661,6 +665,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.power.broker/index">fuchsia.power.broker</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.power.clientlevel/index">fuchsia.power.clientlevel</a></td>
     <td></td>
 </tr>
@@ -678,6 +686,13 @@
 <tr>
     <td><a href="fuchsia.power.profile/index">fuchsia.power.profile</a></td>
     <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.power.system/index">fuchsia.power.system</a></td>
+    <td> The system activity governor (SAG) is a subsystem of the power framework
+ that manages the execution and suspend state of the hardware platform. It
+ also allows observers to watch for suspend/resume transitions of the
+ platform.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.power.systemmode/index">fuchsia.power.systemmode</a></td>

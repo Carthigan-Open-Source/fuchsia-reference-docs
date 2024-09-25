@@ -251,6 +251,9 @@ toc:
   - title: fuchsia.hardware.network
     path: /reference/fidl/fuchsia.hardware.network
     version_added: "7"
+  - title: fuchsia.hardware.network.driver
+    path: /reference/fidl/fuchsia.hardware.network.driver
+    version_added: "HEAD"
   - title: fuchsia.hardware.pci
     path: /reference/fidl/fuchsia.hardware.pci
     version_added: "15"
@@ -479,6 +482,9 @@ toc:
   - title: fuchsia.posix.socket.raw
     path: /reference/fidl/fuchsia.posix.socket.raw
     version_added: "11"
+  - title: fuchsia.power.broker
+    path: /reference/fidl/fuchsia.power.broker
+    version_added: "HEAD"
   - title: fuchsia.power.clientlevel
     path: /reference/fidl/fuchsia.power.clientlevel
     version_added: "7"
@@ -488,6 +494,9 @@ toc:
   - title: fuchsia.power.profile
     path: /reference/fidl/fuchsia.power.profile
     version_added: "7"
+  - title: fuchsia.power.system
+    path: /reference/fidl/fuchsia.power.system
+    version_added: "HEAD"
   - title: fuchsia.power.systemmode
     path: /reference/fidl/fuchsia.power.systemmode
     version_added: "7"
