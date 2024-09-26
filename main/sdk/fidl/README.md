@@ -583,6 +583,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.memory.attribution.plugin/index">fuchsia.memory.attribution.plugin</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.memory.debug/index">fuchsia.memory.debug</a></td>
     <td></td>
 </tr>

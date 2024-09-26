@@ -425,6 +425,9 @@ toc:
   - title: fuchsia.mem
     path: /reference/fidl/fuchsia.mem
     version_added: "7"
+  - title: fuchsia.memory.attribution.plugin
+    path: /reference/fidl/fuchsia.memory.attribution.plugin
+    version_added: "HEAD"
   - title: fuchsia.memory.debug
     path: /reference/fidl/fuchsia.memory.debug
     version_added: "12"
