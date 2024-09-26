@@ -13298,7 +13298,33 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [components](#ffx_profile_memory_components) | Components.
 | [signal](#ffx_profile_memory_signal) | Signals userspace clients with specified memory pressure level. Clients can use this command to test their response to memory pressure. Does not affect the real memory pressure level on the system, or trigger any kernel reclamation tasks.
+
+
+
+
+
+
+
+
+#### components {#ffx_profile_memory_components}
+
+Components.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile memory components [--stdin-input] [--debug-json]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--stdin-input</nobr> | loads the unprocessed memory information as json from stdin.
+| <nobr>--debug-json</nobr> | outputs the unprocessed memory information from the device as json.
+
+
 
 
 
