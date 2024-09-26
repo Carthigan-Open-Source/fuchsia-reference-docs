@@ -14426,7 +14426,7 @@ Stops the repository server
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx repository server stop [--all] [name]
+Usage:  ffx repository server stop [--all] [--product-bundle <product-bundle>] [name]
 
 ```
 
@@ -14434,6 +14434,7 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--all</nobr> | stop all repository servers.
+| <nobr>--product-bundle</nobr> | stop servers serving the product bundle location.
 
 
 
