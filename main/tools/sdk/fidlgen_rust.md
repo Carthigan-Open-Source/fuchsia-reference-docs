@@ -23,6 +23,8 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  -fdomain
+    	if given, generate FDomain bindings.
   -json string
     	relative path to the FIDL intermediate representation.
   -output-filename string
