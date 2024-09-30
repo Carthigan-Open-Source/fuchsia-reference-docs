@@ -8,6 +8,74 @@
 
 ## **PROTOCOLS**
 
+## Debug {#Debug}
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=83)*
+
+
+### ConnectTarget {#Debug.ConnectTarget}
+
+<p>Connects to the target device with the given ID. Equivalent to connecting to <code>TargetService</code>
+via the corresponding driver node.</p>
+<p>Returns <code>INVALID_ARGS</code> if <code>target_id</code> is greater than or equal to <code>MAX_TARGETS</code>.
+May return an error if there is no such target on the bus; otherwise errors will be returned
+when attempting to access the client.</p>
+
+
+
+#### Request {#Debug.ConnectTarget_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>target_id</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>server</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Debug.ConnectTarget_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Debug_ConnectTarget_Result'>Debug_ConnectTarget_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetControllerProperties {#Debug.GetControllerProperties}
+
+<p>Returns the properties of the host SPMI controller.</p>
+
+
+
+#### Request {#Debug.GetControllerProperties_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Debug.GetControllerProperties_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#DebugGetControllerPropertiesResponse'>DebugGetControllerPropertiesResponse</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Device {#Device}
 *Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=36)*
 <p>Each instance of <code>Device</code> represents a target/secondary SPMI device on a SPMI bus.
@@ -118,6 +186,11 @@ When this command is successful, <code>data</code> will be written to <code>addr
 
 ## **STRUCTS**
 
+### Debug_ConnectTarget_Response  {#Debug_ConnectTarget_Response data-text="Debug_ConnectTarget_Response"}
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=93)*
+
+&lt;EMPTY&gt;
+
 ### Device_ExtendedRegisterReadLong_Response  {#Device_ExtendedRegisterReadLong_Response data-text="Device_ExtendedRegisterReadLong_Response"}
 *Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=43)*
 
@@ -212,6 +285,15 @@ The client may retry the operation after a NACK was sent for instance due to a p
             <td><p>SPMI target devices on this bus. Optional.</p>
 </td>
         </tr>
+</table>
+
+### DebugGetControllerPropertiesResponse  {#DebugGetControllerPropertiesResponse data-text="DebugGetControllerPropertiesResponse"}
+
+
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=96)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
 </table>
 
 ### Device_GetProperties_Response  {#Device_GetProperties_Response data-text="Device_GetProperties_Response"}
@@ -321,6 +403,28 @@ If included, this string must be non-empty.</p>
 
 
 ## **UNIONS**
+
+### Debug_ConnectTarget_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Debug_ConnectTarget_Result data-text="Debug_ConnectTarget_Result"}
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=93)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Debug_ConnectTarget_Result.response">
+<td><h3 id="Debug_ConnectTarget_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Debug_ConnectTarget_Response'>Debug_ConnectTarget_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Debug_ConnectTarget_Result.err">
+<td><h3 id="Debug_ConnectTarget_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DriverError'>DriverError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### Device_ExtendedRegisterReadLong_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_ExtendedRegisterReadLong_Result data-text="Device_ExtendedRegisterReadLong_Result"}
 *Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=43)*
@@ -457,6 +561,19 @@ If included, this string must be non-empty.</p>
 
 ## **SERVICES**
 
+### DebugService {#DebugService data-text="DebugService"}
+
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=101)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="device">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=102">device</a></td>
+            <td>
+                <code>fuchsia.hardware.spmi/Debug</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
 ### SubTargetService {#SubTargetService data-text="SubTargetService"}
 
 *Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=79)*
