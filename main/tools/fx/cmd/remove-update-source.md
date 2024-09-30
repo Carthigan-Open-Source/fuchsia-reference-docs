@@ -1,17 +1,19 @@
 # fx remove-update-source
 
-deregisters dev host as target's update source
+unregister a repository package server as a device's update source
 
 ```none
-usage: fx remove-update-source [-r|--repositoryname NAME]
+usage: fx remove-update-source [--repo-name NAME]
 
-Configure target device to remove an update source.
+Removes the repository as an update source on the target device.
 
-  -r|--repositoryname NAME  Name the generated repository config NAME.
+  --repo-name NAME Name of the repository package server to use as the update source.
 
 NAME:
-If no name is supplied, the name defaults to "devhost", otherwise
-it contains the address given.
+If no name is supplied, the name defaults to configured default repository.
+
+Note:
+This is a wrapper for `ffx target repository deregister`
 ```
 
 [remove-update-source source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/remove-update-source)

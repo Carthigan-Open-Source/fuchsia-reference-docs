@@ -13,6 +13,8 @@ usage: fx serve [-v] [-l host[:port]] [-c version] [--no-device] [--name NAME]
   -v                 verbose mode, shows info and debug messages from "ffx repository serve"
   -C|--clean         clean the package repository first. This flag is only
                      valid if the incremental package publishing is enabled.
+  --foreground       run the repository server in the foreground (the default).
+  --background       run the repository server in the background.
 
 This command supports:
  - incremental package publishing. If enabled, it will auto-publish packages as they

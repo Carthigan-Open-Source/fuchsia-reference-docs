@@ -16,7 +16,7 @@ Subcommands that are part of the [fx workflow](/docs/development/build/fx.md).
 
 Command | Category | Description
 ------- | -------- | -----------
-[add-update-source](cmd/add-update-source.md) | [Software delivery](software_delivery/README.md) | register dev host as target's update source
+[add-update-source](cmd/add-update-source.md) | [Software delivery](software_delivery/README.md) | register a repository package server as a device's update source
 [args](cmd/args.md) | [Build](build/README.md) | manually edit args.gn for the current build directory
 [bazel](cmd/bazel.md) | [Build](build/README.md) | Run experimental Bazel build for Fuchsia platform tree
 [bazel-tool](cmd/bazel-tool.md) | [Build](build/README.md) | Run the bazel-tool script in the Fuchsia Bazel workspace.
@@ -184,7 +184,7 @@ Command | Category | Description
 [qemu-cipd-ensure](cmd/qemu-cipd-ensure.md) | [Other](other/README.md) | Generate CIPD files to download the current QEMU package.
 [refresh-bazel-compdb](cmd/refresh-bazel-compdb.md) | [Other](other/README.md) | 
 [refresh-bazel-compdb-bin.py](cmd/refresh-bazel-compdb-bin.py.md) | [Other](other/README.md) | 
-[remove-update-source](cmd/remove-update-source.md) | [Software delivery](software_delivery/README.md) | deregisters dev host as target's update source
+[remove-update-source](cmd/remove-update-source.md) | [Software delivery](software_delivery/README.md) | unregister a repository package server as a device's update source
 [roll-compiler](cmd/roll-compiler.md) | [Other](other/README.md) | 
 [run-boot-test](cmd/run-boot-test.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Run a ZBI test
 [run-boot-test.py](cmd/run-boot-test.py.md) | [Other](other/README.md) | 

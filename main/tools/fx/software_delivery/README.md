@@ -2,7 +2,7 @@
 
 Command | Description
 ------- | -----------
-[add-update-source](../cmd/add-update-source.md) | register dev host as target's update source
+[add-update-source](../cmd/add-update-source.md) | register a repository package server as a device's update source
 [is-package-server-running](../cmd/is-package-server-running.md) | check if the package server is running
 [mkzedboot](../cmd/mkzedboot.md) | make a zedboot USB key
 [mkzedboot-remote](../cmd/mkzedboot-remote.md) | make a zedboot USB key
@@ -18,6 +18,6 @@ Command | Description
 [mkinstaller](../cmd/mkinstaller.md) | make a Fuchsia installer image
 [mkinstaller-remote](../cmd/mkinstaller-remote.md) | make a Fuchsia installer image from a remote build host
 [publish](../cmd/publish.md) | publish a set of packages
-[remove-update-source](../cmd/remove-update-source.md) | deregisters dev host as target's update source
+[remove-update-source](../cmd/remove-update-source.md) | unregister a repository package server as a device's update source
 [show-package](../cmd/show-package.md) | lists package contents
 [unarchive-package](../cmd/unarchive-package.md) | unarchive a Fuchsia package archive in FAR format
