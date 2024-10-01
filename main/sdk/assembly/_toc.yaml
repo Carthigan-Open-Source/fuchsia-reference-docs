@@ -243,71 +243,71 @@ toc:
       path: /reference/assembly/ProductInfoConfig
     - title: packages
       path: /reference/assembly/ProductPackagesConfig
-- title: InputDeviceType
-  path: /reference/assembly/InputDeviceType
+- title: BluetoothProfilesConfig
+  path: /reference/assembly/BluetoothProfilesConfig
+- title: OOMRebootTimeout
+  path: /reference/assembly/OOMRebootTimeout
+- title: FvmVolumeConfig
+  path: /reference/assembly/FvmVolumeConfig
 - title: HfpConfig
   path: /reference/assembly/HfpConfig
+- title: Snoop
+  path: /reference/assembly/Snoop
+- title: OtaConfigs
+  path: /reference/assembly/OtaConfigs
+- title: A2dpConfig
+  path: /reference/assembly/A2dpConfig
+- title: PolicyConfig
+  path: /reference/assembly/PolicyConfig
+- title: BlobfsLayout
+  path: /reference/assembly/BlobfsLayout
+- title: TrustedApp
+  path: /reference/assembly/TrustedApp
+- title: PipelineType
+  path: /reference/assembly/PipelineType
+- title: WlanRoamingProfile
+  path: /reference/assembly/WlanRoamingProfile
+- title: HfpAudioGatewayFeature
+  path: /reference/assembly/HfpAudioGatewayFeature
+- title: DataFilesystemFormat
+  path: /reference/assembly/DataFilesystemFormat
+- title: ArchivistPipeline
+  path: /reference/assembly/ArchivistPipeline
+- title: ComponentInitialInterest
+  path: /reference/assembly/ComponentInitialInterest
 - title: UsbPeripheralFunction
   path: /reference/assembly/UsbPeripheralFunction
+- title: MapConfig
+  path: /reference/assembly/MapConfig
+- title: TeeClientFeatures
+  path: /reference/assembly/TeeClientFeatures
+- title: UrlOrMoniker
+  path: /reference/assembly/UrlOrMoniker
+- title: BlobFvmVolumeConfig
+  path: /reference/assembly/BlobFvmVolumeConfig
+- title: HfpCodecId
+  path: /reference/assembly/HfpCodecId
+- title: AudioCoreConfig
+  path: /reference/assembly/AudioCoreConfig
+- title: AvrcpConfig
+  path: /reference/assembly/AvrcpConfig
 - title: ReservedFvmVolumeConfig
   path: /reference/assembly/ReservedFvmVolumeConfig
+- title: ProductPackageDetails
+  path: /reference/assembly/ProductPackageDetails
 - title: ProductConfigData
   path: /reference/assembly/ProductConfigData
 - title: WlanRoamingMode
   path: /reference/assembly/WlanRoamingMode
-- title: FvmVolumeConfig
-  path: /reference/assembly/FvmVolumeConfig
-- title: A2dpConfig
-  path: /reference/assembly/A2dpConfig
 - title: LogSeverity
   path: /reference/assembly/LogSeverity
-- title: HfpAudioGatewayFeature
-  path: /reference/assembly/HfpAudioGatewayFeature
-- title: Snoop
-  path: /reference/assembly/Snoop
-- title: BlobFvmVolumeConfig
-  path: /reference/assembly/BlobFvmVolumeConfig
-- title: TeeClient
-  path: /reference/assembly/TeeClient
 - title: DataFvmVolumeConfig
   path: /reference/assembly/DataFvmVolumeConfig
-- title: ArchivistPipeline
-  path: /reference/assembly/ArchivistPipeline
-- title: ProductPackageDetails
-  path: /reference/assembly/ProductPackageDetails
-- title: PipelineType
-  path: /reference/assembly/PipelineType
-- title: ComponentInitialInterest
-  path: /reference/assembly/ComponentInitialInterest
-- title: DataFilesystemFormat
-  path: /reference/assembly/DataFilesystemFormat
-- title: OtaConfigs
-  path: /reference/assembly/OtaConfigs
 - title: BluetoothCoreConfig
   path: /reference/assembly/BluetoothCoreConfig
-- title: PolicyConfig
-  path: /reference/assembly/PolicyConfig
-- title: AudioCoreConfig
-  path: /reference/assembly/AudioCoreConfig
-- title: MapConfig
-  path: /reference/assembly/MapConfig
-- title: WlanRoamingProfile
-  path: /reference/assembly/WlanRoamingProfile
-- title: UrlOrMoniker
-  path: /reference/assembly/UrlOrMoniker
-- title: BluetoothProfilesConfig
-  path: /reference/assembly/BluetoothProfilesConfig
-- title: TeeClientFeatures
-  path: /reference/assembly/TeeClientFeatures
-- title: HfpCodecId
-  path: /reference/assembly/HfpCodecId
-- title: BlobfsLayout
-  path: /reference/assembly/BlobfsLayout
-- title: AvrcpConfig
-  path: /reference/assembly/AvrcpConfig
+- title: InputDeviceType
+  path: /reference/assembly/InputDeviceType
+- title: TeeClient
+  path: /reference/assembly/TeeClient
 - title: DriverDetails
   path: /reference/assembly/DriverDetails
-- title: TrustedApp
-  path: /reference/assembly/TrustedApp
-- title: OOMRebootTimeout
-  path: /reference/assembly/OOMRebootTimeout
