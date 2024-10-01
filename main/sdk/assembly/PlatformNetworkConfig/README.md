@@ -27,10 +27,12 @@ The unified binary provides space savings for space-constrained products, tradin
         <tr id="netstack_thread_count">
             <td><code>netstack_thread_count</code></td>
             <td><code><a class='link' href="../NetstackThreadCount">NetstackThreadCount</code></td>
-            <td>Number of threads used by the network stack.
+            <td>Number of threads used by Netstack3.
 
-Platform default will be used if unspecified.</td>
-            <td>4</td>
+Platform default will be used if unspecified.
+
+NOTE: An error will be thrown if this is set and Netstack2 is selected as the system netstack.</td>
+            <td></td>
         </tr>
         <tr id="netstack_config_path">
             <td><code>netstack_config_path</code></td>
