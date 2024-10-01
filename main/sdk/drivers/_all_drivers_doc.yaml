@@ -158,19 +158,6 @@ drivers_documentation:
   short_description: Intel Bluetooth USB HCI driver
   supported_system_configurations: []
 - areas:
-  - Bluetooth
-  - Connectivity
-  - Test
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: bt-hci-virtual
-  path: //src/connectivity/bluetooth/hci/virtual
-  short_description: Bluetooth HCI virtual controller driver for integration tests
-  supported_system_configurations: []
-- areas:
   - Connectivity
   - Ethernet
   - Networking
