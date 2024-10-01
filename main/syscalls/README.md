@@ -184,7 +184,7 @@
 * [clock_update](clock_update.md) - Make adjustments to a clock object.
 * [deadline_after](deadline_after.md) - Convert a time relative to now to an absolute deadline.
 * [nanosleep](nanosleep.md) - High resolution sleep.
-* [ticks_get](ticks_get.md) - Read the number of high-precision timer ticks since boot.
+* [ticks_get](ticks_get.md) - Read the number of high-precision timer ticks since boot, not including
 * [ticks_get_boot](ticks_get_boot.md) - Read the number of high-precision timer ticks since boot, including any time spent in a
 * [ticks_per_second](ticks_per_second.md) - Read the number of high-precision timer ticks in a second.
 

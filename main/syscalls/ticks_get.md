@@ -13,7 +13,8 @@ regeneration instructions.
 
 ## Summary
 
-Read the number of high-precision timer ticks since boot.
+Read the number of high-precision timer ticks since boot, not including
+time spent suspended.
 
 ## Declaration
 
@@ -25,7 +26,8 @@ zx_ticks_t zx_ticks_get(void);
 
 ## Description
 
-`zx_ticks_get()` returns the number of high-precision timer ticks since boot.
+`zx_ticks_get()` returns the number of high-precision timer ticks since boot,
+not including time spent suspended.
 
 These ticks may be processor cycles, high speed timer, profiling timer, etc.
 They are not guaranteed to continue advancing when the system is asleep.
