@@ -294,6 +294,17 @@ The client may retry the operation after a NACK was sent for instance due to a p
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DebugGetControllerPropertiesResponse.name">
+<td><h3 id="DebugGetControllerPropertiesResponse.name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+            <td><p>User friendly string for the controller name. If not set, the controller name is
+unknown. If included, this string must be non-empty.</p>
+<p>Optional.</p>
+</td>
+        </tr>
 </table>
 
 ### Device_GetProperties_Response  {#Device_GetProperties_Response data-text="Device_GetProperties_Response"}
@@ -563,11 +574,11 @@ If included, this string must be non-empty.</p>
 
 ### DebugService {#DebugService data-text="DebugService"}
 
-*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=101)*
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=107)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=102">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=108">device</a></td>
             <td>
                 <code>fuchsia.hardware.spmi/Debug</code>
             </td>
