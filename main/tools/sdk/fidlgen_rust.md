@@ -25,6 +25,8 @@ __OPTIONS:__
 
   -fdomain
     	if given, generate FDomain bindings.
+  -include-drivers
+    	whether to include driver transport protocols or not
   -json string
     	relative path to the FIDL intermediate representation.
   -output-filename string
