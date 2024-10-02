@@ -12,7 +12,7 @@ Fuchsia's developer tool
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [--schema] [--stamp <stamp>] [-t <target>] [--timeout <timeout>] [-l <log-level>] [--isolate-dir <isolate-dir>] [-v] [-o <log-output>] [--no-environment] [subcommand...]
+Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [--schema] [--stamp <stamp>] [-t <target>] [--timeout <timeout>] [-l <log-level>] [--isolate-dir <isolate-dir>] [-v] [-o <log-output>] [--no-environment] [--strict] [subcommand...]
 
 ```
 
@@ -31,6 +31,7 @@ __Options__ | &nbsp;
 | <nobr>-v, --verbose</nobr> | logs ffx output to stdio according to log level
 | <nobr>-o, --log-output</nobr> | specify destination of log output. "-" or "stdout" for stdout, "stderr" for stderr. If no destination is specified, log.dir will be used. If a destination is specified, then log.dir will be ignored.
 | <nobr>--no-environment</nobr> | disables loading configuration from the file system and only uses configuration specified on the command line or the compiled in default values. Intended for use when running ffx as part of a hermetic build.
+| <nobr>--strict</nobr> | switch which enables the 'strict' feature set. When set, ffx has stricter behavioual patterns. Including but not limited to:   * Not doing discovery   * Not starting the daemon   * Communicating directly with the target from the ffx cli (not the daemon)   * Configuration is read only The features in this flag are currently under active development.
 
 
 __Subcommands__ | &nbsp;
