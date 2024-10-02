@@ -106,7 +106,7 @@ server can use to read Inspect data, including lazy nodes.</p>
 
 
 ## Tree {#Tree}
-*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=49)*
+*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=46)*
 <p>The Tree protocol represents a hierarchy of Inspect VMOs.</p>
 <p>Link values stored in an Inspect file contain references to new
 named files that contain a continuation of the data for the overall
