@@ -271,6 +271,37 @@ that are being returned.</p>
 </table>
 
 
+### DelegateRxLease {#NetworkDeviceIfc.DelegateRxLease}
+
+<p>Transfers a receive wake lease up to the application.</p>
+<p>Devices that allow applications to fully deal with a frame after a wake
+from network traffic may use this method as a &quot;lease baton passing&quot;
+strategy. Applications that support wake handling hold on to the lease
+until the rx traffic is fully processed.</p>
+<p>Devices must keep track of the number of rx frames sent over
+<a class='link' href='#NetworkDeviceIfc.CompleteRx'>NetworkDeviceIfc.CompleteRx</a> and use the latest issued frame number
+as <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#DelegatedRxLease.hold_until_frame'>DelegatedRxLease.hold_until_frame</a> to
+guarantee processing. <em>Every</em> frame successfully given to <code>CompleteRx</code>
+should increase the rx frame count. Note that the frame number is
+1-based, see <code>hold_until_frame</code> docs for details.</p>
+<p>Note that this is a one-way method and flow-control is enforced via the
+regular rx space -&gt; rx completion flow.</p>
+
+
+
+#### Request {#NetworkDeviceIfc.DelegateRxLease_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>delegated</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#DelegatedRxLease'>DelegatedRxLease</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ### PortStatusChanged {#NetworkDeviceIfc.PortStatusChanged}
 
 <p>Notifies the interface of status changes on port with <code>id</code>.</p>
@@ -359,7 +390,7 @@ data.</li>
 
 
 ## NetworkDeviceImpl {#NetworkDeviceImpl}
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=533)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=553)*
 
 
 ### GetInfo {#NetworkDeviceImpl.GetInfo}
@@ -1109,7 +1140,7 @@ generic <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.net
 ### DeviceImplInfo  {#DeviceImplInfo data-text="DeviceImplInfo"}
 
 
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=424)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=444)*
 <p>Static device information.
 <code>DeviceImplInfo</code> must not change for the entire lifetime of a device.</p>
 
@@ -1428,7 +1459,7 @@ where 32 + N * 104 &lt;= 65 KiB.</p>
 </td>
         </tr>
         <tr id="MAX_RX_SPACE_BUFFERS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=528">MAX_RX_SPACE_BUFFERS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=548">MAX_RX_SPACE_BUFFERS</a></td>
                 <td>
                     <code>2047</code>
                 </td>
@@ -1444,7 +1475,7 @@ FIDL message header + 16 for the vector), so we selected the maximum N where
 </td>
         </tr>
         <tr id="MAX_TX_BUFFERS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=517">MAX_TX_BUFFERS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=537">MAX_TX_BUFFERS</a></td>
                 <td>
                     <code>389</code>
                 </td>
@@ -1515,11 +1546,11 @@ between interface and implementation.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=672)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=692)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="network_device_impl">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=673">network_device_impl</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=693">network_device_impl</a></td>
             <td>
                 <code>fuchsia.hardware.network.driver/NetworkDeviceImpl</code>
             </td>

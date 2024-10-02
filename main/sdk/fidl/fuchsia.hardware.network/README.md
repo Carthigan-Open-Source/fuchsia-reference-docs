@@ -767,6 +767,39 @@ the port.</li>
         </tr>
 </table>
 
+### WatchDelegatedRxLease {#Session.WatchDelegatedRxLease}
+
+<p>Watchers for delegated receive wakeup leases.</p>
+<p>Calls block until a lease is delegated by the device. If a call to
+<code>WatchDelegatedRxLease</code> is made while a previous call is blocking, the
+session is closed with <code>ZX_ERR_BAD_STATE</code>. Will never yield any values
+for sessions created without <a class='link' href='#SessionFlags.RECEIVE_RX_POWER_LEASES'>SessionFlags.RECEIVE_RX_POWER_LEASES</a>.</p>
+<p>Given a single lease is assumed sufficient to keep the system awake, the
+server only keeps a single lease in its buffer. If a new delegated lease
+becomes available and the client hasn't popped the previous one with a
+call to <code>WatchDelegatedRxLease</code>, the server drops the previously pending
+lease.</p>
+<p>See <a class='link' href='#DelegatedRxLease'>DelegatedRxLease</a> for how to handle delegated leases.</p>
+
+
+
+#### Request {#Session.WatchDelegatedRxLease_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Session.WatchDelegatedRxLease_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>lease</code></td>
+            <td>
+                <code><a class='link' href='#DelegatedRxLease'>DelegatedRxLease</a></code>
+            </td>
+        </tr>
+</table>
+
 ## StatusWatcher {#StatusWatcher}
 *Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=86)*
 <p>Provides a way to receive updates on port status changes.</p>
@@ -838,7 +871,7 @@ status changed happened since the last call to <code>WatchStatus</code>.</p>
 &lt;EMPTY&gt;
 
 ### Fifos [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Fifos data-text="Fifos"}
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=110)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=132)*
 <p>Data-plane FIFOs.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1203,6 +1236,46 @@ place.</p>
 
 ## **TABLES**
 
+### DelegatedRxLease [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DelegatedRxLease data-text="DelegatedRxLease"}
+
+
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=180)*
+<p>An aqcuired lease that is propagated up to applications.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DelegatedRxLease.hold_until_frame">
+<td><h3 id="DelegatedRxLease.hold_until_frame" class="add-link hide-from-toc">1</h3></td>
+            <td><code>hold_until_frame</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The frame after which the lease in <code>handle</code> can be released.</p>
+<p>Agents observing leases must keep track of received frames with an
+increasing counter to be able to properly relinquish leases after the
+frame <code>hold_until_frame</code> is fully processed.</p>
+<p>This value can be interpreted as either the 1-based index of a given
+frame or as the total number of exchanged frames so far, which are
+mathematically equivalent.</p>
+<p>This mechanism allows for wake lease handles from received frames to be
+passed up and keep the system from suspension until the frame is fully
+processed.</p>
+<p>Required.</p>
+</td>
+        </tr>
+        <tr id="DelegatedRxLease.handle">
+<td><h3 id="DelegatedRxLease.handle" class="add-link hide-from-toc">2</h3></td>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#DelegatedRxLeaseHandle'>DelegatedRxLeaseHandle</a></code>
+            </td>
+            <td><p>A handle representing the held lease.</p>
+<p>Required.</p>
+</td>
+        </tr>
+</table>
+
 ### DeviceBaseInfo  {#DeviceBaseInfo data-text="DeviceBaseInfo"}
 
 
@@ -1532,7 +1605,7 @@ and trailer bytes for whatever protocols this port supports.</p>
 ### SessionInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SessionInfo data-text="SessionInfo"}
 
 
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=125)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=147)*
 <p>Session configuration.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1607,6 +1680,22 @@ in the range [0, <code>descriptor_count</code>).</p>
 
 
 ## **UNIONS**
+
+### DelegatedRxLeaseHandle [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DelegatedRxLeaseHandle data-text="DelegatedRxLeaseHandle"}
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=202)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="DelegatedRxLeaseHandle.channel">
+<td><h3 id="DelegatedRxLeaseHandle.channel" class="add-link hide-from-toc">1</h3></td>
+            <td><code>channel</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+            <td><p>An untyped channel representing a lease.</p>
+<p>Close the channel to release the lease.</p>
+</td>
+        </tr>
+</table>
 
 ### DevicePortEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DevicePortEvent data-text="DevicePortEvent"}
 *Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=190)*
@@ -1893,7 +1982,7 @@ session.</p>
 ### SessionFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SessionFlags data-text="SessionFlags"}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=76)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=93)*
 <p>Additional session options.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1937,6 +2026,14 @@ receive frames that fail validation if the hardware implementation
 simply drops the frame and doesn't expose it to the software stack.
 Sessions NOT marked with <code>REPORT_INVALID_RX</code>, in contrast, will NEVER
 receive an rx frame with the <code>RX_VALIDATION_ERROR</code> flag set.</p>
+</td>
+        </tr>
+        <tr id="SessionFlags.RECEIVE_RX_POWER_LEASES">
+<td><h3 id="SessionFlags.RECEIVE_RX_POWER_LEASES" class="add-link hide-from-toc">RECEIVE_RX_POWER_LEASES</h3></td>
+            <td>8</td>
+            <td><p>Receive rx power leases.</p>
+<p>Sessions marked with <code>RECEIVE_RX_POWER_LEASES</code> receive
+<a class='link' href='#DelegatedRxLease'>DelegatedRxLease</a>s through <a class='link' href='#Session.WatchDelegatedRxLease'>Session.WatchDelegatedRxLease</a> calls.</p>
 </td>
         </tr>
 </table>
