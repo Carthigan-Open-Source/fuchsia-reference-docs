@@ -51,9 +51,6 @@ Global fx options: fx [OPTION]  ...
       legacy_fxtest
             (default=disabled, current=disabled)
             Use the old Dart implementation of fx test rather than the new Python one.
-      legacy_fxstatus
-            (default=disabled, current=disabled)
-            
 ```
 
 [fx source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:scripts/fx)
