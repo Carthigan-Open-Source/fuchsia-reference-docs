@@ -5605,7 +5605,7 @@ Display logs from a target device
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx log [--filter <filter...>] [--moniker <moniker...>] [--exclude <exclude...>] [--tag <tag...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-monotonic <since-monotonic>] [--until <until>] [--until-monotonic <until-monotonic>] [--hide-tags] [--hide-file] [--no-color] [--show-metadata] [--show-full-moniker] [--clock <clock>] [--symbolize <symbolize>] [--select <select...>] [--set-severity <set-severity...>] [--pid <pid>] [--tid <tid>] [--force-select] [--force-set-severity] [subcommand...]
+Usage:  ffx log [--filter <filter...>] [--moniker <moniker...>] [--exclude <exclude...>] [--tag <tag...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-boot <since-boot>] [--until <until>] [--until-boot <until-boot>] [--hide-tags] [--hide-file] [--no-color] [--show-metadata] [--show-full-moniker] [--clock <clock>] [--symbolize <symbolize>] [--select <select...>] [--set-severity <set-severity...>] [--pid <pid>] [--tid <tid>] [--force-select] [--force-set-severity] [subcommand...]
 
 ```
 
@@ -5620,15 +5620,15 @@ __Options__ | &nbsp;
 | <nobr>--severity</nobr> | set the minimum severity. Accepted values (from lower to higher) are: trace, debug, info, warn (or warning), error, fatal. This field is case insensitive.
 | <nobr>--kernel</nobr> | outputs only kernel logs. Overrides any other moniker specified.
 | <nobr>--since</nobr> | show only logs after a certain time (exclusive)
-| <nobr>--since-monotonic</nobr> | show only logs after a certain time (as a monotonic timestamp: seconds from the target's boot time).
+| <nobr>--since-boot</nobr> | show only logs after a certain time (as a boot timestamp: seconds from the target's boot time).
 | <nobr>--until</nobr> | show only logs until a certain time (exclusive)
-| <nobr>--until-monotonic</nobr> | show only logs until a certain time (as a monotonic timestamp: seconds since the target's boot time).
+| <nobr>--until-boot</nobr> | show only logs until a certain time (as a a boot timestamp: seconds since the target's boot time).
 | <nobr>--hide-tags</nobr> | hide the tag field from output (does not exclude any log messages)
 | <nobr>--hide-file</nobr> | hide the file and line number field from output (does not exclude any log messages)
 | <nobr>--no-color</nobr> | disable coloring logs according to severity. Note that you can permanently disable this with `ffx config set log_cmd.color false`
 | <nobr>--show-metadata</nobr> | shows process-id and thread-id in log output
 | <nobr>--show-full-moniker</nobr> | shows the full moniker in log output. By default this is false and only the last segment of the moniker is printed.
-| <nobr>--clock</nobr> | how to display log timestamps. Options are "utc", "local", or "monotonic" (i.e. nanos since target boot). Default is monotonic.
+| <nobr>--clock</nobr> | how to display log timestamps. Options are "utc", "local", or "boot" (i.e. nanos since target boot). Default is boot.
 | <nobr>--symbolize</nobr> | configure symbolization options. Valid options are: - pretty (default): pretty concise symbolization - off: disables all symbolization - classic: traiditional, non-prettified symbolization
 | <nobr>--select</nobr> | DEPRECATED: use --set-severity
 | <nobr>--set-severity</nobr> | configure the log settings on the target device for components matching the given selector. This modifies the minimum log severity level emitted by components during the logging session. Specify using the format <component-selector>#<log-level>, with level as one of FATAL|ERROR|WARN|INFO|DEBUG|TRACE. May be repeated.
