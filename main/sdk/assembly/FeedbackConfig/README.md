@@ -10,12 +10,6 @@ Configuration options for the feedback configuration area.
             <td></td>
             <td></td>
         </tr>
-        <tr id="low_memory">
-            <td><code>low_memory</code></td>
-            <td><code>bool</code></td>
-            <td></td>
-            <td></td>
-        </tr>
         <tr id="large_disk">
             <td><code>large_disk</code></td>
             <td><code>bool</code></td>
