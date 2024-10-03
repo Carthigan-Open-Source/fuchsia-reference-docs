@@ -19,7 +19,7 @@ Platform configuration options for storage support.
         <tr id="live_usb_enabled">
             <td><code>live_usb_enabled</code></td>
             <td><code>bool</code></td>
-            <td></td>
+            <td>DEPRECATED.  To be removed.</td>
             <td></td>
         </tr>
         <tr id="filesystems">
