@@ -372,12 +372,15 @@ cancel the request.</p>
 
 ### Search {#Profile.Search}
 
-<p>Register a search for services on newly connected peers.  The SearchResults protocol will be
-used to report results for this search.  Any service result with a service matching
-<code>service_uuid</code> will be returned with the additional attributes in <code>attr_ids</code>.  If <code>attr_ids</code>
-is empty or omitted, all attributes will be requested.  The additional attribute
-BLUETOOTH_PROTOCOL_DESCRIPTOR_LIST is always requested.  See the Bluetooth Spec v5.2, Vol 3,
-Part B, Section 5) and relevant profile specification documents.</p>
+<p>Register a search for services on newly connected peers. The SearchResults protocol will be
+used to report results for this search.
+Only one of <code>service_uuid</code> or <code>full_uuid</code> must be present. Any service result with a service
+matching the specified UUID will be returned with the additional attributes in <code>attr_ids</code>.
+If both <code>service_uuid</code> and <code>full_uuid</code> are present, then <code>ZX_ERR_INVALID_ARGS</code> will be
+returned.
+If <code>attr_ids</code> is empty or omitted, all attributes will be requested. The additional
+attribute BLUETOOTH_PROTOCOL_DESCRIPTOR_LIST is always requested. See the Bluetooth
+Spec v5.2, Vol 3, Part B, Section 5) and relevant profile specification documents.</p>
 
 
 
@@ -567,7 +570,7 @@ dropped if results are received while too many results are unacknowledged.</p>
 </table>
 
 ### Profile_Connect_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Profile_Connect_Response data-text="Profile_Connect_Response"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=294)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=300)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1496,7 +1499,7 @@ Optional. See <code>ChannelParameters</code> for defaults.</p>
 ### ProfileConnectScoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProfileConnectScoRequest data-text="ProfileConnectScoRequest"}
 
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=313)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=319)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1579,7 +1582,7 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
 ### ProfileSearchRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProfileSearchRequest data-text="ProfileSearchRequest"}
 
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=277)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=280)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1589,7 +1592,7 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
             <td>
                 <code><a class='link' href='#ServiceClassProfileIdentifier'>ServiceClassProfileIdentifier</a></code>
             </td>
-            <td><p>Required.</p>
+            <td><p>Required - only one of <code>service_uuid</code> or <code>full_uuid</code> should be present.</p>
 </td>
         </tr>
         <tr id="ProfileSearchRequest.attr_ids">
@@ -1608,6 +1611,16 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
                 <code><a class='link' href='#SearchResults'>SearchResults</a></code>
             </td>
             <td><p>Required.</p>
+</td>
+        </tr>
+        <tr id="ProfileSearchRequest.full_uuid">
+<td><h3 id="ProfileSearchRequest.full_uuid" class="add-link hide-from-toc">4</h3></td>
+            <td><code>full_uuid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
+            </td>
+            <td><p>Required - only one of <code>full_uuid</code> or <code>service_uuid</code> should be present.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -2230,7 +2243,7 @@ expresssed in DataElements.</p>
 </table>
 
 ### Profile_Connect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Profile_Connect_Result data-text="Profile_Connect_Result"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=294)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=300)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Profile_Connect_Result.response">
