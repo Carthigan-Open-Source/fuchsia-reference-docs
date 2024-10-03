@@ -13,6 +13,7 @@ Creates a fuchsia virtual device for running in an emulator.
 | device_name | Name of the virtual device. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | required | - |
 | description | Description of the virtual device. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `""` |
 | arch | The architecture of the cpu. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | required | - |
+| cpu_count | The number of CPUs | <a href="https://bazel.build/rules/lib/toplevel/attr#int">Integer</a> | optional | `4` |
 | window_width_px | Width of the virtual device's screen, in pixels. | <a href="https://bazel.build/rules/lib/toplevel/attr#int">Integer</a> | optional | `1200` |
 | window_height_px | Height of the virtual device's screen, in pixels. | <a href="https://bazel.build/rules/lib/toplevel/attr#int">Integer</a> | optional | `800` |
 | memory_quantity | Memory of the virtual device. | <a href="https://bazel.build/rules/lib/toplevel/attr#int">Integer</a> | optional | `8192` |
