@@ -243,71 +243,71 @@ toc:
       path: /reference/assembly/ProductInfoConfig
     - title: packages
       path: /reference/assembly/ProductPackagesConfig
+- title: DataFvmVolumeConfig
+  path: /reference/assembly/DataFvmVolumeConfig
 - title: A2dpConfig
   path: /reference/assembly/A2dpConfig
-- title: TeeClient
-  path: /reference/assembly/TeeClient
-- title: BlobFvmVolumeConfig
-  path: /reference/assembly/BlobFvmVolumeConfig
-- title: PolicyConfig
-  path: /reference/assembly/PolicyConfig
-- title: BlobfsLayout
-  path: /reference/assembly/BlobfsLayout
-- title: HfpConfig
-  path: /reference/assembly/HfpConfig
-- title: InputDeviceType
-  path: /reference/assembly/InputDeviceType
-- title: PipelineType
-  path: /reference/assembly/PipelineType
-- title: LogSeverity
-  path: /reference/assembly/LogSeverity
+- title: AudioCoreConfig
+  path: /reference/assembly/AudioCoreConfig
 - title: UrlOrMoniker
   path: /reference/assembly/UrlOrMoniker
 - title: OOMRebootTimeout
   path: /reference/assembly/OOMRebootTimeout
+- title: Snoop
+  path: /reference/assembly/Snoop
+- title: LogSeverity
+  path: /reference/assembly/LogSeverity
 - title: ReservedFvmVolumeConfig
   path: /reference/assembly/ReservedFvmVolumeConfig
-- title: DataFilesystemFormat
-  path: /reference/assembly/DataFilesystemFormat
 - title: ComponentInitialInterest
   path: /reference/assembly/ComponentInitialInterest
-- title: ProductConfigData
-  path: /reference/assembly/ProductConfigData
-- title: ProductPackageDetails
-  path: /reference/assembly/ProductPackageDetails
 - title: BluetoothProfilesConfig
   path: /reference/assembly/BluetoothProfilesConfig
+- title: HfpAudioGatewayFeature
+  path: /reference/assembly/HfpAudioGatewayFeature
+- title: InputDeviceType
+  path: /reference/assembly/InputDeviceType
+- title: HfpConfig
+  path: /reference/assembly/HfpConfig
+- title: BluetoothCoreConfig
+  path: /reference/assembly/BluetoothCoreConfig
+- title: PolicyConfig
+  path: /reference/assembly/PolicyConfig
 - title: ArchivistPipeline
   path: /reference/assembly/ArchivistPipeline
+- title: ProductPackageDetails
+  path: /reference/assembly/ProductPackageDetails
+- title: HfpCodecId
+  path: /reference/assembly/HfpCodecId
+- title: DataFilesystemFormat
+  path: /reference/assembly/DataFilesystemFormat
+- title: BlobFvmVolumeConfig
+  path: /reference/assembly/BlobFvmVolumeConfig
+- title: WlanRoamingProfile
+  path: /reference/assembly/WlanRoamingProfile
 - title: WlanRoamingMode
   path: /reference/assembly/WlanRoamingMode
-- title: OtaConfigs
-  path: /reference/assembly/OtaConfigs
+- title: TeeClient
+  path: /reference/assembly/TeeClient
+- title: TrustedApp
+  path: /reference/assembly/TrustedApp
 - title: DriverDetails
   path: /reference/assembly/DriverDetails
 - title: FvmVolumeConfig
   path: /reference/assembly/FvmVolumeConfig
-- title: HfpAudioGatewayFeature
-  path: /reference/assembly/HfpAudioGatewayFeature
-- title: HfpCodecId
-  path: /reference/assembly/HfpCodecId
-- title: Snoop
-  path: /reference/assembly/Snoop
-- title: BluetoothCoreConfig
-  path: /reference/assembly/BluetoothCoreConfig
-- title: TrustedApp
-  path: /reference/assembly/TrustedApp
-- title: UsbPeripheralFunction
-  path: /reference/assembly/UsbPeripheralFunction
-- title: TeeClientFeatures
-  path: /reference/assembly/TeeClientFeatures
-- title: MapConfig
-  path: /reference/assembly/MapConfig
-- title: AudioCoreConfig
-  path: /reference/assembly/AudioCoreConfig
-- title: DataFvmVolumeConfig
-  path: /reference/assembly/DataFvmVolumeConfig
 - title: AvrcpConfig
   path: /reference/assembly/AvrcpConfig
-- title: WlanRoamingProfile
-  path: /reference/assembly/WlanRoamingProfile
+- title: TeeClientFeatures
+  path: /reference/assembly/TeeClientFeatures
+- title: ProductConfigData
+  path: /reference/assembly/ProductConfigData
+- title: UsbPeripheralFunction
+  path: /reference/assembly/UsbPeripheralFunction
+- title: MapConfig
+  path: /reference/assembly/MapConfig
+- title: PipelineType
+  path: /reference/assembly/PipelineType
+- title: OtaConfigs
+  path: /reference/assembly/OtaConfigs
+- title: BlobfsLayout
+  path: /reference/assembly/BlobfsLayout
