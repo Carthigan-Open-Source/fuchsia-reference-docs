@@ -10714,6 +10714,7 @@ __Subcommands__ | &nbsp;
 ----------- | ------
 | [addr](#ffx_net_if_addr) | commands for updating network interface addresses
 | [bridge](#ffx_net_if_bridge) | creates a bridge between network interfaces
+| [config](#ffx_net_if_config) | get or set interface configuration
 | [disable](#ffx_net_if_disable) | disables a network interface
 | [enable](#ffx_net_if_enable) | enables a network interface
 | [get](#ffx_net_if_get) | queries a network interface
@@ -10835,6 +10836,88 @@ creates a bridge between network interfaces
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 Usage:  ffx net if bridge [nicid or name:ifname...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+#### config {#ffx_net_if_config}
+
+get or set interface configuration
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net if config [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [get](#ffx_net_if_config_get) | get interface configuration
+| [set](#ffx_net_if_config_set) | set interface configuration
+
+
+
+
+
+
+
+
+##### get {#ffx_net_if_config_get}
+
+get interface configuration
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net if config get
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+##### set {#ffx_net_if_config_set}
+
+set interface configuration
+
+Configuration parameters and the values to be set to should be passed
+in pairs. The names of the configuration parameters are taken from
+the structure of fuchsia.net.interfaces.admin/Configuration.
+
+The list of supported parameters are:
+  ipv6.ndp.slaac.temporary_address_enabled
+    bool
+    Whether temporary addresses should be generated.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net if config set [options...]
 
 ```
 
