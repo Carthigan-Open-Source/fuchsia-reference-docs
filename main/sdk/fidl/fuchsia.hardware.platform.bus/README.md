@@ -612,13 +612,13 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="Metadata.type">
-<td><h3 id="Metadata.type" class="add-link hide-from-toc">1</h3></td>
-            <td><code>type</code></td>
+        <tr id="Metadata.id">
+<td><h3 id="Metadata.id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>id</code></td>
             <td>
-                <code>uint32</code>
+                <code>string</code>
             </td>
-            <td><p>Metadata type.</p>
+            <td><p>Metadata identifier.</p>
 </td>
         </tr>
         <tr id="Metadata.data">
