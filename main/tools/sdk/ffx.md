@@ -13743,7 +13743,7 @@ Profile a running task or component
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx profiler attach [--url <url>] [--moniker <moniker>] [--pids <pids...>] [--tids <tids...>] [--job-ids <job-ids...>] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--sample-period-us <sample-period-us>]
+Usage:  ffx profiler attach [--url <url>] [--moniker <moniker>] [--pids <pids...>] [--tids <tids...>] [--job-ids <job-ids...>] [--system-wide] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--sample-period-us <sample-period-us>] [--color-output <color-output>]
 
 ```
 
@@ -13755,12 +13755,14 @@ __Options__ | &nbsp;
 | <nobr>--pids</nobr> | pids to profile
 | <nobr>--tids</nobr> | tids to profile
 | <nobr>--job-ids</nobr> | jobs to profile
+| <nobr>--system-wide</nobr> | profile everything running on the system. Equivalent to profiling the root job and everything running under it.
 | <nobr>--duration</nobr> | how long to profiler for. If unspecified, will interactively wait until <ENTER> is pressed.
 | <nobr>--output</nobr> | name of output trace file. Defaults to profile.pb.
 | <nobr>--print-stats</nobr> | print stats about how the profiling session went
 | <nobr>--symbolize</nobr> | if false, output the raw sample file instead of attempting to symbolize it
 | <nobr>--pprof-conversion</nobr> | if false, output the raw symbolized sample file instead of attempting to convert to the pprof format. Ignored if --symbolize is false.
 | <nobr>--sample-period-us</nobr> | how frequently to take a sample
+| <nobr>--color-output</nobr> | if true, include color codes in output. Defaults to true if terminal output is detected, else false
 
 
 
@@ -13777,7 +13779,7 @@ Record a profile.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx profiler launch --url <url> [--moniker <moniker>] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--sample-period-us <sample-period-us>] [--test] [--test-filters <test-filters...>]
+Usage:  ffx profiler launch --url <url> [--moniker <moniker>] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--sample-period-us <sample-period-us>] [--test] [--test-filters <test-filters...>] [--color-output <color-output>]
 
 ```
 
@@ -13794,6 +13796,7 @@ __Options__ | &nbsp;
 | <nobr>--sample-period-us</nobr> | how frequently to take a sample. This is the time interval between samples, in microseconds. The default is 10,000 microseconds (10 ms).
 | <nobr>--test</nobr> | the package being launched is a test to be launched via test_manager
 | <nobr>--test-filters</nobr> | test case filters to apply to profiled tests
+| <nobr>--color-output</nobr> | if true, include color codes in output. Defaults to true if terminal output is detected, else false
 
 
 
