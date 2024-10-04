@@ -113,9 +113,6 @@ toc:
   - title: fuchsia.component
     path: /reference/fidl/fuchsia.component
     version_added: "7"
-  - title: fuchsia.component.config
-    path: /reference/fidl/fuchsia.component.config
-    version_added: "7"
   - title: fuchsia.component.decl
     path: /reference/fidl/fuchsia.component.decl
     version_added: "7"

@@ -153,10 +153,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.component.config/index">fuchsia.component.config</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.component.decl/index">fuchsia.component.decl</a></td>
     <td></td>
 </tr>
