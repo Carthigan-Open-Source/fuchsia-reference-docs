@@ -9,7 +9,7 @@ See //docs/reference/syscalls/README.md#documentation-generation for
 regeneration instructions.
 -->
 
-# zx_system_set_processor_power_level_domain
+# zx_system_set_processor_power_domain
 
 ## Summary
 
@@ -24,12 +24,8 @@ domain for energy-aware scheduling.
 zx_status_t zx_system_set_processor_power_level_domain(
     zx_handle_t resource,
     uint64_t options,
-    const zx_cpu_set_t* cpus,
-    uint64_t power_domain_id,
-    const zx_processor_power_level_t* power_levels,
-    size_t num_power_levels,
-    const zx_processor_power_level_transition_t* transitions,
-    size_t num_transitions);
+    const zx_power_domain_t* power_domain,
+    zx_handle_t port);
 ```
 
 ## Description
@@ -49,6 +45,8 @@ transition handler must understand the association.
 
 This syscall shall have "set or update" semantics, such that any new data
 replaces exisitng one. This applies for `power_domain_id` and `cpus`.
+
+Provided `port` will be used for queueing power level transition requests.
 
 ## Rights
 

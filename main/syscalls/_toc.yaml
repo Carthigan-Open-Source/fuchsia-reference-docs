@@ -359,8 +359,6 @@ toc:
     path: /reference/syscalls/vmar_unmap_handle_close_thread_exit.md
 - title: "System"
   section:
-  - title: "zx_system_create_processor_power_level_transition_handler"
-    path: /reference/syscalls/system_create_processor_power_level_transition_handler.md
   - title: "zx_system_get_performance_info"
     path: /reference/syscalls/system_get_performance_info.md
   - title: "zx_system_mexec"
@@ -371,8 +369,10 @@ toc:
     path: /reference/syscalls/system_powerctl.md
   - title: "zx_system_set_performance_info"
     path: /reference/syscalls/system_set_performance_info.md
-  - title: "zx_system_set_processor_power_level_domain"
-    path: /reference/syscalls/system_set_processor_power_level_domain.md
+  - title: "zx_system_set_processor_power_domain"
+    path: /reference/syscalls/system_set_processor_power_domain.md
+  - title: "zx_system_set_processor_power_state"
+    path: /reference/syscalls/system_set_processor_power_state.md
   - title: "zx_system_suspend_enter"
     path: /reference/syscalls/system_suspend_enter.md
 - title: "DDK"
