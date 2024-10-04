@@ -5629,7 +5629,7 @@ __Options__ | &nbsp;
 | <nobr>--show-metadata</nobr> | shows process-id and thread-id in log output
 | <nobr>--show-full-moniker</nobr> | shows the full moniker in log output. By default this is false and only the last segment of the moniker is printed.
 | <nobr>--clock</nobr> | how to display log timestamps. Options are "utc", "local", or "boot" (i.e. nanos since target boot). Default is boot.
-| <nobr>--symbolize</nobr> | configure symbolization options. Valid options are: - pretty (default): pretty concise symbolization - off: disables all symbolization - classic: traiditional, non-prettified symbolization
+| <nobr>--symbolize</nobr> | configure symbolization options. Valid options are: - pretty (default): pretty concise symbolization - off: disables all symbolization - classic: traditional, non-prettified symbolization
 | <nobr>--select</nobr> | DEPRECATED: use --set-severity
 | <nobr>--set-severity</nobr> | configure the log settings on the target device for components matching the given selector. This modifies the minimum log severity level emitted by components during the logging session. Specify using the format <component-selector>#<log-level>, with level as one of FATAL|ERROR|WARN|INFO|DEBUG|TRACE. May be repeated.
 | <nobr>--pid</nobr> | filters by pid
