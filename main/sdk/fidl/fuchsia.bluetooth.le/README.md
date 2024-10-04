@@ -1360,7 +1360,7 @@ These are full URIs (they are encoded/decoded automatically)</p>
 &lt;EMPTY&gt;
 
 ### ManufacturerData  {#ManufacturerData data-text="ManufacturerData"}
-*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=30)*
+*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=35)*
 <p>Entry in the <code>manufacturer_data</code> field of a <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#AdvertisingData'>AdvertisingData</a>.</p>
 
 <table>
@@ -1538,7 +1538,7 @@ loss calculation;</li>
 </table>
 
 ### ServiceData  {#ServiceData data-text="ServiceData"}
-*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=24)*
+*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=29)*
 <p>Entry in the <code>service_data</code> field of a <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#AdvertisingData'>AdvertisingData</a>.</p>
 
 <table>
@@ -1775,7 +1775,7 @@ system. No guarantees are given regarding the size selected.</p>
 ### AdvertisingData  {#AdvertisingData data-text="AdvertisingData"}
 
 
-*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=37)*
+*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=42)*
 <p>Represents advertising and scan response data that are transmitted by a LE peripheral or
 broadcaster.</p>
 
@@ -1856,6 +1856,33 @@ for code-points used by the system to compress the scheme to save space in the p
                 <code>bool</code>
             </td>
             <td><p>Indicates whether the current TX power level should be included in the advertising data.</p>
+</td>
+        </tr>
+        <tr id="AdvertisingData.resolvable_set_identifier">
+<td><h3 id="AdvertisingData.resolvable_set_identifier" class="add-link hide-from-toc">9</h3></td>
+            <td><code>resolvable_set_identifier</code></td>
+            <td>
+                <code>uint8[6]</code>
+            </td>
+            <td><p>Identifies the peer as belonging to a Coordinated Set.
+Resolution and generation of this parameter is defined in the
+Coordinated Set Identification Service Specification.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="AdvertisingData.broadcast_name">
+<td><h3 id="AdvertisingData.broadcast_name" class="add-link hide-from-toc">10</h3></td>
+            <td><code>broadcast_name</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+            <td><p>The broadcast name string can be used by a user interface on a scanning
+device that displays information on the available broadcast sources.</p>
+<p>Multiple devices with the same Broadcast Name may be transmitting the
+same data, allowing devices to choose one.  At least 4 unicode characters
+long and no more than 32 characters.</p>
+<p>Defined in the Public Broadcast Profile specification.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -2910,6 +2937,15 @@ and not supported.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_BROADCAST_NAME_OCTETS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=26">MAX_BROADCAST_NAME_OCTETS</a></td>
+                <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
         <tr id="MAX_MANUFACTURER_DATA_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=14">MAX_MANUFACTURER_DATA_LENGTH</a></td>
                 <td>
