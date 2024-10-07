@@ -32,9 +32,13 @@ Command | Description
 [set-build-dir](../cmd/set-build-dir.md) | set the default build directory used by other fx commands
 [use](../cmd/use.md) | re-use a previous build directory set up by `fx set`
 [add-test](../cmd/add-test.md) | add a GN label to args.gn and regen
+[build-product](../cmd/build-product.md) | build the current default product bundle
 [check-deps](../cmd/check-deps.md) | checks dependency graph in areas
 [compdb](../cmd/compdb.md) | DEPRECATED
+[get-product](../cmd/get-product.md) | print the current main product bundle's label
+[get-product-path](../cmd/get-product-path.md) | get the output path to the provided product bundle
 [list-packages](../cmd/list-packages.md) | List which packages are built.
 [ls-buildid](../cmd/ls-buildid.md) | Find binaries among build directories, the checkout, and cloud storage
+[set-product](../cmd/set-product.md) | set the main product bundle for the current build directory
 [symbol-index](../cmd/symbol-index.md) | (deprecated) manipulate the symbol-index file
 [validate-sdk](../cmd/validate-sdk.md) | Attempt to build a few known SDK-based OOT repos based on a core SDK
