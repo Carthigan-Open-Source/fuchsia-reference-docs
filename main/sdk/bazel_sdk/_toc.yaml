@@ -39,6 +39,8 @@ toc:
       path: /reference/bazel_sdk/fuchsia_component_manifest_shard_collection.md
     - title: fuchsia_debug_symbols
       path: /reference/bazel_sdk/fuchsia_debug_symbols.md
+    - title: fuchsia_devicetree_fragment
+      path: /reference/bazel_sdk/fuchsia_devicetree_fragment.md
     - title: fuchsia_devicetree_visitor
       path: /reference/bazel_sdk/fuchsia_devicetree_visitor.md
     - title: fuchsia_driver_bind_bytecode
