@@ -11816,9 +11816,10 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [add](#ffx_package_archive_add) | add a file (<file_to_add>) to an existing package archive (<archive>), overwriting the archive
+| [add](#ffx_package_archive_add) | add a file (<file_to_add>) to an existing package archive (<archive>), placing the resulting archive in <output>
 | [cat](#ffx_package_archive_cat) | write the contents of <far_path> inside the Fuchsia package archive file to stdout
 | [create](#ffx_package_archive_create) | create a package archive from a package_manifest.json
+| [edit](#ffx_package_archive_edit) | edit the metadata of an existing package archive (<archive>), placing the resulting archive in <output>
 | [extract](#ffx_package_archive_extract) | extract the contents of <far_path> inside the Fuchsia package archive file to the output directory
 | [list](#ffx_package_archive_list) | List the contents of Fuchia package archive file
 | [remove](#ffx_package_archive_remove) | remove a file (<file_to_remove>) from an existing package archive (<archive>), placing the resulting archive in <output>
@@ -11832,7 +11833,7 @@ __Subcommands__ | &nbsp;
 
 #### add {#ffx_package_archive_add}
 
-add a file (<file_to_add>) to an existing package archive (<archive>), overwriting the archive
+add a file (<file_to_add>) to an existing package archive (<archive>), placing the resulting archive in <output>
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -11897,6 +11898,32 @@ __Options__ | &nbsp;
 | <nobr>-o, --out</nobr> | output package archive
 | <nobr>-r, --root-dir</nobr> | root directory for paths in package_manifest.json
 | <nobr>--depfile</nobr> | produce a depfile file at the provided path
+
+
+
+
+
+
+
+
+
+
+#### edit {#ffx_package_archive_edit}
+
+edit the metadata of an existing package archive (<archive>), placing the resulting archive in <output>
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package archive edit -a <archive> [--package-name <package-name>] -o <output>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-a, --archive</nobr> | package archive
+| <nobr>--package-name</nobr> | if specified, change the name of the package (i.e., what appears in meta/package) to <package_name>.
+| <nobr>-o, --output</nobr> | the name of the resulting archive. Can be the same as <archive> to overwrite <archive>
 
 
 
@@ -11973,7 +12000,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-a, --archive</nobr> | package archive
 | <nobr>-f, --file-to-remove</nobr> | file to add to the package archive
-| <nobr>-o, --output</nobr> | file to add to the package archive
+| <nobr>-o, --output</nobr> | the name of the resulting archive. Can be the same as <archive> to overwrite <archive>
 
 
 
