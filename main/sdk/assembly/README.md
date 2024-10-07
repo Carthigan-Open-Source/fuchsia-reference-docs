@@ -263,6 +263,10 @@ let relative = path.make_relative_to_dir("some/path")?; assert_eq!( relative, Fi
     <td>Diagnostics configuration options for the memory monitor configuration area.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/MemoryMonitorVersion">MemoryMonitorVersion</a></td>
+    <td>Available versions of Memory Monitor</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/MemorySize">MemorySize</a></td>
     <td>Failed to generate docs for complex MemorySize enum: b/332348955
 
@@ -323,6 +327,10 @@ no description</td>
 <tr>
     <td><a href="/reference/assembly/PlatformMediaConfig">PlatformMediaConfig</a></td>
     <td>Platform configuration options for the starnix area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/PlatformMemoryMonitorConfig">PlatformMemoryMonitorConfig</a></td>
+    <td>Platform configuration options for the memory monitor area.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/PlatformNetworkConfig">PlatformNetworkConfig</a></td>

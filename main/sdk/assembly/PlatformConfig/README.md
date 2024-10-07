@@ -84,6 +84,12 @@ SetUI is added to the platform config on all Standard systems.</td>
             <td>Platform configuration options for paravirtualization.</td>
             <td>\[object]</td>
         </tr>
+        <tr id="memory_monitor">
+            <td><code>memory_monitor</code></td>
+            <td><code><a class='link' href="../PlatformMemoryMonitorConfig">PlatformMemoryMonitorConfig</code></td>
+            <td>Platform configuration options for the memory monitor area.</td>
+            <td>\[object]</td>
+        </tr>
         <tr id="media">
             <td><code>media</code></td>
             <td><code><a class='link' href="../PlatformMediaConfig">PlatformMediaConfig</code></td>
