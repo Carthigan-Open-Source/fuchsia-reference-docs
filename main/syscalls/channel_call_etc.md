@@ -22,7 +22,7 @@ Send a message to a channel and await a reply.
 
 zx_status_t zx_channel_call_etc(zx_handle_t handle,
                                 uint32_t options,
-                                zx_time_t deadline,
+                                zx_instant_mono_t deadline,
                                 zx_channel_call_etc_args_t* args,
                                 uint32_t* actual_bytes,
                                 uint32_t* actual_handles);

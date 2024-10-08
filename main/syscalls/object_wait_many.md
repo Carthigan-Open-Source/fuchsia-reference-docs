@@ -22,7 +22,7 @@ Wait for signals on multiple objects.
 
 zx_status_t zx_object_wait_many(zx_wait_item_t* items,
                                 size_t num_items,
-                                zx_time_t deadline);
+                                zx_instant_mono_t deadline);
 ```
 
 ## Description

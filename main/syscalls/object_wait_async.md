@@ -88,7 +88,7 @@ typedef struct zx_packet_signal {
     zx_signals_t trigger;
     zx_signals_t observed;
     uint64_t count;
-    zx_time_t timestamp;       // depends on ZX_WAIT_ASYNC_TIMESTAMP
+    zx_instant_mono_t timestamp;       // depends on ZX_WAIT_ASYNC_TIMESTAMP
     uint64_t reserved1;
 } zx_packet_signal_t;
 ```

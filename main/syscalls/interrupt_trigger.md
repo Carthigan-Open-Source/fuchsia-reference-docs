@@ -22,7 +22,7 @@ Triggers a virtual interrupt object.
 
 zx_status_t zx_interrupt_trigger(zx_handle_t handle,
                                  uint32_t options,
-                                 zx_time_t timestamp);
+                                 zx_instant_mono_t timestamp);
 ```
 
 ## Description

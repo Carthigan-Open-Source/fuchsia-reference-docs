@@ -20,7 +20,7 @@ High resolution sleep.
 ```c
 #include <zircon/syscalls.h>
 
-zx_status_t zx_nanosleep(zx_time_t deadline);
+zx_status_t zx_nanosleep(zx_instant_mono_t deadline);
 ```
 
 ## Description

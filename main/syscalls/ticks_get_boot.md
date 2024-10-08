@@ -21,7 +21,7 @@ suspended state.
 ```c
 #include <zircon/syscalls.h>
 
-zx_ticks_t zx_ticks_get_boot(void);
+zx_instant_boot_ticks_t zx_ticks_get_boot(void);
 ```
 
 ## Description

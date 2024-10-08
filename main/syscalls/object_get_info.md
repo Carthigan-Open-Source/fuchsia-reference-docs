@@ -210,7 +210,7 @@ typedef struct zx_info_process {
 
     // The monotonic time at which `zx_process_start()` was called, only valid
     // if the |ZX_INFO_PROCESS_FLAG_STARTED| flag is set.
-    zx_time_t start_time;
+    zx_instant_mono_t start_time;
 
     // Bitwise OR of ZX_INFO_PROCESS_FLAG_* values.
     uint32_t flags;

@@ -20,7 +20,7 @@ Acquire the current boot time.
 ```c
 #include <zircon/syscalls.h>
 
-zx_time_t zx_clock_get_boot(void);
+zx_instant_boot_t zx_clock_get_boot(void);
 ```
 
 ## Description

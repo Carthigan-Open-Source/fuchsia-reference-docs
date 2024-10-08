@@ -20,7 +20,7 @@ TODO(https://fxbug.dev/42182545): Document exact behavior and interface as it it
 ```c
 #include <zircon/syscalls-next.h>
 
-zx_status_t zx_system_suspend_enter(zx_handle_t resource, zx_time_t resume_deadline);
+zx_status_t zx_system_suspend_enter(zx_handle_t resource, zx_instant_boot_t resume_deadline);
 ```
 
 ## Description

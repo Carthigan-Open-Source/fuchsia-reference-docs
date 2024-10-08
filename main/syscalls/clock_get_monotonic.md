@@ -20,7 +20,7 @@ Acquire the current monotonic time.
 ```c
 #include <zircon/syscalls.h>
 
-zx_time_t zx_clock_get_monotonic(void);
+zx_instant_mono_t zx_clock_get_monotonic(void);
 ```
 
 ## Description

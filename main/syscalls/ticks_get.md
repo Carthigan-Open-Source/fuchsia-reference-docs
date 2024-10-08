@@ -21,7 +21,7 @@ time spent suspended.
 ```c
 #include <zircon/syscalls.h>
 
-zx_ticks_t zx_ticks_get(void);
+zx_instant_mono_ticks_t zx_ticks_get(void);
 ```
 
 ## Description

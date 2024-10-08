@@ -22,7 +22,7 @@ Wait for signals on an object.
 
 zx_status_t zx_object_wait_one(zx_handle_t handle,
                                zx_signals_t signals,
-                               zx_time_t deadline,
+                               zx_instant_mono_t deadline,
                                zx_signals_t* observed);
 ```
 

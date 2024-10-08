@@ -23,7 +23,7 @@ Wait on a futex.
 zx_status_t zx_futex_wait(const zx_futex_t* value_ptr,
                           zx_futex_t current_value,
                           zx_handle_t new_futex_owner,
-                          zx_time_t deadline);
+                          zx_instant_mono_t deadline);
 ```
 
 ## Description

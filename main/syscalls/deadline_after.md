@@ -20,14 +20,14 @@ Convert a time relative to now to an absolute deadline.
 ```c
 #include <zircon/syscalls.h>
 
-zx_time_t zx_deadline_after(zx_duration_t nanoseconds);
+zx_instant_mono_t zx_deadline_after(zx_duration_mono_t nanoseconds);
 ```
 
 ## Description
 
 `zx_deadline_after()` is a utility for converting from now-relative durations
 to absolute deadlines. If *nanoseconds* plus the current time is bigger than the
-maximum value for `zx_time_t`, the output is clamped to `ZX_TIME_INFINITE`.
+maximum value for `zx_instant_mono_t`, the output is clamped to `ZX_TIME_INFINITE`.
 
 ## Rights
 
@@ -46,7 +46,7 @@ that is *nanoseconds* nanoseconds from now.
 
 ```
 // Sleep 50 milliseconds
-zx_time_t deadline = zx_deadline_after(ZX_MSEC(50));
+zx_instant_mono_t deadline = zx_deadline_after(ZX_MSEC(50));
 zx_nanosleep(deadline);
 ```
 

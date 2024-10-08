@@ -22,7 +22,7 @@ Wait for a packet arrival in a port.
 #include <zircon/syscalls/port.h>
 
 zx_status_t zx_port_wait(zx_handle_t handle,
-                         zx_time_t deadline,
+                         zx_instant_mono_t deadline,
                          zx_port_packet_t* packet);
 ```
 
