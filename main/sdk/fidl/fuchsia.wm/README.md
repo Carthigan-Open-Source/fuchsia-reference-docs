@@ -130,6 +130,45 @@ execute and an error message will be logged.</p>
         </tr>
 </table>
 
+## Screensaver {#Screensaver}
+*Defined in [fuchsia.wm/screensaver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wm/screensaver.fidl;l=20)*
+<p>The Screensaver protocol is used to control the screensaver.</p>
+<p>The client can use this protocol to check if the screensaver is
+supported and to turn the screensaver on or off.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### Set {#Screensaver.Set}
+
+<p>Changes Screensaver state.</p>
+
+
+
+#### Request {#Screensaver.Set_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>screensaver_on</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Screensaver.Set_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Screensaver_Set_Result'>Screensaver_Set_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
@@ -186,6 +225,35 @@ execute and an error message will be logged.</p>
         </tr>
 </table>
 
+### Screensaver_Set_Response  {#Screensaver_Set_Response data-text="Screensaver_Set_Response"}
+*Defined in [fuchsia.wm/screensaver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wm/screensaver.fidl;l=25)*
+
+&lt;EMPTY&gt;
+
+
+## **ENUMS**
+
+### ScreensaverError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ScreensaverError data-text="ScreensaverError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.wm/screensaver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wm/screensaver.fidl;l=7)*
+<p>The possible errors from the Screensaver protocol.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="ScreensaverError.NOT_SUPPORTED">
+<td><h3 id="ScreensaverError.NOT_SUPPORTED" class="add-link hide-from-toc">NOT_SUPPORTED</h3></td>
+            <td><code>1</code></td>
+            <td><p>Current product doesn't support screensaver.</p>
+</td>
+        </tr>
+        <tr id="ScreensaverError.BAD_OPERATION">
+<td><h3 id="ScreensaverError.BAD_OPERATION" class="add-link hide-from-toc">BAD_OPERATION</h3></td>
+            <td><code>2</code></td>
+            <td><p>A general error occurred during the method call.</p>
+</td>
+        </tr>
+</table>
 
 
 
@@ -274,6 +342,28 @@ execute and an error message will be logged.</p>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Screensaver_Set_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Screensaver_Set_Result data-text="Screensaver_Set_Result"}
+*Defined in [fuchsia.wm/screensaver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wm/screensaver.fidl;l=25)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Screensaver_Set_Result.response">
+<td><h3 id="Screensaver_Set_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Screensaver_Set_Response'>Screensaver_Set_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Screensaver_Set_Result.err">
+<td><h3 id="Screensaver_Set_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#ScreensaverError'>ScreensaverError</a></code>
             </td>
             <td></td>
         </tr>
