@@ -73,8 +73,6 @@ toc:
   path: /reference/tools/fx/cmd/list-packages.md
 - title: "ls-buildid"
   path: /reference/tools/fx/cmd/ls-buildid.md
-- title: "set-product"
-  path: /reference/tools/fx/cmd/set-product.md
 - title: "symbol-index"
   path: /reference/tools/fx/cmd/symbol-index.md
 - title: "validate-sdk"
