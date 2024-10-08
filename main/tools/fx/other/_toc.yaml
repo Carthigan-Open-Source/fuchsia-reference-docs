@@ -1,6 +1,8 @@
 toc:
 - title: "build-metrics"
   path: /reference/tools/fx/cmd/build-metrics.md
+- title: "build-profile"
+  path: /reference/tools/fx/cmd/build-profile.md
 - title: "create-pb-zip"
   path: /reference/tools/fx/cmd/create-pb-zip.md
 - title: "exec"

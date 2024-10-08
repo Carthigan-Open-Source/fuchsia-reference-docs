@@ -3,6 +3,7 @@
 Command | Description
 ------- | -----------
 [build-metrics](../cmd/build-metrics.md) | manage build metrics configuration
+[build-profile](../cmd/build-profile.md) | manage build profile configuration
 [create-pb-zip](../cmd/create-pb-zip.md) | Create pb.zip suitable for flashing based on product\_bundles.json file.
 [exec](../cmd/exec.md) | read the current build config, then exec
 [flash-remote](../cmd/flash-remote.md) | Remotely build, fetch and flash a Fuchsia image onto a device, see https://fuchsia.dev/fuchsia-src/development/sdk/ffx/flash-a-device

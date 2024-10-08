@@ -23,6 +23,7 @@ Command | Category | Description
 [bootfs-size-report](cmd/bootfs-size-report.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | produce an uncompressed size report from a ZBI
 [build](cmd/build.md) | [Build](build/README.md) | Run Ninja to build Fuchsia
 [build-metrics](cmd/build-metrics.md) | [Other](other/README.md) | manage build metrics configuration
+[build-profile](cmd/build-profile.md) | [Other](other/README.md) | manage build profile configuration
 [cipd](cmd/cipd.md) | [Source tree](source_tree/README.md) | run the cipd command line tool
 [clean](cmd/clean.md) | [Build](build/README.md) | clean the current Fuchsia build artifacts
 [clean-build](cmd/clean-build.md) | [Build](build/README.md) | Clean the build directory and then perform a full build
