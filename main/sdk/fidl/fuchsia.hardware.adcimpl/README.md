@@ -107,7 +107,7 @@ channel_id.</p>
 ### AdcChannel  {#AdcChannel data-text="AdcChannel"}
 
 
-*Defined in [fuchsia.hardware.adcimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adcimpl/metadata.fidl;l=13)*
+*Defined in [fuchsia.hardware.adcimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adcimpl/metadata.fidl;l=9)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -134,7 +134,7 @@ channel_id.</p>
 ### Metadata  {#Metadata data-text="Metadata"}
 
 
-*Defined in [fuchsia.hardware.adcimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adcimpl/metadata.fidl;l=21)*
+*Defined in [fuchsia.hardware.adcimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adcimpl/metadata.fidl;l=17)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -211,20 +211,10 @@ channel_id.</p>
             <td></td>
         </tr>
         <tr id="METADATA_TYPE_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adcimpl/metadata.fidl;l=27">METADATA_TYPE_NAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adcimpl/metadata.fidl;l=24">METADATA_TYPE_NAME</a></td>
                     <td><code>fuchsia.hardware.adcimpl.Metadata</code></td>
                     <td><code>String</code></td>
             <td></td>
-        </tr>
-        <tr id="PDEV_METADATA_TYPE_IDENTIFIER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adcimpl/metadata.fidl;l=11">PDEV_METADATA_TYPE_IDENTIFIER</a></td>
-                <td>
-                    <code>4408385</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Identifies the <a class='link' href='../fuchsia.hardware.adcimpl/'>fuchsia.hardware.adcimpl</a>/<a class='link' href='../fuchsia.hardware.adcimpl/#Metadata'>Metadata</a> instance provided by the adc platform
-device.</p>
-</td>
         </tr>
 </table>
 
