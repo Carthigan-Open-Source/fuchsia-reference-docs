@@ -205,7 +205,7 @@ true.</p>
 <p>Deprecated. Use <code>R8G8B8A8</code> with
 ['fuchsia.sysemm2.ImageFormatConstraints.is_alpha_present'] set to false
 instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 12</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 24</span> <span class="fidl-attribute fidl-version">Added: 12</span></div>
 </td>
         </tr>
         <tr id="PixelFormat.B8G8R8A8">
@@ -230,7 +230,7 @@ true.</p>
 <p>Deprecated. Use <code>B8G8R8A8</code> with
 <a class='link' href='../fuchsia.sysemm2/'>fuchsia.sysemm2</a>/<a class='link' href='../fuchsia.sysemm2/#ImageFormatConstraints.is_alpha_present'>ImageFormatConstraints.is_alpha_present</a> set to false
 instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 12</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 24</span> <span class="fidl-attribute fidl-version">Added: 12</span></div>
 </td>
         </tr>
         <tr id="PixelFormat.I420">

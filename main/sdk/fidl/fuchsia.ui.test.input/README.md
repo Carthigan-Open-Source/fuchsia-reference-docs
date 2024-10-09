@@ -279,7 +279,7 @@ calls must wait until the acknowledgment returns. Non-compliance
 results in channel closure.</p>
 <p>The <code>fuchsia.ui.test.input.Keyboard</code> channel will remain open even
 if the <code>Registry</code> connection closes.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 
 
 
@@ -346,7 +346,7 @@ calls must wait until the acknowledgment returns. Non-compliance
 results in channel closure.</p>
 <p>The <code>fuchsia.ui.test.input.MediaButtonsDevice</code> channel will remain open
 even if the <code>Registry</code> connection closes.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 
 
 
@@ -413,7 +413,7 @@ calls must wait until the acknowledgment returns. Non-compliance
 results in channel closure.</p>
 <p>The <code>fuchsia.ui.test.input.Mouse</code> channel will remain open even
 if the <code>Registry</code> connection closes.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 
 
 
@@ -480,7 +480,7 @@ calls must wait until the acknowledgment returns. Non-compliance
 results in channel closure.</p>
 <p>The <code>fuchsia.ui.test.input.TouchScreen</code> channel will remain open even
 if the <code>Registry</code> connection closes.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 
 
 
@@ -883,7 +883,7 @@ move focus to the <textarea> before inject key events.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 </td>
         </tr>
 </table>
@@ -1058,7 +1058,7 @@ coordinates.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 </td>
         </tr>
 </table>
@@ -1445,7 +1445,7 @@ is responsible for assembling the fingers as needed</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 </td>
         </tr>
 </table>

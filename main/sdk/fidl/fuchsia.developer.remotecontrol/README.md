@@ -426,7 +426,7 @@ Type: <code>uint32</code>
             <td>
                 <code>uint64</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 </td>
         </tr>
 </table>

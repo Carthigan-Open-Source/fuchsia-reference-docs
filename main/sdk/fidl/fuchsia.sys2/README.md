@@ -1922,7 +1922,7 @@ Type: <code>uint32</code>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=58)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1930,7 +1930,7 @@ Type: <code>uint32</code>
 <td><h3 id="RouteOutcome.SUCCESS" class="add-link hide-from-toc">SUCCESS</h3></td>
             <td><code>1</code></td>
             <td><p>Routing succeeded and returned a capability.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 </td>
         </tr>
         <tr id="RouteOutcome.VOID">
@@ -1938,14 +1938,14 @@ Type: <code>uint32</code>
             <td><code>2</code></td>
             <td><p>Routing terminated in a <code>void</code> source. This is a form of success but it's exposed as
 its own state so tooling can report it.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 </td>
         </tr>
         <tr id="RouteOutcome.FAILED">
 <td><h3 id="RouteOutcome.FAILED" class="add-link hide-from-toc">FAILED</h3></td>
             <td><code>3</code></td>
             <td><p>Routing failed. This will be the state iff <code>RouteReport.error</code> is set.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 </td>
         </tr>
 </table>
@@ -2348,7 +2348,7 @@ This field is not present if routing succeeded.</p>
                 <code><a class='link' href='#RouteOutcome'>RouteOutcome</a></code>
             </td>
             <td><p>The overall outcome of routing.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 </td>
         </tr>
 </table>

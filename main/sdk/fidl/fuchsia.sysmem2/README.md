@@ -448,7 +448,7 @@ appropriate) sub-tree will fail.</p>
 <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection'>BufferCollection</a>.</p>
 <p>This message can also be used with a
 <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 
 
 
@@ -589,7 +589,7 @@ return.</li>
 attempted allocation yet. This means that WaitForAllBuffersAllocated
 would not respond quickly.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 
 
 
@@ -1272,7 +1272,7 @@ appropriate) sub-tree will fail.</p>
 <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection'>BufferCollection</a>.</p>
 <p>This message can also be used with a
 <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 
 
 
@@ -2209,7 +2209,7 @@ appropriate) sub-tree will fail.</p>
 <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection'>BufferCollection</a>.</p>
 <p>This message can also be used with a
 <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 
 
 
@@ -2890,7 +2890,7 @@ appropriate) sub-tree will fail.</p>
 <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection'>BufferCollection</a>.</p>
 <p>This message can also be used with a
 <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 
 
 
@@ -5660,7 +5660,7 @@ informational / debugging purposes.</p>
 <p>If no participant sets this field, the default is un-set.</p>
 <p>If the format chosen for allocation doesn't have an A channel, this
 field will be un-set in the allocation result.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 </td>
         </tr>
 </table>

@@ -2320,7 +2320,7 @@ it.</p>
                 <code>vector&lt;event&gt;[16]</code>
             </td>
             <td><p>Unused.  Originally intended to be a renaming of <code>acquire_fences</code>, but was never hooked up.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 24</span></div>
 </td>
         </tr>
         <tr id="PresentArgs.server_signal_fences">
@@ -2330,7 +2330,7 @@ it.</p>
                 <code>vector&lt;event&gt;[16]</code>
             </td>
             <td><p>Unused.  Originally intended to be a renaming of <code>release_fences</code>, but was never hooked up.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 24</span></div>
 </td>
         </tr>
 </table>

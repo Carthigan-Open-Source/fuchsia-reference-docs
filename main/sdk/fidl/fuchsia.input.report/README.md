@@ -470,14 +470,14 @@ the host's configuration.</p>
 <td><h3 id="ConsumerControlButton.FUNCTION" class="add-link hide-from-toc">FUNCTION</h3></td>
             <td><code>8</code></td>
             <td><p>This button represents a function.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 </td>
         </tr>
         <tr id="ConsumerControlButton.POWER">
 <td><h3 id="ConsumerControlButton.POWER" class="add-link hide-from-toc">POWER</h3></td>
             <td><code>9</code></td>
             <td><p>This button represents a power button.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 </td>
         </tr>
 </table>

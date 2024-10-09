@@ -508,7 +508,7 @@ Boot drivers are started in the boot-drivers collection which has more
 capabilities available to it.
 Entries should be the component name (eg: &quot;my_driver_component.cm&quot;).
 Default: empty</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 </td>
         </tr>
 </table>

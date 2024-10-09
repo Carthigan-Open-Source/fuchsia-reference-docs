@@ -1620,7 +1620,7 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
             </td>
             <td><p>Required - only one of <code>full_uuid</code> or <code>service_uuid</code> should be present.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 </td>
         </tr>
 </table>

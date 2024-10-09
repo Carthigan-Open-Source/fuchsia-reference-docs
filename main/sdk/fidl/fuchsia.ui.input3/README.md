@@ -881,7 +881,7 @@ Caps Lock key is not currently actuated.</p>
                 <code>uint32</code>
             </td>
             <td><p>Identifies the device originating this event.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 </td>
         </tr>
 </table>
