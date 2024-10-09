@@ -2451,7 +2451,7 @@ __Subcommands__ | &nbsp;
 | [check-ssh-keys](#ffx_config_check-ssh-keys) | check the ssh key configuration and create keys if needed.
 | [env](#ffx_config_env) | list environment settings
 | [get](#ffx_config_get) | display config values
-| [remove](#ffx_config_remove) | remove config for a given level
+| [remove](#ffx_config_remove) | remove user level config values
 | [set](#ffx_config_set) | set config settings
 
 
@@ -2467,15 +2467,13 @@ add config value the end of an array
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx config add [-l <level>] [-b <build-dir>] name value
+Usage:  ffx config add name value
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>-l, --level</nobr> | config level. Possible values are "user", "build", "global". Defaults to "user".
-| <nobr>-b, --build-dir</nobr> | an optional build directory to associate the build config provided - used for "build" configs. If not provided, it may attempt to autodiscover your active build directory.
 
 
 
@@ -2689,7 +2687,7 @@ set environment settings
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx config env set [-l <level>] [-b <build-dir>] file
+Usage:  ffx config env set [-l <level>] file
 
 ```
 
@@ -2697,7 +2695,6 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-l, --level</nobr> | config level. Possible values are "user", "build", "global". Defaults to "user".
-| <nobr>-b, --build-dir</nobr> | an optional build directory to associate the build config provided - used for "build" configs. If not provided, it may attempt to autodiscover your active build directory.
 
 
 
@@ -2714,7 +2711,7 @@ display config values
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx config get [-p <process>] [-s <select>] [-b <build-dir>] [name]
+Usage:  ffx config get [-p <process>] [-s <select>] [name]
 
 ```
 
@@ -2723,7 +2720,6 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-p, --process</nobr> | how to process results. Possible values are "r/raw", "s/sub/substitute", or "f/file". Defaults to "substitute". Currently only supported if a name is given. The process type "file" returns a scalar value. In the case of the configuration being a list, it is treated as an ordered list of alternatives and takes the first value that exists.
 | <nobr>-s, --select</nobr> | how to collect results. Possible values are "first" and "all".  Defaults to "first".  If the value is "first", the first value found in terms of priority is returned. If the value is "all", all values across all configuration levels are aggregrated and returned. Currently only supported if a name is given.
-| <nobr>-b, --build-dir</nobr> | an optional build directory to associate the build config provided - used for "build" configs. If not provided, it may attempt to autodiscover your active build directory.
 
 
 
@@ -2739,19 +2735,17 @@ __Errors__ | &nbsp;
 
 ### remove {#ffx_config_remove}
 
-remove config for a given level
+remove user level config values
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx config remove [-l <level>] [-b <build-dir>] name
+Usage:  ffx config remove name
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>-l, --level</nobr> | config level. Possible values are "user", "build", "global". Defaults to "user".
-| <nobr>-b, --build-dir</nobr> | an optional build directory to associate the build config provided - used for "build" configs. If not provided, it may attempt to autodiscover your active build directory.
 
 
 
@@ -2771,15 +2765,13 @@ set config settings
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx config set [-l <level>] [-b <build-dir>] name value
+Usage:  ffx config set name value
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>-l, --level</nobr> | config level. Possible values are "user", "build", "global". Defaults to "user".
-| <nobr>-b, --build-dir</nobr> | an optional build directory to associate the build config provided - used for "build" configs. If not provided, it may attempt to autodiscover your active build directory.
 
 
 
