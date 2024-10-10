@@ -27,7 +27,7 @@ closed with <code>ZX_ERR_ALREADY_BOUND</code> if a session already exists.</p>
         <tr>
             <td><code>session</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Gpio'>Gpio</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Gpio'>Gpio</a></code>
             </td>
         </tr>
 </table>

@@ -201,7 +201,7 @@ be returned. The variant of <code>destination</code> determines variant of
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#RuleWatcherV4'>RuleWatcherV4</a>&gt;</code>
+                <code>server_end:<a class='link' href='#RuleWatcherV4'>RuleWatcherV4</a></code>
             </td>
         </tr>
         <tr>
@@ -230,7 +230,7 @@ be returned. The variant of <code>destination</code> determines variant of
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#WatcherV4'>WatcherV4</a>&gt;</code>
+                <code>server_end:<a class='link' href='#WatcherV4'>WatcherV4</a></code>
             </td>
         </tr>
         <tr>
@@ -265,7 +265,7 @@ be returned. The variant of <code>destination</code> determines variant of
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#RuleWatcherV6'>RuleWatcherV6</a>&gt;</code>
+                <code>server_end:<a class='link' href='#RuleWatcherV6'>RuleWatcherV6</a></code>
             </td>
         </tr>
         <tr>
@@ -294,7 +294,7 @@ be returned. The variant of <code>destination</code> determines variant of
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#WatcherV6'>WatcherV6</a>&gt;</code>
+                <code>server_end:<a class='link' href='#WatcherV6'>WatcherV6</a></code>
             </td>
         </tr>
         <tr>

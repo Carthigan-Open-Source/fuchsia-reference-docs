@@ -43,13 +43,13 @@
         <tr>
             <td><code>client</code></td>
             <td>
-                <code><a class='link' href='#InputMethodEditorClient'>InputMethodEditorClient</a></code>
+                <code>client_end:<a class='link' href='#InputMethodEditorClient'>InputMethodEditorClient</a></code>
             </td>
         </tr>
         <tr>
             <td><code>editor</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#InputMethodEditor'>InputMethodEditor</a>&gt;</code>
+                <code>server_end:<a class='link' href='#InputMethodEditor'>InputMethodEditor</a></code>
             </td>
         </tr>
 </table>

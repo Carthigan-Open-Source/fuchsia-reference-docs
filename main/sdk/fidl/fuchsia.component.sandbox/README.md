@@ -56,7 +56,7 @@ dispatched to this [Receiver].</p>
         <tr>
             <td><code>receiver</code></td>
             <td>
-                <code><a class='link' href='#Receiver'>Receiver</a></code>
+                <code>client_end:<a class='link' href='#Receiver'>Receiver</a></code>
             </td>
         </tr>
 </table>
@@ -228,7 +228,7 @@ If <code>contents</code> is not provided, all the items are discarded without en
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#DictionaryDrainIterator'>DictionaryDrainIterator</a>&gt;?</code>
+                <code>server_end:<a class='link' href='#DictionaryDrainIterator'>DictionaryDrainIterator</a>?</code>
             </td>
         </tr>
 </table>
@@ -272,7 +272,7 @@ the value will be null.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#DictionaryEnumerateIterator'>DictionaryEnumerateIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#DictionaryEnumerateIterator'>DictionaryEnumerateIterator</a></code>
             </td>
         </tr>
 </table>
@@ -412,7 +412,7 @@ its id is released if this call succeeds.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#DictionaryKeysIterator'>DictionaryKeysIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#DictionaryKeysIterator'>DictionaryKeysIterator</a></code>
             </td>
         </tr>
 </table>
@@ -1745,7 +1745,7 @@ Type: <code>uint32</code>
 <td><h3 id="Capability.directory" class="add-link hide-from-toc">7</h3></td>
             <td><code>directory</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td></td>
         </tr>
@@ -1761,7 +1761,7 @@ Type: <code>uint32</code>
 <td><h3 id="Capability.router" class="add-link hide-from-toc">9</h3></td>
             <td><code>router</code></td>
             <td>
-                <code><a class='link' href='#Router'>Router</a></code>
+                <code>client_end:<a class='link' href='#Router'>Router</a></code>
             </td>
             <td></td>
         </tr>
@@ -1769,7 +1769,7 @@ Type: <code>uint32</code>
 <td><h3 id="Capability.connector_router" class="add-link hide-from-toc">10</h3></td>
             <td><code>connector_router</code></td>
             <td>
-                <code><a class='link' href='#ConnectorRouter'>ConnectorRouter</a></code>
+                <code>client_end:<a class='link' href='#ConnectorRouter'>ConnectorRouter</a></code>
             </td>
             <td></td>
         </tr>
@@ -1777,7 +1777,7 @@ Type: <code>uint32</code>
 <td><h3 id="Capability.dictionary_router" class="add-link hide-from-toc">11</h3></td>
             <td><code>dictionary_router</code></td>
             <td>
-                <code><a class='link' href='#DictionaryRouter'>DictionaryRouter</a></code>
+                <code>client_end:<a class='link' href='#DictionaryRouter'>DictionaryRouter</a></code>
             </td>
             <td></td>
         </tr>
@@ -1785,7 +1785,7 @@ Type: <code>uint32</code>
 <td><h3 id="Capability.dir_entry_router" class="add-link hide-from-toc">12</h3></td>
             <td><code>dir_entry_router</code></td>
             <td>
-                <code><a class='link' href='#DirEntryRouter'>DirEntryRouter</a></code>
+                <code>client_end:<a class='link' href='#DirEntryRouter'>DirEntryRouter</a></code>
             </td>
             <td></td>
         </tr>
@@ -1793,7 +1793,7 @@ Type: <code>uint32</code>
 <td><h3 id="Capability.data_router" class="add-link hide-from-toc">13</h3></td>
             <td><code>data_router</code></td>
             <td>
-                <code><a class='link' href='#DataRouter'>DataRouter</a></code>
+                <code>client_end:<a class='link' href='#DataRouter'>DataRouter</a></code>
             </td>
             <td></td>
         </tr>
@@ -2616,7 +2616,7 @@ Type: <code>uint32</code>
 <td><h3 id="DirectoryRouter_Route_Response.directory" class="add-link hide-from-toc">1</h3></td>
             <td><code>directory</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td></td>
         </tr>

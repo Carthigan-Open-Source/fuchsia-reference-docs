@@ -104,7 +104,7 @@ if not.</li>
         <tr>
             <td><code>listener</code></td>
             <td>
-                <code><a class='link' href='#HostNameSubscriptionListener'>HostNameSubscriptionListener</a></code>
+                <code>client_end:<a class='link' href='#HostNameSubscriptionListener'>HostNameSubscriptionListener</a></code>
             </td>
         </tr>
 </table>
@@ -192,7 +192,7 @@ channel is closed.</p>
         <tr>
             <td><code>service_instance_publisher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ServiceInstancePublisher'>ServiceInstancePublisher</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ServiceInstancePublisher'>ServiceInstancePublisher</a></code>
             </td>
         </tr>
 </table>
@@ -353,7 +353,7 @@ publication will be closed.</p>
         <tr>
             <td><code>publication_responder</code></td>
             <td>
-                <code><a class='link' href='#PublicationResponder'>PublicationResponder</a></code>
+                <code>client_end:<a class='link' href='#PublicationResponder'>PublicationResponder</a></code>
             </td>
         </tr>
 </table>
@@ -582,7 +582,7 @@ publication will be closed.</p>
         <tr>
             <td><code>publication_responder</code></td>
             <td>
-                <code><a class='link' href='#ServiceInstancePublicationResponder'>ServiceInstancePublicationResponder</a></code>
+                <code>client_end:<a class='link' href='#ServiceInstancePublicationResponder'>ServiceInstancePublicationResponder</a></code>
             </td>
         </tr>
 </table>
@@ -804,7 +804,7 @@ instance have changed.</p>
         <tr>
             <td><code>listener</code></td>
             <td>
-                <code><a class='link' href='#ServiceSubscriptionListener'>ServiceSubscriptionListener</a></code>
+                <code>client_end:<a class='link' href='#ServiceSubscriptionListener'>ServiceSubscriptionListener</a></code>
             </td>
         </tr>
 </table>
@@ -842,7 +842,7 @@ closed immediately and an error message is logged.</li>
         <tr>
             <td><code>listener</code></td>
             <td>
-                <code><a class='link' href='#ServiceSubscriptionListener'>ServiceSubscriptionListener</a></code>
+                <code>client_end:<a class='link' href='#ServiceSubscriptionListener'>ServiceSubscriptionListener</a></code>
             </td>
         </tr>
 </table>
@@ -982,7 +982,7 @@ unbound.</p>
         <tr>
             <td><code>subscriber</code></td>
             <td>
-                <code><a class='link' href='#ServiceSubscriber'>ServiceSubscriber</a></code>
+                <code>client_end:<a class='link' href='#ServiceSubscriber'>ServiceSubscriber</a></code>
             </td>
         </tr>
 </table>

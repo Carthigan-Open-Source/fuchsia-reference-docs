@@ -40,7 +40,7 @@ to enqueue an event.</li>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Watcher'>Watcher</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Watcher'>Watcher</a></code>
             </td>
         </tr>
 </table>

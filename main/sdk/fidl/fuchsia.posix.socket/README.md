@@ -119,7 +119,7 @@
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Cloneable'>Cloneable</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Cloneable'>Cloneable</a></code>
             </td>
         </tr>
 </table>
@@ -2344,7 +2344,7 @@ mark can be set independently in each domain.</p>
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Cloneable'>Cloneable</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Cloneable'>Cloneable</a></code>
             </td>
         </tr>
 </table>
@@ -4449,7 +4449,7 @@ mark can be set independently in each domain.</p>
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Cloneable'>Cloneable</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Cloneable'>Cloneable</a></code>
             </td>
         </tr>
 </table>
@@ -5394,7 +5394,7 @@ mark can be set independently in each domain.</p>
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Cloneable'>Cloneable</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Cloneable'>Cloneable</a></code>
             </td>
         </tr>
 </table>
@@ -7985,7 +7985,7 @@ directly to this protocol will make those changes more difficult.</p>
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Cloneable'>Cloneable</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Cloneable'>Cloneable</a></code>
             </td>
         </tr>
 </table>
@@ -10992,7 +10992,7 @@ directly to this protocol will make those changes more difficult.</p>
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Cloneable'>Cloneable</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Cloneable'>Cloneable</a></code>
             </td>
         </tr>
 </table>
@@ -14165,7 +14165,7 @@ address to which the socket is bound).</p>
         <tr id="Provider_DatagramSocketDeprecated_Response.s">
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#SynchronousDatagramSocket'>SynchronousDatagramSocket</a></code>
+                <code>client_end:<a class='link' href='#SynchronousDatagramSocket'>SynchronousDatagramSocket</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -14225,7 +14225,7 @@ address to which the socket is bound).</p>
         <tr id="Provider_StreamSocket_Response.s">
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#StreamSocket'>StreamSocket</a></code>
+                <code>client_end:<a class='link' href='#StreamSocket'>StreamSocket</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -14248,7 +14248,7 @@ address to which the socket is bound).</p>
         <tr id="StreamSocket_Accept_Response.s">
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#StreamSocket'>StreamSocket</a></code>
+                <code>client_end:<a class='link' href='#StreamSocket'>StreamSocket</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -17397,7 +17397,7 @@ readiness or shutdown-ness.</p>
 <td><h3 id="Provider_DatagramSocket_Response.datagram_socket" class="add-link hide-from-toc">1</h3></td>
             <td><code>datagram_socket</code></td>
             <td>
-                <code><a class='link' href='#DatagramSocket'>DatagramSocket</a></code>
+                <code>client_end:<a class='link' href='#DatagramSocket'>DatagramSocket</a></code>
             </td>
             <td></td>
         </tr>
@@ -17405,7 +17405,7 @@ readiness or shutdown-ness.</p>
 <td><h3 id="Provider_DatagramSocket_Response.synchronous_datagram_socket" class="add-link hide-from-toc">2</h3></td>
             <td><code>synchronous_datagram_socket</code></td>
             <td>
-                <code><a class='link' href='#SynchronousDatagramSocket'>SynchronousDatagramSocket</a></code>
+                <code>client_end:<a class='link' href='#SynchronousDatagramSocket'>SynchronousDatagramSocket</a></code>
             </td>
             <td></td>
         </tr>

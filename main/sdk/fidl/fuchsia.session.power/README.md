@@ -144,7 +144,7 @@ is closed.</p>
         <tr>
             <td><code>listener</code></td>
             <td>
-                <code><a class='link' href='#BlockingListener'>BlockingListener</a></code>
+                <code>client_end:<a class='link' href='#BlockingListener'>BlockingListener</a></code>
             </td>
         </tr>
 </table>

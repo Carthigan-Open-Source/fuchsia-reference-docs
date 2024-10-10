@@ -218,7 +218,7 @@ improved clarity.</p>
         <tr>
             <td><code>protocol</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#SignalProcessing'>SignalProcessing</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#SignalProcessing'>SignalProcessing</a></code>
             </td>
         </tr>
 </table>
@@ -336,7 +336,7 @@ connections.</p>
         <tr>
             <td><code>codec_protocol</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Codec'>Codec</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Codec'>Codec</a></code>
             </td>
         </tr>
 </table>
@@ -385,7 +385,7 @@ Returns <code>WRONG_TYPE</code> if the <code>ElementType</code> of the element r
         <tr>
             <td><code>ring_buffer</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#RingBuffer'>RingBuffer</a>&gt;</code>
+                <code>server_end:<a class='link' href='#RingBuffer'>RingBuffer</a></code>
             </td>
         </tr>
 </table>
@@ -628,7 +628,7 @@ improved clarity.</p>
         <tr>
             <td><code>protocol</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#SignalProcessing'>SignalProcessing</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#SignalProcessing'>SignalProcessing</a></code>
             </td>
         </tr>
 </table>
@@ -655,7 +655,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
         <tr>
             <td><code>composite_protocol</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Composite'>Composite</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Composite'>Composite</a></code>
             </td>
         </tr>
 </table>
@@ -703,7 +703,7 @@ gracefully quiesce any on-going streaming operations in the process.</p>
         <tr>
             <td><code>ring_buffer</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#RingBuffer'>RingBuffer</a>&gt;</code>
+                <code>server_end:<a class='link' href='#RingBuffer'>RingBuffer</a></code>
             </td>
         </tr>
 </table>
@@ -850,7 +850,7 @@ improved clarity.</p>
         <tr>
             <td><code>protocol</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#SignalProcessing'>SignalProcessing</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#SignalProcessing'>SignalProcessing</a></code>
             </td>
         </tr>
 </table>
@@ -881,7 +881,7 @@ with one DAI and one Ring Buffer, see
         <tr>
             <td><code>dai_protocol</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Dai'>Dai</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Dai'>Dai</a></code>
             </td>
         </tr>
 </table>
@@ -1206,7 +1206,7 @@ operations in the process.</p>
         <tr>
             <td><code>ring_buffer</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#RingBuffer'>RingBuffer</a>&gt;</code>
+                <code>server_end:<a class='link' href='#RingBuffer'>RingBuffer</a></code>
             </td>
         </tr>
 </table>
@@ -1332,7 +1332,7 @@ improved clarity.</p>
         <tr>
             <td><code>protocol</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#SignalProcessing'>SignalProcessing</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#SignalProcessing'>SignalProcessing</a></code>
             </td>
         </tr>
 </table>
@@ -1419,7 +1419,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
         <tr>
             <td><code>protocol</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#StreamConfig'>StreamConfig</a>&gt;</code>
+                <code>server_end:<a class='link' href='#StreamConfig'>StreamConfig</a></code>
             </td>
         </tr>
 </table>

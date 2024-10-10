@@ -76,7 +76,7 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
         <tr>
             <td><code>provider</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.ui.app/'>fuchsia.ui.app</a>/<a class='link' href='../fuchsia.ui.app/#ViewProvider'>ViewProvider</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.ui.app/'>fuchsia.ui.app</a>/<a class='link' href='../fuchsia.ui.app/#ViewProvider'>ViewProvider</a></code>
             </td>
         </tr>
 </table>

@@ -113,7 +113,7 @@ their own reports.</p>
         <tr>
             <td><code>reader</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#InputReportsReader'>InputReportsReader</a>&gt;</code>
+                <code>server_end:<a class='link' href='#InputReportsReader'>InputReportsReader</a></code>
             </td>
         </tr>
 </table>

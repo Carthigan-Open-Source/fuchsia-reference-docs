@@ -524,7 +524,7 @@ provided server channel.
         <tr>
             <td><code>server</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#RadarBurstReader'>RadarBurstReader</a>&gt;</code>
+                <code>server_end:<a class='link' href='#RadarBurstReader'>RadarBurstReader</a></code>
             </td>
         </tr>
 </table>

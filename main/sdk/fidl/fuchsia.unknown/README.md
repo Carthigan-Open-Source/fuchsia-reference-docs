@@ -27,7 +27,7 @@ connection-scoped state, if any.</p>
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Cloneable'>Cloneable</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Cloneable'>Cloneable</a></code>
             </td>
         </tr>
 </table>

@@ -1238,7 +1238,7 @@ The zircon channel is closed in the event of an error.</p>
         <tr id="Vendor_OpenHciTransport_Response.channel">
             <td><code>channel</code></td>
             <td>
-                <code><a class='link' href='#HciTransport'>HciTransport</a></code>
+                <code>client_end:<a class='link' href='#HciTransport'>HciTransport</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1253,7 +1253,7 @@ The zircon channel is closed in the event of an error.</p>
         <tr id="Vendor_OpenHci_Response.channel">
             <td><code>channel</code></td>
             <td>
-                <code><a class='link' href='#Hci'>Hci</a></code>
+                <code>client_end:<a class='link' href='#Hci'>Hci</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1268,7 +1268,7 @@ The zircon channel is closed in the event of an error.</p>
         <tr id="Vendor_OpenSnoop_Response.channel">
             <td><code>channel</code></td>
             <td>
-                <code><a class='link' href='#Snoop'>Snoop</a></code>
+                <code>client_end:<a class='link' href='#Snoop'>Snoop</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2109,7 +2109,7 @@ total_num_data_packets: 5</p>
 <td><h3 id="HciTransportConfigureScoRequest.connection" class="add-link hide-from-toc">4</h3></td>
             <td><code>connection</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ScoConnection'>ScoConnection</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ScoConnection'>ScoConnection</a></code>
             </td>
             <td><p>Required.</p>
 </td>
@@ -2286,7 +2286,7 @@ requests. The peer will ignore connection requests if not connectable.</p>
 <td><h3 id="PeerParameters.channel" class="add-link hide-from-toc">3</h3></td>
             <td><code>channel</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Peer'>Peer</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Peer'>Peer</a></code>
             </td>
             <td><p>Server end of channel bound to Peer protocol.</p>
 </td>

@@ -163,7 +163,7 @@ the DriverTestRealm.</p>
         <tr id="Internal_GetTestPackage_Response.test_pkg_dir">
             <td><code>test_pkg_dir</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -281,7 +281,7 @@ Type: <code>uint32</code>
 <td><h3 id="RealmArgs.boot" class="add-link hide-from-toc">1</h3></td>
             <td><code>boot</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>This is what DriverManager will see as its boot directory.
 Default: DriverTestRealm's package directory</p>
@@ -414,7 +414,7 @@ Default: empty</p>
 <td><h3 id="RealmArgs.pkg" class="add-link hide-from-toc">13</h3></td>
             <td><code>pkg</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>DEPRECATED: Use test_component to provide resolved test component.
 The driver test realm can load drivers packaged with the test suite

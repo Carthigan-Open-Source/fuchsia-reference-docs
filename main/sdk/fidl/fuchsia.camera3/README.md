@@ -35,7 +35,7 @@ the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Stream'>Stream</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Stream'>Stream</a></code>
             </td>
         </tr>
 </table>
@@ -130,7 +130,7 @@ operations to different coordinated clients.</p>
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Device'>Device</a></code>
             </td>
         </tr>
 </table>
@@ -267,7 +267,7 @@ the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Device'>Device</a></code>
             </td>
         </tr>
 </table>
@@ -427,7 +427,7 @@ frames produced by the stream.</p>
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Stream'>Stream</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Stream'>Stream</a></code>
             </td>
         </tr>
 </table>
@@ -451,7 +451,7 @@ respond to current and future renegotiation requests.</p>
         <tr>
             <td><code>token</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a>?</code>
+                <code>client_end:<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a>?</code>
             </td>
         </tr>
 </table>
@@ -527,7 +527,7 @@ their |fuchsia.sysmem.BufferMemoryConstraints|.</p>
         <tr>
             <td><code>token</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
         </tr>
 </table>

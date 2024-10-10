@@ -169,7 +169,7 @@ directly to this protocol will make those changes more difficult.</p>
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Cloneable'>Cloneable</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Cloneable'>Cloneable</a></code>
             </td>
         </tr>
 </table>
@@ -2626,7 +2626,7 @@ flag for ICMPv6 type 255.</p>
         <tr id="Provider_Socket_Response.s">
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#Socket'>Socket</a></code>
+                <code>client_end:<a class='link' href='#Socket'>Socket</a></code>
             </td>
             <td></td>
             <td>No default</td>

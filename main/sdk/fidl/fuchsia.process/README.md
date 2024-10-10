@@ -269,7 +269,7 @@ library loader scoped to that package.</p>
         <tr>
             <td><code>ldsvc</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.ldsvc/'>fuchsia.ldsvc</a>/<a class='link' href='../fuchsia.ldsvc/#Loader'>Loader</a>?</code>
+                <code>client_end:<a class='link' href='../fuchsia.ldsvc/'>fuchsia.ldsvc</a>/<a class='link' href='../fuchsia.ldsvc/#Loader'>Loader</a>?</code>
             </td>
         </tr>
 </table>
@@ -367,7 +367,7 @@ their intended use by the new process as namespace entries.</p>
         <tr id="NameInfo.directory">
             <td><code>directory</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>The associated directory.</p>
 </td>

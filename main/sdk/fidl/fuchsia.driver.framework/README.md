@@ -144,13 +144,13 @@ appropriate driver to bind the child to.</p>
         <tr>
             <td><code>controller</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#NodeController'>NodeController</a>&gt;</code>
+                <code>server_end:<a class='link' href='#NodeController'>NodeController</a></code>
             </td>
         </tr>
         <tr>
             <td><code>node</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;?</code>
+                <code>server_end:<a class='link' href='#Node'>Node</a>?</code>
             </td>
         </tr>
 </table>
@@ -726,7 +726,7 @@ the primary node.</p>
 <td><h3 id="DevfsAddArgs.connector" class="add-link hide-from-toc">1</h3></td>
             <td><code>connector</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.device.fs/'>fuchsia.device.fs</a>/<a class='link' href='../fuchsia.device.fs/#Connector'>Connector</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.device.fs/'>fuchsia.device.fs</a>/<a class='link' href='../fuchsia.device.fs/#Connector'>Connector</a></code>
             </td>
             <td><p>This is the connector to be installed in devfs.
 <code>Connect()</code> will be called when a client connects to this node in the filesystem.
@@ -772,7 +772,7 @@ If not provided, only the device type is assumed as supported by the connector.<
 <td><h3 id="DevfsAddArgs.controller_connector" class="add-link hide-from-toc">5</h3></td>
             <td><code>controller_connector</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.device.fs/'>fuchsia.device.fs</a>/<a class='link' href='../fuchsia.device.fs/#Connector'>Connector</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.device.fs/'>fuchsia.device.fs</a>/<a class='link' href='../fuchsia.device.fs/#Connector'>Connector</a></code>
             </td>
             <td><p>This is the controller connector to be installed in devfs.
 <code>Connect()</code> will be called when a client connects to the device_controller connection
@@ -923,7 +923,7 @@ If not provided, 1 is the assumed version.</p>
 <td><h3 id="DriverStartArgs.node" class="add-link hide-from-toc">1</h3></td>
             <td><code>node</code></td>
             <td>
-                <code><a class='link' href='#Node'>Node</a></code>
+                <code>client_end:<a class='link' href='#Node'>Node</a></code>
             </td>
             <td><p>Node that the driver is bound to.</p>
 </td>
@@ -990,7 +990,7 @@ set for the default dispatcher created for the driver.</li>
 <td><h3 id="DriverStartArgs.outgoing_dir" class="add-link hide-from-toc">6</h3></td>
             <td><code>outgoing_dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>Outgoing directory served by the driver.</p>
 </td>

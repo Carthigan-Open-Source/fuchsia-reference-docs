@@ -31,7 +31,7 @@ The file must support writable mmap() access.</p>
         <tr>
             <td><code>buffer</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a></code>
             </td>
         </tr>
 </table>
@@ -245,7 +245,7 @@ Multiple Producers may be connected simultaneously.</p>
 <td><h3 id="TraceBuffer.from_server" class="add-link hide-from-toc">1</h3></td>
             <td><code>from_server</code></td>
             <td>
-                <code><a class='link' href='#BufferReceiver'>BufferReceiver</a></code>
+                <code>client_end:<a class='link' href='#BufferReceiver'>BufferReceiver</a></code>
             </td>
             <td><p>Used to receive the trace buffer from the system tracing service.</p>
 </td>

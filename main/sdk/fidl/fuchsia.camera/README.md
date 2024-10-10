@@ -45,7 +45,7 @@ the stream.
         <tr>
             <td><code>stream</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Stream'>Stream</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Stream'>Stream</a></code>
             </td>
         </tr>
         <tr>
@@ -163,7 +163,7 @@ This is being deprecated - please use CreateStreamV2.</p>
         <tr>
             <td><code>stream</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Stream'>Stream</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Stream'>Stream</a></code>
             </td>
         </tr>
         <tr>
@@ -202,7 +202,7 @@ If it does succeed, the Stream will have the rights indicated.
         <tr>
             <td><code>stream</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Stream'>Stream</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Stream'>Stream</a></code>
             </td>
         </tr>
         <tr>

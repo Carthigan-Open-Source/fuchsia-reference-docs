@@ -272,7 +272,7 @@ exposes.</p>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#PairingStateWatcher'>PairingStateWatcher</a>&gt;</code>
+                <code>server_end:<a class='link' href='#PairingStateWatcher'>PairingStateWatcher</a></code>
             </td>
         </tr>
 </table>
@@ -321,7 +321,7 @@ directory for a particular endpoint.</p>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#SvcDirectoryWatcher'>SvcDirectoryWatcher</a>&gt;</code>
+                <code>server_end:<a class='link' href='#SvcDirectoryWatcher'>SvcDirectoryWatcher</a></code>
             </td>
         </tr>
 </table>
@@ -382,7 +382,7 @@ WLAN network configuration  can be shared amongst multiple components.</p>
         <tr>
             <td><code>provider</code></td>
             <td>
-                <code><a class='link' href='#WlanNetworkConfigProvider'>WlanNetworkConfigProvider</a></code>
+                <code>client_end:<a class='link' href='#WlanNetworkConfigProvider'>WlanNetworkConfigProvider</a></code>
             </td>
         </tr>
 </table>

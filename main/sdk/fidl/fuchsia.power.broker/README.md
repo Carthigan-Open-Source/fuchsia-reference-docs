@@ -78,7 +78,7 @@ this channel.</p>
         <tr>
             <td><code>status_channel</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Status'>Status</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -472,7 +472,7 @@ open control channels for that element.</p>
         <tr id="Lessor_Lease_Response.lease_control">
             <td><code>lease_control</code></td>
             <td>
-                <code><a class='link' href='#LeaseControl'>LeaseControl</a></code>
+                <code>client_end:<a class='link' href='#LeaseControl'>LeaseControl</a></code>
             </td>
             <td><p>Channel for actions to be taken on the lease.
 When this channel is closed, the lease will be dropped.</p>
@@ -489,7 +489,7 @@ When this channel is closed, the lease will be dropped.</p>
         <tr id="LevelControlChannels.current">
             <td><code>current</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#CurrentLevel'>CurrentLevel</a>&gt;</code>
+                <code>server_end:<a class='link' href='#CurrentLevel'>CurrentLevel</a></code>
             </td>
             <td><p>Channel on which Power Broker will receive current level updates
 for this element.</p>
@@ -499,7 +499,7 @@ for this element.</p>
         <tr id="LevelControlChannels.required">
             <td><code>required</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#RequiredLevel'>RequiredLevel</a>&gt;</code>
+                <code>server_end:<a class='link' href='#RequiredLevel'>RequiredLevel</a></code>
             </td>
             <td><p>Channel on which Power Broker will send required power levels
 for this element.</p>
@@ -962,7 +962,7 @@ receive current level updates.</p>
 <td><h3 id="ElementSchema.lessor_channel" class="add-link hide-from-toc">8</h3></td>
             <td><code>lessor_channel</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Lessor'>Lessor</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Lessor'>Lessor</a></code>
             </td>
             <td><p>Optional. If passed, this will be treated as a consumer element and
 Leases for this element can be requested via this channel.</p>
@@ -972,7 +972,7 @@ Leases for this element can be requested via this channel.</p>
 <td><h3 id="ElementSchema.element_control" class="add-link hide-from-toc">9</h3></td>
             <td><code>element_control</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ElementControl'>ElementControl</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ElementControl'>ElementControl</a></code>
             </td>
             <td><p>Caller-provided ElementControl channel to be passed to Power Broker.
 When this channel is dropped, the element will be removed from the
@@ -1005,7 +1005,7 @@ but consistency is not guaranteed between different builds.</p>
 <td><h3 id="ElementStatusEndpoint.status" class="add-link hide-from-toc">2</h3></td>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='#Status'>Status</a></code>
+                <code>client_end:<a class='link' href='#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>

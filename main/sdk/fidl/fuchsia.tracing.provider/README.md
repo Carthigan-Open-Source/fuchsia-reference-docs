@@ -142,7 +142,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
         <tr>
             <td><code>provider</code></td>
             <td>
-                <code><a class='link' href='#Provider'>Provider</a></code>
+                <code>client_end:<a class='link' href='#Provider'>Provider</a></code>
             </td>
         </tr>
         <tr>
@@ -181,7 +181,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
         <tr>
             <td><code>provider</code></td>
             <td>
-                <code><a class='link' href='#Provider'>Provider</a></code>
+                <code>client_end:<a class='link' href='#Provider'>Provider</a></code>
             </td>
         </tr>
         <tr>

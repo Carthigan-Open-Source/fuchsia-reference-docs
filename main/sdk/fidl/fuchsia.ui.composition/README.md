@@ -322,7 +322,7 @@ The Flatland protocol provides no way for Views in the subgraph of a View create
         <tr>
             <td><code>parent_viewport_watcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ParentViewportWatcher'>ParentViewportWatcher</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ParentViewportWatcher'>ParentViewportWatcher</a></code>
             </td>
         </tr>
 </table>
@@ -360,7 +360,7 @@ view-bound protocols.</p>
         <tr>
             <td><code>parent_viewport_watcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ParentViewportWatcher'>ParentViewportWatcher</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ParentViewportWatcher'>ParentViewportWatcher</a></code>
             </td>
         </tr>
 </table>
@@ -412,7 +412,7 @@ destroyed.</p>
         <tr>
             <td><code>child_view_watcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ChildViewWatcher'>ChildViewWatcher</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ChildViewWatcher'>ChildViewWatcher</a></code>
             </td>
         </tr>
 </table>
@@ -1269,7 +1269,7 @@ be attached underneath.  Only one FlatlandDisplay client connection is allowed a
         <tr>
             <td><code>child_view_watcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ChildViewWatcher'>ChildViewWatcher</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ChildViewWatcher'>ChildViewWatcher</a></code>
             </td>
         </tr>
 </table>
@@ -2364,7 +2364,7 @@ Screenshot.</p>
 <td><h3 id="RegisterBufferCollectionArgs.buffer_collection_token" class="add-link hide-from-toc">2</h3></td>
             <td><code>buffer_collection_token</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
             <td><p>Flatland participates in the allocation of buffers by setting constraints on the
 BufferCollection referenced by <code>buffer_collection_token</code>. It will not block on buffers
@@ -2485,7 +2485,7 @@ applied.</p>
 <td><h3 id="ScreenshotTakeFileResponse.file" class="add-link hide-from-toc">1</h3></td>
             <td><code>file</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a></code>
             </td>
             <td><p>|fuchsia.io.File| channel used to read the generated screenshot file data.
 The server side of the channel is stored on the device until ZX_CHANNEL_PEER_CLOSED
@@ -2573,7 +2573,7 @@ View that ViewCreationToken created in the Flatland session.</p>
 <td><h3 id="ViewBoundProtocols.view_ref_focused" class="add-link hide-from-toc">1</h3></td>
             <td><code>view_ref_focused</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRefFocused'>ViewRefFocused</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRefFocused'>ViewRefFocused</a></code>
             </td>
             <td><p>Learn when a View gains focus.</p>
 <p>Server-bound ViewRef. The <a class='link' href='#view_ref_focused'>view_ref_focused</a> client does not specify the ViewRef
@@ -2585,7 +2585,7 @@ reporting focus movement on/off this View.</p>
 <td><h3 id="ViewBoundProtocols.view_focuser" class="add-link hide-from-toc">2</h3></td>
             <td><code>view_focuser</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#Focuser'>Focuser</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#Focuser'>Focuser</a></code>
             </td>
             <td><p>Enable a View to request focus transfer to a child (target) View.</p>
 <p>Server-bound ViewRef. The <a class='link' href='#view_focuser'>view_focuser</a> client does not specify the &quot;requestor&quot; ViewRef
@@ -2597,7 +2597,7 @@ used in View creation as the &quot;requestor&quot; ViewRef.</p>
 <td><h3 id="ViewBoundProtocols.touch_source" class="add-link hide-from-toc">3</h3></td>
             <td><code>touch_source</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#TouchSource'>TouchSource</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#TouchSource'>TouchSource</a></code>
             </td>
             <td><p>Receive touch events that are associated with a View.</p>
 </td>
@@ -2606,7 +2606,7 @@ used in View creation as the &quot;requestor&quot; ViewRef.</p>
 <td><h3 id="ViewBoundProtocols.mouse_source" class="add-link hide-from-toc">4</h3></td>
             <td><code>mouse_source</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#MouseSource'>MouseSource</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#MouseSource'>MouseSource</a></code>
             </td>
             <td><p>Receive mouse events that are associated with a View.</p>
 </td>

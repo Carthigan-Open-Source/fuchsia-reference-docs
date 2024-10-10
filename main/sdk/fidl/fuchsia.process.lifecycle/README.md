@@ -76,7 +76,7 @@ before it closes the <code>Lifecycle</code> channel.</p>
 <td><h3 id="LifecycleOnEscrowRequest.outgoing_dir" class="add-link hide-from-toc">1</h3></td>
             <td><code>outgoing_dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>Escrow the outgoing directory server endpoint. Whenever the
 component is started again, this will be returned as the

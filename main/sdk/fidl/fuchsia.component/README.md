@@ -165,7 +165,7 @@ currently running.</p>
         <tr>
             <td><code>execution_controller</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ExecutionController'>ExecutionController</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ExecutionController'>ExecutionController</a></code>
             </td>
         </tr>
 </table>
@@ -496,7 +496,7 @@ return <code>ACCESS_DENIED</code> or component manager may close <code>iter</cod
         <tr>
             <td><code>iter</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ChildIterator'>ChildIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ChildIterator'>ChildIterator</a></code>
             </td>
         </tr>
 </table>
@@ -540,7 +540,7 @@ return <code>ACCESS_DENIED</code> or component manager may close <code>iter</cod
         <tr>
             <td><code>controller</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Controller'>Controller</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Controller'>Controller</a></code>
             </td>
         </tr>
 </table>
@@ -591,7 +591,7 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
         <tr>
             <td><code>exposed_dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
         </tr>
 </table>
@@ -684,7 +684,7 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
         <tr id="NamespaceInputEntry.dictionary">
             <td><code>dictionary</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#Dictionary'>Dictionary</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#Dictionary'>Dictionary</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1028,7 +1028,7 @@ the child component is being created must specify
 <td><h3 id="CreateChildArgs.controller" class="add-link hide-from-toc">3</h3></td>
             <td><code>controller</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Controller'>Controller</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Controller'>Controller</a></code>
             </td>
             <td><p>The controller for this component, which may be used to influence the
 component's lifecycle.</p>
@@ -1060,7 +1060,7 @@ component's lifecycle.</p>
 <td><h3 id="DebugStartedPayload.runtime_dir" class="add-link hide-from-toc">1</h3></td>
             <td><code>runtime_dir</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>The directory served by the runner to present runtime and runner-specific information
 about the component. The other side is sent to the runner in ComponentStartInfo.
@@ -1115,7 +1115,7 @@ be created. The other side is sent to the runner in ComponentStartInfo.</p>
 <td><h3 id="DirectoryReadyPayload.node" class="add-link hide-from-toc">2</h3></td>
             <td><code>node</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a></code>
             </td>
             <td><p>Channel to the directory capability.</p>
 </td>
@@ -1234,7 +1234,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
 <td><h3 id="NamespaceEntry.directory" class="add-link hide-from-toc">2</h3></td>
             <td><code>directory</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>The directory mounted at the above <code>path</code>.</p>
 </td>

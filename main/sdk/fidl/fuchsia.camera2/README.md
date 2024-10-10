@@ -63,13 +63,13 @@ The connection is considered to be successful once a response has been given, un
         <tr>
             <td><code>token</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
         </tr>
         <tr>
             <td><code>stream</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Stream'>Stream</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Stream'>Stream</a></code>
             </td>
         </tr>
 </table>
@@ -276,7 +276,7 @@ on the token will fail.</p>
         <tr>
             <td><code>token</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
         </tr>
 </table>

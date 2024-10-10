@@ -4048,7 +4048,7 @@ rather than enumerate the rest.</p>
 <td><h3 id="AllocatorAllocateNonSharedCollectionRequest.collection_request" class="add-link hide-from-toc">1</h3></td>
             <td><code>collection_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollection'>BufferCollection</a>&gt;</code>
+                <code>server_end:<a class='link' href='#BufferCollection'>BufferCollection</a></code>
             </td>
             <td></td>
         </tr>
@@ -4065,7 +4065,7 @@ rather than enumerate the rest.</p>
 <td><h3 id="AllocatorAllocateSharedCollectionRequest.token_request" class="add-link hide-from-toc">1</h3></td>
             <td><code>token_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
+                <code>server_end:<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
             <td></td>
         </tr>
@@ -4082,7 +4082,7 @@ rather than enumerate the rest.</p>
 <td><h3 id="AllocatorBindSharedCollectionRequest.token" class="add-link hide-from-toc">1</h3></td>
             <td><code>token</code></td>
             <td>
-                <code><a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a></code>
+                <code>client_end:<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
             <td></td>
         </tr>
@@ -4090,7 +4090,7 @@ rather than enumerate the rest.</p>
 <td><h3 id="AllocatorBindSharedCollectionRequest.buffer_collection_request" class="add-link hide-from-toc">2</h3></td>
             <td><code>buffer_collection_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollection'>BufferCollection</a>&gt;</code>
+                <code>server_end:<a class='link' href='#BufferCollection'>BufferCollection</a></code>
             </td>
             <td></td>
         </tr>
@@ -4252,7 +4252,7 @@ duplicate via this field.</p>
 <td><h3 id="BufferCollectionAttachTokenRequest.token_request" class="add-link hide-from-toc">2</h3></td>
             <td><code>token_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
+                <code>server_end:<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
             <td></td>
         </tr>
@@ -4526,7 +4526,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 <td><h3 id="BufferCollectionTokenCreateBufferCollectionTokenGroupRequest.group_request" class="add-link hide-from-toc">1</h3></td>
             <td><code>group_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a>&gt;</code>
+                <code>server_end:<a class='link' href='#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a></code>
             </td>
             <td></td>
         </tr>
@@ -4551,7 +4551,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 <td><h3 id="BufferCollectionTokenDuplicateRequest.token_request" class="add-link hide-from-toc">2</h3></td>
             <td><code>token_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
+                <code>server_end:<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
             <td></td>
         </tr>
@@ -4585,7 +4585,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 <td><h3 id="BufferCollectionTokenGroupCreateChildRequest.token_request" class="add-link hide-from-toc">1</h3></td>
             <td><code>token_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
+                <code>server_end:<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
             <td><p>Must be set.</p>
 </td>
@@ -4629,7 +4629,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 <td><h3 id="BufferCollectionTokenGroup_CreateChildrenSync_Response.tokens" class="add-link hide-from-toc">1</h3></td>
             <td><code>tokens</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;:64</code>
+                <code>vector&lt;client_end:<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;:64</code>
             </td>
             <td></td>
         </tr>
@@ -4646,7 +4646,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 <td><h3 id="BufferCollectionToken_DuplicateSync_Response.tokens" class="add-link hide-from-toc">1</h3></td>
             <td><code>tokens</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;:64</code>
+                <code>vector&lt;client_end:<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;:64</code>
             </td>
             <td></td>
         </tr>

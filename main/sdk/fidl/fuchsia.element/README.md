@@ -300,13 +300,13 @@ set, error <code>PresentViewError.INVALID_ARGS</code> is returned.</li>
         <tr>
             <td><code>annotation_controller</code></td>
             <td>
-                <code><a class='link' href='#AnnotationController'>AnnotationController</a>?</code>
+                <code>client_end:<a class='link' href='#AnnotationController'>AnnotationController</a>?</code>
             </td>
         </tr>
         <tr>
             <td><code>view_controller_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ViewController'>ViewController</a>&gt;?</code>
+                <code>server_end:<a class='link' href='#ViewController'>ViewController</a>?</code>
             </td>
         </tr>
 </table>
@@ -356,7 +356,7 @@ When it receives the command, the component calls <code>ProposeElement()</code>.
         <tr>
             <td><code>controller</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Controller'>Controller</a>&gt;?</code>
+                <code>server_end:<a class='link' href='#Controller'>Controller</a>?</code>
             </td>
         </tr>
 </table>

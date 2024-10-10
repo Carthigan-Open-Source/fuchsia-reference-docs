@@ -29,7 +29,7 @@ to this <code>ElementarySource</code> even after a channel is consumed by a call
         <tr>
             <td><code>source_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ElementarySource'>ElementarySource</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ElementarySource'>ElementarySource</a></code>
             </td>
         </tr>
 </table>
@@ -73,7 +73,7 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
         <tr>
             <td><code>sink_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#SimpleStreamSink'>SimpleStreamSink</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#SimpleStreamSink'>SimpleStreamSink</a></code>
             </td>
         </tr>
 </table>
@@ -115,7 +115,7 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
         <tr>
             <td><code>player_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Player'>Player</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Player'>Player</a></code>
             </td>
         </tr>
 </table>
@@ -134,7 +134,7 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
         <tr>
             <td><code>gain_control_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#GainControl'>GainControl</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#GainControl'>GainControl</a></code>
             </td>
         </tr>
 </table>
@@ -154,7 +154,7 @@ pending, the request channel is closed.</p>
         <tr>
             <td><code>returned_source_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Source'>Source</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Source'>Source</a></code>
             </td>
         </tr>
 </table>
@@ -201,7 +201,7 @@ false, constrain the capabilities of the player.</p>
         <tr>
             <td><code>source_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ElementarySource'>ElementarySource</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ElementarySource'>ElementarySource</a></code>
             </td>
         </tr>
 </table>
@@ -226,7 +226,7 @@ false, constrain the capabilities of the player.</p>
         <tr>
             <td><code>source_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Source'>Source</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Source'>Source</a></code>
             </td>
         </tr>
 </table>
@@ -245,13 +245,13 @@ false, constrain the capabilities of the player.</p>
         <tr>
             <td><code>seeking_reader</code></td>
             <td>
-                <code><a class='link' href='#SeekingReader'>SeekingReader</a></code>
+                <code>client_end:<a class='link' href='#SeekingReader'>SeekingReader</a></code>
             </td>
         </tr>
         <tr>
             <td><code>source_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Source'>Source</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Source'>Source</a></code>
             </td>
         </tr>
 </table>
@@ -416,7 +416,7 @@ becomes idle.</p>
         <tr>
             <td><code>source</code></td>
             <td>
-                <code><a class='link' href='#Source'>Source</a>?</code>
+                <code>client_end:<a class='link' href='#Source'>Source</a>?</code>
             </td>
         </tr>
 </table>
@@ -438,7 +438,7 @@ transition.</p>
         <tr>
             <td><code>source</code></td>
             <td>
-                <code><a class='link' href='#Source'>Source</a></code>
+                <code>client_end:<a class='link' href='#Source'>Source</a></code>
             </td>
         </tr>
         <tr>
@@ -572,7 +572,7 @@ pending, the request channel is closed.</p>
         <tr>
             <td><code>returned_source_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Source'>Source</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Source'>Source</a></code>
             </td>
         </tr>
 </table>
@@ -619,7 +619,7 @@ false, constrain the capabilities of the player.</p>
         <tr>
             <td><code>source_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ElementarySource'>ElementarySource</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ElementarySource'>ElementarySource</a></code>
             </td>
         </tr>
 </table>
@@ -644,7 +644,7 @@ false, constrain the capabilities of the player.</p>
         <tr>
             <td><code>source_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Source'>Source</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Source'>Source</a></code>
             </td>
         </tr>
 </table>
@@ -663,13 +663,13 @@ false, constrain the capabilities of the player.</p>
         <tr>
             <td><code>seeking_reader</code></td>
             <td>
-                <code><a class='link' href='#SeekingReader'>SeekingReader</a></code>
+                <code>client_end:<a class='link' href='#SeekingReader'>SeekingReader</a></code>
             </td>
         </tr>
         <tr>
             <td><code>source_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Source'>Source</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Source'>Source</a></code>
             </td>
         </tr>
 </table>
@@ -689,7 +689,7 @@ becomes idle.</p>
         <tr>
             <td><code>source</code></td>
             <td>
-                <code><a class='link' href='#Source'>Source</a>?</code>
+                <code>client_end:<a class='link' href='#Source'>Source</a>?</code>
             </td>
         </tr>
 </table>
@@ -711,7 +711,7 @@ transition.</p>
         <tr>
             <td><code>source</code></td>
             <td>
-                <code><a class='link' href='#Source'>Source</a></code>
+                <code>client_end:<a class='link' href='#Source'>Source</a></code>
             </td>
         </tr>
         <tr>

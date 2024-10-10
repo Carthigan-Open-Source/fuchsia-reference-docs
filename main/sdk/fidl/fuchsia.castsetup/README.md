@@ -52,7 +52,7 @@ adhere to.</p>
         <tr>
             <td><code>api_handler</code></td>
             <td>
-                <code><a class='link' href='#ApiRequestHandler'>ApiRequestHandler</a></code>
+                <code>client_end:<a class='link' href='#ApiRequestHandler'>ApiRequestHandler</a></code>
             </td>
         </tr>
 </table>

@@ -29,7 +29,7 @@ occurred, if one exists, and all media button events going forward.</p>
         <tr>
             <td><code>listener</code></td>
             <td>
-                <code><a class='link' href='#MediaButtonsListener'>MediaButtonsListener</a></code>
+                <code>client_end:<a class='link' href='#MediaButtonsListener'>MediaButtonsListener</a></code>
             </td>
         </tr>
 </table>
@@ -53,7 +53,7 @@ changes from volume buttons and mute switches.</p>
         <tr>
             <td><code>listener</code></td>
             <td>
-                <code><a class='link' href='#MediaButtonsListener'>MediaButtonsListener</a></code>
+                <code>client_end:<a class='link' href='#MediaButtonsListener'>MediaButtonsListener</a></code>
             </td>
         </tr>
 </table>

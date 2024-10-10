@@ -237,7 +237,7 @@ it will connect the Binder channel if a valid handle is provided.</p>
         <tr>
             <td><code>binder</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Binder'>Binder</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Binder'>Binder</a></code>
             </td>
         </tr>
 </table>
@@ -274,7 +274,7 @@ it will connect the Binder channel if a valid handle is provided.</p>
         <tr>
             <td><code>binder</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Binder'>Binder</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Binder'>Binder</a></code>
             </td>
         </tr>
         <tr>
@@ -430,7 +430,7 @@ monikers must start with &quot;./&quot;.</p>
         <tr>
             <td><code>server_end</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#StorageAdmin'>StorageAdmin</a>&gt;</code>
+                <code>server_end:<a class='link' href='#StorageAdmin'>StorageAdmin</a></code>
             </td>
         </tr>
 </table>
@@ -685,7 +685,7 @@ compatible with overnet.</p>
         <tr>
             <td><code>object</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a></code>
             </td>
         </tr>
 </table>
@@ -953,7 +953,7 @@ Returns INSTANCE_NOT_FOUND if the realm does not exist, and INVALID_ARGS if
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#StorageIterator'>StorageIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#StorageIterator'>StorageIterator</a></code>
             </td>
         </tr>
 </table>
@@ -1004,7 +1004,7 @@ the storage if it hasn't been already.</p>
         <tr>
             <td><code>object</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a></code>
             </td>
         </tr>
 </table>
@@ -1030,7 +1030,7 @@ the storage if it hasn't been already.</p>
         <tr>
             <td><code>object</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a></code>
             </td>
         </tr>
 </table>
@@ -1069,7 +1069,7 @@ the storage if it hasn't been already.</p>
         <tr>
             <td><code>object</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a></code>
             </td>
         </tr>
 </table>
@@ -1223,7 +1223,7 @@ is exited we expect the system will reboot.</p>
         <tr id="RealmQuery_GetAllInstances_Response.iterator">
             <td><code>iterator</code></td>
             <td>
-                <code><a class='link' href='#InstanceIterator'>InstanceIterator</a></code>
+                <code>client_end:<a class='link' href='#InstanceIterator'>InstanceIterator</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1253,7 +1253,7 @@ is exited we expect the system will reboot.</p>
         <tr id="RealmQuery_GetManifest_Response.iterator">
             <td><code>iterator</code></td>
             <td>
-                <code><a class='link' href='#ManifestBytesIterator'>ManifestBytesIterator</a></code>
+                <code>client_end:<a class='link' href='#ManifestBytesIterator'>ManifestBytesIterator</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1268,7 +1268,7 @@ is exited we expect the system will reboot.</p>
         <tr id="RealmQuery_GetResolvedDeclaration_Response.iterator">
             <td><code>iterator</code></td>
             <td>
-                <code><a class='link' href='#ManifestBytesIterator'>ManifestBytesIterator</a></code>
+                <code>client_end:<a class='link' href='#ManifestBytesIterator'>ManifestBytesIterator</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1303,7 +1303,7 @@ is exited we expect the system will reboot.</p>
         <tr id="RealmQuery_ResolveDeclaration_Response.iterator">
             <td><code>iterator</code></td>
             <td>
-                <code><a class='link' href='#ManifestBytesIterator'>ManifestBytesIterator</a></code>
+                <code>client_end:<a class='link' href='#ManifestBytesIterator'>ManifestBytesIterator</a></code>
             </td>
             <td></td>
             <td>No default</td>

@@ -268,7 +268,7 @@ that are not yet assembled and added into the node topology.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#CompositeInfoIterator'>CompositeInfoIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#CompositeInfoIterator'>CompositeInfoIterator</a></code>
             </td>
         </tr>
 </table>
@@ -298,7 +298,7 @@ that there are no specs with that name.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#CompositeNodeSpecIterator'>CompositeNodeSpecIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#CompositeNodeSpecIterator'>CompositeNodeSpecIterator</a></code>
             </td>
         </tr>
 </table>
@@ -330,7 +330,7 @@ maximum number of instructions (BIND_PROGRAM_INSTRUCTIONS_MAX).</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#DriverInfoIterator'>DriverInfoIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#DriverInfoIterator'>DriverInfoIterator</a></code>
             </td>
         </tr>
 </table>
@@ -364,7 +364,7 @@ or that the node has more than the maximum number of properties (PROPERTIES_MAX)
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#NodeInfoIterator'>NodeInfoIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#NodeInfoIterator'>NodeInfoIterator</a></code>
             </td>
         </tr>
         <tr>

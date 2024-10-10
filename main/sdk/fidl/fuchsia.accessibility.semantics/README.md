@@ -236,13 +236,13 @@ channel, delete any associated data and rely on the client to re-register.</p>
         <tr>
             <td><code>listener</code></td>
             <td>
-                <code><a class='link' href='#SemanticListener'>SemanticListener</a></code>
+                <code>client_end:<a class='link' href='#SemanticListener'>SemanticListener</a></code>
             </td>
         </tr>
         <tr>
             <td><code>semantic_tree_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#SemanticTree'>SemanticTree</a>&gt;</code>
+                <code>server_end:<a class='link' href='#SemanticTree'>SemanticTree</a></code>
             </td>
         </tr>
 </table>

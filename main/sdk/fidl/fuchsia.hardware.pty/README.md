@@ -32,7 +32,7 @@ Controlling PTY.</p>
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Cloneable'>Cloneable</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Cloneable'>Cloneable</a></code>
             </td>
         </tr>
 </table>
@@ -222,7 +222,7 @@ Otherwise the status code from <code>device_add</code> is passed on.</p>
         <tr>
             <td><code>client</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Device'>Device</a></code>
             </td>
         </tr>
 </table>

@@ -223,7 +223,7 @@ resources are cleaned up.</p>
         <tr>
             <td><code>controller</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ComponentController'>ComponentController</a></code>
             </td>
         </tr>
 </table>
@@ -245,7 +245,7 @@ resources are cleaned up.</p>
 <td><h3 id="ComponentControllerOnEscrowRequest.outgoing_dir" class="add-link hide-from-toc">1</h3></td>
             <td><code>outgoing_dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>Escrow the outgoing directory server endpoint. Whenever the
 component is started, the framework will return this channel via
@@ -295,7 +295,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
 <td><h3 id="ComponentNamespaceEntry.directory" class="add-link hide-from-toc">2</h3></td>
             <td><code>directory</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>The directory mounted at the above <code>path</code>.</p>
 </td>
@@ -361,7 +361,7 @@ invalid.</p>
 <td><h3 id="ComponentStartInfo.outgoing_dir" class="add-link hide-from-toc">4</h3></td>
             <td><code>outgoing_dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>The directory this component serves.</p>
 </td>
@@ -370,7 +370,7 @@ invalid.</p>
 <td><h3 id="ComponentStartInfo.runtime_dir" class="add-link hide-from-toc">5</h3></td>
             <td><code>runtime_dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>The directory served by the runner to present runtime information about
 the component. The runner must either serve it, or drop it to avoid

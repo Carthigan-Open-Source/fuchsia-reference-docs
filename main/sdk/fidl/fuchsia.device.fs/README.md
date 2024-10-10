@@ -95,7 +95,7 @@ are ones that match this url suffix.</li>
         <tr>
             <td><code>server</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Controller'>Controller</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Controller'>Controller</a></code>
             </td>
         </tr>
 </table>
@@ -284,7 +284,7 @@ This will avoid watching for device removal by the clients.</p>
 <td><h3 id="DevfsAddArgs.connector" class="add-link hide-from-toc">1</h3></td>
             <td><code>connector</code></td>
             <td>
-                <code><a class='link' href='#Connector'>Connector</a></code>
+                <code>client_end:<a class='link' href='#Connector'>Connector</a></code>
             </td>
             <td><p>This is the connector to be installed in devfs.
 <code>Connect()</code> will be called when a client connects to this node in the filesystem.
@@ -330,7 +330,7 @@ If not provided, only the device type is assumed as supported by the connector.<
 <td><h3 id="DevfsAddArgs.controller_connector" class="add-link hide-from-toc">5</h3></td>
             <td><code>controller_connector</code></td>
             <td>
-                <code><a class='link' href='#Connector'>Connector</a></code>
+                <code>client_end:<a class='link' href='#Connector'>Connector</a></code>
             </td>
             <td><p>This is the controller connector to be installed in devfs.
 <code>Connect()</code> will be called when a client connects to the device_controller connection

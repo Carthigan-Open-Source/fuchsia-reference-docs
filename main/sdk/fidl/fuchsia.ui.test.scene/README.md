@@ -101,7 +101,7 @@ in //sdk/fidl/fuchsia.ui.observation.geometry/watcher.fidl.</p>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.ui.observation.geometry/'>fuchsia.ui.observation.geometry</a>/<a class='link' href='../fuchsia.ui.observation.geometry/#ViewTreeWatcher'>ViewTreeWatcher</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.ui.observation.geometry/'>fuchsia.ui.observation.geometry</a>/<a class='link' href='../fuchsia.ui.observation.geometry/#ViewTreeWatcher'>ViewTreeWatcher</a></code>
             </td>
         </tr>
 </table>
@@ -159,7 +159,7 @@ still pending; subsequent requests will be ignored.</p>
 <td><h3 id="ControllerAttachClientViewRequest.view_provider" class="add-link hide-from-toc">1</h3></td>
             <td><code>view_provider</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.ui.app/'>fuchsia.ui.app</a>/<a class='link' href='../fuchsia.ui.app/#ViewProvider'>ViewProvider</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.ui.app/'>fuchsia.ui.app</a>/<a class='link' href='../fuchsia.ui.app/#ViewProvider'>ViewProvider</a></code>
             </td>
             <td></td>
         </tr>

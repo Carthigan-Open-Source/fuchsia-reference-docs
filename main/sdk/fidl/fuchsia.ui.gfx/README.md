@@ -1009,7 +1009,7 @@ their constraints and buffers should be allocated before calling.</p>
         <tr id="ImagePipe2Args.image_pipe_request">
             <td><code>image_pipe_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#ImagePipe2'>ImagePipe2</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#ImagePipe2'>ImagePipe2</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -3224,7 +3224,7 @@ Additional supported commands:</p>
         <tr id="TakeSnapshotCmdDEPRECATED.callback">
             <td><code>callback</code></td>
             <td>
-                <code><a class='link' href='#SnapshotCallbackDEPRECATED'>SnapshotCallbackDEPRECATED</a></code>
+                <code>client_end:<a class='link' href='#SnapshotCallbackDEPRECATED'>SnapshotCallbackDEPRECATED</a></code>
             </td>
             <td></td>
             <td>No default</td>

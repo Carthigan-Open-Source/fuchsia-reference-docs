@@ -372,7 +372,7 @@ Fuchsia media APIs.</p>
 <td><h3 id="ProcessorConfiguration.processor" class="add-link hide-from-toc">1</h3></td>
             <td><code>processor</code></td>
             <td>
-                <code><a class='link' href='#Processor'>Processor</a></code>
+                <code>client_end:<a class='link' href='#Processor'>Processor</a></code>
             </td>
             <td><p>Dedicated FIDL channel for this processor.
 Required.</p>

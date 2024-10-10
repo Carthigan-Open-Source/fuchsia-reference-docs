@@ -345,7 +345,7 @@ ALREADY_BOUND</p>
         <tr>
             <td><code>delegate</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#BondingDelegate'>BondingDelegate</a>&gt;</code>
+                <code>server_end:<a class='link' href='#BondingDelegate'>BondingDelegate</a></code>
             </td>
         </tr>
 </table>
@@ -566,7 +566,7 @@ assigned.</p>
         <tr>
             <td><code>delegate</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#PairingDelegate'>PairingDelegate</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#PairingDelegate'>PairingDelegate</a></code>
             </td>
         </tr>
 </table>
@@ -586,7 +586,7 @@ Only 1 PeerWatcher can be configured at a time.</p>
         <tr>
             <td><code>peer_watcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#PeerWatcher'>PeerWatcher</a>&gt;</code>
+                <code>server_end:<a class='link' href='#PeerWatcher'>PeerWatcher</a></code>
             </td>
         </tr>
 </table>
@@ -717,7 +717,7 @@ by a higher layer.</p>
         <tr>
             <td><code>request</code></td>
             <td>
-                <code><a class='link' href='#Host'>Host</a></code>
+                <code>client_end:<a class='link' href='#Host'>Host</a></code>
             </td>
         </tr>
 </table>
@@ -811,7 +811,7 @@ by a higher layer.</p>
 <td><h3 id="HostStartDiscoveryRequest.token" class="add-link hide-from-toc">1</h3></td>
             <td><code>token</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#DiscoverySession'>DiscoverySession</a>&gt;</code>
+                <code>server_end:<a class='link' href='#DiscoverySession'>DiscoverySession</a></code>
             </td>
             <td><p>Required.</p>
 </td>
@@ -1208,7 +1208,7 @@ b. bt-host has not seen the peer recently and the peer is not bonded or connecte
 <td><h3 id="ProtocolRequest.central" class="add-link hide-from-toc">1</h3></td>
             <td><code>central</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Central'>Central</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Central'>Central</a></code>
             </td>
             <td></td>
         </tr>
@@ -1216,7 +1216,7 @@ b. bt-host has not seen the peer recently and the peer is not bonded or connecte
 <td><h3 id="ProtocolRequest.peripheral" class="add-link hide-from-toc">2</h3></td>
             <td><code>peripheral</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Peripheral'>Peripheral</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Peripheral'>Peripheral</a></code>
             </td>
             <td></td>
         </tr>
@@ -1224,7 +1224,7 @@ b. bt-host has not seen the peer recently and the peer is not bonded or connecte
 <td><h3 id="ProtocolRequest.gatt_server" class="add-link hide-from-toc">3</h3></td>
             <td><code>gatt_server</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.bluetooth.gatt/'>fuchsia.bluetooth.gatt</a>/<a class='link' href='../fuchsia.bluetooth.gatt/#Server'>Server</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.bluetooth.gatt/'>fuchsia.bluetooth.gatt</a>/<a class='link' href='../fuchsia.bluetooth.gatt/#Server'>Server</a></code>
             </td>
             <td></td>
         </tr>
@@ -1232,7 +1232,7 @@ b. bt-host has not seen the peer recently and the peer is not bonded or connecte
 <td><h3 id="ProtocolRequest.gatt2_server" class="add-link hide-from-toc">4</h3></td>
             <td><code>gatt2_server</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.bluetooth.gatt2/'>fuchsia.bluetooth.gatt2</a>/<a class='link' href='../fuchsia.bluetooth.gatt2/#Server'>Server</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.bluetooth.gatt2/'>fuchsia.bluetooth.gatt2</a>/<a class='link' href='../fuchsia.bluetooth.gatt2/#Server'>Server</a></code>
             </td>
             <td></td>
         </tr>
@@ -1240,7 +1240,7 @@ b. bt-host has not seen the peer recently and the peer is not bonded or connecte
 <td><h3 id="ProtocolRequest.profile" class="add-link hide-from-toc">5</h3></td>
             <td><code>profile</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.bluetooth.bredr/'>fuchsia.bluetooth.bredr</a>/<a class='link' href='../fuchsia.bluetooth.bredr/#Profile'>Profile</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.bluetooth.bredr/'>fuchsia.bluetooth.bredr</a>/<a class='link' href='../fuchsia.bluetooth.bredr/#Profile'>Profile</a></code>
             </td>
             <td></td>
         </tr>
@@ -1248,7 +1248,7 @@ b. bt-host has not seen the peer recently and the peer is not bonded or connecte
 <td><h3 id="ProtocolRequest.privileged_peripheral" class="add-link hide-from-toc">6</h3></td>
             <td><code>privileged_peripheral</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#PrivilegedPeripheral'>PrivilegedPeripheral</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#PrivilegedPeripheral'>PrivilegedPeripheral</a></code>
             </td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 </td>

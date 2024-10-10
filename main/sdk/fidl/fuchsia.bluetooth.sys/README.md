@@ -156,7 +156,7 @@ discoverable mode session is active. NOTE: The system may remain discoverable un
         <tr>
             <td><code>token</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ProcedureToken'>ProcedureToken</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ProcedureToken'>ProcedureToken</a></code>
             </td>
         </tr>
 </table>
@@ -313,7 +313,7 @@ previously assigned for this Access instance.</p>
         <tr>
             <td><code>delegate</code></td>
             <td>
-                <code><a class='link' href='#PairingDelegate'>PairingDelegate</a></code>
+                <code>client_end:<a class='link' href='#PairingDelegate'>PairingDelegate</a></code>
             </td>
         </tr>
 </table>
@@ -342,7 +342,7 @@ discovery is in progress. NOTE: The radio will continue performing discovery unt
         <tr>
             <td><code>token</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ProcedureToken'>ProcedureToken</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ProcedureToken'>ProcedureToken</a></code>
             </td>
         </tr>
 </table>
@@ -613,7 +613,7 @@ peer connection was initiated by the local device.</p>
         <tr>
             <td><code>delegate</code></td>
             <td>
-                <code><a class='link' href='#PairingDelegate2'>PairingDelegate2</a></code>
+                <code>client_end:<a class='link' href='#PairingDelegate2'>PairingDelegate2</a></code>
             </td>
         </tr>
 </table>
@@ -656,7 +656,7 @@ peer connection was initiated by the local device.</p>
         <tr>
             <td><code>delegate</code></td>
             <td>
-                <code><a class='link' href='#PairingDelegate'>PairingDelegate</a></code>
+                <code>client_end:<a class='link' href='#PairingDelegate'>PairingDelegate</a></code>
             </td>
         </tr>
 </table>
@@ -1920,7 +1920,7 @@ LTK and <code>local_ltk</code> is the same as <code>peer_ltk</code>.</p>
 <td><h3 id="PairingDelegate2StartRequestRequest.request" class="add-link hide-from-toc">3</h3></td>
             <td><code>request</code></td>
             <td>
-                <code><a class='link' href='#PairingRequest'>PairingRequest</a></code>
+                <code>client_end:<a class='link' href='#PairingRequest'>PairingRequest</a></code>
             </td>
             <td><p>Protocol used to complete the pairing process.</p>
 </td>

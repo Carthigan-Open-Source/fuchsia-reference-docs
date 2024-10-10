@@ -98,7 +98,7 @@ does not support this protocol.</li>
         <tr>
             <td><code>server_end</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Counters'>Counters</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Counters'>Counters</a></code>
             </td>
         </tr>
 </table>
@@ -313,7 +313,7 @@ does not support this protocol.</li>
         <tr>
             <td><code>server_end</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Device'>Device</a></code>
             </td>
         </tr>
 </table>
@@ -462,7 +462,7 @@ does not support this protocol.</li>
         <tr>
             <td><code>server_end</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#DeviceExtra'>DeviceExtra</a>&gt;</code>
+                <code>server_end:<a class='link' href='#DeviceExtra'>DeviceExtra</a></code>
             </td>
         </tr>
 </table>
@@ -505,7 +505,7 @@ location information.</p>
         <tr>
             <td><code>stream</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#EnergyScanResultStream'>EnergyScanResultStream</a>&gt;</code>
+                <code>server_end:<a class='link' href='#EnergyScanResultStream'>EnergyScanResultStream</a></code>
             </td>
         </tr>
 </table>
@@ -550,7 +550,7 @@ does not support this protocol.</li>
         <tr>
             <td><code>server_end</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#EnergyScan'>EnergyScan</a>&gt;</code>
+                <code>server_end:<a class='link' href='#EnergyScan'>EnergyScan</a></code>
             </td>
         </tr>
 </table>

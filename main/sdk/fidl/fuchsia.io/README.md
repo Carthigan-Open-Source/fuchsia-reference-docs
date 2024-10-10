@@ -161,7 +161,7 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
         <tr>
             <td><code>object</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Node'>Node</a></code>
             </td>
         </tr>
 </table>
@@ -244,7 +244,7 @@ on the successfully created node.</p>
         <tr>
             <td><code>connection</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Symlink'>Symlink</a>&gt;?</code>
+                <code>server_end:<a class='link' href='#Symlink'>Symlink</a>?</code>
             </td>
         </tr>
 </table>
@@ -530,7 +530,7 @@ the associated value.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ExtendedAttributeIterator'>ExtendedAttributeIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ExtendedAttributeIterator'>ExtendedAttributeIterator</a></code>
             </td>
         </tr>
 </table>
@@ -640,7 +640,7 @@ Exceeding those rights causes an access denied error to be transmitted in the
         <tr>
             <td><code>object</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Node'>Node</a></code>
             </td>
         </tr>
 </table>
@@ -957,7 +957,7 @@ directory must have also have the <a class='link' href='#Rights.CONNECT'>Rights.
         <tr>
             <td><code>object_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Node'>Node</a></code>
             </td>
         </tr>
 </table>
@@ -1264,7 +1264,7 @@ watcher request channel.</p>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#DirectoryWatcher'>DirectoryWatcher</a>&gt;</code>
+                <code>server_end:<a class='link' href='#DirectoryWatcher'>DirectoryWatcher</a></code>
             </td>
         </tr>
 </table>
@@ -1321,7 +1321,7 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
         <tr>
             <td><code>object</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Node'>Node</a></code>
             </td>
         </tr>
 </table>
@@ -1546,7 +1546,7 @@ Exceeding those rights causes an access denied error to be transmitted in the
         <tr>
             <td><code>object</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Node'>Node</a></code>
             </td>
         </tr>
 </table>
@@ -1767,7 +1767,7 @@ watcher request channel.</p>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#DirectoryWatcher'>DirectoryWatcher</a>&gt;</code>
+                <code>server_end:<a class='link' href='#DirectoryWatcher'>DirectoryWatcher</a></code>
             </td>
         </tr>
 </table>
@@ -1918,7 +1918,7 @@ on the successfully created node.</p>
         <tr>
             <td><code>connection</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Symlink'>Symlink</a>&gt;?</code>
+                <code>server_end:<a class='link' href='#Symlink'>Symlink</a>?</code>
             </td>
         </tr>
 </table>
@@ -2057,7 +2057,7 @@ the associated value.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ExtendedAttributeIterator'>ExtendedAttributeIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ExtendedAttributeIterator'>ExtendedAttributeIterator</a></code>
             </td>
         </tr>
 </table>
@@ -2319,7 +2319,7 @@ directory must have also have the <a class='link' href='#Rights.CONNECT'>Rights.
         <tr>
             <td><code>object_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Node'>Node</a></code>
             </td>
         </tr>
 </table>
@@ -2683,7 +2683,7 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
         <tr>
             <td><code>object</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Node'>Node</a></code>
             </td>
         </tr>
 </table>
@@ -3064,7 +3064,7 @@ the associated value.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ExtendedAttributeIterator'>ExtendedAttributeIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ExtendedAttributeIterator'>ExtendedAttributeIterator</a></code>
             </td>
         </tr>
 </table>
@@ -3331,7 +3331,7 @@ read access without actually reading anything, and return an empty
         <tr>
             <td><code>object_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Node'>Node</a></code>
             </td>
         </tr>
 </table>
@@ -3814,7 +3814,7 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
         <tr>
             <td><code>object</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Node'>Node</a></code>
             </td>
         </tr>
 </table>
@@ -4030,7 +4030,7 @@ the associated value.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ExtendedAttributeIterator'>ExtendedAttributeIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ExtendedAttributeIterator'>ExtendedAttributeIterator</a></code>
             </td>
         </tr>
 </table>
@@ -4200,7 +4200,7 @@ an optimization to avoid an additional round trip.</p>
         <tr>
             <td><code>object_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Node'>Node</a></code>
             </td>
         </tr>
 </table>
@@ -4435,7 +4435,7 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
         <tr>
             <td><code>object</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Node'>Node</a></code>
             </td>
         </tr>
 </table>
@@ -4790,7 +4790,7 @@ the associated value.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ExtendedAttributeIterator'>ExtendedAttributeIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ExtendedAttributeIterator'>ExtendedAttributeIterator</a></code>
             </td>
         </tr>
 </table>
@@ -4903,7 +4903,7 @@ an optimization to avoid an additional round trip.</p>
         <tr>
             <td><code>object_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Node'>Node</a></code>
             </td>
         </tr>
 </table>
@@ -5071,7 +5071,7 @@ Exceeding those rights causes an access denied error to be transmitted in the
         <tr>
             <td><code>object</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Node'>Node</a></code>
             </td>
         </tr>
 </table>
@@ -5167,7 +5167,7 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
         <tr>
             <td><code>object</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Node'>Node</a></code>
             </td>
         </tr>
 </table>
@@ -5454,7 +5454,7 @@ the associated value.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ExtendedAttributeIterator'>ExtendedAttributeIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ExtendedAttributeIterator'>ExtendedAttributeIterator</a></code>
             </td>
         </tr>
 </table>
@@ -5624,7 +5624,7 @@ an optimization to avoid an additional round trip.</p>
         <tr>
             <td><code>object_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Node'>Node</a></code>
             </td>
         </tr>
 </table>

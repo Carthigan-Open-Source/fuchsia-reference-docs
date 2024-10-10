@@ -167,7 +167,7 @@ driver hosts.</p>
         <tr>
             <td><code>suspend_cb</code></td>
             <td>
-                <code><a class='link' href='#SysSuspend'>SysSuspend</a></code>
+                <code>client_end:<a class='link' href='#SysSuspend'>SysSuspend</a></code>
             </td>
         </tr>
 </table>

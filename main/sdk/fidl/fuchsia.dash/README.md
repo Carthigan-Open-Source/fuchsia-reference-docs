@@ -32,7 +32,7 @@ stdio PTY.</p>
         <tr>
             <td><code>pty</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.hardware.pty/'>fuchsia.hardware.pty</a>/<a class='link' href='../fuchsia.hardware.pty/#Device'>Device</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.hardware.pty/'>fuchsia.hardware.pty</a>/<a class='link' href='../fuchsia.hardware.pty/#Device'>Device</a></code>
             </td>
         </tr>
         <tr>

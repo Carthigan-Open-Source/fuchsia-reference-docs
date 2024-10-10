@@ -173,7 +173,7 @@ filters that matched and were later successfully attached.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#AttachedProcessIterator'>AttachedProcessIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#AttachedProcessIterator'>AttachedProcessIterator</a></code>
             </td>
         </tr>
 </table>
@@ -201,7 +201,7 @@ iterator.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#MinidumpIterator'>MinidumpIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#MinidumpIterator'>MinidumpIterator</a></code>
             </td>
         </tr>
 </table>
@@ -248,7 +248,7 @@ which could be interrupted by other system processes, see
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ProcessInfoIterator'>ProcessInfoIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ProcessInfoIterator'>ProcessInfoIterator</a></code>
             </td>
         </tr>
 </table>
@@ -306,7 +306,7 @@ crashing.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#AgentIterator'>AgentIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#AgentIterator'>AgentIterator</a></code>
             </td>
         </tr>
 </table>
@@ -328,7 +328,7 @@ completed.</p>
         <tr>
             <td><code>agent</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#DebugAgent'>DebugAgent</a>&gt;</code>
+                <code>server_end:<a class='link' href='#DebugAgent'>DebugAgent</a></code>
             </td>
         </tr>
 </table>
@@ -447,7 +447,7 @@ will be iterated before another process's threads.</p>
         <tr id="Agent.client_end">
             <td><code>client_end</code></td>
             <td>
-                <code><a class='link' href='#DebugAgent'>DebugAgent</a></code>
+                <code>client_end:<a class='link' href='#DebugAgent'>DebugAgent</a></code>
             </td>
             <td></td>
             <td>No default</td>

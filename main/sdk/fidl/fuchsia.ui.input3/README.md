@@ -154,7 +154,7 @@ connection to the <code>Keyboard</code> protocol will terminate <code>KeyboardLi
         <tr>
             <td><code>listener</code></td>
             <td>
-                <code><a class='link' href='#KeyboardListener'>KeyboardListener</a></code>
+                <code>client_end:<a class='link' href='#KeyboardListener'>KeyboardListener</a></code>
             </td>
         </tr>
 </table>

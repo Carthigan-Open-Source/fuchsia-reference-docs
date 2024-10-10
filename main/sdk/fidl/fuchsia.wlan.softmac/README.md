@@ -631,7 +631,7 @@ a successful call to <code>WlanSoftmac.Start</code>.</p>
         <tr>
             <td><code>ifc</code></td>
             <td>
-                <code><a class='link' href='#WlanSoftmacIfc'>WlanSoftmacIfc</a></code>
+                <code>client_end:<a class='link' href='#WlanSoftmacIfc'>WlanSoftmacIfc</a></code>
             </td>
         </tr>
 </table>
@@ -1862,7 +1862,7 @@ a successful call to <code>WlanSoftmacBridge.Start</code>.</p>
         <tr>
             <td><code>ifc_bridge</code></td>
             <td>
-                <code><a class='link' href='#WlanSoftmacIfcBridge'>WlanSoftmacIfcBridge</a></code>
+                <code>client_end:<a class='link' href='#WlanSoftmacIfcBridge'>WlanSoftmacIfcBridge</a></code>
             </td>
         </tr>
         <tr>

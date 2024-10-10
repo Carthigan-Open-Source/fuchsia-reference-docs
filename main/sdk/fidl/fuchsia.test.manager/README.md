@@ -87,7 +87,7 @@ after running all the tests.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#DebugDataIterator'>DebugDataIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#DebugDataIterator'>DebugDataIterator</a></code>
             </td>
         </tr>
 </table>
@@ -117,7 +117,7 @@ after running all the tests.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#CaseIterator'>CaseIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#CaseIterator'>CaseIterator</a></code>
             </td>
         </tr>
 </table>
@@ -154,7 +154,7 @@ after running all the tests.</p>
         <tr>
             <td><code>realm</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Realm'>Realm</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Realm'>Realm</a></code>
             </td>
         </tr>
         <tr>
@@ -172,7 +172,7 @@ after running all the tests.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#CaseIterator'>CaseIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#CaseIterator'>CaseIterator</a></code>
             </td>
         </tr>
 </table>
@@ -225,7 +225,7 @@ controller is also used to control the execution of the test suite.</p>
         <tr>
             <td><code>controller</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#SuiteController'>SuiteController</a>&gt;</code>
+                <code>server_end:<a class='link' href='#SuiteController'>SuiteController</a></code>
             </td>
         </tr>
 </table>
@@ -248,7 +248,7 @@ of the test suite.</p>
         <tr>
             <td><code>realm</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Realm'>Realm</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Realm'>Realm</a></code>
             </td>
         </tr>
         <tr>
@@ -278,7 +278,7 @@ of the test suite.</p>
         <tr>
             <td><code>controller</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#SuiteController'>SuiteController</a>&gt;</code>
+                <code>server_end:<a class='link' href='#SuiteController'>SuiteController</a></code>
             </td>
         </tr>
 </table>
@@ -299,7 +299,7 @@ channel once it is done.</p>
         <tr>
             <td><code>controller</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#RunController'>RunController</a>&gt;</code>
+                <code>server_end:<a class='link' href='#RunController'>RunController</a></code>
             </td>
         </tr>
 </table>
@@ -500,7 +500,7 @@ vector to indicate there will be no further events.</p>
         <tr>
             <td><code>controller</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#SuiteController'>SuiteController</a>&gt;</code>
+                <code>server_end:<a class='link' href='#SuiteController'>SuiteController</a></code>
             </td>
         </tr>
 </table>
@@ -537,7 +537,7 @@ vector to indicate there will be no further events.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#TestCaseIterator'>TestCaseIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#TestCaseIterator'>TestCaseIterator</a></code>
             </td>
         </tr>
 </table>
@@ -707,7 +707,7 @@ is possible to clone and open new channels to the same directory.</p>
         <tr id="DirectoryAndToken.directory">
             <td><code>directory</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p><code>Directory</code> channel providing access to the directory. This channel should not be used
 after <code>release_fence</code> is closed.</p>
@@ -1300,7 +1300,7 @@ for details.</p>
 <td><h3 id="RealmOptions.realm" class="add-link hide-from-toc">1</h3></td>
             <td><code>realm</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Realm'>Realm</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Realm'>Realm</a></code>
             </td>
             <td><p>The realm which contains the collection in which to launch the test. This field is required.</p>
 </td>
@@ -1895,7 +1895,7 @@ iterator or socket.</p>
 <td><h3 id="Artifact.debug_data" class="add-link hide-from-toc">5</h3></td>
             <td><code>debug_data</code></td>
             <td>
-                <code><a class='link' href='#DebugDataIterator'>DebugDataIterator</a></code>
+                <code>client_end:<a class='link' href='#DebugDataIterator'>DebugDataIterator</a></code>
             </td>
             <td><p>The artifacts are debug data delivered using a <code>DebugDataIterator</code> channel.</p>
 </td>
@@ -2015,7 +2015,7 @@ is always the last event for a given test case.</p>
 <td><h3 id="LogsIterator.batch" class="add-link hide-from-toc">2</h3></td>
             <td><code>batch</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#BatchIterator'>BatchIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#BatchIterator'>BatchIterator</a></code>
             </td>
             <td><p>Server end of the iterator, when this protocol is used by Fuchsia clients.</p>
 </td>
@@ -2269,7 +2269,7 @@ event.</p>
 <td><h3 id="Syslog.batch" class="add-link hide-from-toc">2</h3></td>
             <td><code>batch</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#BatchIterator'>BatchIterator</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#BatchIterator'>BatchIterator</a></code>
             </td>
             <td><p>Client end of the iterator used by Fuchsia clients.</p>
 </td>

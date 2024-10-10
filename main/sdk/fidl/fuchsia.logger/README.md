@@ -27,7 +27,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
         <tr>
             <td><code>log_listener</code></td>
             <td>
-                <code><a class='link' href='#LogListenerSafe'>LogListenerSafe</a></code>
+                <code>client_end:<a class='link' href='#LogListenerSafe'>LogListenerSafe</a></code>
             </td>
         </tr>
         <tr>
@@ -54,7 +54,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
         <tr>
             <td><code>log_listener</code></td>
             <td>
-                <code><a class='link' href='#LogListenerSafe'>LogListenerSafe</a></code>
+                <code>client_end:<a class='link' href='#LogListenerSafe'>LogListenerSafe</a></code>
             </td>
         </tr>
         <tr>
@@ -80,7 +80,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
         <tr>
             <td><code>log_listener</code></td>
             <td>
-                <code><a class='link' href='#LogListenerSafe'>LogListenerSafe</a></code>
+                <code>client_end:<a class='link' href='#LogListenerSafe'>LogListenerSafe</a></code>
             </td>
         </tr>
         <tr>

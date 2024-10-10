@@ -144,7 +144,7 @@ This call will be responded to before the protocol is closed on the server side.
         <tr>
             <td><code>controller</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#AudioOffloadController'>AudioOffloadController</a>&gt;</code>
+                <code>server_end:<a class='link' href='#AudioOffloadController'>AudioOffloadController</a></code>
             </td>
         </tr>
 </table>
@@ -1334,7 +1334,7 @@ Always present.</p>
 <td><h3 id="Channel.ext_direction" class="add-link hide-from-toc">4</h3></td>
             <td><code>ext_direction</code></td>
             <td>
-                <code><a class='link' href='#AudioDirectionExt'>AudioDirectionExt</a></code>
+                <code>client_end:<a class='link' href='#AudioDirectionExt'>AudioDirectionExt</a></code>
             </td>
             <td><p>Audio Direction priority extension. See <code>AudioDirectionExt</code>.
 Present only if supported.</p>
@@ -1352,7 +1352,7 @@ Present only if supported.</p>
 <td><h3 id="Channel.ext_l2cap" class="add-link hide-from-toc">6</h3></td>
             <td><code>ext_l2cap</code></td>
             <td>
-                <code><a class='link' href='#L2capParametersExt'>L2capParametersExt</a></code>
+                <code>client_end:<a class='link' href='#L2capParametersExt'>L2capParametersExt</a></code>
             </td>
             <td><p>L2CAP parameter extension. See <code>L2capParametersExt</code>.
 Always present for L2CAP Channels, never present for other Channels.</p>
@@ -1362,7 +1362,7 @@ Always present for L2CAP Channels, never present for other Channels.</p>
 <td><h3 id="Channel.ext_audio_offload" class="add-link hide-from-toc">7</h3></td>
             <td><code>ext_audio_offload</code></td>
             <td>
-                <code><a class='link' href='#AudioOffloadExt'>AudioOffloadExt</a></code>
+                <code>client_end:<a class='link' href='#AudioOffloadExt'>AudioOffloadExt</a></code>
             </td>
             <td><p>Audio offload extension. See <code>AudioOffloadExt</code>.
 Present only if supported.</p>
@@ -1372,7 +1372,7 @@ Present only if supported.</p>
 <td><h3 id="Channel.connection" class="add-link hide-from-toc">8</h3></td>
             <td><code>connection</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Channel'>Channel</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Channel'>Channel</a></code>
             </td>
             <td><p>Protocol for sending/receiving SDUs on the channel.
 If present, closing this and <code>socket</code> will close the channel.</p>
@@ -1478,7 +1478,7 @@ Required.</p>
 <td><h3 id="ProfileAdvertiseRequest.receiver" class="add-link hide-from-toc">2</h3></td>
             <td><code>receiver</code></td>
             <td>
-                <code><a class='link' href='#ConnectionReceiver'>ConnectionReceiver</a></code>
+                <code>client_end:<a class='link' href='#ConnectionReceiver'>ConnectionReceiver</a></code>
             </td>
             <td><p>Receives connections made to the advertised services.
 Required.</p>
@@ -1534,7 +1534,7 @@ Optional. See <code>ChannelParameters</code> for defaults.</p>
 <td><h3 id="ProfileConnectScoRequest.connection" class="add-link hide-from-toc">4</h3></td>
             <td><code>connection</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ScoConnection'>ScoConnection</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ScoConnection'>ScoConnection</a></code>
             </td>
             <td><p>Required.</p>
 </td>
@@ -1608,7 +1608,7 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
 <td><h3 id="ProfileSearchRequest.results" class="add-link hide-from-toc">3</h3></td>
             <td><code>results</code></td>
             <td>
-                <code><a class='link' href='#SearchResults'>SearchResults</a></code>
+                <code>client_end:<a class='link' href='#SearchResults'>SearchResults</a></code>
             </td>
             <td><p>Required.</p>
 </td>

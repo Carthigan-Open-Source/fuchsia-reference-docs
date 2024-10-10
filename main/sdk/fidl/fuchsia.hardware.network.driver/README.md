@@ -192,7 +192,7 @@ order as long as <a class='link' href='#MAX_PORTS'>MAX_PORTS</a> is not exceeded
         <tr>
             <td><code>port</code></td>
             <td>
-                <code><a class='link' href='#NetworkPort'>NetworkPort</a></code>
+                <code>client_end:<a class='link' href='#NetworkPort'>NetworkPort</a></code>
             </td>
         </tr>
 </table>
@@ -414,7 +414,7 @@ cause the device to unbind.</li>
         <tr>
             <td><code>iface</code></td>
             <td>
-                <code><a class='link' href='#NetworkDeviceIfc'>NetworkDeviceIfc</a></code>
+                <code>client_end:<a class='link' href='#NetworkDeviceIfc'>NetworkDeviceIfc</a></code>
             </td>
         </tr>
 </table>
@@ -688,7 +688,7 @@ be null.</p>
         <tr>
             <td><code>mac_ifc</code></td>
             <td>
-                <code><a class='link' href='#MacAddr'>MacAddr</a>?</code>
+                <code>client_end:<a class='link' href='#MacAddr'>MacAddr</a>?</code>
             </td>
         </tr>
 </table>

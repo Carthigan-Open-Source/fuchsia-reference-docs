@@ -75,7 +75,7 @@ to the <code>LoaderClient</code>.</p>
         <tr>
             <td><code>client</code></td>
             <td>
-                <code><a class='link' href='#LoaderClient'>LoaderClient</a></code>
+                <code>client_end:<a class='link' href='#LoaderClient'>LoaderClient</a></code>
             </td>
         </tr>
 </table>

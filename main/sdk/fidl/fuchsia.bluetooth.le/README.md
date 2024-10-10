@@ -53,7 +53,7 @@ connection and resume advertising (for flow control).</li>
         <tr>
             <td><code>connection</code></td>
             <td>
-                <code><a class='link' href='#Connection'>Connection</a></code>
+                <code>client_end:<a class='link' href='#Connection'>Connection</a></code>
             </td>
         </tr>
 </table>
@@ -132,7 +132,7 @@ connection.</p>
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Connection'>Connection</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Connection'>Connection</a></code>
             </td>
         </tr>
 </table>
@@ -167,7 +167,7 @@ indicate an error.</p>
         <tr>
             <td><code>gatt_client</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.bluetooth.gatt/'>fuchsia.bluetooth.gatt</a>/<a class='link' href='../fuchsia.bluetooth.gatt/#Client'>Client</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.bluetooth.gatt/'>fuchsia.bluetooth.gatt</a>/<a class='link' href='../fuchsia.bluetooth.gatt/#Client'>Client</a></code>
             </td>
         </tr>
 </table>
@@ -427,7 +427,7 @@ started.</li>
         <tr>
             <td><code>result_watcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ScanResultWatcher'>ScanResultWatcher</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ScanResultWatcher'>ScanResultWatcher</a></code>
             </td>
         </tr>
 </table>
@@ -508,7 +508,7 @@ reuse the PSM that was previously assigned for this instance.</p>
         <tr>
             <td><code>channel</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Channel'>Channel</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Channel'>Channel</a></code>
             </td>
         </tr>
 </table>
@@ -723,7 +723,7 @@ protocol. The existing Client should be used.</li>
         <tr>
             <td><code>client</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.bluetooth.gatt2/'>fuchsia.bluetooth.gatt2</a>/<a class='link' href='../fuchsia.bluetooth.gatt2/#Client'>Client</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.bluetooth.gatt2/'>fuchsia.bluetooth.gatt2</a>/<a class='link' href='../fuchsia.bluetooth.gatt2/#Client'>Client</a></code>
             </td>
         </tr>
 </table>
@@ -870,7 +870,7 @@ recommended before calling <code>Advertise</code> again.</li>
         <tr>
             <td><code>advertised_peripheral</code></td>
             <td>
-                <code><a class='link' href='#AdvertisedPeripheral'>AdvertisedPeripheral</a></code>
+                <code>client_end:<a class='link' href='#AdvertisedPeripheral'>AdvertisedPeripheral</a></code>
             </td>
         </tr>
 </table>
@@ -956,7 +956,7 @@ indicate that the connection to the peer has been lost.</p>
         <tr>
             <td><code>connection</code></td>
             <td>
-                <code><a class='link' href='#Connection'>Connection</a></code>
+                <code>client_end:<a class='link' href='#Connection'>Connection</a></code>
             </td>
         </tr>
 </table>
@@ -999,7 +999,7 @@ initiated. In this case the <code>handle</code> will be closed.</li>
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#AdvertisingHandle'>AdvertisingHandle</a>&gt;</code>
+                <code>server_end:<a class='link' href='#AdvertisingHandle'>AdvertisingHandle</a></code>
             </td>
         </tr>
 </table>
@@ -1076,7 +1076,7 @@ recommended before calling <code>Advertise</code> again.</li>
         <tr>
             <td><code>advertised_peripheral</code></td>
             <td>
-                <code><a class='link' href='#AdvertisedPeripheral'>AdvertisedPeripheral</a></code>
+                <code>client_end:<a class='link' href='#AdvertisedPeripheral'>AdvertisedPeripheral</a></code>
             </td>
         </tr>
 </table>
@@ -1162,7 +1162,7 @@ indicate that the connection to the peer has been lost.</p>
         <tr>
             <td><code>connection</code></td>
             <td>
-                <code><a class='link' href='#Connection'>Connection</a></code>
+                <code>client_end:<a class='link' href='#Connection'>Connection</a></code>
             </td>
         </tr>
 </table>
@@ -1205,7 +1205,7 @@ initiated. In this case the <code>handle</code> will be closed.</li>
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#AdvertisingHandle'>AdvertisingHandle</a>&gt;</code>
+                <code>server_end:<a class='link' href='#AdvertisingHandle'>AdvertisingHandle</a></code>
             </td>
         </tr>
 </table>
@@ -2002,7 +2002,7 @@ is enabled in the system.</p>
 <td><h3 id="ChannelListenerRegistryListenL2capRequest.listener" class="add-link hide-from-toc">2</h3></td>
             <td><code>listener</code></td>
             <td>
-                <code><a class='link' href='#ChannelListener'>ChannelListener</a></code>
+                <code>client_end:<a class='link' href='#ChannelListener'>ChannelListener</a></code>
             </td>
             <td><p>The channel listener protocol to open.</p>
 </td>
@@ -2239,7 +2239,7 @@ Always provided on success.</p>
 <td><h3 id="ConnectionAcceptCisRequest.connection_stream" class="add-link hide-from-toc">3</h3></td>
             <td><code>connection_stream</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#IsochronousStream'>IsochronousStream</a>&gt;</code>
+                <code>server_end:<a class='link' href='#IsochronousStream'>IsochronousStream</a></code>
             </td>
             <td><p>When the stream is established, the server will invoke
 IsochronousStream::OnCisEstablished() on this channel. Required.</p>
@@ -2270,7 +2270,7 @@ the same CIG/CIS parameters.</p>
 <td><h3 id="ConnectionConnectL2capRequest.channel" class="add-link hide-from-toc">2</h3></td>
             <td><code>channel</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Channel'>Channel</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Channel'>Channel</a></code>
             </td>
             <td><p>The channel protocol to open.</p>
 </td>

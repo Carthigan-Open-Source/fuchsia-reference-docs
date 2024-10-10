@@ -359,7 +359,7 @@ resolution <code>Context</code>.</p>
 <td><h3 id="Package.directory" class="add-link hide-from-toc">2</h3></td>
             <td><code>directory</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>The package's content directory.</p>
 </td>

@@ -270,7 +270,7 @@ impending reboot and allow it the chance to respond.</p>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code><a class='link' href='#RebootMethodsWatcher'>RebootMethodsWatcher</a></code>
+                <code>client_end:<a class='link' href='#RebootMethodsWatcher'>RebootMethodsWatcher</a></code>
             </td>
         </tr>
 </table>
@@ -300,7 +300,7 @@ watcher of an impending reboot and allow it the chance to respond.</p>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code><a class='link' href='#RebootMethodsWatcher'>RebootMethodsWatcher</a></code>
+                <code>client_end:<a class='link' href='#RebootMethodsWatcher'>RebootMethodsWatcher</a></code>
             </td>
         </tr>
 </table>

@@ -42,7 +42,7 @@ more than 2 outstanding requests.</p>
         <tr>
             <td><code>monitor</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Monitor'>Monitor</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Monitor'>Monitor</a></code>
             </td>
         </tr>
 </table>
@@ -176,7 +176,7 @@ The <a class='link' href='#Monitor'>Monitor</a>, if provided, will not receive a
         <tr>
             <td><code>monitor</code></td>
             <td>
-                <code><a class='link' href='#Monitor'>Monitor</a>?</code>
+                <code>client_end:<a class='link' href='#Monitor'>Monitor</a>?</code>
             </td>
         </tr>
 </table>
@@ -213,7 +213,7 @@ as update attempts start.</li>
         <tr>
             <td><code>attempts_monitor</code></td>
             <td>
-                <code><a class='link' href='#AttemptsMonitor'>AttemptsMonitor</a></code>
+                <code>client_end:<a class='link' href='#AttemptsMonitor'>AttemptsMonitor</a></code>
             </td>
         </tr>
 </table>

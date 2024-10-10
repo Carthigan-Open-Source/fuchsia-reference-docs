@@ -120,7 +120,7 @@ updates about wlan access point operation.</p>
         <tr>
             <td><code>updates</code></td>
             <td>
-                <code><a class='link' href='#AccessPointStateUpdates'>AccessPointStateUpdates</a></code>
+                <code>client_end:<a class='link' href='#AccessPointStateUpdates'>AccessPointStateUpdates</a></code>
             </td>
         </tr>
 </table>
@@ -154,13 +154,13 @@ will result in the new caller's provided channel being closed.</p>
         <tr>
             <td><code>requests</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#AccessPointController'>AccessPointController</a>&gt;</code>
+                <code>server_end:<a class='link' href='#AccessPointController'>AccessPointController</a></code>
             </td>
         </tr>
         <tr>
             <td><code>updates</code></td>
             <td>
-                <code><a class='link' href='#AccessPointStateUpdates'>AccessPointStateUpdates</a></code>
+                <code>client_end:<a class='link' href='#AccessPointStateUpdates'>AccessPointStateUpdates</a></code>
             </td>
         </tr>
 </table>
@@ -259,7 +259,7 @@ with scanning and connecting via network selection.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#NetworkConfigIterator'>NetworkConfigIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#NetworkConfigIterator'>NetworkConfigIterator</a></code>
             </td>
         </tr>
 </table>
@@ -351,7 +351,7 @@ to be performed.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ScanResultIterator'>ScanResultIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ScanResultIterator'>ScanResultIterator</a></code>
             </td>
         </tr>
 </table>
@@ -432,7 +432,7 @@ updates about wlan operation.</p>
         <tr>
             <td><code>updates</code></td>
             <td>
-                <code><a class='link' href='#ClientStateUpdates'>ClientStateUpdates</a></code>
+                <code>client_end:<a class='link' href='#ClientStateUpdates'>ClientStateUpdates</a></code>
             </td>
         </tr>
 </table>
@@ -466,13 +466,13 @@ will result in the new caller's provided channel being closed.</p>
         <tr>
             <td><code>requests</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ClientController'>ClientController</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ClientController'>ClientController</a></code>
             </td>
         </tr>
         <tr>
             <td><code>updates</code></td>
             <td>
-                <code><a class='link' href='#ClientStateUpdates'>ClientStateUpdates</a></code>
+                <code>client_end:<a class='link' href='#ClientStateUpdates'>ClientStateUpdates</a></code>
             </td>
         </tr>
 </table>

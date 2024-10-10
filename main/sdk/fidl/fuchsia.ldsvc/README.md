@@ -29,7 +29,7 @@ interpretation of names, paths, and configurations.</p>
         <tr>
             <td><code>loader</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Loader'>Loader</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Loader'>Loader</a></code>
             </td>
         </tr>
 </table>

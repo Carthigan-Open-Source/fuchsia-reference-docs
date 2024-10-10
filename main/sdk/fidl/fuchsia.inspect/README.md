@@ -162,7 +162,7 @@ ListChildNames and OpenChild.</p>
         <tr>
             <td><code>tree_iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#TreeNameIterator'>TreeNameIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#TreeNameIterator'>TreeNameIterator</a></code>
             </td>
         </tr>
 </table>
@@ -188,7 +188,7 @@ ListChildNames and OpenChild.</p>
         <tr>
             <td><code>tree</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Tree'>Tree</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Tree'>Tree</a></code>
             </td>
         </tr>
 </table>
@@ -332,7 +332,7 @@ token isn't associated with any VMO the response will be empty.</p>
 <td><h3 id="InspectSinkFetchEscrowRequest.tree" class="add-link hide-from-toc">2</h3></td>
             <td><code>tree</code></td>
             <td>
-                <code><a class='link' href='#Tree'>Tree</a></code>
+                <code>client_end:<a class='link' href='#Tree'>Tree</a></code>
             </td>
             <td><p>A handle that the server can use to continue reading data associated
 with this VMO. The previous name that the component had given to
@@ -356,7 +356,7 @@ component fetches the VMO and publishes a tree for it.</p>
 <td><h3 id="InspectSinkPublishRequest.tree" class="add-link hide-from-toc">1</h3></td>
             <td><code>tree</code></td>
             <td>
-                <code><a class='link' href='#Tree'>Tree</a></code>
+                <code>client_end:<a class='link' href='#Tree'>Tree</a></code>
             </td>
             <td><p>The Tree that the server will use to fetch Inspect data.</p>
 <p>The connection will be closed if this isn't provided.</p>

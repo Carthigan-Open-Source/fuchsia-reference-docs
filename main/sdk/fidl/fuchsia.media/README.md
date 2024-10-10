@@ -80,7 +80,7 @@ device based on value passed for the loopback flag.</p>
         <tr>
             <td><code>audio_capturer_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#AudioCapturer'>AudioCapturer</a>&gt;</code>
+                <code>server_end:<a class='link' href='#AudioCapturer'>AudioCapturer</a></code>
             </td>
         </tr>
         <tr>
@@ -104,7 +104,7 @@ device based on value passed for the loopback flag.</p>
         <tr>
             <td><code>audio_renderer_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#AudioRenderer'>AudioRenderer</a>&gt;</code>
+                <code>server_end:<a class='link' href='#AudioRenderer'>AudioRenderer</a></code>
             </td>
         </tr>
 </table>
@@ -340,7 +340,7 @@ invoked, otherwise the service will close the connection.</p>
         <tr>
             <td><code>gain_control_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#GainControl'>GainControl</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#GainControl'>GainControl</a></code>
             </td>
         </tr>
 </table>
@@ -677,7 +677,7 @@ that may be used by the client if explicit synchronization is needed.</p>
         <tr>
             <td><code>volume_control_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a></code>
             </td>
         </tr>
 </table>
@@ -722,7 +722,7 @@ the second stream sink is used, and so on.</p>
         <tr>
             <td><code>stream_sink_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#StreamSink'>StreamSink</a>&gt;</code>
+                <code>server_end:<a class='link' href='#StreamSink'>StreamSink</a></code>
             </td>
         </tr>
 </table>
@@ -870,7 +870,7 @@ and thereafter with respect to the previously-reported status value.</p>
         <tr>
             <td><code>volume_control</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a></code>
             </td>
         </tr>
 </table>
@@ -897,7 +897,7 @@ device based on value passed for the loopback flag.</p>
         <tr>
             <td><code>audio_in_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#AudioCapturer'>AudioCapturer</a>&gt;</code>
+                <code>server_end:<a class='link' href='#AudioCapturer'>AudioCapturer</a></code>
             </td>
         </tr>
 </table>
@@ -935,7 +935,7 @@ can be created.</p>
         <tr>
             <td><code>audio_capturer_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#AudioCapturer'>AudioCapturer</a>&gt;</code>
+                <code>server_end:<a class='link' href='#AudioCapturer'>AudioCapturer</a></code>
             </td>
         </tr>
 </table>
@@ -954,7 +954,7 @@ can be created.</p>
         <tr>
             <td><code>audio_out_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#AudioRenderer'>AudioRenderer</a>&gt;</code>
+                <code>server_end:<a class='link' href='#AudioRenderer'>AudioRenderer</a></code>
             </td>
         </tr>
 </table>
@@ -1198,7 +1198,7 @@ render usages is set to Unity (0 db).</p>
         <tr>
             <td><code>channel</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.hardware.audio/'>fuchsia.hardware.audio</a>/<a class='link' href='../fuchsia.hardware.audio/#StreamConfig'>StreamConfig</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.hardware.audio/'>fuchsia.hardware.audio</a>/<a class='link' href='../fuchsia.hardware.audio/#StreamConfig'>StreamConfig</a></code>
             </td>
         </tr>
 </table>
@@ -1451,7 +1451,7 @@ invoked, otherwise the service will close the connection.</p>
         <tr>
             <td><code>gain_control_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#GainControl'>GainControl</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#GainControl'>GainControl</a></code>
             </td>
         </tr>
 </table>
@@ -2260,7 +2260,7 @@ for which audio is to be rendered.</p>
         <tr>
             <td><code>audio_consumer_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#AudioConsumer'>AudioConsumer</a>&gt;</code>
+                <code>server_end:<a class='link' href='#AudioConsumer'>AudioConsumer</a></code>
             </td>
         </tr>
 </table>
@@ -3573,7 +3573,7 @@ Audio submitted to such a consumer is always rendered locally.</p>
         <tr>
             <td><code>audio_consumer_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#AudioConsumer'>AudioConsumer</a>&gt;</code>
+                <code>server_end:<a class='link' href='#AudioConsumer'>AudioConsumer</a></code>
             </td>
         </tr>
 </table>
@@ -3657,7 +3657,7 @@ an id at runtime.</p>
         <tr>
             <td><code>usage_gain_listener</code></td>
             <td>
-                <code><a class='link' href='#UsageGainListener'>UsageGainListener</a></code>
+                <code>client_end:<a class='link' href='#UsageGainListener'>UsageGainListener</a></code>
             </td>
         </tr>
 </table>
@@ -3686,7 +3686,7 @@ an id at runtime.</p>
         <tr>
             <td><code>usage_watcher</code></td>
             <td>
-                <code><a class='link' href='#UsageWatcher'>UsageWatcher</a></code>
+                <code>client_end:<a class='link' href='#UsageWatcher'>UsageWatcher</a></code>
             </td>
         </tr>
 </table>
@@ -6425,7 +6425,7 @@ buffers again using the same buffer_constraints_version_ordinal.</p>
 <td><h3 id="StreamBufferPartialSettings.sysmem_token" class="add-link hide-from-toc">6</h3></td>
             <td><code>sysmem_token</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
@@ -6434,7 +6434,7 @@ buffers again using the same buffer_constraints_version_ordinal.</p>
 <td><h3 id="StreamBufferPartialSettings.sysmem2_token" class="add-link hide-from-toc">7</h3></td>
             <td><code>sysmem2_token</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
             <td><p>The client end of a BufferCollectionToken channel, which the
 StreamProcessor will use to deliver constraints to sysmem and learn of

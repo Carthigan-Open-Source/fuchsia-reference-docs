@@ -77,7 +77,7 @@ reason.</p>
         <tr>
             <td><code>service</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#RemoteService'>RemoteService</a>&gt;</code>
+                <code>server_end:<a class='link' href='#RemoteService'>RemoteService</a></code>
             </td>
         </tr>
 </table>
@@ -687,7 +687,7 @@ descriptor write error.</li>
         <tr>
             <td><code>notifier</code></td>
             <td>
-                <code><a class='link' href='#CharacteristicNotifier'>CharacteristicNotifier</a></code>
+                <code>client_end:<a class='link' href='#CharacteristicNotifier'>CharacteristicNotifier</a></code>
             </td>
         </tr>
 </table>
@@ -872,7 +872,7 @@ of a <code>LocalService</code>.</li>
         <tr>
             <td><code>service</code></td>
             <td>
-                <code><a class='link' href='#LocalService'>LocalService</a></code>
+                <code>client_end:<a class='link' href='#LocalService'>LocalService</a></code>
             </td>
         </tr>
 </table>

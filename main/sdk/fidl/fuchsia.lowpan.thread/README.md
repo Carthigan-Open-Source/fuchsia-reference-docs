@@ -47,7 +47,7 @@ does not support this protocol.</li>
         <tr>
             <td><code>server_end</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ThreadCapabilities'>ThreadCapabilities</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ThreadCapabilities'>ThreadCapabilities</a></code>
             </td>
         </tr>
 </table>
@@ -198,7 +198,7 @@ does not support this protocol.</li>
         <tr>
             <td><code>server_end</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Dataset'>Dataset</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Dataset'>Dataset</a></code>
             </td>
         </tr>
 </table>
@@ -301,7 +301,7 @@ does not support this protocol.</li>
         <tr>
             <td><code>server_end</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Feature'>Feature</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Feature'>Feature</a></code>
             </td>
         </tr>
 </table>
@@ -390,7 +390,7 @@ does not support this protocol.</li>
         <tr>
             <td><code>server_end</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Meshcop'>Meshcop</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Meshcop'>Meshcop</a></code>
             </td>
         </tr>
 </table>

@@ -133,7 +133,7 @@ interrupt in the controller. In-band interrupts can be re-enabled by calling
         <tr>
             <td><code>interrupt_cb</code></td>
             <td>
-                <code><a class='link' href='#InBandInterrupt'>InBandInterrupt</a></code>
+                <code>client_end:<a class='link' href='#InBandInterrupt'>InBandInterrupt</a></code>
             </td>
         </tr>
 </table>

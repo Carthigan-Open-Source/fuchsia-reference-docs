@@ -31,7 +31,7 @@
         <tr>
             <td><code>service</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#RemoteService'>RemoteService</a>&gt;</code>
+                <code>server_end:<a class='link' href='#RemoteService'>RemoteService</a></code>
             </td>
         </tr>
 </table>
@@ -911,13 +911,13 @@ that can be used to unregister the service.</p>
         <tr>
             <td><code>delegate</code></td>
             <td>
-                <code><a class='link' href='#LocalServiceDelegate'>LocalServiceDelegate</a></code>
+                <code>client_end:<a class='link' href='#LocalServiceDelegate'>LocalServiceDelegate</a></code>
             </td>
         </tr>
         <tr>
             <td><code>service</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#LocalService'>LocalService</a>&gt;</code>
+                <code>server_end:<a class='link' href='#LocalService'>LocalService</a></code>
             </td>
         </tr>
 </table>

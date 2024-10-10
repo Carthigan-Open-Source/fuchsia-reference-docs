@@ -25,7 +25,7 @@
         <tr>
             <td><code>server</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.hardware.gpio/'>fuchsia.hardware.gpio</a>/<a class='link' href='../fuchsia.hardware.gpio/#Gpio'>Gpio</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.hardware.gpio/'>fuchsia.hardware.gpio</a>/<a class='link' href='../fuchsia.hardware.gpio/#Gpio'>Gpio</a></code>
             </td>
         </tr>
 </table>
@@ -55,7 +55,7 @@
         <tr>
             <td><code>server</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Pin'>Pin</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Pin'>Pin</a></code>
             </td>
         </tr>
 </table>

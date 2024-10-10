@@ -37,7 +37,7 @@ improved clarity.</p>
         <tr>
             <td><code>protocol</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#SignalProcessing'>SignalProcessing</a>&gt;</code>
+                <code>server_end:<a class='link' href='#SignalProcessing'>SignalProcessing</a></code>
             </td>
         </tr>
 </table>

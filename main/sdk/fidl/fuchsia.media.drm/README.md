@@ -104,7 +104,7 @@ the server should close the <code>cdm</code>.</p>
         <tr>
             <td><code>cdm</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a></code>
             </td>
         </tr>
 </table>
@@ -209,7 +209,7 @@ the active sessions for this <a class='link' href='#ContentDecryptionModule'>Con
         <tr>
             <td><code>decryptor</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a></code>
             </td>
         </tr>
 </table>
@@ -249,7 +249,7 @@ session later (if persistent).</li>
         <tr>
             <td><code>license_session</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#LicenseSession'>LicenseSession</a>&gt;</code>
+                <code>server_end:<a class='link' href='#LicenseSession'>LicenseSession</a></code>
             </td>
         </tr>
 </table>
@@ -368,7 +368,7 @@ loaded from storage.</li>
         <tr>
             <td><code>license_session</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#LicenseSession'>LicenseSession</a>&gt;</code>
+                <code>server_end:<a class='link' href='#LicenseSession'>LicenseSession</a></code>
             </td>
         </tr>
 </table>
@@ -525,7 +525,7 @@ the server should close the <code>cdm</code>.</p>
         <tr>
             <td><code>cdm</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a></code>
             </td>
         </tr>
 </table>
@@ -628,7 +628,7 @@ keys maintained by this <a class='link' href='#LicenseSession'>LicenseSession</a
         <tr>
             <td><code>decryptor</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a></code>
             </td>
         </tr>
 </table>
@@ -906,7 +906,7 @@ the server should close the <code>cdm</code>.</p>
         <tr>
             <td><code>cdm</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a></code>
             </td>
         </tr>
 </table>
@@ -1117,7 +1117,7 @@ the server should close the <code>cdm</code>.</p>
         <tr>
             <td><code>cdm</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
+                <code>server_end:<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a></code>
             </td>
         </tr>
 </table>
@@ -1535,7 +1535,7 @@ Type: <code>uint32</code>
 <td><h3 id="DataStoreParams.data_directory" class="add-link hide-from-toc">1</h3></td>
             <td><code>data_directory</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>Directory into which this data store should write persistent
 provisioning and licenses, or their proxy. This field is required.</p>
@@ -1555,7 +1555,7 @@ optional.</p>
 <td><h3 id="DataStoreParams.provisioning_fetcher" class="add-link hide-from-toc">3</h3></td>
             <td><code>provisioning_fetcher</code></td>
             <td>
-                <code><a class='link' href='#ProvisioningFetcher'>ProvisioningFetcher</a></code>
+                <code>client_end:<a class='link' href='#ProvisioningFetcher'>ProvisioningFetcher</a></code>
             </td>
             <td><p>The client endpoint of the <a class='link' href='#ProvisioningFetcher'>ProvisioningFetcher</a> to be used when this
 data store requires provisioning. If the DRM system requires data store

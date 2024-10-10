@@ -1759,7 +1759,7 @@ channels supported by this ChannelSet. Must contain at least one entry.</p>
 <td><h3 id="ControlCreateRingBufferRequest.ring_buffer_server" class="add-link hide-from-toc">3</h3></td>
             <td><code>ring_buffer_server</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#RingBuffer'>RingBuffer</a>&gt;</code>
+                <code>server_end:<a class='link' href='#RingBuffer'>RingBuffer</a></code>
             </td>
             <td><p>The server_end of the <code>RingBuffer</code> to be created.</p>
 <p>Required.</p>
@@ -1788,7 +1788,7 @@ channels supported by this ChannelSet. Must contain at least one entry.</p>
 <td><h3 id="ControlCreatorCreateRequest.control_server" class="add-link hide-from-toc">2</h3></td>
             <td><code>control_server</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Control'>Control</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Control'>Control</a></code>
             </td>
             <td><p>The server_end of the <code>Control</code> to be created.</p>
 <p>Required.</p>
@@ -2525,7 +2525,7 @@ For now, <code>AddDevice</code> only accepts a <code>codec_client</code>, <code>
 <td><h3 id="RegistryCreateObserverRequest.observer_server" class="add-link hide-from-toc">2</h3></td>
             <td><code>observer_server</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Observer'>Observer</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Observer'>Observer</a></code>
             </td>
             <td><p>The server end of the <code>Observer</code> that will be created.</p>
 <p>Required.</p>
@@ -2981,7 +2981,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 <td><h3 id="DriverClient.codec" class="add-link hide-from-toc">1</h3></td>
             <td><code>codec</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.hardware.audio/'>fuchsia.hardware.audio</a>/<a class='link' href='../fuchsia.hardware.audio/#Codec'>Codec</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.hardware.audio/'>fuchsia.hardware.audio</a>/<a class='link' href='../fuchsia.hardware.audio/#Codec'>Codec</a></code>
             </td>
             <td><p>Populated for drivers that use the <code>fuchsia_hardware_audio.Codec</code> interface.</p>
 </td>
@@ -2990,7 +2990,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 <td><h3 id="DriverClient.composite" class="add-link hide-from-toc">2</h3></td>
             <td><code>composite</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.hardware.audio/'>fuchsia.hardware.audio</a>/<a class='link' href='../fuchsia.hardware.audio/#Composite'>Composite</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.hardware.audio/'>fuchsia.hardware.audio</a>/<a class='link' href='../fuchsia.hardware.audio/#Composite'>Composite</a></code>
             </td>
             <td><p>Populated for drivers that use the <code>fuchsia_hardware_audio.Composite</code> interface.</p>
 </td>
@@ -2999,7 +2999,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 <td><h3 id="DriverClient.dai" class="add-link hide-from-toc">3</h3></td>
             <td><code>dai</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.hardware.audio/'>fuchsia.hardware.audio</a>/<a class='link' href='../fuchsia.hardware.audio/#Dai'>Dai</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.hardware.audio/'>fuchsia.hardware.audio</a>/<a class='link' href='../fuchsia.hardware.audio/#Dai'>Dai</a></code>
             </td>
             <td><p>Populated for drivers that use the <code>fuchsia_hardware_audio.Dai</code> interface.</p>
 </td>
@@ -3008,7 +3008,7 @@ this does not include the effects of <code>turn_on_delay</code> on streams.</p>
 <td><h3 id="DriverClient.stream_config" class="add-link hide-from-toc">4</h3></td>
             <td><code>stream_config</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.hardware.audio/'>fuchsia.hardware.audio</a>/<a class='link' href='../fuchsia.hardware.audio/#StreamConfig'>StreamConfig</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.hardware.audio/'>fuchsia.hardware.audio</a>/<a class='link' href='../fuchsia.hardware.audio/#StreamConfig'>StreamConfig</a></code>
             </td>
             <td><p>Populated for drivers that use the <code>fuchsia_hardware_audio.StreamConfig</code> interface.</p>
 </td>

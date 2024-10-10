@@ -108,7 +108,7 @@ CreateDecoder(params, decoder_request);</p>
         <tr>
             <td><code>decoder</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a></code>
             </td>
         </tr>
 </table>
@@ -141,7 +141,7 @@ will be selected, if any.</p>
         <tr>
             <td><code>encoder</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a></code>
             </td>
         </tr>
 </table>

@@ -1149,7 +1149,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 <td><h3 id="RegistryRegisterKeyboardAndGetDeviceInfoRequest.device" class="add-link hide-from-toc">1</h3></td>
             <td><code>device</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Keyboard'>Keyboard</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Keyboard'>Keyboard</a></code>
             </td>
             <td></td>
         </tr>
@@ -1183,7 +1183,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 <td><h3 id="RegistryRegisterKeyboardRequest.device" class="add-link hide-from-toc">1</h3></td>
             <td><code>device</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Keyboard'>Keyboard</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Keyboard'>Keyboard</a></code>
             </td>
             <td></td>
         </tr>
@@ -1200,7 +1200,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 <td><h3 id="RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoRequest.device" class="add-link hide-from-toc">1</h3></td>
             <td><code>device</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#MediaButtonsDevice'>MediaButtonsDevice</a>&gt;</code>
+                <code>server_end:<a class='link' href='#MediaButtonsDevice'>MediaButtonsDevice</a></code>
             </td>
             <td></td>
         </tr>
@@ -1234,7 +1234,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 <td><h3 id="RegistryRegisterMediaButtonsDeviceRequest.device" class="add-link hide-from-toc">1</h3></td>
             <td><code>device</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#MediaButtonsDevice'>MediaButtonsDevice</a>&gt;</code>
+                <code>server_end:<a class='link' href='#MediaButtonsDevice'>MediaButtonsDevice</a></code>
             </td>
             <td></td>
         </tr>
@@ -1251,7 +1251,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 <td><h3 id="RegistryRegisterMouseAndGetDeviceInfoRequest.device" class="add-link hide-from-toc">1</h3></td>
             <td><code>device</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Mouse'>Mouse</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Mouse'>Mouse</a></code>
             </td>
             <td></td>
         </tr>
@@ -1285,7 +1285,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 <td><h3 id="RegistryRegisterMouseRequest.device" class="add-link hide-from-toc">1</h3></td>
             <td><code>device</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Mouse'>Mouse</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Mouse'>Mouse</a></code>
             </td>
             <td></td>
         </tr>
@@ -1302,7 +1302,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 <td><h3 id="RegistryRegisterTouchScreenAndGetDeviceInfoRequest.device" class="add-link hide-from-toc">1</h3></td>
             <td><code>device</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#TouchScreen'>TouchScreen</a>&gt;</code>
+                <code>server_end:<a class='link' href='#TouchScreen'>TouchScreen</a></code>
             </td>
             <td></td>
         </tr>
@@ -1345,7 +1345,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 <td><h3 id="RegistryRegisterTouchScreenRequest.device" class="add-link hide-from-toc">1</h3></td>
             <td><code>device</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#TouchScreen'>TouchScreen</a>&gt;</code>
+                <code>server_end:<a class='link' href='#TouchScreen'>TouchScreen</a></code>
             </td>
             <td></td>
         </tr>

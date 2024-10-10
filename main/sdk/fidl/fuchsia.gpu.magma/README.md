@@ -43,13 +43,13 @@ direction, typically in response to client command completion.</p>
         <tr>
             <td><code>primary_channel</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Primary'>Primary</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Primary'>Primary</a></code>
             </td>
         </tr>
         <tr>
             <td><code>notification_channel</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Notification'>Notification</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Notification'>Notification</a></code>
             </td>
         </tr>
 </table>
@@ -149,7 +149,7 @@ only by a privileged process.</p>
         <tr>
             <td><code>provider</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.memorypressure/'>fuchsia.memorypressure</a>/<a class='link' href='../fuchsia.memorypressure/#Provider'>Provider</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.memorypressure/'>fuchsia.memorypressure</a>/<a class='link' href='../fuchsia.memorypressure/#Provider'>Provider</a></code>
             </td>
         </tr>
 </table>
@@ -186,13 +186,13 @@ direction, typically in response to client command completion.</p>
         <tr>
             <td><code>primary_channel</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Primary'>Primary</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Primary'>Primary</a></code>
             </td>
         </tr>
         <tr>
             <td><code>notification_channel</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Notification'>Notification</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Notification'>Notification</a></code>
             </td>
         </tr>
 </table>
@@ -558,7 +558,7 @@ method.</p>
         <tr>
             <td><code>event_channel</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#PerformanceCounterEvents'>PerformanceCounterEvents</a>&gt;</code>
+                <code>server_end:<a class='link' href='#PerformanceCounterEvents'>PerformanceCounterEvents</a></code>
             </td>
         </tr>
 </table>
@@ -1059,13 +1059,13 @@ direction, typically in response to client command completion.</p>
         <tr>
             <td><code>primary_channel</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Primary'>Primary</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Primary'>Primary</a></code>
             </td>
         </tr>
         <tr>
             <td><code>notification_channel</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Notification'>Notification</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Notification'>Notification</a></code>
             </td>
         </tr>
 </table>

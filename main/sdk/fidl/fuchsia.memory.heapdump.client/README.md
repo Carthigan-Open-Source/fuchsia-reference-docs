@@ -342,7 +342,7 @@ the size field of the corresponding Allocation.</p>
 <td><h3 id="CollectorDownloadStoredSnapshotRequest.receiver" class="add-link hide-from-toc">2</h3></td>
             <td><code>receiver</code></td>
             <td>
-                <code><a class='link' href='#SnapshotReceiver'>SnapshotReceiver</a></code>
+                <code>client_end:<a class='link' href='#SnapshotReceiver'>SnapshotReceiver</a></code>
             </td>
             <td><p>Where the elements of the requested snapshot will be sent to.</p>
 <p>Required.</p>
@@ -361,7 +361,7 @@ the size field of the corresponding Allocation.</p>
 <td><h3 id="CollectorListStoredSnapshotsRequest.iterator" class="add-link hide-from-toc">1</h3></td>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#StoredSnapshotIterator'>StoredSnapshotIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#StoredSnapshotIterator'>StoredSnapshotIterator</a></code>
             </td>
             <td><p>The server_end of the StoredSnapshotIterator that will be used to retrieve the results.</p>
 <p>Required.</p>
@@ -399,7 +399,7 @@ the size field of the corresponding Allocation.</p>
 <td><h3 id="CollectorTakeLiveSnapshotRequest.receiver" class="add-link hide-from-toc">2</h3></td>
             <td><code>receiver</code></td>
             <td>
-                <code><a class='link' href='#SnapshotReceiver'>SnapshotReceiver</a></code>
+                <code>client_end:<a class='link' href='#SnapshotReceiver'>SnapshotReceiver</a></code>
             </td>
             <td><p>Where the elements of the requested snapshot will be sent to.</p>
 <p>Required.</p>

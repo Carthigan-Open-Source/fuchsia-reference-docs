@@ -600,7 +600,7 @@ once the event is fully handled.</p>
 <td><h3 id="ActivityGovernorRegisterListenerRequest.listener" class="add-link hide-from-toc">1</h3></td>
             <td><code>listener</code></td>
             <td>
-                <code><a class='link' href='#ActivityGovernorListener'>ActivityGovernorListener</a></code>
+                <code>client_end:<a class='link' href='#ActivityGovernorListener'>ActivityGovernorListener</a></code>
             </td>
             <td><p>The client end of the service that receives activity governor events.</p>
 <p>Required.</p>

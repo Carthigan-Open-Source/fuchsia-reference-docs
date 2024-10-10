@@ -505,7 +505,7 @@ vendor driver.</p>
         <tr>
             <td><code>ifc</code></td>
             <td>
-                <code><a class='link' href='#WlanFullmacImplIfc'>WlanFullmacImplIfc</a></code>
+                <code>client_end:<a class='link' href='#WlanFullmacImplIfc'>WlanFullmacImplIfc</a></code>
             </td>
         </tr>
 </table>

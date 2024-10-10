@@ -28,7 +28,7 @@ to the device.</p>
         <tr>
             <td><code>stations</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.wlan.policy/'>fuchsia.wlan.policy</a>/<a class='link' href='../fuchsia.wlan.policy/#ScanResultIterator'>ScanResultIterator</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.wlan.policy/'>fuchsia.wlan.policy</a>/<a class='link' href='../fuchsia.wlan.policy/#ScanResultIterator'>ScanResultIterator</a></code>
             </td>
         </tr>
 </table>

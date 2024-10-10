@@ -30,7 +30,7 @@
         <tr>
             <td><code>device</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Device'>Device</a></code>
             </td>
         </tr>
 </table>
@@ -87,7 +87,7 @@ exists.</p>
         <tr>
             <td><code>port</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Port'>Port</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Port'>Port</a></code>
             </td>
         </tr>
 </table>
@@ -109,7 +109,7 @@ exists.</p>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#PortWatcher'>PortWatcher</a>&gt;</code>
+                <code>server_end:<a class='link' href='#PortWatcher'>PortWatcher</a></code>
             </td>
         </tr>
 </table>
@@ -192,7 +192,7 @@ device.</li>
         <tr>
             <td><code>device</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Device'>Device</a></code>
             </td>
         </tr>
 </table>
@@ -409,7 +409,7 @@ mode more restrictive than the one requested.</li>
         <tr>
             <td><code>port</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Port'>Port</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Port'>Port</a></code>
             </td>
         </tr>
 </table>
@@ -454,7 +454,7 @@ mode more restrictive than the one requested.</li>
         <tr>
             <td><code>device</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Device'>Device</a></code>
             </td>
         </tr>
 </table>
@@ -476,7 +476,7 @@ mode more restrictive than the one requested.</li>
         <tr>
             <td><code>diagnostics</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Diagnostics'>Diagnostics</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Diagnostics'>Diagnostics</a></code>
             </td>
         </tr>
 </table>
@@ -525,7 +525,7 @@ port does not support mac addressing.</li>
         <tr>
             <td><code>mac</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#MacAddressing'>MacAddressing</a>&gt;</code>
+                <code>server_end:<a class='link' href='#MacAddressing'>MacAddressing</a></code>
             </td>
         </tr>
 </table>
@@ -581,7 +581,7 @@ occur, the oldest samples will be dropped to make room for new ones.</li>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#StatusWatcher'>StatusWatcher</a>&gt;</code>
+                <code>server_end:<a class='link' href='#StatusWatcher'>StatusWatcher</a></code>
             </td>
         </tr>
         <tr>
@@ -849,7 +849,7 @@ status changed happened since the last call to <code>WatchStatus</code>.</p>
         <tr id="Device_OpenSession_Response.session">
             <td><code>session</code></td>
             <td>
-                <code><a class='link' href='#Session'>Session</a></code>
+                <code>client_end:<a class='link' href='#Session'>Session</a></code>
             </td>
             <td></td>
             <td>No default</td>

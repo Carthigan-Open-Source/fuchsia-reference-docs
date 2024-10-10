@@ -149,7 +149,7 @@ client to limit the number of pending PeerConnected requests.</p>
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#PeerHandler'>PeerHandler</a>&gt;</code>
+                <code>server_end:<a class='link' href='#PeerHandler'>PeerHandler</a></code>
             </td>
         </tr>
 </table>
@@ -328,7 +328,7 @@ CallManager channel will be closed.</p>
         <tr>
             <td><code>manager</code></td>
             <td>
-                <code><a class='link' href='#CallManager'>CallManager</a></code>
+                <code>client_end:<a class='link' href='#CallManager'>CallManager</a></code>
             </td>
         </tr>
 </table>
@@ -362,7 +362,7 @@ the new HeadsetGain protocol will be closed immediately.</p>
         <tr>
             <td><code>control</code></td>
             <td>
-                <code><a class='link' href='#HeadsetGain'>HeadsetGain</a></code>
+                <code>client_end:<a class='link' href='#HeadsetGain'>HeadsetGain</a></code>
             </td>
         </tr>
 </table>
@@ -597,7 +597,7 @@ headset.  <code>RequestOutgoingCall</code> can be called before or after
         <tr id="HandsFree_WatchPeerConnected_Response.handle">
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#PeerHandler'>PeerHandler</a></code>
+                <code>client_end:<a class='link' href='#PeerHandler'>PeerHandler</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -917,7 +917,7 @@ HFP v1.8, Section 4.6</p>
 <td><h3 id="NextCall.call" class="add-link hide-from-toc">1</h3></td>
             <td><code>call</code></td>
             <td>
-                <code><a class='link' href='#Call'>Call</a></code>
+                <code>client_end:<a class='link' href='#Call'>Call</a></code>
             </td>
             <td><p>Channel for this call.
 This field is required.</p>

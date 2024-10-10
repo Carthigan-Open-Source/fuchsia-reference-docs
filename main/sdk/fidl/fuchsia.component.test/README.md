@@ -38,7 +38,7 @@ times on this channel.</li>
         <tr>
             <td><code>runner</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component.runner/'>fuchsia.component.runner</a>/<a class='link' href='../fuchsia.component.runner/#ComponentRunner'>ComponentRunner</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.component.runner/'>fuchsia.component.runner</a>/<a class='link' href='../fuchsia.component.runner/#ComponentRunner'>ComponentRunner</a></code>
             </td>
         </tr>
 </table>
@@ -254,7 +254,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
         <tr>
             <td><code>child_realm</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Realm'>Realm</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Realm'>Realm</a></code>
             </td>
         </tr>
 </table>
@@ -755,19 +755,19 @@ bundles the <code>other-component</code> into the same package.</p>
         <tr>
             <td><code>pkg_dir_handle</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
         </tr>
         <tr>
             <td><code>realm_server_end</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Realm'>Realm</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Realm'>Realm</a></code>
             </td>
         </tr>
         <tr>
             <td><code>builder_server_end</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Builder'>Builder</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Builder'>Builder</a></code>
             </td>
         </tr>
 </table>
@@ -802,7 +802,7 @@ https://fuchsia.dev/fuchsia-src/reference/components/url#relative-fragment-only)
         <tr>
             <td><code>pkg_dir_handle</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
         </tr>
         <tr>
@@ -814,13 +814,13 @@ https://fuchsia.dev/fuchsia-src/reference/components/url#relative-fragment-only)
         <tr>
             <td><code>realm_server_end</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Realm'>Realm</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Realm'>Realm</a></code>
             </td>
         </tr>
         <tr>
             <td><code>builder_server_end</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Builder'>Builder</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Builder'>Builder</a></code>
             </td>
         </tr>
 </table>

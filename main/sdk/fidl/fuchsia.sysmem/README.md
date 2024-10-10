@@ -42,7 +42,7 @@ using the BufferCollection ASAP.</p>
         <tr>
             <td><code>collection_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollection'>BufferCollection</a>&gt;</code>
+                <code>server_end:<a class='link' href='#BufferCollection'>BufferCollection</a></code>
             </td>
         </tr>
 </table>
@@ -65,7 +65,7 @@ determined via the BufferCollection interface.</p>
         <tr>
             <td><code>token_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
+                <code>server_end:<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
         </tr>
 </table>
@@ -100,13 +100,13 @@ with their own BufferCollection channel to the logical BufferCollection.</p>
         <tr>
             <td><code>token</code></td>
             <td>
-                <code><a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a></code>
+                <code>client_end:<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
         </tr>
         <tr>
             <td><code>buffer_collection_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollection'>BufferCollection</a>&gt;</code>
+                <code>server_end:<a class='link' href='#BufferCollection'>BufferCollection</a></code>
             </td>
         </tr>
 </table>
@@ -135,7 +135,7 @@ temporarily.</p>
         <tr>
             <td><code>allocator_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#Allocator'>Allocator</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#Allocator'>Allocator</a></code>
             </td>
         </tr>
 </table>
@@ -414,7 +414,7 @@ to help diagnose the bug in client code):</p>
         <tr>
             <td><code>token_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
+                <code>server_end:<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
         </tr>
 </table>
@@ -1025,7 +1025,7 @@ to be served by sysmem.</p>
         <tr>
             <td><code>group_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a>&gt;</code>
+                <code>server_end:<a class='link' href='#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a></code>
             </td>
         </tr>
 </table>
@@ -1087,7 +1087,7 @@ shared BufferCollection.</p>
         <tr>
             <td><code>token_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
+                <code>server_end:<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
         </tr>
 </table>
@@ -1139,7 +1139,7 @@ attenuation should be applied.</p>
         <tr>
             <td><code>tokens</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;:64</code>
+                <code>vector&lt;client_end:<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;:64</code>
             </td>
         </tr>
 </table>
@@ -1700,7 +1700,7 @@ which are not configurable via these protocols.</p>
         <tr>
             <td><code>tokens</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;:64</code>
+                <code>vector&lt;client_end:<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;:64</code>
             </td>
         </tr>
 </table>
@@ -4339,7 +4339,7 @@ the sysmem client must not set format_modifier_value.</p>
 <td><h3 id="BufferCollectionTokenGroupCreateChildRequest.token_request" class="add-link hide-from-toc">1</h3></td>
             <td><code>token_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
+                <code>server_end:<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
             <td><p>Must be set.</p>
 </td>

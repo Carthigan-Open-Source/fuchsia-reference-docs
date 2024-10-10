@@ -42,7 +42,7 @@ the service.</li>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code><a class='link' href='#ProviderWatcher'>ProviderWatcher</a></code>
+                <code>client_end:<a class='link' href='#ProviderWatcher'>ProviderWatcher</a></code>
             </td>
         </tr>
 </table>

@@ -102,7 +102,7 @@ available.</p>
         <tr>
             <td><code>listener</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#CaseListener'>CaseListener</a>&gt;</code>
+                <code>server_end:<a class='link' href='#CaseListener'>CaseListener</a></code>
             </td>
         </tr>
 </table>
@@ -125,7 +125,7 @@ available.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#CaseIterator'>CaseIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#CaseIterator'>CaseIterator</a></code>
             </td>
         </tr>
 </table>
@@ -160,7 +160,7 @@ Closing <code>listener</code> marks the end of this call.</p>
         <tr>
             <td><code>listener</code></td>
             <td>
-                <code><a class='link' href='#RunListener'>RunListener</a></code>
+                <code>client_end:<a class='link' href='#RunListener'>RunListener</a></code>
             </td>
         </tr>
 </table>

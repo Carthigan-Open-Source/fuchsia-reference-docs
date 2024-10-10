@@ -497,7 +497,7 @@ socket until it receives a stop signal on <code>canceler</code>.</p>
 <td><h3 id="RecorderRecordRequest.canceler" class="add-link hide-from-toc">4</h3></td>
             <td><code>canceler</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#RecordCanceler'>RecordCanceler</a>&gt;</code>
+                <code>server_end:<a class='link' href='#RecordCanceler'>RecordCanceler</a></code>
             </td>
             <td><p>Handle to signal when to stop sending data back to the client.</p>
 <p>Required.</p>

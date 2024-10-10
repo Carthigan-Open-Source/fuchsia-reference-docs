@@ -111,7 +111,7 @@ already registered.</p>
         <tr>
             <td><code>engine</code></td>
             <td>
-                <code><a class='link' href='#Engine'>Engine</a></code>
+                <code>client_end:<a class='link' href='#Engine'>Engine</a></code>
             </td>
         </tr>
 </table>
@@ -151,7 +151,7 @@ engine at a time. If already in use, BUSY error is returned.</p>
         <tr>
             <td><code>engine_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Engine'>Engine</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Engine'>Engine</a></code>
             </td>
         </tr>
 </table>

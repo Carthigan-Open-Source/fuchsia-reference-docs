@@ -31,7 +31,7 @@ component but cannot be shared across multiple components.</p>
         <tr>
             <td><code>frame</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Frame'>Frame</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Frame'>Frame</a></code>
             </td>
         </tr>
 </table>
@@ -61,7 +61,7 @@ This method will fail with <code>ZX_ERR_INVALID_ARGS</code> if the table is not 
         <tr>
             <td><code>frame</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Frame'>Frame</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Frame'>Frame</a></code>
             </td>
         </tr>
 </table>
@@ -80,7 +80,7 @@ This method will fail with <code>ZX_ERR_INVALID_ARGS</code> if the table is not 
         <tr>
             <td><code>manager</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#CookieManager'>CookieManager</a>&gt;</code>
+                <code>server_end:<a class='link' href='#CookieManager'>CookieManager</a></code>
             </td>
         </tr>
 </table>
@@ -145,7 +145,7 @@ service.</li>
         <tr>
             <td><code>context</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Context'>Context</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Context'>Context</a></code>
             </td>
         </tr>
 </table>
@@ -182,7 +182,7 @@ service.</li>
         <tr>
             <td><code>cookies</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#CookiesIterator'>CookiesIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#CookiesIterator'>CookiesIterator</a></code>
             </td>
         </tr>
 </table>
@@ -218,7 +218,7 @@ complete cookies, while deletions are expressed as cookies with no <code>value</
         <tr>
             <td><code>changes</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#CookiesIterator'>CookiesIterator</a>&gt;</code>
+                <code>server_end:<a class='link' href='#CookiesIterator'>CookiesIterator</a></code>
             </td>
         </tr>
 </table>
@@ -278,7 +278,7 @@ themselves as available for debugging.</p>
         <tr>
             <td><code>listener</code></td>
             <td>
-                <code><a class='link' href='#DevToolsListener'>DevToolsListener</a></code>
+                <code>client_end:<a class='link' href='#DevToolsListener'>DevToolsListener</a></code>
             </td>
         </tr>
 </table>
@@ -310,7 +310,7 @@ be delivered. This channel will disconnect when the <a class='link' href='#Conte
         <tr>
             <td><code>listener</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#DevToolsPerContextListener'>DevToolsPerContextListener</a>&gt;</code>
+                <code>server_end:<a class='link' href='#DevToolsPerContextListener'>DevToolsPerContextListener</a></code>
             </td>
         </tr>
 </table>
@@ -707,7 +707,7 @@ video/audio) playback in the frame may be observed, and/or controlled. Only one
         <tr>
             <td><code>player</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.media.sessions2/'>fuchsia.media.sessions2</a>/<a class='link' href='../fuchsia.media.sessions2/#Player'>Player</a>&gt;</code>
+                <code>server_end:<a class='link' href='../fuchsia.media.sessions2/'>fuchsia.media.sessions2</a>/<a class='link' href='../fuchsia.media.sessions2/#Player'>Player</a></code>
             </td>
         </tr>
 </table>
@@ -731,7 +731,7 @@ reloaded, etc.</p>
         <tr>
             <td><code>controller</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#NavigationController'>NavigationController</a>&gt;</code>
+                <code>server_end:<a class='link' href='#NavigationController'>NavigationController</a></code>
             </td>
         </tr>
 </table>
@@ -888,7 +888,7 @@ resets logging to use the default <a class='link' href='../fuchsia.logger/'>fuch
         <tr>
             <td><code>sink</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a>?</code>
+                <code>client_end:<a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a>?</code>
             </td>
         </tr>
 </table>
@@ -989,7 +989,7 @@ all media streams. Due to request pipelining, this means doing so before calling
         <tr>
             <td><code>listener</code></td>
             <td>
-                <code><a class='link' href='#NavigationEventListener'>NavigationEventListener</a>?</code>
+                <code>client_end:<a class='link' href='#NavigationEventListener'>NavigationEventListener</a>?</code>
             </td>
         </tr>
 </table>
@@ -1013,7 +1013,7 @@ current navigation state immediately. After that, it's notified whenever the sta
         <tr>
             <td><code>listener</code></td>
             <td>
-                <code><a class='link' href='#NavigationEventListener'>NavigationEventListener</a>?</code>
+                <code>client_end:<a class='link' href='#NavigationEventListener'>NavigationEventListener</a>?</code>
             </td>
         </tr>
         <tr>
@@ -1050,7 +1050,7 @@ navigations including the first <a class='link' href='#NavigationController.Load
         <tr>
             <td><code>provider</code></td>
             <td>
-                <code><a class='link' href='#NavigationPolicyProvider'>NavigationPolicyProvider</a></code>
+                <code>client_end:<a class='link' href='#NavigationPolicyProvider'>NavigationPolicyProvider</a></code>
             </td>
         </tr>
 </table>
@@ -1105,7 +1105,7 @@ present, then any new popup frame will be blocked.</p>
         <tr>
             <td><code>listener</code></td>
             <td>
-                <code><a class='link' href='#PopupFrameCreationListener'>PopupFrameCreationListener</a>?</code>
+                <code>client_end:<a class='link' href='#PopupFrameCreationListener'>PopupFrameCreationListener</a>?</code>
             </td>
         </tr>
 </table>
@@ -1167,7 +1167,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
         <tr>
             <td><code>frame</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Frame'>Frame</a>&gt;</code>
+                <code>server_end:<a class='link' href='#Frame'>Frame</a></code>
             </td>
         </tr>
 </table>
@@ -1439,7 +1439,7 @@ the acknowledgement callback is invoked.</p>
         <tr>
             <td><code>frame</code></td>
             <td>
-                <code><a class='link' href='#Frame'>Frame</a></code>
+                <code>client_end:<a class='link' href='#Frame'>Frame</a></code>
             </td>
         </tr>
         <tr>
@@ -1922,7 +1922,7 @@ dashes.</p>
 <td><h3 id="ContentDirectoryProvider.directory" class="add-link hide-from-toc">2</h3></td>
             <td><code>directory</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>Directory containing the files served by this provider.</p>
 </td>
@@ -2008,7 +2008,7 @@ e.g. &quot;/&quot; allows access from all paths.</p>
 <td><h3 id="CreateContextParams.service_directory" class="add-link hide-from-toc">1</h3></td>
             <td><code>service_directory</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>Service directory to be used by the context.</p>
 <p>The following services must be present in the service directory:</p>
@@ -2048,7 +2048,7 @@ using <a class='link' href='#Frame.CreateView'>Frame.CreateView</a>, <a class='l
 <td><h3 id="CreateContextParams.data_directory" class="add-link hide-from-toc">2</h3></td>
             <td><code>data_directory</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>Handle to the directory that will contain the <a class='link' href='#Context'>Context</a>'s persistent data. If it is left
 unset, then the created <a class='link' href='#Context'>Context</a> will be stateless, with all of its data discarded upon
@@ -2152,7 +2152,7 @@ string. The string should be a reverse domain name, as required by
 <td><h3 id="CreateContextParams.cdm_data_directory" class="add-link hide-from-toc">11</h3></td>
             <td><code>cdm_data_directory</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>Specifies the storage to use to persistent content licensing related data (e.g.
 provisioning data, persistent session data). By default these data will be placed under the
@@ -2974,7 +2974,7 @@ Requests are allowed by default.</p>
 <td><h3 id="IncomingTransferable.message_port" class="add-link hide-from-toc">1</h3></td>
             <td><code>message_port</code></td>
             <td>
-                <code><a class='link' href='#MessagePort'>MessagePort</a></code>
+                <code>client_end:<a class='link' href='#MessagePort'>MessagePort</a></code>
             </td>
             <td></td>
         </tr>
@@ -3058,7 +3058,7 @@ Requests are allowed by default.</p>
 <td><h3 id="OutgoingTransferable.message_port" class="add-link hide-from-toc">1</h3></td>
             <td><code>message_port</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#MessagePort'>MessagePort</a>&gt;</code>
+                <code>server_end:<a class='link' href='#MessagePort'>MessagePort</a></code>
             </td>
             <td></td>
         </tr>
