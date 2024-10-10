@@ -1940,7 +1940,7 @@ position represents the start of the second line.</p>
 <td><h3 id="SensorReport.vector" class="add-link hide-from-toc">1</h3></td>
             <td><code>vector</code></td>
             <td>
-                <code>int16[3]</code>
+                <code>array&lt;int16,&nbsp;3&gt;</code>
             </td>
             <td></td>
         </tr>

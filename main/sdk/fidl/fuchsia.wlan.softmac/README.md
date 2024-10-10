@@ -2833,7 +2833,7 @@ active associations, not necessarily historical ones.</p>
 <td><h3 id="WlanAssociationConfig.rates" class="add-link hide-from-toc">7</h3></td>
             <td><code>rates</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[263]</code>
+                <code>vector&lt;uint8&gt;:263</code>
             </td>
             <td><p>Concatenation of SupportedRates and ExtendedSupportedRates
 IEEE Std 802.11-2016, 9.4.2.3 &amp; 9.4.2.13</p>
@@ -2907,7 +2907,7 @@ the peer can receive at from this device, considering this device's Tx capabilit
 <td><h3 id="WlanKeyConfiguration.cipher_oui" class="add-link hide-from-toc">2</h3></td>
             <td><code>cipher_oui</code></td>
             <td>
-                <code>uint8[3]</code>
+                <code>array&lt;uint8,&nbsp;3&gt;</code>
             </td>
             <td><p>IEEE Cipher suite selector.
 See IEEE Std 802.11-2016, 9.4.2.25.2, Table 9-131</p>
@@ -2954,7 +2954,7 @@ This value is always 0 for key types which aren't rotating, e.g. pairwise keys.<
 <td><h3 id="WlanKeyConfiguration.key" class="add-link hide-from-toc">7</h3></td>
             <td><code>key</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32]</code>
+                <code>vector&lt;uint8&gt;:32</code>
             </td>
             <td></td>
         </tr>
@@ -3058,7 +3058,7 @@ Clients attempt to read <code>basic_rates</code> before <code>basic_rate_count</
 <td><h3 id="WlanSoftmacBandCapability.basic_rate_list" class="add-link hide-from-toc">3</h3></td>
             <td><code>basic_rate_list</code></td>
             <td>
-                <code>uint8[12]</code>
+                <code>array&lt;uint8,&nbsp;12&gt;</code>
             </td>
             <td><p>Set of supported basic rates in units of 500 Kbit/s (as defined in IEEE
 Std 802.11-2016, 9.4.2.3), e.g., 0x02 represents 1 Mbps. This set
@@ -3154,7 +3154,7 @@ is deprecated should omit it and write operating channels to the
 <td><h3 id="WlanSoftmacBandCapability.operating_channel_list" class="add-link hide-from-toc">9</h3></td>
             <td><code>operating_channel_list</code></td>
             <td>
-                <code>uint8[256]</code>
+                <code>array&lt;uint8,&nbsp;256&gt;</code>
             </td>
             <td><p>Set of valid operating channels per regulatory information as determined
 by the device driver during iface creation. An operating channel refers
@@ -3174,7 +3174,7 @@ is deprecated should omit it and write operating channels to the
 <td><h3 id="WlanSoftmacBandCapability.basic_rates" class="add-link hide-from-toc">10</h3></td>
             <td><code>basic_rates</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[12]</code>
+                <code>vector&lt;uint8&gt;:12</code>
             </td>
             <td><p>Set of supported basic rates in units of 500 Kbit/s (as defined in IEEE
 Std 802.11-2016, 9.4.2.3), e.g., 0x02 represents 1 Mbps. This set
@@ -3187,7 +3187,7 @@ transmitting and receiving.</p>
 <td><h3 id="WlanSoftmacBandCapability.operating_channels" class="add-link hide-from-toc">11</h3></td>
             <td><code>operating_channels</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[256]</code>
+                <code>vector&lt;uint8&gt;:256</code>
             </td>
             <td><p>Set of valid operating channels per regulatory information as determined
 by the device driver during iface creation. An operating channel refers
@@ -3301,7 +3301,7 @@ This must index the first byte of the TIM IE, which is the tag ID.</p>
 <td><h3 id="WlanSoftmacBaseStartPassiveScanRequest.channels" class="add-link hide-from-toc">1</h3></td>
             <td><code>channels</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[256]</code>
+                <code>vector&lt;uint8&gt;:256</code>
             </td>
             <td><p>List of channels to scan on. An empty list of channels will cause a
 scan request to immediately return ZX_ERR_INVALID_ARGS.</p>
@@ -3459,7 +3459,7 @@ All fields in this response are required.</p>
 <td><h3 id="WlanSoftmacQueryResponse.supported_phys" class="add-link hide-from-toc">3</h3></td>
             <td><code>supported_phys</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanPhyType'>WlanPhyType</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanPhyType'>WlanPhyType</a>&gt;:64</code>
             </td>
             <td><p>Bitmask indicating WlanInfoPhyType values supported by the hardware.</p>
 </td>
@@ -3477,7 +3477,7 @@ All fields in this response are required.</p>
 <td><h3 id="WlanSoftmacQueryResponse.band_caps" class="add-link hide-from-toc">5</h3></td>
             <td><code>band_caps</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#WlanSoftmacBandCapability'>WlanSoftmacBandCapability</a>&gt;[16]</code>
+                <code>vector&lt;<a class='link' href='#WlanSoftmacBandCapability'>WlanSoftmacBandCapability</a>&gt;:16</code>
             </td>
             <td><p>Supported bands.</p>
 </td>
@@ -3497,7 +3497,7 @@ All fields in this response are required.</p>
 <td><h3 id="WlanSoftmacStartActiveScanRequest.channels" class="add-link hide-from-toc">1</h3></td>
             <td><code>channels</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[256]</code>
+                <code>vector&lt;uint8&gt;:256</code>
             </td>
             <td><p>List of channels to scan on. An empty list of channels will cause a
 scan request to immediately return ZX_ERR_INVALID_ARGS.</p>
@@ -3511,7 +3511,7 @@ firmware changes the region setting dynamically.</p>
 <td><h3 id="WlanSoftmacStartActiveScanRequest.ssids" class="add-link hide-from-toc">2</h3></td>
             <td><code>ssids</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#CSsid'>CSsid</a>&gt;[84]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#CSsid'>CSsid</a>&gt;:84</code>
             </td>
             <td><p>List of SSIDs to scan for. For a list with a single SSID, the SSID will be placed in
 the SSID element in the Probe Request frame. For a list with more than one SSID,
@@ -3524,7 +3524,7 @@ specifying a list containing only the wildcard SSID.</p>
 <td><h3 id="WlanSoftmacStartActiveScanRequest.mac_header" class="add-link hide-from-toc">3</h3></td>
             <td><code>mac_header</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[28]</code>
+                <code>vector&lt;uint8&gt;:28</code>
             </td>
             <td><p>Buffer containing a MAC header (as defined in IEEE Std 802.11-2016, 9.3.3.2) to
 include in each Probe Request frame.</p>
@@ -3534,7 +3534,7 @@ include in each Probe Request frame.</p>
 <td><h3 id="WlanSoftmacStartActiveScanRequest.ies" class="add-link hide-from-toc">4</h3></td>
             <td><code>ies</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[11454]</code>
+                <code>vector&lt;uint8&gt;:11454</code>
             </td>
             <td><p>Buffer containing IE bytes to include in each Probe Request frame.</p>
 <p>The IEs specified must not result in a Probe Request MMPDU that exceed the

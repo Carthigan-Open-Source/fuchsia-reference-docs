@@ -465,7 +465,7 @@ Type: <code>uint32</code>
 <td><h3 id="Compression.oob_parameters" class="add-link hide-from-toc">2</h3></td>
             <td><code>oob_parameters</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32768]</code>
+                <code>vector&lt;uint8&gt;:32768</code>
             </td>
             <td><p>Opaque ‘out-of-band’ parameters describing the compression of the stream. The format of
 this field is a function of the <code>CompressionType</code>. It communicates to decoders parameters

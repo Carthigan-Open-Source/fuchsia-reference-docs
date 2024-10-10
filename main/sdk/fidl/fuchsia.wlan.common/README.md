@@ -427,7 +427,7 @@ Tests should use the default value in //src/connectivity/wlan/testing/hw-sim/src
         <tr id="WlanTxResult.tx_result_entry">
             <td><code>tx_result_entry</code></td>
             <td>
-                <code>[8]</code>
+                <code>array&lt;<a class='link' href='#WlanTxResultEntry'>WlanTxResultEntry</a>,&nbsp;8&gt;</code>
             </td>
             <td><p>up to 8 different tx_vector for one PPDU frame.
 WLAN_TX_VECTOR_IDX_INVALID indicates no more entries.</p>
@@ -1147,7 +1147,7 @@ Type: <code>uint8</code>
 <td><h3 id="WlanKeyConfig.cipher_oui" class="add-link hide-from-toc">2</h3></td>
             <td><code>cipher_oui</code></td>
             <td>
-                <code>uint8[3]</code>
+                <code>array&lt;uint8,&nbsp;3&gt;</code>
             </td>
             <td><p>IEEE Cipher suite selector.
 See IEEE Std 802.11-2016, 9.4.2.25.2, Table 9-131
@@ -1203,7 +1203,7 @@ making all these use the same type.</p>
 <td><h3 id="WlanKeyConfig.key" class="add-link hide-from-toc">7</h3></td>
             <td><code>key</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32]</code>
+                <code>vector&lt;uint8&gt;:32</code>
             </td>
             <td><p>They key's actual bytes.
 Required.</p>

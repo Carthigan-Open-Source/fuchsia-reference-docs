@@ -49,7 +49,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[16384]</code>
+                <code>vector&lt;uint8&gt;:16384</code>
             </td>
         </tr>
 </table>
@@ -99,7 +99,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[16384]</code>
+                <code>vector&lt;uint8&gt;:16384</code>
             </td>
         </tr>
 </table>
@@ -128,7 +128,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
         <tr id="Iovar_Get_Response.result">
             <td><code>result</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[16384]</code>
+                <code>vector&lt;uint8&gt;:16384</code>
             </td>
             <td></td>
             <td>No default</td>

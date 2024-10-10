@@ -197,7 +197,7 @@ Returns an error ZX_ERR_NOT_FOUND if no drivers were affected.</p>
         <tr>
             <td><code>package_hash</code></td>
             <td>
-                <code>string[64]?</code>
+                <code>string:64?</code>
             </td>
         </tr>
 </table>
@@ -236,7 +236,7 @@ Returns an error ZX_ERR_NOT_FOUND if no drivers were affected.</p>
         <tr>
             <td><code>package_hash</code></td>
             <td>
-                <code>string[64]?</code>
+                <code>string:64?</code>
             </td>
         </tr>
 </table>
@@ -390,7 +390,7 @@ not guaranteed to be removed by the time this returns.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
         </tr>
 </table>
@@ -507,7 +507,7 @@ should be bound vs. for which ones the matching process should be performed agai
         <tr id="Manager_BindAllUnboundNodes_Response.binding_result">
             <td><code>binding_result</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#NodeBindingInfo'>NodeBindingInfo</a>&gt;[10]</code>
+                <code>vector&lt;<a class='link' href='#NodeBindingInfo'>NodeBindingInfo</a>&gt;:10</code>
             </td>
             <td><p>List of new bindings that happened as a result of this.</p>
 </td>
@@ -561,7 +561,7 @@ should be bound vs. for which ones the matching process should be performed agai
 <td><h3 id="CompositeNodeInfo.parent_topological_paths" class="add-link hide-from-toc">1</h3></td>
             <td><code>parent_topological_paths</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;string?&gt;</code>
             </td>
             <td><p>The topological paths of the parent nodes of this composite, ordered by index.</p>
 </td>
@@ -597,7 +597,7 @@ should be bound vs. for which ones the matching process should be performed agai
 <td><h3 id="NodeBindingInfo.node_name" class="add-link hide-from-toc">1</h3></td>
             <td><code>node_name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>Full topological name of the node.</p>
 </td>
@@ -700,7 +700,7 @@ Can be present alongside |composite_parents|, but not |driver_url|.</p>
 <td><h3 id="NodeInfo.moniker" class="add-link hide-from-toc">7</h3></td>
             <td><code>moniker</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>The collection-relative moniker of the node.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
@@ -710,7 +710,7 @@ Can be present alongside |composite_parents|, but not |driver_url|.</p>
 <td><h3 id="NodeInfo.node_property_list" class="add-link hide-from-toc">8</h3></td>
             <td><code>node_property_list</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#NodeProperty'>NodeProperty</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#NodeProperty'>NodeProperty</a>&gt;:64</code>
             </td>
             <td><p>Properties of the node.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
@@ -739,7 +739,7 @@ Can be present alongside |composite_parents|, but not |driver_url|.</p>
 <td><h3 id="TestNodeAddArgs.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>Name of the node.</p>
 </td>
@@ -748,7 +748,7 @@ Can be present alongside |composite_parents|, but not |driver_url|.</p>
 <td><h3 id="TestNodeAddArgs.properties" class="add-link hide-from-toc">2</h3></td>
             <td><code>properties</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#NodeProperty'>NodeProperty</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#NodeProperty'>NodeProperty</a>&gt;:64</code>
             </td>
             <td><p>Properties of the node.</p>
 </td>
@@ -767,7 +767,7 @@ Can be present alongside |composite_parents|, but not |driver_url|.</p>
 <td><h3 id="V1DeviceInfo.topological_path" class="add-link hide-from-toc">1</h3></td>
             <td><code>topological_path</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>The topological path of the driver.</p>
 </td>
@@ -776,7 +776,7 @@ Can be present alongside |composite_parents|, but not |driver_url|.</p>
 <td><h3 id="V1DeviceInfo.bound_driver_libname" class="add-link hide-from-toc">2</h3></td>
             <td><code>bound_driver_libname</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>Path to the driver shared library.</p>
 </td>
@@ -830,7 +830,7 @@ Can be present alongside |composite_parents|, but not |driver_url|.</p>
 <td><h3 id="V2NodeInfo.moniker" class="add-link hide-from-toc">1</h3></td>
             <td><code>moniker</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>The collection-relative moniker of the node.</p>
 </td>
@@ -839,7 +839,7 @@ Can be present alongside |composite_parents|, but not |driver_url|.</p>
 <td><h3 id="V2NodeInfo.node_property_list" class="add-link hide-from-toc">2</h3></td>
             <td><code>node_property_list</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#NodeProperty'>NodeProperty</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#NodeProperty'>NodeProperty</a>&gt;:64</code>
             </td>
             <td><p>Properties of the node.</p>
 </td>

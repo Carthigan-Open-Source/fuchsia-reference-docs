@@ -34,7 +34,7 @@ adhere to.</p>
         <tr>
             <td><code>path</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
         </tr>
         <tr>

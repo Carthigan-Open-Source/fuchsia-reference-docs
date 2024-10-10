@@ -760,7 +760,7 @@ current process name (see fsl::GetCurrentProcessName()) is a good default.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
         </tr>
 </table>
@@ -814,7 +814,7 @@ the parent View, the user expects to interact with the child's Content.</p>
         <tr>
             <td><code>regions</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#HitRegion'>HitRegion</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#HitRegion'>HitRegion</a>&gt;:64</code>
             </td>
         </tr>
 </table>
@@ -2261,7 +2261,7 @@ enqueued operations associated with all squashable calls to <a class='link' href
 <td><h3 id="PresentArgs.acquire_fences" class="add-link hide-from-toc">2</h3></td>
             <td><code>acquire_fences</code></td>
             <td>
-                <code>vector&lt;event&gt;[16]</code>
+                <code>vector&lt;handle&lt;event&gt;&gt;:16</code>
             </td>
             <td><p>Flatland will wait until all of a Flatland instance's <code>acquire_fences</code> are ready before it
 will execute the presented commands. Not signaling <code>acquire_fences</code> will block the current
@@ -2273,7 +2273,7 @@ will execute the presented commands. Not signaling <code>acquire_fences</code> w
 <td><h3 id="PresentArgs.release_fences" class="add-link hide-from-toc">3</h3></td>
             <td><code>release_fences</code></td>
             <td>
-                <code>vector&lt;event&gt;[16]</code>
+                <code>vector&lt;handle&lt;event&gt;&gt;:16</code>
             </td>
             <td><p>Flatland will signal all <code>release_fences</code> when it is safe to reuse resources which no longer
 appear in the local scene graph at the time of the current <a class='link' href='#Present'>Present</a>.  At the latest, this
@@ -2317,7 +2317,7 @@ it.</p>
 <td><h3 id="PresentArgs.server_wait_fences" class="add-link hide-from-toc">5</h3></td>
             <td><code>server_wait_fences</code></td>
             <td>
-                <code>vector&lt;event&gt;[16]</code>
+                <code>vector&lt;handle&lt;event&gt;&gt;:16</code>
             </td>
             <td><p>Unused.  Originally intended to be a renaming of <code>acquire_fences</code>, but was never hooked up.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 24</span></div>
@@ -2327,7 +2327,7 @@ it.</p>
 <td><h3 id="PresentArgs.server_signal_fences" class="add-link hide-from-toc">6</h3></td>
             <td><code>server_signal_fences</code></td>
             <td>
-                <code>vector&lt;event&gt;[16]</code>
+                <code>vector&lt;handle&lt;event&gt;&gt;:16</code>
             </td>
             <td><p>Unused.  Originally intended to be a renaming of <code>release_fences</code>, but was never hooked up.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 24</span></div>

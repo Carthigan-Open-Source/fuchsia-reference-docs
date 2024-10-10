@@ -93,7 +93,7 @@ descending order of preference.</p>
         <tr>
             <td><code>icd_list</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#IcdInfo'>IcdInfo</a>&gt;[8]</code>
+                <code>vector&lt;<a class='link' href='#IcdInfo'>IcdInfo</a>&gt;:8</code>
             </td>
         </tr>
 </table>
@@ -277,7 +277,7 @@ descending order of preference.</p>
         <tr>
             <td><code>icd_list</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#IcdInfo'>IcdInfo</a>&gt;[8]</code>
+                <code>vector&lt;<a class='link' href='#IcdInfo'>IcdInfo</a>&gt;:8</code>
             </td>
         </tr>
 </table>
@@ -465,7 +465,7 @@ EnablePerformanceCounterAccess before calling this method.</p>
         <tr>
             <td><code>offsets</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#BufferRange'>BufferRange</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#BufferRange'>BufferRange</a>&gt;:64</code>
             </td>
         </tr>
 </table>
@@ -700,13 +700,13 @@ EnablePerformanceCounterAccess before calling this method.</p>
         <tr>
             <td><code>wait_semaphores</code></td>
             <td>
-                <code>vector&lt;uint64&gt;</code>
+                <code>vector&lt;<a class='link' href='#ObjectId'>ObjectId</a>&gt;</code>
             </td>
         </tr>
         <tr>
             <td><code>signal_semaphores</code></td>
             <td>
-                <code>vector&lt;uint64&gt;</code>
+                <code>vector&lt;<a class='link' href='#ObjectId'>ObjectId</a>&gt;</code>
             </td>
         </tr>
         <tr>
@@ -739,13 +739,13 @@ the commands are completed.</p>
         <tr>
             <td><code>command_data</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[2048]</code>
+                <code>vector&lt;uint8&gt;:2048</code>
             </td>
         </tr>
         <tr>
             <td><code>semaphores</code></td>
             <td>
-                <code>vector&lt;uint64&gt;</code>
+                <code>vector&lt;<a class='link' href='#ObjectId'>ObjectId</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -1109,7 +1109,7 @@ descending order of preference.</p>
         <tr>
             <td><code>icd_list</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#IcdInfo'>IcdInfo</a>&gt;[8]</code>
+                <code>vector&lt;<a class='link' href='#IcdInfo'>IcdInfo</a>&gt;:8</code>
             </td>
         </tr>
 </table>
@@ -1434,7 +1434,7 @@ src/graphics/lib/magma/include/magma/magma_common_defs.h</p>
 <td><h3 id="InlineCommand.semaphores" class="add-link hide-from-toc">2</h3></td>
             <td><code>semaphores</code></td>
             <td>
-                <code>vector&lt;uint64&gt;</code>
+                <code>vector&lt;<a class='link' href='#ObjectId'>ObjectId</a>&gt;</code>
             </td>
             <td></td>
         </tr>

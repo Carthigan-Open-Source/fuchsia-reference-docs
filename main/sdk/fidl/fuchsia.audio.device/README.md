@@ -1718,7 +1718,7 @@ If absent, this channel extends to the top of the device range.</p>
 <td><h3 id="ChannelSet.attributes" class="add-link hide-from-toc">1</h3></td>
             <td><code>attributes</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ChannelAttributes'>ChannelAttributes</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#ChannelAttributes'>ChannelAttributes</a>&gt;:64</code>
             </td>
             <td><p>Each item in this vector describes the attributes (e.g. frequency range)
 of that channel. The length of this vector defines the number of
@@ -2006,7 +2006,7 @@ supported DAI formats for a Codec or Dai device, this value should be
 <td><h3 id="ElementDaiFormatSet.format_sets" class="add-link hide-from-toc">2</h3></td>
             <td><code>format_sets</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.hardware.audio/'>fuchsia.hardware.audio</a>/<a class='link' href='../fuchsia.hardware.audio/#DaiSupportedFormats'>DaiSupportedFormats</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.hardware.audio/'>fuchsia.hardware.audio</a>/<a class='link' href='../fuchsia.hardware.audio/#DaiSupportedFormats'>DaiSupportedFormats</a>&gt;:64</code>
             </td>
             <td><p>The dai_format_set entries that this element supports.</p>
 <p>Required. Must contain at least one entry.</p>
@@ -2039,7 +2039,7 @@ supported RingBuffer formats for a Dai or StreamConfig device, this value should
 <td><h3 id="ElementRingBufferFormatSet.format_sets" class="add-link hide-from-toc">2</h3></td>
             <td><code>format_sets</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#PcmFormatSet'>PcmFormatSet</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#PcmFormatSet'>PcmFormatSet</a>&gt;:64</code>
             </td>
             <td><p>The ring_buffer_format_set entries that this element supports.</p>
 <p>Required. Must contain at least one entry.</p>
@@ -2185,7 +2185,7 @@ may change across reboots.</p>
 <td><h3 id="Info.device_name" class="add-link hide-from-toc">3</h3></td>
             <td><code>device_name</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
             <td><p>The device's high-level name, as received from devfs or the <code>Provider/AddDevice</code> caller.
 This string must be non-empty.</p>
@@ -2196,7 +2196,7 @@ This string must be non-empty.</p>
 <td><h3 id="Info.manufacturer" class="add-link hide-from-toc">4</h3></td>
             <td><code>manufacturer</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
             <td><p>The name of the device's manufacturer.
 If present, this string must be non-empty.</p>
@@ -2207,7 +2207,7 @@ If present, this string must be non-empty.</p>
 <td><h3 id="Info.product" class="add-link hide-from-toc">5</h3></td>
             <td><code>product</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
             <td><p>The device's high-level product name.
 If present, this string must be non-empty.</p>
@@ -2218,7 +2218,7 @@ If present, this string must be non-empty.</p>
 <td><h3 id="Info.unique_instance_id" class="add-link hide-from-toc">6</h3></td>
             <td><code>unique_instance_id</code></td>
             <td>
-                <code>uint8[16]</code>
+                <code>array&lt;uint8,&nbsp;16&gt;</code>
             </td>
             <td><p>A 16-character ID provided by the driver that (if present) can be used
 to differentiate instances of the same device. This value should not
@@ -2240,7 +2240,7 @@ change across system reboots.</p>
 <td><h3 id="Info.ring_buffer_format_sets" class="add-link hide-from-toc">8</h3></td>
             <td><code>ring_buffer_format_sets</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ElementRingBufferFormatSet'>ElementRingBufferFormatSet</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#ElementRingBufferFormatSet'>ElementRingBufferFormatSet</a>&gt;:64</code>
             </td>
             <td><p>The union of all formats the device can support, across all combinations of device
 configuration settings.
@@ -2256,7 +2256,7 @@ If present, must contain at least one element.</p>
 <td><h3 id="Info.dai_format_sets" class="add-link hide-from-toc">9</h3></td>
             <td><code>dai_format_sets</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ElementDaiFormatSet'>ElementDaiFormatSet</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#ElementDaiFormatSet'>ElementDaiFormatSet</a>&gt;:64</code>
             </td>
             <td><p>The union of all DAI formats the device can support, across all combinations
 of device configuration settings.
@@ -2318,7 +2318,7 @@ other known clocks (even any other clocks in <code>CLOCK_DOMAIN_EXTERNAL</code>)
 <td><h3 id="Info.signal_processing_elements" class="add-link hide-from-toc">13</h3></td>
             <td><code>signal_processing_elements</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#Element'>Element</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#Element'>Element</a>&gt;:64</code>
             </td>
             <td><p>The vector of supported signal-processing elements.
 If present, must contain at least one element.</p>
@@ -2329,7 +2329,7 @@ If present, must contain at least one element.</p>
 <td><h3 id="Info.signal_processing_topologies" class="add-link hide-from-toc">14</h3></td>
             <td><code>signal_processing_topologies</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#Topology'>Topology</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#Topology'>Topology</a>&gt;:64</code>
             </td>
             <td><p>The vector of supported signal-processing topologies.
 If present, must contain at least one element.</p>
@@ -2415,7 +2415,7 @@ support all combinations of the items in these vectors.</p>
 <td><h3 id="PcmFormatSet.channel_sets" class="add-link hide-from-toc">1</h3></td>
             <td><code>channel_sets</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ChannelSet'>ChannelSet</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#ChannelSet'>ChannelSet</a>&gt;:64</code>
             </td>
             <td><p>The number of channel sets that the device supports. This must contain
 at least one <code>ChannelSet</code> entry.</p>
@@ -2426,7 +2426,7 @@ at least one <code>ChannelSet</code> entry.</p>
 <td><h3 id="PcmFormatSet.sample_types" class="add-link hide-from-toc">2</h3></td>
             <td><code>sample_types</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.audio/'>fuchsia.audio</a>/<a class='link' href='../fuchsia.audio/#SampleType'>SampleType</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.audio/'>fuchsia.audio</a>/<a class='link' href='../fuchsia.audio/#SampleType'>SampleType</a>&gt;:32</code>
             </td>
             <td><p>The number of sample formats that the device supports. This must
 contain least one <code>AudioSampleFormat</code> entry.</p>
@@ -2437,7 +2437,7 @@ contain least one <code>AudioSampleFormat</code> entry.</p>
 <td><h3 id="PcmFormatSet.frame_rates" class="add-link hide-from-toc">3</h3></td>
             <td><code>frame_rates</code></td>
             <td>
-                <code>vector&lt;uint32&gt;[64]</code>
+                <code>vector&lt;uint32&gt;:64</code>
             </td>
             <td><p>The number of frame rates that the device supports. This must contain at
 least one frame rate entry.</p>
@@ -2457,7 +2457,7 @@ least one frame rate entry.</p>
 <td><h3 id="ProviderAddDeviceRequest.device_name" class="add-link hide-from-toc">1</h3></td>
             <td><code>device_name</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
             <td><p>The device's high-level name. Must not be an empty string.</p>
 <p>Required.</p>
@@ -2571,7 +2571,7 @@ For now, <code>AddDevice</code> only accepts a <code>codec_client</code>, <code>
 <td><h3 id="Registry_WatchDevicesAdded_Response.devices" class="add-link hide-from-toc">1</h3></td>
             <td><code>devices</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Info'>Info</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#Info'>Info</a>&gt;:256</code>
             </td>
             <td><p>Devices added since <code>WatchDevicesAdded</code> was last called. When called
 for the first time, this method returns all available audio devices

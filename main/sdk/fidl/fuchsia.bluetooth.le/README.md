@@ -266,7 +266,7 @@ be present on the peripheral.</p>
         <tr>
             <td><code>service_uuids</code></td>
             <td>
-                <code>vector&lt;string&gt;?</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#UuidString'>UuidString</a>&gt;?</code>
             </td>
         </tr>
 </table>
@@ -1303,7 +1303,7 @@ call to Watch().</li>
         <tr id="AdvertisingDataDeprecated.service_uuids">
             <td><code>service_uuids</code></td>
             <td>
-                <code>vector&lt;string&gt;?</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#UuidString'>UuidString</a>&gt;?</code>
             </td>
             <td><p>List of service UUIDs reported in the advertisement.</p>
 </td>
@@ -1330,7 +1330,7 @@ call to Watch().</li>
         <tr id="AdvertisingDataDeprecated.solicited_service_uuids">
             <td><code>solicited_service_uuids</code></td>
             <td>
-                <code>vector&lt;string&gt;?</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#UuidString'>UuidString</a>&gt;?</code>
             </td>
             <td><p>Service UUIDs that were solicited in the advertisement. Peripherals can invite centrals that
 expose certain services to connect to them using service solicitation.</p>
@@ -1376,7 +1376,7 @@ These are full URIs (they are encoded/decoded automatically)</p>
         <tr id="ManufacturerData.data">
             <td><code>data</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[252]</code>
+                <code>vector&lt;uint8&gt;:252</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1473,7 +1473,7 @@ ignored.</p>
         <tr id="ScanFilter.service_uuids">
             <td><code>service_uuids</code></td>
             <td>
-                <code>vector&lt;string&gt;?</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#UuidString'>UuidString</a>&gt;?</code>
             </td>
             <td><p>Filter based on advertised service UUIDs. A peripheral that advertises at least one of the
 entries in <code>service_uuids</code> will satisfy this filter.</p>
@@ -1483,7 +1483,7 @@ entries in <code>service_uuids</code> will satisfy this filter.</p>
         <tr id="ScanFilter.service_data_uuids">
             <td><code>service_data_uuids</code></td>
             <td>
-                <code>vector&lt;string&gt;?</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#UuidString'>UuidString</a>&gt;?</code>
             </td>
             <td><p>Filter based on service data containing one of the given UUIDs.</p>
 </td>
@@ -1554,7 +1554,7 @@ loss calculation;</li>
         <tr id="ServiceData.data">
             <td><code>data</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[252]</code>
+                <code>vector&lt;uint8&gt;:252</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1838,7 +1838,7 @@ broadcaster.</p>
 <td><h3 id="AdvertisingData.uris" class="add-link hide-from-toc">7</h3></td>
             <td><code>uris</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;string:278&gt;</code>
             </td>
             <td><p>String representing a URI to be advertised, as defined in <a href="https://tools.ietf.org/html/std66">IETF STD 66</a>.
 Each entry should be a UTF-8 string including the scheme. For more information, see:</p>
@@ -1862,7 +1862,7 @@ for code-points used by the system to compress the scheme to save space in the p
 <td><h3 id="AdvertisingData.resolvable_set_identifier" class="add-link hide-from-toc">9</h3></td>
             <td><code>resolvable_set_identifier</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code>array&lt;uint8,&nbsp;6&gt;</code>
             </td>
             <td><p>Identifies the peer as belonging to a Coordinated Set.
 Resolution and generation of this parameter is defined in the
@@ -1874,7 +1874,7 @@ Coordinated Set Identification Service Specification.</p>
 <td><h3 id="AdvertisingData.broadcast_name" class="add-link hide-from-toc">10</h3></td>
             <td><code>broadcast_name</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td><p>The broadcast name string can be used by a user interface on a scanning
 device that displays information on the available broadcast sources.</p>
@@ -2691,7 +2691,7 @@ is currently connected to the system obtained via the &quot;Transmit Power repor
 <td><h3 id="ScanData.uris" class="add-link hide-from-toc">6</h3></td>
             <td><code>uris</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;string:278&gt;</code>
             </td>
             <td><p>String representing a URI to be advertised, as defined in <a href="https://tools.ietf.org/html/std66">IETF STD 66</a>.
 Each entry should be a UTF-8 string including the scheme. For more information, see

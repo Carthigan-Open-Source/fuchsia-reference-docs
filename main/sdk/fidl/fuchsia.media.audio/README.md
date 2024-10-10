@@ -38,7 +38,7 @@ could be located.</p>
         <tr>
             <td><code>effect_name</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
         </tr>
         <tr>

@@ -55,7 +55,7 @@ handle by calling ConnectToService().</p>
         <tr>
             <td><code>uuids</code></td>
             <td>
-                <code>vector&lt;string&gt;?</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#UuidString'>UuidString</a>&gt;?</code>
             </td>
         </tr>
 </table>
@@ -74,7 +74,7 @@ handle by calling ConnectToService().</p>
         <tr>
             <td><code>services</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ServiceInfo'>ServiceInfo</a>&gt;[65535]</code>
+                <code>vector&lt;<a class='link' href='#ServiceInfo'>ServiceInfo</a>&gt;:65535</code>
             </td>
         </tr>
 </table>
@@ -337,7 +337,7 @@ this service.</p>
         <tr>
             <td><code>characteristics</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Characteristic'>Characteristic</a>&gt;[32767]</code>
+                <code>vector&lt;<a class='link' href='#Characteristic'>Characteristic</a>&gt;:32767</code>
             </td>
         </tr>
 </table>
@@ -594,7 +594,7 @@ d. The server does not support the long read procedure.</p>
         <tr>
             <td><code>value</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[512]</code>
+                <code>vector&lt;uint8&gt;:512</code>
             </td>
         </tr>
 </table>
@@ -801,7 +801,7 @@ service received them, not necessarily the order in which it is called.</p>
         <tr>
             <td><code>value</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[512]</code>
+                <code>vector&lt;uint8&gt;:512</code>
             </td>
         </tr>
         <tr>
@@ -862,7 +862,7 @@ service received them, not necessarily the order in which it is called.</p>
         <tr>
             <td><code>value</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[512]</code>
+                <code>vector&lt;uint8&gt;:512</code>
             </td>
         </tr>
 </table>
@@ -1033,7 +1033,7 @@ discovered via read and write requests.</p>
         <tr id="Characteristic.descriptors">
             <td><code>descriptors</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Descriptor'>Descriptor</a>&gt;[65532]?</code>
+                <code>vector&lt;<a class='link' href='#Descriptor'>Descriptor</a>&gt;:65532?</code>
             </td>
             <td><p>The descriptors of this characteristic.</p>
 </td>
@@ -1089,7 +1089,7 @@ discovered via read and write requests.</p>
         <tr id="RemoteService_ReadByType_Response.results">
             <td><code>results</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ReadByTypeResult'>ReadByTypeResult</a>&gt;[189]</code>
+                <code>vector&lt;<a class='link' href='#ReadByTypeResult'>ReadByTypeResult</a>&gt;:189</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1172,7 +1172,7 @@ in the canonical 8-4-4-4-12 format.</p>
         <tr id="ServiceInfo.characteristics">
             <td><code>characteristics</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Characteristic'>Characteristic</a>&gt;[32767]?</code>
+                <code>vector&lt;<a class='link' href='#Characteristic'>Characteristic</a>&gt;:32767?</code>
             </td>
             <td><p>The characteristics of this service.</p>
 </td>
@@ -1181,7 +1181,7 @@ in the canonical 8-4-4-4-12 format.</p>
         <tr id="ServiceInfo.includes">
             <td><code>includes</code></td>
             <td>
-                <code>vector&lt;uint64&gt;[65535]?</code>
+                <code>vector&lt;uint64&gt;:65535?</code>
             </td>
             <td><p>Ids of other services that are included by this service.</p>
 </td>
@@ -1333,7 +1333,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
 <td><h3 id="ReadByTypeResult.value" class="add-link hide-from-toc">2</h3></td>
             <td><code>value</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[253]</code>
+                <code>vector&lt;uint8&gt;:253</code>
             </td>
             <td><p>Truncated value of characteristic or descriptor, if it was read successfully.</p>
 </td>

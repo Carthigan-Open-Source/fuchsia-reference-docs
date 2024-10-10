@@ -1230,7 +1230,7 @@ this, an attempt to pass an empty request should return <code>RouterError.INVALI
         <tr id="DictionaryDrainIterator_GetNext_Response.items">
             <td><code>items</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DictionaryItem'>DictionaryItem</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='#DictionaryItem'>DictionaryItem</a>&gt;:128</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1253,7 +1253,7 @@ this, an attempt to pass an empty request should return <code>RouterError.INVALI
         <tr id="DictionaryEnumerateIterator_GetNext_Response.items">
             <td><code>items</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DictionaryOptionalItem'>DictionaryOptionalItem</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='#DictionaryOptionalItem'>DictionaryOptionalItem</a>&gt;:128</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1301,7 +1301,7 @@ this, an attempt to pass an empty request should return <code>RouterError.INVALI
         <tr id="DictionaryKeysIterator_GetNext_Response.keys">
             <td><code>keys</code></td>
             <td>
-                <code>vector&lt;string&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='#DictionaryKey'>DictionaryKey</a>&gt;:128</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2340,7 +2340,7 @@ Type: <code>uint32</code>
 <td><h3 id="Data.bytes" class="add-link hide-from-toc">1</h3></td>
             <td><code>bytes</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
+                <code>vector&lt;uint8&gt;:8192</code>
             </td>
             <td></td>
         </tr>
@@ -2348,7 +2348,7 @@ Type: <code>uint32</code>
 <td><h3 id="Data.string" class="add-link hide-from-toc">2</h3></td>
             <td><code>string</code></td>
             <td>
-                <code>string[8192]</code>
+                <code>string:8192</code>
             </td>
             <td></td>
         </tr>

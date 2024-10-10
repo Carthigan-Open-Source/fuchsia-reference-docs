@@ -2309,7 +2309,7 @@ postoffsets = [0 0 0]</p>
         <tr id="SetDisplayColorConversionCmdHACK.preoffsets">
             <td><code>preoffsets</code></td>
             <td>
-                <code>float32[3]</code>
+                <code>array&lt;float32,&nbsp;3&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2317,7 +2317,7 @@ postoffsets = [0 0 0]</p>
         <tr id="SetDisplayColorConversionCmdHACK.matrix">
             <td><code>matrix</code></td>
             <td>
-                <code>float32[9]</code>
+                <code>array&lt;float32,&nbsp;9&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2325,7 +2325,7 @@ postoffsets = [0 0 0]</p>
         <tr id="SetDisplayColorConversionCmdHACK.postoffsets">
             <td><code>postoffsets</code></td>
             <td>
-                <code>float32[3]</code>
+                <code>array&lt;float32,&nbsp;3&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -3733,7 +3733,7 @@ corresponding ViewHolder after the View's first frame render request.</p>
         <tr id="mat4.matrix">
             <td><code>matrix</code></td>
             <td>
-                <code>float32[16]</code>
+                <code>array&lt;float32,&nbsp;16&gt;</code>
             </td>
             <td><p>Column major order.</p>
 </td>

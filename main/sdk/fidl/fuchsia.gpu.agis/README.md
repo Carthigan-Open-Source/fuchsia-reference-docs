@@ -74,7 +74,7 @@ that matches the client id |id|.</p>
         <tr>
             <td><code>process_name</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
         </tr>
 </table>
@@ -239,7 +239,7 @@ For AGI, gapis will be the only client of this Vtcs interface.</p>
         <tr id="Observer_Vtcs_Response.vtcs">
             <td><code>vtcs</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Vtc'>Vtc</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='#Vtc'>Vtc</a>&gt;:128</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -313,7 +313,7 @@ Inspector (AGI) application.</p>
 <td><h3 id="Vtc.process_name" class="add-link hide-from-toc">3</h3></td>
             <td><code>process_name</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
             <td></td>
         </tr>

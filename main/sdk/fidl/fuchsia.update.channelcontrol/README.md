@@ -34,7 +34,7 @@
         <tr>
             <td><code>channel</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
         </tr>
 </table>
@@ -65,7 +65,7 @@ checks.  It's always one of:
         <tr>
             <td><code>channel</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
         </tr>
 </table>
@@ -89,7 +89,7 @@ There may be other, unlisted channels.</p>
         <tr>
             <td><code>channels</code></td>
             <td>
-                <code>vector&lt;string&gt;[100]</code>
+                <code>vector&lt;string:128&gt;:100</code>
             </td>
         </tr>
 </table>
@@ -114,7 +114,7 @@ valid.</p>
         <tr>
             <td><code>channel</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
         </tr>
 </table>

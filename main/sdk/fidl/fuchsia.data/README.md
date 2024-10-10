@@ -18,7 +18,7 @@
         <tr id="DictionaryEntry.key">
             <td><code>key</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -50,7 +50,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 <td><h3 id="Dictionary.entries" class="add-link hide-from-toc">1</h3></td>
             <td><code>entries</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DictionaryEntry'>DictionaryEntry</a>&gt;[1024]</code>
+                <code>vector&lt;<a class='link' href='#DictionaryEntry'>DictionaryEntry</a>&gt;:1024</code>
             </td>
             <td></td>
         </tr>
@@ -68,7 +68,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 <td><h3 id="DictionaryValue.str" class="add-link hide-from-toc">1</h3></td>
             <td><code>str</code></td>
             <td>
-                <code>string[32768]</code>
+                <code>string:32768</code>
             </td>
             <td></td>
         </tr>
@@ -76,7 +76,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 <td><h3 id="DictionaryValue.str_vec" class="add-link hide-from-toc">2</h3></td>
             <td><code>str_vec</code></td>
             <td>
-                <code>vector&lt;string&gt;[1024]</code>
+                <code>vector&lt;string:32768&gt;:1024</code>
             </td>
             <td></td>
         </tr>
@@ -84,7 +84,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 <td><h3 id="DictionaryValue.obj_vec" class="add-link hide-from-toc">3</h3></td>
             <td><code>obj_vec</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Dictionary'>Dictionary</a>&gt;[1024]</code>
+                <code>vector&lt;<a class='link' href='#Dictionary'>Dictionary</a>&gt;:1024</code>
             </td>
             <td></td>
         </tr>

@@ -622,7 +622,7 @@ buffers below.</p>
         <tr id="Sdmmc_Request_Response.response">
             <td><code>response</code></td>
             <td>
-                <code>uint32[4]</code>
+                <code>array&lt;uint32,&nbsp;4&gt;</code>
             </td>
             <td></td>
             <td>No default</td>

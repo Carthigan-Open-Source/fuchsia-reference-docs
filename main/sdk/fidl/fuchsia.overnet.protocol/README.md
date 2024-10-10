@@ -72,7 +72,7 @@ advertised service <code>service_name</code>.</p>
         <tr id="ConnectToService.service_name">
             <td><code>service_name</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td><p>Which service to connect to.</p>
 </td>
@@ -311,7 +311,7 @@ be processed <em>prior</em> to processing any messages from the new endpoint.</p
         <tr id="ZirconChannelMessage.bytes">
             <td><code>bytes</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[65536]</code>
+                <code>vector&lt;uint8&gt;:65536</code>
             </td>
             <td><p>Bytes part of the payload.</p>
 </td>
@@ -320,7 +320,7 @@ be processed <em>prior</em> to processing any messages from the new endpoint.</p
         <tr id="ZirconChannelMessage.handles">
             <td><code>handles</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ZirconHandle'>ZirconHandle</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#ZirconHandle'>ZirconHandle</a>&gt;:64</code>
             </td>
             <td><p>Handles part of the payload.</p>
 </td>
@@ -399,7 +399,7 @@ message on the connection stream.</p>
 <td><h3 id="PeerDescription.services" class="add-link hide-from-toc">1</h3></td>
             <td><code>services</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;string:255&gt;</code>
             </td>
             <td><p>The set of services published by this node.</p>
 </td>

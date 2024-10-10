@@ -1099,7 +1099,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
         <tr id="Key.value">
             <td><code>value</code></td>
             <td>
-                <code>uint8[16]</code>
+                <code>array&lt;uint8,&nbsp;16&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1667,7 +1667,7 @@ expressed a preference.</p>
 <td><h3 id="BredrBondData.services" class="add-link hide-from-toc">2</h3></td>
             <td><code>services</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;[65535]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;:65535</code>
             </td>
             <td><p>Known service UUIDs obtained from EIR data or SDP.</p>
 </td>
@@ -1842,7 +1842,7 @@ is consistent with that distributed to its bonded peers.</p>
 <td><h3 id="LeBondData.services" class="add-link hide-from-toc">2</h3></td>
             <td><code>services</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;[65535]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;:65535</code>
             </td>
             <td><p>Known GATT service UUIDs.</p>
 </td>
@@ -2100,7 +2100,7 @@ appearance information was obtained over advertising and/or GATT.</p>
 <td><h3 id="Peer.services" class="add-link hide-from-toc">11</h3></td>
             <td><code>services</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;[65535]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;:65535</code>
             </td>
             <td><p>The list of service UUIDs known to be available on this peer.</p>
 <p>This is a legacy field that should not be depended on for new code.</p>
@@ -2110,7 +2110,7 @@ appearance information was obtained over advertising and/or GATT.</p>
 <td><h3 id="Peer.le_services" class="add-link hide-from-toc">12</h3></td>
             <td><code>le_services</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;[65535]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;:65535</code>
             </td>
             <td><p>The list of service UUIDs known to be available on the LE transport.</p>
 <p>Never present if technology is CLASSIC.</p>
@@ -2120,7 +2120,7 @@ appearance information was obtained over advertising and/or GATT.</p>
 <td><h3 id="Peer.bredr_services" class="add-link hide-from-toc">13</h3></td>
             <td><code>bredr_services</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;[65535]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;:65535</code>
             </td>
             <td><p>The cached list of service UUIDs previously discovered on the BR/EDR transport.
 Services are not removed if peer is disconnected if subsequent searches don't find them.</p>

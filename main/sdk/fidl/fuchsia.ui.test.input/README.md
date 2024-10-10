@@ -862,7 +862,7 @@ move focus to the <textarea> before inject key events.</p>
 <td><h3 id="KeyboardInputListenerReportTextInputRequest.text" class="add-link hide-from-toc">1</h3></td>
             <td><code>text</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>The content of the text input received by the reporter.</p>
 </td>
@@ -916,7 +916,7 @@ move focus to the <textarea> before inject key events.</p>
 <td><h3 id="KeyboardSimulateUsAsciiTextEntryRequest.text" class="add-link hide-from-toc">1</h3></td>
             <td><code>text</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td></td>
         </tr>
@@ -933,7 +933,7 @@ move focus to the <textarea> before inject key events.</p>
 <td><h3 id="MediaButtonsDeviceSendButtonsStateRequest.buttons" class="add-link hide-from-toc">1</h3></td>
             <td><code>buttons</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#ConsumerControlButton'>ConsumerControlButton</a>&gt;[255]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#ConsumerControlButton'>ConsumerControlButton</a>&gt;:255</code>
             </td>
             <td><p>The button receiving the button press.</p>
 </td>
@@ -998,7 +998,7 @@ capable of ns-level precision, but still report in ns-level units.</p>
 <td><h3 id="MouseInputListenerReportMouseInputRequest.component_name" class="add-link hide-from-toc">4</h3></td>
             <td><code>component_name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>Name of the component to help distinguish responses from multiple components.</p>
 <p>NOTE: This name is <em>independent</em> of component framework, so the reporter and
@@ -1009,7 +1009,7 @@ listener are free to agree on an arbitrary value.</p>
 <td><h3 id="MouseInputListenerReportMouseInputRequest.buttons" class="add-link hide-from-toc">5</h3></td>
             <td><code>buttons</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#MouseButton'>MouseButton</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='#MouseButton'>MouseButton</a>&gt;:32</code>
             </td>
             <td><p>The pressed buttons that the reporter received.</p>
 </td>
@@ -1074,7 +1074,7 @@ coordinates.</p>
 <td><h3 id="MouseSimulateMouseEventRequest.pressed_buttons" class="add-link hide-from-toc">1</h3></td>
             <td><code>pressed_buttons</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#MouseButton'>MouseButton</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='#MouseButton'>MouseButton</a>&gt;:32</code>
             </td>
             <td><p>Set of buttons that are currently pressed.
 Must NOT contain duplicates.</p>
@@ -1410,7 +1410,7 @@ capable of ns-level precision, but still report in ns-level units.</p>
 <td><h3 id="TouchInputListenerReportTouchInputRequest.component_name" class="add-link hide-from-toc">5</h3></td>
             <td><code>component_name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>Name of the component to help distinguish responses from multiple components.</p>
 <p>NOTE: This name is <em>independent</em> of component framework, so the reporter and
@@ -1461,7 +1461,7 @@ is responsible for assembling the fingers as needed</p>
 <td><h3 id="TouchScreenSimulateMultiFingerGestureRequest.start_locations" class="add-link hide-from-toc">1</h3></td>
             <td><code>start_locations</code></td>
             <td>
-                <code>[10]</code>
+                <code>array&lt;<a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Vec'>Vec</a>,&nbsp;10&gt;</code>
             </td>
             <td><p>Starting locations of the gesture, in the coordinate units specified during
 registration.</p>
@@ -1471,7 +1471,7 @@ registration.</p>
 <td><h3 id="TouchScreenSimulateMultiFingerGestureRequest.end_locations" class="add-link hide-from-toc">2</h3></td>
             <td><code>end_locations</code></td>
             <td>
-                <code>[10]</code>
+                <code>array&lt;<a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Vec'>Vec</a>,&nbsp;10&gt;</code>
             </td>
             <td><p>End locations of the gesture, in the coordinate units specified during
 registration.</p>
@@ -1510,7 +1510,7 @@ fixed length, we use this field to know how many fingers in gesture.</p>
 <td><h3 id="TouchScreenSimulateMultiTapRequest.tap_locations" class="add-link hide-from-toc">1</h3></td>
             <td><code>tap_locations</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Vec'>Vec</a>&gt;[10]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Vec'>Vec</a>&gt;:10</code>
             </td>
             <td><p>Locations of the tap event, in the coordinate units specified during
 registration.</p>

@@ -57,7 +57,7 @@
         <tr>
             <td><code>process_names</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;string:32&gt;</code>
             </td>
         </tr>
 </table>
@@ -563,7 +563,7 @@ pattern will result in a NO_PATTERN error.</p>
         <tr id="ProcessInfo.moniker">
             <td><code>moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
             <td></td>
             <td>No default</td>

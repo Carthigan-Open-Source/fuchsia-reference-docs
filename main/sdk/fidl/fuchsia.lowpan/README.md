@@ -49,13 +49,13 @@ on the server will always have this behavior.</p>
         <tr>
             <td><code>added</code></td>
             <td>
-                <code>vector&lt;string&gt;[8]</code>
+                <code>vector&lt;<a class='link' href='#InterfaceName'>InterfaceName</a>&gt;:8</code>
             </td>
         </tr>
         <tr>
             <td><code>removed</code></td>
             <td>
-                <code>vector&lt;string&gt;[8]</code>
+                <code>vector&lt;<a class='link' href='#InterfaceName'>InterfaceName</a>&gt;:8</code>
             </td>
         </tr>
 </table>
@@ -74,7 +74,7 @@ on the server will always have this behavior.</p>
         <tr id="MacAddress.octets">
             <td><code>octets</code></td>
             <td>
-                <code>uint8[8]</code>
+                <code>array&lt;uint8,&nbsp;8&gt;</code>
             </td>
             <td></td>
             <td>No default</td>

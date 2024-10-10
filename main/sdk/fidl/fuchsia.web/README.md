@@ -381,7 +381,7 @@ bindings were added. If a script is added which clobbers an existing script of t
         <tr>
             <td><code>origins</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;<a class='link' href='#Url'>Url</a>&gt;</code>
             </td>
         </tr>
         <tr>
@@ -607,7 +607,7 @@ the script in arbitrary or unpredictable ways.</p>
         <tr>
             <td><code>origins</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;<a class='link' href='#Url'>Url</a>&gt;</code>
             </td>
         </tr>
         <tr>
@@ -645,7 +645,7 @@ a result.</p>
         <tr>
             <td><code>origins</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;<a class='link' href='#Url'>Url</a>&gt;</code>
             </td>
         </tr>
         <tr>
@@ -1133,7 +1133,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
         <tr>
             <td><code>rules</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#UrlRequestRewriteRule'>UrlRequestRewriteRule</a>&gt;[4096]</code>
+                <code>vector&lt;<a class='link' href='#UrlRequestRewriteRule'>UrlRequestRewriteRule</a>&gt;:4096</code>
             </td>
         </tr>
 </table>
@@ -1912,7 +1912,7 @@ they describe with a <code>&quot;._metadata&quot;</code> suffix.</p>
 <td><h3 id="ContentDirectoryProvider.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td><p>Name of the provider. Must be non-empty and composed solely of alphanumerics, dots, and
 dashes.</p>
@@ -1978,7 +1978,7 @@ that at least 4096 bytes are supported.</p>
 <td><h3 id="CookieId.domain" class="add-link hide-from-toc">2</h3></td>
             <td><code>domain</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td><p>The RFC1034 &quot;subdomain&quot; to which this cookie is scoped.
 e.g. &quot;example.com&quot; allows access from all *.example.com sub-domains.</p>
@@ -1988,7 +1988,7 @@ e.g. &quot;example.com&quot; allows access from all *.example.com sub-domains.</
 <td><h3 id="CookieId.path" class="add-link hide-from-toc">3</h3></td>
             <td><code>path</code></td>
             <td>
-                <code>string[65536]</code>
+                <code>string:65536</code>
             </td>
             <td><p>The URL &quot;path&quot; prefix to which this cookie is scoped.
 e.g. &quot;/&quot; allows access from all paths.</p>
@@ -2060,7 +2060,7 @@ unset, then the created <a class='link' href='#Context'>Context</a> will be stat
 <td><h3 id="CreateContextParams.user_agent_product" class="add-link hide-from-toc">3</h3></td>
             <td><code>user_agent_product</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td><p>Optional string describing the embedding product to append to the User-Agent string.
 See the specification for the
@@ -2072,7 +2072,7 @@ Requires that <code>user_agent_version</code> is also specified.</p>
 <td><h3 id="CreateContextParams.user_agent_version" class="add-link hide-from-toc">4</h3></td>
             <td><code>user_agent_version</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td><p>Optional version for the embedding product to append to the User-Agent string.</p>
 <p>Requires that <code>user_agent_product</code> is also specified.</p>
@@ -2096,7 +2096,7 @@ for the context.</p>
 <td><h3 id="CreateContextParams.content_directories" class="add-link hide-from-toc">6</h3></td>
             <td><code>content_directories</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ContentDirectoryProvider'>ContentDirectoryProvider</a>&gt;[100]</code>
+                <code>vector&lt;<a class='link' href='#ContentDirectoryProvider'>ContentDirectoryProvider</a>&gt;:100</code>
             </td>
             <td><p>List of providers whose contents will be served by <code>fuchsia-dir://</code> URLs.</p>
 </td>
@@ -2115,7 +2115,7 @@ additional services in <code>service_directory</code>.</p>
 <td><h3 id="CreateContextParams.playready_key_system" class="add-link hide-from-toc">8</h3></td>
             <td><code>playready_key_system</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td><p>Enables PlayReady CDM for the Context using the specified string as a key system
 string. The string should be a reverse domain name, as required by
@@ -2130,7 +2130,7 @@ string. The string should be a reverse domain name, as required by
 <td><h3 id="CreateContextParams.unsafely_treat_insecure_origins_as_secure" class="add-link hide-from-toc">9</h3></td>
             <td><code>unsafely_treat_insecure_origins_as_secure</code></td>
             <td>
-                <code>vector&lt;string&gt;[100]</code>
+                <code>vector&lt;<a class='link' href='#UrlSchemeAndHostName'>UrlSchemeAndHostName</a>&gt;:100</code>
             </td>
             <td><p>Treat given insecure origins as secure origins. For the definition of secure contexts, see
 <a href="https://w3c.github.io/webappsec-secure-contexts/">Secure Contexts</a> and
@@ -2142,7 +2142,7 @@ string. The string should be a reverse domain name, as required by
 <td><h3 id="CreateContextParams.cors_exempt_headers" class="add-link hide-from-toc">10</h3></td>
             <td><code>cors_exempt_headers</code></td>
             <td>
-                <code>vector&lt;vector&lt;uint8&gt;&gt;</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.net.http/'>fuchsia.net.http</a>/<a class='link' href='../fuchsia.net.http/#HeaderName'>HeaderName</a>&gt;</code>
             </td>
             <td><p>Specifies a set of header names for which <a href="https://www.w3.org/TR/cors/">Cross-Origin Resource Sharing
 (CORS)</a> checks should not be enforced.</p>
@@ -2644,7 +2644,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
 <td><h3 id="UrlRequestRewriteAddHeaders.headers" class="add-link hide-from-toc">1</h3></td>
             <td><code>headers</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.net.http/'>fuchsia.net.http</a>/<a class='link' href='../fuchsia.net.http/#Header'>Header</a>&gt;[4096]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.net.http/'>fuchsia.net.http</a>/<a class='link' href='../fuchsia.net.http/#Header'>Header</a>&gt;:4096</code>
             </td>
             <td></td>
         </tr>
@@ -2749,7 +2749,7 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
 <td><h3 id="UrlRequestRewriteRule.hosts_filter" class="add-link hide-from-toc">1</h3></td>
             <td><code>hosts_filter</code></td>
             <td>
-                <code>vector&lt;string&gt;[4096]</code>
+                <code>vector&lt;<a class='link' href='#UrlHostName'>UrlHostName</a>&gt;:4096</code>
             </td>
             <td><p>Set of hosts to apply the rules to. If not set, the rule will apply to every request,
 independent of host.</p>
@@ -2759,7 +2759,7 @@ independent of host.</p>
 <td><h3 id="UrlRequestRewriteRule.schemes_filter" class="add-link hide-from-toc">2</h3></td>
             <td><code>schemes_filter</code></td>
             <td>
-                <code>vector&lt;string&gt;[4096]</code>
+                <code>vector&lt;<a class='link' href='#UrlSchemeName'>UrlSchemeName</a>&gt;:4096</code>
             </td>
             <td><p>Set of schemes to apply the rules to. If not set, the rule will apply to every request,
 independent of scheme.</p>
@@ -2769,7 +2769,7 @@ independent of scheme.</p>
 <td><h3 id="UrlRequestRewriteRule.rewrites" class="add-link hide-from-toc">3</h3></td>
             <td><code>rewrites</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#UrlRequestRewrite'>UrlRequestRewrite</a>&gt;[4096]</code>
+                <code>vector&lt;<a class='link' href='#UrlRequestRewrite'>UrlRequestRewrite</a>&gt;:4096</code>
             </td>
             <td><p>URL request rewrites to apply.</p>
 </td>

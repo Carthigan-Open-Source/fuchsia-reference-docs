@@ -164,7 +164,7 @@ empty vector to signal the end of the stream.</p>
         <tr id="BuildId.value">
             <td><code>value</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32]</code>
+                <code>vector&lt;uint8&gt;:32</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -518,7 +518,7 @@ last entry refers to the frame at the root of the call stack.</p>
 <td><h3 id="StoredSnapshot.snapshot_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>snapshot_name</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
             <td><p>The name given to this snapshot.</p>
 </td>
@@ -536,7 +536,7 @@ last entry refers to the frame at the root of the call stack.</p>
 <td><h3 id="StoredSnapshot.process_name" class="add-link hide-from-toc">4</h3></td>
             <td><code>process_name</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
             <td><p>The name of the process that this snapshot refers to.</p>
 </td>
@@ -575,7 +575,7 @@ thread changed its name between different allocations).</p>
 <td><h3 id="ThreadInfo.name" class="add-link hide-from-toc">3</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
             <td><p>The name of the thread that this entry refers to.</p>
 </td>
@@ -594,7 +594,7 @@ thread changed its name between different allocations).</p>
 <td><h3 id="ProcessSelector.by_name" class="add-link hide-from-toc">1</h3></td>
             <td><code>by_name</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
             <td><p>Matches any process with the given ZX_PROP_NAME.</p>
 </td>

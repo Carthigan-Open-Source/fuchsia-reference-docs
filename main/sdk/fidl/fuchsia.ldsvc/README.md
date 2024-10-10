@@ -63,7 +63,7 @@ file to supply for a given name.</p>
         <tr>
             <td><code>config</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
         </tr>
 </table>
@@ -106,7 +106,7 @@ handle containing the file.</p>
         <tr>
             <td><code>object_name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
         </tr>
 </table>

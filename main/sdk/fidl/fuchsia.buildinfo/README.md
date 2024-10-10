@@ -52,7 +52,7 @@
 <td><h3 id="BuildInfo.product_config" class="add-link hide-from-toc">1</h3></td>
             <td><code>product_config</code></td>
             <td>
-                <code>string[100]</code>
+                <code>string:100</code>
             </td>
             <td><p>A description of the product configuration used at build time, determined
 by the value passed as PRODUCT in 'fx set'. See 'fx list-products' for a
@@ -63,7 +63,7 @@ list of possible values.</p>
 <td><h3 id="BuildInfo.board_config" class="add-link hide-from-toc">2</h3></td>
             <td><code>board_config</code></td>
             <td>
-                <code>string[100]</code>
+                <code>string:100</code>
             </td>
             <td><p>A description of the board configuration used at build time, determined by
 the value passed as BOARD in 'fx set'. See <code>fx list-boards</code> for a list of
@@ -74,7 +74,7 @@ possible values.</p>
 <td><h3 id="BuildInfo.version" class="add-link hide-from-toc">3</h3></td>
             <td><code>version</code></td>
             <td>
-                <code>string[100]</code>
+                <code>string:100</code>
             </td>
             <td><p>A description of the version of the build. Defaults to the same string as
 latest_commit_date.</p>
@@ -84,7 +84,7 @@ latest_commit_date.</p>
 <td><h3 id="BuildInfo.latest_commit_date" class="add-link hide-from-toc">4</h3></td>
             <td><code>latest_commit_date</code></td>
             <td>
-                <code>string[100]</code>
+                <code>string:100</code>
             </td>
             <td><p>The timestamp of the most recent commit to the integration repository
 (specifically, the &quot;CommitDate&quot; field) formatted in strict ISO 8601 format in
@@ -95,7 +95,7 @@ the UTC timezone. Example: &quot;2019-03-28T15:42:20+00:00&quot;</p>
 <td><h3 id="BuildInfo.platform_version" class="add-link hide-from-toc">5</h3></td>
             <td><code>platform_version</code></td>
             <td>
-                <code>string[100]</code>
+                <code>string:100</code>
             </td>
             <td><p>The version of the Fuchsia platform included in the build.
 Provided by Assembly from platform artifacts.</p>
@@ -106,7 +106,7 @@ Provided by Assembly from platform artifacts.</p>
 <td><h3 id="BuildInfo.product_version" class="add-link hide-from-toc">6</h3></td>
             <td><code>product_version</code></td>
             <td>
-                <code>string[100]</code>
+                <code>string:100</code>
             </td>
             <td><p>The product version of this build.
 Provided in Assembly product configuration.

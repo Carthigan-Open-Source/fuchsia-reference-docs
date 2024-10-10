@@ -399,7 +399,7 @@ protocol. This field is required.</p>
 <td><h3 id="WlanPhyImpl_GetSupportedMacRoles_Response.supported_mac_roles" class="add-link hide-from-toc">1</h3></td>
             <td><code>supported_mac_roles</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanMacRole'>WlanMacRole</a>&gt;[16]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanMacRole'>WlanMacRole</a>&gt;:16</code>
             </td>
             <td></td>
         </tr>
@@ -416,7 +416,7 @@ protocol. This field is required.</p>
 <td><h3 id="WlanPhyCountry.alpha2" class="add-link hide-from-toc">1</h3></td>
             <td><code>alpha2</code></td>
             <td>
-                <code>uint8[2]</code>
+                <code>array&lt;uint8,&nbsp;2&gt;</code>
             </td>
             <td><p>ISO Alpha-2 takes two octet alphabet characters.
 This needs to be expanded if at least one WLAN device driver or firmware

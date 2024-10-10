@@ -63,7 +63,7 @@ if not.</li>
         <tr>
             <td><code>addresses</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#HostAddress'>HostAddress</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#HostAddress'>HostAddress</a>&gt;:64</code>
             </td>
         </tr>
 </table>
@@ -131,7 +131,7 @@ calling another method.</p>
         <tr>
             <td><code>addresses</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#HostAddress'>HostAddress</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#HostAddress'>HostAddress</a>&gt;:64</code>
             </td>
         </tr>
 </table>
@@ -180,7 +180,7 @@ channel is closed.</p>
         <tr>
             <td><code>addresses</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>&gt;:64</code>
             </td>
         </tr>
         <tr>
@@ -246,7 +246,7 @@ transmitted. Strings in <code>text</code> are transmitted in the TXT record.</p>
         <tr>
             <td><code>source_addresses</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>&gt;:64</code>
             </td>
         </tr>
 </table>
@@ -294,7 +294,7 @@ subtype collection is empty.</p>
         <tr>
             <td><code>subtypes</code></td>
             <td>
-                <code>vector&lt;string&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#subtype_name'>subtype_name</a>&gt;:256</code>
             </td>
         </tr>
 </table>
@@ -473,7 +473,7 @@ in the TXT resource.</li>
         <tr>
             <td><code>source_addresses</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>&gt;:64</code>
             </td>
         </tr>
 </table>
@@ -521,7 +521,7 @@ subtype collection is empty.</p>
         <tr>
             <td><code>subtypes</code></td>
             <td>
-                <code>vector&lt;string&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#subtype_name'>subtype_name</a>&gt;:256</code>
             </td>
         </tr>
 </table>
@@ -1061,7 +1061,7 @@ channel being closed.</p>
         <tr id="Publication.text">
             <td><code>text</code></td>
             <td>
-                <code>vector&lt;string&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#txt_string'>txt_string</a>&gt;:256</code>
             </td>
             <td><p>Text strings describing the instance.</p>
 </td>
@@ -1519,7 +1519,7 @@ host name. If this value is not supplied, probing is performed.</p>
 <td><h3 id="ServiceInstance.text" class="add-link hide-from-toc">5</h3></td>
             <td><code>text</code></td>
             <td>
-                <code>vector&lt;string&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#txt_string'>txt_string</a>&gt;:256</code>
             </td>
             <td><p>Text strings describing the instance. Deprecated: use <code>text_strings</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
@@ -1558,7 +1558,7 @@ host name. If this value is not supplied, probing is performed.</p>
 <td><h3 id="ServiceInstance.addresses" class="add-link hide-from-toc">9</h3></td>
             <td><code>addresses</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a>&gt;:64</code>
             </td>
             <td><p>The socket addresses for the service instance.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
@@ -1568,7 +1568,7 @@ host name. If this value is not supplied, probing is performed.</p>
 <td><h3 id="ServiceInstance.text_strings" class="add-link hide-from-toc">10</h3></td>
             <td><code>text_strings</code></td>
             <td>
-                <code>vector&lt;vector&lt;uint8&gt;&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#txt_character_string'>txt_character_string</a>&gt;:256</code>
             </td>
             <td><p>Text strings describing the instance.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
@@ -1602,7 +1602,7 @@ channel being closed.</p>
 <td><h3 id="ServiceInstancePublication.text" class="add-link hide-from-toc">2</h3></td>
             <td><code>text</code></td>
             <td>
-                <code>vector&lt;vector&lt;uint8&gt;&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#txt_character_string'>txt_character_string</a>&gt;:256</code>
             </td>
             <td><p>Text strings describing the instance. If this value is not supplied, no text strings are
 associated with the instance in this publication.</p>

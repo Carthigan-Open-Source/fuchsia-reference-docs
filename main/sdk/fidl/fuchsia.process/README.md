@@ -244,7 +244,7 @@ library loader scoped to that package.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[2048]</code>
+                <code>string:2048</code>
             </td>
         </tr>
 </table>
@@ -336,7 +336,7 @@ arguments.</p>
         <tr id="LaunchInfo.name">
             <td><code>name</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
             <td><p>The name to assign to the created process.</p>
 </td>

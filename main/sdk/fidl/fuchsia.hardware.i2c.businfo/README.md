@@ -23,7 +23,7 @@
 <td><h3 id="I2CBusMetadata.channels" class="add-link hide-from-toc">1</h3></td>
             <td><code>channels</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#I2CChannel'>I2CChannel</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='#I2CChannel'>I2CChannel</a>&gt;:128</code>
             </td>
             <td></td>
         </tr>
@@ -124,7 +124,7 @@ TODO(https://fxbug.dev/42158297): remove this once x86 uses ACPI properly.</p>
 <td><h3 id="I2CChannel.name" class="add-link hide-from-toc">9</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
             <td><p>Friendly name for this bus. Will default to the empty string if not
 specified.</p>

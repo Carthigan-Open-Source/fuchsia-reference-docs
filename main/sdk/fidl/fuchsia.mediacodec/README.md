@@ -191,7 +191,7 @@ main CodecFactory connects to the driver-local CodecFactory.</p>
         <tr>
             <td><code>codecs</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#CodecDescription'>CodecDescription</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#CodecDescription'>CodecDescription</a>&gt;:256</code>
             </td>
         </tr>
 </table>
@@ -234,7 +234,7 @@ need to implement GetDetailedCodecDescriptions however.</p>
         <tr id="CodecDescription.mime_type">
             <td><code>mime_type</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
             <td><p>The mime type of the compressed format.  For decoders this is the mime
 type of the input.  For encoders, this is the mime type of the output.</p>
@@ -354,7 +354,7 @@ warnings/errors when a new value is added.</p>
 <td><h3 id="CodecFactoryGetDetailedCodecDescriptionsResponse.codecs" class="add-link hide-from-toc">1</h3></td>
             <td><code>codecs</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DetailedCodecDescription'>DetailedCodecDescription</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#DetailedCodecDescription'>DetailedCodecDescription</a>&gt;:256</code>
             </td>
             <td></td>
         </tr>
@@ -886,7 +886,7 @@ successfully.</p>
 <td><h3 id="DetailedCodecDescription.mime_type" class="add-link hide-from-toc">2</h3></td>
             <td><code>mime_type</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
             <td><p>The mime type of the compressed format.  For decoders this is the mime
 type of the input.  For encoders, this is the mime type of the output.</p>
@@ -943,7 +943,7 @@ encoder/decoder supports along with requirements for using each profile.</p>
 <td><h3 id="ProfileDescriptions.decoder_profile_descriptions" class="add-link hide-from-toc">1</h3></td>
             <td><code>decoder_profile_descriptions</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DecoderProfileDescription'>DecoderProfileDescription</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#DecoderProfileDescription'>DecoderProfileDescription</a>&gt;:256</code>
             </td>
             <td><p>A list of |DecoderProfileDescription| that describe what codec profiles this
 decoder supports along with requirements that must be adhered to if the client
@@ -956,7 +956,7 @@ unique |profile|.</p>
 <td><h3 id="ProfileDescriptions.encoder_profile_descriptions" class="add-link hide-from-toc">2</h3></td>
             <td><code>encoder_profile_descriptions</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#EncoderProfileDescription'>EncoderProfileDescription</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#EncoderProfileDescription'>EncoderProfileDescription</a>&gt;:256</code>
             </td>
             <td></td>
         </tr>

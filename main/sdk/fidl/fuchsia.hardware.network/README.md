@@ -146,7 +146,7 @@ device.</li>
         <tr>
             <td><code>session_name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
         </tr>
         <tr>
@@ -691,7 +691,7 @@ port's supported frames.</li>
         <tr>
             <td><code>rx_frames</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#FrameType'>FrameType</a>&gt;[4]</code>
+                <code>vector&lt;<a class='link' href='#FrameType'>FrameType</a>&gt;:4</code>
             </td>
         </tr>
 </table>
@@ -1384,7 +1384,7 @@ buffer. Required.</p>
 <td><h3 id="DeviceBaseInfo.rx_accel" class="add-link hide-from-toc">10</h3></td>
             <td><code>rx_accel</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#RxAcceleration'>RxAcceleration</a>&gt;[16]</code>
+                <code>vector&lt;<a class='link' href='#RxAcceleration'>RxAcceleration</a>&gt;:16</code>
             </td>
             <td><p>Available rx acceleration flags for this device.</p>
 <p><code>rx_accel</code> maps the <code>RX_ACCEL_*</code> flags in the frame descriptors with
@@ -1397,7 +1397,7 @@ semantic acceleration features described by <a class='link' href='#RxAcceleratio
 <td><h3 id="DeviceBaseInfo.tx_accel" class="add-link hide-from-toc">11</h3></td>
             <td><code>tx_accel</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#TxAcceleration'>TxAcceleration</a>&gt;[16]</code>
+                <code>vector&lt;<a class='link' href='#TxAcceleration'>TxAcceleration</a>&gt;:16</code>
             </td>
             <td><p>Available tx acceleration flags for this device.</p>
 <p><code>tx_accel</code> maps the <code>TX_ACCEL_*</code> flags in the frame descriptors with
@@ -1472,7 +1472,7 @@ needed to be able to store frame metadata.</p>
 <td><h3 id="PortBaseInfo.rx_types" class="add-link hide-from-toc">2</h3></td>
             <td><code>rx_types</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#FrameType'>FrameType</a>&gt;[4]</code>
+                <code>vector&lt;<a class='link' href='#FrameType'>FrameType</a>&gt;:4</code>
             </td>
             <td><p>Supported rx frame types on this port. Required.</p>
 <p>Clients may open sessions subscribing to a subset of <code>rx_types</code> frame
@@ -1483,7 +1483,7 @@ types on this port.</p>
 <td><h3 id="PortBaseInfo.tx_types" class="add-link hide-from-toc">3</h3></td>
             <td><code>tx_types</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#FrameTypeSupport'>FrameTypeSupport</a>&gt;[4]</code>
+                <code>vector&lt;<a class='link' href='#FrameTypeSupport'>FrameTypeSupport</a>&gt;:4</code>
             </td>
             <td><p>Supported tx frame types on this port. Required.</p>
 <p>Frames destined to this port whose frame type is not in <code>tx_types</code> are

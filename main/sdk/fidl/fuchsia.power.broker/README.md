@@ -565,7 +565,7 @@ the required element's ElementControl protocol.</p>
         <tr id="LevelDependency.requires_level_by_preference">
             <td><code>requires_level_by_preference</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#PowerLevel'>PowerLevel</a>&gt;:256</code>
             </td>
             <td><p>A list of levels in decreasing preferential order that power broker
 should attempt to make required for this dependency to be satisfied.
@@ -888,7 +888,7 @@ across reboots of the same build, but consistency is not guaranteed between diff
 <td><h3 id="ElementPowerLevelNames.identifier" class="add-link hide-from-toc">1</h3></td>
             <td><code>identifier</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
             <td></td>
         </tr>
@@ -896,7 +896,7 @@ across reboots of the same build, but consistency is not guaranteed between diff
 <td><h3 id="ElementPowerLevelNames.levels" class="add-link hide-from-toc">2</h3></td>
             <td><code>levels</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#PowerLevelName'>PowerLevelName</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#PowerLevelName'>PowerLevelName</a>&gt;:256</code>
             </td>
             <td></td>
         </tr>
@@ -914,7 +914,7 @@ across reboots of the same build, but consistency is not guaranteed between diff
 <td><h3 id="ElementSchema.element_name" class="add-link hide-from-toc">1</h3></td>
             <td><code>element_name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
             <td><p>Human-readable name for logging and debug purposes.</p>
 </td>
@@ -932,7 +932,7 @@ across reboots of the same build, but consistency is not guaranteed between diff
 <td><h3 id="ElementSchema.valid_levels" class="add-link hide-from-toc">3</h3></td>
             <td><code>valid_levels</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#PowerLevel'>PowerLevel</a>&gt;:256</code>
             </td>
             <td><p>All power levels that are valid for this element. Any level not
 specified here will be treated as invalid.</p>
@@ -942,7 +942,7 @@ specified here will be treated as invalid.</p>
 <td><h3 id="ElementSchema.dependencies" class="add-link hide-from-toc">4</h3></td>
             <td><code>dependencies</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#LevelDependency'>LevelDependency</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='#LevelDependency'>LevelDependency</a>&gt;:128</code>
             </td>
             <td><p>List of dependencies for this element's power levels.
 Note: dependencies UPON this element's levels cannot be added here.</p>
@@ -997,7 +997,7 @@ but consistency is not guaranteed between different builds.</p>
 <td><h3 id="ElementStatusEndpoint.identifier" class="add-link hide-from-toc">1</h3></td>
             <td><code>identifier</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
             <td></td>
         </tr>
@@ -1033,7 +1033,7 @@ guaranteed between different builds.</p>
 <td><h3 id="PowerLevelName.name" class="add-link hide-from-toc">2</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[16]</code>
+                <code>string:16</code>
             </td>
             <td></td>
         </tr>

@@ -46,7 +46,7 @@ no more children.</p>
         <tr>
             <td><code>children</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#ChildRef'>ChildRef</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#ChildRef'>ChildRef</a>&gt;:128</code>
             </td>
         </tr>
 </table>
@@ -660,7 +660,7 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
         <tr id="Introspector_GetMoniker_Response.moniker">
             <td><code>moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -676,7 +676,7 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
         <tr id="NamespaceInputEntry.path">
             <td><code>path</code></td>
             <td>
-                <code>string[4095]</code>
+                <code>string:4095</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -991,7 +991,7 @@ capability.</p>
 <td><h3 id="CreateChildArgs.numbered_handles" class="add-link hide-from-toc">1</h3></td>
             <td><code>numbered_handles</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.process/'>fuchsia.process</a>/<a class='link' href='../fuchsia.process/#HandleInfo'>HandleInfo</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.process/'>fuchsia.process</a>/<a class='link' href='../fuchsia.process/#HandleInfo'>HandleInfo</a>&gt;:128</code>
             </td>
             <td><p>The numbered handles to pass to the component instance.</p>
 <p>If the runner for the component does not support the numbered handles it is
@@ -1002,7 +1002,7 @@ expected to close the handles.</p>
 <td><h3 id="CreateChildArgs.dynamic_offers" class="add-link hide-from-toc">2</h3></td>
             <td><code>dynamic_offers</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Offer'>Offer</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Offer'>Offer</a>&gt;:128</code>
             </td>
             <td><p>Dynamic offers that will target the component instance.</p>
 <p>Including <code>OfferDecl</code>s in this vector will cause additional capabilities
@@ -1184,7 +1184,7 @@ be created. The other side is sent to the runner in ComponentStartInfo.</p>
 <td><h3 id="EventHeader.moniker" class="add-link hide-from-toc">2</h3></td>
             <td><code>moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
             <td><p>Relative moniker identifying the component instance. Relative to the scope of the event.</p>
 </td>
@@ -1224,7 +1224,7 @@ composed inside a vector.  See <code>ComponentStartInfo.ns</code> for more detai
 <td><h3 id="NamespaceEntry.path" class="add-link hide-from-toc">1</h3></td>
             <td><code>path</code></td>
             <td>
-                <code>string[4095]</code>
+                <code>string:4095</code>
             </td>
             <td><p>The mount point for the directory, including a
 leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config/data&quot;.</p>
@@ -1275,7 +1275,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
 <td><h3 id="StartChildArgs.numbered_handles" class="add-link hide-from-toc">1</h3></td>
             <td><code>numbered_handles</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.process/'>fuchsia.process</a>/<a class='link' href='../fuchsia.process/#HandleInfo'>HandleInfo</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.process/'>fuchsia.process</a>/<a class='link' href='../fuchsia.process/#HandleInfo'>HandleInfo</a>&gt;:128</code>
             </td>
             <td><p>The numbered handles to pass to the component instance.</p>
 <p>If the runner for the component does not support the numbered handles it
@@ -1288,7 +1288,7 @@ CreateChildArgs.</p>
 <td><h3 id="StartChildArgs.namespace_entries" class="add-link hide-from-toc">2</h3></td>
             <td><code>namespace_entries</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#NamespaceEntry'>NamespaceEntry</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='#NamespaceEntry'>NamespaceEntry</a>&gt;:32</code>
             </td>
             <td><p>The namespace generated by component manager will be extended to include
 any namespace entries listed here before being given to the component's

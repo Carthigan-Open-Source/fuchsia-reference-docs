@@ -595,7 +595,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
         <tr id="GroupInfo.name">
             <td><code>name</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -626,7 +626,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
         <tr id="Info.name">
             <td><code>name</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
             <td></td>
             <td>No default</td>

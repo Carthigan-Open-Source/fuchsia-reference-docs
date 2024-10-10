@@ -299,7 +299,7 @@ on the token will fail.</p>
         <tr>
             <td><code>image_formats</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#ImageFormat_2'>ImageFormat_2</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#ImageFormat_2'>ImageFormat_2</a>&gt;:256</code>
             </td>
         </tr>
 </table>
@@ -594,7 +594,7 @@ notification.</p>
 <td><h3 id="DeviceInfo.vendor_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>vendor_name</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td></td>
         </tr>
@@ -610,7 +610,7 @@ notification.</p>
 <td><h3 id="DeviceInfo.product_name" class="add-link hide-from-toc">4</h3></td>
             <td><code>product_name</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td></td>
         </tr>

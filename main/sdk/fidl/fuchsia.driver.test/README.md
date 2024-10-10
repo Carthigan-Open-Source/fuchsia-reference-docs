@@ -325,7 +325,7 @@ Default: false</p>
 <td><h3 id="RealmArgs.driver_tests_enable" class="add-link hide-from-toc">5</h3></td>
             <td><code>driver_tests_enable</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;<a class='link' href='#DriverName'>DriverName</a>&gt;</code>
             </td>
             <td><p>If this is true, then DriverManager will enable the unit tests
 for each driver in this vector.
@@ -336,7 +336,7 @@ Default: empty</p>
 <td><h3 id="RealmArgs.driver_tests_disable" class="add-link hide-from-toc">6</h3></td>
             <td><code>driver_tests_disable</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;<a class='link' href='#DriverName'>DriverName</a>&gt;</code>
             </td>
             <td><p>If this is true, then DriverManager will disable the unit tests
 for each driver in this vector. This overrides both a specific
@@ -359,7 +359,7 @@ Default: Log levels are set to INFO</p>
 <td><h3 id="RealmArgs.driver_disable" class="add-link hide-from-toc">8</h3></td>
             <td><code>driver_disable</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;<a class='link' href='#DriverName'>DriverName</a>&gt;</code>
             </td>
             <td><p>Disable specific drivers. These drivers will not be bound or loaded.
 Default: empty</p>
@@ -369,7 +369,7 @@ Default: empty</p>
 <td><h3 id="RealmArgs.driver_bind_eager" class="add-link hide-from-toc">9</h3></td>
             <td><code>driver_bind_eager</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;<a class='link' href='#DriverName'>DriverName</a>&gt;</code>
             </td>
             <td><p>Specify drivers to bind 'eagerly'. This turns a driver that normally
 binds as a fallback driver into a driver that will be bound normally.
@@ -488,7 +488,7 @@ Default: never shuts down</p>
 <td><h3 id="RealmArgs.software_devices" class="add-link hide-from-toc">18</h3></td>
             <td><code>software_devices</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SoftwareDevice'>SoftwareDevice</a>&gt;[20]</code>
+                <code>vector&lt;<a class='link' href='#SoftwareDevice'>SoftwareDevice</a>&gt;:20</code>
             </td>
             <td><p>A list of software only devices that should be created. Typically this is used
 to create fake hardware for tests. Devices will be spawned as platform devices

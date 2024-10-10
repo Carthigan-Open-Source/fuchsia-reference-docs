@@ -1285,7 +1285,7 @@ either 48 or 96KHz, the driver would reply with 1 <code>SupportedFormats</code>:
         <tr>
             <td><code>supported_formats</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SupportedFormats'>SupportedFormats</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#SupportedFormats'>SupportedFormats</a>&gt;:64</code>
             </td>
         </tr>
 </table>
@@ -1436,7 +1436,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
         <tr id="Codec_GetDaiFormats_Response.formats">
             <td><code>formats</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DaiSupportedFormats'>DaiSupportedFormats</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#DaiSupportedFormats'>DaiSupportedFormats</a>&gt;:64</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1471,7 +1471,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
         <tr id="Composite_GetDaiFormats_Response.dai_formats">
             <td><code>dai_formats</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DaiSupportedFormats'>DaiSupportedFormats</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#DaiSupportedFormats'>DaiSupportedFormats</a>&gt;:64</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1486,7 +1486,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
         <tr id="Composite_GetRingBufferFormats_Response.ring_buffer_formats">
             <td><code>ring_buffer_formats</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SupportedFormats'>SupportedFormats</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#SupportedFormats'>SupportedFormats</a>&gt;:64</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1642,7 +1642,7 @@ For more detailed information see
         <tr id="DaiSupportedFormats.number_of_channels">
             <td><code>number_of_channels</code></td>
             <td>
-                <code>vector&lt;uint32&gt;[64]</code>
+                <code>vector&lt;uint32&gt;:64</code>
             </td>
             <td><p>Possible number of channels supported.</p>
 </td>
@@ -1651,7 +1651,7 @@ For more detailed information see
         <tr id="DaiSupportedFormats.sample_formats">
             <td><code>sample_formats</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DaiSampleFormat'>DaiSampleFormat</a>&gt;[4]</code>
+                <code>vector&lt;<a class='link' href='#DaiSampleFormat'>DaiSampleFormat</a>&gt;:4</code>
             </td>
             <td><p>Sample formats supported.</p>
 </td>
@@ -1660,7 +1660,7 @@ For more detailed information see
         <tr id="DaiSupportedFormats.frame_formats">
             <td><code>frame_formats</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DaiFrameFormat'>DaiFrameFormat</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#DaiFrameFormat'>DaiFrameFormat</a>&gt;:64</code>
             </td>
             <td><p>Frame formats supported.</p>
 </td>
@@ -1669,7 +1669,7 @@ For more detailed information see
         <tr id="DaiSupportedFormats.frame_rates">
             <td><code>frame_rates</code></td>
             <td>
-                <code>vector&lt;uint32&gt;[64]</code>
+                <code>vector&lt;uint32&gt;:64</code>
             </td>
             <td><p>Rates supported. Values must be listed in ascending order.</p>
 </td>
@@ -1678,7 +1678,7 @@ For more detailed information see
         <tr id="DaiSupportedFormats.bits_per_slot">
             <td><code>bits_per_slot</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[8]</code>
+                <code>vector&lt;uint8&gt;:8</code>
             </td>
             <td><p>The bits per slot supported. Values must be listed in ascending order.</p>
 </td>
@@ -1687,7 +1687,7 @@ For more detailed information see
         <tr id="DaiSupportedFormats.bits_per_sample">
             <td><code>bits_per_sample</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[8]</code>
+                <code>vector&lt;uint8&gt;:8</code>
             </td>
             <td><p>Bits per sample supported. Values must be listed in ascending order.</p>
 </td>
@@ -1703,7 +1703,7 @@ For more detailed information see
         <tr id="Dai_GetDaiFormats_Response.dai_formats">
             <td><code>dai_formats</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DaiSupportedFormats'>DaiSupportedFormats</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#DaiSupportedFormats'>DaiSupportedFormats</a>&gt;:64</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1718,7 +1718,7 @@ For more detailed information see
         <tr id="Dai_GetRingBufferFormats_Response.ring_buffer_formats">
             <td><code>ring_buffer_formats</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SupportedFormats'>SupportedFormats</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#SupportedFormats'>SupportedFormats</a>&gt;:64</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2160,7 +2160,7 @@ high-frequency range of this device.</p>
 <td><h3 id="ChannelSet.attributes" class="add-link hide-from-toc">1</h3></td>
             <td><code>attributes</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ChannelAttributes'>ChannelAttributes</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#ChannelAttributes'>ChannelAttributes</a>&gt;:64</code>
             </td>
             <td><p>Describes attributes for this channel set.
 The size of this vector defines the number of channels supported by this <code>ChannelSet</code>.
@@ -2246,7 +2246,7 @@ If not included, then the driver may be used for both input and output.</p>
 <td><h3 id="CodecProperties.manufacturer" class="add-link hide-from-toc">2</h3></td>
             <td><code>manufacturer</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
             <td><p>UI string for the manufacturer name. If not included, the manufacturer is unspecified.
 If included, this string must be non-empty.</p>
@@ -2257,7 +2257,7 @@ If included, this string must be non-empty.</p>
 <td><h3 id="CodecProperties.product" class="add-link hide-from-toc">3</h3></td>
             <td><code>product</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
             <td><p>UI string for the product name. If not included, the product name is unspecified.
 If included, this string must be non-empty.</p>
@@ -2268,7 +2268,7 @@ If included, this string must be non-empty.</p>
 <td><h3 id="CodecProperties.unique_id" class="add-link hide-from-toc">4</h3></td>
             <td><code>unique_id</code></td>
             <td>
-                <code>uint8[16]</code>
+                <code>array&lt;uint8,&nbsp;16&gt;</code>
             </td>
             <td><p>Unique identifier for the codec.
 If not included, there is no unique id for the Codec.</p>
@@ -2299,7 +2299,7 @@ If not included, there is no unique id for the Codec.</p>
 <td><h3 id="CompositeProperties.manufacturer" class="add-link hide-from-toc">2</h3></td>
             <td><code>manufacturer</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
             <td><p>UI string for the manufacturer name. If not set, the manufacturer is unknown.
 If included, this string must be non-empty.</p>
@@ -2310,7 +2310,7 @@ If included, this string must be non-empty.</p>
 <td><h3 id="CompositeProperties.product" class="add-link hide-from-toc">3</h3></td>
             <td><code>product</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
             <td><p>UI string for the product name. If not set, the product name is unknown.
 If included, this string must be non-empty.</p>
@@ -2321,7 +2321,7 @@ If included, this string must be non-empty.</p>
 <td><h3 id="CompositeProperties.unique_id" class="add-link hide-from-toc">4</h3></td>
             <td><code>unique_id</code></td>
             <td>
-                <code>uint8[16]</code>
+                <code>array&lt;uint8,&nbsp;16&gt;</code>
             </td>
             <td><p>A unique identifier. If not included, there is no unique id for the Device.
 <code>unique_id</code> arrays starting with 0x42, 0x54, ... (or <code>BT</code> in ASCII) are
@@ -2385,7 +2385,7 @@ notification updates to recover the hardware's clock.</p>
 <td><h3 id="DaiProperties.manufacturer" class="add-link hide-from-toc">2</h3></td>
             <td><code>manufacturer</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
             <td><p>UI string for the manufacturer name. If not included, the manufacturer is unspecified.
 If included, this string must be non-empty.</p>
@@ -2396,7 +2396,7 @@ If included, this string must be non-empty.</p>
 <td><h3 id="DaiProperties.product_name" class="add-link hide-from-toc">3</h3></td>
             <td><code>product_name</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
             <td><p>UI string for the product name. If not included, the product name is unspecified.
 If included, this string must be non-empty.</p>
@@ -2407,7 +2407,7 @@ If included, this string must be non-empty.</p>
 <td><h3 id="DaiProperties.unique_id" class="add-link hide-from-toc">4</h3></td>
             <td><code>unique_id</code></td>
             <td>
-                <code>uint8[16]</code>
+                <code>array&lt;uint8,&nbsp;16&gt;</code>
             </td>
             <td><p>A unique identifier for the driver.
 If not included, there is no unique id for the driver.</p>
@@ -2603,7 +2603,7 @@ For more detailed information see <a href="https://fuchsia.dev/fuchsia-src/conce
 <td><h3 id="PcmSupportedFormats.channel_sets" class="add-link hide-from-toc">1</h3></td>
             <td><code>channel_sets</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ChannelSet'>ChannelSet</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#ChannelSet'>ChannelSet</a>&gt;:64</code>
             </td>
             <td><p>Vector of possible <code>ChannelSets</code> supported.
 A <code>ChannelSet</code> specifies a channel configuration (including a channel-count), plus a number
@@ -2617,7 +2617,7 @@ in <code>channel_sets</code> can contain <code>attributes</code> vectors with th
 <td><h3 id="PcmSupportedFormats.sample_formats" class="add-link hide-from-toc">2</h3></td>
             <td><code>sample_formats</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SampleFormat'>SampleFormat</a>&gt;[3]</code>
+                <code>vector&lt;<a class='link' href='#SampleFormat'>SampleFormat</a>&gt;:3</code>
             </td>
             <td><p>Vector of possible <code>SampleFormat</code>s supported.</p>
 <p>Required.</p>
@@ -2627,7 +2627,7 @@ in <code>channel_sets</code> can contain <code>attributes</code> vectors with th
 <td><h3 id="PcmSupportedFormats.bytes_per_sample" class="add-link hide-from-toc">3</h3></td>
             <td><code>bytes_per_sample</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[8]</code>
+                <code>vector&lt;uint8&gt;:8</code>
             </td>
             <td><p>Vector of possible bytes allocated for each sample. Values must be listed in ascending
 order. All values listed in <code>valid_bits_per_sample</code> must fit into at least the largest
@@ -2639,7 +2639,7 @@ order. All values listed in <code>valid_bits_per_sample</code> must fit into at 
 <td><h3 id="PcmSupportedFormats.valid_bits_per_sample" class="add-link hide-from-toc">4</h3></td>
             <td><code>valid_bits_per_sample</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[8]</code>
+                <code>vector&lt;uint8&gt;:8</code>
             </td>
             <td><p>Vector of possible number of bits containing valid data, within the sample container defined
 by <code>bytes_per_sample</code>. Values must be listed in ascending order. All values listed must fit
@@ -2652,7 +2652,7 @@ into the largest <code>bytes_per_sample</code> value. The valid data bits must b
 <td><h3 id="PcmSupportedFormats.frame_rates" class="add-link hide-from-toc">5</h3></td>
             <td><code>frame_rates</code></td>
             <td>
-                <code>vector&lt;uint32&gt;[64]</code>
+                <code>vector&lt;uint32&gt;:64</code>
             </td>
             <td><p>Vector of possible frame rates supported. Values must be listed in ascending order.</p>
 <p>Required.</p>
@@ -2957,7 +2957,7 @@ processing abstracted by the driver. Those delays are communicated by <code>inte
 <td><h3 id="StreamProperties.unique_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>unique_id</code></td>
             <td>
-                <code>uint8[16]</code>
+                <code>array&lt;uint8,&nbsp;16&gt;</code>
             </td>
             <td><p>A unique identifier. If not included, there is no unique id for the StreamConfig.
 <code>unique_id</code> arrays starting with 0x42, 0x54, ... (or <code>BT</code> in ASCII) are
@@ -3044,7 +3044,7 @@ effectively continuous range of values. Must not exceed <code>max_gain_db</code>
 <td><h3 id="StreamProperties.manufacturer" class="add-link hide-from-toc">9</h3></td>
             <td><code>manufacturer</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
             <td><p>UI string for the manufacturer name. If not included, the manufacturer is unspecified.
 If included, this string must be non-empty.</p>
@@ -3055,7 +3055,7 @@ If included, this string must be non-empty.</p>
 <td><h3 id="StreamProperties.product" class="add-link hide-from-toc">10</h3></td>
             <td><code>product</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
             <td><p>UI string for the product name. If not included, the product name is unspecified.
 If included, this string must be non-empty.</p>

@@ -83,7 +83,7 @@
         <tr id="DevicePropertyList.props">
             <td><code>props</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DeviceProperty'>DeviceProperty</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#DeviceProperty'>DeviceProperty</a>&gt;:256</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -91,7 +91,7 @@
         <tr id="DevicePropertyList.str_props">
             <td><code>str_props</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DeviceStrProperty'>DeviceStrProperty</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#DeviceStrProperty'>DeviceStrProperty</a>&gt;:256</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -106,7 +106,7 @@
         <tr id="DeviceStrProperty.key">
             <td><code>key</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -145,7 +145,7 @@
 <td><h3 id="CompositeFragmentInfo.bind_rules" class="add-link hide-from-toc">2</h3></td>
             <td><code>bind_rules</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#BindInstruction'>BindInstruction</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#BindInstruction'>BindInstruction</a>&gt;:256</code>
             </td>
             <td></td>
         </tr>
@@ -181,7 +181,7 @@
 <td><h3 id="CompositeInfo.properties" class="add-link hide-from-toc">3</h3></td>
             <td><code>properties</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#NodeProperty'>NodeProperty</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#NodeProperty'>NodeProperty</a>&gt;:64</code>
             </td>
             <td><p>The node properties in the composite node.</p>
 </td>
@@ -254,7 +254,7 @@ is the primary fragment.</p>
 <td><h3 id="PropertyValue.str_value" class="add-link hide-from-toc">2</h3></td>
             <td><code>str_value</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td></td>
         </tr>
@@ -270,7 +270,7 @@ is the primary fragment.</p>
 <td><h3 id="PropertyValue.enum_value" class="add-link hide-from-toc">4</h3></td>
             <td><code>enum_value</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td></td>
         </tr>

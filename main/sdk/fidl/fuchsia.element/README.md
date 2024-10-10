@@ -517,7 +517,7 @@ and validate annotation entries based on their own conventions.</p>
         <tr id="AnnotationKey.namespace">
             <td><code>namespace</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td><p>A namespace that disambiguates groups of keys across clients.</p>
 <p>This is intended to group related keys together under the same
@@ -535,7 +535,7 @@ like a UUID or the client's component URL, when introducing new keys.</p>
         <tr id="AnnotationKey.value">
             <td><code>value</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td><p>An identifier for this annotation, uniquely identifying the annotation
 within <code>namespace</code>.</p>

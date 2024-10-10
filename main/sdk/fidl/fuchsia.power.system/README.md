@@ -181,7 +181,7 @@ response will be returned.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
         </tr>
 </table>
@@ -217,7 +217,7 @@ response will be returned.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
         </tr>
 </table>
@@ -712,7 +712,7 @@ represented by power level 1, and so on.</p>
 <td><h3 id="ExecutionResumeLatency.resume_latencies" class="add-link hide-from-toc">3</h3></td>
             <td><code>resume_latencies</code></td>
             <td>
-                <code>vector&lt;int64&gt;</code>
+                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a>&gt;</code>
             </td>
             <td></td>
         </tr>

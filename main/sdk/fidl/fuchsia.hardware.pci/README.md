@@ -32,7 +32,7 @@ providing the service.</p>
         <tr>
             <td><code>devices</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#PciDevice'>PciDevice</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#PciDevice'>PciDevice</a>&gt;:64</code>
             </td>
         </tr>
 </table>
@@ -257,7 +257,7 @@ match is found then the vector will be empty.</p>
         <tr>
             <td><code>offsets</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='#ConfigOffset'>ConfigOffset</a>&gt;:32</code>
             </td>
         </tr>
 </table>
@@ -315,7 +315,7 @@ If no corresponding match is found then the vector will be empty.</p>
         <tr>
             <td><code>offsets</code></td>
             <td>
-                <code>vector&lt;uint16&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='#ExtendedConfigOffset'>ExtendedConfigOffset</a>&gt;:32</code>
             </td>
         </tr>
 </table>
@@ -1156,7 +1156,7 @@ PCI Local Bus Specification v3, chapter 6.1.</p>
         <tr id="HostBridgeInfo.name">
             <td><code>name</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1262,7 +1262,7 @@ range of [0, 0x8) depending on device support.</p>
         <tr id="PciDevice.base_addresses">
             <td><code>base_addresses</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#BaseAddress'>BaseAddress</a>&gt;[6]</code>
+                <code>vector&lt;<a class='link' href='#BaseAddress'>BaseAddress</a>&gt;:6</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1270,7 +1270,7 @@ range of [0, 0x8) depending on device support.</p>
         <tr id="PciDevice.capabilities">
             <td><code>capabilities</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Capability'>Capability</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='#Capability'>Capability</a>&gt;:32</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1278,7 +1278,7 @@ range of [0, 0x8) depending on device support.</p>
         <tr id="PciDevice.ext_capabilities">
             <td><code>ext_capabilities</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ExtendedCapability'>ExtendedCapability</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='#ExtendedCapability'>ExtendedCapability</a>&gt;:32</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1286,7 +1286,7 @@ range of [0, 0x8) depending on device support.</p>
         <tr id="PciDevice.config">
             <td><code>config</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[256]</code>
+                <code>vector&lt;uint8&gt;:256</code>
             </td>
             <td></td>
             <td>No default</td>

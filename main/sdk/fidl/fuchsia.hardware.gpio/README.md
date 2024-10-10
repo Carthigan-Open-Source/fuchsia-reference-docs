@@ -526,7 +526,7 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
         <tr id="Gpio_GetName_Response.name">
             <td><code>name</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
             <td></td>
             <td>No default</td>

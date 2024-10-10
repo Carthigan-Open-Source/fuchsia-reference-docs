@@ -121,7 +121,7 @@ succeeds. The signature algorithm is RSA-2048-PKCS1.</p>
         <tr id="CastCertificateRetriever_GetCertificateChain_Response.cert_chain">
             <td><code>cert_chain</code></td>
             <td>
-                <code>vector&lt;vector&lt;uint8&gt;&gt;[16]</code>
+                <code>vector&lt;vector&lt;uint8&gt;:2048&gt;:16</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -136,7 +136,7 @@ succeeds. The signature algorithm is RSA-2048-PKCS1.</p>
         <tr id="CastKeySigner_GetCertificateChain_Response.cert_chain">
             <td><code>cert_chain</code></td>
             <td>
-                <code>vector&lt;vector&lt;uint8&gt;&gt;[16]</code>
+                <code>vector&lt;vector&lt;uint8&gt;:2048&gt;:16</code>
             </td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
@@ -152,7 +152,7 @@ succeeds. The signature algorithm is RSA-2048-PKCS1.</p>
         <tr id="CastKeySigner_SignHash_Response.signature">
             <td><code>signature</code></td>
             <td>
-                <code>uint8[256]</code>
+                <code>array&lt;uint8,&nbsp;256&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -198,7 +198,7 @@ It must be ASN1-encoded SHA1 or SHA256 hash, with sizes 35 or 51 bytes.</p>
 <td><h3 id="Asn1EncodedHash.sha1" class="add-link hide-from-toc">1</h3></td>
             <td><code>sha1</code></td>
             <td>
-                <code>uint8[35]</code>
+                <code>array&lt;uint8,&nbsp;35&gt;</code>
             </td>
             <td></td>
         </tr>
@@ -206,7 +206,7 @@ It must be ASN1-encoded SHA1 or SHA256 hash, with sizes 35 or 51 bytes.</p>
 <td><h3 id="Asn1EncodedHash.sha256" class="add-link hide-from-toc">2</h3></td>
             <td><code>sha256</code></td>
             <td>
-                <code>uint8[51]</code>
+                <code>array&lt;uint8,&nbsp;51&gt;</code>
             </td>
             <td></td>
         </tr>

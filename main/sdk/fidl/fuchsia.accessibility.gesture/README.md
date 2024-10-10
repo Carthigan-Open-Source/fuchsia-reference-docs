@@ -63,7 +63,7 @@ necessary to describe the result of the action.</p>
         <tr>
             <td><code>utterance</code></td>
             <td>
-                <code>string[16384]?</code>
+                <code>string:16384?</code>
             </td>
         </tr>
 </table>

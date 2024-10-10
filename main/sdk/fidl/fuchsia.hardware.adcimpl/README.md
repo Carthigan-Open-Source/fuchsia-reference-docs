@@ -124,7 +124,7 @@ channel_id.</p>
 <td><h3 id="AdcChannel.name" class="add-link hide-from-toc">2</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
             <td><p>Channel name.</p>
 </td>

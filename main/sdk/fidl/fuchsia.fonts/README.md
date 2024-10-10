@@ -61,7 +61,7 @@ FamilyInfo for &quot;Roboto Slab&quot;.</p>
         <tr>
             <td><code>family</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
         </tr>
 </table>
@@ -217,7 +217,7 @@ A client can register as many listeners as it wishes.</p>
         <tr id="FamilyInfo.name">
             <td><code>name</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td><p>Canonical font family name. Note that this may be different from the
 value passed to GetFamilyInfo() because GetFamilyInfo() also resolves
@@ -229,7 +229,7 @@ will FamilyInfo.name = &quot;Robot Slab&quot;.</p>
         <tr id="FamilyInfo.styles">
             <td><code>styles</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Style'>Style</a>&gt;[300]</code>
+                <code>vector&lt;<a class='link' href='#Style'>Style</a>&gt;:300</code>
             </td>
             <td><p>Unordered list of all available styles in the family.</p>
 </td>
@@ -247,7 +247,7 @@ will FamilyInfo.name = &quot;Robot Slab&quot;.</p>
         <tr id="FamilyName.name">
             <td><code>name</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td><p>The characters that make up the name.</p>
 </td>
@@ -264,7 +264,7 @@ will FamilyInfo.name = &quot;Robot Slab&quot;.</p>
         <tr id="Request.family">
             <td><code>family</code></td>
             <td>
-                <code>string[128]?</code>
+                <code>string:128?</code>
             </td>
             <td><p>Desired font family name, e.g. &quot;Roboto&quot;. Font family search is
 case-insensitive. In case when there is no specified family or the
@@ -305,7 +305,7 @@ For example, 5 is normal.</p>
         <tr id="Request.language">
             <td><code>language</code></td>
             <td>
-                <code>vector&lt;string&gt;[8]?</code>
+                <code>vector&lt;string:35&gt;:8?</code>
             </td>
             <td><p>BCP47 language tags in order of preference. See
 https://tools.ietf.org/html/bcp47 .</p>
@@ -700,7 +700,7 @@ whitespace and capitalization.</p>
 <td><h3 id="FontFamilyInfo.styles" class="add-link hide-from-toc">2</h3></td>
             <td><code>styles</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Style2'>Style2</a>&gt;[300]</code>
+                <code>vector&lt;<a class='link' href='#Style2'>Style2</a>&gt;:300</code>
             </td>
             <td><p>Unordered list of all available styles in the family.</p>
 </td>
@@ -794,7 +794,7 @@ This behavior can be disabled using <code>TypefaceRequestFlags.EXACT_FAMILY</cod
 <td><h3 id="TypefaceQuery.languages" class="add-link hide-from-toc">3</h3></td>
             <td><code>languages</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.intl/'>fuchsia.intl</a>/<a class='link' href='../fuchsia.intl/#LocaleId'>LocaleId</a>&gt;[8]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.intl/'>fuchsia.intl</a>/<a class='link' href='../fuchsia.intl/#LocaleId'>LocaleId</a>&gt;:8</code>
             </td>
             <td><p>Language tags in order of preference. This allows disambiguating code points that map
 to different glyphs in different languages (e.g. CJK code points).</p>
@@ -805,7 +805,7 @@ to different glyphs in different languages (e.g. CJK code points).</p>
 <td><h3 id="TypefaceQuery.code_points" class="add-link hide-from-toc">4</h3></td>
             <td><code>code_points</code></td>
             <td>
-                <code>vector&lt;uint32&gt;[128]</code>
+                <code>vector&lt;uint32&gt;:128</code>
             </td>
             <td><p>Optional code points for which glyphs must be present in the returned face.</p>
 <p>Callers that specify this field are expected to extract the character set from the result
@@ -831,7 +831,7 @@ that would be used as a fallback.</p>
 <td><h3 id="TypefaceQuery.postscript_name" class="add-link hide-from-toc">6</h3></td>
             <td><code>postscript_name</code></td>
             <td>
-                <code>string[63]</code>
+                <code>string:63</code>
             </td>
             <td><p>The exact Postscript name of the typeface to look up. This corresponds to name ID <code>6</code> in
 the TrueType/OpenType <code>name</code> table.</p>
@@ -844,7 +844,7 @@ the TrueType/OpenType <code>name</code> table.</p>
 <td><h3 id="TypefaceQuery.full_name" class="add-link hide-from-toc">7</h3></td>
             <td><code>full_name</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td><p>The exact full name of the typeface to look up. This corresponds to name ID <code>4</code> in the
 TrueType/OpenType <code>name</code> table.</p>

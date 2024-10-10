@@ -219,7 +219,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;<a class='link' href='#TreeName'>TreeName</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -279,7 +279,7 @@ Required</p>
 <td><h3 id="InspectSinkEscrowRequest.name" class="add-link hide-from-toc">3</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
             <td><p>An optional name to identify this VMO, that can be human readable.</p>
 <p>Optional</p>
@@ -367,7 +367,7 @@ component fetches the VMO and publishes a tree for it.</p>
 <td><h3 id="InspectSinkPublishRequest.name" class="add-link hide-from-toc">2</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
             <td><p>A name to identify this tree from the client perspective. This name
 isn't required to be unique across multiple trees. Multiple trees

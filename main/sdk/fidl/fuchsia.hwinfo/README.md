@@ -162,7 +162,7 @@ hardware type</p>
 <td><h3 id="DeviceInfo.serial_number" class="add-link hide-from-toc">1</h3></td>
             <td><code>serial_number</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td></td>
         </tr>
@@ -178,7 +178,7 @@ hardware type</p>
 <td><h3 id="DeviceInfo.retail_sku" class="add-link hide-from-toc">3</h3></td>
             <td><code>retail_sku</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td></td>
         </tr>
@@ -261,7 +261,7 @@ product line.</p>
 <td><h3 id="ProductInfo.build_name" class="add-link hide-from-toc">9</h3></td>
             <td><code>build_name</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td></td>
         </tr>
@@ -269,7 +269,7 @@ product line.</p>
 <td><h3 id="ProductInfo.colorway" class="add-link hide-from-toc">10</h3></td>
             <td><code>colorway</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td></td>
         </tr>
@@ -277,7 +277,7 @@ product line.</p>
 <td><h3 id="ProductInfo.display" class="add-link hide-from-toc">11</h3></td>
             <td><code>display</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td></td>
         </tr>
@@ -285,7 +285,7 @@ product line.</p>
 <td><h3 id="ProductInfo.memory" class="add-link hide-from-toc">12</h3></td>
             <td><code>memory</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td></td>
         </tr>
@@ -293,7 +293,7 @@ product line.</p>
 <td><h3 id="ProductInfo.nand_storage" class="add-link hide-from-toc">13</h3></td>
             <td><code>nand_storage</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td></td>
         </tr>
@@ -301,7 +301,7 @@ product line.</p>
 <td><h3 id="ProductInfo.emmc_storage" class="add-link hide-from-toc">14</h3></td>
             <td><code>emmc_storage</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td></td>
         </tr>
@@ -309,7 +309,7 @@ product line.</p>
 <td><h3 id="ProductInfo.microphone" class="add-link hide-from-toc">15</h3></td>
             <td><code>microphone</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td></td>
         </tr>
@@ -317,7 +317,7 @@ product line.</p>
 <td><h3 id="ProductInfo.audio_amplifier" class="add-link hide-from-toc">16</h3></td>
             <td><code>audio_amplifier</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td></td>
         </tr>

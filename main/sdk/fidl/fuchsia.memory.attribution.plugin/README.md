@@ -160,7 +160,7 @@ independently. For example: the internal cache of a larger process.</p>
 <td><h3 id="Job.child_jobs" class="add-link hide-from-toc">1</h3></td>
             <td><code>child_jobs</code></td>
             <td>
-                <code>vector&lt;uint64&gt;</code>
+                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a>&gt;</code>
             </td>
             <td><p>List of child jobs of the job described.</p>
 </td>
@@ -169,7 +169,7 @@ independently. For example: the internal cache of a larger process.</p>
 <td><h3 id="Job.processes" class="add-link hide-from-toc">2</h3></td>
             <td><code>processes</code></td>
             <td>
-                <code>vector&lt;uint64&gt;</code>
+                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a>&gt;</code>
             </td>
             <td><p>List of child processes of the job described.</p>
 </td>
@@ -296,7 +296,7 @@ desirable for user-friendliness. This string will used for display.</p>
 <td><h3 id="Process.vmos" class="add-link hide-from-toc">1</h3></td>
             <td><code>vmos</code></td>
             <td>
-                <code>vector&lt;uint64&gt;</code>
+                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a>&gt;</code>
             </td>
             <td><p>List of VMOs accessible to the process described.</p>
 </td>

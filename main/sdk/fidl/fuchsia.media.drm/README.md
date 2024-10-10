@@ -337,7 +337,7 @@ schemes.</li>
         <tr>
             <td><code>encryption_schemes</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;<a class='link' href='#EncryptionScheme'>EncryptionScheme</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -1660,7 +1660,7 @@ and the list must not be empty.</p>
 <td><h3 id="KeySystemProperties.init_data_types" class="add-link hide-from-toc">4</h3></td>
             <td><code>init_data_types</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;<a class='link' href='#LicenseInitDataType'>LicenseInitDataType</a>&gt;</code>
             </td>
             <td><p>Indicates the supported init data types. This field is required and the
 list must not be empty.</p>
@@ -1670,7 +1670,7 @@ list must not be empty.</p>
 <td><h3 id="KeySystemProperties.encryption_schemes" class="add-link hide-from-toc">5</h3></td>
             <td><code>encryption_schemes</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;<a class='link' href='#EncryptionScheme'>EncryptionScheme</a>&gt;</code>
             </td>
             <td><p>Indicates the supported encryption schemes. This field is required and
 the list must not be empty.</p>

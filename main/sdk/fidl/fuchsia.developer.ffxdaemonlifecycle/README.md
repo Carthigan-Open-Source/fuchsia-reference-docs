@@ -74,7 +74,7 @@ was received and the Daemon will then shut down shortly thereafter.</p>
 <td><h3 id="VersionInfo.commit_hash" class="add-link hide-from-toc">1</h3></td>
             <td><code>commit_hash</code></td>
             <td>
-                <code>string[40]</code>
+                <code>string:40</code>
             </td>
             <td><p>Git commit hash of HEAD at build time.</p>
 </td>
@@ -92,7 +92,7 @@ was received and the Daemon will then shut down shortly thereafter.</p>
 <td><h3 id="VersionInfo.build_version" class="add-link hide-from-toc">3</h3></td>
             <td><code>build_version</code></td>
             <td>
-                <code>string[100]</code>
+                <code>string:100</code>
             </td>
             <td><p>The build version, pulled from //build/info.</p>
 </td>
@@ -125,7 +125,7 @@ Can be mapped to an abi_revision using //sdk/version_history.json.</p>
 <td><h3 id="VersionInfo.exec_path" class="add-link hide-from-toc">6</h3></td>
             <td><code>exec_path</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
             <td><p>Path of the actual FFX executable. This allows us to make absolutely
 sure commands match the daemon they're communicating with.</p>
@@ -135,7 +135,7 @@ sure commands match the daemon they're communicating with.</p>
 <td><h3 id="VersionInfo.build_id" class="add-link hide-from-toc">7</h3></td>
             <td><code>build_id</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
             <td><p>Build ID of the FFX executable.</p>
 </td>

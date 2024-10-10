@@ -280,7 +280,7 @@ It does NOT describe the child view's logical size.</p>
 <td><h3 id="ViewDescriptor.children" class="add-link hide-from-toc">5</h3></td>
             <td><code>children</code></td>
             <td>
-                <code>vector&lt;uint32&gt;[300]</code>
+                <code>vector&lt;uint32&gt;:300</code>
             </td>
             <td><p>The list of child views, in the order known to the graphics API.</p>
 <p>Each integer in this vector refers to the child's position in the
@@ -321,7 +321,7 @@ change in position, relative to the context view.</p>
 <td><h3 id="ViewTreeSnapshot.views" class="add-link hide-from-toc">2</h3></td>
             <td><code>views</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ViewDescriptor'>ViewDescriptor</a>&gt;[300]</code>
+                <code>vector&lt;<a class='link' href='#ViewDescriptor'>ViewDescriptor</a>&gt;:300</code>
             </td>
             <td><p>The context view (at element 0) and a complete list of its descendant views.</p>
 <p>If <code>MAX_VIEW_COUNT</code> is exceeded, this field is not set, and an error is reported in
@@ -351,7 +351,7 @@ change in position, relative to the context view.</p>
 <td><h3 id="WatchResponse.updates" class="add-link hide-from-toc">2</h3></td>
             <td><code>updates</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ViewTreeSnapshot'>ViewTreeSnapshot</a>&gt;[200]</code>
+                <code>vector&lt;<a class='link' href='#ViewTreeSnapshot'>ViewTreeSnapshot</a>&gt;:200</code>
             </td>
             <td><p>A list of most recent updates for a particular view.</p>
 </td>

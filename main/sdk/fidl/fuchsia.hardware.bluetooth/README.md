@@ -694,7 +694,7 @@ peer is not BR/EDR, the server will close with the <code>ZX_ERR_NOT_SUPPORTED</c
         <tr>
             <td><code>service_definitions</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth.bredr/'>fuchsia.bluetooth.bredr</a>/<a class='link' href='../fuchsia.bluetooth.bredr/#ServiceDefinition'>ServiceDefinition</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth.bredr/'>fuchsia.bluetooth.bredr</a>/<a class='link' href='../fuchsia.bluetooth.bredr/#ServiceDefinition'>ServiceDefinition</a>&gt;:32</code>
             </td>
         </tr>
 </table>
@@ -769,7 +769,7 @@ to avoid channel overflow. A maximum of 10 unacked packets is recommended.</p>
         <tr>
             <td><code>packet</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[258]</code>
+                <code>vector&lt;uint8&gt;:258</code>
             </td>
         </tr>
 </table>
@@ -789,7 +789,7 @@ A maximum of 10 pending calls is suggested.</p>
         <tr>
             <td><code>packet</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[258]</code>
+                <code>vector&lt;uint8&gt;:258</code>
             </td>
         </tr>
 </table>
@@ -1208,7 +1208,7 @@ The zircon channel is closed in the event of an error.</p>
         <tr id="ScoPacket.packet">
             <td><code>packet</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[258]</code>
+                <code>vector&lt;uint8&gt;:258</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1223,7 +1223,7 @@ The zircon channel is closed in the event of an error.</p>
         <tr id="Vendor_EncodeCommand_Response.encoded">
             <td><code>encoded</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[16]</code>
+                <code>vector&lt;uint8&gt;:16</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1283,7 +1283,7 @@ The zircon channel is closed in the event of an error.</p>
         <tr id="VirtualController_CreateEmulator_Response.name">
             <td><code>name</code></td>
             <td>
-                <code>string[32]?</code>
+                <code>string:32?</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1946,7 +1946,7 @@ Type: <code>uint8</code>
 <td><h3 id="AdvertisingData.data" class="add-link hide-from-toc">1</h3></td>
             <td><code>data</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[31]</code>
+                <code>vector&lt;uint8&gt;:31</code>
             </td>
             <td></td>
         </tr>
@@ -1993,7 +1993,7 @@ fall under a particular procedural category (as are those defined below).</p>
 <td><h3 id="ControllerParameters.local_name" class="add-link hide-from-toc">1</h3></td>
             <td><code>local_name</code></td>
             <td>
-                <code>string[248]</code>
+                <code>string:248</code>
             </td>
             <td><p>The local name used for the Link Layer name discovery procedure. This parameter only applies
 for the BR/EDR transport. In LE, the local name is provided as an advertising parameter and
@@ -2992,7 +2992,7 @@ vendors. Ignored when priority is normal.</p>
 <td><h3 id="ReceivedPacket.event" class="add-link hide-from-toc">1</h3></td>
             <td><code>event</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[257]</code>
+                <code>vector&lt;uint8&gt;:257</code>
             </td>
             <td></td>
         </tr>
@@ -3000,7 +3000,7 @@ vendors. Ignored when priority is normal.</p>
 <td><h3 id="ReceivedPacket.acl" class="add-link hide-from-toc">2</h3></td>
             <td><code>acl</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[65539]</code>
+                <code>vector&lt;uint8&gt;:65539</code>
             </td>
             <td></td>
         </tr>
@@ -3008,7 +3008,7 @@ vendors. Ignored when priority is normal.</p>
 <td><h3 id="ReceivedPacket.iso" class="add-link hide-from-toc">3</h3></td>
             <td><code>iso</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[16387]</code>
+                <code>vector&lt;uint8&gt;:16387</code>
             </td>
             <td></td>
         </tr>
@@ -3045,7 +3045,7 @@ vendors. Ignored when priority is normal.</p>
 <td><h3 id="SentPacket.command" class="add-link hide-from-toc">1</h3></td>
             <td><code>command</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[258]</code>
+                <code>vector&lt;uint8&gt;:258</code>
             </td>
             <td></td>
         </tr>
@@ -3053,7 +3053,7 @@ vendors. Ignored when priority is normal.</p>
 <td><h3 id="SentPacket.acl" class="add-link hide-from-toc">2</h3></td>
             <td><code>acl</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[65539]</code>
+                <code>vector&lt;uint8&gt;:65539</code>
             </td>
             <td></td>
         </tr>
@@ -3061,7 +3061,7 @@ vendors. Ignored when priority is normal.</p>
 <td><h3 id="SentPacket.iso" class="add-link hide-from-toc">3</h3></td>
             <td><code>iso</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[16387]</code>
+                <code>vector&lt;uint8&gt;:16387</code>
             </td>
             <td></td>
         </tr>
@@ -3075,7 +3075,7 @@ vendors. Ignored when priority is normal.</p>
 <td><h3 id="SnoopPacket.event" class="add-link hide-from-toc">1</h3></td>
             <td><code>event</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[257]</code>
+                <code>vector&lt;uint8&gt;:257</code>
             </td>
             <td></td>
         </tr>
@@ -3083,7 +3083,7 @@ vendors. Ignored when priority is normal.</p>
 <td><h3 id="SnoopPacket.command" class="add-link hide-from-toc">2</h3></td>
             <td><code>command</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[258]</code>
+                <code>vector&lt;uint8&gt;:258</code>
             </td>
             <td></td>
         </tr>
@@ -3091,7 +3091,7 @@ vendors. Ignored when priority is normal.</p>
 <td><h3 id="SnoopPacket.acl" class="add-link hide-from-toc">3</h3></td>
             <td><code>acl</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[65539]</code>
+                <code>vector&lt;uint8&gt;:65539</code>
             </td>
             <td></td>
         </tr>
@@ -3099,7 +3099,7 @@ vendors. Ignored when priority is normal.</p>
 <td><h3 id="SnoopPacket.sco" class="add-link hide-from-toc">4</h3></td>
             <td><code>sco</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[258]</code>
+                <code>vector&lt;uint8&gt;:258</code>
             </td>
             <td></td>
         </tr>
@@ -3107,7 +3107,7 @@ vendors. Ignored when priority is normal.</p>
 <td><h3 id="SnoopPacket.iso" class="add-link hide-from-toc">5</h3></td>
             <td><code>iso</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[16387]</code>
+                <code>vector&lt;uint8&gt;:16387</code>
             </td>
             <td></td>
         </tr>

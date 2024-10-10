@@ -1674,7 +1674,7 @@ Fullmac must send this start indication for all roam attempts.</p>
         <tr id="WlanFullmacAssocInd.rsne">
             <td><code>rsne</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[257]</code>
+                <code>vector&lt;uint8&gt;:257</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1682,7 +1682,7 @@ Fullmac must send this start indication for all roam attempts.</p>
         <tr id="WlanFullmacAssocInd.vendor_ie">
             <td><code>vendor_ie</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[514]</code>
+                <code>vector&lt;uint8&gt;:514</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1741,7 +1741,7 @@ the device supports transmitting and receiving.</p>
         <tr id="WlanFullmacBandCapability.basic_rate_list">
             <td><code>basic_rate_list</code></td>
             <td>
-                <code>uint8[12]</code>
+                <code>array&lt;uint8,&nbsp;12&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1803,7 +1803,7 @@ channel to use when starting an AP.</p>
         <tr id="WlanFullmacBandCapability.operating_channel_list">
             <td><code>operating_channel_list</code></td>
             <td>
-                <code>uint8[256]</code>
+                <code>array&lt;uint8,&nbsp;256&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2173,7 +2173,7 @@ described below in the comments for each type.</p>
         <tr id="WlanFullmacNoiseFloorHistogram.noise_floor_samples">
             <td><code>noise_floor_samples</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#WlanFullmacHistBucket'>WlanFullmacHistBucket</a>&gt;[255]</code>
+                <code>vector&lt;<a class='link' href='#WlanFullmacHistBucket'>WlanFullmacHistBucket</a>&gt;:255</code>
             </td>
             <td><p>Sparse histogram of noise floor of current channel in dBm. Each sample's bucket_index is an
 index into this list of dBm values: [-255, -254, ... -1]. For example, if
@@ -2241,7 +2241,7 @@ noise_floor_samples contains a WlanFullmacHistBucket with bucket_index = 165 and
         <tr id="WlanFullmacQueryInfo.band_cap_list">
             <td><code>band_cap_list</code></td>
             <td>
-                <code>[16]</code>
+                <code>array&lt;<a class='link' href='#WlanFullmacBandCapability'>WlanFullmacBandCapability</a>,&nbsp;16&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2282,7 +2282,7 @@ noise_floor_samples contains a WlanFullmacHistBucket with bucket_index = 165 and
         <tr id="WlanFullmacRssiHistogram.rssi_samples">
             <td><code>rssi_samples</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#WlanFullmacHistBucket'>WlanFullmacHistBucket</a>&gt;[255]</code>
+                <code>vector&lt;<a class='link' href='#WlanFullmacHistBucket'>WlanFullmacHistBucket</a>&gt;:255</code>
             </td>
             <td><p>Sparse histogram of RSSI of AP in dBm. Each sample's bucket_index is an index
 into this list of dBm values: [-255, -254, ... -1]. For example, if rssi_samples
@@ -2343,7 +2343,7 @@ there were 50 frames counted that had a signal level of -30 dBm.</p>
         <tr id="WlanFullmacRxRateIndexHistogram.rx_rate_index_samples">
             <td><code>rx_rate_index_samples</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#WlanFullmacHistBucket'>WlanFullmacHistBucket</a>&gt;[196]</code>
+                <code>vector&lt;<a class='link' href='#WlanFullmacHistBucket'>WlanFullmacHistBucket</a>&gt;:196</code>
             </td>
             <td><p>Sparse histogram of count of received frames for each rate. Each sample's bucket_index is an
 index into this lookup table:
@@ -2470,7 +2470,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
         <tr id="WlanFullmacSetKeysResp.statuslist">
             <td><code>statuslist</code></td>
             <td>
-                <code>vector&lt;int32&gt;[4]</code>
+                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a>&gt;:4</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2526,7 +2526,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
         <tr id="WlanFullmacSnrHistogram.snr_samples">
             <td><code>snr_samples</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#WlanFullmacHistBucket'>WlanFullmacHistBucket</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#WlanFullmacHistBucket'>WlanFullmacHistBucket</a>&gt;:256</code>
             </td>
             <td><p>Sparse histogram of signal to noise ratio in dB. Each sample's bucket_index is an index
 into this list of dB values: [0, 1, ... 255]. For example, if snr_samples contains a
@@ -2921,7 +2921,7 @@ Type: <code>uint8</code>
 <td><h3 id="WlanFullmacIfaceHistogramStats.noise_floor_histograms" class="add-link hide-from-toc">1</h3></td>
             <td><code>noise_floor_histograms</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#WlanFullmacNoiseFloorHistogram'>WlanFullmacNoiseFloorHistogram</a>&gt;[8]</code>
+                <code>vector&lt;<a class='link' href='#WlanFullmacNoiseFloorHistogram'>WlanFullmacNoiseFloorHistogram</a>&gt;:8</code>
             </td>
             <td><p>Noise floor histogram(s).</p>
 </td>
@@ -2930,7 +2930,7 @@ Type: <code>uint8</code>
 <td><h3 id="WlanFullmacIfaceHistogramStats.rssi_histograms" class="add-link hide-from-toc">2</h3></td>
             <td><code>rssi_histograms</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#WlanFullmacRssiHistogram'>WlanFullmacRssiHistogram</a>&gt;[8]</code>
+                <code>vector&lt;<a class='link' href='#WlanFullmacRssiHistogram'>WlanFullmacRssiHistogram</a>&gt;:8</code>
             </td>
             <td><p>Received signal strength indicator (RSSI) histogram(s).</p>
 </td>
@@ -2939,7 +2939,7 @@ Type: <code>uint8</code>
 <td><h3 id="WlanFullmacIfaceHistogramStats.rx_rate_index_histograms" class="add-link hide-from-toc">3</h3></td>
             <td><code>rx_rate_index_histograms</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#WlanFullmacRxRateIndexHistogram'>WlanFullmacRxRateIndexHistogram</a>&gt;[8]</code>
+                <code>vector&lt;<a class='link' href='#WlanFullmacRxRateIndexHistogram'>WlanFullmacRxRateIndexHistogram</a>&gt;:8</code>
             </td>
             <td><p>Received rate index histogram(s).</p>
 </td>
@@ -2948,7 +2948,7 @@ Type: <code>uint8</code>
 <td><h3 id="WlanFullmacIfaceHistogramStats.snr_histograms" class="add-link hide-from-toc">4</h3></td>
             <td><code>snr_histograms</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#WlanFullmacSnrHistogram'>WlanFullmacSnrHistogram</a>&gt;[8]</code>
+                <code>vector&lt;<a class='link' href='#WlanFullmacSnrHistogram'>WlanFullmacSnrHistogram</a>&gt;:8</code>
             </td>
             <td><p>Signal to noise ratio (SNR) histogram(s).</p>
 </td>
@@ -3069,7 +3069,7 @@ auth_type is SAE.</p>
 <td><h3 id="WlanFullmacImplConnectRequest.security_ie" class="add-link hide-from-toc">6</h3></td>
             <td><code>security_ie</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[257]</code>
+                <code>vector&lt;uint8&gt;:257</code>
             </td>
             <td><p>Additional parameters specific to the association exchange.</p>
 </td>
@@ -3112,7 +3112,7 @@ auth_type is SAE.</p>
 <td><h3 id="WlanFullmacImplDelKeysRequest.keylist" class="add-link hide-from-toc">1</h3></td>
             <td><code>keylist</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DeleteKeyDescriptor'>DeleteKeyDescriptor</a>&gt;[4]</code>
+                <code>vector&lt;<a class='link' href='#DeleteKeyDescriptor'>DeleteKeyDescriptor</a>&gt;:4</code>
             </td>
             <td></td>
         </tr>
@@ -3547,7 +3547,7 @@ because higher layers will not be able to complete required actions (e.g. SAE).<
 <td><h3 id="WlanFullmacImplSetKeysRequest.keylist" class="add-link hide-from-toc">1</h3></td>
             <td><code>keylist</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanKeyConfig'>WlanKeyConfig</a>&gt;[4]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanKeyConfig'>WlanKeyConfig</a>&gt;:4</code>
             </td>
             <td></td>
         </tr>
@@ -3604,7 +3604,7 @@ because higher layers will not be able to complete required actions (e.g. SAE).<
 <td><h3 id="WlanFullmacImplStartBssRequest.rsne" class="add-link hide-from-toc">6</h3></td>
             <td><code>rsne</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[257]</code>
+                <code>vector&lt;uint8&gt;:257</code>
             </td>
             <td></td>
         </tr>
@@ -3612,7 +3612,7 @@ because higher layers will not be able to complete required actions (e.g. SAE).<
 <td><h3 id="WlanFullmacImplStartBssRequest.vendor_ie" class="add-link hide-from-toc">7</h3></td>
             <td><code>vendor_ie</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[514]</code>
+                <code>vector&lt;uint8&gt;:514</code>
             </td>
             <td></td>
         </tr>
@@ -3646,7 +3646,7 @@ because higher layers will not be able to complete required actions (e.g. SAE).<
 <td><h3 id="WlanFullmacImplStartScanRequest.channels" class="add-link hide-from-toc">3</h3></td>
             <td><code>channels</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[256]</code>
+                <code>vector&lt;uint8&gt;:256</code>
             </td>
             <td><p>List of channels to scan on. An empty list of channels will cause a
 scan request to immediately return a OnScanEnd with code INVALID_ARGS.</p>

@@ -137,13 +137,13 @@ since the last call to WatchServices().</li>
         <tr>
             <td><code>updated</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ServiceInfo'>ServiceInfo</a>&gt;[65535]</code>
+                <code>vector&lt;<a class='link' href='#ServiceInfo'>ServiceInfo</a>&gt;:65535</code>
             </td>
         </tr>
         <tr>
             <td><code>removed</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Handle'>Handle</a>&gt;[65535]</code>
+                <code>vector&lt;<a class='link' href='#Handle'>Handle</a>&gt;:65535</code>
             </td>
         </tr>
 </table>
@@ -481,7 +481,7 @@ this service.</p>
         <tr>
             <td><code>characteristics</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Characteristic'>Characteristic</a>&gt;[32767]</code>
+                <code>vector&lt;<a class='link' href='#Characteristic'>Characteristic</a>&gt;:32767</code>
             </td>
         </tr>
 </table>
@@ -744,7 +744,7 @@ rejects the write request with a reason.</li>
         <tr>
             <td><code>value</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[512]</code>
+                <code>vector&lt;uint8&gt;:512</code>
             </td>
         </tr>
         <tr>
@@ -808,7 +808,7 @@ rejects the write with a reason.</li>
         <tr>
             <td><code>value</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[512]</code>
+                <code>vector&lt;uint8&gt;:512</code>
             </td>
         </tr>
         <tr>
@@ -916,7 +916,7 @@ of a <code>LocalService</code>.</li>
         <tr id="LocalService_ReadValue_Response.value">
             <td><code>value</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[512]</code>
+                <code>vector&lt;uint8&gt;:512</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -936,7 +936,7 @@ of a <code>LocalService</code>.</li>
         <tr id="RemoteService_ReadByType_Response.results">
             <td><code>results</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ReadByTypeResult'>ReadByTypeResult</a>&gt;[65535]</code>
+                <code>vector&lt;<a class='link' href='#ReadByTypeResult'>ReadByTypeResult</a>&gt;:65535</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1530,7 +1530,7 @@ discovered via read and write requests.</p>
 <td><h3 id="Characteristic.descriptors" class="add-link hide-from-toc">5</h3></td>
             <td><code>descriptors</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Descriptor'>Descriptor</a>&gt;[65532]</code>
+                <code>vector&lt;<a class='link' href='#Descriptor'>Descriptor</a>&gt;:65532</code>
             </td>
             <td><p>The descriptors of this characteristic.
 Present only if non-empty. Optional for local characteristics.</p>
@@ -1642,7 +1642,7 @@ discovered via read and write requests.</p>
 <td><h3 id="LocalServiceWriteValueRequest.value" class="add-link hide-from-toc">4</h3></td>
             <td><code>value</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[512]</code>
+                <code>vector&lt;uint8&gt;:512</code>
             </td>
             <td></td>
         </tr>
@@ -1740,7 +1740,7 @@ Default: <code>MAX_VALUE_LENGTH</code></p>
 <td><h3 id="ReadValue.value" class="add-link hide-from-toc">2</h3></td>
             <td><code>value</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[512]</code>
+                <code>vector&lt;uint8&gt;:512</code>
             </td>
             <td><p>The value of the characteristic or descriptor. Always present.</p>
 </td>
@@ -1848,7 +1848,7 @@ Always present for remote services. Required for local services.</p>
 <td><h3 id="ServiceInfo.characteristics" class="add-link hide-from-toc">4</h3></td>
             <td><code>characteristics</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Characteristic'>Characteristic</a>&gt;[32767]</code>
+                <code>vector&lt;<a class='link' href='#Characteristic'>Characteristic</a>&gt;:32767</code>
             </td>
             <td><p>The characteristics of this service.
 Required for local services. Never present for remote services.</p>
@@ -1858,7 +1858,7 @@ Required for local services. Never present for remote services.</p>
 <td><h3 id="ServiceInfo.includes" class="add-link hide-from-toc">5</h3></td>
             <td><code>includes</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ServiceHandle'>ServiceHandle</a>&gt;[65535]</code>
+                <code>vector&lt;<a class='link' href='#ServiceHandle'>ServiceHandle</a>&gt;:65535</code>
             </td>
             <td><p>Handles of other services that are included by this service.
 Optional for local services. Never present for remote services.
@@ -1889,7 +1889,7 @@ Mandatory.</p>
 <td><h3 id="ValueChangedParameters.value" class="add-link hide-from-toc">2</h3></td>
             <td><code>value</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[512]</code>
+                <code>vector&lt;uint8&gt;:512</code>
             </td>
             <td><p>The updated value of the characteristic.
 Note for clients using indications/notifications for high-throughput (not recommended):

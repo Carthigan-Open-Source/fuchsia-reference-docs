@@ -146,7 +146,7 @@ Returns ZX_ERR_STOP if no new configurations are available.</p>
         <tr id="Config.stream_configs">
             <td><code>stream_configs</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#StreamConfig'>StreamConfig</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#StreamConfig'>StreamConfig</a>&gt;:64</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -188,7 +188,7 @@ Returns ZX_ERR_STOP if no new configurations are available.</p>
         <tr id="StreamConfig.image_formats">
             <td><code>image_formats</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#ImageFormat_2'>ImageFormat_2</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#ImageFormat_2'>ImageFormat_2</a>&gt;:256</code>
             </td>
             <td><p>We need to specify both the constraints &amp; the image formats because
 there are fixed set of resolutions supported by the Camera Controller

@@ -64,7 +64,7 @@ are ones that match this url suffix.</li>
         <tr>
             <td><code>driver</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
         </tr>
 </table>
@@ -164,7 +164,7 @@ are ones that match this url suffix.</li>
         <tr>
             <td><code>driver</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
         </tr>
 </table>
@@ -246,7 +246,7 @@ This will avoid watching for device removal by the clients.</p>
         <tr id="Controller_GetTopologicalPath_Response.path">
             <td><code>path</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -295,7 +295,7 @@ Optional: If this is not provided then an empty node will appear in devfs.</p>
 <td><h3 id="DevfsAddArgs.class_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>class_name</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td><p>This is the class name for installing this node in devfs.
 The node will be placed within /dev/class/{class_name}.

@@ -38,7 +38,7 @@ stdio PTY.</p>
         <tr>
             <td><code>tool_urls</code></td>
             <td>
-                <code>vector&lt;string&gt;[20]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a>&gt;:20</code>
             </td>
         </tr>
         <tr>
@@ -96,7 +96,7 @@ the socket.</p>
         <tr>
             <td><code>tool_urls</code></td>
             <td>
-                <code>vector&lt;string&gt;[20]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a>&gt;:20</code>
             </td>
         </tr>
         <tr>
@@ -165,7 +165,7 @@ use with &quot;fuchsia-pkg&quot; URLs.</p>
         <tr>
             <td><code>tool_urls</code></td>
             <td>
-                <code>vector&lt;string&gt;[20]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a>&gt;:20</code>
             </td>
         </tr>
         <tr>
@@ -230,7 +230,7 @@ the socket.</p>
         <tr>
             <td><code>tool_urls</code></td>
             <td>
-                <code>vector&lt;string&gt;[20]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a>&gt;:20</code>
             </td>
         </tr>
         <tr>

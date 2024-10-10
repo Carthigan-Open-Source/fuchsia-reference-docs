@@ -36,7 +36,7 @@
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[32]?</code>
+                <code>string:32?</code>
             </td>
         </tr>
 </table>
@@ -94,7 +94,7 @@
         <tr>
             <td><code>vendor</code></td>
             <td>
-                <code>string[32]?</code>
+                <code>string:32?</code>
             </td>
         </tr>
 </table>
@@ -177,7 +177,7 @@
         <tr id="SysInfo_GetSerialNumber_Response.serial">
             <td><code>serial</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
             <td></td>
             <td>No default</td>

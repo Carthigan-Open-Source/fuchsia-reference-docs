@@ -25,7 +25,7 @@
         <tr id="CSsid.data">
             <td><code>data</code></td>
             <td>
-                <code>uint8[32]</code>
+                <code>array&lt;uint8,&nbsp;32&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -40,7 +40,7 @@
         <tr id="HtCapabilities.bytes">
             <td><code>bytes</code></td>
             <td>
-                <code>uint8[26]</code>
+                <code>array&lt;uint8,&nbsp;26&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -55,7 +55,7 @@
         <tr id="HtOperation.bytes">
             <td><code>bytes</code></td>
             <td>
-                <code>uint8[22]</code>
+                <code>array&lt;uint8,&nbsp;22&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -70,7 +70,7 @@
         <tr id="VhtCapabilities.bytes">
             <td><code>bytes</code></td>
             <td>
-                <code>uint8[12]</code>
+                <code>array&lt;uint8,&nbsp;12&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -85,7 +85,7 @@
         <tr id="VhtOperation.bytes">
             <td><code>bytes</code></td>
             <td>
-                <code>uint8[5]</code>
+                <code>array&lt;uint8,&nbsp;5&gt;</code>
             </td>
             <td></td>
             <td>No default</td>

@@ -134,7 +134,7 @@ network types may be returned.</p>
         <tr>
             <td><code>network_types</code></td>
             <td>
-                <code>vector&lt;string&gt;[16]</code>
+                <code>vector&lt;<a class='link' href='#NetworkType'>NetworkType</a>&gt;:16</code>
             </td>
         </tr>
 </table>
@@ -581,7 +581,7 @@ does not support this protocol.</li>
         <tr>
             <td><code>results</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#EnergyScanResult'>EnergyScanResult</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='#EnergyScanResult'>EnergyScanResult</a>&gt;:32</code>
             </td>
         </tr>
 </table>
@@ -1037,7 +1037,7 @@ on the current network.</p>
 <td><h3 id="EnergyScanParameters.channels" class="add-link hide-from-toc">1</h3></td>
             <td><code>channels</code></td>
             <td>
-                <code>vector&lt;uint16&gt;[200]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.lowpan/'>fuchsia.lowpan</a>/<a class='link' href='../fuchsia.lowpan/#ChannelIndex'>ChannelIndex</a>&gt;:200</code>
             </td>
             <td><p>Subset of channels to scan.</p>
 <p>If unspecified, all channels will be scanned.</p>
@@ -1115,7 +1115,7 @@ device is capable of.</p>
 <td><h3 id="Identity.raw_name" class="add-link hide-from-toc">1</h3></td>
             <td><code>raw_name</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[63]</code>
+                <code>vector&lt;uint8&gt;:63</code>
             </td>
             <td><p>The raw bytes for the network name.
 This is typically a <a href="https://tools.ietf.org/html/rfc3454">StringPrep'd</a> UTF8 encoding.</p>
@@ -1180,7 +1180,7 @@ must be ignored when read and zero when set.</p>
 <td><h3 id="Identity.xpanid" class="add-link hide-from-toc">7</h3></td>
             <td><code>xpanid</code></td>
             <td>
-                <code>uint8[8]</code>
+                <code>array&lt;uint8,&nbsp;8&gt;</code>
             </td>
             <td><p>Extended PANID.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
@@ -1493,7 +1493,7 @@ pair.</p>
 <td><h3 id="Credential.network_key" class="add-link hide-from-toc">1</h3></td>
             <td><code>network_key</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32]</code>
+                <code>vector&lt;uint8&gt;:32</code>
             </td>
             <td><p>Describes a symmetric key credential.</p>
 <p>The size of the symmetric key is defined by the

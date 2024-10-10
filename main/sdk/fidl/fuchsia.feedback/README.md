@@ -147,7 +147,7 @@ conditions and mis-attribution.</p>
         <tr>
             <td><code>component_url</code></td>
             <td>
-                <code>string[2083]</code>
+                <code>string:2083</code>
             </td>
         </tr>
         <tr>
@@ -175,7 +175,7 @@ attributed to the wrong product, leading to potentially incorrect crash data.</p
         <tr>
             <td><code>component_url</code></td>
             <td>
-                <code>string[2083]</code>
+                <code>string:2083</code>
             </td>
         </tr>
         <tr>
@@ -329,7 +329,7 @@ last call has changed.</p>
         <tr>
             <td><code>feedback_id</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
         </tr>
 </table>
@@ -377,7 +377,7 @@ Annotations are short strings, e.g., the board name or the build version.</p>
         <tr id="Annotation.key">
             <td><code>key</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -385,7 +385,7 @@ Annotations are short strings, e.g., the board name or the build version.</p>
         <tr id="Annotation.value">
             <td><code>value</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -402,7 +402,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
         <tr id="Attachment.key">
             <td><code>key</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -690,7 +690,7 @@ arbitrary key-value pairs that clients can directly forward to the servers.</p>
 <td><h3 id="Annotations.annotations" class="add-link hide-from-toc">1</h3></td>
             <td><code>annotations</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;:64</code>
             </td>
             <td><p>A vector of key-value string pairs. Keys are guaranteed to be unique.</p>
 </td>
@@ -709,7 +709,7 @@ arbitrary key-value pairs that clients can directly forward to the servers.</p>
 <td><h3 id="ComponentData.namespace" class="add-link hide-from-toc">1</h3></td>
             <td><code>namespace</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
             <td><p>The top-level namespace associated with the data:</p>
 <ul>
@@ -733,7 +733,7 @@ internal and subject to change for now.</li>
 <td><h3 id="ComponentData.annotations" class="add-link hide-from-toc">2</h3></td>
             <td><code>annotations</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[16]</code>
+                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;:16</code>
             </td>
             <td><p>A vector of key-value string pairs, e.g., <code>&lt;&quot;version&quot;, &quot;1.2.3.45&quot;&gt;</code>.</p>
 <p>Keys:</p>
@@ -760,7 +760,7 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
 <td><h3 id="CrashReport.program_name" class="add-link hide-from-toc">1</h3></td>
             <td><code>program_name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>The name of the program that crashed, e.g., the process or component's name.</p>
 </td>
@@ -780,7 +780,7 @@ sent, e.g., a minidump.</p>
 <td><h3 id="CrashReport.annotations" class="add-link hide-from-toc">3</h3></td>
             <td><code>annotations</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;:32</code>
             </td>
             <td><p>A vector of key-value string pairs representing arbitrary data that should be attached to a
 crash report.</p>
@@ -792,7 +792,7 @@ considered.</p>
 <td><h3 id="CrashReport.attachments" class="add-link hide-from-toc">4</h3></td>
             <td><code>attachments</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Attachment'>Attachment</a>&gt;[16]</code>
+                <code>vector&lt;<a class='link' href='#Attachment'>Attachment</a>&gt;:16</code>
             </td>
             <td><p>A vector of key-value string-to-VMO pairs representing arbitrary data that should be
 attached to a crash report.</p>
@@ -804,7 +804,7 @@ considered.</p>
 <td><h3 id="CrashReport.event_id" class="add-link hide-from-toc">5</h3></td>
             <td><code>event_id</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td><p>A text ID that the crash server can use to group multiple crash reports related to the
 same event.</p>
@@ -826,7 +826,7 @@ server causing a crash in a high-level UI widget.</p>
 <td><h3 id="CrashReport.crash_signature" class="add-link hide-from-toc">7</h3></td>
             <td><code>crash_signature</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td><p>A text signature that the crash server can use to track the same crash over time, e.g.,
 &quot;kernel-panic&quot; or &quot;oom&quot;. This signature will take precedence over any automated signature
@@ -938,7 +938,7 @@ characters will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
 <td><h3 id="FileReportResults.report_id" class="add-link hide-from-toc">2</h3></td>
             <td><code>report_id</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
             <td><p>A non-empty value if |result| is FilingSuccess::REPORT_UPLOADED.</p>
 </td>
@@ -1070,7 +1070,7 @@ always have a value this field is provided.</p>
 <td><h3 id="NativeCrashReport.process_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>process_name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
             <td><p>The name of the crashed process.</p>
 </td>
@@ -1088,7 +1088,7 @@ always have a value this field is provided.</p>
 <td><h3 id="NativeCrashReport.thread_name" class="add-link hide-from-toc">4</h3></td>
             <td><code>thread_name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
             <td><p>The name of the crashed thread.</p>
 </td>
@@ -1116,7 +1116,7 @@ always have a value this field is provided.</p>
 <td><h3 id="RuntimeCrashReport.exception_type" class="add-link hide-from-toc">1</h3></td>
             <td><code>exception_type</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td><p>The exception type, e.g., &quot;FileSystemException&quot;.</p>
 </td>
@@ -1125,7 +1125,7 @@ always have a value this field is provided.</p>
 <td><h3 id="RuntimeCrashReport.exception_message" class="add-link hide-from-toc">2</h3></td>
             <td><code>exception_message</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
             <td><p>The exception message, e.g., &quot;cannot open file&quot;.</p>
 </td>
@@ -1168,7 +1168,7 @@ version, etc.) and one file per attachment (logs, Inspect data, etc.).</p>
 <td><h3 id="Snapshot.annotations" class="add-link hide-from-toc">2</h3></td>
             <td><code>annotations</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;:64</code>
             </td>
             <td><p>A vector of key-value string pairs. Keys are guaranteed to be unique.</p>
 <p>While the annotations are included in the ZIP archive itself, some clients also want them

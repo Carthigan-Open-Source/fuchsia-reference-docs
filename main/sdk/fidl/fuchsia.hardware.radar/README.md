@@ -363,13 +363,13 @@ assumed to be at least the burst size, and the sizes of <code>vmo_ids</code> and
         <tr>
             <td><code>vmo_ids</code></td>
             <td>
-                <code>vector&lt;uint32&gt;[300]</code>
+                <code>vector&lt;uint32&gt;:300</code>
             </td>
         </tr>
         <tr>
             <td><code>vmos</code></td>
             <td>
-                <code>vector&lt;vmo&gt;[300]</code>
+                <code>vector&lt;handle&lt;vmo&gt;&gt;:300</code>
             </td>
         </tr>
 </table>
@@ -477,7 +477,7 @@ requested VMOs.</p>
         <tr>
             <td><code>vmo_ids</code></td>
             <td>
-                <code>vector&lt;uint32&gt;[300]</code>
+                <code>vector&lt;uint32&gt;:300</code>
             </td>
         </tr>
 </table>
@@ -675,7 +675,7 @@ between them.</p>
         <tr id="RadarBurstReader_UnregisterVmos_Response.vmos">
             <td><code>vmos</code></td>
             <td>
-                <code>vector&lt;vmo&gt;[300]</code>
+                <code>vector&lt;handle&lt;vmo&gt;&gt;:300</code>
             </td>
             <td></td>
             <td>No default</td>

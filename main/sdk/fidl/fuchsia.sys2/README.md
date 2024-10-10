@@ -100,7 +100,7 @@ monikers must start with &quot;./&quot;.</p>
         <tr>
             <td><code>parent_moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
         <tr>
@@ -152,7 +152,7 @@ monikers must start with &quot;./&quot;.</p>
         <tr>
             <td><code>parent_moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
         <tr>
@@ -192,7 +192,7 @@ monikers must start with &quot;./&quot;.</p>
         <tr>
             <td><code>moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
 </table>
@@ -231,7 +231,7 @@ it will connect the Binder channel if a valid handle is provided.</p>
         <tr>
             <td><code>moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
         <tr>
@@ -268,7 +268,7 @@ it will connect the Binder channel if a valid handle is provided.</p>
         <tr>
             <td><code>moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
         <tr>
@@ -314,7 +314,7 @@ monikers must start with &quot;./&quot;.</p>
         <tr>
             <td><code>moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
 </table>
@@ -348,7 +348,7 @@ monikers must start with &quot;./&quot;.</p>
         <tr>
             <td><code>moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
 </table>
@@ -418,7 +418,7 @@ monikers must start with &quot;./&quot;.</p>
         <tr>
             <td><code>moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
         <tr>
@@ -465,7 +465,7 @@ component start time, unless extended by
         <tr>
             <td><code>moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
 </table>
@@ -523,7 +523,7 @@ children of unresolved children will not be.</p>
         <tr>
             <td><code>moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
 </table>
@@ -555,7 +555,7 @@ children of unresolved children will not be.</p>
         <tr>
             <td><code>moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
 </table>
@@ -591,7 +591,7 @@ compatible with overnet.</p>
         <tr>
             <td><code>moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
 </table>
@@ -623,7 +623,7 @@ compatible with overnet.</p>
         <tr>
             <td><code>moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
 </table>
@@ -655,7 +655,7 @@ compatible with overnet.</p>
         <tr>
             <td><code>moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
         <tr>
@@ -679,7 +679,7 @@ compatible with overnet.</p>
         <tr>
             <td><code>path</code></td>
             <td>
-                <code>string[4095]</code>
+                <code>string:4095</code>
             </td>
         </tr>
         <tr>
@@ -722,7 +722,7 @@ compatible with overnet.</p>
         <tr>
             <td><code>parent</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
         <tr>
@@ -783,7 +783,7 @@ is not a namespace capability.</li>
         <tr>
             <td><code>moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
         <tr>
@@ -827,7 +827,7 @@ This function may cause components to be resolved.</p>
         <tr>
             <td><code>moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
 </table>
@@ -890,7 +890,7 @@ Preserves the component's subdirectory itself within the storage backing directo
         <tr>
             <td><code>relative_moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
 </table>
@@ -947,7 +947,7 @@ Returns INSTANCE_NOT_FOUND if the realm does not exist, and INVALID_ARGS if
         <tr>
             <td><code>relative_moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
         <tr>
@@ -986,7 +986,7 @@ the storage if it hasn't been already.</p>
         <tr>
             <td><code>relative_moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
         <tr>
@@ -1024,7 +1024,7 @@ the storage if it hasn't been already.</p>
         <tr>
             <td><code>id</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
         </tr>
         <tr>
@@ -1063,7 +1063,7 @@ the storage if it hasn't been already.</p>
         <tr>
             <td><code>relative_moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
         <tr>
@@ -1113,7 +1113,7 @@ vector after all components have been returned.</p>
         <tr>
             <td><code>relative_monikers</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;string:4096&gt;</code>
             </td>
         </tr>
 </table>
@@ -2132,7 +2132,7 @@ Type: <code>uint32</code>
 <td><h3 id="ComponentCrashInfo.url" class="add-link hide-from-toc">1</h3></td>
             <td><code>url</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
             <td></td>
         </tr>
@@ -2140,7 +2140,7 @@ Type: <code>uint32</code>
 <td><h3 id="ComponentCrashInfo.moniker" class="add-link hide-from-toc">2</h3></td>
             <td><code>moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
             <td></td>
         </tr>
@@ -2159,7 +2159,7 @@ Type: <code>uint32</code>
 <td><h3 id="ExecutionInfo.start_reason" class="add-link hide-from-toc">1</h3></td>
             <td><code>start_reason</code></td>
             <td>
-                <code>string[5000]</code>
+                <code>string:5000</code>
             </td>
             <td><p>The human-readable explanation for why this instance was started.</p>
 </td>
@@ -2182,7 +2182,7 @@ Prefer to create dedicated methods and iterators instead.</p>
 <td><h3 id="Instance.moniker" class="add-link hide-from-toc">1</h3></td>
             <td><code>moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
             <td><p>The path to this instance relative to the scope root.</p>
 </td>
@@ -2200,7 +2200,7 @@ Prefer to create dedicated methods and iterators instead.</p>
 <td><h3 id="Instance.instance_id" class="add-link hide-from-toc">3</h3></td>
             <td><code>instance_id</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
             <td><p>The stable identifier for this instance, if one exists.</p>
 </td>
@@ -2219,7 +2219,7 @@ If the component is not resolved, this field is not set.</p>
 <td><h3 id="Instance.environment" class="add-link hide-from-toc">5</h3></td>
             <td><code>environment</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
             <td><p>The component's environment name as defined by its parent.</p>
 </td>
@@ -2430,7 +2430,7 @@ including the collection name if the component is a child.</p>
 <td><h3 id="ChildLocation.collection" class="add-link hide-from-toc">1</h3></td>
             <td><code>collection</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td></td>
         </tr>

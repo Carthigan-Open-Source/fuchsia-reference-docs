@@ -89,7 +89,7 @@ btis.</li>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
         </tr>
 </table>
@@ -169,7 +169,7 @@ interrupts.</li>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
         </tr>
         <tr>
@@ -315,7 +315,7 @@ mmios.</li>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
         </tr>
 </table>
@@ -435,7 +435,7 @@ smcs.</li>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
         </tr>
 </table>
@@ -554,7 +554,7 @@ smcs.</li>
         <tr id="Device_GetPowerConfiguration_Response.config">
             <td><code>config</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.hardware.power/'>fuchsia.hardware.power</a>/<a class='link' href='../fuchsia.hardware.power/#PowerElementConfiguration'>PowerElementConfiguration</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.hardware.power/'>fuchsia.hardware.power</a>/<a class='link' href='../fuchsia.hardware.power/#PowerElementConfiguration'>PowerElementConfiguration</a>&gt;:32</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -624,7 +624,7 @@ smcs.</li>
 <td><h3 id="BoardInfo.board_name" class="add-link hide-from-toc">3</h3></td>
             <td><code>board_name</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
             <td><p>Board name from the boot image platform ID record,
 (or from the BIOS on x86 platforms).</p>
@@ -760,7 +760,7 @@ smcs.</li>
 <td><h3 id="NodeDeviceInfo.name" class="add-link hide-from-toc">9</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
             <td><p>The name the board driver provided for this device.</p>
 </td>

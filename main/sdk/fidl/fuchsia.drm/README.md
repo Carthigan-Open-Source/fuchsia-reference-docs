@@ -193,7 +193,7 @@ a decryptor.</li>
 <td><h3 id="PacketEncryptionProperties.subsamples" class="add-link hide-from-toc">5</h3></td>
             <td><code>subsamples</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#EncryptionSubsampleEntry'>EncryptionSubsampleEntry</a>&gt;[16]</code>
+                <code>vector&lt;<a class='link' href='#EncryptionSubsampleEntry'>EncryptionSubsampleEntry</a>&gt;:16</code>
             </td>
             <td><p>Subsamples to decrypt. An absent or empty list indicates whole sample
 decryption.</p>

@@ -367,13 +367,13 @@ resources made via the Session API are automatically synchronized.</p>
         <tr>
             <td><code>acquire_fences</code></td>
             <td>
-                <code>vector&lt;event&gt;</code>
+                <code>vector&lt;handle&lt;event&gt;&gt;</code>
             </td>
         </tr>
         <tr>
             <td><code>release_fences</code></td>
             <td>
-                <code>vector&lt;event&gt;</code>
+                <code>vector&lt;handle&lt;event&gt;&gt;</code>
             </td>
         </tr>
 </table>
@@ -638,7 +638,7 @@ before the frame's target presentation time.</p>
 <td><h3 id="Present2Args.acquire_fences" class="add-link hide-from-toc">2</h3></td>
             <td><code>acquire_fences</code></td>
             <td>
-                <code>vector&lt;event&gt;</code>
+                <code>vector&lt;handle&lt;event&gt;&gt;</code>
             </td>
             <td><p>Scenic will wait until all of a session's <code>acquire_fences</code> are ready
 before it will execute the presented commands.</p>
@@ -648,7 +648,7 @@ before it will execute the presented commands.</p>
 <td><h3 id="Present2Args.release_fences" class="add-link hide-from-toc">3</h3></td>
             <td><code>release_fences</code></td>
             <td>
-                <code>vector&lt;event&gt;</code>
+                <code>vector&lt;handle&lt;event&gt;&gt;</code>
             </td>
             <td><p><code>release_fences</code> is the list of events that will be signalled by Scenic when
 the following Present2 call's <code>acquire_fences</code> has been signalled, and

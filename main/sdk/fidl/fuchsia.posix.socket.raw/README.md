@@ -2606,7 +2606,7 @@ mark can be set independently in each domain.</p>
         <tr id="Icmpv6Filter.blocked_types">
             <td><code>blocked_types</code></td>
             <td>
-                <code>uint32[8]</code>
+                <code>array&lt;uint32,&nbsp;8&gt;</code>
             </td>
             <td><p>Indicates whether or not an ICMPv6 type should be blocked.</p>
 <p>Each bit index encodes an ICMPv6 type; bit 0 in <code>blocked_types[0]</code> holds

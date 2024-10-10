@@ -39,7 +39,7 @@ it has completed all writes to the VMO.</p>
         <tr>
             <td><code>data_sink</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
         </tr>
         <tr>

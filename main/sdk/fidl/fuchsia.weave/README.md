@@ -192,7 +192,7 @@ DER SEQUENCE. This operation must support SHA1 and SHA256 hash values.</p>
         <tr>
             <td><code>hash</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32]</code>
+                <code>vector&lt;uint8&gt;:32</code>
             </td>
         </tr>
 </table>
@@ -227,7 +227,7 @@ hash values.</p>
         <tr>
             <td><code>hash</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32]</code>
+                <code>vector&lt;uint8&gt;:32</code>
             </td>
         </tr>
         <tr>
@@ -419,7 +419,7 @@ cause the channel to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
         <tr>
             <td><code>host_port_list</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#HostPort'>HostPort</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#HostPort'>HostPort</a>&gt;:256</code>
             </td>
         </tr>
 </table>
@@ -472,7 +472,7 @@ and sends another request.</p>
         <tr id="FactoryDataManager_GetPairingCode_Response.pairing_code">
             <td><code>pairing_code</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[16]</code>
+                <code>vector&lt;uint8&gt;:16</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -534,7 +534,7 @@ and sends another request.</p>
         <tr id="Provisioner_GenerateKeyPair_Response.public_key">
             <td><code>public_key</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[65]</code>
+                <code>vector&lt;uint8&gt;:65</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -550,7 +550,7 @@ and sends another request.</p>
         <tr id="QrCode.data">
             <td><code>data</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
             <td><p>QR code data in string format, supplying this string in a QR
 code should be sufficient for pairing.</p>
@@ -567,7 +567,7 @@ code should be sufficient for pairing.</p>
         <tr id="Signer_SignHashWithPrivateKey_Response.signature">
             <td><code>signature</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[139]</code>
+                <code>vector&lt;uint8&gt;:139</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -582,7 +582,7 @@ code should be sufficient for pairing.</p>
         <tr id="Signer_SignHash_Response.signature">
             <td><code>signature</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[139]</code>
+                <code>vector&lt;uint8&gt;:139</code>
             </td>
             <td></td>
             <td>No default</td>

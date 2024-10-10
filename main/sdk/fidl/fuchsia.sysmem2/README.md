@@ -4127,7 +4127,7 @@ duplicate via this field.</p>
 <td><h3 id="AllocatorSetDebugClientInfoRequest.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
             <td></td>
         </tr>
@@ -4408,7 +4408,7 @@ constraints.</p>
 <td><h3 id="BufferCollectionConstraints.image_format_constraints" class="add-link hide-from-toc">8</h3></td>
             <td><code>image_format_constraints</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ImageFormatConstraints'>ImageFormatConstraints</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#ImageFormatConstraints'>ImageFormatConstraints</a>&gt;:64</code>
             </td>
             <td><p>Optional constraints on the image format parameters of an image stored
 in a buffer of the collection. This includes
@@ -4456,7 +4456,7 @@ allocation.</p>
 <td><h3 id="BufferCollectionInfo.buffers" class="add-link hide-from-toc">2</h3></td>
             <td><code>buffers</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#VmoBuffer'>VmoBuffer</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='#VmoBuffer'>VmoBuffer</a>&gt;:128</code>
             </td>
             <td><p>VMO handles (and vmo_usable_start offset) for each buffer in the
 collection.</p>
@@ -4568,7 +4568,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 <td><h3 id="BufferCollectionTokenDuplicateSyncRequest.rights_attenuation_masks" class="add-link hide-from-toc">1</h3></td>
             <td><code>rights_attenuation_masks</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Rights'>Rights</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Rights'>Rights</a>&gt;:64</code>
             </td>
             <td></td>
         </tr>
@@ -4612,7 +4612,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 <td><h3 id="BufferCollectionTokenGroupCreateChildrenSyncRequest.rights_attenuation_masks" class="add-link hide-from-toc">1</h3></td>
             <td><code>rights_attenuation_masks</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Rights'>Rights</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Rights'>Rights</a>&gt;:64</code>
             </td>
             <td></td>
         </tr>
@@ -4629,7 +4629,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 <td><h3 id="BufferCollectionTokenGroup_CreateChildrenSync_Response.tokens" class="add-link hide-from-toc">1</h3></td>
             <td><code>tokens</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;:64</code>
             </td>
             <td></td>
         </tr>
@@ -4646,7 +4646,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 <td><h3 id="BufferCollectionToken_DuplicateSync_Response.tokens" class="add-link hide-from-toc">1</h3></td>
             <td><code>tokens</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;:64</code>
             </td>
             <td></td>
         </tr>
@@ -4793,7 +4793,7 @@ participant(s) doing CPU accesses.</p>
 <td><h3 id="BufferMemoryConstraints.permitted_heaps" class="add-link hide-from-toc">8</h3></td>
             <td><code>permitted_heaps</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Heap'>Heap</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#Heap'>Heap</a>&gt;:64</code>
             </td>
             <td><p>Which heaps are acceptable to the participant. Participants that don't
 care which heap memory is allocated on should leave this field un-set. A
@@ -5179,7 +5179,7 @@ Allowing heap aliases makes renaming <code>Heap.type</code>(s) easier.</p>
 <td><h3 id="Heap.heap_type" class="add-link hide-from-toc">1</h3></td>
             <td><code>heap_type</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td><p>The type of the heap, specified using a bind string defined per the
 schema and mechanism described in comments in the
@@ -5301,7 +5301,7 @@ format modifier is implicitly <code>FORMAT_MODIFIER_LINEAR</code>.</li>
 <td><h3 id="ImageFormatConstraints.color_spaces" class="add-link hide-from-toc">3</h3></td>
             <td><code>color_spaces</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#ColorSpace'>ColorSpace</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#ColorSpace'>ColorSpace</a>&gt;:32</code>
             </td>
             <td><p>Empty is an error. Duplicate entries are an error. Arbitrary ordering is
 not an error.</p>
@@ -5554,7 +5554,7 @@ participants correctly handle non-zero image start offset.</p>
 <td><h3 id="ImageFormatConstraints.pixel_format_and_modifiers" class="add-link hide-from-toc">15</h3></td>
             <td><code>pixel_format_and_modifiers</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#PixelFormatAndModifier'>PixelFormatAndModifier</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#PixelFormatAndModifier'>PixelFormatAndModifier</a>&gt;:64</code>
             </td>
             <td><p>The (additional) <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#PixelFormatAndModifier'>PixelFormatAndModifier</a>s for which
 the following constraints apply.</p>
@@ -5713,7 +5713,7 @@ longer in effect in the logical buffer collection.</p>
 <td><h3 id="NodeSetDebugClientInfoRequest.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
             <td></td>
         </tr>
@@ -5763,7 +5763,7 @@ longer in effect in the logical buffer collection.</p>
 <td><h3 id="NodeSetNameRequest.name" class="add-link hide-from-toc">2</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
             <td></td>
         </tr>
@@ -5918,7 +5918,7 @@ longer in effect in the logical buffer collection.</p>
 <td><h3 id="SecureHeapAndRanges.ranges" class="add-link hide-from-toc">2</h3></td>
             <td><code>ranges</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SecureHeapRange'>SecureHeapRange</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='#SecureHeapRange'>SecureHeapRange</a>&gt;:128</code>
             </td>
             <td><p>The list of physical ranges.  This list must be sorted by
 physical_address (lower first), and must not have any overlapping
@@ -6141,7 +6141,7 @@ may ZX_PANIC().</p>
 <td><h3 id="SecureMem_GetDynamicSecureHeaps_Response.heaps" class="add-link hide-from-toc">1</h3></td>
             <td><code>heaps</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DynamicSecureHeap'>DynamicSecureHeap</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='#DynamicSecureHeap'>DynamicSecureHeap</a>&gt;:32</code>
             </td>
             <td></td>
         </tr>
@@ -6175,7 +6175,7 @@ may ZX_PANIC().</p>
 <td><h3 id="SecureMem_GetPhysicalSecureHeaps_Response.heaps" class="add-link hide-from-toc">1</h3></td>
             <td><code>heaps</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SecureHeapAndRanges'>SecureHeapAndRanges</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='#SecureHeapAndRanges'>SecureHeapAndRanges</a>&gt;:32</code>
             </td>
             <td></td>
         </tr>

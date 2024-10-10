@@ -48,7 +48,7 @@
         <tr id="Ap.ssid">
             <td><code>ssid</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
             <td></td>
             <td>No default</td>

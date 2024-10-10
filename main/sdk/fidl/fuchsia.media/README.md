@@ -32,7 +32,7 @@ It returns immediately the first time that it is called.</p>
         <tr>
             <td><code>active_usages</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a>&gt;[4]</code>
+                <code>vector&lt;<a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a>&gt;:4</code>
             </td>
         </tr>
 </table>
@@ -56,7 +56,7 @@ It returns immediately the first time that it is called.</p>
         <tr>
             <td><code>active_usages</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#AudioRenderUsage'>AudioRenderUsage</a>&gt;[5]</code>
+                <code>vector&lt;<a class='link' href='#AudioRenderUsage'>AudioRenderUsage</a>&gt;:5</code>
             </td>
         </tr>
 </table>
@@ -704,7 +704,7 @@ the second stream sink is used, and so on.</p>
         <tr>
             <td><code>buffers</code></td>
             <td>
-                <code>vector&lt;vmo&gt;[16]</code>
+                <code>vector&lt;handle&lt;vmo&gt;&gt;:16</code>
             </td>
         </tr>
         <tr>
@@ -1186,7 +1186,7 @@ render usages is set to Unity (0 db).</p>
         <tr>
             <td><code>device_name</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
         </tr>
         <tr>
@@ -2110,7 +2110,7 @@ may be zero to indicate not applicable.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
         </tr>
         <tr>
@@ -2171,7 +2171,7 @@ on the requested role.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
         </tr>
 </table>
@@ -2200,7 +2200,7 @@ on the requested role.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
         </tr>
 </table>
@@ -3645,7 +3645,7 @@ an id at runtime.</p>
         <tr>
             <td><code>device_unique_id</code></td>
             <td>
-                <code>string[36]</code>
+                <code>string:36</code>
             </td>
         </tr>
         <tr>
@@ -3960,7 +3960,7 @@ because those encodings are regarded as uncompressed.</p>
         <tr id="Compression.parameters">
             <td><code>parameters</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[8192]?</code>
+                <code>vector&lt;uint8&gt;:8192?</code>
             </td>
             <td><p>Type-specific, opaque 'out-of-band' parameters describing the compression of the stream.</p>
 </td>
@@ -4080,7 +4080,7 @@ defining as many stream-specific parameter semantics as we can.</p>
         <tr id="PcmFormat.channel_map">
             <td><code>channel_map</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#AudioChannelId'>AudioChannelId</a>&gt;[16]</code>
+                <code>vector&lt;<a class='link' href='#AudioChannelId'>AudioChannelId</a>&gt;:16</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -4273,7 +4273,7 @@ encoding) may differ from segment to segment.</p>
         <tr id="StreamType.encoding">
             <td><code>encoding</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td><p>Encoding (see constants below). This value is represented as a string
 so that new encodings can be introduced without modifying this file.</p>

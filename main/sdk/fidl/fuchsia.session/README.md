@@ -364,7 +364,7 @@ Type: <code>uint32</code>
 <td><h3 id="LaunchConfiguration.session_url" class="add-link hide-from-toc">1</h3></td>
             <td><code>session_url</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
             <td><p>The component URL of the session.</p>
 </td>
@@ -399,7 +399,7 @@ that are set up following this pattern.</p>
 <td><h3 id="LifecycleStartRequest.session_url" class="add-link hide-from-toc">1</h3></td>
             <td><code>session_url</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
             <td><p>The component URL of the session.</p>
 <p>Optional. If omitted, uses the default configured session URL, if available.</p>

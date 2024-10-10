@@ -481,7 +481,7 @@ atomically in an unspecified order.</p>
         <tr>
             <td><code>src</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
         </tr>
         <tr>
@@ -493,7 +493,7 @@ atomically in an unspecified order.</p>
         <tr>
             <td><code>dst</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
         </tr>
 </table>
@@ -634,7 +634,7 @@ Exceeding those rights causes an access denied error to be transmitted in the
         <tr>
             <td><code>path</code></td>
             <td>
-                <code>string[4095]</code>
+                <code>string:4095</code>
             </td>
         </tr>
         <tr>
@@ -835,7 +835,7 @@ directory contents by triggering name conflicts during file creation.</p>
         <tr>
             <td><code>dirents</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
+                <code>vector&lt;uint8&gt;:8192</code>
             </td>
         </tr>
 </table>
@@ -1444,7 +1444,7 @@ atomically in an unspecified order.</p>
         <tr>
             <td><code>src</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
         </tr>
         <tr>
@@ -1456,7 +1456,7 @@ atomically in an unspecified order.</p>
         <tr>
             <td><code>dst</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
         </tr>
 </table>
@@ -1540,7 +1540,7 @@ Exceeding those rights causes an access denied error to be transmitted in the
         <tr>
             <td><code>path</code></td>
             <td>
-                <code>string[4095]</code>
+                <code>string:4095</code>
             </td>
         </tr>
         <tr>
@@ -1634,7 +1634,7 @@ directory contents by triggering name conflicts during file creation.</p>
         <tr>
             <td><code>dirents</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
+                <code>vector&lt;uint8&gt;:8192</code>
             </td>
         </tr>
 </table>
@@ -5065,7 +5065,7 @@ Exceeding those rights causes an access denied error to be transmitted in the
         <tr>
             <td><code>path</code></td>
             <td>
-                <code>string[4095]</code>
+                <code>string:4095</code>
             </td>
         </tr>
         <tr>
@@ -5962,7 +5962,7 @@ new struct types.</p>
         <tr id="ExtendedAttributeIterator_GetNext_Response.attributes">
             <td><code>attributes</code></td>
             <td>
-                <code>vector&lt;vector&lt;uint8&gt;&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='#ExtendedAttributeName'>ExtendedAttributeName</a>&gt;:128</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -6186,7 +6186,7 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
         <tr id="FilesystemInfo.name">
             <td><code>name</code></td>
             <td>
-                <code>int8[32]</code>
+                <code>array&lt;int8,&nbsp;32&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -6886,7 +6886,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 <td><h3 id="ImmutableNodeAttributes.root_hash" class="add-link hide-from-toc">9</h3></td>
             <td><code>root_hash</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[64]</code>
+                <code>vector&lt;uint8&gt;:64</code>
             </td>
             <td><p>The root hash for the file. Not all filesystems support this across all files.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -7016,7 +7016,7 @@ to retreive it.</p>
 <td><h3 id="MutableNodeAttributes.wrapping_key_id" class="add-link hide-from-toc">10</h3></td>
             <td><code>wrapping_key_id</code></td>
             <td>
-                <code>uint8[16]</code>
+                <code>array&lt;uint8,&nbsp;16&gt;</code>
             </td>
             <td><p>Fscrypt support
 This attribute can only be changed on empty directories and will be inherited by any
@@ -7298,7 +7298,7 @@ target however it chooses.</p>
 <td><h3 id="VerificationOptions.salt" class="add-link hide-from-toc">2</h3></td>
             <td><code>salt</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32]</code>
+                <code>vector&lt;uint8&gt;:32</code>
             </td>
             <td><p><code>salt</code> is prepended to each block before it is hashed.</p>
 </td>
@@ -7454,7 +7454,7 @@ into a vmo buffer.</p>
 <td><h3 id="ExtendedAttributeValue.bytes" class="add-link hide-from-toc">1</h3></td>
             <td><code>bytes</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32768]</code>
+                <code>vector&lt;uint8&gt;:32768</code>
             </td>
             <td></td>
         </tr>
@@ -7922,7 +7922,7 @@ connection speaks the <a class='link' href='#Symlink'>Symlink</a> protocol.</p>
 <td><h3 id="SelinuxContext.data" class="add-link hide-from-toc">1</h3></td>
             <td><code>data</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[256]</code>
+                <code>vector&lt;uint8&gt;:256</code>
             </td>
             <td></td>
         </tr>

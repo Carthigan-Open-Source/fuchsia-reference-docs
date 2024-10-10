@@ -504,7 +504,7 @@ If absent, interpreted as true.</p>
 <td><h3 id="RegistersMetadataEntry.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
             <td><p>Name for binding purposes (BIND_REGISTER_NAME device property).</p>
 </td>

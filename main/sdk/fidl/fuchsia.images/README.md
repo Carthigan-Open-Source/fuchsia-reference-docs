@@ -217,13 +217,13 @@ This sequence works as a cancellation mechanism.</p>
         <tr>
             <td><code>acquire_fences</code></td>
             <td>
-                <code>vector&lt;event&gt;[16]</code>
+                <code>vector&lt;handle&lt;event&gt;&gt;:16</code>
             </td>
         </tr>
         <tr>
             <td><code>release_fences</code></td>
             <td>
-                <code>vector&lt;event&gt;[16]</code>
+                <code>vector&lt;handle&lt;event&gt;&gt;:16</code>
             </td>
         </tr>
 </table>

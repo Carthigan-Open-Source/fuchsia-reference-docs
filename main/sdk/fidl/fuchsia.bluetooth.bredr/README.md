@@ -523,7 +523,7 @@ dropped if results are received while too many results are unacknowledged.</p>
         <tr>
             <td><code>attributes</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Attribute'>Attribute</a>&gt;[512]</code>
+                <code>vector&lt;<a class='link' href='#Attribute'>Attribute</a>&gt;:512</code>
             </td>
         </tr>
 </table>
@@ -1393,7 +1393,7 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Sections 5.1.15 through 5.1.17</
 <td><h3 id="Information.language" class="add-link hide-from-toc">1</h3></td>
             <td><code>language</code></td>
             <td>
-                <code>string[2]</code>
+                <code>string:2</code>
             </td>
             <td><p>Language that the other fields in this table are in.
 Must be two characters long and a valid ICO 639:1988 identifier.
@@ -1404,7 +1404,7 @@ Must be present.</p>
 <td><h3 id="Information.name" class="add-link hide-from-toc">2</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>Service name</p>
 </td>
@@ -1413,7 +1413,7 @@ Must be present.</p>
 <td><h3 id="Information.description" class="add-link hide-from-toc">3</h3></td>
             <td><code>description</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>A human-readable description</p>
 </td>
@@ -1422,7 +1422,7 @@ Must be present.</p>
 <td><h3 id="Information.provider" class="add-link hide-from-toc">4</h3></td>
             <td><code>provider</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>The provider of this service (person or organization)</p>
 </td>
@@ -1468,7 +1468,7 @@ Must be present.</p>
 <td><h3 id="ProfileAdvertiseRequest.services" class="add-link hide-from-toc">1</h3></td>
             <td><code>services</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ServiceDefinition'>ServiceDefinition</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='#ServiceDefinition'>ServiceDefinition</a>&gt;:32</code>
             </td>
             <td><p>The set of definitions describing the services that will be registered.
 Required.</p>
@@ -1599,7 +1599,7 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
 <td><h3 id="ProfileSearchRequest.attr_ids" class="add-link hide-from-toc">2</h3></td>
             <td><code>attr_ids</code></td>
             <td>
-                <code>vector&lt;uint16&gt;[512]</code>
+                <code>vector&lt;uint16&gt;:512</code>
             </td>
             <td><p>Optional.</p>
 </td>
@@ -1636,7 +1636,7 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
 <td><h3 id="Profile_Advertise_Response.services" class="add-link hide-from-toc">1</h3></td>
             <td><code>services</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ServiceDefinition'>ServiceDefinition</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='#ServiceDefinition'>ServiceDefinition</a>&gt;:32</code>
             </td>
             <td><p>Set of service definitions as registered by the SDP server, updated with definitions
 for requested dyanmic PSM &amp; RFCOMM assignments.</p>
@@ -1668,7 +1668,7 @@ assigned.</p>
 <td><h3 id="ProtocolDescriptor.params" class="add-link hide-from-toc">2</h3></td>
             <td><code>params</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DataElement'>DataElement</a>&gt;[255]</code>
+                <code>vector&lt;<a class='link' href='#DataElement'>DataElement</a>&gt;:255</code>
             </td>
             <td><p>Required.</p>
 </td>
@@ -1864,7 +1864,7 @@ requesting a connection.</p>
 <td><h3 id="ServiceDefinition.service_class_uuids" class="add-link hide-from-toc">1</h3></td>
             <td><code>service_class_uuids</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;[255]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;:255</code>
             </td>
             <td><p>UUIDs of service classes that this service record conforms to.
 This field is required - all advertised services must have at least one service class.</p>
@@ -1885,7 +1885,7 @@ This is ordered from lowest level (typically L2CAP) to highest.</p>
 <td><h3 id="ServiceDefinition.additional_protocol_descriptor_lists" class="add-link hide-from-toc">3</h3></td>
             <td><code>additional_protocol_descriptor_lists</code></td>
             <td>
-                <code>vector&lt;vector&lt;<a class='link' href='#ProtocolDescriptor'>ProtocolDescriptor</a>&gt;&gt;[255]</code>
+                <code>vector&lt;<a class='link' href='#ProtocolDescriptorList'>ProtocolDescriptorList</a>&gt;:255</code>
             </td>
             <td><p>Additional protocol descriptor lists, if the service requires more channels
 in addition to the main service.</p>
@@ -1895,7 +1895,7 @@ in addition to the main service.</p>
 <td><h3 id="ServiceDefinition.profile_descriptors" class="add-link hide-from-toc">4</h3></td>
             <td><code>profile_descriptors</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ProfileDescriptor'>ProfileDescriptor</a>&gt;[255]</code>
+                <code>vector&lt;<a class='link' href='#ProfileDescriptor'>ProfileDescriptor</a>&gt;:255</code>
             </td>
             <td><p>Bluetooth profiles that are supported by this service.</p>
 </td>
@@ -1904,7 +1904,7 @@ in addition to the main service.</p>
 <td><h3 id="ServiceDefinition.information" class="add-link hide-from-toc">5</h3></td>
             <td><code>information</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Information'>Information</a>&gt;[85]</code>
+                <code>vector&lt;<a class='link' href='#Information'>Information</a>&gt;:85</code>
             </td>
             <td><p>Human-readable service information, in one or more languages.
 The first set of information is considered the primary language.</p>
@@ -1914,7 +1914,7 @@ The first set of information is considered the primary language.</p>
 <td><h3 id="ServiceDefinition.additional_attributes" class="add-link hide-from-toc">6</h3></td>
             <td><code>additional_attributes</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Attribute'>Attribute</a>&gt;[65023]</code>
+                <code>vector&lt;<a class='link' href='#Attribute'>Attribute</a>&gt;:65023</code>
             </td>
             <td><p>Additional attributes to be included in the Service Definition for specific
 services or profiles.
@@ -2144,7 +2144,7 @@ expresssed in DataElements.</p>
 <td><h3 id="DataElement.str" class="add-link hide-from-toc">9</h3></td>
             <td><code>str</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[1024]</code>
+                <code>vector&lt;uint8&gt;:1024</code>
             </td>
             <td></td>
         </tr>
@@ -2176,7 +2176,7 @@ expresssed in DataElements.</p>
 <td><h3 id="DataElement.sequence" class="add-link hide-from-toc">13</h3></td>
             <td><code>sequence</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DataElement'>DataElement</a>&gt;[255]</code>
+                <code>vector&lt;<a class='link' href='#DataElement'>DataElement</a>?&gt;:255</code>
             </td>
             <td></td>
         </tr>
@@ -2184,7 +2184,7 @@ expresssed in DataElements.</p>
 <td><h3 id="DataElement.alternatives" class="add-link hide-from-toc">14</h3></td>
             <td><code>alternatives</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DataElement'>DataElement</a>&gt;[255]</code>
+                <code>vector&lt;<a class='link' href='#DataElement'>DataElement</a>?&gt;:255</code>
             </td>
             <td></td>
         </tr>

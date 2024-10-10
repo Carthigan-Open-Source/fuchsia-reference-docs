@@ -285,7 +285,7 @@ composed inside a vector.  See <code>ComponentStartInfo.ns</code> for more detai
 <td><h3 id="ComponentNamespaceEntry.path" class="add-link hide-from-toc">1</h3></td>
             <td><code>path</code></td>
             <td>
-                <code>string[4095]</code>
+                <code>string:4095</code>
             </td>
             <td><p>The mount point for the directory, including a
 leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config/data&quot;.</p>
@@ -335,7 +335,7 @@ This information originates from <code>ComponentDecl.program</code>.</p>
 <td><h3 id="ComponentStartInfo.ns" class="add-link hide-from-toc">3</h3></td>
             <td><code>ns</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ComponentNamespaceEntry'>ComponentNamespaceEntry</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='#ComponentNamespaceEntry'>ComponentNamespaceEntry</a>&gt;:32</code>
             </td>
             <td><p>The namespace to provide to the component instance.</p>
 <p>A namespace specifies the set of directories that a component instance
@@ -381,7 +381,7 @@ blocking any consumers indefinitely.</p>
 <td><h3 id="ComponentStartInfo.numbered_handles" class="add-link hide-from-toc">6</h3></td>
             <td><code>numbered_handles</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.process/'>fuchsia.process</a>/<a class='link' href='../fuchsia.process/#HandleInfo'>HandleInfo</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.process/'>fuchsia.process</a>/<a class='link' href='../fuchsia.process/#HandleInfo'>HandleInfo</a>&gt;:128</code>
             </td>
             <td><p>The numbered handles that were passed to the component.</p>
 <p>If the component does not support numbered handles, the runner is expected

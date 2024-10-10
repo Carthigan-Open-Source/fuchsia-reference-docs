@@ -293,7 +293,7 @@ Type: <code>uint32</code>
 <td><h3 id="DebugGetPropertiesResponse.name" class="add-link hide-from-toc">2</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
             <td><p>The platform-specific name of this pin.</p>
 </td>

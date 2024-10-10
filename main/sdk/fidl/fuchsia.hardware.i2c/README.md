@@ -61,7 +61,7 @@ ZX_ERR_IO_REFUSED: The device issued a NACK before the end of a write transfer.<
         <tr>
             <td><code>transactions</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Transaction'>Transaction</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#Transaction'>Transaction</a>&gt;:256</code>
             </td>
         </tr>
 </table>
@@ -90,7 +90,7 @@ ZX_ERR_IO_REFUSED: The device issued a NACK before the end of a write transfer.<
         <tr id="Device_GetName_Response.name">
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -105,7 +105,7 @@ ZX_ERR_IO_REFUSED: The device issued a NACK before the end of a write transfer.<
         <tr id="Device_Transfer_Response.read_data">
             <td><code>read_data</code></td>
             <td>
-                <code>vector&lt;vector&lt;uint8&gt;&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#ReadData'>ReadData</a>&gt;:256</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -169,7 +169,7 @@ target.</p>
 <td><h3 id="DataTransfer.write_data" class="add-link hide-from-toc">2</h3></td>
             <td><code>write_data</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32768]</code>
+                <code>vector&lt;uint8&gt;:32768</code>
             </td>
             <td></td>
         </tr>

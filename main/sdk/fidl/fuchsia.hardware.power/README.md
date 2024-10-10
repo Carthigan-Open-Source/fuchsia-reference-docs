@@ -302,7 +302,7 @@ power element this token is associated with.</p>
         <tr id="ComponentPowerConfiguration.power_elements">
             <td><code>power_elements</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#PowerElementConfiguration'>PowerElementConfiguration</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='#PowerElementConfiguration'>PowerElementConfiguration</a>&gt;:32</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -597,7 +597,7 @@ Used to associate power consumers that belong to the same power domain.</p>
 <td><h3 id="PowerDependency.child" class="add-link hide-from-toc">1</h3></td>
             <td><code>child</code></td>
             <td>
-                <code>string[63]</code>
+                <code>string:63</code>
             </td>
             <td></td>
         </tr>
@@ -613,7 +613,7 @@ Used to associate power consumers that belong to the same power domain.</p>
 <td><h3 id="PowerDependency.level_deps" class="add-link hide-from-toc">3</h3></td>
             <td><code>level_deps</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#LevelTuple'>LevelTuple</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='#LevelTuple'>LevelTuple</a>&gt;:128</code>
             </td>
             <td></td>
         </tr>
@@ -640,7 +640,7 @@ contains information about valid transitions out of that level.</p>
 <td><h3 id="PowerElement.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[63]</code>
+                <code>string:63</code>
             </td>
             <td></td>
         </tr>
@@ -648,7 +648,7 @@ contains information about valid transitions out of that level.</p>
 <td><h3 id="PowerElement.levels" class="add-link hide-from-toc">2</h3></td>
             <td><code>levels</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#PowerLevel'>PowerLevel</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='#PowerLevel'>PowerLevel</a>&gt;:128</code>
             </td>
             <td></td>
         </tr>
@@ -675,7 +675,7 @@ other <code>PowerElement</code>s.</p>
 <td><h3 id="PowerElementConfiguration.dependencies" class="add-link hide-from-toc">2</h3></td>
             <td><code>dependencies</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#PowerDependency'>PowerDependency</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='#PowerDependency'>PowerDependency</a>&gt;:128</code>
             </td>
             <td></td>
         </tr>
@@ -708,7 +708,7 @@ debugging.</li>
 <td><h3 id="PowerLevel.name" class="add-link hide-from-toc">2</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[63]</code>
+                <code>string:63</code>
             </td>
             <td></td>
         </tr>
@@ -716,7 +716,7 @@ debugging.</li>
 <td><h3 id="PowerLevel.transitions" class="add-link hide-from-toc">3</h3></td>
             <td><code>transitions</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Transition'>Transition</a>&gt;[127]</code>
+                <code>vector&lt;<a class='link' href='#Transition'>Transition</a>&gt;:127</code>
             </td>
             <td></td>
         </tr>
@@ -951,7 +951,7 @@ be obtained from the appropriate SAG-related protocol.</p>
 <td><h3 id="ParentElement.instance_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>instance_name</code></td>
             <td>
-                <code>string[63]</code>
+                <code>string:63</code>
             </td>
             <td><p>The parent element's access token should be available from
 <code>/svc/fuchsia.hardware.power.PowerTokenProvider/{instance_name}</code>.</p>

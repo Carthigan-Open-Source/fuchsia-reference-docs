@@ -331,7 +331,7 @@ assign sensible ids.</p>
         <tr id="InputReportsReader_ReadInputReports_Response.reports">
             <td><code>reports</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#InputReport'>InputReport</a>&gt;[50]</code>
+                <code>vector&lt;<a class='link' href='#InputReport'>InputReport</a>&gt;:50</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -965,7 +965,7 @@ ConsumerControl device to the host.</p>
 <td><h3 id="ConsumerControlInputDescriptor.buttons" class="add-link hide-from-toc">1</h3></td>
             <td><code>buttons</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ConsumerControlButton'>ConsumerControlButton</a>&gt;[255]</code>
+                <code>vector&lt;<a class='link' href='#ConsumerControlButton'>ConsumerControlButton</a>&gt;:255</code>
             </td>
             <td><p>The list of buttons that this device contains.</p>
 </td>
@@ -984,7 +984,7 @@ ConsumerControl device to the host.</p>
 <td><h3 id="ConsumerControlInputReport.pressed_buttons" class="add-link hide-from-toc">1</h3></td>
             <td><code>pressed_buttons</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ConsumerControlButton'>ConsumerControlButton</a>&gt;[255]</code>
+                <code>vector&lt;<a class='link' href='#ConsumerControlButton'>ConsumerControlButton</a>&gt;:255</code>
             </td>
             <td><p>The list of buttons that are currently pressed down.</p>
 </td>
@@ -1409,7 +1409,7 @@ to the device.</p>
 <td><h3 id="KeyboardInputDescriptor.keys3" class="add-link hide-from-toc">2</h3></td>
             <td><code>keys3</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a>&gt;:256</code>
             </td>
             <td><p>The list of keys that this keyboard contains.</p>
 </td>
@@ -1428,7 +1428,7 @@ to the device.</p>
 <td><h3 id="KeyboardInputReport.pressed_keys3" class="add-link hide-from-toc">2</h3></td>
             <td><code>pressed_keys3</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a>&gt;:256</code>
             </td>
             <td><p>The list of keys that are currently pressed down.</p>
 </td>
@@ -1447,7 +1447,7 @@ to the device.</p>
 <td><h3 id="KeyboardOutputDescriptor.leds" class="add-link hide-from-toc">1</h3></td>
             <td><code>leds</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#LedType'>LedType</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#LedType'>LedType</a>&gt;:256</code>
             </td>
             <td><p>The list of keyboard LEDs that can be toggled.</p>
 </td>
@@ -1466,7 +1466,7 @@ to the device.</p>
 <td><h3 id="KeyboardOutputReport.enabled_leds" class="add-link hide-from-toc">1</h3></td>
             <td><code>enabled_leds</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#LedType'>LedType</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#LedType'>LedType</a>&gt;:256</code>
             </td>
             <td><p>Each LED in this list will be turned on. Any LED not in this list will be
 turned off.</p>
@@ -1541,7 +1541,7 @@ to the device.</p>
 <td><h3 id="MouseInputDescriptor.buttons" class="add-link hide-from-toc">5</h3></td>
             <td><code>buttons</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32]</code>
+                <code>vector&lt;uint8&gt;:32</code>
             </td>
             <td><p>This is a vector of ids for the mouse buttons.</p>
 </td>
@@ -1619,7 +1619,7 @@ converting it to absolute movement.</p>
 <td><h3 id="MouseInputReport.pressed_buttons" class="add-link hide-from-toc">5</h3></td>
             <td><code>pressed_buttons</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32]</code>
+                <code>vector&lt;uint8&gt;:32</code>
             </td>
             <td><p>A list of currently pressed buttons.</p>
 </td>
@@ -1726,7 +1726,7 @@ Output information typically represents device output to the user
 <td><h3 id="SensorDescriptor.input" class="add-link hide-from-toc">1</h3></td>
             <td><code>input</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SensorInputDescriptor'>SensorInputDescriptor</a>&gt;[255]</code>
+                <code>vector&lt;<a class='link' href='#SensorInputDescriptor'>SensorInputDescriptor</a>&gt;:255</code>
             </td>
             <td></td>
         </tr>
@@ -1734,7 +1734,7 @@ Output information typically represents device output to the user
 <td><h3 id="SensorDescriptor.feature" class="add-link hide-from-toc">2</h3></td>
             <td><code>feature</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SensorFeatureDescriptor'>SensorFeatureDescriptor</a>&gt;[255]</code>
+                <code>vector&lt;<a class='link' href='#SensorFeatureDescriptor'>SensorFeatureDescriptor</a>&gt;:255</code>
             </td>
             <td></td>
         </tr>
@@ -1763,7 +1763,7 @@ supports.</p>
 <td><h3 id="SensorFeatureDescriptor.sensitivity" class="add-link hide-from-toc">2</h3></td>
             <td><code>sensitivity</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;[100]</code>
+                <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;:100</code>
             </td>
             <td><p>Sets the sensitivity for the given <code>SensorType</code>.</p>
 </td>
@@ -1782,7 +1782,7 @@ SensorReportingState.</p>
 <td><h3 id="SensorFeatureDescriptor.threshold_high" class="add-link hide-from-toc">4</h3></td>
             <td><code>threshold_high</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;[100]</code>
+                <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;:100</code>
             </td>
             <td><p>Sets the high threshold values for the given <code>SensorType</code>.</p>
 </td>
@@ -1791,7 +1791,7 @@ SensorReportingState.</p>
 <td><h3 id="SensorFeatureDescriptor.threshold_low" class="add-link hide-from-toc">5</h3></td>
             <td><code>threshold_low</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;[100]</code>
+                <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;:100</code>
             </td>
             <td><p>Sets the low threshold values for the given <code>SensorType</code>.</p>
 </td>
@@ -1841,7 +1841,7 @@ current configuration.</p>
 <td><h3 id="SensorFeatureReport.sensitivity" class="add-link hide-from-toc">2</h3></td>
             <td><code>sensitivity</code></td>
             <td>
-                <code>vector&lt;int64&gt;[100]</code>
+                <code>vector&lt;int64&gt;:100</code>
             </td>
             <td><p>The sensitivity for various <code>SensorType</code>. This vector must be given in
 the order of the descriptor's <code>sensitivity</code> vector.</p>
@@ -1860,7 +1860,7 @@ the order of the descriptor's <code>sensitivity</code> vector.</p>
 <td><h3 id="SensorFeatureReport.threshold_high" class="add-link hide-from-toc">4</h3></td>
             <td><code>threshold_high</code></td>
             <td>
-                <code>vector&lt;int64&gt;[100]</code>
+                <code>vector&lt;int64&gt;:100</code>
             </td>
             <td><p>The high thresholds for various <code>SensorType</code>. This vector must be given in
 the order of the descriptor's <code>threshold_high</code> vector.</p>
@@ -1870,7 +1870,7 @@ the order of the descriptor's <code>threshold_high</code> vector.</p>
 <td><h3 id="SensorFeatureReport.threshold_low" class="add-link hide-from-toc">5</h3></td>
             <td><code>threshold_low</code></td>
             <td>
-                <code>vector&lt;int64&gt;[100]</code>
+                <code>vector&lt;int64&gt;:100</code>
             </td>
             <td><p>The low thresholds for various <code>SensorType</code>. This vector must be given in
 the order of the descriptor's <code>threshold_low</code> vector.</p>
@@ -1900,7 +1900,7 @@ to the device.</p>
 <td><h3 id="SensorInputDescriptor.values" class="add-link hide-from-toc">1</h3></td>
             <td><code>values</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;[100]</code>
+                <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;:100</code>
             </td>
             <td><p>Each <code>SensorAxis</code> in <code>values</code> describes what a sensor is measuring and its range.
 These will directly correspond to the values in <code>SensorReport</code>.</p>
@@ -1930,7 +1930,7 @@ associated with this descriptor.</p>
 <td><h3 id="SensorInputReport.values" class="add-link hide-from-toc">1</h3></td>
             <td><code>values</code></td>
             <td>
-                <code>vector&lt;int64&gt;[100]</code>
+                <code>vector&lt;int64&gt;:100</code>
             </td>
             <td><p>The ordering of <code>values</code> will always directly correspond to the ordering of
 the values in <code>SensorDescriptor</code>.</p>
@@ -2037,7 +2037,7 @@ to the device.</p>
 <td><h3 id="TouchInputDescriptor.contacts" class="add-link hide-from-toc">1</h3></td>
             <td><code>contacts</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ContactInputDescriptor'>ContactInputDescriptor</a>&gt;[10]</code>
+                <code>vector&lt;<a class='link' href='#ContactInputDescriptor'>ContactInputDescriptor</a>&gt;:10</code>
             </td>
             <td><p>The contact descriptors associated with this touch descriptor.</p>
 </td>
@@ -2064,7 +2064,7 @@ to the device.</p>
 <td><h3 id="TouchInputDescriptor.buttons" class="add-link hide-from-toc">4</h3></td>
             <td><code>buttons</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[10]</code>
+                <code>vector&lt;uint8&gt;:10</code>
             </td>
             <td><p>Identifiers for the physical buttons on a touch device.</p>
 </td>
@@ -2083,7 +2083,7 @@ to the device.</p>
 <td><h3 id="TouchInputReport.contacts" class="add-link hide-from-toc">1</h3></td>
             <td><code>contacts</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ContactInputReport'>ContactInputReport</a>&gt;[10]</code>
+                <code>vector&lt;<a class='link' href='#ContactInputReport'>ContactInputReport</a>&gt;:10</code>
             </td>
             <td><p>The contacts currently being reported by the device.</p>
 </td>
@@ -2092,7 +2092,7 @@ to the device.</p>
 <td><h3 id="TouchInputReport.pressed_buttons" class="add-link hide-from-toc">2</h3></td>
             <td><code>pressed_buttons</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[10]</code>
+                <code>vector&lt;uint8&gt;:10</code>
             </td>
             <td><p>Identifiers for currently pressed buttons.</p>
 </td>

@@ -142,7 +142,7 @@ When this command is successful, <code>data</code> will be written to <code>addr
         <tr>
             <td><code>data</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[8]</code>
+                <code>vector&lt;uint8&gt;:8</code>
             </td>
         </tr>
 </table>
@@ -199,7 +199,7 @@ When this command is successful, <code>data</code> will be written to <code>addr
         <tr id="Device_ExtendedRegisterReadLong_Response.data">
             <td><code>data</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[8]</code>
+                <code>vector&lt;uint8&gt;:8</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -280,7 +280,7 @@ The client may retry the operation after a NACK was sent for instance due to a p
 <td><h3 id="ControllerInfo.targets" class="add-link hide-from-toc">2</h3></td>
             <td><code>targets</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#TargetInfo'>TargetInfo</a>&gt;[16]</code>
+                <code>vector&lt;<a class='link' href='#TargetInfo'>TargetInfo</a>&gt;:16</code>
             </td>
             <td><p>SPMI target devices on this bus. Optional.</p>
 </td>
@@ -298,7 +298,7 @@ The client may retry the operation after a NACK was sent for instance due to a p
 <td><h3 id="DebugGetControllerPropertiesResponse.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
             <td><p>User friendly string for the controller name. If not set, the controller name is
 unknown. If included, this string must be non-empty.</p>
@@ -329,7 +329,7 @@ Up to 16 secondaries are identifed with an id from 0 to 15 inclusive.</p>
 <td><h3 id="Device_GetProperties_Response.name" class="add-link hide-from-toc">2</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
             <td><p>User friendly string for the device name. If not set, the device name is unknown.
 If included, this string must be non-empty.</p>
@@ -369,7 +369,7 @@ If included, this string must be non-empty.</p>
 <td><h3 id="SubTargetInfo.name" class="add-link hide-from-toc">3</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
             <td><p>The name of this sub-target. Optional.</p>
 </td>
@@ -396,7 +396,7 @@ If included, this string must be non-empty.</p>
 <td><h3 id="TargetInfo.sub_targets" class="add-link hide-from-toc">2</h3></td>
             <td><code>sub_targets</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SubTargetInfo'>SubTargetInfo</a>&gt;[65536]</code>
+                <code>vector&lt;<a class='link' href='#SubTargetInfo'>SubTargetInfo</a>&gt;:65536</code>
             </td>
             <td><p>Sub-target register regions within this target. Optional.</p>
 </td>
@@ -405,7 +405,7 @@ If included, this string must be non-empty.</p>
 <td><h3 id="TargetInfo.name" class="add-link hide-from-toc">3</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
             <td><p>The name of this target. Optional.</p>
 </td>

@@ -71,7 +71,7 @@ roles can be configured to emit.</li>
         <tr id="Parameter.key">
             <td><code>key</code></td>
             <td>
-                <code>string[512]</code>
+                <code>string:512</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -94,7 +94,7 @@ roles can be configured to emit.</li>
         <tr id="RoleName.role">
             <td><code>role</code></td>
             <td>
-                <code>string[2048]</code>
+                <code>string:2048</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -132,7 +132,7 @@ roles can be configured to emit.</li>
 <td><h3 id="RoleManagerSetRoleRequest.input_parameters" class="add-link hide-from-toc">3</h3></td>
             <td><code>input_parameters</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Parameter'>Parameter</a>&gt;[512]</code>
+                <code>vector&lt;<a class='link' href='#Parameter'>Parameter</a>&gt;:512</code>
             </td>
             <td></td>
         </tr>
@@ -149,7 +149,7 @@ roles can be configured to emit.</li>
 <td><h3 id="RoleManager_SetRole_Response.output_parameters" class="add-link hide-from-toc">1</h3></td>
             <td><code>output_parameters</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Parameter'>Parameter</a>&gt;[512]</code>
+                <code>vector&lt;<a class='link' href='#Parameter'>Parameter</a>&gt;:512</code>
             </td>
             <td></td>
         </tr>
@@ -182,7 +182,7 @@ roles can be configured to emit.</li>
 <td><h3 id="ParameterValue.string_value" class="add-link hide-from-toc">3</h3></td>
             <td><code>string_value</code></td>
             <td>
-                <code>string[2048]</code>
+                <code>string:2048</code>
             </td>
             <td></td>
         </tr>

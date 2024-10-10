@@ -79,7 +79,7 @@ success, a null handle on failure.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
         </tr>
 </table>

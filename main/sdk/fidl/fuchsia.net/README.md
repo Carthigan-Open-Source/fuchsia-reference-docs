@@ -19,7 +19,7 @@
         <tr id="Ipv4Address.addr">
             <td><code>addr</code></td>
             <td>
-                <code>uint8[4]</code>
+                <code>array&lt;uint8,&nbsp;4&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -89,7 +89,7 @@
         <tr id="Ipv6Address.addr">
             <td><code>addr</code></td>
             <td>
-                <code>uint8[16]</code>
+                <code>array&lt;uint8,&nbsp;16&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -172,7 +172,7 @@ interface identifier.</p>
         <tr id="MacAddress.octets">
             <td><code>octets</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code>array&lt;uint8,&nbsp;6&gt;</code>
             </td>
             <td></td>
             <td>No default</td>

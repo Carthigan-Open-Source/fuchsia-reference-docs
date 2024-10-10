@@ -676,7 +676,7 @@ where <code>(x', y', z', w') = M (x, y, z, 1)</code>.</p>
         <tr id="Transform.matrix">
             <td><code>matrix</code></td>
             <td>
-                <code>float32[16]</code>
+                <code>array&lt;float32,&nbsp;16&gt;</code>
             </td>
             <td><p>The entries in the transformation matrix in row major order.</p>
 <p>Specifically, if the matrix is as follows:</p>

@@ -157,7 +157,7 @@ the semantic manager will close the channel.</p>
         <tr>
             <td><code>node_ids</code></td>
             <td>
-                <code>vector&lt;uint32&gt;[2048]</code>
+                <code>vector&lt;uint32&gt;:2048</code>
             </td>
         </tr>
 </table>
@@ -202,7 +202,7 @@ The return callback is invoked to acknowledge that the event was received.</p>
         <tr>
             <td><code>nodes</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Node'>Node</a>&gt;[2048]</code>
+                <code>vector&lt;<a class='link' href='#Node'>Node</a>&gt;:2048</code>
             </td>
         </tr>
 </table>
@@ -651,7 +651,7 @@ sparingly.</p>
 <td><h3 id="AnnounceEvent.message" class="add-link hide-from-toc">1</h3></td>
             <td><code>message</code></td>
             <td>
-                <code>string[16384]</code>
+                <code>string:16384</code>
             </td>
             <td><p>A message describing the change in the application. This message is expected to be localized in the language that the application is in.</p>
 </td>
@@ -673,7 +673,7 @@ the same element.</p>
 <td><h3 id="Attributes.label" class="add-link hide-from-toc">1</h3></td>
             <td><code>label</code></td>
             <td>
-                <code>string[16384]</code>
+                <code>string:16384</code>
             </td>
             <td><p>The primary label for an element. If longer than MAX_LABEL_SIZE the client is responsible
 for truncating the label.</p>
@@ -683,7 +683,7 @@ for truncating the label.</p>
 <td><h3 id="Attributes.secondary_label" class="add-link hide-from-toc">2</h3></td>
             <td><code>secondary_label</code></td>
             <td>
-                <code>string[16384]</code>
+                <code>string:16384</code>
             </td>
             <td><p>The secondary label for an element. If longer than MAX_LABEL_SIZE the client is responsible
 for truncating the label.</p>
@@ -693,7 +693,7 @@ for truncating the label.</p>
 <td><h3 id="Attributes.secondary_action_description" class="add-link hide-from-toc">3</h3></td>
             <td><code>secondary_action_description</code></td>
             <td>
-                <code>string[16384]</code>
+                <code>string:16384</code>
             </td>
             <td><p>A description of what the secondary action on a node (equivalent to long press or right click) should do.</p>
 </td>
@@ -821,7 +821,7 @@ node_id will not be filled when there is no hit.</p>
 <td><h3 id="Hit.path_from_root" class="add-link hide-from-toc">2</h3></td>
             <td><code>path_from_root</code></td>
             <td>
-                <code>vector&lt;uint32&gt;[256]</code>
+                <code>vector&lt;uint32&gt;:256</code>
             </td>
             <td><p>The ordered list of node ids which represent path from root node to the hit node.</p>
 </td>
@@ -880,7 +880,7 @@ No forest is allowed.</p>
 <td><h3 id="Node.actions" class="add-link hide-from-toc">5</h3></td>
             <td><code>actions</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[100]</code>
+                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;:100</code>
             </td>
             <td><p>A list of actions that can be performed on this node.</p>
 </td>
@@ -889,7 +889,7 @@ No forest is allowed.</p>
 <td><h3 id="Node.child_ids" class="add-link hide-from-toc">6</h3></td>
             <td><code>child_ids</code></td>
             <td>
-                <code>vector&lt;uint32&gt;[20000]</code>
+                <code>vector&lt;uint32&gt;:20000</code>
             </td>
             <td><p>The list of child IDs of this node, in traversal order. Runtimes supplying semantic tree
 information are responsible for ensuring the tree does not contain cycles. Each node may
@@ -1027,7 +1027,7 @@ name attribute are part of the same set.</p>
 <td><h3 id="SetAttributes.set_element_ids" class="add-link hide-from-toc">3</h3></td>
             <td><code>set_element_ids</code></td>
             <td>
-                <code>vector&lt;uint32&gt;[100]</code>
+                <code>vector&lt;uint32&gt;:100</code>
             </td>
             <td><p>Node ids of other elements in this set.</p>
 </td>
@@ -1085,7 +1085,7 @@ This field is mutually exclusive with ToggledState.</p>
 <td><h3 id="States.value" class="add-link hide-from-toc">5</h3></td>
             <td><code>value</code></td>
             <td>
-                <code>string[16384]</code>
+                <code>string:16384</code>
             </td>
             <td><p>The user-entered value of the element, if applicable. If longer than MAX_VALUE_SIZE the
 client is responsible for truncating.</p>
@@ -1207,7 +1207,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 <td><h3 id="TableAttributes.column_header_ids" class="add-link hide-from-toc">5</h3></td>
             <td><code>column_header_ids</code></td>
             <td>
-                <code>vector&lt;uint32&gt;[100]</code>
+                <code>vector&lt;uint32&gt;:100</code>
             </td>
             <td><p>Node ids of the table's column headers.</p>
 </td>
@@ -1216,7 +1216,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 <td><h3 id="TableAttributes.row_header_ids" class="add-link hide-from-toc">6</h3></td>
             <td><code>row_header_ids</code></td>
             <td>
-                <code>vector&lt;uint32&gt;[100]</code>
+                <code>vector&lt;uint32&gt;:100</code>
             </td>
             <td><p>Node ids of the table's row headers.</p>
 </td>

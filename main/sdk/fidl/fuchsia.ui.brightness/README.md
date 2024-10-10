@@ -318,7 +318,7 @@ The ambient_lux values must be monotonically increasing.</p>
         <tr id="BrightnessTable.points">
             <td><code>points</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#BrightnessPoint'>BrightnessPoint</a>&gt;[50]</code>
+                <code>vector&lt;<a class='link' href='#BrightnessPoint'>BrightnessPoint</a>&gt;:50</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -361,7 +361,7 @@ The ambient_lux values must be monotonically increasing.</p>
 <td><h3 id="ColorAdjustmentTable.matrix" class="add-link hide-from-toc">1</h3></td>
             <td><code>matrix</code></td>
             <td>
-                <code>float32[9]</code>
+                <code>array&lt;float32,&nbsp;9&gt;</code>
             </td>
             <td><p>3x3 Matrix in row-major form which will be used by root presenter
 to apply color adjustment.

@@ -43,7 +43,7 @@ state and will never again observe an <code>existing</code> event.</p>
         <tr>
             <td><code>events</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#RuleEventV4'>RuleEventV4</a>&gt;[512]</code>
+                <code>vector&lt;<a class='link' href='#RuleEventV4'>RuleEventV4</a>&gt;:512</code>
             </td>
         </tr>
 </table>
@@ -83,7 +83,7 @@ state and will never again observe an <code>existing</code> event.</p>
         <tr>
             <td><code>events</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#RuleEventV6'>RuleEventV6</a>&gt;[512]</code>
+                <code>vector&lt;<a class='link' href='#RuleEventV6'>RuleEventV6</a>&gt;:512</code>
             </td>
         </tr>
 </table>
@@ -347,7 +347,7 @@ system.</p>
         <tr>
             <td><code>events</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#EventV4'>EventV4</a>&gt;[512]</code>
+                <code>vector&lt;<a class='link' href='#EventV4'>EventV4</a>&gt;:512</code>
             </td>
         </tr>
 </table>
@@ -393,7 +393,7 @@ system.</p>
         <tr>
             <td><code>events</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#EventV6'>EventV6</a>&gt;[512]</code>
+                <code>vector&lt;<a class='link' href='#EventV6'>EventV6</a>&gt;:512</code>
             </td>
         </tr>
 </table>

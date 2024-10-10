@@ -400,7 +400,7 @@ selection described in
 <td><h3 id="LookupResult.addresses" class="add-link hide-from-toc">1</h3></td>
             <td><code>addresses</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>&gt;[1024]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>&gt;:1024</code>
             </td>
             <td><p>The IP addresses resulting from a lookup.</p>
 <p>If sorting was requested, <code>addresses</code> is sorted in order of

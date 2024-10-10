@@ -25,7 +25,7 @@
         <tr>
             <td><code>value</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
         </tr>
 </table>
@@ -38,7 +38,7 @@
         <tr>
             <td><code>response</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
         </tr>
 </table>
@@ -134,7 +134,7 @@
         <tr>
             <td><code>moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
         </tr>
         <tr>
@@ -368,7 +368,7 @@ Type: <code>uint32</code>
 <td><h3 id="IdentifyHostResponse.nodename" class="add-link hide-from-toc">2</h3></td>
             <td><code>nodename</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td></td>
         </tr>
@@ -384,7 +384,7 @@ Type: <code>uint32</code>
 <td><h3 id="IdentifyHostResponse.serial_number" class="add-link hide-from-toc">4</h3></td>
             <td><code>serial_number</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td></td>
         </tr>
@@ -400,7 +400,7 @@ Type: <code>uint32</code>
 <td><h3 id="IdentifyHostResponse.product_config" class="add-link hide-from-toc">6</h3></td>
             <td><code>product_config</code></td>
             <td>
-                <code>string[100]</code>
+                <code>string:100</code>
             </td>
             <td></td>
         </tr>
@@ -408,7 +408,7 @@ Type: <code>uint32</code>
 <td><h3 id="IdentifyHostResponse.board_config" class="add-link hide-from-toc">7</h3></td>
             <td><code>board_config</code></td>
             <td>
-                <code>string[100]</code>
+                <code>string:100</code>
             </td>
             <td></td>
         </tr>

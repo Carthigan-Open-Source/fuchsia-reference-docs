@@ -236,7 +236,7 @@ Type: <code>uint32</code>
 <td><h3 id="RootcanalClientControllerStartRequest.ip" class="add-link hide-from-toc">1</h3></td>
             <td><code>ip</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
             <td></td>
         </tr>

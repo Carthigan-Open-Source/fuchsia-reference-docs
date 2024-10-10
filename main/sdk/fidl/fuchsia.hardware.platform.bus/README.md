@@ -378,7 +378,7 @@ but it is temporarily included here until that is migrated to FIDL.</p>
         <tr id="TemporaryBoardInfo.board_name">
             <td><code>board_name</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
             <td><p>Board name from the boot image platform ID record,
 (or from the BIOS on x86 platforms).</p>
@@ -455,7 +455,7 @@ from //zircon/system/public/zircon/types.h.</p>
 <td><h3 id="BoardInfo.board_name" class="add-link hide-from-toc">1</h3></td>
             <td><code>board_name</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
             <td><p>Board name from the boot image platform ID record or from the BIOS on x86 platforms.</p>
 </td>
@@ -513,7 +513,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
 <td><h3 id="BootloaderInfo.vendor" class="add-link hide-from-toc">1</h3></td>
             <td><code>vendor</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
             <td></td>
         </tr>
@@ -547,7 +547,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
 <td><h3 id="Bti.name" class="add-link hide-from-toc">3</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td><p>Name that can be used to retrieve the bti using
 <a class='link' href='../fuchsia.hardware.platform.device/'>fuchsia.hardware.platform.device</a>/<a class='link' href='../fuchsia.hardware.platform.device/#GetBtiByName'>GetBtiByName</a>.
@@ -585,7 +585,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 <td><h3 id="Irq.properties" class="add-link hide-from-toc">3</h3></td>
             <td><code>properties</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#NodeProperty'>NodeProperty</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#NodeProperty'>NodeProperty</a>&gt;:64</code>
             </td>
             <td><p>Properties for this interrupt's fragment. Only used in DFv2.</p>
 </td>
@@ -594,7 +594,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 <td><h3 id="Irq.name" class="add-link hide-from-toc">4</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td><p>Name that can be used to retrieve the irq using
 <a class='link' href='../fuchsia.hardware.platform.device/'>fuchsia.hardware.platform.device</a>/<a class='link' href='../fuchsia.hardware.platform.device/#GetInterruptByName'>GetInterruptByName</a>.
@@ -662,7 +662,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 <td><h3 id="Mmio.name" class="add-link hide-from-toc">3</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td><p>Name that can be used to retrieve the Mmio using
 <a class='link' href='../fuchsia.hardware.platform.device/'>fuchsia.hardware.platform.device</a>/<a class='link' href='../fuchsia.hardware.platform.device/#GetMmioByName'>GetMmioByName</a>.
@@ -684,7 +684,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 <td><h3 id="Node.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td><p>Name of the node.</p>
 </td>
@@ -730,7 +730,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 <td><h3 id="Node.mmio" class="add-link hide-from-toc">6</h3></td>
             <td><code>mmio</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Mmio'>Mmio</a>&gt;[10]</code>
+                <code>vector&lt;<a class='link' href='#Mmio'>Mmio</a>&gt;:10</code>
             </td>
             <td><p>MMIO regions.</p>
 </td>
@@ -739,7 +739,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 <td><h3 id="Node.irq" class="add-link hide-from-toc">7</h3></td>
             <td><code>irq</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Irq'>Irq</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='#Irq'>Irq</a>&gt;:32</code>
             </td>
             <td><p>Interrupts.</p>
 </td>
@@ -748,7 +748,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 <td><h3 id="Node.bti" class="add-link hide-from-toc">8</h3></td>
             <td><code>bti</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Bti'>Bti</a>&gt;[10]</code>
+                <code>vector&lt;<a class='link' href='#Bti'>Bti</a>&gt;:10</code>
             </td>
             <td><p>BTIs.</p>
 </td>
@@ -757,7 +757,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 <td><h3 id="Node.smc" class="add-link hide-from-toc">9</h3></td>
             <td><code>smc</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Smc'>Smc</a>&gt;[10]</code>
+                <code>vector&lt;<a class='link' href='#Smc'>Smc</a>&gt;:10</code>
             </td>
             <td><p>SMC calls.</p>
 </td>
@@ -784,7 +784,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 <td><h3 id="Node.properties" class="add-link hide-from-toc">12</h3></td>
             <td><code>properties</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#NodeProperty'>NodeProperty</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#NodeProperty'>NodeProperty</a>&gt;:64</code>
             </td>
             <td><p>Other node properties beyond BIND_PLATFORM_DEV_VID, BIND_PLATFORM_DEV_PID, and BIND_PLATFORM_DEV_DID.</p>
 </td>
@@ -793,7 +793,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 <td><h3 id="Node.power_config" class="add-link hide-from-toc">13</h3></td>
             <td><code>power_config</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.hardware.power/'>fuchsia.hardware.power</a>/<a class='link' href='../fuchsia.hardware.power/#PowerElementConfiguration'>PowerElementConfiguration</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.hardware.power/'>fuchsia.hardware.power</a>/<a class='link' href='../fuchsia.hardware.power/#PowerElementConfiguration'>PowerElementConfiguration</a>&gt;:32</code>
             </td>
             <td></td>
         </tr>
@@ -838,7 +838,7 @@ service_call_num_base to service_call_num_base + count - 1.</p>
 <td><h3 id="Smc.name" class="add-link hide-from-toc">4</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td><p>Name that can be used to retrieve the smc using
 <a class='link' href='../fuchsia.hardware.platform.device/'>fuchsia.hardware.platform.device</a>/<a class='link' href='../fuchsia.hardware.platform.device/#GetSmcByName'>GetSmcByName</a>.

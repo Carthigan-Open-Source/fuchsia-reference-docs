@@ -15079,7 +15079,7 @@ additional bits fields.</p>
 <td><h3 id="DatagramSocket_SendMsgPreflight_Response.validity" class="add-link hide-from-toc">2</h3></td>
             <td><code>validity</code></td>
             <td>
-                <code>vector&lt;eventpair&gt;[63]</code>
+                <code>vector&lt;handle&lt;eventpair&gt;&gt;:63</code>
             </td>
             <td><p>Represents the validity of this structure.</p>
 <p>The structure is invalid if any of the elements' peer is closed.

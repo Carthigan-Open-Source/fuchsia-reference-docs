@@ -160,7 +160,7 @@ in the system.</p>
         <tr>
             <td><code>selectors</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#LogInterestSelector'>LogInterestSelector</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#LogInterestSelector'>LogInterestSelector</a>&gt;:64</code>
             </td>
         </tr>
 </table>
@@ -190,7 +190,7 @@ new minimum interest in the set.</p>
         <tr>
             <td><code>selectors</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#LogInterestSelector'>LogInterestSelector</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#LogInterestSelector'>LogInterestSelector</a>&gt;:64</code>
             </td>
         </tr>
 </table>
@@ -216,7 +216,7 @@ new minimum interest in the set.</p>
         <tr id="BatchIterator_GetNext_Response.batch">
             <td><code>batch</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#FormattedContent'>FormattedContent</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#FormattedContent'>FormattedContent</a>&gt;:64</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -264,7 +264,7 @@ properties to match.</p>
         <tr id="PropertySelector.node_path">
             <td><code>node_path</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#StringSelector'>StringSelector</a>&gt;[100]</code>
+                <code>vector&lt;<a class='link' href='#StringSelector'>StringSelector</a>&gt;:100</code>
             </td>
             <td><p>A vector of StringSelectors which serve as a pattern matcher
 for paths through a hierarchy of named nodes. Each entry in the vector
@@ -304,7 +304,7 @@ those nodes are selected.</p>
         <tr id="SubtreeSelector.node_path">
             <td><code>node_path</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#StringSelector'>StringSelector</a>&gt;[100]</code>
+                <code>vector&lt;<a class='link' href='#StringSelector'>StringSelector</a>&gt;:100</code>
             </td>
             <td><p>A vector of StringSelectors which serve as a pattern matcher
 for paths through a hierarchy of named nodes. Each entry in the vector
@@ -502,7 +502,7 @@ The recursive wildcard is only allowed as the final segment of the selector.</p>
 <td><h3 id="ComponentSelector.moniker_segments" class="add-link hide-from-toc">1</h3></td>
             <td><code>moniker_segments</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#StringSelector'>StringSelector</a>&gt;[25]</code>
+                <code>vector&lt;<a class='link' href='#StringSelector'>StringSelector</a>&gt;:25</code>
             </td>
             <td><p>Vector encoding the a pattern for monikers of components being selected for.
 These monikers are child-monikers relative to a &quot;root&quot; hierarchy that the archivist
@@ -855,7 +855,7 @@ and properties in a data hierarchy namespaced by component.</p>
 <td><h3 id="SelectorArgument.raw_selector" class="add-link hide-from-toc">2</h3></td>
             <td><code>raw_selector</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>A raw string representing a [fuchsia.diagnostics/Selector].
 The Selector defines a pattern-matcher which selects for components within a hierarchy
@@ -877,7 +877,7 @@ strings against.</p>
 <td><h3 id="StringSelector.string_pattern" class="add-link hide-from-toc">1</h3></td>
             <td><code>string_pattern</code></td>
             <td>
-                <code>string[100]</code>
+                <code>string:100</code>
             </td>
             <td><p>This is a provided string that defines a pattern to
 match against. The parser treats asterisks (*), colons (:) and backslashes
@@ -901,7 +901,7 @@ details.</p>
 <td><h3 id="StringSelector.exact_match" class="add-link hide-from-toc">2</h3></td>
             <td><code>exact_match</code></td>
             <td>
-                <code>string[100]</code>
+                <code>string:100</code>
             </td>
             <td><p>This is a provided string that defines an exact string to match against. No
 characters are treated as special, or carry special syntax.</p>
@@ -921,7 +921,7 @@ will only be applied to trees that match this set.</p>
 <td><h3 id="TreeNames.some" class="add-link hide-from-toc">1</h3></td>
             <td><code>some</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;string:100&gt;</code>
             </td>
             <td><p>A specified subset of tree names.</p>
 </td>

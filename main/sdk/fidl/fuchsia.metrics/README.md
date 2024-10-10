@@ -135,7 +135,7 @@ at once.</p>
         <tr>
             <td><code>events</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#MetricEvent'>MetricEvent</a>&gt;[500]</code>
+                <code>vector&lt;<a class='link' href='#MetricEvent'>MetricEvent</a>&gt;:500</code>
             </td>
         </tr>
 </table>
@@ -226,7 +226,7 @@ these parameters.</p>
         <tr>
             <td><code>string_value</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
         </tr>
         <tr>
@@ -316,7 +316,7 @@ using this interface.</p>
         <tr>
             <td><code>experiment_ids</code></td>
             <td>
-                <code>vector&lt;uint32&gt;[100]</code>
+                <code>vector&lt;uint32&gt;:100</code>
             </td>
         </tr>
         <tr>
@@ -713,7 +713,7 @@ LogIntegerHistogram().</p>
 <td><h3 id="MetricEventPayload.string_value" class="add-link hide-from-toc">4</h3></td>
             <td><code>string_value</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
             <td><p>The string to log, see LogString().</p>
 </td>

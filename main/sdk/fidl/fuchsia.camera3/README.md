@@ -61,7 +61,7 @@ lifetime of the client's connection to the Camera.</p>
         <tr>
             <td><code>configurations</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Configuration'>Configuration</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#Configuration'>Configuration</a>&gt;:256</code>
             </td>
         </tr>
 </table>
@@ -86,7 +86,7 @@ lifetime of the client's connection to the Camera.</p>
         <tr>
             <td><code>configurations</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Configuration2'>Configuration2</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#Configuration2'>Configuration2</a>&gt;:256</code>
             </td>
         </tr>
 </table>
@@ -111,7 +111,7 @@ known a priori for a given device apply to the current camera.</p>
         <tr>
             <td><code>identifier</code></td>
             <td>
-                <code>string[256]?</code>
+                <code>string:256?</code>
             </td>
         </tr>
 </table>
@@ -302,7 +302,7 @@ is temporary on such a platform.</p>
         <tr>
             <td><code>events</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#WatchDevicesEvent'>WatchDevicesEvent</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#WatchDevicesEvent'>WatchDevicesEvent</a>&gt;:256</code>
             </td>
         </tr>
 </table>
@@ -619,7 +619,7 @@ the new resolution.</p>
         <tr id="Configuration.streams">
             <td><code>streams</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#StreamProperties'>StreamProperties</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#StreamProperties'>StreamProperties</a>&gt;:256</code>
             </td>
             <td><p>Descriptions of streams that are concurrently available in the configuration.</p>
 </td>
@@ -815,7 +815,7 @@ illustrating the orientation of the stream's encoded data.</p>
 <td><h3 id="Configuration2.streams" class="add-link hide-from-toc">1</h3></td>
             <td><code>streams</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#StreamProperties2'>StreamProperties2</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#StreamProperties2'>StreamProperties2</a>&gt;:256</code>
             </td>
             <td><p>Descriptions of streams that are concurrently available in the configuration.</p>
 </td>
@@ -921,7 +921,7 @@ populating the original buffer used to derive the contents of this buffer.</p>
 <td><h3 id="StreamProperties2.supported_resolutions" class="add-link hide-from-toc">4</h3></td>
             <td><code>supported_resolutions</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Size'>Size</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Size'>Size</a>&gt;:256</code>
             </td>
             <td><p>Describes the precise resolutions supported by a stream, i.e. those for which SetResolution
 results in a WatchResolution callback of the same value. If empty, it indicates that the

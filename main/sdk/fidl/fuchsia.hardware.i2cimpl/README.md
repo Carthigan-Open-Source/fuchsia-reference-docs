@@ -82,7 +82,7 @@ returned. Write-transactions produce no data result.</p>
         <tr>
             <td><code>op</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#I2cImplOp'>I2cImplOp</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#I2cImplOp'>I2cImplOp</a>&gt;:256</code>
             </td>
         </tr>
 </table>
@@ -131,7 +131,7 @@ returned. Write-transactions produce no data result.</p>
         <tr id="Device_Transact_Response.read">
             <td><code>read</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ReadData'>ReadData</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#ReadData'>ReadData</a>&gt;:256</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -179,7 +179,7 @@ returned. Write-transactions produce no data result.</p>
         <tr id="ReadData.data">
             <td><code>data</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32768]</code>
+                <code>vector&lt;uint8&gt;:32768</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -299,7 +299,7 @@ If <code>write_data</code> is set: This is a write operation and <code>write_dat
 <td><h3 id="I2cImplOpType.write_data" class="add-link hide-from-toc">2</h3></td>
             <td><code>write_data</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32768]</code>
+                <code>vector&lt;uint8&gt;:32768</code>
             </td>
             <td></td>
         </tr>

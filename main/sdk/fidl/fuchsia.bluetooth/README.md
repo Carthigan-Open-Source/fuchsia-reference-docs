@@ -126,7 +126,7 @@ not changed.</p>
         <tr id="Address.bytes">
             <td><code>bytes</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code>array&lt;uint8,&nbsp;6&gt;</code>
             </td>
             <td><p>The device address bytes in little-endian order.</p>
 </td>
@@ -327,7 +327,7 @@ be represented in their canonical 128-bit form.</p>
         <tr id="Uuid.value">
             <td><code>value</code></td>
             <td>
-                <code>uint8[16]</code>
+                <code>array&lt;uint8,&nbsp;16&gt;</code>
             </td>
             <td><p>The UUID bytes in little-endian order.</p>
 </td>

@@ -92,7 +92,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
         <tr>
             <td><code>selectors</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#LogInterestSelector'>LogInterestSelector</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#LogInterestSelector'>LogInterestSelector</a>&gt;:64</code>
             </td>
         </tr>
 </table>
@@ -303,7 +303,7 @@ result in an error being returned.</p>
         <tr id="LogFilterOptions.tags">
             <td><code>tags</code></td>
             <td>
-                <code>vector&lt;string&gt;[16]</code>
+                <code>vector&lt;string:63&gt;:16</code>
             </td>
             <td><p>If non-empty, return all messages which contain at least one specified
 tag.  If empty, messages will not be filtered by tag.
@@ -367,7 +367,7 @@ last count.</p>
         <tr id="LogMessage.tags">
             <td><code>tags</code></td>
             <td>
-                <code>vector&lt;string&gt;[5]</code>
+                <code>vector&lt;string:63&gt;:5</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -375,7 +375,7 @@ last count.</p>
         <tr id="LogMessage.msg">
             <td><code>msg</code></td>
             <td>
-                <code>string[32768]</code>
+                <code>string:32768</code>
             </td>
             <td></td>
             <td>No default</td>

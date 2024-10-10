@@ -163,7 +163,7 @@ often passed cross-process and should have their names managed manually.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
         </tr>
         <tr>
@@ -749,7 +749,7 @@ that was copied from its parent.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
         </tr>
         <tr>
@@ -805,7 +805,7 @@ then the larger priority value will win.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
         </tr>
 </table>
@@ -1126,7 +1126,7 @@ attenuation should be applied.</p>
         <tr>
             <td><code>rights_attenuation_masks</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Rights'>Rights</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Rights'>Rights</a>&gt;:64</code>
             </td>
         </tr>
 </table>
@@ -1139,7 +1139,7 @@ attenuation should be applied.</p>
         <tr>
             <td><code>tokens</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;:64</code>
             </td>
         </tr>
 </table>
@@ -1307,7 +1307,7 @@ that was copied from its parent.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
         </tr>
         <tr>
@@ -1417,7 +1417,7 @@ then the larger priority value will win.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
         </tr>
 </table>
@@ -1687,7 +1687,7 @@ which are not configurable via these protocols.</p>
         <tr>
             <td><code>rights_attenuation_masks</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Rights'>Rights</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Rights'>Rights</a>&gt;:64</code>
             </td>
         </tr>
 </table>
@@ -1700,7 +1700,7 @@ which are not configurable via these protocols.</p>
         <tr>
             <td><code>tokens</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;:64</code>
             </td>
         </tr>
 </table>
@@ -1868,7 +1868,7 @@ that was copied from its parent.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
         </tr>
         <tr>
@@ -1924,7 +1924,7 @@ then the larger priority value will win.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
         </tr>
 </table>
@@ -2220,7 +2220,7 @@ that was copied from its parent.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
         </tr>
         <tr>
@@ -2276,7 +2276,7 @@ then the larger priority value will win.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
         </tr>
 </table>
@@ -2840,7 +2840,7 @@ BufferCollectionConstraints) are retained.</p>
         <tr id="BufferCollectionConstraints.image_format_constraints">
             <td><code>image_format_constraints</code></td>
             <td>
-                <code>[32]</code>
+                <code>array&lt;<a class='link' href='#ImageFormatConstraints'>ImageFormatConstraints</a>,&nbsp;32&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2917,7 +2917,7 @@ All buffers within the collection have the same format.</p>
         <tr id="BufferCollectionInfo.vmos">
             <td><code>vmos</code></td>
             <td>
-                <code>vmo[64]</code>
+                <code>array&lt;handle&lt;vmo&gt;?,&nbsp;64&gt;</code>
             </td>
             <td><p>VMO handles for each buffer in the collection.
 The VMOs are only present when the buffers are backed by VMOs.</p>
@@ -2970,7 +2970,7 @@ This property is only present when the buffers are backed by VMOs.</p>
         <tr id="BufferCollectionInfo_2.buffers">
             <td><code>buffers</code></td>
             <td>
-                <code>[64]</code>
+                <code>array&lt;<a class='link' href='#VmoBuffer'>VmoBuffer</a>,&nbsp;64&gt;</code>
             </td>
             <td><p>VMO handles (and vmo_usable_start offset) for each buffer in the
 collection.</p>
@@ -3102,7 +3102,7 @@ memory is allocated on should leave this field 0.</p>
         <tr id="BufferMemoryConstraints.heap_permitted">
             <td><code>heap_permitted</code></td>
             <td>
-                <code>[32]</code>
+                <code>array&lt;<a class='link' href='#HeapType'>HeapType</a>,&nbsp;32&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -3305,7 +3305,7 @@ Defaults to 1 if not specified.</p>
         <tr id="ImageFormat.planes">
             <td><code>planes</code></td>
             <td>
-                <code>[4]</code>
+                <code>array&lt;<a class='link' href='#ImagePlane'>ImagePlane</a>,&nbsp;4&gt;</code>
             </td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
@@ -3347,7 +3347,7 @@ is not an error.</p>
         <tr id="ImageFormatConstraints.color_space">
             <td><code>color_space</code></td>
             <td>
-                <code>[32]</code>
+                <code>array&lt;<a class='link' href='#ColorSpace'>ColorSpace</a>,&nbsp;32&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -4436,7 +4436,7 @@ the sysmem client must not set format_modifier_value.</p>
 <td><h3 id="SecureHeapAndRanges.ranges" class="add-link hide-from-toc">2</h3></td>
             <td><code>ranges</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SecureHeapRange'>SecureHeapRange</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='#SecureHeapRange'>SecureHeapRange</a>&gt;:128</code>
             </td>
             <td><p>The list of physical ranges.  This list must be sorted by
 physical_address (lower first), and must not have any overlapping
@@ -4567,7 +4567,7 @@ may ZX_PANIC().</p>
 <td><h3 id="SecureHeapsAndRanges.heaps" class="add-link hide-from-toc">1</h3></td>
             <td><code>heaps</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SecureHeapAndRanges'>SecureHeapAndRanges</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='#SecureHeapAndRanges'>SecureHeapAndRanges</a>&gt;:32</code>
             </td>
             <td></td>
         </tr>

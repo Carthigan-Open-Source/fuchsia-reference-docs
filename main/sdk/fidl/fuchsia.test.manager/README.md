@@ -580,7 +580,7 @@ iteration is complete.</p>
         <tr>
             <td><code>test_cases</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#TestCase'>TestCase</a>&gt;[1024]</code>
+                <code>vector&lt;<a class='link' href='#TestCase'>TestCase</a>&gt;:1024</code>
             </td>
         </tr>
 </table>
@@ -819,7 +819,7 @@ closed, the directory is no longer retained.</p>
         <tr id="SuiteController_WatchEvents_Response.events">
             <td><code>events</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Event'>Event</a>&gt;[1024]</code>
+                <code>vector&lt;<a class='link' href='#Event'>Event</a>&gt;:1024</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1187,7 +1187,7 @@ Type: <code>uint32</code>
 <td><h3 id="CustomArtifact.component_moniker" class="add-link hide-from-toc">1</h3></td>
             <td><code>component_moniker</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
             <td><p>The moniker of the component that produced the directory, relative to
 the root of the test realm.</p>
@@ -1216,7 +1216,7 @@ the root of the test realm.</p>
 <td><h3 id="DebugData.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[512]</code>
+                <code>string:512</code>
             </td>
             <td><p>Name of the file. Must be unique per <code>DebugDataIterator</code>.</p>
 </td>
@@ -1309,7 +1309,7 @@ for details.</p>
 <td><h3 id="RealmOptions.offers" class="add-link hide-from-toc">2</h3></td>
             <td><code>offers</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Offer'>Offer</a>&gt;[1024]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Offer'>Offer</a>&gt;:1024</code>
             </td>
             <td><p>All offers from the realm to the test collection. This field is required.</p>
 </td>
@@ -1318,7 +1318,7 @@ for details.</p>
 <td><h3 id="RealmOptions.test_collection" class="add-link hide-from-toc">3</h3></td>
             <td><code>test_collection</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td><p>The test collection in which to launch the test. This field is required.</p>
 </td>
@@ -1446,7 +1446,7 @@ Batch iterator.</p>
 <td><h3 id="RunOptions.log_interest" class="add-link hide-from-toc">7</h3></td>
             <td><code>log_interest</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#LogInterestSelector'>LogInterestSelector</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#LogInterestSelector'>LogInterestSelector</a>&gt;:64</code>
             </td>
             <td><p>Configures the minimum severity for the components under test.</p>
 </td>
@@ -1510,7 +1510,7 @@ test suite component decides this value.</p>
 <td><h3 id="RunSuiteOptions.arguments" class="add-link hide-from-toc">4</h3></td>
             <td><code>arguments</code></td>
             <td>
-                <code>vector&lt;string&gt;[4095]</code>
+                <code>vector&lt;string:1024&gt;:4095</code>
             </td>
             <td><p>Command-line arguments to pass to the test. Test runners decide how to pass these
 arguments to tests. This value is an empty vector (no arguments) by default.</p>
@@ -1530,7 +1530,7 @@ may hang indefinitely.</p>
 <td><h3 id="RunSuiteOptions.test_case_filters" class="add-link hide-from-toc">6</h3></td>
             <td><code>test_case_filters</code></td>
             <td>
-                <code>vector&lt;string&gt;[1024]</code>
+                <code>vector&lt;string:4096&gt;:1024</code>
             </td>
             <td><p>Test case filters as glob patterns [https://en.wikipedia.org/wiki/Glob_(programming)].
 Negative filters may be specified by prepending '-'. This value is an empty vector
@@ -1563,7 +1563,7 @@ and <code>Bar.Test2</code>:</p>
 <td><h3 id="RunSuiteOptions.log_interest" class="add-link hide-from-toc">8</h3></td>
             <td><code>log_interest</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#LogInterestSelector'>LogInterestSelector</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#LogInterestSelector'>LogInterestSelector</a>&gt;:64</code>
             </td>
             <td><p>Configures the minimum severity to apply when filtering logs from the test suite
 component.</p>

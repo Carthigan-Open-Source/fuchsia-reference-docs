@@ -617,7 +617,7 @@ an update:</p>
 <td><h3 id="UpdateInfo.version_available" class="add-link hide-from-toc">1</h3></td>
             <td><code>version_available</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td><p>A string that describes the version that is available.  This may be
 either a semantic version (A.B.C.D) or an opaque hash.  Clients MUST

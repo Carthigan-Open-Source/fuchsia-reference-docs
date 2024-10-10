@@ -161,7 +161,7 @@ buffer.</p>
         <tr>
             <td><code>txdata</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[8196]</code>
+                <code>vector&lt;uint8&gt;:8196</code>
             </td>
         </tr>
 </table>
@@ -180,7 +180,7 @@ buffer.</p>
         <tr>
             <td><code>rxdata</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[8196]</code>
+                <code>vector&lt;uint8&gt;:8196</code>
             </td>
         </tr>
 </table>
@@ -248,7 +248,7 @@ buffer.</p>
         <tr>
             <td><code>data</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[8196]</code>
+                <code>vector&lt;uint8&gt;:8196</code>
             </td>
         </tr>
 </table>
@@ -345,7 +345,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
         <tr>
             <td><code>data</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[8196]</code>
+                <code>vector&lt;uint8&gt;:8196</code>
             </td>
         </tr>
 </table>

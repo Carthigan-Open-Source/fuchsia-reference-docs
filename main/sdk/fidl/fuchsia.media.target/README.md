@@ -43,7 +43,7 @@ discoverable through <code>Discovery</code>.</p>
         <tr>
             <td><code>target_ids</code></td>
             <td>
-                <code>vector&lt;uint64&gt;[100]</code>
+                <code>vector&lt;<a class='link' href='#Id'>Id</a>&gt;:100</code>
             </td>
         </tr>
 </table>
@@ -310,7 +310,7 @@ discoverable through <code>Discovery</code>.</p>
         <tr>
             <td><code>target_ids</code></td>
             <td>
-                <code>vector&lt;uint64&gt;[100]</code>
+                <code>vector&lt;<a class='link' href='#Id'>Id</a>&gt;:100</code>
             </td>
         </tr>
 </table>
@@ -808,7 +808,7 @@ notified.</p>
 <td><h3 id="TargetsWatchEvent.removed" class="add-link hide-from-toc">2</h3></td>
             <td><code>removed</code></td>
             <td>
-                <code>vector&lt;uint64&gt;</code>
+                <code>vector&lt;<a class='link' href='#Id'>Id</a>&gt;</code>
             </td>
             <td><p>Targets that are removed since last notified.</p>
 </td>

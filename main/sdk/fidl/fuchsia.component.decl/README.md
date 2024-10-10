@@ -18,7 +18,7 @@
         <tr id="CapabilityRef.name">
             <td><code>name</code></td>
             <td>
-                <code>string[100]</code>
+                <code>string:100</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1100,7 +1100,7 @@ that will be used to initialize the dictionary.</p>
 <td><h3 id="Dictionary.source_path" class="add-link hide-from-toc">4</h3></td>
             <td><code>source_path</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Optional) Path in the component's outgoing directory to a
 [fuchsia.component.sandbox/Router] that returns a [fuchsia.component.sandbox/DirectoryRef]
@@ -1134,7 +1134,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 <td><h3 id="Directory.source_path" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_path</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Optional) The path to the directory in the component's outgoing
 directory.</p>
@@ -1338,7 +1338,7 @@ See <a class='link' href='#Availability'>Availability</a>.</p>
 <td><h3 id="ExposeConfiguration.source_dictionary" class="add-link hide-from-toc">6</h3></td>
             <td><code>source_dictionary</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Optional) Path in a dictionary provided by <code>source</code> which contains <code>source_name</code>.
 If this field is absent, <code>source_name</code> identifies a capability directly routed
@@ -1416,7 +1416,7 @@ See <a class='link' href='#Availability'>Availability</a>.</p>
 <td><h3 id="ExposeDictionary.source_dictionary" class="add-link hide-from-toc">6</h3></td>
             <td><code>source_dictionary</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Optional) Path in a dictionary offered by <code>ref</code> which contains <code>source_name</code>.
 If this field is absent, <code>source_name</code> identifies a capability directly routed
@@ -1495,7 +1495,7 @@ directory. If unset, the rights are inherited from <code>source</code>.</p>
 <td><h3 id="ExposeDirectory.subdir" class="add-link hide-from-toc">6</h3></td>
             <td><code>subdir</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Optional) The subdirectory of this directory to expose instead of the
 root.</p>
@@ -1516,7 +1516,7 @@ See <a class='link' href='#Availability'>Availability</a>.</p>
 <td><h3 id="ExposeDirectory.source_dictionary" class="add-link hide-from-toc">8</h3></td>
             <td><code>source_dictionary</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Optional) Path in a dictionary offered by <code>ref</code> which contains <code>source_name</code>.
 If this field is absent, <code>source_name</code> identifies a capability directly routed
@@ -1598,7 +1598,7 @@ See <a class='link' href='#Availability'>Availability</a>.</p>
 <td><h3 id="ExposeProtocol.source_dictionary" class="add-link hide-from-toc">6</h3></td>
             <td><code>source_dictionary</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Optional) Path in a dictionary offered by <code>ref</code> which contains <code>source_name</code>.
 If this field is absent, <code>source_name</code> identifies a capability directly routed
@@ -1664,7 +1664,7 @@ component.</p>
 <td><h3 id="ExposeResolver.source_dictionary" class="add-link hide-from-toc">6</h3></td>
             <td><code>source_dictionary</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Optional) Path in a dictionary offered by <code>ref</code> which contains <code>source_name</code>.
 If this field is absent, <code>source_name</code> identifies a capability directly routed
@@ -1731,7 +1731,7 @@ component's realm or the framework.</p>
 <td><h3 id="ExposeRunner.source_dictionary" class="add-link hide-from-toc">6</h3></td>
             <td><code>source_dictionary</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Optional) Path in a dictionary offered by <code>ref</code> which contains <code>source_name</code>.
 If this field is absent, <code>source_name</code> identifies a capability directly routed
@@ -1813,7 +1813,7 @@ See <a class='link' href='#Availability'>Availability</a>.</p>
 <td><h3 id="ExposeService.source_dictionary" class="add-link hide-from-toc">6</h3></td>
             <td><code>source_dictionary</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Optional) Path in a dictionary provided by <code>source</code> which contains <code>source_name</code>.
 If this field is absent, <code>source_name</code> identifies a capability directly routed
@@ -2060,7 +2060,7 @@ directory. IF unset, the rights are inherited from <code>source</code>.</p>
 <td><h3 id="OfferDirectory.subdir" class="add-link hide-from-toc">6</h3></td>
             <td><code>subdir</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Optional) The subdirectory of this directory to offer instead of the
 root. Optional.</p>
@@ -2460,7 +2460,7 @@ a dictionary <code>capability</code>.</p>
 <td><h3 id="OfferService.source_instance_filter" class="add-link hide-from-toc">5</h3></td>
             <td><code>source_instance_filter</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;string:100&gt;</code>
             </td>
             <td><p>(Optional) The list of allowlisted instances to be offered. Instances
 of the service not in this list will not be accessible by the target
@@ -2659,7 +2659,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 <td><h3 id="Protocol.source_path" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_path</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Optional) The path to the protocol in the component's outgoing
 directory.</p>
@@ -2704,7 +2704,7 @@ protocol resolvers are expected to implement.</p>
 <td><h3 id="Resolver.source_path" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_path</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Optional) The path to the resolver protocol in the component's outgoing
 directory</p>
@@ -2776,7 +2776,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
 <td><h3 id="Runner.source_path" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_path</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Optional) The path to the runner protocol in the component's outgoing
 directory.</p>
@@ -2848,7 +2848,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 <td><h3 id="Service.source_path" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_path</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Optional) The path to the service in the component's outgoing
 directory.</p>
@@ -2899,7 +2899,7 @@ the storage.</p>
 <td><h3 id="Storage.subdir" class="add-link hide-from-toc">4</h3></td>
             <td><code>subdir</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Optional) The subdirectory of the source directory that will back the
 storage</p>
@@ -3036,7 +3036,7 @@ this component.</p>
 <td><h3 id="UseDirectory.target_path" class="add-link hide-from-toc">3</h3></td>
             <td><code>target_path</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Required) The path where the capability should be installed in the
 component's namespace.</p>
@@ -3056,7 +3056,7 @@ component's namespace.</p>
 <td><h3 id="UseDirectory.subdir" class="add-link hide-from-toc">5</h3></td>
             <td><code>subdir</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Optional) The subdirectory of this directory to use instead of the
 root.</p>
@@ -3213,7 +3213,7 @@ component.</p>
 <td><h3 id="UseProtocol.target_path" class="add-link hide-from-toc">3</h3></td>
             <td><code>target_path</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Required) The path where the capability should be installed in the component's
 namespace.</p>
@@ -3340,7 +3340,7 @@ this component.</p>
 <td><h3 id="UseService.target_path" class="add-link hide-from-toc">3</h3></td>
             <td><code>target_path</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Required) The path where the capability should be installed in the
 component's namespace.</p>
@@ -3411,7 +3411,7 @@ this component.</p>
 <td><h3 id="UseStorage.target_path" class="add-link hide-from-toc">2</h3></td>
             <td><code>target_path</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
             <td><p>(Required) The path where the capability should be installed in the
 component's namespace.</p>
@@ -3527,7 +3527,7 @@ Two configuration interfaces are the same if their checksums are the same.</p>
 <td><h3 id="ConfigChecksum.sha256" class="add-link hide-from-toc">1</h3></td>
             <td><code>sha256</code></td>
             <td>
-                <code>uint8[32]</code>
+                <code>array&lt;uint8,&nbsp;32&gt;</code>
             </td>
             <td><p>A SHA-256 hash produced over a component's config interface.</p>
 </td>

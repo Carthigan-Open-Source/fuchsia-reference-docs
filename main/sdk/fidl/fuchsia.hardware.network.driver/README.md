@@ -150,7 +150,7 @@ is only provided (though it can still be empty) when <code>mode</code> is
         <tr>
             <td><code>multicast_macs</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a>&gt;:64</code>
             </td>
         </tr>
 </table>
@@ -236,7 +236,7 @@ that are being marked as complete.</p>
         <tr>
             <td><code>rx</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#RxBuffer'>RxBuffer</a>&gt;[629]</code>
+                <code>vector&lt;<a class='link' href='#RxBuffer'>RxBuffer</a>&gt;:629</code>
             </td>
         </tr>
 </table>
@@ -265,7 +265,7 @@ that are being returned.</p>
         <tr>
             <td><code>tx</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#TxResult'>TxResult</a>&gt;[8188]</code>
+                <code>vector&lt;<a class='link' href='#TxResult'>TxResult</a>&gt;:8188</code>
             </td>
         </tr>
 </table>
@@ -507,7 +507,7 @@ it arrives.</li>
         <tr>
             <td><code>buffers</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#RxSpaceBuffer'>RxSpaceBuffer</a>&gt;[2047]</code>
+                <code>vector&lt;<a class='link' href='#RxSpaceBuffer'>RxSpaceBuffer</a>&gt;:2047</code>
             </td>
         </tr>
 </table>
@@ -539,7 +539,7 @@ error codes.</p>
         <tr>
             <td><code>buffers</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#TxBuffer'>TxBuffer</a>&gt;[389]</code>
+                <code>vector&lt;<a class='link' href='#TxBuffer'>TxBuffer</a>&gt;:389</code>
             </td>
         </tr>
 </table>
@@ -902,7 +902,7 @@ memory.</p>
         <tr id="RxBuffer.data">
             <td><code>data</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#RxBufferPart'>RxBufferPart</a>&gt;[4]</code>
+                <code>vector&lt;<a class='link' href='#RxBufferPart'>RxBufferPart</a>&gt;:4</code>
             </td>
             <td><p>Fulfilled rx buffer space comprising this frame.</p>
 <p>Must have at least one part.</p>
@@ -997,7 +997,7 @@ always be returned as an <a class='link' href='#RxBufferPart'>RxBufferPart</a> w
         <tr id="TxBuffer.data">
             <td><code>data</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#BufferRegion'>BufferRegion</a>&gt;[4]</code>
+                <code>vector&lt;<a class='link' href='#BufferRegion'>BufferRegion</a>&gt;:4</code>
             </td>
             <td><p>Regions of VMO holding frame data.</p>
 </td>

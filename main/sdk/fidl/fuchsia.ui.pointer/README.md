@@ -60,7 +60,7 @@ parameters apply to successive |MousePointerSample|s until the next
         <tr>
             <td><code>events</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#MouseEvent'>MouseEvent</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='#MouseEvent'>MouseEvent</a>&gt;:128</code>
             </td>
         </tr>
 </table>
@@ -167,7 +167,7 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
         <tr>
             <td><code>responses</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#TouchResponse'>TouchResponse</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='#TouchResponse'>TouchResponse</a>&gt;:128</code>
             </td>
         </tr>
 </table>
@@ -180,7 +180,7 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
         <tr>
             <td><code>events</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#TouchEvent'>TouchEvent</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='#TouchEvent'>TouchEvent</a>&gt;:128</code>
             </td>
         </tr>
 </table>
@@ -623,7 +623,7 @@ Required.</p>
 <td><h3 id="MouseDeviceInfo.buttons" class="add-link hide-from-toc">4</h3></td>
             <td><code>buttons</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32]</code>
+                <code>vector&lt;uint8&gt;:32</code>
             </td>
             <td><p>Button identifiers issued by the device, in priority order.</p>
 </td>
@@ -779,7 +779,7 @@ Required.</p>
 <td><h3 id="MousePointerSample.pressed_buttons" class="add-link hide-from-toc">5</h3></td>
             <td><code>pressed_buttons</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32]</code>
+                <code>vector&lt;uint8&gt;:32</code>
             </td>
             <td><p>Identifiers of currently pressed buttons.</p>
 </td>

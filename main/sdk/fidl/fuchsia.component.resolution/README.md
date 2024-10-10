@@ -38,7 +38,7 @@ that was resolved.</p>
         <tr>
             <td><code>component_url</code></td>
             <td>
-                <code>string[2083]</code>
+                <code>string:2083</code>
             </td>
         </tr>
 </table>
@@ -80,7 +80,7 @@ path to its containing subpackage (for example,
         <tr>
             <td><code>component_url</code></td>
             <td>
-                <code>string[2083]</code>
+                <code>string:2083</code>
             </td>
         </tr>
         <tr>
@@ -119,7 +119,7 @@ relative path (for example, by a subpackage name).</p>
         <tr id="Context.bytes">
             <td><code>bytes</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
+                <code>vector&lt;uint8&gt;:8192</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -260,7 +260,7 @@ content, and relevant metadata as resolved <code>fuchsia.component.resolution.Re
 <td><h3 id="Component.url" class="add-link hide-from-toc">1</h3></td>
             <td><code>url</code></td>
             <td>
-                <code>string[2083]</code>
+                <code>string:2083</code>
             </td>
             <td><p>The resolved URL of the component.
 This is the canonical URL obtained by the component resolver after
@@ -350,7 +350,7 @@ resolution <code>Context</code>.</p>
 <td><h3 id="Package.url" class="add-link hide-from-toc">1</h3></td>
             <td><code>url</code></td>
             <td>
-                <code>string[2083]</code>
+                <code>string:2083</code>
             </td>
             <td><p>The URL of the package itself.</p>
 </td>

@@ -116,7 +116,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
         <tr>
             <td><code>command</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
         </tr>
 </table>
@@ -706,7 +706,7 @@ PerCpuStats) over a time duration.</p>
         <tr>
             <td><code>per_cpu_load</code></td>
             <td>
-                <code>vector&lt;float32&gt;[512]</code>
+                <code>vector&lt;float32&gt;:512</code>
             </td>
         </tr>
 </table>
@@ -852,7 +852,7 @@ for all CPUs.</p>
         <tr id="CpuStats.per_cpu_stats">
             <td><code>per_cpu_stats</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#PerCpuStats'>PerCpuStats</a>&gt;[512]?</code>
+                <code>vector&lt;<a class='link' href='#PerCpuStats'>PerCpuStats</a>&gt;:512?</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1060,7 +1060,7 @@ for all CPUs.</p>
 <td><h3 id="MemoryStatsCompression.pages_decompressed_within_log_time" class="add-link hide-from-toc">14</h3></td>
             <td><code>pages_decompressed_within_log_time</code></td>
             <td>
-                <code>uint64[8]</code>
+                <code>array&lt;uint64,&nbsp;8&gt;</code>
             </td>
             <td></td>
         </tr>

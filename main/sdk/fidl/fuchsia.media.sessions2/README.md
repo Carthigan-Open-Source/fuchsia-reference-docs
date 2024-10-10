@@ -1170,7 +1170,7 @@ Type: <code>uint32</code>
 <td><h3 id="MediaImage.sizes" class="add-link hide-from-toc">2</h3></td>
             <td><code>sizes</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ImageSizeVariant'>ImageSizeVariant</a>&gt;[16]</code>
+                <code>vector&lt;<a class='link' href='#ImageSizeVariant'>ImageSizeVariant</a>&gt;:16</code>
             </td>
             <td><p>Available variants of the image.</p>
 </td>
@@ -1245,7 +1245,7 @@ omitted, its value is unchanged. Initial values are indicated for each field in
 <td><h3 id="PlayerInfoDelta.media_images" class="add-link hide-from-toc">4</h3></td>
             <td><code>media_images</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#MediaImage'>MediaImage</a>&gt;[16]</code>
+                <code>vector&lt;<a class='link' href='#MediaImage'>MediaImage</a>&gt;:16</code>
             </td>
             <td><p>The images associated with the playing media.</p>
 <p>If omitted, the media images are unchanged. An empty
@@ -1509,7 +1509,7 @@ session is not active.</p>
 <td><h3 id="WatchOptions.allowed_sessions" class="add-link hide-from-toc">2</h3></td>
             <td><code>allowed_sessions</code></td>
             <td>
-                <code>vector&lt;uint64&gt;[1000]</code>
+                <code>vector&lt;<a class='link' href='#SessionId'>SessionId</a>&gt;:1000</code>
             </td>
             <td><p>Watch only sessions with these allowlisted ids. Watches all if not set.</p>
 </td>

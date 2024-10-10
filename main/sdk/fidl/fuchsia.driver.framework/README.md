@@ -265,7 +265,7 @@ or REJECT.</p>
         <tr id="BindRule.values">
             <td><code>values</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#NodePropertyValue'>NodePropertyValue</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#NodePropertyValue'>NodePropertyValue</a>&gt;:64</code>
             </td>
             <td><p>A list of property values. Must not be empty. The property
 values must be the same type.</p>
@@ -360,7 +360,7 @@ composite node specification.</p>
         <tr id="ParentSpec.bind_rules">
             <td><code>bind_rules</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#BindRule'>BindRule</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#BindRule'>BindRule</a>&gt;:64</code>
             </td>
             <td><p>Parent's bind rules. Property keys must be unique. Must not be empty.</p>
 </td>
@@ -369,7 +369,7 @@ composite node specification.</p>
         <tr id="ParentSpec.properties">
             <td><code>properties</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#NodeProperty'>NodeProperty</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#NodeProperty'>NodeProperty</a>&gt;:64</code>
             </td>
             <td><p>Properties for matching against a composite driver's bind rules.
 Keys must be unique.</p>
@@ -737,7 +737,7 @@ Optional: If this is not provided then an empty node will appear in devfs.</p>
 <td><h3 id="DevfsAddArgs.class_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>class_name</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
             <td><p>This is the class name for installing this node in devfs.
 The node will be placed within /dev/class/{class_name}.
@@ -824,7 +824,7 @@ This option should only be used by the compat shim or in tests</p>
 <td><h3 id="DriverInfo.url" class="add-link hide-from-toc">1</h3></td>
             <td><code>url</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string:4096</code>
             </td>
             <td><p>URL of the driver component.</p>
 </td>
@@ -932,7 +932,7 @@ If not provided, 1 is the assumed version.</p>
 <td><h3 id="DriverStartArgs.symbols" class="add-link hide-from-toc">2</h3></td>
             <td><code>symbols</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#NodeSymbol'>NodeSymbol</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#NodeSymbol'>NodeSymbol</a>&gt;:64</code>
             </td>
             <td><p>Symbols provided to the driver, for |node|. These come from the driver
 that added |node|, and are filtered to the symbols requested in the bind
@@ -981,7 +981,7 @@ set for the default dispatcher created for the driver.</li>
 <td><h3 id="DriverStartArgs.incoming" class="add-link hide-from-toc">5</h3></td>
             <td><code>incoming</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.component.runner/'>fuchsia.component.runner</a>/<a class='link' href='../fuchsia.component.runner/#ComponentNamespaceEntry'>ComponentNamespaceEntry</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.component.runner/'>fuchsia.component.runner</a>/<a class='link' href='../fuchsia.component.runner/#ComponentNamespaceEntry'>ComponentNamespaceEntry</a>&gt;:32</code>
             </td>
             <td><p>Incoming namespace provided to the driver.</p>
 </td>
@@ -1053,7 +1053,7 @@ properties of the parent.</p>
 <td><h3 id="NodeAddArgs.offers" class="add-link hide-from-toc">2</h3></td>
             <td><code>offers</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Offer'>Offer</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Offer'>Offer</a>&gt;:128</code>
             </td>
             <td><p>Capabilities to offer to the driver that is bound to this node.
 The driver must ensure these capabilities are added to its outgoing directory
@@ -1065,7 +1065,7 @@ before adding the child node.</p>
 <td><h3 id="NodeAddArgs.symbols" class="add-link hide-from-toc">3</h3></td>
             <td><code>symbols</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#NodeSymbol'>NodeSymbol</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#NodeSymbol'>NodeSymbol</a>&gt;:64</code>
             </td>
             <td><p>Functions to provide to the driver that is bound to this node.</p>
 </td>
@@ -1092,7 +1092,7 @@ before adding the child node.</p>
 <td><h3 id="NodeAddArgs.offers2" class="add-link hide-from-toc">6</h3></td>
             <td><code>offers2</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Offer'>Offer</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='#Offer'>Offer</a>&gt;:128</code>
             </td>
             <td><p>Capabilities to offer to the driver that is bound to this node.
 The driver must ensure these capabilities are added to its outgoing directory
@@ -1145,7 +1145,7 @@ a driver host.</p>
 <td><h3 id="NodeSymbol.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[128]</code>
+                <code>string:128</code>
             </td>
             <td><p>Name of the symbol.</p>
 </td>

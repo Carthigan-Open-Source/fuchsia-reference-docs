@@ -104,7 +104,7 @@ name is up to the implementor.</li>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string:1024</code>
             </td>
         </tr>
 </table>
@@ -148,7 +148,7 @@ name is up to the implementor.</li>
         <tr id="Processor_Process_Response.per_stage_metrics">
             <td><code>per_stage_metrics</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ProcessMetrics'>ProcessMetrics</a>&gt;[8]</code>
+                <code>vector&lt;<a class='link' href='#ProcessMetrics'>ProcessMetrics</a>&gt;:8</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -262,7 +262,7 @@ All fields are optional.</p>
 <td><h3 id="ProcessMetrics.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[64]</code>
+                <code>string:64</code>
             </td>
             <td><p>Each process call may be (optionally) divided into multiple stages,
 each with their own ProcessMetrics. This field names the stage described
@@ -333,7 +333,7 @@ See zx_info_task_runtime.lock_contention_time.</p>
 <td><h3 id="ProcessOptions.total_applied_gain_db_per_input" class="add-link hide-from-toc">1</h3></td>
             <td><code>total_applied_gain_db_per_input</code></td>
             <td>
-                <code>vector&lt;float32&gt;[8]</code>
+                <code>vector&lt;float32&gt;:8</code>
             </td>
             <td><p>The total gain that has been applied to each input stream by prior
 processing steps. For example, given an audio pipeline of the form input -&gt;
@@ -348,7 +348,7 @@ should contain a sine wave with amplitude -5.0dB.</p>
 <td><h3 id="ProcessOptions.usage_mask_per_input" class="add-link hide-from-toc">2</h3></td>
             <td><code>usage_mask_per_input</code></td>
             <td>
-                <code>vector&lt;uint32&gt;[8]</code>
+                <code>vector&lt;uint32&gt;:8</code>
             </td>
             <td><p>All fuchsia.media.AudioRenderUsages that contribute to each input
 stream. This is a bitmask of (1 &lt;&lt; r), for each AudioRenderUsage that
@@ -382,7 +382,7 @@ Required.</p>
 <td><h3 id="ProcessorConfiguration.inputs" class="add-link hide-from-toc">2</h3></td>
             <td><code>inputs</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#InputConfiguration'>InputConfiguration</a>&gt;[8]</code>
+                <code>vector&lt;<a class='link' href='#InputConfiguration'>InputConfiguration</a>&gt;:8</code>
             </td>
             <td><p>A description of all input streams for this processor.
 Must have at least one input.</p>
@@ -394,7 +394,7 @@ all inputs must have the same frame rate.</p>
 <td><h3 id="ProcessorConfiguration.outputs" class="add-link hide-from-toc">3</h3></td>
             <td><code>outputs</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#OutputConfiguration'>OutputConfiguration</a>&gt;[8]</code>
+                <code>vector&lt;<a class='link' href='#OutputConfiguration'>OutputConfiguration</a>&gt;:8</code>
             </td>
             <td><p>A description of all output streams for this processor.
 Must have at least one output.</p>

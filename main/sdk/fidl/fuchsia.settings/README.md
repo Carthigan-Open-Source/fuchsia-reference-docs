@@ -640,7 +640,7 @@ call will still succeed, but the light's value may not change.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
         </tr>
         <tr>
@@ -682,7 +682,7 @@ the channel will be closed with a NOT_FOUND epitaph.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
         </tr>
 </table>
@@ -1512,7 +1512,7 @@ that explains what is happening visually while there is no dialogue.</p>
 <td><h3 id="AudioSettings.streams" class="add-link hide-from-toc">1</h3></td>
             <td><code>streams</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#AudioStreamSettings'>AudioStreamSettings</a>&gt;[5]</code>
+                <code>vector&lt;<a class='link' href='#AudioStreamSettings'>AudioStreamSettings</a>&gt;:5</code>
             </td>
             <td><p>Contains the volume setting for all audio stream settings. There should only be
 one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
@@ -1944,7 +1944,7 @@ software state of an InputDevice.</p>
 <td><h3 id="IntlSettings.locales" class="add-link hide-from-toc">1</h3></td>
             <td><code>locales</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.intl/'>fuchsia.intl</a>/<a class='link' href='../fuchsia.intl/#LocaleId'>LocaleId</a>&gt;[10]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.intl/'>fuchsia.intl</a>/<a class='link' href='../fuchsia.intl/#LocaleId'>LocaleId</a>&gt;:10</code>
             </td>
             <td><p>An ordered list of preferred locales.</p>
 </td>
@@ -2017,7 +2017,7 @@ lights.</p>
 <td><h3 id="LightGroup.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string[32]</code>
+                <code>string:32</code>
             </td>
             <td><p>Identifier for this light group, clients should pass this back into the
 service to set the group's light values.</p>

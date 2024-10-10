@@ -439,7 +439,7 @@ arrangements.</p>
         <tr id="Reader_GetElements_Response.processing_elements">
             <td><code>processing_elements</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Element'>Element</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#Element'>Element</a>&gt;:64</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -454,7 +454,7 @@ arrangements.</p>
         <tr id="Reader_GetTopologies_Response.topologies">
             <td><code>topologies</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Topology'>Topology</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#Topology'>Topology</a>&gt;:64</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -845,7 +845,7 @@ for minimum lead time (during playback) and minimum capture delay (during captur
 <td><h3 id="Dynamics.bands" class="add-link hide-from-toc">1</h3></td>
             <td><code>bands</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DynamicsBand'>DynamicsBand</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#DynamicsBand'>DynamicsBand</a>&gt;:64</code>
             </td>
             <td><p><code>Dynamics</code> elements in this protocol may support multiple bands, each
 specifying a number of parameters in <code>DynamicsElementState</code> that can be changed
@@ -1088,7 +1088,7 @@ A client must not include this field in a <code>SetElementState</code> if
 <td><h3 id="DynamicsElementState.band_states" class="add-link hide-from-toc">1</h3></td>
             <td><code>band_states</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DynamicsBandState'>DynamicsBandState</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#DynamicsBandState'>DynamicsBandState</a>&gt;:64</code>
             </td>
             <td><p>Each id must match an id from <code>Dynamics.bands</code> and ids cannot be repeated.
 <code>band_states</code> must have at least one element.
@@ -1154,7 +1154,7 @@ If not included or false, the processing element is always enabled.</p>
 <td><h3 id="Element.description" class="add-link hide-from-toc">5</h3></td>
             <td><code>description</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string:256</code>
             </td>
             <td><p>If included, a textual description of the processing element.</p>
 <p>Optional.</p>
@@ -1243,7 +1243,7 @@ the latency can't be set by a client, it can only provided by the server in a
 <td><h3 id="ElementState.vendor_specific_data" class="add-link hide-from-toc">4</h3></td>
             <td><code>vendor_specific_data</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[4096]</code>
+                <code>vector&lt;uint8&gt;:4096</code>
             </td>
             <td><p>If included, an opaque object of octets for exchanging vendor specific information.</p>
 <p>Optional.</p>
@@ -1398,7 +1398,7 @@ Required.</p>
 <td><h3 id="Equalizer.bands" class="add-link hide-from-toc">1</h3></td>
             <td><code>bands</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#EqualizerBand'>EqualizerBand</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#EqualizerBand'>EqualizerBand</a>&gt;:64</code>
             </td>
             <td><p>Equalizers in this protocol are built by a number of bands, each specifying a number of
 parameters here and <code>EqualizerElementState</code> that can be changed with <code>SetElementState</code>.
@@ -1595,7 +1595,7 @@ functional its enclosing equalizer processing element has to be enabled.</p>
 <td><h3 id="EqualizerElementState.bands_state" class="add-link hide-from-toc">1</h3></td>
             <td><code>bands_state</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#EqualizerBandState'>EqualizerBandState</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#EqualizerBandState'>EqualizerBandState</a>&gt;:64</code>
             </td>
             <td><p>The number of elements of the <code>bands_state</code> vector must be equal or smaller than the
 number of elements of the <code>bands</code> returned in returned in the corresponding
@@ -1609,7 +1609,7 @@ The bands controlled by <code>bands_state</code> are determined by each <code>ba
 <td><h3 id="EqualizerElementState.band_states" class="add-link hide-from-toc">2</h3></td>
             <td><code>band_states</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#EqualizerBandState'>EqualizerBandState</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#EqualizerBandState'>EqualizerBandState</a>&gt;:64</code>
             </td>
             <td><p>The number of elements of the <code>band_states</code> vector must be equal or smaller than the
 number of elements of the <code>bands</code> returned in returned in the corresponding
@@ -1768,7 +1768,7 @@ Invalid if included for any other element type.</p>
 <td><h3 id="SettableElementState.vendor_specific_data" class="add-link hide-from-toc">2</h3></td>
             <td><code>vendor_specific_data</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[4096]</code>
+                <code>vector&lt;uint8&gt;:4096</code>
             </td>
             <td><p>If included, an opaque object of octets for exchanging vendor specific information.
 This can send vendor-specific data to any element, not just the VendorSpecific type.</p>
@@ -1831,7 +1831,7 @@ protocol lifespan, i.e. until the channel associated with the protocol is closed
 <td><h3 id="Topology.processing_elements_edge_pairs" class="add-link hide-from-toc">2</h3></td>
             <td><code>processing_elements_edge_pairs</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#EdgePair'>EdgePair</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#EdgePair'>EdgePair</a>&gt;:64</code>
             </td>
             <td><p>Vector of processing elements edge pairs in this order.
 The ordering of processing elements with edge pairs form pipelines.

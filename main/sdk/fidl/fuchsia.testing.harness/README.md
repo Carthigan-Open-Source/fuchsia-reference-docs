@@ -40,7 +40,7 @@ fuchsia.component.sandbox.DictionaryRef and install that into your namespace.</p
         <tr>
             <td><code>protocol</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
         </tr>
         <tr>
@@ -77,13 +77,13 @@ fuchsia.component.sandbox.DictionaryRef and install that into your namespace.</p
         <tr>
             <td><code>service</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
         </tr>
         <tr>
             <td><code>instance</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
         </tr>
         <tr>
@@ -120,7 +120,7 @@ fuchsia.component.sandbox.DictionaryRef and install that into your namespace.</p
         <tr>
             <td><code>service</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string:255</code>
             </td>
         </tr>
         <tr>

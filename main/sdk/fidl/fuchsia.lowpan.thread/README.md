@@ -342,7 +342,7 @@ protocol being closed.</p>
         <tr>
             <td><code>txt_entries</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#TxtEntries'>TxtEntries</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='#TxtEntries'>TxtEntries</a>&gt;:32</code>
             </td>
         </tr>
 </table>
@@ -438,7 +438,7 @@ interface.</p>
         <tr id="TxtEntries.key">
             <td><code>key</code></td>
             <td>
-                <code>string[254]</code>
+                <code>string:254</code>
             </td>
             <td><p>The key string for this TXT entry.</p>
 <p>Must not contain the character <code>=</code>.
@@ -449,7 +449,7 @@ Maximum theoretical length is 254 bytes.</p>
         <tr id="TxtEntries.value">
             <td><code>value</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[253]</code>
+                <code>vector&lt;uint8&gt;:253</code>
             </td>
             <td><p>The binary value associated with this key.</p>
 <p>Maximum theoretical length is 253 bytes, which is two bytes less

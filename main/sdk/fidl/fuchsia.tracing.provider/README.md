@@ -35,7 +35,7 @@ this interface which can easily be configured by an application.</p>
         <tr>
             <td><code>categories</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.tracing/'>fuchsia.tracing</a>/<a class='link' href='../fuchsia.tracing/#KnownCategory'>KnownCategory</a>&gt;[5000]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.tracing/'>fuchsia.tracing</a>/<a class='link' href='../fuchsia.tracing/#KnownCategory'>KnownCategory</a>&gt;:5000</code>
             </td>
         </tr>
 </table>
@@ -154,7 +154,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[100]</code>
+                <code>string:100</code>
             </td>
         </tr>
 </table>
@@ -193,7 +193,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>string[100]</code>
+                <code>string:100</code>
             </td>
         </tr>
 </table>
@@ -259,7 +259,7 @@ any in-flight trace data.</p>
         <tr id="ProviderConfig.categories">
             <td><code>categories</code></td>
             <td>
-                <code>vector&lt;string&gt;[5000]</code>
+                <code>vector&lt;string:100&gt;:5000</code>
             </td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
@@ -285,7 +285,7 @@ any in-flight trace data.</p>
         <tr id="StartOptions.additional_categories">
             <td><code>additional_categories</code></td>
             <td>
-                <code>vector&lt;string&gt;[5000]</code>
+                <code>vector&lt;string:100&gt;:5000</code>
             </td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>

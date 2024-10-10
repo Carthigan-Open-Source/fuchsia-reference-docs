@@ -36,7 +36,7 @@ returns. Non-compliance results in channel closure.</p>
         <tr>
             <td><code>events</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Event'>Event</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='#Event'>Event</a>&gt;:128</code>
             </td>
         </tr>
 </table>
@@ -365,7 +365,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
 <td><h3 id="Config.buttons" class="add-link hide-from-toc">9</h3></td>
             <td><code>buttons</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32]</code>
+                <code>vector&lt;uint8&gt;:32</code>
             </td>
             <td><p>Mouse button identifiers issued by the device, in priority order.</p>
 <p>The priority order of mouse buttons is a policy choice enacted by the injector.
@@ -488,7 +488,7 @@ It is unique only to a specific pointer device.</p>
 <td><h3 id="PointerSample.pressed_buttons" class="add-link hide-from-toc">6</h3></td>
             <td><code>pressed_buttons</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32]</code>
+                <code>vector&lt;uint8&gt;:32</code>
             </td>
             <td><p>Identifiers of currently pressed buttons.</p>
 </td>

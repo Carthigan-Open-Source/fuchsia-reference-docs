@@ -388,7 +388,7 @@ available.</p>
         <tr>
             <td><code>operator</code></td>
             <td>
-                <code>string[16]?</code>
+                <code>string:16?</code>
             </td>
         </tr>
 </table>
@@ -512,7 +512,7 @@ numbers is not supported at this time.</p>
         <tr>
             <td><code>numbers</code></td>
             <td>
-                <code>vector&lt;string&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='#Number'>Number</a>&gt;:128</code>
             </td>
         </tr>
 </table>

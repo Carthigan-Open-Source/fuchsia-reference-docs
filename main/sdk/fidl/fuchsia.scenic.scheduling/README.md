@@ -28,7 +28,7 @@ included in <code>FuturePresentationTimes</code>.</p>
         <tr id="FramePresentedInfo.presentation_infos">
             <td><code>presentation_infos</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#PresentReceivedInfo'>PresentReceivedInfo</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='#PresentReceivedInfo'>PresentReceivedInfo</a>&gt;:32</code>
             </td>
             <td><p>The presentation informations for each Present2() that comprised the
 content of this frame. These are ordered by present submission order.</p>
@@ -56,7 +56,7 @@ that method description for more information.</p>
         <tr id="FuturePresentationTimes.future_presentations">
             <td><code>future_presentations</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#PresentationInfo'>PresentationInfo</a>&gt;[8]</code>
+                <code>vector&lt;<a class='link' href='#PresentationInfo'>PresentationInfo</a>&gt;:8</code>
             </td>
             <td><p>The future estimated presentation times. They represent the times Scenic
 intends to let the client's work be presented over the next few frames.
