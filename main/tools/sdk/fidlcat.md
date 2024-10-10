@@ -158,6 +158,12 @@ __OPTIONS:__
       This option can be specified multiple times.
       Message filtering works on the method's fully qualified name.
 
+  --public-symbol-server=<url>
+      Adds the given URL to symbol servers. Symbol servers host the debug
+      symbols for prebuilt binaries and dynamic libraries. Public servers
+      perform no authentication. Use --symbol-servers to specify private symbol
+      servers using supported authentication schemes.
+
   --quiet=<number or log level>
       The log verbosity.  Legal values are "info", "warning", "error", "fatal",
       or a number, starting from 0. Extra verbosity comes with lower levels.
@@ -214,7 +220,10 @@ __OPTIONS:__
 
   --symbol-server=<url>
       Adds the given URL to symbol servers. Symbol servers host the debug
-      symbols for prebuilt binaries and dynamic libraries.
+      symbols for prebuilt binaries and dynamic libraries. All URLs passed using
+      this flag will need to correctly authenticate. Failure to authenticate
+      will result in an unusable server. For public servers, use
+      --public-symbol-server or set DEBUGINFOD_URLS in your environment.
 
   --syscalls
       A regular expression which selects the syscalls to decode and display.

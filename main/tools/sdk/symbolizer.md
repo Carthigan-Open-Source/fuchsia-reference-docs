@@ -64,6 +64,12 @@ __OPTIONS:__
   --prettify-backtrace
       Try to prettify backtraces.
 
+  --public-symbol-server=<url>
+      Adds the given URL to symbol servers. Symbol servers host the debug
+      symbols for prebuilt binaries and dynamic libraries. Public servers
+      perform no authentication. Use --symbol-servers to specify private symbol
+      servers using supported authentication schemes.
+
   --symbol-cache=<path>
       Directory where we can keep a symbol cache, which defaults to
       ~/.fuchsia/debug/symbol-cache. If a symbol server has been specified,
@@ -87,7 +93,10 @@ __OPTIONS:__
 
   --symbol-server=<url>
       Adds the given URL to symbol servers. Symbol servers host the debug
-      symbols for prebuilt binaries and dynamic libraries.
+      symbols for prebuilt binaries and dynamic libraries. All URLs passed using
+      this flag will need to correctly authenticate. Failure to authenticate
+      will result in an unusable server. For public servers, use
+      --public-symbol-server or set DEBUGINFOD_URLS in your environment.
 
   --version
   -v

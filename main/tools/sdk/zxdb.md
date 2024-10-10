@@ -104,6 +104,10 @@ __OPTIONS:__
       In this mode, any non-switch parameters (or anything after '--') will be
       treated as the program to debug and its parameters.
 
+  --public-symbol-server=<url>
+      Adds the given URL to symbol servers. Symbol servers host the debug
+      symbols for prebuilt binaries and dynamic libraries.
+
   --script-file=<file>
   -S <file>
       Reads a script file from a file. The file must contains valid zxdb
@@ -139,7 +143,8 @@ __OPTIONS:__
 
   --symbol-server=<url>
       Adds the given URL to symbol servers. Symbol servers host the debug
-      symbols for prebuilt binaries and dynamic libraries.
+      symbols for prebuilt binaries and dynamic libraries. Servers specified
+      with this option will be required to authenticate against the given url.
 
   --unix-connect=<filepath>
   -u <filepath>
