@@ -245,73 +245,73 @@ toc:
       path: /reference/assembly/ProductInfoConfig
     - title: packages
       path: /reference/assembly/ProductPackagesConfig
+- title: TeeClientFeatures
+  path: /reference/assembly/TeeClientFeatures
+- title: FvmVolumeConfig
+  path: /reference/assembly/FvmVolumeConfig
+- title: PolicyConfig
+  path: /reference/assembly/PolicyConfig
+- title: BluetoothCoreConfig
+  path: /reference/assembly/BluetoothCoreConfig
+- title: HfpCodecId
+  path: /reference/assembly/HfpCodecId
+- title: UrlOrMoniker
+  path: /reference/assembly/UrlOrMoniker
+- title: BluetoothProfilesConfig
+  path: /reference/assembly/BluetoothProfilesConfig
+- title: AudioCoreConfig
+  path: /reference/assembly/AudioCoreConfig
+- title: A2dpConfig
+  path: /reference/assembly/A2dpConfig
 - title: ReservedFvmVolumeConfig
   path: /reference/assembly/ReservedFvmVolumeConfig
 - title: TeeClient
   path: /reference/assembly/TeeClient
-- title: HfpConfig
-  path: /reference/assembly/HfpConfig
-- title: A2dpConfig
-  path: /reference/assembly/A2dpConfig
+- title: WlanRoamingMode
+  path: /reference/assembly/WlanRoamingMode
 - title: OOMRebootTimeout
   path: /reference/assembly/OOMRebootTimeout
-- title: Snoop
-  path: /reference/assembly/Snoop
-- title: ArchivistPipeline
-  path: /reference/assembly/ArchivistPipeline
-- title: DataFilesystemFormat
-  path: /reference/assembly/DataFilesystemFormat
-- title: ComponentInitialInterest
-  path: /reference/assembly/ComponentInitialInterest
-- title: PipelineType
-  path: /reference/assembly/PipelineType
-- title: DataFvmVolumeConfig
-  path: /reference/assembly/DataFvmVolumeConfig
 - title: TrustedApp
   path: /reference/assembly/TrustedApp
+- title: ProductPackageDetails
+  path: /reference/assembly/ProductPackageDetails
+- title: InputDeviceType
+  path: /reference/assembly/InputDeviceType
+- title: ProductConfigData
+  path: /reference/assembly/ProductConfigData
+- title: MemoryMonitorVersion
+  path: /reference/assembly/MemoryMonitorVersion
+- title: OtaConfigs
+  path: /reference/assembly/OtaConfigs
+- title: Snoop
+  path: /reference/assembly/Snoop
+- title: ComponentInitialInterest
+  path: /reference/assembly/ComponentInitialInterest
+- title: LogSeverity
+  path: /reference/assembly/LogSeverity
+- title: WlanRoamingProfile
+  path: /reference/assembly/WlanRoamingProfile
+- title: HfpAudioGatewayFeature
+  path: /reference/assembly/HfpAudioGatewayFeature
 - title: AvrcpConfig
   path: /reference/assembly/AvrcpConfig
 - title: BlobFvmVolumeConfig
   path: /reference/assembly/BlobFvmVolumeConfig
-- title: HfpCodecId
-  path: /reference/assembly/HfpCodecId
-- title: PolicyConfig
-  path: /reference/assembly/PolicyConfig
-- title: WlanRoamingProfile
-  path: /reference/assembly/WlanRoamingProfile
-- title: BluetoothProfilesConfig
-  path: /reference/assembly/BluetoothProfilesConfig
-- title: TeeClientFeatures
-  path: /reference/assembly/TeeClientFeatures
-- title: ProductConfigData
-  path: /reference/assembly/ProductConfigData
-- title: HfpAudioGatewayFeature
-  path: /reference/assembly/HfpAudioGatewayFeature
-- title: MemoryMonitorVersion
-  path: /reference/assembly/MemoryMonitorVersion
-- title: ProductPackageDetails
-  path: /reference/assembly/ProductPackageDetails
-- title: BluetoothCoreConfig
-  path: /reference/assembly/BluetoothCoreConfig
-- title: LogSeverity
-  path: /reference/assembly/LogSeverity
+- title: PipelineType
+  path: /reference/assembly/PipelineType
 - title: UsbPeripheralFunction
   path: /reference/assembly/UsbPeripheralFunction
-- title: UrlOrMoniker
-  path: /reference/assembly/UrlOrMoniker
-- title: DriverDetails
-  path: /reference/assembly/DriverDetails
-- title: WlanRoamingMode
-  path: /reference/assembly/WlanRoamingMode
-- title: AudioCoreConfig
-  path: /reference/assembly/AudioCoreConfig
-- title: FvmVolumeConfig
-  path: /reference/assembly/FvmVolumeConfig
+- title: DataFvmVolumeConfig
+  path: /reference/assembly/DataFvmVolumeConfig
 - title: MapConfig
   path: /reference/assembly/MapConfig
-- title: OtaConfigs
-  path: /reference/assembly/OtaConfigs
-- title: InputDeviceType
-  path: /reference/assembly/InputDeviceType
 - title: BlobfsLayout
   path: /reference/assembly/BlobfsLayout
+- title: HfpConfig
+  path: /reference/assembly/HfpConfig
+- title: DataFilesystemFormat
+  path: /reference/assembly/DataFilesystemFormat
+- title: ArchivistPipeline
+  path: /reference/assembly/ArchivistPipeline
+- title: DriverDetails
+  path: /reference/assembly/DriverDetails
