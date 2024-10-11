@@ -614,7 +614,7 @@ Returns ZX_ERR_INTERNAL for all other failures.</p>
 </table>
 
 ## Connection {#Connection}
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=92)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=104)*
 <p>Protocol that represents the connection to a peer. This can be used to interact with GATT
 services and establish L2CAP channels.</p>
 <p>This lifetime of this capability is tied to that of the LE connection it represents. Closing the
@@ -2213,7 +2213,7 @@ Always provided on success.</p>
 ### ConnectionAcceptCisRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ConnectionAcceptCisRequest data-text="ConnectionAcceptCisRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=120)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=132)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2253,7 +2253,7 @@ the same CIG/CIS parameters.</p>
 ### ConnectionConnectL2capRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ConnectionConnectL2capRequest data-text="ConnectionConnectL2capRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=138)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=150)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2628,6 +2628,28 @@ this contains the advertising data last received from the peer.</p>
             <td><p>The value of the system monotonic clock, measured at the time this peer
 was last updated (e.g. due to reception of an advertisement).</p>
 <p>This field is always present.</p>
+</td>
+        </tr>
+        <tr id="Peer.advertising_sid">
+<td><h3 id="Peer.advertising_sid" class="add-link hide-from-toc">9</h3></td>
+            <td><code>advertising_sid</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Value of the Advertising SID.</p>
+<p>Range: 0x00 to 0x0F</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="Peer.periodic_advertising_interval">
+<td><h3 id="Peer.periodic_advertising_interval" class="add-link hide-from-toc">10</h3></td>
+            <td><code>periodic_advertising_interval</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Interval of the periodic advertising.</p>
+<p>Range: 0x0006 to 0xFFFF</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
