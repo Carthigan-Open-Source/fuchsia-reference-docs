@@ -962,7 +962,8 @@ can be created.</p>
 
 ### EnableDeviceSettings {#AudioCore.EnableDeviceSettings}
 
-<p><b>DEPRECATED </b></p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 15</span></div>
+
 
 
 #### Request {#AudioCore.EnableDeviceSettings_Request}
@@ -1281,7 +1282,8 @@ status to be changed simultaneously.</p>
 
 ### OnDefaultDeviceChanged {#AudioDeviceEnumerator.OnDefaultDeviceChanged}
 
-<p><b>DEPRECATED </b></p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 15</span></div>
+
 
 
 
@@ -3580,7 +3582,7 @@ Audio submitted to such a consumer is always rendered locally.</p>
 
 
 ## UsageGainListener {#UsageGainListener}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=81)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=77)*
 <p>A protocol for watching changes to usage gain settings.</p>
 <p>The channel will close when the device is not present.</p>
 
@@ -3631,7 +3633,7 @@ Gain is not set directly by any client; it is a translation of
 the usage volume setting for each device, summed with active
 muting/ducking gain adjustments.</p>
 <p>Devices may map the same volume level to different dbfs, so
-a <code>device_unique_id</code> is needed to indentify the device.</p>
+a <code>device_unique_id</code> is needed to identify the device.</p>
 <p><code>AudioDeviceEnumerator</code> provides programmatic access to devices
 and their unique ids if it is necessary for a client to select
 an id at runtime.</p>
@@ -4296,7 +4298,7 @@ stream.</p>
 </table>
 
 ### SubpictureStreamType  {#SubpictureStreamType data-text="SubpictureStreamType"}
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=153)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=152)*
 <p>Describes the type of a subpicture elementary stream.</p>
 
 &lt;EMPTY&gt;
@@ -4329,7 +4331,7 @@ each range in the subsample.</p>
 </table>
 
 ### TextStreamType  {#TextStreamType data-text="TextStreamType"}
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=145)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=144)*
 <p>Describes the type of a text elementary stream.</p>
 
 &lt;EMPTY&gt;
@@ -4404,7 +4406,7 @@ Cannot be zero.</p>
 </table>
 
 ### VideoStreamType  {#VideoStreamType data-text="VideoStreamType"}
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=108)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=107)*
 <p>Describes the type of a video elementary stream.</p>
 
 <table>
@@ -4893,7 +4895,7 @@ Type: <code>uint32</code>
 ### AudioOutputRoutingPolicy [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioOutputRoutingPolicy data-text="AudioOutputRoutingPolicy"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=233)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=179)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -4986,7 +4988,7 @@ communication. Voice/Video chat should use this.</p>
 ### AudioSampleFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioSampleFormat data-text="AudioSampleFormat"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=90)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=89)*
 <p>Enumerates the supported audio sample formats.</p>
 
 <table>
@@ -5160,7 +5162,7 @@ in the future. This can contain both video and audio profiles if needed.</p>
 ### ColorSpace [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorSpace data-text="ColorSpace"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=133)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=132)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -7410,7 +7412,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="MAX_PCM_CHANNEL_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=44">MAX_PCM_CHANNEL_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=24">MAX_PCM_CHANNEL_COUNT</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -7418,7 +7420,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="MAX_PCM_FRAMES_PER_SECOND">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=46">MAX_PCM_FRAMES_PER_SECOND</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=26">MAX_PCM_FRAMES_PER_SECOND</a></td>
                 <td>
                     <code>192000</code>
                 </td>
@@ -7506,7 +7508,7 @@ website.</p>
 </td>
         </tr>
         <tr id="MIN_PCM_CHANNEL_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=43">MIN_PCM_CHANNEL_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=23">MIN_PCM_CHANNEL_COUNT</a></td>
                 <td>
                     <code>1</code>
                 </td>
@@ -7515,7 +7517,7 @@ website.</p>
 </td>
         </tr>
         <tr id="MIN_PCM_FRAMES_PER_SECOND">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=45">MIN_PCM_FRAMES_PER_SECOND</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=25">MIN_PCM_FRAMES_PER_SECOND</a></td>
                 <td>
                     <code>1000</code>
                 </td>
