@@ -245,73 +245,73 @@ toc:
       path: /reference/assembly/ProductInfoConfig
     - title: packages
       path: /reference/assembly/ProductPackagesConfig
+- title: BlobFvmVolumeConfig
+  path: /reference/assembly/BlobFvmVolumeConfig
+- title: Snoop
+  path: /reference/assembly/Snoop
+- title: InputDeviceType
+  path: /reference/assembly/InputDeviceType
+- title: HfpCodecId
+  path: /reference/assembly/HfpCodecId
+- title: OtaConfigs
+  path: /reference/assembly/OtaConfigs
+- title: MapConfig
+  path: /reference/assembly/MapConfig
+- title: WlanRoamingMode
+  path: /reference/assembly/WlanRoamingMode
 - title: A2dpConfig
   path: /reference/assembly/A2dpConfig
+- title: ComponentInitialInterest
+  path: /reference/assembly/ComponentInitialInterest
 - title: DataFilesystemFormat
   path: /reference/assembly/DataFilesystemFormat
 - title: BluetoothCoreConfig
   path: /reference/assembly/BluetoothCoreConfig
-- title: OOMRebootTimeout
-  path: /reference/assembly/OOMRebootTimeout
-- title: ComponentInitialInterest
-  path: /reference/assembly/ComponentInitialInterest
-- title: UrlOrMoniker
-  path: /reference/assembly/UrlOrMoniker
-- title: HfpCodecId
-  path: /reference/assembly/HfpCodecId
-- title: DriverDetails
-  path: /reference/assembly/DriverDetails
-- title: MemoryMonitorVersion
-  path: /reference/assembly/MemoryMonitorVersion
 - title: LogSeverity
   path: /reference/assembly/LogSeverity
-- title: ArchivistPipeline
-  path: /reference/assembly/ArchivistPipeline
-- title: InputDeviceType
-  path: /reference/assembly/InputDeviceType
-- title: TeeClient
-  path: /reference/assembly/TeeClient
 - title: ProductPackageDetails
   path: /reference/assembly/ProductPackageDetails
-- title: HfpAudioGatewayFeature
-  path: /reference/assembly/HfpAudioGatewayFeature
-- title: HfpConfig
-  path: /reference/assembly/HfpConfig
-- title: WlanRoamingMode
-  path: /reference/assembly/WlanRoamingMode
-- title: DataFvmVolumeConfig
-  path: /reference/assembly/DataFvmVolumeConfig
-- title: AvrcpConfig
-  path: /reference/assembly/AvrcpConfig
-- title: Snoop
-  path: /reference/assembly/Snoop
-- title: OtaConfigs
-  path: /reference/assembly/OtaConfigs
 - title: AudioCoreConfig
   path: /reference/assembly/AudioCoreConfig
 - title: BlobfsLayout
   path: /reference/assembly/BlobfsLayout
-- title: UsbPeripheralFunction
-  path: /reference/assembly/UsbPeripheralFunction
-- title: MapConfig
-  path: /reference/assembly/MapConfig
-- title: BlobFvmVolumeConfig
-  path: /reference/assembly/BlobFvmVolumeConfig
-- title: ProductConfigData
-  path: /reference/assembly/ProductConfigData
-- title: PipelineType
-  path: /reference/assembly/PipelineType
-- title: FvmVolumeConfig
-  path: /reference/assembly/FvmVolumeConfig
+- title: HfpAudioGatewayFeature
+  path: /reference/assembly/HfpAudioGatewayFeature
 - title: BluetoothProfilesConfig
   path: /reference/assembly/BluetoothProfilesConfig
+- title: UsbPeripheralFunction
+  path: /reference/assembly/UsbPeripheralFunction
 - title: ReservedFvmVolumeConfig
   path: /reference/assembly/ReservedFvmVolumeConfig
-- title: TeeClientFeatures
-  path: /reference/assembly/TeeClientFeatures
+- title: ArchivistPipeline
+  path: /reference/assembly/ArchivistPipeline
+- title: UrlOrMoniker
+  path: /reference/assembly/UrlOrMoniker
+- title: PipelineType
+  path: /reference/assembly/PipelineType
+- title: TeeClient
+  path: /reference/assembly/TeeClient
+- title: DataFvmVolumeConfig
+  path: /reference/assembly/DataFvmVolumeConfig
+- title: AvrcpConfig
+  path: /reference/assembly/AvrcpConfig
 - title: TrustedApp
   path: /reference/assembly/TrustedApp
-- title: PolicyConfig
-  path: /reference/assembly/PolicyConfig
+- title: OOMRebootTimeout
+  path: /reference/assembly/OOMRebootTimeout
+- title: FvmVolumeConfig
+  path: /reference/assembly/FvmVolumeConfig
+- title: TeeClientFeatures
+  path: /reference/assembly/TeeClientFeatures
+- title: HfpConfig
+  path: /reference/assembly/HfpConfig
 - title: WlanRoamingProfile
   path: /reference/assembly/WlanRoamingProfile
+- title: MemoryMonitorVersion
+  path: /reference/assembly/MemoryMonitorVersion
+- title: ProductConfigData
+  path: /reference/assembly/ProductConfigData
+- title: PolicyConfig
+  path: /reference/assembly/PolicyConfig
+- title: DriverDetails
+  path: /reference/assembly/DriverDetails
