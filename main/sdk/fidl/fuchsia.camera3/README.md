@@ -308,7 +308,7 @@ is temporary on such a platform.</p>
 </table>
 
 ## Stream {#Stream}
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=14)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=15)*
 <p>A Stream represents timing, sequencing, and other camera-specific properties applied to a buffer
 collection.</p>
 
@@ -435,12 +435,7 @@ frames produced by the stream.</p>
 
 ### SetBufferCollection {#Stream.SetBufferCollection}
 
-<p>If non-null, requests renegotiation of the buffer collection backing this stream, and
-identifies this client as a participant in buffer negotiation. If null, identifies this
-client as a non-participant in buffer negotiation. Upon initial connection, the client is a
-non-participant. After registering as a participant, clients must always have an outstanding
-call to WatchBufferCollection to receive tokens from the server so that they are able to
-respond to current and future renegotiation requests.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -452,6 +447,31 @@ respond to current and future renegotiation requests.</p>
             <td><code>token</code></td>
             <td>
                 <code>client_end:<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a>?</code>
+            </td>
+        </tr>
+</table>
+
+
+### SetBufferCollection2 {#Stream.SetBufferCollection2}
+
+<p>If non-null, requests renegotiation of the buffer collection backing this stream, and
+identifies this client as a participant in buffer negotiation. If null, identifies this
+client as a non-participant in buffer negotiation. Upon initial connection, the client is a
+non-participant. After registering as a participant, clients must always have an outstanding
+call to WatchBufferCollection to receive tokens from the server so that they are able to
+respond to current and future renegotiation requests.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Stream.SetBufferCollection2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>token</code></td>
+            <td>
+                <code>client_end:<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a>?</code>
             </td>
         </tr>
 </table>
@@ -506,12 +526,7 @@ exceeds the provided resolution.</p>
 
 ### WatchBufferCollection {#Stream.WatchBufferCollection}
 
-<p>Returns when the server or any buffer negotiation participant (including the current client)
-requires buffer renegotiation, and the current client is registered as a participant. Frame
-callbacks received after receiving this callback apply to the newly negotiated collection.</p>
-<p>Because the camera can output directly to these collections, each client should support
-reading from a |fuchsia.sysmem.CoherencyDomain| of RAM, and set |ram_domain_supported| in
-their |fuchsia.sysmem.BufferMemoryConstraints|.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -528,6 +543,35 @@ their |fuchsia.sysmem.BufferMemoryConstraints|.</p>
             <td><code>token</code></td>
             <td>
                 <code>client_end:<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
+            </td>
+        </tr>
+</table>
+
+### WatchBufferCollection2 {#Stream.WatchBufferCollection2}
+
+<p>Returns when the server or any buffer negotiation participant (including the current client)
+requires buffer renegotiation, and the current client is registered as a participant. Frame
+callbacks received after receiving this callback apply to the newly negotiated collection.</p>
+<p>Because the camera can output directly to these collections, each client should support
+reading from a |fuchsia.sysmem.CoherencyDomain| of RAM, and set |ram_domain_supported| in
+their |fuchsia.sysmem.BufferMemoryConstraints|.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Stream.WatchBufferCollection2_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Stream.WatchBufferCollection2_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>token</code></td>
+            <td>
+                <code>client_end:<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
         </tr>
 </table>
@@ -628,7 +672,7 @@ the new resolution.</p>
 </table>
 
 ### FrameInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FrameInfo data-text="FrameInfo"}
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=114)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=125)*
 <p>Metadata concerning a given frame.</p>
 
 <table>
@@ -676,7 +720,7 @@ populating the buffer.</p>
 </table>
 
 ### FrameRate  {#FrameRate data-text="FrameRate"}
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=157)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=168)*
 <p>The frequency at which a Stream produces frames. The value is <code>numerator</code> / <code>denominator</code>, with
 units of frames-per-second (Hz). The representation is not necessarily an irreducible fraction.</p>
 
@@ -703,7 +747,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
 </table>
 
 ### StreamProperties  {#StreamProperties data-text="StreamProperties"}
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=166)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=177)*
 <p>Describes the properties of a given stream.</p>
 
 <table>
@@ -743,7 +787,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
 ### Orientation [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Orientation data-text="Orientation"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=198)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=209)*
 <p>Describes the intended orientation of a given stream relative to its encoded data. For clarity,
 the documentation for each enum value is accompanied by an orientation of the chiral '⮬' symbol
 illustrating the orientation of the stream's encoded data.</p>
@@ -825,7 +869,7 @@ illustrating the orientation of the stream's encoded data.</p>
 ### FrameInfo2 [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FrameInfo2 data-text="FrameInfo2"}
 
 
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=133)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=144)*
 <p>Metadata concerning a given frame.</p>
 
 <table>
@@ -885,7 +929,7 @@ populating the original buffer used to derive the contents of this buffer.</p>
 ### StreamProperties2  {#StreamProperties2 data-text="StreamProperties2"}
 
 
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=178)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=189)*
 <p>Describes the properties of a given stream.</p>
 
 <table>
@@ -990,7 +1034,7 @@ reflecting the native resolution specified by |image_format|.</p>
             <td></td>
         </tr>
         <tr id="MAX_RESOLUTIONS_PER_STREAM">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=10">MAX_RESOLUTIONS_PER_STREAM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=11">MAX_RESOLUTIONS_PER_STREAM</a></td>
                 <td>
                     <code>256</code>
                 </td>
