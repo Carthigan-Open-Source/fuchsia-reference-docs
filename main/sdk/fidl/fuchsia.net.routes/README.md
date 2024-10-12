@@ -407,7 +407,7 @@ system.</p>
 &lt;EMPTY&gt;
 
 ### Between  {#Between data-text="Between"}
-*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=45)*
+*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=51)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -542,7 +542,7 @@ matches the packet.</p>
 &lt;EMPTY&gt;
 
 ### Marked  {#Marked data-text="Marked"}
-*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=41)*
+*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=47)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -733,12 +733,12 @@ meaningful in the context of a requested destination.</p>
 </table>
 
 ### Unmarked  {#Unmarked data-text="Unmarked"}
-*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=40)*
+*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=46)*
 
 &lt;EMPTY&gt;
 
 ### Unreachable  {#Unreachable data-text="Unreachable"}
-*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=33)*
+*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=39)*
 
 &lt;EMPTY&gt;
 
@@ -765,7 +765,7 @@ Type: <code>uint32</code>
 ### BaseMatcher  {#BaseMatcher data-text="BaseMatcher"}
 
 
-*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=70)*
+*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=76)*
 <p>The common matcher that can be matched to both IPv4 and IPv6 packets.</p>
 <p>A matcher matches a packet if all of the present fields match the
 corresponding properties.</p>
@@ -1229,7 +1229,7 @@ received.</p>
 </table>
 
 ### InterfaceMatcher [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InterfaceMatcher data-text="InterfaceMatcher"}
-*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=56)*
+*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=62)*
 <p>Matches on the originating interface of the outgoing packet.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 <table>
@@ -1248,7 +1248,7 @@ the rule to be chosen.</p>
 </table>
 
 ### MarkMatcher [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MarkMatcher data-text="MarkMatcher"}
-*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=38)*
+*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=44)*
 <p>Matches the mark value of a packet.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 <table>
@@ -1328,7 +1328,7 @@ the next hop is the gateway.</p>
 </table>
 
 ### RuleAction [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RuleAction data-text="RuleAction"}
-*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=25)*
+*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=31)*
 <p>Actions of a rule if the matcher matches.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 <table>
@@ -1555,6 +1555,17 @@ responsibility of &quot;which route is best&quot; to the system.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="DEFAULT_RULE_SET_PRIORITY">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=20">DEFAULT_RULE_SET_PRIORITY</a></td>
+                <td>
+                    <code>4294967295</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>A reserved rule set priority for the netstack.</p>
+<p>This is used by the network stack for installing default rules.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
         <tr id="MAX_EVENTS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=65">MAX_EVENTS</a></td>
                 <td>
@@ -1582,7 +1593,7 @@ responsibility of &quot;which route is best&quot; to the system.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="RuleIndex">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=21">RuleIndex</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=27">RuleIndex</a></td>
             <td>
                 <code>uint32</code></td>
             <td><p>The index of a rule within a provided rule set.</p>
