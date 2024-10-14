@@ -280,3 +280,19 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
+## **SERVICES**
+
+### Service {#Service data-text="Service"}
+
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=59)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="device">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=60">device</a></td>
+            <td>
+                <code>fuchsia.sysinfo/SysInfo</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
