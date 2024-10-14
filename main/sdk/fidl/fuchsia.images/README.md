@@ -71,22 +71,11 @@ an indeterminate state.  This will typically happen when the other party
 (or one of its delegates) has crashed.  The safest course of action is to
 close the image pipe, release all resources which were shared with the
 other party, and re-establish the connection to recover.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 
 ### AddBufferCollection {#ImagePipe2.AddBufferCollection}
 
-<p>Adds a BufferCollection resource to the image pipe.</p>
-<p>The producer is expected to set constraints on this resource for images added
-via <code>AddImage()</code>. The consumer can set its constraints on
-<code>buffer_collection_token</code> before or after. Note that the buffers won't be
-allocated until all BufferCollectionToken instances are used to set
-constraints, on both the producer and consumer side. See collection.fidl for
-details.</p>
-<p>The following errors will cause the connection to be closed:</p>
-<ul>
-<li><code>buffer_collection_id</code> is already registered</li>
-</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 
 
@@ -104,6 +93,42 @@ details.</p>
             <td><code>buffer_collection_token</code></td>
             <td>
                 <code>client_end:<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### AddBufferCollection2 {#ImagePipe2.AddBufferCollection2}
+
+<p>Adds a BufferCollection resource to the image pipe.</p>
+<p>The producer is expected to set constraints on this resource for images added
+via <code>AddImage()</code>. The consumer can set its constraints on
+<code>buffer_collection_token</code> before or after. Note that the buffers won't be
+allocated until all BufferCollectionToken instances are used to set
+constraints, on both the producer and consumer side. See collection.fidl for
+details.</p>
+<p>The following errors will cause the connection to be closed:</p>
+<ul>
+<li><code>buffer_collection_id</code> is already registered</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#ImagePipe2.AddBufferCollection2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>buffer_collection_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>buffer_collection_token</code></td>
+            <td>
+                <code>client_end:<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
         </tr>
 </table>
@@ -128,6 +153,7 @@ may even overlap.  Consumers must detect this and handle it accordingly.</p>
 BufferCollection bounds</li>
 <li>No resource is allocated in the registered BufferCollection.</li>
 </ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 
 
@@ -195,6 +221,7 @@ This sequence works as a cancellation mechanism.</p>
 <ul>
 <li><code>image_id</code> does not reference a currently registered image resource</li>
 </ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 
 
@@ -254,6 +281,7 @@ the image may still be in use in the presentation queue.</p>
 <ul>
 <li><code>buffer_collection_id</code> does not reference a currently registered BufferCollection</li>
 </ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 
 
@@ -284,6 +312,7 @@ the image may still be in use in the presentation queue.</p>
 <ul>
 <li><code>image_id</code> does not reference a currently registered image resource</li>
 </ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 
 
@@ -641,7 +670,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_ACQUIRE_RELEASE_FENCE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_pipe2.fidl;l=11">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_pipe2.fidl;l=12">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
                 <td>
                     <code>16</code>
                 </td>

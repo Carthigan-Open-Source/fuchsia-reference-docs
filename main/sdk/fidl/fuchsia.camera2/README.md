@@ -9,7 +9,8 @@
 ## **PROTOCOLS**
 
 ## Manager {#Manager}
-*Defined in [fuchsia.camera2/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/manager.fidl;l=10)*
+*Defined in [fuchsia.camera2/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/manager.fidl;l=11)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
 ### AcknowledgeDeviceEvent {#Manager.AcknowledgeDeviceEvent}
@@ -171,7 +172,7 @@ call.</p>
 </table>
 
 ## MuteControl {#MuteControl}
-*Defined in [fuchsia.camera2/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/manager.fidl;l=67)*
+*Defined in [fuchsia.camera2/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/manager.fidl;l=68)*
 
 
 ### Mute {#MuteControl.Mute}
@@ -240,7 +241,7 @@ will not produce frames until the camera is unmuted.
 </table>
 
 ## Stream {#Stream}
-*Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=76)*
+*Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=77)*
 
 
 ### AcknowledgeFrameError {#Stream.AcknowledgeFrameError}
@@ -256,11 +257,7 @@ will not produce frames until the camera is unmuted.
 
 ### GetBuffers {#Stream.GetBuffers}
 
-<p>Returns a token to the buffers that are being used to output frames on the stream. The
-token is <code>dispensable</code> which means it doesn't have to be turned in to sysmem for allocation
-to complete. This also means that any SetConstraints call on the returned token can't
-conflict with the constraints in the <code>StreamConfig</code>, otherwise attempts to wait for buffers
-on the token will fail.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -277,6 +274,34 @@ on the token will fail.</p>
             <td><code>token</code></td>
             <td>
                 <code>client_end:<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetBuffers2 {#Stream.GetBuffers2}
+
+<p>Returns a token to the buffers that are being used to output frames on the stream. The
+token is <code>dispensable</code> which means it doesn't have to be turned in to sysmem for allocation
+to complete. This also means that any SetConstraints call on the returned token can't
+conflict with the constraints in the <code>StreamConfig</code>, otherwise attempts to wait for buffers
+on the token will fail.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Stream.GetBuffers2_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Stream.GetBuffers2_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>token</code></td>
+            <td>
+                <code>client_end:<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
         </tr>
 </table>
@@ -461,7 +486,7 @@ Starts the streaming of frames.</p>
 ## **STRUCTS**
 
 ### FrameAvailableInfo  {#FrameAvailableInfo data-text="FrameAvailableInfo"}
-*Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=36)*
+*Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=37)*
 <p>Sent by the driver to the client when a frame is available for processing,
 or an error occurred.</p>
 
@@ -496,7 +521,7 @@ or an error occurred.</p>
 </table>
 
 ### FrameRate  {#FrameRate data-text="FrameRate"}
-*Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=46)*
+*Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=47)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -525,7 +550,7 @@ or an error occurred.</p>
 ### DeviceType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceType data-text="DeviceType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.camera2/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/manager.fidl;l=97)*
+*Defined in [fuchsia.camera2/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/manager.fidl;l=98)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -544,7 +569,7 @@ Type: <code>uint32</code>
 ### FrameStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FrameStatus data-text="FrameStatus"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=13)*
+*Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=14)*
 <p>Status to be set when a frame is signalled available.</p>
 
 <table>
@@ -576,7 +601,7 @@ notification.</p>
 ### DeviceInfo  {#DeviceInfo data-text="DeviceInfo"}
 
 
-*Defined in [fuchsia.camera2/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/manager.fidl;l=103)*
+*Defined in [fuchsia.camera2/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/manager.fidl;l=104)*
 <p>Identifying information about the device.</p>
 
 <table>
@@ -628,7 +653,7 @@ notification.</p>
 ### FrameMetadata  {#FrameMetadata data-text="FrameMetadata"}
 
 
-*Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=24)*
+*Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=25)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -665,7 +690,7 @@ frame was received from the ISP.</p>
 ### StreamConstraints  {#StreamConstraints data-text="StreamConstraints"}
 
 
-*Defined in [fuchsia.camera2/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/manager.fidl;l=87)*
+*Defined in [fuchsia.camera2/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/manager.fidl;l=88)*
 <p>These constraints are given to the Camera Manager when requesting a stream.  The
 Camera Manager will use these constraints to match an appropriate stream.</p>
 
@@ -696,7 +721,7 @@ If unspecified, the first stream format will be used.</p>
 ### StreamProperties  {#StreamProperties data-text="StreamProperties"}
 
 
-*Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=71)*
+*Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=72)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -718,7 +743,7 @@ If unspecified, the first stream format will be used.</p>
 ### CameraStreamType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CameraStreamType data-text="CameraStreamType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=53)*
+*Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=54)*
 <p>Different Stream types provided by the camera stack.</p>
 
 <table>
@@ -770,7 +795,7 @@ multiple resolutions at runtime.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_IMAGE_FORMATS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=10">MAX_IMAGE_FORMATS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=11">MAX_IMAGE_FORMATS</a></td>
                 <td>
                     <code>256</code>
                 </td>
