@@ -125,6 +125,10 @@ Platform configuration options for the component id index which describes consis
     <td>Platform configuration options for enabling development support.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/DeviceIdConfig">DeviceIdConfig</a></td>
+    <td>Configuration options for Bluetooth Device Identification profile (bt-device-id).</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/DiagnosticsConfig">DiagnosticsConfig</a></td>
     <td>Diagnostics configuration options for the diagnostics area.</td>
 </tr>

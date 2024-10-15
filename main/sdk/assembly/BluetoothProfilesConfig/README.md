@@ -16,6 +16,12 @@ Platform configuration to enable Bluetooth profiles.
             <td>Specifies the configuration for `bt-hfp`.</td>
             <td>\[object]</td>
         </tr>
+        <tr id="did">
+            <td><code>did</code></td>
+            <td><code><a class='link' href="../DeviceIdConfig">DeviceIdConfig</code></td>
+            <td>Specifies the configuration for `bt-device-id`.</td>
+            <td>\[object]</td>
+        </tr>
         <tr id="avrcp">
             <td><code>avrcp</code></td>
             <td><code><a class='link' href="../AvrcpConfig">AvrcpConfig</code></td>
