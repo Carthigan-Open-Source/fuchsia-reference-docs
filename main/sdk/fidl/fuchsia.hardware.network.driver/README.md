@@ -161,7 +161,7 @@ is only provided (though it can still be empty) when <code>mode</code> is
 &lt;EMPTY&gt;
 
 ## NetworkDeviceIfc {#NetworkDeviceIfc}
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=318)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=295)*
 
 
 ### AddPort {#NetworkDeviceIfc.AddPort}
@@ -236,7 +236,7 @@ that are being marked as complete.</p>
         <tr>
             <td><code>rx</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#RxBuffer'>RxBuffer</a>&gt;:629</code>
+                <code>vector&lt;<a class='link' href='#RxBuffer'>RxBuffer</a>&gt;:818</code>
             </td>
         </tr>
 </table>
@@ -358,7 +358,7 @@ interface will not poll ports for status via <a class='link' href='#NetworkPort.
 
 
 ## NetworkDeviceImpl {#NetworkDeviceImpl}
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=525)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=502)*
 
 
 ### GetInfo {#NetworkDeviceImpl.GetInfo}
@@ -539,7 +539,7 @@ error codes.</p>
         <tr>
             <td><code>buffers</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#TxBuffer'>TxBuffer</a>&gt;:389</code>
+                <code>vector&lt;<a class='link' href='#TxBuffer'>TxBuffer</a>&gt;:481</code>
             </td>
         </tr>
 </table>
@@ -634,7 +634,7 @@ observing stop.</p>
 &lt;EMPTY&gt;
 
 ## NetworkPort {#NetworkPort}
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=240)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=219)*
 
 
 ### GetInfo {#NetworkPort.GetInfo}
@@ -771,7 +771,7 @@ otherwise.</li>
 ## **STRUCTS**
 
 ### BufferMetadata  {#BufferMetadata data-text="BufferMetadata"}
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=141)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=126)*
 <p>Metadata associated with a <a class='link' href='#TxBuffer'>TxBuffer</a> or an <a class='link' href='#RxBuffer'>RxBuffer</a>.</p>
 
 <table>
@@ -782,26 +782,6 @@ otherwise.</li>
                 <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#BasePortId'>BasePortId</a></code>
             </td>
             <td><p>Destination or source port identifier for this buffer.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="BufferMetadata.info">
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#FrameInfo'>FrameInfo</a></code>
-            </td>
-            <td><p>Extra frame metadata information. The type of the
-<a class='link' href='#FrameInfo'>FrameInfo</a> union is defined by the value in <code>info_type</code>.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="BufferMetadata.info_type">
-            <td><code>info_type</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#InfoType'>InfoType</a></code>
-            </td>
-            <td><p>Type of data in <code>info</code>, as defined in
-<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#InfoType'>InfoType</a>.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -867,25 +847,8 @@ memory.</p>
         </tr>
 </table>
 
-### NoInfo  {#NoInfo data-text="NoInfo"}
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=127)*
-<p>No extra frame metadata, <a class='link' href='#FrameInfo.info_type'>FrameInfo.info_type</a> must be
-<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#InfoType.NO_INFO'>InfoType.NO_INFO</a>.</p>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="NoInfo.nothing">
-            <td><code>nothing</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### RxBuffer  {#RxBuffer data-text="RxBuffer"}
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=207)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=186)*
 <p>A buffer containing a single frame received by the device.</p>
 
 <table>
@@ -912,7 +875,7 @@ memory.</p>
 </table>
 
 ### RxBufferPart  {#RxBufferPart data-text="RxBufferPart"}
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=191)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=170)*
 <p>A single contiguous part of an <a class='link' href='#RxBuffer'>RxBuffer</a>, created from an
 <a class='link' href='#RxSpaceBuffer'>RxSpaceBuffer</a>.</p>
 
@@ -953,7 +916,7 @@ space, not an absolute offset in the space's VMO.</p>
 </table>
 
 ### RxSpaceBuffer  {#RxSpaceBuffer data-text="RxSpaceBuffer"}
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=182)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=161)*
 <p>A buffer with allocated space to receive frames in. An <code>RxSpaceBuffer</code> must
 always be returned as an <a class='link' href='#RxBufferPart'>RxBufferPart</a> within an <a class='link' href='#RxBuffer'>RxBuffer</a>.</p>
 
@@ -980,7 +943,7 @@ always be returned as an <a class='link' href='#RxBufferPart'>RxBufferPart</a> w
 </table>
 
 ### TxBuffer  {#TxBuffer data-text="TxBuffer"}
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=161)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=140)*
 <p>A transmit buffer containing a single frame.</p>
 
 <table>
@@ -1037,7 +1000,7 @@ value. The tail bytes are always at the end of the buffer.</p>
 </table>
 
 ### TxResult  {#TxResult data-text="TxResult"}
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=218)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=197)*
 <p>The result of a tx operation, reported to <a class='link' href='#NetworkDeviceIfc'>NetworkDeviceIfc</a> through
 <a class='link' href='#NetworkDeviceIfc.CompleteTx'>NetworkDeviceIfc.CompleteTx</a>.</p>
 
@@ -1083,7 +1046,7 @@ generic <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.net
 ### DeviceImplInfo  {#DeviceImplInfo data-text="DeviceImplInfo"}
 
 
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=416)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=393)*
 <p>Static device information.
 <code>DeviceImplInfo</code> must not change for the entire lifetime of a device.</p>
 
@@ -1286,28 +1249,10 @@ Optional, interpreted as zero if absent.</p>
 </table>
 
 
-## **UNIONS**
-
-### FrameInfo [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FrameInfo data-text="FrameInfo"}
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=135)*
-<p>Extra frame sidecar metadata stored in <a class='link' href='#BufferMetadata'>BufferMetadata</a>.</p>
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="FrameInfo.no_info">
-<td><h3 id="FrameInfo.no_info" class="add-link hide-from-toc">1</h3></td>
-            <td><code>no_info</code></td>
-            <td>
-                <code><a class='link' href='#NoInfo'>NoInfo</a></code>
-            </td>
-            <td><p>No extra frame metadata.</p>
-</td>
-        </tr>
-</table>
-
 
 ## **BITS**
 
-### SupportedMacFilterMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SupportedMacFilterMode data-text="SupportedMacFilterMode"}
+### SupportedMacFilterMode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SupportedMacFilterMode data-text="SupportedMacFilterMode"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.network.driver/network-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-mac.fidl;l=25)*
@@ -1372,25 +1317,25 @@ any multicast frames.</p>
 </td>
         </tr>
         <tr id="MAX_RX_BUFFERS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=314">MAX_RX_BUFFERS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=291">MAX_RX_BUFFERS</a></td>
                 <td>
-                    <code>629</code>
+                    <code>818</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of <code>RxBuffer</code> structs that could be sent in a single FIDL
 message while staying within the maximum message size enforced by the
 bindings.</p>
 <p>At the time of writing, FIDL messages are limited to 65 KiB. In the current
-FIDL wire format, the maximum size of an <code>RxBuffer</code> is 104 bytes, and the
-fixed overhead of the <code>CompleteRx</code> request is 32 bytes (16 for the FIDL
-message header + 16 for the vector), so we selected the maximum N where 32</p>
+FIDL wire format, the size of an <code>RxBuffer</code> is 80 bytes, and the fixed
+overhead of the <code>CompleteRx</code> request is 32 bytes (16 for the FIDL message
+header + 16 for the vector), so we selected the maximum N where 32</p>
 <ul>
-<li>N * 104 &lt;= 65 KiB.</li>
+<li>N * 80 &lt;= 65 KiB.</li>
 </ul>
 </td>
         </tr>
         <tr id="MAX_RX_SPACE_BUFFERS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=520">MAX_RX_SPACE_BUFFERS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=497">MAX_RX_SPACE_BUFFERS</a></td>
                 <td>
                     <code>2047</code>
                 </td>
@@ -1406,23 +1351,23 @@ FIDL message header + 16 for the vector), so we selected the maximum N where
 </td>
         </tr>
         <tr id="MAX_TX_BUFFERS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=509">MAX_TX_BUFFERS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=486">MAX_TX_BUFFERS</a></td>
                 <td>
-                    <code>389</code>
+                    <code>481</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of <code>TxBuffer</code> structs that could be sent in a single FIDL
 message while staying within the maximum message size enforced by the
 bindings.</p>
 <p>At the time of writing, FIDL messages are limited to 65 KiB. In the current
-FIDL wire format, the maximum size of a <code>TxBuffer</code> is 168 bytes, and the
+FIDL wire format, the size of a <code>TxBuffer</code> is 136 bytes, and the
 fixed overhead of the <code>QueueTx</code> request is 32 bytes (16 for the FIDL message
 header + 16 for the vector), so we selected the maximum N where
-32 + N * 168 &lt;= 65 KiB.</p>
+32 + N * 136 &lt;= 65 KiB.</p>
 </td>
         </tr>
         <tr id="MAX_TX_RESULTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=303">MAX_TX_RESULTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=280">MAX_TX_RESULTS</a></td>
                 <td>
                     <code>8188</code>
                 </td>
@@ -1477,11 +1422,11 @@ between interface and implementation.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=655)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=633)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="network_device_impl">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=656">network_device_impl</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=634">network_device_impl</a></td>
             <td>
                 <code>fuchsia.hardware.network.driver/NetworkDeviceImpl</code>
             </td>
