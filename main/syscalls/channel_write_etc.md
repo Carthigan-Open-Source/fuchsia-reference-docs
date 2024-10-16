@@ -35,7 +35,7 @@ bytes and *num_handles* handles to the channel specified by *handle*, but in
 addition it will perform operations for the handles that are being
 transferred with *handles* being an array of `zx_handle_disposition_t`:
 
-```
+```c
 typedef struct zx_handle_disposition {
     zx_handle_op_t operation;
     zx_handle_t handle;

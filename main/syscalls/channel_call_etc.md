@@ -45,7 +45,7 @@ message's transaction id. The arguments that would be supplied to
 `zx_channel_read_etc()` and `zx_channel_write_etc()` are instead specified with
 `zx_channel_call_etc_args_t`:
 
-```
+```c
 typedef struct {
     const void* wr_bytes;
     zx_handle_disposition_t* wr_handles;

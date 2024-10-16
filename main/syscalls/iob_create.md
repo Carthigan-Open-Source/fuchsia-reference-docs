@@ -89,7 +89,7 @@ Specifies a region backed by a private memory object uniquely owned by the IOB.
 This memory object is only accessible through operations on, and mappings of,
 the owning IOB.
 
-```
+```c
 struct zx_iob_region_private_t {
   uint64_t options;
 };

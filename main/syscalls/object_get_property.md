@@ -45,7 +45,7 @@ types/sizes as described below.
 
 Property values have the prefix `ZX_PROP_`, and are defined in
 
-```
+```c
 #include <zircon/syscalls/object.h>
 ```
 

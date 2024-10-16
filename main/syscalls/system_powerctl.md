@@ -63,7 +63,7 @@ Set CPU to power level 1.
 *arg* type: `zx_system_powerctl_arg_t` with only the `x86_power_limit` union
 element considered valid.
 
-```
+```c
 struct {
     uint32_t power_limit;  // PL1 value in milliwatts
     uint32_t time_window;  // PL1 time window in microseconds

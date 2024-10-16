@@ -38,7 +38,7 @@ Both forms of read behave the same except that [`zx_channel_read()`] returns an
 array of raw `zx_handle_t` handle values while `zx_channel_read_etc()` returns
 an array of `zx_handle_info_t` structures of the form:
 
-```
+```c
 typedef struct {
     zx_handle_t handle;     // handle value
     zx_obj_type_t type;     // type of object, see ZX_OBJ_TYPE_

@@ -44,7 +44,7 @@ that is *nanoseconds* nanoseconds from now.
 
 ## EXAMPLES
 
-```
+```c
 // Sleep 50 milliseconds
 zx_instant_mono_t deadline = zx_deadline_after(ZX_MSEC(50));
 zx_nanosleep(deadline);

@@ -33,7 +33,7 @@ until either the *deadline* passes or at least one object referred to in
 asserting at least one of the specified signals, the wait ends immediately with
 `ZX_OK`.
 
-```
+```c
 typedef struct {
     zx_handle_t handle;
     zx_signals_t waitfor;

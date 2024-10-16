@@ -52,7 +52,7 @@ Page requests will be delivered to *port* when certain conditions are met. Those
 *type* set to `ZX_PKT_TYPE_PAGE_REQUEST` and *key* set to the value provided to
 `zx_pager_create_vmo()`. The packet's union is of type `zx_packet_page_request_t`:
 
-```
+```c
 typedef struct zx_packet_page_request {
     uint16_t command;
     uint16_t flags;

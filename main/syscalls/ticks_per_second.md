@@ -49,7 +49,7 @@ second.
 
 ## EXAMPLES
 
-```
+```c
 zx_ticks_t ticks_per_second = zx_ticks_per_second();
 zx_instant_mono_ticks_t ticks_start = zx_ticks_get();
 
@@ -57,7 +57,6 @@ zx_instant_mono_ticks_t ticks_start = zx_ticks_get();
 
 zx_instant_mono_ticks_t ticks_end = zx_ticks_get();
 double elapsed_seconds = (ticks_end - ticks_start) / (double)ticks_per_second;
-
 ```
 
 ## See also

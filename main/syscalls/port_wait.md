@@ -49,7 +49,7 @@ There are two classes of packets: packets queued by userspace with [`zx_port_que
 and packets queued by the kernel when objects a port is registered with change state. In both
 cases the packet is always of type `zx_port_packet_t`:
 
-```
+```c
 struct zx_port_packet_t {
     uint64_t key;
     uint32_t type;
@@ -72,7 +72,7 @@ In the case of packets generated via [`zx_port_queue()`], *type* will be set to
 `zx_port_packet_t` structure. Access to the packet data is provided by the *user* member, with
 type `zx_packet_user_t`:
 
-```
+```c
 typedef union zx_packet_user {
     uint64_t u64[4];
     uint32_t u32[8];

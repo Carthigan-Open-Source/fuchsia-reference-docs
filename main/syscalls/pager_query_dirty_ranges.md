@@ -50,7 +50,6 @@ typedef struct zx_vmo_dirty_range {
   // ZX_VMO_DIRTY_RANGE_IS_ZERO indicates that the range contains all zeros.
   uint64_t options;
 } zx_vmo_dirty_range_t;
-
 ```
 
 *actual* is an optional pointer to return the number of dirty ranges that were written to *buffer*.
@@ -69,7 +68,6 @@ to discover further dirty ranges, until *avail* is zero.
 Sample user code that wants to query all dirty ranges in a VMO might look like this:
 
 ```c
-
   zx_vmo_dirty_range_t ranges[5];
   size_t actual = 0;
   size_t avail = 0;
@@ -94,7 +92,6 @@ Sample user code that wants to query all dirty ranges in a VMO might look like t
     len -= (new_start - start);
     start = new_start;
   }
-
 ```
 
 ## Rights

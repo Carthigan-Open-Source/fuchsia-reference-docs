@@ -24,7 +24,6 @@ Note: Process must use next-vdso.
 
 zx_status_t zx_system_set_processor_power_state(zx_handle_t port,
                                                 const zx_processor_power_state_t* power_state);
-
 ```
 
 ## Description

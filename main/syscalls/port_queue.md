@@ -32,7 +32,7 @@ User packets are drained by [`zx_port_wait()`]. Failure to drain packets in a
 timely fashion can cause excessive kernel memory to be used, which might generate
 an exception. See [ipc limits](/docs/concepts/kernel/ipc_limits.md) for details.
 
-```
+```c
 typedef struct zx_port_packet {
     uint64_t key;
     uint32_t type;
@@ -42,20 +42,18 @@ typedef struct zx_port_packet {
         zx_packet_signal_t signal;
     };
 } zx_port_packet_t;
-
 ```
 
 In *packet* *type* should be `ZX_PKT_TYPE_USER` and only the `user`
 union element is considered valid:
 
-```
+```c
 typedef union zx_packet_user {
     uint64_t u64[4];
     uint32_t u32[8];
     uint16_t u16[16];
     uint8_t   c8[32];
 } zx_packet_user_t;
-
 ```
 
 ## Rights

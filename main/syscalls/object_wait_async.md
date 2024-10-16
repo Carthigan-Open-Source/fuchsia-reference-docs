@@ -83,7 +83,7 @@ terminated, but packets already in the queue are not affected.
 Packets generated via this syscall will have *type* set to `ZX_PKT_TYPE_SIGNAL_ONE`
 and the union is of type `zx_packet_signal_t`:
 
-```
+```c
 typedef struct zx_packet_signal {
     zx_signals_t trigger;
     zx_signals_t observed;
