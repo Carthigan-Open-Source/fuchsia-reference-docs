@@ -25,7 +25,7 @@ operation of radios on the system.</p>
 <p>Clients should take care that their calls to this API arrive in a
 well-defined order. For example, when using Zircon channels as the
 underlying transport, the code below may not behave as intended.</p>
-<pre><code>// DANGER: The service may receive &quot;BB&quot; before &quot;AA&quot;.
+<pre><code class="language-c++">// DANGER: The service may receive &quot;BB&quot; before &quot;AA&quot;.
 service1 = Open(RegulatoryRegionConfigurator);
 service1.SetRegion(&quot;AA&quot;);
 service1.Close();
@@ -35,7 +35,7 @@ service2.Close();
 </code></pre>
 <p>A client can avoid this problem by holding a single channel open to
 the service, for the lifetime of the client.</p>
-<pre><code>// We use a single channel to ensure that calls arrive in a
+<pre><code class="language-c++">// We use a single channel to ensure that calls arrive in a
 // well-defined order.
 service = Open(RegulatoryRegionConfigurator);
 service.SetRegion(&quot;AA&quot;);
