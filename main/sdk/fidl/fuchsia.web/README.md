@@ -1514,7 +1514,7 @@ the acknowledgement callback is invoked.</p>
 &lt;EMPTY&gt;
 
 ### NoArgumentsAction  {#NoArgumentsAction data-text="NoArgumentsAction"}
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=214)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=233)*
 <p>Empty struct used in NavigationDecision for actions that don't hav any arguments.</p>
 
 &lt;EMPTY&gt;
@@ -1620,6 +1620,37 @@ Type: <code>int32</code>
         </tr>
 </table>
 
+### ErrorDetail [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ErrorDetail data-text="ErrorDetail"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=162)*
+<p>Indicates the reason for the error when <code>page_type</code> is set to <a class='link' href='#PageType.ERROR'>PageType.ERROR</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="ErrorDetail.LOAD_FAILED">
+<td><h3 id="ErrorDetail.LOAD_FAILED" class="add-link hide-from-toc">LOAD_FAILED</h3></td>
+            <td><code>0</code></td>
+            <td><p>Page has failed to load. No content is rendered.</p>
+</td>
+        </tr>
+        <tr id="ErrorDetail.EXPLICIT_CONTENT_BLOCKED">
+<td><h3 id="ErrorDetail.EXPLICIT_CONTENT_BLOCKED" class="add-link hide-from-toc">EXPLICIT_CONTENT_BLOCKED</h3></td>
+            <td><code>1</code></td>
+            <td><p>Tried to navigate to a site blocked by the explicit content filter. The corresponding
+error page is rendered, see
+<a class='link' href='#CreateFrameParams.explicit_sites_filter_error_page'>CreateFrameParams.explicit_sites_filter_error_page</a>.</p>
+</td>
+        </tr>
+        <tr id="ErrorDetail.CRASH">
+<td><h3 id="ErrorDetail.CRASH" class="add-link hide-from-toc">CRASH</h3></td>
+            <td><code>2</code></td>
+            <td><p>The renderer process has crashed. No content is rendered.</p>
+</td>
+        </tr>
+</table>
+
 ### FrameError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FrameError data-text="FrameError"}
 Type: <code>int32</code>
 
@@ -1657,7 +1688,7 @@ Type: <code>int32</code>
 ### LoadUrlReason [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LoadUrlReason data-text="LoadUrlReason"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=139)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=143)*
 <p>Characterizes the origin of a <a class='link' href='#NavigationController.LoadUrl'>NavigationController.LoadUrl</a> request.</p>
 
 <table>
@@ -1701,7 +1732,7 @@ Type: <code>int32</code>
 ### PageType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PageType data-text="PageType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=148)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=152)*
 <p>Characterizes the page type in a <a class='link' href='#NavigationState'>NavigationState</a>.</p>
 
 <table>
@@ -1779,7 +1810,7 @@ Type: <code>uint16</code>
 ### ReloadType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ReloadType data-text="ReloadType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=130)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=134)*
 <p>Characterizes the type of reload.</p>
 
 <table>
@@ -2260,7 +2291,7 @@ viewport.</p>
 ### Favicon [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Favicon data-text="Favicon"}
 
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=228)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=247)*
 <p>Used to represent a favicon for a page. An empty table (all fields are unset) is used to indicate
 that the page doesn't have a favicon.</p>
 
@@ -2397,7 +2428,7 @@ size of headers.</p>
 ### NavigationPolicyProviderParams  {#NavigationPolicyProviderParams data-text="NavigationPolicyProviderParams"}
 
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=177)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=196)*
 <p>Used to specify which navigation events should be delegated to <a class='link' href='#NavigationPolicyProvider'>NavigationPolicyProvider</a>.</p>
 
 <table>
@@ -2495,6 +2526,16 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 <code>NavigationEventListener</code> and the favicon has changed.</p>
 </td>
         </tr>
+        <tr id="NavigationState.error_detail">
+<td><h3 id="NavigationState.error_detail" class="add-link hide-from-toc">8</h3></td>
+            <td><code>error_detail</code></td>
+            <td>
+                <code><a class='link' href='#ErrorDetail'>ErrorDetail</a></code>
+            </td>
+            <td><p>Indicates type of the error when <code>page_type</code> is set to <code>ERROR</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### PermissionDescriptor  {#PermissionDescriptor data-text="PermissionDescriptor"}
@@ -2547,7 +2588,7 @@ link was clicked).</p>
 ### RequestedNavigation  {#RequestedNavigation data-text="RequestedNavigation"}
 
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=185)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=204)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3025,7 +3066,7 @@ Requests are allowed by default.</p>
 </table>
 
 ### NavigationDecision [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NavigationDecision data-text="NavigationDecision"}
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=218)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=237)*
 <p>Navigation action that should be taken in response to a navigation request. Returned from
 <a class='link' href='#NavigationPolicyProvider.EvaluateRequestedNavigation'>NavigationPolicyProvider.EvaluateRequestedNavigation</a>.</p>
 <table>
@@ -3311,7 +3352,7 @@ optional features.</p>
 ### NavigationPhase [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NavigationPhase data-text="NavigationPhase"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=161)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=180)*
 <p>Identifies a navigation phase.</p>
 
 <table>
@@ -3409,7 +3450,7 @@ yet, so it is not too late to cancel it.</p>
             <td></td>
         </tr>
         <tr id="NavigationId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=158">NavigationId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=177">NavigationId</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>Unique identifier of a navigation. Can be used to correlate different phases for the
