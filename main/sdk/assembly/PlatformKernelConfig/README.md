@@ -10,6 +10,12 @@ Platform configuration options for the kernel area.
             <td></td>
             <td>\[object]</td>
         </tr>
+        <tr id="memory_limit_mb">
+            <td><code>memory_limit_mb</code></td>
+            <td><code>uint64</code></td>
+            <td></td>
+            <td></td>
+        </tr>
         <tr id="memory_compression">
             <td><code>memory_compression</code></td>
             <td><code>bool</code></td>
