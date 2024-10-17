@@ -1597,7 +1597,7 @@ Type: <code>uint32</code>
             <td><code>3</code></td>
             <td><p>The Capability is invalid.</p>
 <p>Capabilities must be created by sandbox, via
-<code>fuchsia.component.sandbox.Factory</code> or returned from other
+<code>fuchsia.component.sandbox/CapabilityStore</code> or returned from other
 Component Framework APIs.</p>
 </td>
         </tr>
