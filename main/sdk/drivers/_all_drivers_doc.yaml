@@ -2574,6 +2574,26 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: fail-to-start
+  path: //src/devices/tests/v2/replace-failed-driver
+  short_description: Driver Framework fail-to-start driver integration test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: fail-to-start-replacement
+  path: //src/devices/tests/v2/replace-failed-driver
+  short_description: Driver Framework fail-to-start driver integration test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: crasher
   path: //src/devices/tests/v2/restart-on-crash/driver
   short_description: Driver Framework restart on crash integration test driver
