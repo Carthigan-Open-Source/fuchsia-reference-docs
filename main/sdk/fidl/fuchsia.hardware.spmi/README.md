@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Debug {#Debug}
-*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=83)*
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=120)*
 
 
 ### ConnectTarget {#Debug.ConnectTarget}
@@ -77,10 +77,49 @@ when attempting to access the client.</p>
 </table>
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=36)*
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=52)*
 <p>Each instance of <code>Device</code> represents a target/secondary SPMI device on a SPMI bus.
 To support multiple SPMI devices, multiple nodes must be instantiated.</p>
 
+
+### CancelWatchControllerWriteCommands {#Device.CancelWatchControllerWriteCommands}
+
+<p>Cancels an pending call to <code>WatchControllerWriteCommands</code>. <code>address</code> and <code>size</code> must
+exactly match a previous call to <code>WatchControllerWriteCommands()</code>, otherwise <code>NOT_FOUND</code>
+is returned.</p>
+
+
+
+#### Request {#Device.CancelWatchControllerWriteCommands_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>address</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>size</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Device.CancelWatchControllerWriteCommands_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_CancelWatchControllerWriteCommands_Result'>Device_CancelWatchControllerWriteCommands_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ### ExtendedRegisterReadLong {#Device.ExtendedRegisterReadLong}
 
@@ -183,16 +222,63 @@ When this command is successful, <code>data</code> will be written to <code>addr
         </tr>
 </table>
 
+### WatchControllerWriteCommands {#Device.WatchControllerWriteCommands}
+
+<p>Hanging-get method to receive controller write commands from the device. <code>address</code> and
+<code>size</code> specify the register range to monitor for commands. Multiple overlapping calls to
+this method are not allowed.
+Returns <code>INVALID_ARGS</code> if <code>address</code> or <code>size</code> are invalid, or <code>BAD_STATE</code> if another call
+is pending for this register range. Returns <code>CANCELED</code> if
+<code>CancelWatchControllerWriteCommands()</code> was called for this register range.</p>
+
+
+
+#### Request {#Device.WatchControllerWriteCommands_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>address</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>size</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Device.WatchControllerWriteCommands_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_WatchControllerWriteCommands_Result'>Device_WatchControllerWriteCommands_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
 ### Debug_ConnectTarget_Response  {#Debug_ConnectTarget_Response data-text="Debug_ConnectTarget_Response"}
-*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=93)*
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=130)*
+
+&lt;EMPTY&gt;
+
+### Device_CancelWatchControllerWriteCommands_Response  {#Device_CancelWatchControllerWriteCommands_Response data-text="Device_CancelWatchControllerWriteCommands_Response"}
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=105)*
 
 &lt;EMPTY&gt;
 
 ### Device_ExtendedRegisterReadLong_Response  {#Device_ExtendedRegisterReadLong_Response data-text="Device_ExtendedRegisterReadLong_Response"}
-*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=43)*
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=59)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -207,9 +293,48 @@ When this command is successful, <code>data</code> will be written to <code>addr
 </table>
 
 ### Device_ExtendedRegisterWriteLong_Response  {#Device_ExtendedRegisterWriteLong_Response data-text="Device_ExtendedRegisterWriteLong_Response"}
-*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=53)*
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=69)*
 
 &lt;EMPTY&gt;
+
+### Device_WatchControllerWriteCommands_Response  {#Device_WatchControllerWriteCommands_Response data-text="Device_WatchControllerWriteCommands_Response"}
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=95)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Device_WatchControllerWriteCommands_Response.writes">
+            <td><code>writes</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Register8'>Register8</a>&gt;:256</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Register8  {#Register8 data-text="Register8"}
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=44)*
+<p>A single register read from or written to with an SPMI command that uses an 8-bit address.</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Register8.address">
+            <td><code>address</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="Register8.data">
+            <td><code>data</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 
 ## **ENUMS**
@@ -217,7 +342,7 @@ When this command is successful, <code>data</code> will be written to <code>addr
 ### DriverError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DriverError data-text="DriverError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=14)*
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=18)*
 <p>Errors that this driver may return.</p>
 
 <table>
@@ -252,6 +377,18 @@ precondition of the operation is not satisfied.</p>
             <td><code>5</code></td>
             <td><p>The device returned a NACK (negative Acknowledgment).
 The client may retry the operation after a NACK was sent for instance due to a parity error.</p>
+</td>
+        </tr>
+        <tr id="DriverError.CANCELED">
+<td><h3 id="DriverError.CANCELED" class="add-link hide-from-toc">CANCELED</h3></td>
+            <td><code>6</code></td>
+            <td><p>The hanging-get method was canceled.</p>
+</td>
+        </tr>
+        <tr id="DriverError.NOT_FOUND">
+<td><h3 id="DriverError.NOT_FOUND" class="add-link hide-from-toc">NOT_FOUND</h3></td>
+            <td><code>7</code></td>
+            <td><p>No pending hanging-get method was found for the given arguments.</p>
 </td>
         </tr>
 </table>
@@ -290,7 +427,7 @@ The client may retry the operation after a NACK was sent for instance due to a p
 ### DebugGetControllerPropertiesResponse  {#DebugGetControllerPropertiesResponse data-text="DebugGetControllerPropertiesResponse"}
 
 
-*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=96)*
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=133)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -310,7 +447,7 @@ unknown. If included, this string must be non-empty.</p>
 ### Device_GetProperties_Response  {#Device_GetProperties_Response data-text="Device_GetProperties_Response"}
 
 
-*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=56)*
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=72)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -416,7 +553,7 @@ If included, this string must be non-empty.</p>
 ## **UNIONS**
 
 ### Debug_ConnectTarget_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Debug_ConnectTarget_Result data-text="Debug_ConnectTarget_Result"}
-*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=93)*
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=130)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Debug_ConnectTarget_Result.response">
@@ -437,8 +574,38 @@ If included, this string must be non-empty.</p>
         </tr>
 </table>
 
+### Device_CancelWatchControllerWriteCommands_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_CancelWatchControllerWriteCommands_Result data-text="Device_CancelWatchControllerWriteCommands_Result"}
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=105)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_CancelWatchControllerWriteCommands_Result.response">
+<td><h3 id="Device_CancelWatchControllerWriteCommands_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_CancelWatchControllerWriteCommands_Response'>Device_CancelWatchControllerWriteCommands_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_CancelWatchControllerWriteCommands_Result.err">
+<td><h3 id="Device_CancelWatchControllerWriteCommands_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DriverError'>DriverError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_CancelWatchControllerWriteCommands_Result.framework_err">
+<td><h3 id="Device_CancelWatchControllerWriteCommands_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Device_ExtendedRegisterReadLong_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_ExtendedRegisterReadLong_Result data-text="Device_ExtendedRegisterReadLong_Result"}
-*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=43)*
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=59)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_ExtendedRegisterReadLong_Result.response">
@@ -468,7 +635,7 @@ If included, this string must be non-empty.</p>
 </table>
 
 ### Device_ExtendedRegisterWriteLong_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_ExtendedRegisterWriteLong_Result data-text="Device_ExtendedRegisterWriteLong_Result"}
-*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=53)*
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=69)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_ExtendedRegisterWriteLong_Result.response">
@@ -498,7 +665,7 @@ If included, this string must be non-empty.</p>
 </table>
 
 ### Device_GetProperties_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetProperties_Result data-text="Device_GetProperties_Result"}
-*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=56)*
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=72)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetProperties_Result.response">
@@ -511,6 +678,36 @@ If included, this string must be non-empty.</p>
         </tr>
         <tr id="Device_GetProperties_Result.framework_err">
 <td><h3 id="Device_GetProperties_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Device_WatchControllerWriteCommands_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_WatchControllerWriteCommands_Result data-text="Device_WatchControllerWriteCommands_Result"}
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=95)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_WatchControllerWriteCommands_Result.response">
+<td><h3 id="Device_WatchControllerWriteCommands_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_WatchControllerWriteCommands_Response'>Device_WatchControllerWriteCommands_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_WatchControllerWriteCommands_Result.err">
+<td><h3 id="Device_WatchControllerWriteCommands_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DriverError'>DriverError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_WatchControllerWriteCommands_Result.framework_err">
+<td><h3 id="Device_WatchControllerWriteCommands_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
@@ -532,6 +729,16 @@ If included, this string must be non-empty.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p><code>ControllerInfo</code> is passed to SPMI controller drivers via metadata.</p>
+</td>
+        </tr>
+        <tr id="MAX_CONTROLLER_WRITE_COMMANDS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=15">MAX_CONTROLLER_WRITE_COMMANDS</a></td>
+                <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>An arbitrary limit on the number of register writes that can be returned to
+<code>WatchControllerWriteCommands()</code>.</p>
 </td>
         </tr>
         <tr id="MAX_EXTENDED_LONG_TRANSFER_SIZE">
@@ -574,11 +781,11 @@ If included, this string must be non-empty.</p>
 
 ### DebugService {#DebugService data-text="DebugService"}
 
-*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=107)*
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=144)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=108">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=145">device</a></td>
             <td>
                 <code>fuchsia.hardware.spmi/Debug</code>
             </td>
@@ -587,11 +794,11 @@ If included, this string must be non-empty.</p>
 </table>
 ### SubTargetService {#SubTargetService data-text="SubTargetService"}
 
-*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=79)*
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=116)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=80">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=117">device</a></td>
             <td>
                 <code>fuchsia.hardware.spmi/Device</code>
             </td>
@@ -600,11 +807,11 @@ If included, this string must be non-empty.</p>
 </table>
 ### TargetService {#TargetService data-text="TargetService"}
 
-*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=73)*
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=110)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=74">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=111">device</a></td>
             <td>
                 <code>fuchsia.hardware.spmi/Device</code>
             </td>
