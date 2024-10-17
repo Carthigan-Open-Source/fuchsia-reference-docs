@@ -357,11 +357,11 @@ fewer) remain in the buffer collection.</p>
 <p><a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection.AttachLifetimeTracking'>BufferCollection.AttachLifetimeTracking</a> allows a
 client to wait until an old buffer collection is fully or mostly
 deallocated before attempting allocation of a new buffer collection. The
-eventpair is only signalled when the other buffers have been fully
-deallocated (not just un-referenced by clients, but all the memory
-consumed by those buffers has been fully reclaimed/recycled), or when
-allocation or logical allocation fails for the tree or subtree including
-this <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection'>BufferCollection</a>.</p>
+eventpair is only signalled when the buffers of this collection have
+been fully deallocated (not just un-referenced by clients, but all the
+memory consumed by those buffers has been fully reclaimed/recycled), or
+when allocation or logical allocation fails for the tree or subtree
+including this <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection'>BufferCollection</a>.</p>
 <p>The eventpair won't be signalled until allocation or logical allocation
 has completed; until then, the collection's current buffer count is
 ignored.</p>
@@ -375,24 +375,42 @@ allocated buffers, and this asynchronous cleanup cannot occur until all
 holders of VMO handles to the buffers have closed those VMO handles.
 Therefore, clients should take care not to become blocked forever
 waiting for <code>ZX_EVENTPAIR_PEER_CLOSED</code> to be signalled if any of the
-participants using the logical buffer collection are less trusted or
-less reliable. Failure to allocate a new/replacement buffer collection
-is much better than getting stuck forever.</p>
-<p>This mechanism is meant to be compatible with other protocols with a
-similar <code>AttachLifetimeTracking</code> message; duplicates of the same
+participants using the logical buffer collection (including the waiter
+itself) are less trusted, less reliable, or potentially blocked by the
+wait itself. Waiting asynchronously is recommended. Setting a deadline
+for the client wait may be prudent, depending on details of how the
+collection and/or its VMOs are used or shared. Failure to allocate a
+new/replacement buffer collection is better than getting stuck forever.</p>
+<p>The sysmem server itself intentionally does not perform any waiting on
+already-failed collections' VMOs to finish cleaning up before attempting
+a new allocation, and the sysmem server intentionally doesn't retry
+allocation if a new allocation fails due to out of memory, even if that
+failure is potentially due to continued existence of an old collection's
+VMOs. This <code>AttachLifetimeTracking</code> message is how an initiator can
+mitigate too much overlap of old VMO lifetimes with new VMO lifetimes,
+as long as the waiting client is careful to not create a deadlock.</p>
+<p>Continued existence of old collections that are still cleaning up is not
+the only reason that a new allocation may fail due to insufficient
+memory, even if the new allocation is allocating physically contiguous
+buffers. Overall system memory pressure can also be the cause of failure
+to allocate a new collection. See also
+<a class='link' href='../fuchsia.memorypressure/'>fuchsia.memorypressure</a>/<a class='link' href='../fuchsia.memorypressure/#Provider'>Provider</a>.</p>
+<p><code>AttachLifetimeTracking</code> is meant to be compatible with other protocols
+with a similar <code>AttachLifetimeTracking</code> message; duplicates of the same
 <code>eventpair</code> handle (server end) can be sent via more than one
 <code>AttachLifetimeTracking</code> message to different protocols, and the
 <code>ZX_EVENTPAIR_PEER_CLOSED</code> will be signalled for the client end when all
 the conditions are met (all holders of duplicates have closed their
 server end handle(s)). Also, thanks to how eventpair endponts work, the
-client end can be duplicated without preventing the
+client end can (also) be duplicated without preventing the
 <code>ZX_EVENTPAIR_PEER_CLOSED</code> signal.</p>
-<p>The server intentionally doesn't &quot;trust&quot; any signals on the
+<p>The server intentionally doesn't &quot;trust&quot; any signals set on the
 <code>server_end</code>. This mechanism intentionally uses only
-<code>ZX_EVENTPAIR_PEER_CLOSED</code> which can't be set &quot;early&quot;, and is only set
-when all handles to the server end eventpair are closed. No meaning is
-associated with any of the other signals, and clients should ignore any
-other signal bits on either end of the <code>eventpair</code>.</p>
+<code>ZX_EVENTPAIR_PEER_CLOSED</code> set on the client end, which can't be set
+&quot;early&quot;, and is only set when all handles to the server end eventpair
+are closed. No meaning is associated with any of the other signals, and
+clients should ignore any other signal bits on either end of the
+<code>eventpair</code>.</p>
 <p>The <code>server_end</code> may lack <code>ZX_RIGHT_SIGNAL</code> or <code>ZX_RIGHT_SIGNAL_PEER</code>,
 but must have <code>ZX_RIGHT_DUPLICATE</code> (and must have <code>ZX_RIGHT_TRANSFER</code> to
 transfer without causing <code>BufferCollection</code> channel failure).</p>
@@ -2085,7 +2103,7 @@ the sync step and can create multiple tokens at once.</p>
 </table>
 
 ## BufferCollectionTokenGroup {#BufferCollectionTokenGroup}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1086)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1106)*
 <p>The sysmem implementation is consistent with a logical / conceptual model of
 allocation / logical allocation as follows:</p>
 <p>As usual, a logical allocation considers either the root and all nodes with
@@ -4211,7 +4229,7 @@ duplicate via this field.</p>
 ### BufferCollectionAttachLifetimeTrackingRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionAttachLifetimeTrackingRequest data-text="BufferCollectionAttachLifetimeTrackingRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=990)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1010)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4577,7 +4595,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferCollectionTokenGroupCreateChildRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenGroupCreateChildRequest data-text="BufferCollectionTokenGroupCreateChildRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1114)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1134)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4604,7 +4622,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferCollectionTokenGroupCreateChildrenSyncRequest  {#BufferCollectionTokenGroupCreateChildrenSyncRequest data-text="BufferCollectionTokenGroupCreateChildrenSyncRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1152)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1172)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4621,7 +4639,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferCollectionTokenGroup_CreateChildrenSync_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenGroup_CreateChildrenSync_Response data-text="BufferCollectionTokenGroup_CreateChildrenSync_Response"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1154)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1174)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6325,7 +6343,7 @@ that case sysmem will eventually complain loudly via syslog (currently
 </table>
 
 ### BufferCollectionTokenGroup_CreateChildrenSync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenGroup_CreateChildrenSync_Result data-text="BufferCollectionTokenGroup_CreateChildrenSync_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1154)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1174)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BufferCollectionTokenGroup_CreateChildrenSync_Result.response">
