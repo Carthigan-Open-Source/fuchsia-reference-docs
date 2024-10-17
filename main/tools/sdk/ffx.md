@@ -5572,7 +5572,7 @@ Prints the inspect hierarchies that match the given selectors.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx inspect show [--manifest <manifest>] [--accessor <accessor>] [selectors...]
+Usage:  ffx inspect show [--manifest <manifest>] [--accessor <accessor>] [--name <name>] [selectors...]
 
 ```
 
@@ -5581,6 +5581,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--manifest</nobr> | the name of the manifest file that we are interested in. If this is provided, the output will only contain monikers for components whose url contains the provided name.
 | <nobr>--accessor</nobr> | A string specifying what `fuchsia.diagnostics.ArchiveAccessor` to connect to. The selector will be in the form of: <moniker>:<directory>:fuchsia.diagnostics.ArchiveAccessorName Typically this is the output of `iquery list-accessors`. For example: `bootstrap/archivist:expose:fuchsia.diagnostics.FeedbackArchiveAccessor` means that the command will connect to the `FeedbackArchiveAccecssor` exposed by `bootstrap/archivist`.
+| <nobr>--name</nobr> | specifies a tree published by a component by name. If a selector is also provided, the specified name will be added to the selector.
 
 
 
