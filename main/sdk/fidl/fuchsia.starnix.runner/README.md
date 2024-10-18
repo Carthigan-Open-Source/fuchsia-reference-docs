@@ -136,7 +136,7 @@ encountered when suspending the container's processes.</p>
 ### SuspendError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SuspendError data-text="SuspendError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=60)*
+*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=63)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -197,6 +197,15 @@ Type: <code>uint32</code>
             </td>
             <td><p>The event that will be signaled when a message appears on <code>container_channel</code> while the
 container is suspended.</p>
+</td>
+        </tr>
+        <tr id="ManagerProxyWakeChannelRequest.name">
+<td><h3 id="ManagerProxyWakeChannelRequest.name" class="add-link hide-from-toc">5</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string:32</code>
+            </td>
+            <td><p>The name of the proxy, used for debugging purposes.</p>
 </td>
         </tr>
 </table>
