@@ -8,100 +8,13 @@
 
 ## **PROTOCOLS**
 
-## Device {#Device}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=148)*
-
-
-### OpenSession {#Device.OpenSession}
-
-<p>Opens a new session on the device.</p>
-<p>At most one session is permitted at one time; the server end will be
-closed with <code>ZX_ERR_ALREADY_BOUND</code> if a session already exists.</p>
-
-
-
-#### Request {#Device.OpenSession_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>session</code></td>
-            <td>
-                <code>server_end:<a class='link' href='#Gpio'>Gpio</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ## Gpio {#Gpio}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=48)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=32)*
 <p>Common error codes:</p>
 <ul>
 <li><code>ZX_ERR_NOT_SUPPORTED</code>: The requested operation is not supported by this controller.</li>
 </ul>
 
-
-### ConfigIn {#Gpio.ConfigIn}
-
-<p>Configures a GPIO for input.</p>
-
-
-
-#### Request {#Gpio.ConfigIn_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#GpioFlags'>GpioFlags</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Gpio.ConfigIn_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#Gpio_ConfigIn_Result'>Gpio_ConfigIn_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### ConfigOut {#Gpio.ConfigOut}
-
-<p>Configures a GPIO for output.</p>
-
-
-
-#### Request {#Gpio.ConfigOut_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>initial_value</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Gpio.ConfigOut_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#Gpio_ConfigOut_Result'>Gpio_ConfigOut_Result</a></code>
-            </td>
-        </tr>
-</table>
 
 ### ConfigureInterrupt {#Gpio.ConfigureInterrupt}
 
@@ -138,34 +51,14 @@ another client has the interrupt.</p>
         </tr>
 </table>
 
-### GetDriveStrength {#Gpio.GetDriveStrength}
-
-<p>Gets the configured drive strength of the GPIO in microamps (ua).</p>
-
-
-
-#### Request {#Gpio.GetDriveStrength_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Gpio.GetDriveStrength_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#Gpio_GetDriveStrength_Result'>Gpio_GetDriveStrength_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### GetInterrupt {#Gpio.GetInterrupt}
 
-<p>Gets an interrupt object pertaining to a particular GPIO pin. <code>flags</code>
-is passed as the <code>options</code> parameter when
-<a href="https://fuchsia.dev/fuchsia-src/reference/syscalls/interrupt_create">creating the interrupt</a>.</p>
+<p>Gets an interrupt object pertaining to a particular GPIO pin. Only one interrupt may
+be outstanding per pin, and it must be released by calling <code>ReleaseInterrupt()</code> before the
+next call to <code>GetInterrupt()</code> will succeed.</p>
+<p>Returns <code>ZX_ERR_ALREADY_EXISTS</code> if <code>GetInterrupt()</code> has already been called without a
+subsequent call to <code>ReleaseInterrupt()</code>, <code>ZX_ERR_INVALID_ARGS</code> if <code>options</code> is invalid, or
+<code>ZX_ERR_ACCESS_DENIED</code> if another client has the interrupt.</p>
 
 
 
@@ -174,9 +67,9 @@ is passed as the <code>options</code> parameter when
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>flags</code></td>
+            <td><code>options</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#InterruptOptions'>InterruptOptions</a></code>
             </td>
         </tr>
 </table>
@@ -196,12 +89,6 @@ is passed as the <code>options</code> parameter when
 
 ### GetInterrupt2 {#Gpio.GetInterrupt2}
 
-<p>Gets an interrupt object pertaining to a particular GPIO pin. Only one interrupt may
-be outstanding per pin, and it must be released by calling <code>ReleaseInterrupt()</code> before the
-next call to <code>GetInterrupt()</code> will succeed.</p>
-<p>Returns <code>ZX_ERR_ALREADY_EXISTS</code> if <code>GetInterrupt()</code> has already been called without a
-subsequent call to <code>ReleaseInterrupt()</code>, <code>ZX_ERR_INVALID_ARGS</code> if <code>options</code> is invalid, or
-<code>ZX_ERR_ACCESS_DENIED</code> if another client has the interrupt.</p>
 
 
 
@@ -226,52 +113,6 @@ subsequent call to <code>ReleaseInterrupt()</code>, <code>ZX_ERR_INVALID_ARGS</c
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Gpio_GetInterrupt2_Result'>Gpio_GetInterrupt2_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetName {#Gpio.GetName}
-
-<p>Get the name of a GPIO.</p>
-
-
-
-#### Request {#Gpio.GetName_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Gpio.GetName_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#Gpio_GetName_Result'>Gpio_GetName_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetPin {#Gpio.GetPin}
-
-<p>Get the pin of a GPIO</p>
-
-
-
-#### Request {#Gpio.GetPin_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Gpio.GetPin_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#Gpio_GetPin_Result'>Gpio_GetPin_Result</a></code>
             </td>
         </tr>
 </table>
@@ -328,38 +169,6 @@ the interrupt.</p>
         </tr>
 </table>
 
-### SetAltFunction {#Gpio.SetAltFunction}
-
-<p>Configures the GPIO pin for an alternate function (I2C, SPI, etc)
-the interpretation of &quot;function&quot; is platform dependent.</p>
-
-
-
-#### Request {#Gpio.SetAltFunction_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>function</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Gpio.SetAltFunction_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#Gpio_SetAltFunction_Result'>Gpio_SetAltFunction_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### SetBufferMode {#Gpio.SetBufferMode}
 
 <p>Configures the output buffer as per <code>mode</code>.</p>
@@ -387,39 +196,6 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Gpio_SetBufferMode_Result'>Gpio_SetBufferMode_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### SetDriveStrength {#Gpio.SetDriveStrength}
-
-<p>Sets the drive strength of the GPIO.
-actual_ds_ua is always &gt;= ds_ua. If ds_ua is larger than max value, the drive strength will be set to the max value.
-Return error if unable to set drive strength. actual_ds_ua is not set in this case.</p>
-
-
-
-#### Request {#Gpio.SetDriveStrength_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>ds_ua</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Gpio.SetDriveStrength_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#Gpio_SetDriveStrength_Result'>Gpio_SetDriveStrength_Result</a></code>
             </td>
         </tr>
 </table>
@@ -458,38 +234,13 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 
 ## **STRUCTS**
 
-### Gpio_ConfigIn_Response  {#Gpio_ConfigIn_Response data-text="Gpio_ConfigIn_Response"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=62)*
-
-&lt;EMPTY&gt;
-
-### Gpio_ConfigOut_Response  {#Gpio_ConfigOut_Response data-text="Gpio_ConfigOut_Response"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=67)*
-
-&lt;EMPTY&gt;
-
 ### Gpio_ConfigureInterrupt_Response  {#Gpio_ConfigureInterrupt_Response data-text="Gpio_ConfigureInterrupt_Response"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=136)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=77)*
 
 &lt;EMPTY&gt;
-
-### Gpio_GetDriveStrength_Response  {#Gpio_GetDriveStrength_Response data-text="Gpio_GetDriveStrength_Response"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=101)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Gpio_GetDriveStrength_Response.result_ua">
-            <td><code>result_ua</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### Gpio_GetInterrupt2_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Gpio_GetInterrupt2_Response data-text="Gpio_GetInterrupt2_Response"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=115)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=65)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -504,12 +255,12 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 </table>
 
 ### Gpio_GetInterrupt_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Gpio_GetInterrupt_Response data-text="Gpio_GetInterrupt_Response"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=124)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=58)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Gpio_GetInterrupt_Response.irq">
-            <td><code>irq</code></td>
+        <tr id="Gpio_GetInterrupt_Response.interrupt">
+            <td><code>interrupt</code></td>
             <td>
                 <code>handle&lt;interrupt&gt;</code>
             </td>
@@ -518,38 +269,8 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
         </tr>
 </table>
 
-### Gpio_GetName_Response  {#Gpio_GetName_Response data-text="Gpio_GetName_Response"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=55)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Gpio_GetName_Response.name">
-            <td><code>name</code></td>
-            <td>
-                <code>string:256</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Gpio_GetPin_Response  {#Gpio_GetPin_Response data-text="Gpio_GetPin_Response"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=50)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Gpio_GetPin_Response.pin">
-            <td><code>pin</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Gpio_Read_Response  {#Gpio_Read_Response data-text="Gpio_Read_Response"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=77)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=35)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -564,37 +285,17 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 </table>
 
 ### Gpio_ReleaseInterrupt_Response  {#Gpio_ReleaseInterrupt_Response data-text="Gpio_ReleaseInterrupt_Response"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=145)*
-
-&lt;EMPTY&gt;
-
-### Gpio_SetAltFunction_Response  {#Gpio_SetAltFunction_Response data-text="Gpio_SetAltFunction_Response"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=73)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=86)*
 
 &lt;EMPTY&gt;
 
 ### Gpio_SetBufferMode_Response  {#Gpio_SetBufferMode_Response data-text="Gpio_SetBufferMode_Response"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=84)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=42)*
 
 &lt;EMPTY&gt;
 
-### Gpio_SetDriveStrength_Response  {#Gpio_SetDriveStrength_Response data-text="Gpio_SetDriveStrength_Response"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=96)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Gpio_SetDriveStrength_Response.actual_ds_ua">
-            <td><code>actual_ds_ua</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Gpio_Write_Response  {#Gpio_Write_Response data-text="Gpio_Write_Response"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=89)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=47)*
 
 &lt;EMPTY&gt;
 
@@ -604,7 +305,7 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 ### BufferMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BufferMode data-text="BufferMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=26)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=10)*
 <p>Whether to drive the GPIO to a high or low voltage, or disable the output buffer.</p>
 
 <table>
@@ -626,55 +327,10 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### GpioFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GpioFlags data-text="GpioFlags"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=13)*
-<p>Flags for <code>ConfigIn</code>.</p>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="GpioFlags.PULL_DOWN">
-<td><h3 id="GpioFlags.PULL_DOWN" class="add-link hide-from-toc">PULL_DOWN</h3></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr>
-        <tr id="GpioFlags.PULL_UP">
-<td><h3 id="GpioFlags.PULL_UP" class="add-link hide-from-toc">PULL_UP</h3></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr>
-        <tr id="GpioFlags.NO_PULL">
-<td><h3 id="GpioFlags.NO_PULL" class="add-link hide-from-toc">NO_PULL</h3></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr>
-</table>
-
-### GpioPolarity [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GpioPolarity data-text="GpioPolarity"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=20)*
-<p>Values for <code>SetPolarity</code>.</p>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="GpioPolarity.LOW">
-<td><h3 id="GpioPolarity.LOW" class="add-link hide-from-toc">LOW</h3></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr>
-        <tr id="GpioPolarity.HIGH">
-<td><h3 id="GpioPolarity.HIGH" class="add-link hide-from-toc">HIGH</h3></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr>
-</table>
-
 ### InterruptMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InterruptMode data-text="InterruptMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=34)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=18)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -711,7 +367,7 @@ Type: <code>uint32</code>
 ### InterruptConfiguration  {#InterruptConfiguration data-text="InterruptConfiguration"}
 
 
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=42)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=26)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -728,52 +384,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Gpio_ConfigIn_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Gpio_ConfigIn_Result data-text="Gpio_ConfigIn_Result"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=62)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Gpio_ConfigIn_Result.response">
-<td><h3 id="Gpio_ConfigIn_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Gpio_ConfigIn_Response'>Gpio_ConfigIn_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Gpio_ConfigIn_Result.err">
-<td><h3 id="Gpio_ConfigIn_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### Gpio_ConfigOut_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Gpio_ConfigOut_Result data-text="Gpio_ConfigOut_Result"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=67)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Gpio_ConfigOut_Result.response">
-<td><h3 id="Gpio_ConfigOut_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Gpio_ConfigOut_Response'>Gpio_ConfigOut_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Gpio_ConfigOut_Result.err">
-<td><h3 id="Gpio_ConfigOut_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### Gpio_ConfigureInterrupt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Gpio_ConfigureInterrupt_Result data-text="Gpio_ConfigureInterrupt_Result"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=136)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=77)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Gpio_ConfigureInterrupt_Result.response">
@@ -794,30 +406,8 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### Gpio_GetDriveStrength_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Gpio_GetDriveStrength_Result data-text="Gpio_GetDriveStrength_Result"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=101)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Gpio_GetDriveStrength_Result.response">
-<td><h3 id="Gpio_GetDriveStrength_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Gpio_GetDriveStrength_Response'>Gpio_GetDriveStrength_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Gpio_GetDriveStrength_Result.err">
-<td><h3 id="Gpio_GetDriveStrength_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### Gpio_GetInterrupt2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Gpio_GetInterrupt2_Result data-text="Gpio_GetInterrupt2_Result"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=115)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=65)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Gpio_GetInterrupt2_Result.response">
@@ -839,7 +429,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Gpio_GetInterrupt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Gpio_GetInterrupt_Result data-text="Gpio_GetInterrupt_Result"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=124)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=58)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Gpio_GetInterrupt_Result.response">
@@ -860,52 +450,8 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### Gpio_GetName_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Gpio_GetName_Result data-text="Gpio_GetName_Result"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=55)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Gpio_GetName_Result.response">
-<td><h3 id="Gpio_GetName_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Gpio_GetName_Response'>Gpio_GetName_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Gpio_GetName_Result.err">
-<td><h3 id="Gpio_GetName_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### Gpio_GetPin_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Gpio_GetPin_Result data-text="Gpio_GetPin_Result"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=50)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Gpio_GetPin_Result.response">
-<td><h3 id="Gpio_GetPin_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Gpio_GetPin_Response'>Gpio_GetPin_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Gpio_GetPin_Result.err">
-<td><h3 id="Gpio_GetPin_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### Gpio_Read_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Gpio_Read_Result data-text="Gpio_Read_Result"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=77)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=35)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Gpio_Read_Result.response">
@@ -927,7 +473,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Gpio_ReleaseInterrupt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Gpio_ReleaseInterrupt_Result data-text="Gpio_ReleaseInterrupt_Result"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=145)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=86)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Gpio_ReleaseInterrupt_Result.response">
@@ -948,30 +494,8 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### Gpio_SetAltFunction_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Gpio_SetAltFunction_Result data-text="Gpio_SetAltFunction_Result"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=73)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Gpio_SetAltFunction_Result.response">
-<td><h3 id="Gpio_SetAltFunction_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Gpio_SetAltFunction_Response'>Gpio_SetAltFunction_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Gpio_SetAltFunction_Result.err">
-<td><h3 id="Gpio_SetAltFunction_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### Gpio_SetBufferMode_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Gpio_SetBufferMode_Result data-text="Gpio_SetBufferMode_Result"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=84)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=42)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Gpio_SetBufferMode_Result.response">
@@ -992,30 +516,8 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### Gpio_SetDriveStrength_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Gpio_SetDriveStrength_Result data-text="Gpio_SetDriveStrength_Result"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=96)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Gpio_SetDriveStrength_Result.response">
-<td><h3 id="Gpio_SetDriveStrength_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Gpio_SetDriveStrength_Response'>Gpio_SetDriveStrength_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Gpio_SetDriveStrength_Result.err">
-<td><h3 id="Gpio_SetDriveStrength_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### Gpio_Write_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Gpio_Write_Result data-text="Gpio_Write_Result"}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=89)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=47)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Gpio_Write_Result.response">
@@ -1042,37 +544,23 @@ Type: <code>uint32</code>
 ### InterruptOptions [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InterruptOptions data-text="InterruptOptions"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=32)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=16)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
 </table>
 
 
-## **CONSTANTS**
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
-        <tr id="MAX_GPIO_NAME_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=10">MAX_GPIO_NAME_LEN</a></td>
-                <td>
-                    <code>256</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Maximum length of the GPIO name.</p>
-</td>
-        </tr>
-</table>
 
 ## **SERVICES**
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=158)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=89)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=159">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=90">device</a></td>
             <td>
                 <code>fuchsia.hardware.gpio/Gpio</code>
             </td>
