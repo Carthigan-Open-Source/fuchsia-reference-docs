@@ -949,10 +949,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.wm/index">fuchsia.wm</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="zx/index">zx</a></td>
     <td></td>
 </tr>
