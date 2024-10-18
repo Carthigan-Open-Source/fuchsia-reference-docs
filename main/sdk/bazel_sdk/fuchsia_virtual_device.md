@@ -22,4 +22,6 @@ Creates a fuchsia virtual device for running in an emulator.
 | storage_unit | Unit for storage of the virtual device (e.g. megabytes, gigabytes, etc.). | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `"gigabytes"` |
 | vsock_enabled | Whether the virtual device should expose a vsock | <a href="https://bazel.build/rules/lib/toplevel/attr#bool">Boolean</a> | optional | `False` |
 | vsock_cid | The context id the guest vsock should. Only used if vsock_enable = true. | <a href="https://bazel.build/rules/lib/toplevel/attr#int">Integer</a> | optional | `3` |
+| audio_model | The audio device model that should be emulated. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `"hda"` |
+| input_device | The input device type that should be emulated. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `"touch"` |
 
