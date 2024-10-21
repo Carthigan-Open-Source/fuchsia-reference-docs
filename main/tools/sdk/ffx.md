@@ -12523,6 +12523,7 @@ __Subcommands__ | &nbsp;
 | [kill](#ffx_process_kill) | Attempts to kill a process by it's KOID or process name.
 | [list](#ffx_process_list) | outputs a list containing the name and koid of all processes
 | [stack_trace](#ffx_process_stack_trace) | Attempts to get a strack trace a process by it's KOID or process name.
+| [tree](#ffx_process_tree) | outputs the tree of all tasks in the system
 
 
 
@@ -12637,6 +12638,30 @@ Usage:  ffx process stack_trace task
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### tree {#ffx_process_tree}
+
+outputs the tree of all tasks in the system
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx process tree [--threads]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--threads</nobr> | include threads
 
 
 
