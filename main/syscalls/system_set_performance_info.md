@@ -57,6 +57,16 @@ with 1.0 corresponding to the highest operating point of the fastest CPU in the 
 See [RFC 0123](/docs/contribute/governance/rfcs/0123_cpu_performance_info.md)
 for further details on values and update protocols.
 
+### ZX_CPU_POWER_LIMIT
+
+*count*: Must be non-zero and less than or equal to the number of logical CPUs in the system.
+
+*info* type: `zx_cpu_power_limit_t[count]`
+
+An array of `zx_cpu_power_limit_t` with entries specifying the energy limits (in nano-watts).
+These values will then be used by the scheduler to constrain the power consumption of each
+affected processor.
+
 ## Rights
 
 *resource* must have resource kind `ZX_RSRC_KIND_SYSTEM`.
