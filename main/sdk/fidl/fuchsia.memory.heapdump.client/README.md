@@ -272,7 +272,7 @@ needs a unique match.</p>
 <td><h3 id="Allocation.timestamp" class="add-link hide-from-toc">4</h3></td>
             <td><code>timestamp</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#InstantMono'>InstantMono</a></code>
             </td>
             <td><p>Allocation timestamp.</p>
 </td>
