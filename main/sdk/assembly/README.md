@@ -239,6 +239,10 @@ let relative = path.make_relative_to_dir("some/path")?; assert_eq!( relative, Fi
     <td>The filename to use for the zbi and vbmeta.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/InitialElement">InitialElement</a></td>
+    <td>Platform configuration options for the window manager.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/InputDeviceType">InputDeviceType</a></td>
     <td>Options for input devices that may be supported.</td>
 </tr>
@@ -413,6 +417,12 @@ This config exists in both board and platform configs, to allow board config to 
 This also includes configuration for those packages:
 
 <code>json5 packages: &#123; base: \[ &#123; manifest: "path/to/package_a/package_manifest.json", &#125;, &#123; manifest: "path/to/package_b/package_manifest.json", config_data: &#123; "foo.cfg": "path/to/some/source/file/foo.cfg", "bar/more/data.json": "path/to/some.json", &#125;, &#125;, ], cache: \[] &#125; <code></td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ProductSessionConfig">ProductSessionConfig</a></td>
+    <td>Product configuration options for the session:
+
+<code>json5 session: &#123; url: "fuchsia-pkg://fuchsia.com/my_session#meta/my_session.cm", initial_element: &#123; collection: "elements", url: "fuchsia-pkg://fuchsia.com/my_component#meta/my_component.cm" view_id_annotation: "my_component" &#125; &#125; <code></td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/RecoveryConfig">RecoveryConfig</a></td>

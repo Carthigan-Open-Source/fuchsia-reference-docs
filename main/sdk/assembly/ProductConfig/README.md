@@ -24,6 +24,14 @@ The Product-provided configuration details.
 Default to the empty string which creates a "paused" config that launches nothing to start.</td>
             <td></td>
         </tr>
+        <tr id="session">
+            <td><code>session</code></td>
+            <td><code><a class='link' href="../ProductSessionConfig">ProductSessionConfig</code></td>
+            <td>Product-specific session information.
+
+Default to None which creates a "paused" config that launches nothing to start. Only one of `session.url` or `session_url` below should be defined.</td>
+            <td></td>
+        </tr>
         <tr id="packages">
             <td><code>packages</code></td>
             <td><code><a class='link' href="../ProductPackagesConfig">ProductPackagesConfig</code></td>
