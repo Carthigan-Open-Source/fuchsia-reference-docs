@@ -8,6 +8,40 @@
 
 ## **PROTOCOLS**
 
+## Firmware {#Firmware}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=247)*
+
+
+### GetFirmware {#Firmware.GetFirmware}
+
+
+
+
+#### Request {#Firmware.GetFirmware_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#FirmwareType'>FirmwareType</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Firmware.GetFirmware_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Firmware_GetFirmware_Result'>Firmware_GetFirmware_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Iommu {#Iommu}
 *Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=225)*
 
@@ -295,6 +329,44 @@ bus to receive callbacks on why the platform bus is suspending.</p>
 
 ## **STRUCTS**
 
+### FirmwareBlob [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FirmwareBlob data-text="FirmwareBlob"}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=240)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="FirmwareBlob.vmo">
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="FirmwareBlob.length">
+            <td><code>length</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Firmware_GetFirmware_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Firmware_GetFirmware_Response data-text="Firmware_GetFirmware_Response"}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=250)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Firmware_GetFirmware_Response.blobs">
+            <td><code>blobs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#FirmwareBlob'>FirmwareBlob</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Iommu_GetBti_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Iommu_GetBti_Response data-text="Iommu_GetBti_Response"}
 *Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=229)*
 
@@ -398,6 +470,30 @@ but it is temporarily included here until that is migrated to FIDL.</p>
 
 
 ## **ENUMS**
+
+### FirmwareType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FirmwareType data-text="FirmwareType"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=234)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="FirmwareType.DEVICE_TREE">
+<td><h3 id="FirmwareType.DEVICE_TREE" class="add-link hide-from-toc">DEVICE_TREE</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="FirmwareType.ACPI">
+<td><h3 id="FirmwareType.ACPI" class="add-link hide-from-toc">ACPI</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="FirmwareType.SMBIOS">
+<td><h3 id="FirmwareType.SMBIOS" class="add-link hide-from-toc">SMBIOS</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+</table>
 
 ### ZirconInterruptMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ZirconInterruptMode data-text="ZirconInterruptMode"}
 Type: <code>uint32</code>
@@ -851,6 +947,28 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 
 ## **UNIONS**
 
+### Firmware_GetFirmware_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Firmware_GetFirmware_Result data-text="Firmware_GetFirmware_Result"}
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=250)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Firmware_GetFirmware_Result.response">
+<td><h3 id="Firmware_GetFirmware_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Firmware_GetFirmware_Response'>Firmware_GetFirmware_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Firmware_GetFirmware_Result.err">
+<td><h3 id="Firmware_GetFirmware_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Iommu_GetBti_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Iommu_GetBti_Result data-text="Iommu_GetBti_Result"}
 *Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=229)*
 <table>
@@ -1065,20 +1183,27 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=234)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=255)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="platform_bus">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=235">platform_bus</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=256">platform_bus</a></td>
             <td>
                 <code>fuchsia.hardware.platform.bus/PlatformBus</code>
             </td>
             <td>Driver</td>
         </tr>
         <tr id="iommu">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=236">iommu</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=257">iommu</a></td>
             <td>
                 <code>fuchsia.hardware.platform.bus/Iommu</code>
+            </td>
+            <td>Driver</td>
+        </tr>
+        <tr id="firmware">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=258">firmware</a></td>
+            <td>
+                <code>fuchsia.hardware.platform.bus/Firmware</code>
             </td>
             <td>Driver</td>
         </tr>
