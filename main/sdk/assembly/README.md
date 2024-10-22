@@ -255,10 +255,6 @@ let relative = path.make_relative_to_dir("some/path")?; assert_eq!( relative, Fi
     <td>Platform configuration options for the location services</td>
 </tr>
 <tr>
-    <td><a href="/reference/assembly/LogSeverity">LogSeverity</a></td>
-    <td>no description</td>
-</tr>
-<tr>
     <td><a href="/reference/assembly/MapConfig">MapConfig</a></td>
     <td>Configuration options for Bluetooth message access profile (bt-map) client equipment role.</td>
 </tr>
@@ -449,6 +445,10 @@ no description</td>
 <tr>
     <td><a href="/reference/assembly/SetUiConfig">SetUiConfig</a></td>
     <td>Platform configuration options for the input area.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/Severity">Severity</a></td>
+    <td>Severities a log message can have, often called the log's "level".</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/Snoop">Snoop</a></td>

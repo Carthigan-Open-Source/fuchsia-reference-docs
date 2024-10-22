@@ -6,7 +6,7 @@ The initial log interest that a component should receive upon starting up.
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="log_severity">
             <td><code>log_severity</code></td>
-            <td><code><a class='link' href="../LogSeverity">LogSeverity</code></td>
+            <td><code><a class='link' href="../Severity">Severity</code></td>
             <td>The log severity the initial interest should specify.</td>
             <td></td>
         </tr>
