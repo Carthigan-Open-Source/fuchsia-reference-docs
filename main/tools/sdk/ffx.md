@@ -13857,6 +13857,7 @@ __Subcommands__ | &nbsp;
 ----------- | ------
 | [attach](#ffx_profiler_attach) | Profile a running task or component
 | [launch](#ffx_profiler_launch) | Record a profile.
+| [symbolize](#ffx_profiler_symbolize) | Symbolize a previously-recorded profile that was not symbolized.
 
 
 
@@ -13925,6 +13926,30 @@ __Options__ | &nbsp;
 | <nobr>--test</nobr> | the package being launched is a test to be launched via test_manager
 | <nobr>--test-filters</nobr> | test case filters to apply to profiled tests
 | <nobr>--color-output</nobr> | if true, include color codes in output. Defaults to true if terminal output is detected, else false
+
+
+
+
+
+
+
+
+
+
+### symbolize {#ffx_profiler_symbolize}
+
+Symbolize a previously-recorded profile that was not symbolized.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profiler symbolize [--pprof-conversion <pprof-conversion>] input output
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--pprof-conversion</nobr> | if false, output the raw symbolized sample file instead of attempting to convert to the pprof format.
 
 
 
