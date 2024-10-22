@@ -271,6 +271,10 @@ let relative = path.make_relative_to_dir("some/path")?; assert_eq!( relative, Fi
     <td>Available versions of Memory Monitor</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/MemoryReclamationStrategy">MemoryReclamationStrategy</a></td>
+    <td>Sets the memory reclamation strategy of the device's kernel.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/MemorySize">MemorySize</a></td>
     <td>Failed to generate docs for complex MemorySize enum: b/332348955
 

@@ -7,13 +7,19 @@ Platform configuration options for the kernel area.
         <tr id="oom_behavior">
             <td><code>oom_behavior</code></td>
             <td><code><a class='link' href="../OOMBehavior">OOMBehavior</code></td>
-            <td></td>
+            <td>What should happen if the device runs out-of-memory.</td>
             <td>\[object]</td>
+        </tr>
+        <tr id="memory_reclamation_strategy">
+            <td><code>memory_reclamation_strategy</code></td>
+            <td><code><a class='link' href="../MemoryReclamationStrategy">MemoryReclamationStrategy</code></td>
+            <td>Configuration for the kernel memory reclamation strategy.</td>
+            <td>balanced</td>
         </tr>
         <tr id="memory_limit_mb">
             <td><code>memory_limit_mb</code></td>
             <td><code>uint64</code></td>
-            <td></td>
+            <td>Upper-bound in megabytes for the system memory. It simulates a system with less physical memory than it actually has.</td>
             <td></td>
         </tr>
         <tr id="memory_compression">
