@@ -521,6 +521,10 @@ no description</td>
     <td>no description</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/VisualDebuggingLevel">VisualDebuggingLevel</a></td>
+    <td>VisualDebuggingLevel used to enable visualized debug features. It has 3 level for now:</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/VolumeConfig">VolumeConfig</a></td>
     <td>Failed to generate docs for complex VolumeConfig enum: b/332348955
 

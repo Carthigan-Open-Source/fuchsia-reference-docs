@@ -10,6 +10,12 @@ Platform configuration options for the UI area.
             <td>Set with_synthetic_device_support true to include input-helper to ui.</td>
             <td></td>
         </tr>
+        <tr id="visual_debugging_level">
+            <td><code>visual_debugging_level</code></td>
+            <td><code><a class='link' href="../VisualDebuggingLevel">VisualDebuggingLevel</code></td>
+            <td>Set visual_debugging_level to enable visual debugging features.</td>
+            <td>none</td>
+        </tr>
         <tr id="viewing_distance">
             <td><code>viewing_distance</code></td>
             <td><code><a class='link' href="../ViewingDistance">ViewingDistance</code></td>
