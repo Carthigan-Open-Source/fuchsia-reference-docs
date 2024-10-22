@@ -69,6 +69,8 @@ toc:
       path: /reference/bazel_sdk/fuchsia_fidl_llcpp_library.md
     - title: fuchsia_find_all_package_resources
       path: /reference/bazel_sdk/fuchsia_find_all_package_resources.md
+    - title: fuchsia_gen_android_starnix_container
+      path: /reference/bazel_sdk/fuchsia_gen_android_starnix_container.md
     - title: fuchsia_hybrid_board_configuration
       path: /reference/bazel_sdk/fuchsia_hybrid_board_configuration.md
     - title: fuchsia_legacy_bundle

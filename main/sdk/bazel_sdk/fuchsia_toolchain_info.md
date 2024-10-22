@@ -51,6 +51,7 @@ included in the Fuchsia IDK.
 | funnel | funnel tool executable. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | fvm | fvm tool executable. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | fvm_manifest | fvm tool's manifest, required by ffx. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
+| gen_android_starnix_container | gen_android_starnix_container tool executable. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | gtest_runner_shard | The path to the gtest runner's cml shard. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | required | - |
 | merkleroot | merkleroot tool executable. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | minfs | minfs tool executable. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
