@@ -255,75 +255,75 @@ toc:
         path: /reference/assembly/ProductSessionConfig
       - title: initial_element
         path: /reference/assembly/InitialElement
-- title: HfpCodecId
-  path: /reference/assembly/HfpCodecId
-- title: AudioCoreConfig
-  path: /reference/assembly/AudioCoreConfig
+- title: MapConfig
+  path: /reference/assembly/MapConfig
+- title: PolicyConfig
+  path: /reference/assembly/PolicyConfig
+- title: ReservedFvmVolumeConfig
+  path: /reference/assembly/ReservedFvmVolumeConfig
+- title: A2dpConfig
+  path: /reference/assembly/A2dpConfig
+- title: ArchivistPipeline
+  path: /reference/assembly/ArchivistPipeline
+- title: FvmVolumeConfig
+  path: /reference/assembly/FvmVolumeConfig
+- title: Snoop
+  path: /reference/assembly/Snoop
 - title: OtaConfigs
   path: /reference/assembly/OtaConfigs
+- title: TeeClient
+  path: /reference/assembly/TeeClient
+- title: HfpConfig
+  path: /reference/assembly/HfpConfig
+- title: BluetoothProfilesConfig
+  path: /reference/assembly/BluetoothProfilesConfig
+- title: PipelineType
+  path: /reference/assembly/PipelineType
+- title: BlobfsLayout
+  path: /reference/assembly/BlobfsLayout
+- title: AudioCoreConfig
+  path: /reference/assembly/AudioCoreConfig
 - title: WlanRoamingMode
   path: /reference/assembly/WlanRoamingMode
 - title: OOMRebootTimeout
   path: /reference/assembly/OOMRebootTimeout
-- title: UsbPeripheralFunction
-  path: /reference/assembly/UsbPeripheralFunction
-- title: A2dpConfig
-  path: /reference/assembly/A2dpConfig
-- title: TeeClient
-  path: /reference/assembly/TeeClient
 - title: DataFilesystemFormat
   path: /reference/assembly/DataFilesystemFormat
-- title: Snoop
-  path: /reference/assembly/Snoop
-- title: DeviceIdConfig
-  path: /reference/assembly/DeviceIdConfig
-- title: MapConfig
-  path: /reference/assembly/MapConfig
 - title: BluetoothCoreConfig
   path: /reference/assembly/BluetoothCoreConfig
-- title: BluetoothProfilesConfig
-  path: /reference/assembly/BluetoothProfilesConfig
-- title: LogSeverity
-  path: /reference/assembly/LogSeverity
-- title: TrustedApp
-  path: /reference/assembly/TrustedApp
-- title: ReservedFvmVolumeConfig
-  path: /reference/assembly/ReservedFvmVolumeConfig
-- title: ComponentInitialInterest
-  path: /reference/assembly/ComponentInitialInterest
-- title: TeeClientFeatures
-  path: /reference/assembly/TeeClientFeatures
-- title: PolicyConfig
-  path: /reference/assembly/PolicyConfig
-- title: DriverDetails
-  path: /reference/assembly/DriverDetails
-- title: HfpAudioGatewayFeature
-  path: /reference/assembly/HfpAudioGatewayFeature
-- title: MemoryMonitorVersion
-  path: /reference/assembly/MemoryMonitorVersion
 - title: ProductConfigData
   path: /reference/assembly/ProductConfigData
-- title: FvmVolumeConfig
-  path: /reference/assembly/FvmVolumeConfig
-- title: ProductPackageDetails
-  path: /reference/assembly/ProductPackageDetails
-- title: AvrcpConfig
-  path: /reference/assembly/AvrcpConfig
+- title: DeviceIdConfig
+  path: /reference/assembly/DeviceIdConfig
+- title: MemoryMonitorVersion
+  path: /reference/assembly/MemoryMonitorVersion
 - title: DataFvmVolumeConfig
   path: /reference/assembly/DataFvmVolumeConfig
+- title: LogSeverity
+  path: /reference/assembly/LogSeverity
 - title: UrlOrMoniker
   path: /reference/assembly/UrlOrMoniker
-- title: WlanRoamingProfile
-  path: /reference/assembly/WlanRoamingProfile
-- title: HfpConfig
-  path: /reference/assembly/HfpConfig
-- title: PipelineType
-  path: /reference/assembly/PipelineType
+- title: UsbPeripheralFunction
+  path: /reference/assembly/UsbPeripheralFunction
+- title: ComponentInitialInterest
+  path: /reference/assembly/ComponentInitialInterest
 - title: InputDeviceType
   path: /reference/assembly/InputDeviceType
+- title: TrustedApp
+  path: /reference/assembly/TrustedApp
+- title: TeeClientFeatures
+  path: /reference/assembly/TeeClientFeatures
 - title: BlobFvmVolumeConfig
   path: /reference/assembly/BlobFvmVolumeConfig
-- title: BlobfsLayout
-  path: /reference/assembly/BlobfsLayout
-- title: ArchivistPipeline
-  path: /reference/assembly/ArchivistPipeline
+- title: ProductPackageDetails
+  path: /reference/assembly/ProductPackageDetails
+- title: DriverDetails
+  path: /reference/assembly/DriverDetails
+- title: HfpCodecId
+  path: /reference/assembly/HfpCodecId
+- title: HfpAudioGatewayFeature
+  path: /reference/assembly/HfpAudioGatewayFeature
+- title: WlanRoamingProfile
+  path: /reference/assembly/WlanRoamingProfile
+- title: AvrcpConfig
+  path: /reference/assembly/AvrcpConfig
