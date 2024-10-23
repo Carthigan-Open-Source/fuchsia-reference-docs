@@ -3849,7 +3849,7 @@ server propagation of failures.</li>
 &lt;EMPTY&gt;
 
 ### PixelFormatAndModifier  {#PixelFormatAndModifier data-text="PixelFormatAndModifier"}
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=319)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=320)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3872,8 +3872,10 @@ constraining the <code>pixel_format</code>.</p>
             <td>
                 <code><a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormatModifier'>PixelFormatModifier</a></code>
             </td>
-            <td><p>Specific modifier (not just flags), or <code>FORMAT_MODIFIER_DO_NOT_CARE</code>,
-from set of values defined in <code>fuchsia.images2</code> format_modifier.fidl.</p>
+            <td><p>The participant can specify
+<a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormatModifier.DO_NOT_CARE'>PixelFormatModifier.DO_NOT_CARE</a> if the participant
+needs to specify <code>ImageFormatConstraints</code> without constraining the
+<code>pixel_format_modifier</code>.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -3905,7 +3907,7 @@ from set of values defined in <code>fuchsia.images2</code> format_modifier.fidl.
 ### CoherencyDomain [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CoherencyDomain data-text="CoherencyDomain"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=313)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=314)*
 <p><code>INACCESSIBLE</code> is only for cases where there is no CPU access to the
 buffers.</p>
 <p>Device-local memory that isn't reachable from the CPU is <code>CoherencyDomain</code>
@@ -4440,9 +4442,10 @@ are specified by all participants with non-zero
 BufferCollectionConstraints) are retained.</p>
 <p>A participant can specify <code>pixel_format</code>
 <a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormat.DO_NOT_CARE'>PixelFormat.DO_NOT_CARE</a> and/or
-<code>pixel_format_modifier</code> <a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#FORMAT_MODIFIER_DO_NOT_CARE'>FORMAT_MODIFIER_DO_NOT_CARE</a>
-to permit any value to be selected, but at least one participant must
-specify a specific format for overall allocation to succeed.</p>
+<code>pixel_format_modifier</code>
+<a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormatModifier.DO_NOT_CARE'>PixelFormatModifier.DO_NOT_CARE</a> to permit any value
+to be selected, but at least one participant must specify a specific
+format for overall allocation to succeed.</p>
 <p>In a SetConstraints message, un-set or zero length means no image format
 constraints; a raw buffer can be allocated if no other participants
 specify any <code>image_format_constraints</code> entries.</p>
@@ -4690,7 +4693,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferMemoryConstraints  {#BufferMemoryConstraints data-text="BufferMemoryConstraints"}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=204)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=205)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
 
 <table>
@@ -5182,7 +5185,7 @@ during aggregation by the assembly tool).</p>
 ### Heap  {#Heap data-text="Heap"}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=173)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=174)*
 <p>A reference to a heap instance.</p>
 <p>A given heap instance can have more than one <code>Heap</code> which can be used to
 refer to the heap instance. Comparing <code>Heap</code> tables without knowledge of
@@ -5233,7 +5236,7 @@ field for the heap indicated in
 ### ImageFormatConstraints  {#ImageFormatConstraints data-text="ImageFormatConstraints"}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=339)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=337)*
 <p>Describes constraints on layout of image data in buffers.</p>
 
 <table>
@@ -5297,22 +5300,21 @@ constraining the <code>pixel_format</code>.</p>
 <p>The <code>pixel_format</code> and <code>pixel_format_modifier</code> fields together are
 treated by the server as one additional <code>pixel_format_and_modifiers</code>
 entry.</p>
-<p>This is a value from <code>fuchsia.images2</code> format_modifier.fidl that's
-acceptable to the participant in combination with the <code>pixel_format</code>.</p>
+<p>This is a <a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormatModifier'>PixelFormatModifier</a> that's acceptable to
+the participant in combination with the <code>pixel_format</code>.</p>
 <p>See also <code>pixel_format_and_modifiers</code>.</p>
 <p>If <code>pixel_format</code> is set but <code>pixel_format_modifier</code> is un-set, the
 default depends on other fields:</p>
 <ul>
-<li>If <code>pixel_format</code> is <code>DO_NOT_CARE</code>, the pixel format modifier is
-implicitly <code>FORMAT_MODIFIER_DO_NOT_CARE</code>.</li>
+<li>If <code>pixel_format</code> is <a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormat.DO_NOT_CARE'>PixelFormat.DO_NOT_CARE</a>, the
+pixel format modifier is implicitly
+<a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormatModifier.DO_NOT_CARE'>PixelFormatModifier.DO_NOT_CARE</a>.</li>
 <li>else if <code>BufferCollectionConstraints.usage</code> isn't <code>NONE</code>, the pixel
-format modifier is implicitly <code>FORMAT_MODIFIER_LINEAR</code>.</li>
+format modifier is implicitly
+<a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormatModifier.LINEAR'>PixelFormatModifier.LINEAR</a>.</li>
 <li>else the pixel format modifier is implicitly
-<code>FORMAT_MODIFIER_DO_NOT_CARE</code>.</li>
+<a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormatModifier.DO_NOT_CARE'>PixelFormatModifier.DO_NOT_CARE</a>.</li>
 </ul>
-<p>When set, this value is a specific modifier (not just flags), or
-<code>FORMAT_MODIFIER_DO_NOT_CARE</code>, from set of values defined in
-<code>fuchsia.images2</code> format_modifier.fidl.</p>
 </td>
         </tr>
         <tr id="ImageFormatConstraints.color_spaces">
@@ -5324,8 +5326,10 @@ format modifier is implicitly <code>FORMAT_MODIFIER_LINEAR</code>.</li>
             <td><p>Empty is an error. Duplicate entries are an error. Arbitrary ordering is
 not an error.</p>
 <p>The client can specify a single entry
-[fuchsia.sysmem2/ColorSpace.DO_NOT_CARE<code>] if the client doesn't want to constrain which </code>ColorSpace<code>is chosen. At least one participant must specify at least one</code>ColorSpace<code>value other than
-</code>ColorSpace.DO_NOT_CARE`, or allocation will fail.</p>
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#ColorSpace.DO_NOT_CARE'>ColorSpace.DO_NOT_CARE</a> if the client doesn't want to
+constrain which <code>ColorSpace</code> is chosen. At least one participant must
+specify at least one <code>ColorSpace</code> value other than
+<code>ColorSpace.DO_NOT_CARE</code>, or allocation will fail.</p>
 </td>
         </tr>
         <tr id="ImageFormatConstraints.min_size">
@@ -5606,28 +5610,31 @@ un-set and the one chosen <code>PixelFormatAndModifier</code> will be indicated
 using the <code>pixel_format</code> and <code>pixel_format_modifier</code> fields.</p>
 <p>All the <code>PixelFormatAndModifiers</code> in a <code>SetConstraints</code> message from a
 participant must be unique across all the entries under
-<code>image_format_constraints</code>. If <code>fuchsia.images2.PixelFormat.DO_NOT_CARE</code>
-is used in an entry, there must not be any other entry (considering all
-the entries under <code>image_format_constraints</code>) with matching
-<code>pixel_format_modifier</code>. If <code>FORMAT_MODIFIER_DO_NOT_CARE</code> is used, there
+<code>image_format_constraints</code>. If
+<a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormat.DO_NOT_CARE'>PixelFormat.DO_NOT_CARE</a> is used in an entry, there
 must not be any other entry (considering all the entries under
+<code>image_format_constraints</code>) with matching <code>pixel_format_modifier</code>. If
+<a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormatModifier.DO_NOT_CARE'>PixelFormatModifier.DO_NOT_CARE</a> is used, there must
+not be any other entry (considering all the entries under
 <code>image_format_constraints</code>) with matching <code>pixel_format</code>.</p>
-<p>A <code>PixelFormatAndModifier</code> value with either <code>DO_NOT_CARE</code> or
-<code>FORMAT_MODIFIER_DO_NOT_CARE</code> (but not both, for purposes of this
-example) can be combined with a <code>PixelFormatAndModifier</code> from a separate
-participant with the other field indicating &quot;do not care&quot;, resulting in
-a complete <code>PixelFormatAndModifier</code> that can succeed allocation.
-However, at least for now, it's not permitted for a single participant
-to specify two separate <code>PixelFormatAndModifier</code> values which have &quot;do
-not care&quot; in different fields. This does not prohibit a single
-<code>PixelFormatAndModifier</code> with both DO_NOT_CARE and
-PIXEL_FORMAT_DO_NOT_CARE (which is only a single
+<p>A <code>PixelFormatAndModifier</code> value with either
+<a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormat.DO_NOT_CARE'>PixelFormat.DO_NOT_CARE</a> or
+<a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormatModifier.DO_NOT_CARE'>PixelFormatModifier.DO_NOT_CARE</a> (but not both, for
+purposes of this example) can be combined with a
+<code>PixelFormatAndModifier</code> from a separate participant with the other
+field indicating &quot;do not care&quot;, resulting in a complete
+<code>PixelFormatAndModifier</code> that can succeed allocation. However, at least
+for now, it's not permitted for a single participant to specify two
+separate <code>PixelFormatAndModifier</code> values which have &quot;do not care&quot; in
+different fields. This does not prohibit a single
+<code>PixelFormatAndModifier</code> with both <code>PixelFormat.DO_NOT_CARE</code> and
+<code>PixelFormatModifier.DO_NOT_CARE</code> (which is only a single
 <code>PixelFormatAndModifier</code> value). If a client really needs to specify
 some constraints relevant to <code>pixel_format</code>(s) with
-<code>pixel_format_modifier</code> FORMAT_MODIFIER_DO_NOT_CARE, and other
-constraints relevant to <code>pixel_format_modifier</code>(s) with <code>pixel_format</code>
-DO_NOT_CARE, the client can do so by duplicating the token and
-using/driving two separate participants.</p>
+<code>pixel_format_modifier</code> <code>DO_NOT_CARE</code>, and other constraints relevant to
+<code>pixel_format_modifier</code>(s) with <code>pixel_format</code> <code>DO_NOT_CARE</code>, the client
+can do so by duplicating the token and using/driving two separate
+participants.</p>
 <p>See also <code>pixel_format</code> for more comments relevant to multiple
 <code>PixelFormatAndModifier</code>s in a single <code>ImageFormatConstraints</code>.</p>
 </td>
