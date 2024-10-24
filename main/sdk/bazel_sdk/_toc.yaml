@@ -226,6 +226,8 @@ toc:
       path: /reference/bazel_sdk/clangd_compilation_database.md
     - title: ffx_task_rule
       path: /reference/bazel_sdk/ffx_task_rule.md
+    - title: fuchsia_cc_library
+      path: /reference/bazel_sdk/fuchsia_cc_library.md
     - title: fuchsia_cpu_filter_dict
       path: /reference/bazel_sdk/fuchsia_cpu_filter_dict.md
     - title: fuchsia_cpu_select
