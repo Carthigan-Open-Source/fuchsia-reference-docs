@@ -232,7 +232,7 @@ interrupts returned by <code>GetInterrupt()</code> if the client that requested 
 ## **STRUCTS**
 
 ### Call  {#Call data-text="Call"}
-*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=23)*
+*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=30)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -251,22 +251,6 @@ interrupts returned by <code>GetInterrupt()</code> if the client that requested 
                 <code><a class='link' href='#InitCall'>InitCall</a></code>
             </td>
             <td><p>The call to make and the arguments to pass to it.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ControllerMetadata  {#ControllerMetadata data-text="ControllerMetadata"}
-*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=41)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="ControllerMetadata.id">
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>ID for the controller which is unique among all GPIO controllers.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -339,10 +323,7 @@ interrupts returned by <code>GetInterrupt()</code> if the client that requested 
 ### Metadata  {#Metadata data-text="Metadata"}
 
 
-*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=37)*
-<p>Passed to the GPIO core driver in metadata as DEVICE_METADATA_GPIO_INIT. Steps are processed
-sequentially in the order that they appear in the vector. Processing occurs once during the GPIO
-core driver's bind hook.</p>
+*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=41)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -352,6 +333,49 @@ core driver's bind hook.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#InitStep'>InitStep</a>&gt;</code>
             </td>
+            <td><p>Init steps are processed sequentially in the order that they appear in the vector.
+Processing occurs once during the GPIO core driver's start hook.</p>
+</td>
+        </tr>
+        <tr id="Metadata.controller_id">
+<td><h3 id="Metadata.controller_id" class="add-link hide-from-toc">2</h3></td>
+            <td><code>controller_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Metadata.pins">
+<td><h3 id="Metadata.pins" class="add-link hide-from-toc">3</h3></td>
+            <td><code>pins</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Pin'>Pin</a>&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Pin  {#Pin data-text="Pin"}
+
+
+*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=13)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Pin.pin">
+<td><h3 id="Pin.pin" class="add-link hide-from-toc">1</h3></td>
+            <td><code>pin</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Pin.name">
+<td><h3 id="Pin.name" class="add-link hide-from-toc">2</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string:64</code>
+            </td>
             <td></td>
         </tr>
 </table>
@@ -360,7 +384,7 @@ core driver's bind hook.</p>
 ## **UNIONS**
 
 ### InitCall [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InitCall data-text="InitCall"}
-*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=12)*
+*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=19)*
 <p>Arguments to a fuchsia.hardware.pinimpl.PinImpl call to make as part of an <code>InitStep</code>.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -385,7 +409,7 @@ core driver's bind hook.</p>
 </table>
 
 ### InitStep [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InitStep data-text="InitStep"}
-*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=20)*
+*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=27)*
 <p>A single init step to be performed by the GPIO core driver.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -544,6 +568,17 @@ arguments.</p>
 
 
 
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="METADATA_TYPE_NAME">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=11">METADATA_TYPE_NAME</a></td>
+                    <td><code>fuchsia.hardware.pinimpl.Metadata</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+</table>
 
 ## **SERVICES**
 
