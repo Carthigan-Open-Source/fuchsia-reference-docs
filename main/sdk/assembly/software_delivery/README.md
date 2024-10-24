@@ -34,4 +34,10 @@ A representative struct of all the configurable details of the software delivery
             <td></td>
             <td></td>
         </tr>
+        <tr id="enable_upgradable_packages">
+            <td><code>enable_upgradable_packages</code></td>
+            <td><code>bool</code></td>
+            <td></td>
+            <td></td>
+        </tr>
 </table>
