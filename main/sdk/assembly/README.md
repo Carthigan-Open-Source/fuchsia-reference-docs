@@ -215,6 +215,12 @@ let relative = path.make_relative_to_dir("some/path")?; assert_eq!( relative, Fi
     <td>Platform configuration options for the graphics are.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/HealthCheckConfig">HealthCheckConfig</a></td>
+    <td>Platform configuration options for OTA health checks.
+
+`verify_components` are capable of blocking an update if they do not report a healthy status.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/HfpAudioGatewayFeature">HfpAudioGatewayFeature</a></td>
     <td>HFP Audio Gateway Features See HFP v1.9 Page 100 for details.</td>
 </tr>
@@ -529,6 +535,10 @@ no description</td>
 <tr>
     <td><a href="/reference/assembly/VerificationFailureAction">VerificationFailureAction</a></td>
     <td>Defines the behavior of the system-update-committer package when update verification fails</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/VerifyComponent">VerifyComponent</a></td>
+    <td>Platform components that have implemented OTA health check verification service.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/ViewingDistance">ViewingDistance</a></td>

@@ -114,6 +114,12 @@ SetUI is added to the platform config on all Standard systems.</td>
             <td>Platform configuration options for ICU library choice. Platform components are 'flavored' by the ICU version they're compiled to use.</td>
             <td>\[object]</td>
         </tr>
+        <tr id="health_check">
+            <td><code>health_check</code></td>
+            <td><code><a class='link' href="../HealthCheckConfig">HealthCheckConfig</code></td>
+            <td>Platform configuration options for OTA Health Checks.</td>
+            <td>\[object]</td>
+        </tr>
         <tr id="graphics">
             <td><code>graphics</code></td>
             <td><code><a class='link' href="../GraphicsConfig">GraphicsConfig</code></td>
