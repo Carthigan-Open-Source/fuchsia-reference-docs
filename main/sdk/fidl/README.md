@@ -433,7 +433,23 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.usb.dci/index">fuchsia.hardware.usb.dci</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.usb.descriptor/index">fuchsia.hardware.usb.descriptor</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.usb.endpoint/index">fuchsia.hardware.usb.endpoint</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.usb.phy/index">fuchsia.hardware.usb.phy</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.usb.request/index">fuchsia.hardware.usb.request</a></td>
     <td></td>
 </tr>
 <tr>
