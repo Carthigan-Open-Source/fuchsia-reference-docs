@@ -286,7 +286,6 @@
 
 * [ioports_release](ioports_release.md) - TODO(https://fxbug.dev/42108078)
 * [ioports_request](ioports_request.md) - TODO(https://fxbug.dev/42108078)
-* [pc_firmware_tables](pc_firmware_tables.md) - TODO(https://fxbug.dev/42108078)
 * [pci_add_subtract_io_range](pci_add_subtract_io_range.md) - This function is obsolete and should not be used.
 * [pci_cfg_pio_rw](pci_cfg_pio_rw.md) - This function is obsolete and should not be used.
 * [pci_config_read](pci_config_read.md) - This function is obsolete and should not be used.

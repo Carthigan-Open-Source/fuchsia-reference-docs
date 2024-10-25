@@ -437,8 +437,6 @@ toc:
     path: /reference/syscalls/ioports_release.md
   - title: "zx_ioports_request"
     path: /reference/syscalls/ioports_request.md
-  - title: "zx_pc_firmware_tables"
-    path: /reference/syscalls/pc_firmware_tables.md
   - title: "zx_pci_add_subtract_io_range"
     path: /reference/syscalls/pci_add_subtract_io_range.md
   - title: "zx_pci_cfg_pio_rw"
