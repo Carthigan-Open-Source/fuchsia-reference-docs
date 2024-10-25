@@ -668,13 +668,12 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 </table>
 
 ## Stats {#Stats}
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=96)*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=116)*
 <p>Protocol for providing kernel stats. This is roughly a wrapper around zx_object_get_info for
-the ZX_INFO_KMEM_STATS, ZX_INFO_KMEM_STATS_EXTENDED and ZX_INFO_CPU_STATS topics, which today
-require the very powerful 'Root Resource' capability to obtain. Instead of vending out that
-capability, programs that just want stats should use this service instead. If for some reason
-the protocol fails to retrieve stats, which will be an un-recoverable error, it will close the
-channel.</p>
+the ZX_INFO_KMEM_STATS and ZX_INFO_CPU_STATS topics, which today require the very powerful
+'Root Resource' capability to obtain. Instead of vending out that capability, programs that
+just want stats should use this service instead. If for some reason the protocol fails to
+retrieve stats, which will be an un-recoverable error, it will close the channel.</p>
 
 
 ### GetCpuLoad {#Stats.GetCpuLoad}
@@ -780,7 +779,7 @@ PerCpuStats) over a time duration.</p>
 
 ### GetMemoryStatsExtended {#Stats.GetMemoryStatsExtended}
 
-
+<p><b>DEPRECATED </b></p>
 
 
 #### Request {#Stats.GetMemoryStatsExtended_Request}
@@ -834,7 +833,7 @@ executable.</p>
 ## **STRUCTS**
 
 ### CpuStats  {#CpuStats data-text="CpuStats"}
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=81)*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=102)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -942,12 +941,102 @@ for all CPUs.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="MemoryStats.free_loaned_bytes">
+<td><h3 id="MemoryStats.free_loaned_bytes" class="add-link hide-from-toc">10</h3></td>
+            <td><code>free_loaned_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="MemoryStats.cache_bytes">
+<td><h3 id="MemoryStats.cache_bytes" class="add-link hide-from-toc">11</h3></td>
+            <td><code>cache_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="MemoryStats.slab_bytes">
+<td><h3 id="MemoryStats.slab_bytes" class="add-link hide-from-toc">12</h3></td>
+            <td><code>slab_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="MemoryStats.zram_bytes">
+<td><h3 id="MemoryStats.zram_bytes" class="add-link hide-from-toc">13</h3></td>
+            <td><code>zram_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="MemoryStats.vmo_reclaim_total_bytes">
+<td><h3 id="MemoryStats.vmo_reclaim_total_bytes" class="add-link hide-from-toc">14</h3></td>
+            <td><code>vmo_reclaim_total_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="MemoryStats.vmo_reclaim_newest_bytes">
+<td><h3 id="MemoryStats.vmo_reclaim_newest_bytes" class="add-link hide-from-toc">15</h3></td>
+            <td><code>vmo_reclaim_newest_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="MemoryStats.vmo_reclaim_oldest_bytes">
+<td><h3 id="MemoryStats.vmo_reclaim_oldest_bytes" class="add-link hide-from-toc">16</h3></td>
+            <td><code>vmo_reclaim_oldest_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="MemoryStats.vmo_reclaim_disabled_bytes">
+<td><h3 id="MemoryStats.vmo_reclaim_disabled_bytes" class="add-link hide-from-toc">17</h3></td>
+            <td><code>vmo_reclaim_disabled_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="MemoryStats.vmo_discardable_locked_bytes">
+<td><h3 id="MemoryStats.vmo_discardable_locked_bytes" class="add-link hide-from-toc">18</h3></td>
+            <td><code>vmo_discardable_locked_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="MemoryStats.vmo_discardable_unlocked_bytes">
+<td><h3 id="MemoryStats.vmo_discardable_unlocked_bytes" class="add-link hide-from-toc">19</h3></td>
+            <td><code>vmo_discardable_unlocked_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### MemoryStatsCompression  {#MemoryStatsCompression data-text="MemoryStatsCompression"}
 
 
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=44)*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=65)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 
 <table>
@@ -1069,8 +1158,8 @@ for all CPUs.</p>
 ### MemoryStatsExtended  {#MemoryStatsExtended data-text="MemoryStatsExtended"}
 
 
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=24)*
-
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=45)*
+<p><b>DEPRECATED </b></p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
         <tr id="MemoryStatsExtended.total_bytes">
@@ -1190,7 +1279,7 @@ for all CPUs.</p>
 ### PerCpuStats  {#PerCpuStats data-text="PerCpuStats"}
 
 
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=63)*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=84)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
