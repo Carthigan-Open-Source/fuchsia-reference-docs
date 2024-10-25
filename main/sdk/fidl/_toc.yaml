@@ -232,7 +232,7 @@ toc:
     version_added: "22"
   - title: fuchsia.hardware.gpio
     path: /reference/fidl/fuchsia.hardware.gpio
-    version_added: "HEAD"
+    version_added: "NEXT"
   - title: fuchsia.hardware.i2c
     path: /reference/fidl/fuchsia.hardware.i2c
     version_added: "10"
@@ -256,10 +256,10 @@ toc:
     version_added: "15"
   - title: fuchsia.hardware.pin
     path: /reference/fidl/fuchsia.hardware.pin
-    version_added: "HEAD"
+    version_added: "NEXT"
   - title: fuchsia.hardware.pinimpl
     path: /reference/fidl/fuchsia.hardware.pinimpl
-    version_added: "HEAD"
+    version_added: "NEXT"
   - title: fuchsia.hardware.platform.bus
     path: /reference/fidl/fuchsia.hardware.platform.bus
     version_added: "HEAD"

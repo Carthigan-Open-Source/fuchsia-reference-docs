@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.hardware.pin
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 ## **PROTOCOLS**
