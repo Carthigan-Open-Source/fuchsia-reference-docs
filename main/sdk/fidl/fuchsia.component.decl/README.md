@@ -1103,8 +1103,8 @@ that will be used to initialize the dictionary.</p>
                 <code>string:1024</code>
             </td>
             <td><p>(Optional) Path in the component's outgoing directory to a
-[fuchsia.component.sandbox/Router] that returns a [fuchsia.component.sandbox/DirectoryRef]
-for this dictionary.</p>
+[fuchsia.component.sandbox/DictionaryRouter] that returns a
+[fuchsia.component.sandbox/DirectoryRef] for this dictionary.</p>
 <p>If this is set, it means the dictionary is provided by the program directly, not component
 manager. <code>source</code> and <code>source_dictionary</code> must be <code>null</code> if this is set.</p>
 </td>
