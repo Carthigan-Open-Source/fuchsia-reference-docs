@@ -358,6 +358,29 @@ Aborts an I/O operation occurring on the specified function.</p>
         </tr>
 </table>
 
+### IoReady {#Device.IoReady}
+
+<p>Returns the value of the I/O Ready bit for this function in CCCR.</p>
+
+
+
+#### Request {#Device.IoReady_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Device.IoReady_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_IoReady_Result'>Device_IoReady_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### PerformTuning {#Device.PerformTuning}
 
 <p>Perform tuning in the background. Clients can use this to update the host controller delay
@@ -542,7 +565,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 </table>
 
 ## DriverDevice {#DriverDevice}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=175)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=179)*
 <p>A driver transport variant of the <code>Device</code> protocol.</p>
 
 
@@ -892,6 +915,29 @@ Aborts an I/O operation occurring on the specified function.</p>
         </tr>
 </table>
 
+### IoReady {#DriverDevice.IoReady}
+
+<p>Returns the value of the I/O Ready bit for this function in CCCR.</p>
+
+
+
+#### Request {#DriverDevice.IoReady_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#DriverDevice.IoReady_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_IoReady_Result'>Device_IoReady_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### PerformTuning {#DriverDevice.PerformTuning}
 
 <p>Perform tuning in the background. Clients can use this to update the host controller delay
@@ -1079,7 +1125,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 ## **STRUCTS**
 
 ### Device_DisableFnIntr_Response  {#Device_DisableFnIntr_Response data-text="Device_DisableFnIntr_Response"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=68)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=72)*
 
 &lt;EMPTY&gt;
 
@@ -1089,7 +1135,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 &lt;EMPTY&gt;
 
 ### Device_DoRwByte_Response  {#Device_DoRwByte_Response data-text="Device_DoRwByte_Response"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=80)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=84)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1104,12 +1150,12 @@ include toggling a reset GPIO or power cycling the card.</p>
 </table>
 
 ### Device_DoRwTxn_Response  {#Device_DoRwTxn_Response data-text="Device_DoRwTxn_Response"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=138)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=142)*
 
 &lt;EMPTY&gt;
 
 ### Device_DoVendorControlRwByte_Response  {#Device_DoVendorControlRwByte_Response data-text="Device_DoVendorControlRwByte_Response"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=104)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=108)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1124,7 +1170,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 </table>
 
 ### Device_EnableFnIntr_Response  {#Device_EnableFnIntr_Response data-text="Device_EnableFnIntr_Response"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=67)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=71)*
 
 &lt;EMPTY&gt;
 
@@ -1134,7 +1180,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 &lt;EMPTY&gt;
 
 ### Device_GetBlockSize_Response  {#Device_GetBlockSize_Response data-text="Device_GetBlockSize_Response"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=73)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=77)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1164,7 +1210,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 </table>
 
 ### Device_GetInBandIntr_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetInBandIntr_Response data-text="Device_GetInBandIntr_Response"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=86)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=90)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1179,7 +1225,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 </table>
 
 ### Device_IntrPending_Response  {#Device_IntrPending_Response data-text="Device_IntrPending_Response"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=96)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=100)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1194,27 +1240,42 @@ include toggling a reset GPIO or power cycling the card.</p>
 </table>
 
 ### Device_IoAbort_Response  {#Device_IoAbort_Response data-text="Device_IoAbort_Response"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=94)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=98)*
 
 &lt;EMPTY&gt;
 
+### Device_IoReady_Response  {#Device_IoReady_Response data-text="Device_IoReady_Response"}
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=68)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Device_IoReady_Response.ready">
+            <td><code>ready</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Device_PerformTuning_Response  {#Device_PerformTuning_Response data-text="Device_PerformTuning_Response"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=165)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=169)*
 
 &lt;EMPTY&gt;
 
 ### Device_RegisterVmo_Response  {#Device_RegisterVmo_Response data-text="Device_RegisterVmo_Response"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=115)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=119)*
 
 &lt;EMPTY&gt;
 
 ### Device_RequestCardReset_Response  {#Device_RequestCardReset_Response data-text="Device_RequestCardReset_Response"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=154)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=158)*
 
 &lt;EMPTY&gt;
 
 ### Device_UnregisterVmo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_UnregisterVmo_Response data-text="Device_UnregisterVmo_Response"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=118)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=122)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1229,7 +1290,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 </table>
 
 ### Device_UpdateBlockSize_Response  {#Device_UpdateBlockSize_Response data-text="Device_UpdateBlockSize_Response"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=72)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=76)*
 
 &lt;EMPTY&gt;
 
@@ -1396,7 +1457,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 ## **UNIONS**
 
 ### Device_DisableFnIntr_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_DisableFnIntr_Result data-text="Device_DisableFnIntr_Result"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=68)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=72)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_DisableFnIntr_Result.response">
@@ -1440,7 +1501,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 </table>
 
 ### Device_DoRwByte_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_DoRwByte_Result data-text="Device_DoRwByte_Result"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=80)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=84)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_DoRwByte_Result.response">
@@ -1462,7 +1523,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 </table>
 
 ### Device_DoRwTxn_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_DoRwTxn_Result data-text="Device_DoRwTxn_Result"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=138)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=142)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_DoRwTxn_Result.response">
@@ -1484,7 +1545,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 </table>
 
 ### Device_DoVendorControlRwByte_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_DoVendorControlRwByte_Result data-text="Device_DoVendorControlRwByte_Result"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=104)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=108)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_DoVendorControlRwByte_Result.response">
@@ -1506,7 +1567,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 </table>
 
 ### Device_EnableFnIntr_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_EnableFnIntr_Result data-text="Device_EnableFnIntr_Result"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=67)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=71)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_EnableFnIntr_Result.response">
@@ -1550,7 +1611,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 </table>
 
 ### Device_GetBlockSize_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetBlockSize_Result data-text="Device_GetBlockSize_Result"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=73)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=77)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetBlockSize_Result.response">
@@ -1594,7 +1655,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 </table>
 
 ### Device_GetInBandIntr_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetInBandIntr_Result data-text="Device_GetInBandIntr_Result"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=86)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=90)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetInBandIntr_Result.response">
@@ -1616,7 +1677,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 </table>
 
 ### Device_IntrPending_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_IntrPending_Result data-text="Device_IntrPending_Result"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=96)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=100)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_IntrPending_Result.response">
@@ -1638,7 +1699,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 </table>
 
 ### Device_IoAbort_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_IoAbort_Result data-text="Device_IoAbort_Result"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=94)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=98)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_IoAbort_Result.response">
@@ -1659,8 +1720,30 @@ include toggling a reset GPIO or power cycling the card.</p>
         </tr>
 </table>
 
+### Device_IoReady_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_IoReady_Result data-text="Device_IoReady_Result"}
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=68)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_IoReady_Result.response">
+<td><h3 id="Device_IoReady_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_IoReady_Response'>Device_IoReady_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_IoReady_Result.err">
+<td><h3 id="Device_IoReady_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Device_PerformTuning_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_PerformTuning_Result data-text="Device_PerformTuning_Result"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=165)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=169)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_PerformTuning_Result.response">
@@ -1682,7 +1765,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 </table>
 
 ### Device_RegisterVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_RegisterVmo_Result data-text="Device_RegisterVmo_Result"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=115)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=119)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_RegisterVmo_Result.response">
@@ -1704,7 +1787,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 </table>
 
 ### Device_RequestCardReset_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_RequestCardReset_Result data-text="Device_RequestCardReset_Result"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=154)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=158)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_RequestCardReset_Result.response">
@@ -1726,7 +1809,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 </table>
 
 ### Device_UnregisterVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_UnregisterVmo_Result data-text="Device_UnregisterVmo_Result"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=118)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=122)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_UnregisterVmo_Result.response">
@@ -1748,7 +1831,7 @@ include toggling a reset GPIO or power cycling the card.</p>
 </table>
 
 ### Device_UpdateBlockSize_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_UpdateBlockSize_Result data-text="Device_UpdateBlockSize_Result"}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=72)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=76)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_UpdateBlockSize_Result.response">
@@ -1885,11 +1968,11 @@ Type: <code>uint32</code>
 
 ### DriverService {#DriverService data-text="DriverService"}
 
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=179)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=183)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=180">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=184">device</a></td>
             <td>
                 <code>fuchsia.hardware.sdio/DriverDevice</code>
             </td>
@@ -1898,11 +1981,11 @@ Type: <code>uint32</code>
 </table>
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=168)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=172)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=169">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=173">device</a></td>
             <td>
                 <code>fuchsia.hardware.sdio/Device</code>
             </td>
