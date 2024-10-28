@@ -188,7 +188,7 @@ independently. For example: the internal cache of a larger process.</p>
 <td><h3 id="KernelStatistics.memory_stats" class="add-link hide-from-toc">1</h3></td>
             <td><code>memory_stats</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.kernel/'>fuchsia.kernel</a>/<a class='link' href='../fuchsia.kernel/#MemoryStatsExtended'>MemoryStatsExtended</a></code>
+                <code><a class='link' href='../fuchsia.kernel/'>fuchsia.kernel</a>/<a class='link' href='../fuchsia.kernel/#MemoryStats'>MemoryStats</a></code>
             </td>
             <td></td>
         </tr>
