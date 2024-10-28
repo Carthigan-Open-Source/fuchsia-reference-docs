@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## InBandInterrupt {#InBandInterrupt}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=117)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=122)*
 
 
 ### Callback {#InBandInterrupt.Callback}
@@ -27,7 +27,7 @@
 &lt;EMPTY&gt;
 
 ## Sdmmc {#Sdmmc}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=123)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=128)*
 
 
 ### AckInBandInterrupt {#Sdmmc.AckInBandInterrupt}
@@ -436,7 +436,7 @@ client.</li>
 ## **STRUCTS**
 
 ### SdmmcBufferRegion [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SdmmcBufferRegion data-text="SdmmcBufferRegion"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=51)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=55)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -470,7 +470,7 @@ RegisterVmo if type is VMO_ID.</p>
 </table>
 
 ### SdmmcHostInfo  {#SdmmcHostInfo data-text="SdmmcHostInfo"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=101)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=105)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -486,9 +486,10 @@ RegisterVmo if type is VMO_ID.</p>
         <tr id="SdmmcHostInfo.max_transfer_size">
             <td><code>max_transfer_size</code></td>
             <td>
-                <code>uint64</code>
+                <code>uint32</code>
             </td>
-            <td><p>Maximum data request size</p>
+            <td><p>Maximum data request size, in bytes.
+Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -504,7 +505,7 @@ RegisterVmo if type is VMO_ID.</p>
 </table>
 
 ### SdmmcReq [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SdmmcReq data-text="SdmmcReq"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=60)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=64)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -572,7 +573,7 @@ buffers below.</p>
 </table>
 
 ### Sdmmc_HostInfo_Response  {#Sdmmc_HostInfo_Response data-text="Sdmmc_HostInfo_Response"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=125)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=130)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -587,27 +588,27 @@ buffers below.</p>
 </table>
 
 ### Sdmmc_HwReset_Response  {#Sdmmc_HwReset_Response data-text="Sdmmc_HwReset_Response"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=145)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=150)*
 
 &lt;EMPTY&gt;
 
 ### Sdmmc_PerformTuning_Response  {#Sdmmc_PerformTuning_Response data-text="Sdmmc_PerformTuning_Response"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=149)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=154)*
 
 &lt;EMPTY&gt;
 
 ### Sdmmc_RegisterInBandInterrupt_Response  {#Sdmmc_RegisterInBandInterrupt_Response data-text="Sdmmc_RegisterInBandInterrupt_Response"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=157)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=162)*
 
 &lt;EMPTY&gt;
 
 ### Sdmmc_RegisterVmo_Response  {#Sdmmc_RegisterVmo_Response data-text="Sdmmc_RegisterVmo_Response"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=177)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=182)*
 
 &lt;EMPTY&gt;
 
 ### Sdmmc_Request_Response  {#Sdmmc_Request_Response data-text="Sdmmc_Request_Response"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=209)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=214)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -622,27 +623,27 @@ buffers below.</p>
 </table>
 
 ### Sdmmc_SetBusFreq_Response  {#Sdmmc_SetBusFreq_Response data-text="Sdmmc_SetBusFreq_Response"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=139)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=144)*
 
 &lt;EMPTY&gt;
 
 ### Sdmmc_SetBusWidth_Response  {#Sdmmc_SetBusWidth_Response data-text="Sdmmc_SetBusWidth_Response"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=135)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=140)*
 
 &lt;EMPTY&gt;
 
 ### Sdmmc_SetSignalVoltage_Response  {#Sdmmc_SetSignalVoltage_Response data-text="Sdmmc_SetSignalVoltage_Response"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=131)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=136)*
 
 &lt;EMPTY&gt;
 
 ### Sdmmc_SetTiming_Response  {#Sdmmc_SetTiming_Response data-text="Sdmmc_SetTiming_Response"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=143)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=148)*
 
 &lt;EMPTY&gt;
 
 ### Sdmmc_UnregisterVmo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Sdmmc_UnregisterVmo_Response data-text="Sdmmc_UnregisterVmo_Response"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=182)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=187)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -662,7 +663,7 @@ buffers below.</p>
 ### SdmmcBusWidth [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SdmmcBusWidth data-text="SdmmcBusWidth"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=22)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=26)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -691,7 +692,7 @@ Type: <code>uint8</code>
 ### SdmmcTiming [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SdmmcTiming data-text="SdmmcTiming"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=29)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=33)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -755,7 +756,7 @@ Type: <code>uint8</code>
 ### SdmmcVoltage [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SdmmcVoltage data-text="SdmmcVoltage"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=16)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=20)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -855,7 +856,7 @@ default value is true if no metadata is specified.</p>
 ## **UNIONS**
 
 ### SdmmcBuffer [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SdmmcBuffer data-text="SdmmcBuffer"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=43)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=47)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SdmmcBuffer.vmo_id">
@@ -880,7 +881,7 @@ pinned upon entering Request and is unpinned before returning.</p>
 </table>
 
 ### Sdmmc_HostInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Sdmmc_HostInfo_Result data-text="Sdmmc_HostInfo_Result"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=125)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=130)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Sdmmc_HostInfo_Result.response">
@@ -902,7 +903,7 @@ pinned upon entering Request and is unpinned before returning.</p>
 </table>
 
 ### Sdmmc_HwReset_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Sdmmc_HwReset_Result data-text="Sdmmc_HwReset_Result"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=145)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=150)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Sdmmc_HwReset_Result.response">
@@ -924,7 +925,7 @@ pinned upon entering Request and is unpinned before returning.</p>
 </table>
 
 ### Sdmmc_PerformTuning_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Sdmmc_PerformTuning_Result data-text="Sdmmc_PerformTuning_Result"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=149)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=154)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Sdmmc_PerformTuning_Result.response">
@@ -946,7 +947,7 @@ pinned upon entering Request and is unpinned before returning.</p>
 </table>
 
 ### Sdmmc_RegisterInBandInterrupt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Sdmmc_RegisterInBandInterrupt_Result data-text="Sdmmc_RegisterInBandInterrupt_Result"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=157)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=162)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Sdmmc_RegisterInBandInterrupt_Result.response">
@@ -968,7 +969,7 @@ pinned upon entering Request and is unpinned before returning.</p>
 </table>
 
 ### Sdmmc_RegisterVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Sdmmc_RegisterVmo_Result data-text="Sdmmc_RegisterVmo_Result"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=177)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=182)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Sdmmc_RegisterVmo_Result.response">
@@ -990,7 +991,7 @@ pinned upon entering Request and is unpinned before returning.</p>
 </table>
 
 ### Sdmmc_Request_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Sdmmc_Request_Result data-text="Sdmmc_Request_Result"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=209)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=214)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Sdmmc_Request_Result.response">
@@ -1012,7 +1013,7 @@ pinned upon entering Request and is unpinned before returning.</p>
 </table>
 
 ### Sdmmc_SetBusFreq_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Sdmmc_SetBusFreq_Result data-text="Sdmmc_SetBusFreq_Result"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=139)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=144)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Sdmmc_SetBusFreq_Result.response">
@@ -1034,7 +1035,7 @@ pinned upon entering Request and is unpinned before returning.</p>
 </table>
 
 ### Sdmmc_SetBusWidth_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Sdmmc_SetBusWidth_Result data-text="Sdmmc_SetBusWidth_Result"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=135)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=140)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Sdmmc_SetBusWidth_Result.response">
@@ -1056,7 +1057,7 @@ pinned upon entering Request and is unpinned before returning.</p>
 </table>
 
 ### Sdmmc_SetSignalVoltage_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Sdmmc_SetSignalVoltage_Result data-text="Sdmmc_SetSignalVoltage_Result"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=131)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=136)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Sdmmc_SetSignalVoltage_Result.response">
@@ -1078,7 +1079,7 @@ pinned upon entering Request and is unpinned before returning.</p>
 </table>
 
 ### Sdmmc_SetTiming_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Sdmmc_SetTiming_Result data-text="Sdmmc_SetTiming_Result"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=143)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=148)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Sdmmc_SetTiming_Result.response">
@@ -1100,7 +1101,7 @@ pinned upon entering Request and is unpinned before returning.</p>
 </table>
 
 ### Sdmmc_UnregisterVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Sdmmc_UnregisterVmo_Result data-text="Sdmmc_UnregisterVmo_Result"}
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=182)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=187)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Sdmmc_UnregisterVmo_Result.response">
@@ -1127,7 +1128,7 @@ pinned upon entering Request and is unpinned before returning.</p>
 ### SdmmcHostCap [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SdmmcHostCap data-text="SdmmcHostCap"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=83)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=87)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1177,7 +1178,7 @@ Type: <code>uint64</code>
 ### SdmmcHostPrefs [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SdmmcHostPrefs data-text="SdmmcHostPrefs"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=95)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=99)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1201,7 +1202,7 @@ Type: <code>uint64</code>
 ### SdmmcVmoRight [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SdmmcVmoRight data-text="SdmmcVmoRight"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=110)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=115)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1222,6 +1223,16 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_TRANSFER_UNBOUNDED">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=18">MAX_TRANSFER_UNBOUNDED</a></td>
+                <td>
+                    <code>4294967295</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum value for a transfer size, identifying that there
+effectively exists no maximum for a single operation.</p>
+</td>
+        </tr>
         <tr id="SDMMC_MAX_CLIENT_ID">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=14">SDMMC_MAX_CLIENT_ID</a></td>
                 <td>
@@ -1233,7 +1244,7 @@ the moment, however if that changes later this value will be increased.</p>
 </td>
         </tr>
         <tr id="SDMMC_PAGES_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=81">SDMMC_PAGES_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=85">SDMMC_PAGES_COUNT</a></td>
                 <td>
                     <code>512</code>
                 </td>
@@ -1249,11 +1260,11 @@ matches DMA_DESC_COUNT in dev/block/sdhci
 
 ### SdmmcService {#SdmmcService data-text="SdmmcService"}
 
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=214)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=219)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="sdmmc">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=215">sdmmc</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=220">sdmmc</a></td>
             <td>
                 <code>fuchsia.hardware.sdmmc/Sdmmc</code>
             </td>
