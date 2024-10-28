@@ -433,7 +433,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 </table>
 
 ### Screenshot [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Screenshot data-text="Screenshot"}
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=124)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=159)*
 <p>An encoded image of the screen.</p>
 
 <table>
@@ -534,7 +534,7 @@ filesystem.</p>
 ### ImageEncoding [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ImageEncoding data-text="ImageEncoding"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=119)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=154)*
 <p>The encoding used for the image.</p>
 <p>Today, only PNG is supported, but in the future the screenshot could be
 returned in other encodings if need arises.</p>
@@ -679,7 +679,7 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
 ### Annotations  {#Annotations data-text="Annotations"}
 
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=89)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=99)*
 <p>Annotations about the device's state.</p>
 <p>Clients typically upload the data straight to servers. So the data comes in the form of
 arbitrary key-value pairs that clients can directly forward to the servers.</p>
@@ -693,6 +693,21 @@ arbitrary key-value pairs that clients can directly forward to the servers.</p>
                 <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;:64</code>
             </td>
             <td><p>A vector of key-value string pairs. Keys are guaranteed to be unique.</p>
+<h1>Deprecation</h1>
+<p>Feedback is getting close to the limit defined by MAX_NUM_ANNOTATIONS_PROVIDED. Clients
+should migrate to |annotations2|, which will include all annotations included in
+|annotations| but has a higher limit for future growth.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="Annotations.annotations2">
+<td><h3 id="Annotations.annotations2" class="add-link hide-from-toc">2</h3></td>
+            <td><code>annotations2</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;:512</code>
+            </td>
+            <td><p>A vector of key-value string pairs. Keys are guaranteed to be unique.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -948,7 +963,7 @@ characters will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
 ### GetAnnotationsParameters  {#GetAnnotationsParameters data-text="GetAnnotationsParameters"}
 
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=55)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=65)*
 <p>Parameters for the DataProvider::GetAnnotations() method.</p>
 
 <table>
@@ -971,7 +986,7 @@ certain time.</p>
 ### GetSnapshotParameters [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#GetSnapshotParameters data-text="GetSnapshotParameters"}
 
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=66)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=76)*
 <p>Parameters for the DataProvider::GetSnapshot() method.</p>
 
 <table>
@@ -1144,7 +1159,7 @@ always have a value this field is provided.</p>
 ### Snapshot [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Snapshot data-text="Snapshot"}
 
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=98)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=119)*
 <p>Snapshot about the device's state.</p>
 <p>Clients typically upload the data straight to servers. So the data comes in the form of
 arbitrary key-value pairs that clients can directly forward to the servers.</p>
@@ -1173,6 +1188,23 @@ version, etc.) and one file per attachment (logs, Inspect data, etc.).</p>
             <td><p>A vector of key-value string pairs. Keys are guaranteed to be unique.</p>
 <p>While the annotations are included in the ZIP archive itself, some clients also want them
 separately to index or augment them so we provide them separately as well.</p>
+<h1>Deprecation</h1>
+<p>Feedback is getting close to the limit defined by MAX_NUM_ANNOTATIONS_PROVIDED. Clients
+should migrate to |annotations2|, which will include all annotations included in
+|annotations| but has a higher limit for future growth.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="Snapshot.annotations2">
+<td><h3 id="Snapshot.annotations2" class="add-link hide-from-toc">3</h3></td>
+            <td><code>annotations2</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;:512</code>
+            </td>
+            <td><p>A vector of key-value string pairs. Keys are guaranteed to be unique.</p>
+<p>While the annotations are included in the ZIP archive itself, some clients also want them
+separately to index or augment them so we provide them separately as well.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -1296,6 +1328,15 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
+        <tr id="MAX_NUM_ANNOTATIONS2_PROVIDED">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=61">MAX_NUM_ANNOTATIONS2_PROVIDED</a></td>
+                <td>
+                    <code>512</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
         <tr id="MAX_NUM_ANNOTATIONS_PER_CRASH_REPORT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=29">MAX_NUM_ANNOTATIONS_PER_CRASH_REPORT</a></td>
                 <td>
@@ -1313,12 +1354,17 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
         <tr id="MAX_NUM_ANNOTATIONS_PROVIDED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=52">MAX_NUM_ANNOTATIONS_PROVIDED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=58">MAX_NUM_ANNOTATIONS_PROVIDED</a></td>
                 <td>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td><h1>Deprecation</h1>
+<p>Feedback is getting close to the limit defined by MAX_NUM_ANNOTATIONS_PROVIDED. Clients
+should migrate to using MAX_NUM_ANNOTATIONS2_PROVIDED with |annotations2|, which will include
+all annotations included in |annotations| but has a higher limit for future growth.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+</td>
         </tr>
         <tr id="MAX_NUM_ATTACHMENTS_PER_CRASH_REPORT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=30">MAX_NUM_ATTACHMENTS_PER_CRASH_REPORT</a></td>
