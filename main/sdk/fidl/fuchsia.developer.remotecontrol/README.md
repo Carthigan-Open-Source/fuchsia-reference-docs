@@ -9,8 +9,59 @@
 ## **PROTOCOLS**
 
 ## RemoteControl {#RemoteControl}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=28)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=30)*
 
+
+### ConnectCapability {#RemoteControl.ConnectCapability}
+
+<p>Connects a channel to a service, given a moniker and a channel iff the component identified
+by the given moniker exposes a capability of the requested name.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#RemoteControl.ConnectCapability_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>moniker</code></td>
+            <td>
+                <code>string:4096</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>capability_set</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sys2/'>fuchsia.sys2</a>/<a class='link' href='../fuchsia.sys2/#OpenDirType'>OpenDirType</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>capability_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>server_channel</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#RemoteControl.ConnectCapability_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#RemoteControl_ConnectCapability_Result'>RemoteControl_ConnectCapability_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ### EchoString {#RemoteControl.EchoString}
 
@@ -124,6 +175,9 @@
 
 ### OpenCapability {#RemoteControl.OpenCapability}
 
+<p>Connects a channel to a service, given a moniker and a channel iff the component identified
+by the given moniker exposes a capability of the requested name.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span> <span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -214,8 +268,13 @@
         </tr>
 </table>
 
+### RemoteControl_ConnectCapability_Response  {#RemoteControl_ConnectCapability_Response data-text="RemoteControl_ConnectCapability_Response"}
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=69)*
+
+&lt;EMPTY&gt;
+
 ### RemoteControl_IdentifyHost_Response  {#RemoteControl_IdentifyHost_Response data-text="RemoteControl_IdentifyHost_Response"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=43)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=45)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -230,7 +289,7 @@
 </table>
 
 ### RemoteControl_OpenCapability_Response  {#RemoteControl_OpenCapability_Response data-text="RemoteControl_OpenCapability_Response"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=56)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=59)*
 
 &lt;EMPTY&gt;
 
@@ -333,7 +392,7 @@ Type: <code>uint32</code>
 ### TunnelError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TunnelError data-text="TunnelError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=16)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=18)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -434,8 +493,38 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
+### RemoteControl_ConnectCapability_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RemoteControl_ConnectCapability_Result data-text="RemoteControl_ConnectCapability_Result"}
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=69)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="RemoteControl_ConnectCapability_Result.response">
+<td><h3 id="RemoteControl_ConnectCapability_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RemoteControl_ConnectCapability_Response'>RemoteControl_ConnectCapability_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="RemoteControl_ConnectCapability_Result.err">
+<td><h3 id="RemoteControl_ConnectCapability_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#ConnectCapabilityError'>ConnectCapabilityError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="RemoteControl_ConnectCapability_Result.framework_err">
+<td><h3 id="RemoteControl_ConnectCapability_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### RemoteControl_IdentifyHost_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RemoteControl_IdentifyHost_Result data-text="RemoteControl_IdentifyHost_Result"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=43)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=45)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RemoteControl_IdentifyHost_Result.response">
@@ -465,7 +554,7 @@ Type: <code>uint32</code>
 </table>
 
 ### RemoteControl_OpenCapability_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RemoteControl_OpenCapability_Result data-text="RemoteControl_OpenCapability_Result"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=56)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=59)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RemoteControl_OpenCapability_Result.response">
@@ -501,7 +590,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_CONNECT_MATCHES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=14">MAX_CONNECT_MATCHES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=16">MAX_CONNECT_MATCHES</a></td>
                 <td>
                     <code>5</code>
                 </td>
@@ -509,7 +598,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="MAX_NUM_MATCHES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=13">MAX_NUM_MATCHES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=15">MAX_NUM_MATCHES</a></td>
                 <td>
                     <code>250</code>
                 </td>
