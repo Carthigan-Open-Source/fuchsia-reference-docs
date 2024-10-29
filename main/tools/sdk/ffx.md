@@ -12771,7 +12771,8 @@ __Examples__
 
 <pre>Sample invocations:
 
-    // Download core.vim3 of current ffx version.
+    // Download core.vim3 based on current ffx version. Note it will download
+    // the latest version of the date section.
     ffx product download core.vim3 ~/local_pb
 
     // Download core.vim3 with version 19.20240302.2.1
@@ -12920,7 +12921,8 @@ __Examples__
 
 <pre>Sample invocations:
 
-    // List all product names of current ffx version.
+    // List all product names based on current ffx version. Note it will list
+    // the latest version of the date section.
     ffx product list
 
     // List all product names with version 19.20240302.2.1
