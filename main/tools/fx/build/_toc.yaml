@@ -57,6 +57,8 @@ toc:
   path: /reference/tools/fx/cmd/set-build-dir.md
 - title: "use"
   path: /reference/tools/fx/cmd/use.md
+- title: "add-host-test"
+  path: /reference/tools/fx/cmd/add-host-test.md
 - title: "add-test"
   path: /reference/tools/fx/cmd/add-test.md
 - title: "build-product"

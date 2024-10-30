@@ -127,6 +127,7 @@ contrib directory provides a pointer to the member that supports each script.
 
 Command | Category | Description
 ------- | -------- | -----------
+[add-host-test](cmd/add-host-test.md) | [Build](build/README.md) | add a GN label to args.gn and regen
 [add-test](cmd/add-test.md) | [Build](build/README.md) | add a GN label to args.gn and regen
 [arm-esr](cmd/arm-esr.md) | [Other](other/README.md) | decode ARM Exception Syndrome Register values
 [bindc](cmd/bindc.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | run the bind program compiler and debugger

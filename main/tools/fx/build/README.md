@@ -31,6 +31,7 @@ Command | Description
 [set](../cmd/set.md) | set up a build directory
 [set-build-dir](../cmd/set-build-dir.md) | set the default build directory used by other fx commands
 [use](../cmd/use.md) | re-use a previous build directory set up by `fx set`
+[add-host-test](../cmd/add-host-test.md) | add a GN label to args.gn and regen
 [add-test](../cmd/add-test.md) | add a GN label to args.gn and regen
 [build-product](../cmd/build-product.md) | build the current default product bundle
 [check-deps](../cmd/check-deps.md) | checks dependency graph in areas
