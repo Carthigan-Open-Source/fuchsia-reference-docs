@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## ConfigOverride {#ConfigOverride}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=324)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=337)*
 <p>Manages structured configuration override values for components.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -131,7 +131,7 @@ minutes have passed, whichever comes first.</p>
 </table>
 
 ## InstanceIterator {#InstanceIterator}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=350)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=363)*
 <p>An iterator over all instances in the realm</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -446,7 +446,7 @@ monikers must start with &quot;./&quot;.</p>
 </table>
 
 ## ManifestBytesIterator {#ManifestBytesIterator}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=358)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=371)*
 <p>An iterator over the bytes of an instance's manifest</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -474,12 +474,12 @@ monikers must start with &quot;./&quot;.</p>
 </table>
 
 ## RealmExplorer {#RealmExplorer}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=376)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=389)*
 <p>Offers basic introspection into component instances under a realm.</p>
 
 
 ## RealmQuery {#RealmQuery}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=226)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=231)*
 <p>Offers detailed introspection into component instances under a realm.</p>
 
 
@@ -723,7 +723,7 @@ compatible with overnet.</p>
 ### Open {#RealmQuery.Open}
 
 <p>Makes an fuchsia.io.Directory/Open call on a directory in an instance.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 11</span></div>
 
 
 
@@ -778,6 +778,50 @@ compatible with overnet.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#RealmQuery_Open_Result'>RealmQuery_Open_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### OpenDirectory {#RealmQuery.OpenDirectory}
+
+<p>Opens the specified directory in an instance.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#RealmQuery.OpenDirectory_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>moniker</code></td>
+            <td>
+                <code>string:4096</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>dir_type</code></td>
+            <td>
+                <code><a class='link' href='#OpenDirType'>OpenDirType</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>object</code></td>
+            <td>
+                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#RealmQuery.OpenDirectory_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#RealmQuery_OpenDirectory_Result'>RealmQuery_OpenDirectory_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1224,12 +1268,12 @@ is exited we expect the system will reboot.</p>
 ## **STRUCTS**
 
 ### ConfigOverride_SetStructuredConfig_Response  {#ConfigOverride_SetStructuredConfig_Response data-text="ConfigOverride_SetStructuredConfig_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=334)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=347)*
 
 &lt;EMPTY&gt;
 
 ### ConfigOverride_UnsetStructuredConfig_Response  {#ConfigOverride_UnsetStructuredConfig_Response data-text="ConfigOverride_UnsetStructuredConfig_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=345)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=358)*
 
 &lt;EMPTY&gt;
 
@@ -1284,12 +1328,12 @@ is exited we expect the system will reboot.</p>
 &lt;EMPTY&gt;
 
 ### RealmQuery_ConnectToStorageAdmin_Response  {#RealmQuery_ConnectToStorageAdmin_Response data-text="RealmQuery_ConnectToStorageAdmin_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=318)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=331)*
 
 &lt;EMPTY&gt;
 
 ### RealmQuery_ConstructNamespace_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RealmQuery_ConstructNamespace_Response data-text="RealmQuery_ConstructNamespace_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=296)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=301)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1305,7 +1349,7 @@ is exited we expect the system will reboot.</p>
 </table>
 
 ### RealmQuery_GetAllInstances_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RealmQuery_GetAllInstances_Response data-text="RealmQuery_GetAllInstances_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=285)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=290)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1320,7 +1364,7 @@ is exited we expect the system will reboot.</p>
 </table>
 
 ### RealmQuery_GetInstance_Response  {#RealmQuery_GetInstance_Response data-text="RealmQuery_GetInstance_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=231)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=236)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1335,7 +1379,7 @@ is exited we expect the system will reboot.</p>
 </table>
 
 ### RealmQuery_GetManifest_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RealmQuery_GetManifest_Response data-text="RealmQuery_GetManifest_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=253)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=258)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1350,7 +1394,7 @@ is exited we expect the system will reboot.</p>
 </table>
 
 ### RealmQuery_GetResolvedDeclaration_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RealmQuery_GetResolvedDeclaration_Response data-text="RealmQuery_GetResolvedDeclaration_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=244)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=249)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1365,7 +1409,7 @@ is exited we expect the system will reboot.</p>
 </table>
 
 ### RealmQuery_GetStructuredConfig_Response  {#RealmQuery_GetStructuredConfig_Response data-text="RealmQuery_GetStructuredConfig_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=277)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=282)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1379,13 +1423,18 @@ is exited we expect the system will reboot.</p>
         </tr>
 </table>
 
+### RealmQuery_OpenDirectory_Response  {#RealmQuery_OpenDirectory_Response data-text="RealmQuery_OpenDirectory_Response"}
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=323)*
+
+&lt;EMPTY&gt;
+
 ### RealmQuery_Open_Response  {#RealmQuery_Open_Response data-text="RealmQuery_Open_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=310)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=315)*
 
 &lt;EMPTY&gt;
 
 ### RealmQuery_ResolveDeclaration_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RealmQuery_ResolveDeclaration_Response data-text="RealmQuery_ResolveDeclaration_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=269)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=274)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1530,7 +1579,7 @@ Type: <code>uint32</code>
 ### ConnectToStorageAdminError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConnectToStorageAdminError data-text="ConnectToStorageAdminError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=143)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=148)*
 <p>Errors that can be returned by the ConnectToStorageAdmin call.</p>
 
 <table>
@@ -1570,7 +1619,7 @@ Type: <code>uint32</code>
 ### ConstructNamespaceError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConstructNamespaceError data-text="ConstructNamespaceError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=131)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=136)*
 <p>Errors that can be returned by the ConstructNamespace call.</p>
 
 <table>
@@ -1878,7 +1927,7 @@ Type: <code>uint32</code>
 ### OpenDirType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OpenDirType data-text="OpenDirType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=204)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=209)*
 <p>The directories of an instance that can be opened by component manager.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -1973,6 +2022,7 @@ The component will always be started if not already.</p>
 <td><h3 id="OpenError.BAD_PATH" class="add-link hide-from-toc">BAD_PATH</h3></td>
             <td><code>8</code></td>
             <td><p>The given path could not be parsed by component manager.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
 </td>
         </tr>
         <tr id="OpenError.INSTANCE_FAILED_TO_START">
@@ -1980,7 +2030,14 @@ The component will always be started if not already.</p>
             <td><code>9</code></td>
             <td><p>Serving the requested directory requires starting the instance, but the
 instance failed to start.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 19</span></div>
+</td>
+        </tr>
+        <tr id="OpenError.INSTANCE_DESTROYED">
+<td><h3 id="OpenError.INSTANCE_DESTROYED" class="add-link hide-from-toc">INSTANCE_DESTROYED</h3></td>
+            <td><code>10</code></td>
+            <td><p>Instance matching moniker was destroyed.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -1988,7 +2045,7 @@ instance failed to start.</p>
 ### RealmQueryError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RealmQueryError data-text="RealmQueryError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=366)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=379)*
 <p>Errors that can be returned by the RealmQuery API.</p>
 
 <table>
@@ -2279,7 +2336,7 @@ Type: <code>uint32</code>
 ### ExecutionInfo  {#ExecutionInfo data-text="ExecutionInfo"}
 
 
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=197)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=202)*
 <p>Information about the execution state of a component instance.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -2299,7 +2356,7 @@ Type: <code>uint32</code>
 ### Instance  {#Instance data-text="Instance"}
 
 
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=166)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=171)*
 <p>Describes a component instance under a realm.</p>
 <p>Note: This structure is expected to fit in a single Zircon channel message.
 Do not add fields that have the potential to violate that constraint.
@@ -2359,7 +2416,7 @@ If the component is not resolved, this field is not set.</p>
 ### ResolvedInfo  {#ResolvedInfo data-text="ResolvedInfo"}
 
 
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=186)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=191)*
 <p>Information about the resolved state of a component instance.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -2552,7 +2609,7 @@ including the collection name if the component is a child.</p>
 ## **UNIONS**
 
 ### ChildLocation [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ChildLocation data-text="ChildLocation"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=218)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=223)*
 <p>Locations from which a child could be resolved under a given parent.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -2567,7 +2624,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### ConfigOverride_SetStructuredConfig_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConfigOverride_SetStructuredConfig_Result data-text="ConfigOverride_SetStructuredConfig_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=334)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=347)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ConfigOverride_SetStructuredConfig_Result.response">
@@ -2597,7 +2654,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### ConfigOverride_UnsetStructuredConfig_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConfigOverride_UnsetStructuredConfig_Result data-text="ConfigOverride_UnsetStructuredConfig_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=345)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=358)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ConfigOverride_UnsetStructuredConfig_Result.response">
@@ -2803,7 +2860,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### RealmQuery_ConnectToStorageAdmin_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RealmQuery_ConnectToStorageAdmin_Result data-text="RealmQuery_ConnectToStorageAdmin_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=318)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=331)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RealmQuery_ConnectToStorageAdmin_Result.response">
@@ -2825,7 +2882,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### RealmQuery_ConstructNamespace_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RealmQuery_ConstructNamespace_Result data-text="RealmQuery_ConstructNamespace_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=296)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=301)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RealmQuery_ConstructNamespace_Result.response">
@@ -2847,7 +2904,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### RealmQuery_GetAllInstances_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RealmQuery_GetAllInstances_Result data-text="RealmQuery_GetAllInstances_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=285)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=290)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RealmQuery_GetAllInstances_Result.response">
@@ -2869,7 +2926,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### RealmQuery_GetInstance_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RealmQuery_GetInstance_Result data-text="RealmQuery_GetInstance_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=231)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=236)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RealmQuery_GetInstance_Result.response">
@@ -2891,7 +2948,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### RealmQuery_GetManifest_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RealmQuery_GetManifest_Result data-text="RealmQuery_GetManifest_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=253)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=258)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RealmQuery_GetManifest_Result.response">
@@ -2913,7 +2970,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### RealmQuery_GetResolvedDeclaration_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RealmQuery_GetResolvedDeclaration_Result data-text="RealmQuery_GetResolvedDeclaration_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=244)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=249)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RealmQuery_GetResolvedDeclaration_Result.response">
@@ -2935,7 +2992,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### RealmQuery_GetStructuredConfig_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RealmQuery_GetStructuredConfig_Result data-text="RealmQuery_GetStructuredConfig_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=277)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=282)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RealmQuery_GetStructuredConfig_Result.response">
@@ -2956,8 +3013,30 @@ including the collection name if the component is a child.</p>
         </tr>
 </table>
 
+### RealmQuery_OpenDirectory_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RealmQuery_OpenDirectory_Result data-text="RealmQuery_OpenDirectory_Result"}
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=323)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="RealmQuery_OpenDirectory_Result.response">
+<td><h3 id="RealmQuery_OpenDirectory_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RealmQuery_OpenDirectory_Response'>RealmQuery_OpenDirectory_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="RealmQuery_OpenDirectory_Result.err">
+<td><h3 id="RealmQuery_OpenDirectory_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#OpenError'>OpenError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### RealmQuery_Open_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RealmQuery_Open_Result data-text="RealmQuery_Open_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=310)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=315)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RealmQuery_Open_Result.response">
@@ -2979,7 +3058,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### RealmQuery_ResolveDeclaration_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RealmQuery_ResolveDeclaration_Result data-text="RealmQuery_ResolveDeclaration_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=269)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=274)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RealmQuery_ResolveDeclaration_Result.response">
