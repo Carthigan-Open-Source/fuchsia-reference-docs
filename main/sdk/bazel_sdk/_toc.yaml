@@ -256,6 +256,8 @@ toc:
       path: /reference/bazel_sdk/tuf_repo.md
     - title: tuf_repo_root
       path: /reference/bazel_sdk/tuf_repo_root.md
+    - title: variant_select
+      path: /reference/bazel_sdk/variant_select.md
     - title: verbs.custom
       path: /reference/bazel_sdk/verbs.custom.md
   - title: Repository Rules
