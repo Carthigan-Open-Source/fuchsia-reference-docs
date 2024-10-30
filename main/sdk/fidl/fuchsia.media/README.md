@@ -2156,7 +2156,6 @@ meet audio or video deadlines.</p>
 <p><code>name</code> is the name of a system memory role to apply to the memory given by
 <code>vmar_handle</code> -- different products may customize the underlying memory strategy based
 on the requested role.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
 
 
 
@@ -2215,7 +2214,6 @@ on the requested role.</p>
 ### UnregisterMemoryRange {#ProfileProvider.UnregisterMemoryRange}
 
 <p>Reset a memory range's memory profile.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
 
 
 
@@ -5050,10 +5048,9 @@ Type: <code>uint32</code>
 ### CodecProfile [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CodecProfile data-text="CodecProfile"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=692)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=691)*
 <p>A list of permitted codec profiles. This list should be flexible since codecs can and will be added
 in the future. This can contain both video and audio profiles if needed.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5619,7 +5616,7 @@ decryptor.</li>
 ### FormatDetails  {#FormatDetails data-text="FormatDetails"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=740)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=739)*
 <p>FormatDetails</p>
 <p>This describes/details the format on input or output of a StreamProcessor
 (separate instances for input vs. output).</p>
@@ -5712,7 +5709,6 @@ provided to the decoder. Certain formats like VP9 and AV1 include the encoded pr
 their elementary bitstream so it is possible for those decoders to figure out the profile
 the stream is encoded in. Regardless, clients should provide the encoded profile if
 possible.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
         </tr>
 </table>
@@ -6402,7 +6398,7 @@ buffers again using the same buffer_constraints_version_ordinal.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span></div>
 <p><b>DEPRECATED </b>- Ignore. Obsolete.</p></td>
         </tr>
         <tr id="StreamBufferPartialSettings.packet_count_for_server">
@@ -6411,7 +6407,7 @@ buffers again using the same buffer_constraints_version_ordinal.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span></div>
 <p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p></td>
         </tr>
         <tr id="StreamBufferPartialSettings.packet_count_for_client">
@@ -6420,7 +6416,7 @@ buffers again using the same buffer_constraints_version_ordinal.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span></div>
 <p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p></td>
         </tr>
         <tr id="StreamBufferPartialSettings.sysmem_token">
@@ -6429,7 +6425,7 @@ buffers again using the same buffer_constraints_version_ordinal.</p>
             <td>
                 <code>client_end:<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span></div>
 </td>
         </tr>
         <tr id="StreamBufferPartialSettings.sysmem2_token">
