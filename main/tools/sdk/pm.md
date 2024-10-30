@@ -16,9 +16,6 @@ IMPORTANT: Please note that pm is being sunset and will be removed.
            Building packages and serving repositories is supported
            through ffx. Please adapt workflows accordingly.
 
-Package Commands:
-    build    - perform update and seal in order
-
 Repository Commands:
     publish  - publish a package to a local repository
     serve    - serve a local repository
