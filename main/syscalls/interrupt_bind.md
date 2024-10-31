@@ -35,7 +35,7 @@ The interrupt can only bind to a port created with `ZX_PORT_BIND_TO_INTERRUPT`
 option.
 
 When a bound interrupt object is triggered, a `ZX_PKT_TYPE_INTERRUPT` packet will
-be delivered to the port it is bound to, with the timestamp (relative to `ZX_CLOCK_MONOTONIC`)
+be delivered to the port it is bound to, with the timestamp (relative to `ZX_CLOCK_BOOT`)
 of when the interrupt was triggered in the `zx_packet_interrupt_t`.  The *key* used
 when binding the interrupt will be present in the `key` field of the `zx_port_packet_t`.
 
