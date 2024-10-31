@@ -783,7 +783,7 @@ Type: <code>uint8</code>
 ### SdmmcMetadata  {#SdmmcMetadata data-text="SdmmcMetadata"}
 
 
-*Defined in [fuchsia.hardware.sdmmc/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/metadata.fidl;l=7)*
+*Defined in [fuchsia.hardware.sdmmc/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/metadata.fidl;l=9)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -848,6 +848,17 @@ device or inserted card does not support command packing.</p>
             </td>
             <td><p>complete. If true, use the FIDL SDMMC protocol. If false, use the Banjo SDMMC protocol. The
 default value is true if no metadata is specified.</p>
+</td>
+        </tr>
+        <tr id="SdmmcMetadata.instance_identifier">
+<td><h3 id="SdmmcMetadata.instance_identifier" class="add-link hide-from-toc">7</h3></td>
+            <td><code>instance_identifier</code></td>
+            <td>
+                <code>string:64</code>
+            </td>
+            <td><p>instead.
+String identifier for the port instance. The default value is an empty string if no metadata
+is specified.</p>
 </td>
         </tr>
 </table>
@@ -1223,6 +1234,14 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_NAME_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/metadata.fidl;l=7">MAX_NAME_LENGTH</a></td>
+                <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
         <tr id="MAX_TRANSFER_UNBOUNDED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=18">MAX_TRANSFER_UNBOUNDED</a></td>
                 <td>
