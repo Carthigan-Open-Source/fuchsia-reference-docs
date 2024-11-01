@@ -152,6 +152,9 @@ toc:
   - title: fuchsia.developer.tiles
     path: /reference/fidl/fuchsia.developer.tiles
     version_added: "7"
+  - title: fuchsia.device
+    path: /reference/fidl/fuchsia.device
+    version_added: "7"
   - title: fuchsia.device.fs
     path: /reference/fidl/fuchsia.device.fs
     version_added: "12"
