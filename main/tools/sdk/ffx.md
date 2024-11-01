@@ -1584,8 +1584,32 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [list](#ffx_component_config_list) | Lists structured configuration values for the specified component
 | [set](#ffx_component_config_set) | Sets configuration capability override values for the specified component
 | [unset](#ffx_component_config_unset) | Unsets structured configuration override values for the specified component
+
+
+
+
+
+
+
+
+#### list {#ffx_component_config_list}
+
+Lists structured configuration values for the specified component
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx component config list query
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
 
 
 
