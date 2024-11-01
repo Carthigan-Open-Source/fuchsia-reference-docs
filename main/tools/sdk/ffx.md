@@ -1439,6 +1439,7 @@ __Subcommands__ | &nbsp;
 ----------- | ------
 | [capability](#ffx_component_capability) | Lists component instances that reference a capability
 | [collection](#ffx_component_collection) | Manages collections in the component topology
+| [config](#ffx_component_config) | Manages configuration capability override values for components
 | [copy](#ffx_component_copy) | copies files to/from directories associated with a component. 
 | [create](#ffx_component_create) | Creates a dynamic component instance, adding it to the collection designated by <moniker>
 | [debug](#ffx_component_debug) | Debug a running component with zxdb.
@@ -1559,6 +1560,109 @@ __Options__ | &nbsp;
 
 
 
+
+
+
+
+
+
+
+### config {#ffx_component_config}
+
+Manages configuration capability override values for components
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx component config [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [set](#ffx_component_config_set) | Sets configuration capability override values for the specified component
+| [unset](#ffx_component_config_unset) | Unsets structured configuration override values for the specified component
+
+
+
+
+
+
+
+
+#### set {#ffx_component_config_set}
+
+Sets configuration capability override values for the specified component
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx component config set [-r] query [key_values...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-r, --reload</nobr> | if enabled, component instance will be immediately reloaded so overrides take effect.
+
+
+
+
+__Examples__
+
+
+<pre>To override the configuration fields `bar` and `baz` for the component `/core/ffx-laboratory:foo`:
+
+    $ ffx component config set /core/ffx-laboratory:foo bar=true baz=42
+
+    Use the reload flag to cause the component to reload the component with the override in effect:
+
+    $ ffx component config set --reload /core/ffx-laboratory:foo bar=true
+
+    To override a vector configuration field, use a comma separated list:
+
+    $ ffx component config set /core/ffx-laboratory:foo "some_list=1, 2, 3"
+    </pre>
+
+
+
+
+
+
+
+#### unset {#ffx_component_config_unset}
+
+Unsets structured configuration override values for the specified component
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx component config unset [-r] [query]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-r, --reload</nobr> | if enabled, component instance will be immediately reloaded so overrides take effect.
+
+
+
+
+__Examples__
+
+
+<pre>To unset overrides for the component `core/ffx-laboratory:foo`
+
+    $ ffx component config unset `core/ffx-laboratory:foo`
+
+    To unset overrides for all components with overrides:
+
+    $ ffx component config unset
+    </pre>
 
 
 
