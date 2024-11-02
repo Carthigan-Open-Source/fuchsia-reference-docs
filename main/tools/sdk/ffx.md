@@ -17168,7 +17168,7 @@ Flash an image to a target device
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target flash [-p <product>] [-b <product-bundle>] [-m <manifest>] [--oem-stage <oem-stage...>] [--authorized-keys <authorized-keys>] [--no-bootloader-reboot] [--skip-verify] [manifest_path]
+Usage:  ffx target flash [-p <product>] [-b <product-bundle>] [-m <manifest>] [--oem-stage <oem-stage...>] [--authorized-keys <authorized-keys>] [--no-bootloader-reboot] [--skip-verify] [--timeout-rate <timeout-rate>] [--min-timeout-secs <min-timeout-secs>] [manifest_path]
 
 ```
 
@@ -17182,6 +17182,8 @@ __Options__ | &nbsp;
 | <nobr>--authorized-keys</nobr> | path to authorized keys file - will default to the value configured for `ssh.pub` key in ffx config. If the file does not exist, it will be created.
 | <nobr>--no-bootloader-reboot</nobr> | the device should not reboot after bootloader images are flashed
 | <nobr>--skip-verify</nobr> | skip hardware verification. This is dangerous, please be sure the images you are flashing match the device
+| <nobr>--timeout-rate</nobr> | flash timeout rate in mb/second.
+| <nobr>--min-timeout-secs</nobr> | minimum timeout in seconds to wait while flashing per-partition
 
 
 
