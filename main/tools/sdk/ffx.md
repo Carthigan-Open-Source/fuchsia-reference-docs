@@ -5575,7 +5575,7 @@ __Subcommands__ | &nbsp;
 | [list](#ffx_inspect_list) | Lists all components (relative to the scope where the archivist receives events from) of components that expose inspect.
 | [list-accessors](#ffx_inspect_list-accessors) | Lists all available ArchiveAccessor in the system and their selector for use in "accessor" arguments in other sub-commands.
 | [selectors](#ffx_inspect_selectors) | Lists all available full selectors (component selector + tree selector). If a selector is provided, it’ll only print selectors for that component. If a full selector (component + tree) is provided, it lists all selectors under the given node.
-| [show](#ffx_inspect_show) | Prints the inspect hierarchies that match the given selectors.
+| [show](#ffx_inspect_show) | Prints the inspect hierarchies that match the given selectors. See https://fuchsia.dev/fuchsia-src/development/diagnostics/inspect#userspace_tools for more.
 
 
 __Examples__
@@ -5683,7 +5683,7 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--manifest</nobr> | the name of the manifest file that we are interested in. If this is provided, the output will only contain monikers for components whose url contains the provided name.
-| <nobr>--accessor</nobr> | A selector specifying what `fuchsia.diagnostics.ArchiveAccessor` to connect to. The selector will be in the form of: <moniker>:<directory>:fuchsia.diagnostics.ArchiveAccessorName Typically this is the output of `iquery list-accessors`. For example: `bootstrap/archivist:expose:fuchsia.diagnostics.FeedbackArchiveAccessor` means that the command will connect to the `FeedbackArchiveAccecssor` exposed by `bootstrap/archivist`.
+| <nobr>--accessor</nobr> | A string specifying what `fuchsia.diagnostics.ArchiveAccessor` to connect to. This can be copied from the output of `ffx inspect list-accessors`. The selector will be in the form of: <moniker>:<directory>:fuchsia.diagnostics.ArchiveAccessorName
 
 
 
@@ -5696,7 +5696,7 @@ __Options__ | &nbsp;
 
 ### show {#ffx_inspect_show}
 
-Prints the inspect hierarchies that match the given selectors.
+Prints the inspect hierarchies that match the given selectors. See https://fuchsia.dev/fuchsia-src/development/diagnostics/inspect#userspace_tools for more.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -5707,8 +5707,8 @@ Usage:  ffx inspect show [--manifest <manifest>] [--accessor <accessor>] [--name
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--manifest</nobr> | the name of the manifest file that we are interested in. If this is provided, the output will only contain monikers for components whose url contains the provided name.
-| <nobr>--accessor</nobr> | A string specifying what `fuchsia.diagnostics.ArchiveAccessor` to connect to. The selector will be in the form of: <moniker>:<directory>:fuchsia.diagnostics.ArchiveAccessorName Typically this is the output of `iquery list-accessors`. For example: `bootstrap/archivist:expose:fuchsia.diagnostics.FeedbackArchiveAccessor` means that the command will connect to the `FeedbackArchiveAccecssor` exposed by `bootstrap/archivist`.
+| <nobr>--manifest</nobr> | the name of the manifest file that we are interested in. If this is provided, any additional selectors should omit the component selector, and the output will only contain monikers for components whose url contains the provided name.
+| <nobr>--accessor</nobr> | A string specifying what `fuchsia.diagnostics.ArchiveAccessor` to connect to. This can be copied from the output of `ffx inspect list-accessors`. The selector will be in the form of: <moniker>:<directory>:fuchsia.diagnostics.ArchiveAccessorName
 | <nobr>--name</nobr> | specifies a tree published by a component by name. If a selector is also provided, the specified name will be added to the selector.
 
 
