@@ -1337,7 +1337,7 @@ component.</p>
 
 *Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=374)*
 <p>A dictionary capability</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1484,7 +1484,7 @@ component.</p>
             </td>
             <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
 the capability.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -1667,7 +1667,7 @@ component.</p>
             </td>
             <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
 the capability.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -1720,7 +1720,7 @@ leading slash and omit a trailing slash, e.g.
             </td>
             <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
 the capability.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -1773,7 +1773,7 @@ leading slash and omit a trailing slash, e.g.
             </td>
             <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
 the capability.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -1839,7 +1839,7 @@ component.</p>
             </td>
             <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
 the capability.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -1984,7 +1984,7 @@ earlier in this file is removed.</p>
             <td>
                 <code><a class='link' href='#Dictionary'>Dictionary</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
         <tr id="Capability.resolver">
