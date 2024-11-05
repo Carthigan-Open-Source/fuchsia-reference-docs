@@ -16,12 +16,6 @@ IMPORTANT: Please note that pm is being sunset and will be removed.
            Building packages and serving repositories is supported
            through ffx. Please adapt workflows accordingly.
 
-Repository Commands:
-    publish  - publish a package to a local repository
-    serve    - serve a local repository
-
-For help with individual commands run "pm <command> --help"
-
   -api-level value
     	package API level
   -k string
