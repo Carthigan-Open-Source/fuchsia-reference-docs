@@ -53,8 +53,6 @@ toc:
   path: /reference/tools/fx/cmd/snapshot.md
 - title: "sniff"
   path: /reference/tools/fx/cmd/sniff.md
-- title: "traceutil"
-  path: /reference/tools/fx/cmd/traceutil.md
 - title: "triage"
   path: /reference/tools/fx/cmd/triage.md
 - title: "zxdb"

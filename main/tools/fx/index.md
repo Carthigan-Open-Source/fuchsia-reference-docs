@@ -223,7 +223,6 @@ Command | Category | Description
 [test-rustdoc](cmd/test-rustdoc.md) | [Test](test/README.md) | runs "fx rustdoc" on all rust targets
 [test-stats](cmd/test-stats.md) | [Test](test/README.md) | Query and calculate test stats.
 [test-stats.py](cmd/test-stats.py.md) | [Test](test/README.md) | Query and calculate test stats.
-[traceutil](cmd/traceutil.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Fuchsia tracing utility
 [triage](cmd/triage.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | generate a report of error conditions, with Google-specific rules.
 [unarchive-package](cmd/unarchive-package.md) | [Software delivery](software_delivery/README.md) | unarchive a Fuchsia package archive in FAR format
 [update-3p-owners](cmd/update-3p-owners.md) | [Source tree](source_tree/README.md) | updates OWNERS files for third\_party dependencies
