@@ -5675,14 +5675,15 @@ Lists all available full selectors (component selector + tree selector). If a se
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx inspect selectors [--manifest <manifest>] [--accessor <accessor>] [selectors...]
+Usage:  ffx inspect selectors [--manifest <manifest>] [--component <component>] [--accessor <accessor>] [selectors...]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--manifest</nobr> | the name of the manifest file that we are interested in. If this is provided, the output will only contain monikers for components whose url contains the provided name.
+| <nobr>--manifest</nobr> | DEPRECATED: use `--component` instead.
+| <nobr>--component</nobr> | a fuzzy-search query. May include URL, moniker, or manifest fragments. No selector-escaping for moniker is needed in this query. Selectors following --component should omit the component selector, as they will be spliced together by the tool with the correct escaping.
 | <nobr>--accessor</nobr> | A string specifying what `fuchsia.diagnostics.ArchiveAccessor` to connect to. This can be copied from the output of `ffx inspect list-accessors`. The selector will be in the form of: <moniker>:<directory>:fuchsia.diagnostics.ArchiveAccessorName
 
 
@@ -5700,14 +5701,15 @@ Prints the inspect hierarchies that match the given selectors. See https://fuchs
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx inspect show [--manifest <manifest>] [--accessor <accessor>] [--name <name>] [selectors...]
+Usage:  ffx inspect show [--manifest <manifest>] [--component <component>] [--accessor <accessor>] [--name <name>] [selectors...]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--manifest</nobr> | the name of the manifest file that we are interested in. If this is provided, any additional selectors should omit the component selector, and the output will only contain monikers for components whose url contains the provided name.
+| <nobr>--manifest</nobr> | DEPRECATED: use `--component` instead.
+| <nobr>--component</nobr> | a fuzzy-search query. May include URL, moniker, or manifest fragments. No selector-escaping for moniker is needed in this query. Selectors following --component should omit the component selector, as they will be spliced together by the tool with the correct escaping.
 | <nobr>--accessor</nobr> | A string specifying what `fuchsia.diagnostics.ArchiveAccessor` to connect to. This can be copied from the output of `ffx inspect list-accessors`. The selector will be in the form of: <moniker>:<directory>:fuchsia.diagnostics.ArchiveAccessorName
 | <nobr>--name</nobr> | specifies a tree published by a component by name. If a selector is also provided, the specified name will be added to the selector.
 
