@@ -552,7 +552,7 @@ should be bound vs. for which ones the matching process should be performed agai
 ### CompositeNodeInfo  {#CompositeNodeInfo data-text="CompositeNodeInfo"}
 
 
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=114)*
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=71)*
 <p>Contains information for a composite node.</p>
 
 <table>
@@ -588,7 +588,7 @@ should be bound vs. for which ones the matching process should be performed agai
 ### NodeBindingInfo  {#NodeBindingInfo data-text="NodeBindingInfo"}
 
 
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=93)*
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=50)*
 <p>Information about a node binding to either a driver or a composite.</p>
 
 <table>
@@ -637,7 +637,7 @@ Can be present alongside |composite_parents|, but not |driver_url|.</p>
 ### NodeInfo  {#NodeInfo data-text="NodeInfo"}
 
 
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=53)*
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=14)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -686,16 +686,6 @@ Can be present alongside |composite_parents|, but not |driver_url|.</p>
             <td><p>URL to the driver component manifest</p>
 </td>
         </tr>
-        <tr id="NodeInfo.versioned_info">
-<td><h3 id="NodeInfo.versioned_info" class="add-link hide-from-toc">6</h3></td>
-            <td><code>versioned_info</code></td>
-            <td>
-                <code><a class='link' href='#VersionedNodeInfo'>VersionedNodeInfo</a></code>
-            </td>
-            <td><p>Information specific to the driver framework version in use.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 18</span> <span class="fidl-attribute fidl-version">Added: 17</span></div>
-</td>
-        </tr>
         <tr id="NodeInfo.moniker">
 <td><h3 id="NodeInfo.moniker" class="add-link hide-from-toc">7</h3></td>
             <td><code>moniker</code></td>
@@ -742,7 +732,7 @@ start, and the node is no longer running its driver instance.</p>
 ### TestNodeAddArgs  {#TestNodeAddArgs data-text="TestNodeAddArgs"}
 
 
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=125)*
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=82)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -766,111 +756,11 @@ start, and the node is no longer running its driver instance.</p>
         </tr>
 </table>
 
-### V1DeviceInfo  {#V1DeviceInfo data-text="V1DeviceInfo"}
-
-
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=15)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 18</span> <span class="fidl-attribute fidl-version">Added: 17</span></div>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="V1DeviceInfo.topological_path">
-<td><h3 id="V1DeviceInfo.topological_path" class="add-link hide-from-toc">1</h3></td>
-            <td><code>topological_path</code></td>
-            <td>
-                <code>string:1024</code>
-            </td>
-            <td><p>The topological path of the driver.</p>
-</td>
-        </tr>
-        <tr id="V1DeviceInfo.bound_driver_libname">
-<td><h3 id="V1DeviceInfo.bound_driver_libname" class="add-link hide-from-toc">2</h3></td>
-            <td><code>bound_driver_libname</code></td>
-            <td>
-                <code>string:1024</code>
-            </td>
-            <td><p>Path to the driver shared library.</p>
-</td>
-        </tr>
-        <tr id="V1DeviceInfo.property_list">
-<td><h3 id="V1DeviceInfo.property_list" class="add-link hide-from-toc">3</h3></td>
-            <td><code>property_list</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.driver.legacy/'>fuchsia.driver.legacy</a>/<a class='link' href='../fuchsia.driver.legacy/#DevicePropertyList'>DevicePropertyList</a></code>
-            </td>
-            <td><p>Properties of the device.</p>
-</td>
-        </tr>
-        <tr id="V1DeviceInfo.flags">
-<td><h3 id="V1DeviceInfo.flags" class="add-link hide-from-toc">4</h3></td>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.driver.legacy/'>fuchsia.driver.legacy</a>/<a class='link' href='../fuchsia.driver.legacy/#DeviceFlags'>DeviceFlags</a></code>
-            </td>
-            <td><p>Tracks the state of the device.</p>
-</td>
-        </tr>
-        <tr id="V1DeviceInfo.protocol_id">
-<td><h3 id="V1DeviceInfo.protocol_id" class="add-link hide-from-toc">5</h3></td>
-            <td><code>protocol_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Banjo protocol ID</p>
-</td>
-        </tr>
-        <tr id="V1DeviceInfo.protocol_name">
-<td><h3 id="V1DeviceInfo.protocol_name" class="add-link hide-from-toc">6</h3></td>
-            <td><code>protocol_name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>Banjo protocol name</p>
-</td>
-        </tr>
-</table>
-
-### V2NodeInfo  {#V2NodeInfo data-text="V2NodeInfo"}
-
-
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=35)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="V2NodeInfo.moniker">
-<td><h3 id="V2NodeInfo.moniker" class="add-link hide-from-toc">1</h3></td>
-            <td><code>moniker</code></td>
-            <td>
-                <code>string:1024</code>
-            </td>
-            <td><p>The collection-relative moniker of the node.</p>
-</td>
-        </tr>
-        <tr id="V2NodeInfo.node_property_list">
-<td><h3 id="V2NodeInfo.node_property_list" class="add-link hide-from-toc">2</h3></td>
-            <td><code>node_property_list</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#NodeProperty'>NodeProperty</a>&gt;:64</code>
-            </td>
-            <td><p>Properties of the node.</p>
-</td>
-        </tr>
-        <tr id="V2NodeInfo.offer_list">
-<td><h3 id="V2NodeInfo.offer_list" class="add-link hide-from-toc">3</h3></td>
-            <td><code>offer_list</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Offer'>Offer</a>&gt;</code>
-            </td>
-            <td><p>Component offers to the node.</p>
-</td>
-        </tr>
-</table>
-
 
 ## **UNIONS**
 
 ### CompositeInfo [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CompositeInfo data-text="CompositeInfo"}
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=108)*
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=65)*
 <p>Contains information for either a composite or legacy composite.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -1072,36 +962,13 @@ start, and the node is no longer running its driver instance.</p>
         </tr>
 </table>
 
-### VersionedNodeInfo [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#VersionedNodeInfo data-text="VersionedNodeInfo"}
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=48)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 18</span> <span class="fidl-attribute fidl-version">Added: 17</span></div>
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="VersionedNodeInfo.v1">
-<td><h3 id="VersionedNodeInfo.v1" class="add-link hide-from-toc">1</h3></td>
-            <td><code>v1</code></td>
-            <td>
-                <code><a class='link' href='#V1DeviceInfo'>V1DeviceInfo</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="VersionedNodeInfo.v2">
-<td><h3 id="VersionedNodeInfo.v2" class="add-link hide-from-toc">2</h3></td>
-            <td><code>v2</code></td>
-            <td>
-                <code><a class='link' href='#V2NodeInfo'>V2NodeInfo</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 
 ## **BITS**
 
 ### RestartRematchFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RestartRematchFlags data-text="RestartRematchFlags"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=137)*
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=94)*
 <p>These flags indicate when a |fuchsia.driver.index.DriverIndex::MatchDriver| call should be
 made for a node that is restarting in order to find a new driver, instead of reusing the driver
 that was previously bound to the node.</p>
