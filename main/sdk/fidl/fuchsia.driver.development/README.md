@@ -552,7 +552,7 @@ should be bound vs. for which ones the matching process should be performed agai
 ### CompositeNodeInfo  {#CompositeNodeInfo data-text="CompositeNodeInfo"}
 
 
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=71)*
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=66)*
 <p>Contains information for a composite node.</p>
 
 <table>
@@ -588,7 +588,7 @@ should be bound vs. for which ones the matching process should be performed agai
 ### NodeBindingInfo  {#NodeBindingInfo data-text="NodeBindingInfo"}
 
 
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=50)*
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=49)*
 <p>Information about a node binding to either a driver or a composite.</p>
 
 <table>
@@ -609,7 +609,7 @@ should be bound vs. for which ones the matching process should be performed agai
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
             <td><p>This is the component url for the driver that bound to the node.
-If this is present, then |composite_parents| and |legacy_composite_parents| must not be.</p>
+If this is present, then |composite_parents| must not be.</p>
 </td>
         </tr>
         <tr id="NodeBindingInfo.composite_parents">
@@ -619,17 +619,7 @@ If this is present, then |composite_parents| and |legacy_composite_parents| must
                 <code>vector&lt;<a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#CompositeParent'>CompositeParent</a>&gt;</code>
             </td>
             <td><p>The composite parents that this node binded to.
-Can be present alongside |legacy_composite_parents|, but not |driver_url|.</p>
-</td>
-        </tr>
-        <tr id="NodeBindingInfo.legacy_composite_parents">
-<td><h3 id="NodeBindingInfo.legacy_composite_parents" class="add-link hide-from-toc">4</h3></td>
-            <td><code>legacy_composite_parents</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.driver.legacy/'>fuchsia.driver.legacy</a>/<a class='link' href='../fuchsia.driver.legacy/#CompositeParent'>CompositeParent</a>&gt;</code>
-            </td>
-            <td><p>The legacy composite parents that this node binded to.
-Can be present alongside |composite_parents|, but not |driver_url|.</p>
+If this is present, then |driver_url| must not be.</p>
 </td>
         </tr>
 </table>
@@ -637,7 +627,7 @@ Can be present alongside |composite_parents|, but not |driver_url|.</p>
 ### NodeInfo  {#NodeInfo data-text="NodeInfo"}
 
 
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=14)*
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=13)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -732,7 +722,7 @@ start, and the node is no longer running its driver instance.</p>
 ### TestNodeAddArgs  {#TestNodeAddArgs data-text="TestNodeAddArgs"}
 
 
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=82)*
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=77)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -760,18 +750,10 @@ start, and the node is no longer running its driver instance.</p>
 ## **UNIONS**
 
 ### CompositeInfo [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CompositeInfo data-text="CompositeInfo"}
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=65)*
-<p>Contains information for either a composite or legacy composite.</p>
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=61)*
+<p>Contains information for a composite.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="CompositeInfo.legacy_composite">
-<td><h3 id="CompositeInfo.legacy_composite" class="add-link hide-from-toc">1</h3></td>
-            <td><code>legacy_composite</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.driver.legacy/'>fuchsia.driver.legacy</a>/<a class='link' href='../fuchsia.driver.legacy/#CompositeInfo'>CompositeInfo</a></code>
-            </td>
-            <td></td>
-        </tr>
         <tr id="CompositeInfo.composite">
 <td><h3 id="CompositeInfo.composite" class="add-link hide-from-toc">2</h3></td>
             <td><code>composite</code></td>
@@ -968,7 +950,7 @@ start, and the node is no longer running its driver instance.</p>
 ### RestartRematchFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RestartRematchFlags data-text="RestartRematchFlags"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=94)*
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=89)*
 <p>These flags indicate when a |fuchsia.driver.index.DriverIndex::MatchDriver| call should be
 made for a node that is restarting in order to find a new driver, instead of reusing the driver
 that was previously bound to the node.</p>
@@ -988,12 +970,6 @@ the driver url that the restart operation was initiated for.</p>
             <td><p>Rematch nodes that are currently bound to a driver other than the requested driver. These
 are nodes that are affected by the restart of the requested driver, for example when
 it is a colocated parent.</p>
-</td>
-        </tr>
-        <tr id="RestartRematchFlags.LEGACY_COMPOSITE">
-<td><h3 id="RestartRematchFlags.LEGACY_COMPOSITE" class="add-link hide-from-toc">LEGACY_COMPOSITE</h3></td>
-            <td>4</td>
-            <td><p>Rematch nodes that are legacy composite nodes.</p>
 </td>
         </tr>
         <tr id="RestartRematchFlags.COMPOSITE_SPEC">
@@ -1026,7 +1002,7 @@ it is a colocated parent.</p>
             <td></td>
         </tr>
         <tr id="NODE_MONIKER_MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=12">NODE_MONIKER_MAX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=11">NODE_MONIKER_MAX</a></td>
                 <td>
                     <code>1024</code>
                 </td>

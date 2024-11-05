@@ -233,10 +233,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.driver.legacy/index">fuchsia.driver.legacy</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.driver.metadata/index">fuchsia.driver.metadata</a></td>
     <td></td>
 </tr>
