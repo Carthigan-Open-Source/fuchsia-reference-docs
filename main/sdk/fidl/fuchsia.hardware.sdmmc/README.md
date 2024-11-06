@@ -1252,6 +1252,12 @@ Type: <code>uint32</code>
 effectively exists no maximum for a single operation.</p>
 </td>
         </tr>
+        <tr id="METADATA_TYPE_NAME">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/metadata.fidl;l=40">METADATA_TYPE_NAME</a></td>
+                    <td><code>fuchsia.hardware.sdmmc.SdmmcMetadata</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
         <tr id="SDMMC_MAX_CLIENT_ID">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=14">SDMMC_MAX_CLIENT_ID</a></td>
                 <td>
