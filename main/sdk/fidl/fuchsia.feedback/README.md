@@ -697,7 +697,7 @@ arbitrary key-value pairs that clients can directly forward to the servers.</p>
 <p>Feedback is getting close to the limit defined by MAX_NUM_ANNOTATIONS_PROVIDED. Clients
 should migrate to |annotations2|, which will include all annotations included in
 |annotations| but has a higher limit for future growth.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
 </td>
         </tr>
         <tr id="Annotations.annotations2">
@@ -707,7 +707,7 @@ should migrate to |annotations2|, which will include all annotations included in
                 <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;:512</code>
             </td>
             <td><p>A vector of key-value string pairs. Keys are guaranteed to be unique.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -1192,7 +1192,7 @@ separately to index or augment them so we provide them separately as well.</p>
 <p>Feedback is getting close to the limit defined by MAX_NUM_ANNOTATIONS_PROVIDED. Clients
 should migrate to |annotations2|, which will include all annotations included in
 |annotations| but has a higher limit for future growth.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
 </td>
         </tr>
         <tr id="Snapshot.annotations2">
@@ -1204,7 +1204,7 @@ should migrate to |annotations2|, which will include all annotations included in
             <td><p>A vector of key-value string pairs. Keys are guaranteed to be unique.</p>
 <p>While the annotations are included in the ZIP archive itself, some clients also want them
 separately to index or augment them so we provide them separately as well.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -1334,7 +1334,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                     <code>512</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
         <tr id="MAX_NUM_ANNOTATIONS_PER_CRASH_REPORT">
@@ -1363,7 +1363,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
 <p>Feedback is getting close to the limit defined by MAX_NUM_ANNOTATIONS_PROVIDED. Clients
 should migrate to using MAX_NUM_ANNOTATIONS2_PROVIDED with |annotations2|, which will include
 all annotations included in |annotations| but has a higher limit for future growth.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
 </td>
         </tr>
         <tr id="MAX_NUM_ATTACHMENTS_PER_CRASH_REPORT">

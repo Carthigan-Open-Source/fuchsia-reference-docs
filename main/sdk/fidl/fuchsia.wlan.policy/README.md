@@ -19,7 +19,7 @@ network for other co-located devices.</p>
 
 <p>Enables wlan to initiate AccessPoint operation using the provided network
 configuration, connectivity mode and band.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 
 
 
@@ -63,7 +63,7 @@ configuration, connectivity mode and band.</p>
 ### StopAccessPoint {#AccessPointController.StopAccessPoint}
 
 <p>Deactivate AccessPoint operation for a specified network configuration.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 
 
 
@@ -220,7 +220,7 @@ request will be attempted, an acknowledgment status will be returned.  Updates
 to the connection status are disseminated via the ClientStateUpdates protocol.
 If the connect attempt fails, the service will fall back to default behavior
 with scanning and connecting via network selection.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 
 
 
@@ -369,7 +369,7 @@ other device operation (for example, acting as an access point).
 The returned status represents acknowledgement of the request.  The
 ClientListener protocol should be monitored to learn when client functionality
 has been enabled.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 
 
 
@@ -397,7 +397,7 @@ new connections.
 The returned status represents acknowledgements of the request.  The
 ClientListener protocol should be monitored to learn when client functionality
 has been disabled.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 
 
 
@@ -885,7 +885,7 @@ additional update with the access point removed from the list.</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=10)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

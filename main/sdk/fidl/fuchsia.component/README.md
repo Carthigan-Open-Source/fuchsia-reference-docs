@@ -1205,7 +1205,7 @@ be created. The other side is sent to the runner in ComponentStartInfo.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#InstantBoot'>InstantBoot</a></code>
             </td>
             <td><p>Boot time when the event occurred.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>

@@ -2638,7 +2638,7 @@ was last updated (e.g. due to reception of an advertisement).</p>
             </td>
             <td><p>Value of the Advertising SID.</p>
 <p>Range: 0x00 to 0x0F</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
         <tr id="Peer.periodic_advertising_interval">
@@ -2649,7 +2649,7 @@ was last updated (e.g. due to reception of an advertisement).</p>
             </td>
             <td><p>Interval of the periodic advertising.</p>
 <p>Range: 0x0006 to 0xFFFF</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>

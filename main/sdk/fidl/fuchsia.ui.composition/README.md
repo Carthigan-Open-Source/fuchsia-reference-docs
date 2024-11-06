@@ -2076,7 +2076,7 @@ Type: <code>uint8</code>
 <td><h3 id="ScreenshotFormat.RGBA_RAW" class="add-link hide-from-toc">RGBA_RAW</h3></td>
             <td><code>2</code></td>
             <td><p>Requests tightly packed pixel data with 32 bit RGBA pixels.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
         <tr id="ScreenshotFormat.PNG">
@@ -2373,7 +2373,7 @@ Screenshot.</p>
             <td>
                 <code>client_end:<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 25</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="RegisterBufferCollectionArgs.usage">
@@ -2420,7 +2420,7 @@ as the client holds a valid <a class='link' href='#BufferCollectionImportToken'>
 when all <a class='link' href='#BufferCollectionImportToken'>BufferCollectionImportToken</a>s are closed and all the associated Image resources
 are released.</p>
 <p>Exactly one of <code>buffer_collection_token2</code> / <code>buffer_collection_token</code> must be set.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>

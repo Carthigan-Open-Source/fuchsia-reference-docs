@@ -1061,7 +1061,7 @@ itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</
 
 *Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=163)*
 <p>Declares a dictionary capability.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1344,7 +1344,7 @@ See <a class='link' href='#Availability'>Availability</a>.</p>
 If this field is absent, <code>source_name</code> identifies a capability directly routed
 by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
 dictionary.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -1357,7 +1357,7 @@ dictionary.</p>
 a dictionary exposed by the component or one of its children at runtime.</p>
 <p>To learn more about dictionarys, see:
 https://fuchsia.dev/fuchsia-src/glossary#dictionary</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1426,7 +1426,7 @@ segment of <code>source_dictionary</code>, and <code>source</code> is expected t
 dictionary capability with this name. The rest of the path (possibly empty)
 represents the path to a dictionary nested in the top-level dictionary which
 is expected to contain <code>source_name</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -1526,7 +1526,7 @@ segment of <code>source_dictionary</code>, and <code>source</code> is expected t
 dictionary capability with this name. The rest of the path (possibly empty)
 represents the path to a dictionary nested in the top-level dictionary which
 is expected to contain <code>source_name</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -1608,7 +1608,7 @@ segment of <code>source_dictionary</code>, and <code>source</code> is expected t
 dictionary capability with this name. The rest of the path (possibly empty)
 represents the path to a dictionary nested in the top-level dictionary which
 is expected to contain <code>source_name</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -1674,7 +1674,7 @@ segment of <code>source_dictionary</code>, and <code>source</code> is expected t
 dictionary capability with this name. The rest of the path (possibly empty)
 represents the path to a dictionary nested in the top-level dictionary which
 is expected to contain <code>source_name</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -1741,7 +1741,7 @@ segment of <code>source_dictionary</code>, and <code>source</code> is expected t
 dictionary capability with this name. The rest of the path (possibly empty)
 represents the path to a dictionary nested in the top-level dictionary which
 is expected to contain <code>source_name</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -1819,7 +1819,7 @@ See <a class='link' href='#Availability'>Availability</a>.</p>
 If this field is absent, <code>source_name</code> identifies a capability directly routed
 by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
 dictionary.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -1898,7 +1898,7 @@ availability set in the target.</p>
 If this field is absent, <code>source_name</code> identifies a capability directly routed
 by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
 dictionary.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -1912,7 +1912,7 @@ which may have been offered by the component's containing realm, the
 component itself, or one of its other children.</p>
 <p>To learn more about dictionaries, see:
 https://fuchsia.dev/fuchsia-src/glossary#dictionary</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1991,7 +1991,7 @@ availability set in the target.</p>
 If this field is absent, <code>source_name</code> identifies a capability directly routed
 by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
 dictionary.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -2101,7 +2101,7 @@ availability set in the target.</p>
 If this field is absent, <code>source_name</code> identifies a capability directly routed
 by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
 dictionary.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -2269,7 +2269,7 @@ availability set in the target.</p>
 If this field is absent, <code>source_name</code> identifies a capability directly routed
 by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
 dictionary.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -2334,7 +2334,7 @@ a dictionary <code>capability</code>.</p>
 If this field is absent, <code>source_name</code> identifies a capability directly routed
 by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
 dictionary.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -2399,7 +2399,7 @@ a dictionary <code>capability</code>.</p>
 If this field is absent, <code>source_name</code> identifies a capability directly routed
 by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
 dictionary.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -2509,7 +2509,7 @@ availability set in the target.</p>
 If this field is absent, <code>source_name</code> identifies a capability directly routed
 by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
 dictionary.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
         <tr id="OfferService.dependency_type">
@@ -2999,7 +2999,7 @@ if the capability is successfully routed from void.</p>
 If this field is absent, <code>source_name</code> identifies a capability directly routed
 by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
 dictionary.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -3099,7 +3099,7 @@ handle the capability's absence.</p>
 If this field is absent, <code>source_name</code> identifies a capability directly routed
 by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
 dictionary.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -3257,7 +3257,7 @@ handle the capability's absence.</p>
 If this field is absent, <code>source_name</code> identifies a capability directly routed
 by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
 dictionary.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -3383,7 +3383,7 @@ handle the capability's absence.</p>
 If this field is absent, <code>source_name</code> identifies a capability directly routed
 by <code>source</code>. If set, <code>source_name</code> identifies a capability nested inside this
 dictionary.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -3502,7 +3502,7 @@ handle the capability's absence.</p>
             <td>
                 <code><a class='link' href='#Dictionary'>Dictionary</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
         <tr id="Capability.config">
@@ -3825,7 +3825,7 @@ runtime.</p>
             <td>
                 <code><a class='link' href='#ExposeDictionary'>ExposeDictionary</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
         <tr id="Expose.config">
@@ -3936,7 +3936,7 @@ itself, or one of its other children.</p>
             <td>
                 <code><a class='link' href='#OfferDictionary'>OfferDictionary</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
         <tr id="Offer.config">
@@ -4208,7 +4208,7 @@ is allowed and each path segment must conform to the format of the <code>name</c
 segment) represents a sequence of nested dictionaries.
 The &quot;basename&quot; (last segment) identifies a capability in the last nested
 dictionary.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
         <tr id="name">

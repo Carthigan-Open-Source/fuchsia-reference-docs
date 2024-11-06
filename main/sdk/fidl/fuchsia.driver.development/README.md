@@ -714,7 +714,7 @@ If this is present, then |driver_url| must not be.</p>
             </td>
             <td><p>Whether the node is in a quarantined state. That is, the |bound_driver_url| has failed to
 start, and the node is no longer running its driver instance.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>

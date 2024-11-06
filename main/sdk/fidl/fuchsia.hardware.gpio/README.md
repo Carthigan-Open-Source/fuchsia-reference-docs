@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.hardware.gpio
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 
 
 ## **PROTOCOLS**

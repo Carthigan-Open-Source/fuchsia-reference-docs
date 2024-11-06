@@ -1037,7 +1037,7 @@ properties of the parent.</p>
                 <code><a class='link' href='#NodeOffersVector'>NodeOffersVector</a></code>
             </td>
             <td><p>Node offers of the node the driver is bound to.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>

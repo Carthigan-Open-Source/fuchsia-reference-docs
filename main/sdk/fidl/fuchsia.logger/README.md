@@ -342,7 +342,7 @@ Listener would be discarded if the limit is not followed.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#InstantBoot'>InstantBoot</a></code>
             </td>
             <td><p><a href="https://fuchsia.dev/fuchsia-src/reference/syscalls/clock_get_boot.md">zx_clock_get_boot</a></p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
             <td>No default</td>
         </tr>

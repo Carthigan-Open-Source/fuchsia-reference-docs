@@ -435,7 +435,7 @@ frames produced by the stream.</p>
 
 ### SetBufferCollection {#Stream.SetBufferCollection}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
 
 
 
@@ -460,7 +460,7 @@ client as a non-participant in buffer negotiation. Upon initial connection, the 
 non-participant. After registering as a participant, clients must always have an outstanding
 call to WatchBufferCollection to receive tokens from the server so that they are able to
 respond to current and future renegotiation requests.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 
 
 
@@ -526,7 +526,7 @@ exceeds the provided resolution.</p>
 
 ### WatchBufferCollection {#Stream.WatchBufferCollection}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
 
 
 
@@ -555,7 +555,7 @@ callbacks received after receiving this callback apply to the newly negotiated c
 <p>Because the camera can output directly to these collections, each client should support
 reading from a |fuchsia.sysmem.CoherencyDomain| of RAM, and set |ram_domain_supported| in
 their |fuchsia.sysmem.BufferMemoryConstraints|.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 
 
 

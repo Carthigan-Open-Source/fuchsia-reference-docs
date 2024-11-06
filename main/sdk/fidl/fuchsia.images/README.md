@@ -111,7 +111,7 @@ details.</p>
 <ul>
 <li><code>buffer_collection_id</code> is already registered</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 25</span> <span class="fidl-attribute fidl-version">Added: 25</span></div>
 
 
 

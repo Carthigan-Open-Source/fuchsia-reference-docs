@@ -723,7 +723,7 @@ compatible with overnet.</p>
 ### Open {#RealmQuery.Open}
 
 <p>Makes an fuchsia.io.Directory/Open call on a directory in an instance.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 11</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 25</span>  <span class="fidl-attribute fidl-version">Added: 11</span></div>
 
 
 
@@ -785,7 +785,7 @@ compatible with overnet.</p>
 ### OpenDirectory {#RealmQuery.OpenDirectory}
 
 <p>Opens the specified directory in an instance.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 
 
 
@@ -1098,7 +1098,7 @@ Returns INSTANCE_NOT_FOUND if the realm does not exist, and INVALID_ARGS if
 
 <p>Opens the isolated directory for the given component. The open request will provision
 the storage if it hasn't been already.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 25</span></div>
 
 
 
@@ -1175,7 +1175,7 @@ the storage if it hasn't been already.</p>
 
 <p>Opens the isolated directory for the given component. The open request will provision
 the storage if it hasn't been already.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 
 
 
@@ -2022,7 +2022,7 @@ The component will always be started if not already.</p>
 <td><h3 id="OpenError.BAD_PATH" class="add-link hide-from-toc">BAD_PATH</h3></td>
             <td><code>8</code></td>
             <td><p>The given path could not be parsed by component manager.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 25</span></div>
 </td>
         </tr>
         <tr id="OpenError.INSTANCE_FAILED_TO_START">
@@ -2030,14 +2030,14 @@ The component will always be started if not already.</p>
             <td><code>9</code></td>
             <td><p>Serving the requested directory requires starting the instance, but the
 instance failed to start.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 19</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 25</span>  <span class="fidl-attribute fidl-version">Added: 19</span></div>
 </td>
         </tr>
         <tr id="OpenError.INSTANCE_DESTROYED">
 <td><h3 id="OpenError.INSTANCE_DESTROYED" class="add-link hide-from-toc">INSTANCE_DESTROYED</h3></td>
             <td><code>10</code></td>
             <td><p>Instance matching moniker was destroyed.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>

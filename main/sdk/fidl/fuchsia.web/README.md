@@ -1625,7 +1625,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=162)*
 <p>Indicates the reason for the error when <code>page_type</code> is set to <a class='link' href='#PageType.ERROR'>PageType.ERROR</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -2533,7 +2533,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
                 <code><a class='link' href='#ErrorDetail'>ErrorDetail</a></code>
             </td>
             <td><p>Indicates type of the error when <code>page_type</code> is set to <code>ERROR</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
