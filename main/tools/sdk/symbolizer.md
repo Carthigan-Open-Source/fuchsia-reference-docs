@@ -98,6 +98,9 @@ __OPTIONS:__
       will result in an unusable server. For public servers, use
       --public-symbol-server or set DEBUGINFOD_URLS in your environment.
 
+  --verbose
+      Enables DEBUG-level logging to stderr.
+
   --version
   -v
       Prints the version.
