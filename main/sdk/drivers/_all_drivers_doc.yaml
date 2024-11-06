@@ -3122,7 +3122,7 @@ drivers_documentation:
   manufacturer: Dialog
   models:
   - da7219
-  name: da7219
+  name: da7219-dfv2
   path: //src/media/audio/drivers/codecs/da7219
   short_description: Dialog DA7219 audio hardware codec driver
   supported_system_configurations: []
@@ -3133,7 +3133,7 @@ drivers_documentation:
   manufacturer: Dialog
   models:
   - da7219
-  name: da7219-dfv2
+  name: da7219
   path: //src/media/audio/drivers/codecs/da7219
   short_description: Dialog DA7219 audio hardware codec driver
   supported_system_configurations: []
