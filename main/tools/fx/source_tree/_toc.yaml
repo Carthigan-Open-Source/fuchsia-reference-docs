@@ -17,6 +17,8 @@ toc:
   path: /reference/tools/fx/cmd/clang-tidy.md
 - title: "gen-cargo"
   path: /reference/tools/fx/cmd/gen-cargo.md
+- title: "gnerate"
+  path: /reference/tools/fx/cmd/gnerate.md
 - title: "grep"
   path: /reference/tools/fx/cmd/grep.md
 - title: "lint"

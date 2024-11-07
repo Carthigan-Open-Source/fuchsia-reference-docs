@@ -11,6 +11,7 @@ Command | Description
 [check-goldens](../cmd/check-goldens.md) | Checks all golden file comparisons in the GN build graph.
 [clang-tidy](../cmd/clang-tidy.md) | runs clang-tidy on specified files
 [gen-cargo](../cmd/gen-cargo.md) | generate symlinks to Rust Cargo.toml output files
+[gnerate](../cmd/gnerate.md) | Syncs BUILD.gn and BUILD.bazel for targets that are dual-building in both.
 [grep](../cmd/grep.md) | print lines in the Fuchsia sources matching the given pattern
 [lint](../cmd/lint.md) | runs source linters on modified files
 [list-owners](../cmd/list-owners.md) | Finds the nearest OWNERS file corresponding to the provided path, or the
