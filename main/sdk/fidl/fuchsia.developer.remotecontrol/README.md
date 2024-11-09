@@ -94,6 +94,29 @@ by the given moniker exposes a capability of the requested name.</p>
         </tr>
 </table>
 
+### GetBootTime {#RemoteControl.GetBootTime}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#RemoteControl.GetBootTime_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#RemoteControl.GetBootTime_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#InstantBoot'>InstantBoot</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetTime {#RemoteControl.GetTime}
 
 
@@ -111,7 +134,7 @@ by the given moniker exposes a capability of the requested name.</p>
         <tr>
             <td><code>time</code></td>
             <td>
-                <code>int64</code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#InstantMono'>InstantMono</a></code>
             </td>
         </tr>
 </table>
