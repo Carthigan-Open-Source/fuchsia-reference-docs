@@ -17274,13 +17274,14 @@ See https://fuchsia.dev/reference/syscalls/clock_get_monotonic
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target get-time
+Usage:  ffx target get-time [-b]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+| <nobr>-b, --boot</nobr> | if true, return boot time
 
 
 
