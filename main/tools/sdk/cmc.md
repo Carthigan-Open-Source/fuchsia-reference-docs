@@ -202,7 +202,7 @@ cmc-format
 format a json file
 
 USAGE:
-    cmc format [FLAGS] [OPTIONS] <FILE>
+    cmc format [FLAGS] [OPTIONS] [FILE]
 
 
 ```
@@ -221,7 +221,7 @@ __OPTIONS:__
     -o, --output <output>    file to write the formatted results to, will print to stdout if not provided
 
 ARGS:
-    <FILE>    file to format
+    <FILE>    file to format. If missing, use stdin
 
 ```
 
