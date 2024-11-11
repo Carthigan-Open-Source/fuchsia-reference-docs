@@ -781,6 +781,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.system.state/index">fuchsia.system.state</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.test/index">fuchsia.test</a></td>
     <td></td>
 </tr>
