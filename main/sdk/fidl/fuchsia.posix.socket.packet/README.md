@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=225)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=238)*
 <p>A packet socket provider.</p>
 
 
@@ -61,6 +61,44 @@ Instead, clients should use the BSD sockets API to interact with sockets.
 We plan to change this protocol substantially and clients that couple
 directly to this protocol will make those changes more difficult.</p>
 
+
+### AttachBpfFilterUnsafe {#Socket.AttachBpfFilterUnsafe}
+
+<p>Attaches the specified eBPF filter. The filter is assumed to be verified with 2 arguments</p>
+<ol>
+<li>Pointer to the packet of size 0, i.e. not accessed directly (only using cBPF packet
+load instructions).</li>
+<li>Packet size (BPF_LOAD).
+Helper functions and maps are not supported.</li>
+</ol>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Socket.AttachBpfFilterUnsafe_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>code</code></td>
+            <td>
+                <code>vector&lt;uint64&gt;:4096</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Socket.AttachBpfFilterUnsafe_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Socket_AttachBpfFilterUnsafe_Result'>Socket_AttachBpfFilterUnsafe_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ### Bind {#Socket.Bind}
 
@@ -1196,7 +1234,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### Provider_Socket_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_Socket_Response data-text="Provider_Socket_Response"}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=232)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=245)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1240,6 +1278,11 @@ mark can be set independently in each domain.</p>
             <td>No default</td>
         </tr>
 </table>
+
+### Socket_AttachBpfFilterUnsafe_Response  {#Socket_AttachBpfFilterUnsafe_Response data-text="Socket_AttachBpfFilterUnsafe_Response"}
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=233)*
+
+&lt;EMPTY&gt;
 
 ### Socket_Bind_Response  {#Socket_Bind_Response data-text="Socket_Bind_Response"}
 *Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=157)*
@@ -1574,7 +1617,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### Provider_Socket_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_Socket_Result data-text="Provider_Socket_Result"}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=232)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=245)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Provider_Socket_Result.response">
@@ -1587,6 +1630,28 @@ readiness or shutdown-ness.</p>
         </tr>
         <tr id="Provider_Socket_Result.err">
 <td><h3 id="Provider_Socket_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Socket_AttachBpfFilterUnsafe_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Socket_AttachBpfFilterUnsafe_Result data-text="Socket_AttachBpfFilterUnsafe_Result"}
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=233)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Socket_AttachBpfFilterUnsafe_Result.response">
+<td><h3 id="Socket_AttachBpfFilterUnsafe_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Socket_AttachBpfFilterUnsafe_Response'>Socket_AttachBpfFilterUnsafe_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Socket_AttachBpfFilterUnsafe_Result.err">
+<td><h3 id="Socket_AttachBpfFilterUnsafe_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
