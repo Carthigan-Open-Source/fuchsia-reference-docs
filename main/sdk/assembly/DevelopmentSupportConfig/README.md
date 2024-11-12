@@ -30,6 +30,12 @@ Platform configuration options for enabling development support.
 Follows the same resolution as `enabled` if absent.</td>
             <td></td>
         </tr>
+        <tr id="include_bootstrap_testing_framework">
+            <td><code>include_bootstrap_testing_framework</code></td>
+            <td><code>bool</code></td>
+            <td>Whether to include the bootstrap testing framework which will allow running tests in a bringup-like environment using the run-test-suite command line tool.</td>
+            <td></td>
+        </tr>
         <tr id="include_bin_clock">
             <td><code>include_bin_clock</code></td>
             <td><code>bool</code></td>
