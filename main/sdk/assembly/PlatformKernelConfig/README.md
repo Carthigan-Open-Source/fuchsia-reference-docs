@@ -4,6 +4,12 @@ Platform configuration options for the kernel area.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="page_scanner">
+            <td><code>page_scanner</code></td>
+            <td><code><a class='link' href="../PageScannerConfig">PageScannerConfig</code></td>
+            <td>Configurations related to page scanner behavior.</td>
+            <td></td>
+        </tr>
         <tr id="oom_behavior">
             <td><code>oom_behavior</code></td>
             <td><code><a class='link' href="../OOMBehavior">OOMBehavior</code></td>

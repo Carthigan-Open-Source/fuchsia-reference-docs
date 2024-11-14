@@ -321,6 +321,14 @@ What should happen if the device runs out-of-memory.</td>
     <td>Configuration for the Omaha Client</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/PageScannerConfig">PageScannerConfig</a></td>
+    <td>Configurations related to page scanner behavior.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/PagetableEvictionPolicy">PagetableEvictionPolicy</a></td>
+    <td>Options for user page tables the reclamation policy.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/PipelineType">PipelineType</a></td>
     <td>Failed to generate docs for complex PipelineType enum: b/332348955
 
@@ -579,6 +587,12 @@ no description</td>
 <tr>
     <td><a href="/reference/assembly/WlanRoamingProfile">WlanRoamingProfile</a></td>
     <td>no description</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ZeroPageScanCount">ZeroPageScanCount</a></td>
+    <td>Failed to generate docs for complex ZeroPageScanCount enum: b/332348955
+
+Options for zero page scanner configuration.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/software_delivery">software_delivery</a></td>
