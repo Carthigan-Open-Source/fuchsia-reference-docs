@@ -8,17 +8,94 @@
 
 ## **PROTOCOLS**
 
-## Internal {#Internal}
-*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=15)*
-<p>This protocol is served by the driver_test_realm component to be used by the inner
-fake-resolver component.</p>
+## DriverLists {#DriverLists}
+*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=52)*
+<p>This protocol is served when running with the driver_test_realm to be used by the
+driver index to dynamically get the list of drivers.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
+### GetDriverLists {#DriverLists.GetDriverLists}
+
+
+
+
+#### Request {#DriverLists.GetDriverLists_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#DriverLists.GetDriverLists_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#DriverLists_GetDriverLists_Result'>DriverLists_GetDriverLists_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+## Internal {#Internal}
+*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=21)*
+<p>This protocol is served when running with the driver_test_realm to be used by the
+fake-resolver component to access the various directories and metadata of the test it needs.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### GetBootDirectory {#Internal.GetBootDirectory}
+
+<p>Get the '/boot' directory to be used for the &quot;fuchsia-boot:///&quot; resolver.
+If an invalid |boot_dir| is returned, the driver test realm's '/pkg' directory is
+treated as the boot directory.</p>
+
+
+
+#### Request {#Internal.GetBootDirectory_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Internal.GetBootDirectory_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Internal_GetBootDirectory_Result'>Internal_GetBootDirectory_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetBootDriverOverrides {#Internal.GetBootDriverOverrides}
+
+
+
+
+#### Request {#Internal.GetBootDriverOverrides_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Internal.GetBootDriverOverrides_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Internal_GetBootDriverOverrides_Result'>Internal_GetBootDriverOverrides_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetTestPackage {#Internal.GetTestPackage}
 
-<p>Gets the test component's package directory. This is used to read drivers in this package
-and find the list of its subpackages.</p>
+<p>Gets the test component's package directory. This is used to read drivers in this package.
+If a test resolution context is available through |GetTestResolutionContext|, subpackages
+in this test package are also discovered.</p>
 
 
 
@@ -108,6 +185,29 @@ the DriverTestRealm.</p>
 
 ## **STRUCTS**
 
+### DriverLists_GetDriverLists_Response  {#DriverLists_GetDriverLists_Response data-text="DriverLists_GetDriverLists_Response"}
+*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=54)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="DriverLists_GetDriverLists_Response.boot_drivers">
+            <td><code>boot_drivers</code></td>
+            <td>
+                <code>vector&lt;string:150&gt;:200</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="DriverLists_GetDriverLists_Response.base_drivers">
+            <td><code>base_drivers</code></td>
+            <td>
+                <code>vector&lt;string:150&gt;:200</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### DriverLog  {#DriverLog data-text="DriverLog"}
 *Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=20)*
 
@@ -155,15 +255,45 @@ the DriverTestRealm.</p>
         </tr>
 </table>
 
+### Internal_GetBootDirectory_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Internal_GetBootDirectory_Response data-text="Internal_GetBootDirectory_Response"}
+*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=38)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Internal_GetBootDirectory_Response.boot_dir">
+            <td><code>boot_dir</code></td>
+            <td>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Internal_GetBootDriverOverrides_Response  {#Internal_GetBootDriverOverrides_Response data-text="Internal_GetBootDriverOverrides_Response"}
+*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=42)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Internal_GetBootDriverOverrides_Response.boot_overrides">
+            <td><code>boot_overrides</code></td>
+            <td>
+                <code>vector&lt;string:150&gt;:200</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Internal_GetTestPackage_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Internal_GetTestPackage_Response data-text="Internal_GetTestPackage_Response"}
-*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=18)*
+*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=25)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="Internal_GetTestPackage_Response.test_pkg_dir">
             <td><code>test_pkg_dir</code></td>
             <td>
-                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code>client_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -171,14 +301,14 @@ the DriverTestRealm.</p>
 </table>
 
 ### Internal_GetTestResolutionContext_Response  {#Internal_GetTestResolutionContext_Response data-text="Internal_GetTestResolutionContext_Response"}
-*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=24)*
+*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=31)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="Internal_GetTestResolutionContext_Response.context">
             <td><code>context</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component.resolution/'>fuchsia.component.resolution</a>/<a class='link' href='../fuchsia.component.resolution/#Context'>Context</a></code>
+                <code><a class='link' href='../fuchsia.component.resolution/'>fuchsia.component.resolution</a>/<a class='link' href='../fuchsia.component.resolution/#Context'>Context</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -516,8 +646,74 @@ Default: empty</p>
 
 ## **UNIONS**
 
+### DriverLists_GetDriverLists_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DriverLists_GetDriverLists_Result data-text="DriverLists_GetDriverLists_Result"}
+*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=54)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="DriverLists_GetDriverLists_Result.response">
+<td><h3 id="DriverLists_GetDriverLists_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#DriverLists_GetDriverLists_Response'>DriverLists_GetDriverLists_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DriverLists_GetDriverLists_Result.err">
+<td><h3 id="DriverLists_GetDriverLists_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Internal_GetBootDirectory_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Internal_GetBootDirectory_Result data-text="Internal_GetBootDirectory_Result"}
+*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=38)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Internal_GetBootDirectory_Result.response">
+<td><h3 id="Internal_GetBootDirectory_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Internal_GetBootDirectory_Response'>Internal_GetBootDirectory_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Internal_GetBootDirectory_Result.err">
+<td><h3 id="Internal_GetBootDirectory_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Internal_GetBootDriverOverrides_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Internal_GetBootDriverOverrides_Result data-text="Internal_GetBootDriverOverrides_Result"}
+*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=42)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Internal_GetBootDriverOverrides_Result.response">
+<td><h3 id="Internal_GetBootDriverOverrides_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Internal_GetBootDriverOverrides_Response'>Internal_GetBootDriverOverrides_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Internal_GetBootDriverOverrides_Result.err">
+<td><h3 id="Internal_GetBootDriverOverrides_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Internal_GetTestPackage_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Internal_GetTestPackage_Result data-text="Internal_GetTestPackage_Result"}
-*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=18)*
+*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=25)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Internal_GetTestPackage_Result.response">
@@ -539,7 +735,7 @@ Default: empty</p>
 </table>
 
 ### Internal_GetTestResolutionContext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Internal_GetTestResolutionContext_Result data-text="Internal_GetTestResolutionContext_Result"}
-*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=24)*
+*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=31)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Internal_GetTestResolutionContext_Result.response">
@@ -596,6 +792,24 @@ Default: empty</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_DRIVERS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=15">MAX_DRIVERS</a></td>
+                <td>
+                    <code>200</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="MAX_DRIVER_URL">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=13">MAX_DRIVER_URL</a></td>
+                <td>
+                    <code>150</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
         <tr id="MAX_SOFTWARE_DEVICES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=18">MAX_SOFTWARE_DEVICES</a></td>
                 <td>
