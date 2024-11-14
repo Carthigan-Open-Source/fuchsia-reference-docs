@@ -469,36 +469,6 @@ disconnect or key rotation.</p>
         </tr>
 </table>
 
-### SetMulticastPromisc {#WlanFullmacImpl.SetMulticastPromisc}
-
-
-
-
-#### Request {#WlanFullmacImpl.SetMulticastPromisc_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>enable</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#WlanFullmacImpl.SetMulticastPromisc_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#WlanFullmacImpl_SetMulticastPromisc_Result'>WlanFullmacImpl_SetMulticastPromisc_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### StartBss {#WlanFullmacImpl.StartBss}
 
 
@@ -2030,11 +2000,6 @@ described below in the comments for each type.</p>
         </tr>
 </table>
 
-### WlanFullmacImpl_SetMulticastPromisc_Response  {#WlanFullmacImpl_SetMulticastPromisc_Response data-text="WlanFullmacImpl_SetMulticastPromisc_Response"}
-*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=690)*
-
-&lt;EMPTY&gt;
-
 ### WlanFullmacNoiseFloorHistogram  {#WlanFullmacNoiseFloorHistogram data-text="WlanFullmacNoiseFloorHistogram"}
 *Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=242)*
 <p>Histogram for noise floor samples.</p>
@@ -3378,7 +3343,7 @@ Required.</p>
 ### WlanFullmacImplOnLinkStateChangedRequest  {#WlanFullmacImplOnLinkStateChangedRequest data-text="WlanFullmacImplOnLinkStateChangedRequest"}
 
 
-*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=707)*
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=702)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3813,28 +3778,6 @@ Required.</p>
         </tr>
 </table>
 
-### WlanFullmacImpl_SetMulticastPromisc_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanFullmacImpl_SetMulticastPromisc_Result data-text="WlanFullmacImpl_SetMulticastPromisc_Result"}
-*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=690)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="WlanFullmacImpl_SetMulticastPromisc_Result.response">
-<td><h3 id="WlanFullmacImpl_SetMulticastPromisc_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#WlanFullmacImpl_SetMulticastPromisc_Response'>WlanFullmacImpl_SetMulticastPromisc_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="WlanFullmacImpl_SetMulticastPromisc_Result.err">
-<td><h3 id="WlanFullmacImpl_SetMulticastPromisc_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 
 
 ## **CONSTANTS**
@@ -3951,11 +3894,11 @@ used for WPA.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=712)*
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=707)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="wlan_fullmac_impl">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=713">wlan_fullmac_impl</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=708">wlan_fullmac_impl</a></td>
             <td>
                 <code>fuchsia.wlan.fullmac/WlanFullmacImpl</code>
             </td>

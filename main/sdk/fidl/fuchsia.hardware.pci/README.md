@@ -1317,6 +1317,12 @@ range of [0, 0x8) depending on device support.</p>
         </tr>
 </table>
 
+### UseIntxWorkaroundType  {#UseIntxWorkaroundType data-text="UseIntxWorkaroundType"}
+*Defined in [fuchsia.hardware.pci/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/metadata.fidl;l=11)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+&lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
@@ -1876,6 +1882,30 @@ Driver if it sees excessive interrupt triggers in a given period.</p>
 </table>
 
 
+## **TABLES**
+
+### BoardConfiguration  {#BoardConfiguration data-text="BoardConfiguration"}
+
+
+*Defined in [fuchsia.hardware.pci/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/metadata.fidl;l=14)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="BoardConfiguration.use_intx_workaround">
+<td><h3 id="BoardConfiguration.use_intx_workaround" class="add-link hide-from-toc">1</h3></td>
+            <td><code>use_intx_workaround</code></td>
+            <td>
+                <code><a class='link' href='#UseIntxWorkaroundType'>UseIntxWorkaroundType</a></code>
+            </td>
+            <td><p>If set, use legacy interrupt workarounds for systems that don't properly implement
+InterruptPin and/or the InterruptStatus bit in device configuration space. Instead, the
+bus driver will assume INTA and rely on interrupt mappings, and will wake any device sharing
+a legacy interrupt even if their InterruptStatus bit is not set.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **UNIONS**
 
@@ -2408,6 +2438,13 @@ Type: <code>uint16</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
+        </tr>
+        <tr id="METADATA_TYPE_NAME">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/metadata.fidl;l=8">METADATA_TYPE_NAME</a></td>
+                    <td><code>fuchsia.hardware.pci.BoardConfiguration</code></td>
+                    <td><code>String</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
         <tr id="READBAR_MAX_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=12">READBAR_MAX_SIZE</a></td>
