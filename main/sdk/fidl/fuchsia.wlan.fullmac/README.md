@@ -266,9 +266,9 @@ the WlanFullmacImpl server unbinds.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>online</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code>bool</code>
+                <code><a class='link' href='#WlanFullmacImplOnLinkStateChangedRequest'>WlanFullmacImplOnLinkStateChangedRequest</a></code>
             </td>
         </tr>
 </table>
@@ -3405,6 +3405,23 @@ target BSS fails.</p>
             <td><p>The WlanFullmacImplifc client end.
 Required.</p>
 </td>
+        </tr>
+</table>
+
+### WlanFullmacImplOnLinkStateChangedRequest  {#WlanFullmacImplOnLinkStateChangedRequest data-text="WlanFullmacImplOnLinkStateChangedRequest"}
+
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=709)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImplOnLinkStateChangedRequest.online">
+<td><h3 id="WlanFullmacImplOnLinkStateChangedRequest.online" class="add-link hide-from-toc">1</h3></td>
+            <td><code>online</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
