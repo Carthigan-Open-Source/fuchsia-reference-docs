@@ -913,6 +913,15 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Board
+  families: []
+  manufacturer: ''
+  models: []
+  name: crosvm
+  path: //src/devices/board/drivers/crosvm
+  short_description: Crosvm ARM64 board driver
+  supported_system_configurations: []
+- areas:
+  - Board
   - Test
   families: []
   manufacturer: ''
