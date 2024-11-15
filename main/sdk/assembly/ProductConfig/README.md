@@ -16,20 +16,12 @@ The Product-provided configuration details.
             <td>Components which depend on trusted applications running in the TEE.</td>
             <td></td>
         </tr>
-        <tr id="session_url">
-            <td><code>session_url</code></td>
-            <td><code>string</code></td>
-            <td>Start URL to pass to `session_manager`.
-
-Default to the empty string which creates a "paused" config that launches nothing to start.</td>
-            <td></td>
-        </tr>
         <tr id="session">
             <td><code>session</code></td>
             <td><code><a class='link' href="../ProductSessionConfig">ProductSessionConfig</code></td>
             <td>Product-specific session information.
 
-Default to None which creates a "paused" config that launches nothing to start. Only one of `session.url` or `session_url` below should be defined.</td>
+Default to None which creates a "paused" config that launches nothing to start.</td>
             <td></td>
         </tr>
         <tr id="packages">

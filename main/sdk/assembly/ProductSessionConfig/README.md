@@ -9,7 +9,7 @@ Product configuration options for the session:
         <tr id="url">
             <td><code>url</code></td>
             <td><code>string</code></td>
-            <td></td>
+            <td>Start URL to pass to `session_manager`.</td>
             <td></td>
         </tr>
         <tr id="initial_element">
