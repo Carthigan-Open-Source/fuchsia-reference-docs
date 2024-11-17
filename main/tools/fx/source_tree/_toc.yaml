@@ -11,14 +11,14 @@ toc:
   path: /reference/tools/fx/cmd/rfc.md
 - title: "sync-to"
   path: /reference/tools/fx/cmd/sync-to.md
+- title: "bazel2gn"
+  path: /reference/tools/fx/cmd/bazel2gn.md
 - title: "check-goldens"
   path: /reference/tools/fx/cmd/check-goldens.md
 - title: "clang-tidy"
   path: /reference/tools/fx/cmd/clang-tidy.md
 - title: "gen-cargo"
   path: /reference/tools/fx/cmd/gen-cargo.md
-- title: "gnerate"
-  path: /reference/tools/fx/cmd/gnerate.md
 - title: "grep"
   path: /reference/tools/fx/cmd/grep.md
 - title: "lint"
