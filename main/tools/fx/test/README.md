@@ -4,7 +4,7 @@ Command | Description
 ------- | -----------
 [run-host-tests](../cmd/run-host-tests.md) | DEPRECATED! build and run tests on host
 [self-test](../cmd/self-test.md) | run tests of fx and subcommands
-[test](../cmd/test.md) | Entry point for all Fuchsia tests (host, target and end-to-end)
+[test](../cmd/test.md) | Entry point for all Fuchsia tests (host, target, and end-to-end)
 [testgen](../cmd/testgen.md) | Component integration test auto-generator
 [core-tests](../cmd/core-tests.md) | run zircon core-tests
 [coverage](../cmd/coverage.md) | Runs test and exports coverage data.
