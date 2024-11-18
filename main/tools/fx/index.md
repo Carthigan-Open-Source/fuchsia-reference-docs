@@ -136,7 +136,7 @@ Command | Category | Description
 [bisect-rustc](cmd/bisect-rustc.md) | [Other](other/README.md) | 
 [blobstats](cmd/blobstats.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | compute some blobfs statistics from the build
 [bt-snoop-from-snapshot](cmd/bt-snoop-from-snapshot.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | extract a snoop log from a snapshot as pcap formatted data
-[build-product](cmd/build-product.md) | [Build](build/README.md) | build the current default product bundle
+[build-main-pb](cmd/build-main-pb.md) | [Build](build/README.md) | build the current default product bundle
 [check-deps](cmd/check-deps.md) | [Build](build/README.md) | checks dependency graph in areas
 [check-goldens](cmd/check-goldens.md) | [Source tree](source_tree/README.md) | Checks all golden file comparisons in the GN build graph.
 [check-licenses](cmd/check-licenses.md) | [Documentation](documentation/README.md) | analyze the license state of a given package or directory
@@ -168,8 +168,8 @@ Command | Category | Description
 [gen-cargo](cmd/gen-cargo.md) | [Source tree](source_tree/README.md) | generate symlinks to Rust Cargo.toml output files
 [gerrit-split-cl](cmd/gerrit-split-cl.md) | [Code submission and review](code_submission_and_review/README.md) | Submits chains of CLs to Gerrit
 [gerrit-submit](cmd/gerrit-submit.md) | [Code submission and review](code_submission_and_review/README.md) | Submits chains of CLs to Gerrit
-[get-product](cmd/get-product.md) | [Build](build/README.md) | print the current main product bundle's label
-[get-product-path](cmd/get-product-path.md) | [Build](build/README.md) | get the output path to the provided product bundle
+[get-main-pb](cmd/get-main-pb.md) | [Build](build/README.md) | print the current main product bundle's label
+[get-main-pb-path](cmd/get-main-pb-path.md) | [Build](build/README.md) | get the output path to the provided product bundle
 [gnu](cmd/gnu.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Provides a shortcut to the prebuilt GNU diagnostic tools
 [grep](cmd/grep.md) | [Source tree](source_tree/README.md) | print lines in the Fuchsia sources matching the given pattern
 [init-partition-tables](cmd/init-partition-tables.md) | [Other](other/README.md) | run bootserver for initializing partition tables

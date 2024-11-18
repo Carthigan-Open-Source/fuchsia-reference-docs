@@ -61,16 +61,16 @@ toc:
   path: /reference/tools/fx/cmd/add-host-test.md
 - title: "add-test"
   path: /reference/tools/fx/cmd/add-test.md
-- title: "build-product"
-  path: /reference/tools/fx/cmd/build-product.md
+- title: "build-main-pb"
+  path: /reference/tools/fx/cmd/build-main-pb.md
 - title: "check-deps"
   path: /reference/tools/fx/cmd/check-deps.md
 - title: "compdb"
   path: /reference/tools/fx/cmd/compdb.md
-- title: "get-product"
-  path: /reference/tools/fx/cmd/get-product.md
-- title: "get-product-path"
-  path: /reference/tools/fx/cmd/get-product-path.md
+- title: "get-main-pb"
+  path: /reference/tools/fx/cmd/get-main-pb.md
+- title: "get-main-pb-path"
+  path: /reference/tools/fx/cmd/get-main-pb-path.md
 - title: "list-packages"
   path: /reference/tools/fx/cmd/list-packages.md
 - title: "ls-buildid"
