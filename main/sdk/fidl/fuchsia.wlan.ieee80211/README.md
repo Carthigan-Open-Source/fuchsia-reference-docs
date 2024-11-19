@@ -1073,6 +1073,33 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### WlanBand [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanBand data-text="WlanBand"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=75)*
+<p>Identifies a frequency band in metadata of various operations.</p>
+<p>Examples of this enum in use are labeling scan results or reporting
+a driver capabilities from various frequency bands.</p>
+<p>NOTE: This enum is similar to the Band ID field defined in
+IEEE Std 802.11-2016 9.4.1.46, but its values are not the same.</p>
+<p>TODO(https://fxbug.dev/376442944): Create a spec-compliant Band ID type
+and migrate the platform to use it.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="WlanBand.TWO_GHZ">
+<td><h3 id="WlanBand.TWO_GHZ" class="add-link hide-from-toc">TWO_GHZ</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="WlanBand.FIVE_GHZ">
+<td><h3 id="WlanBand.FIVE_GHZ" class="add-link hide-from-toc">FIVE_GHZ</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+</table>
+
 
 
 

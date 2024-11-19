@@ -1588,7 +1588,7 @@ Fullmac must send this start indication for all roam attempts.</p>
         <tr id="WlanFullmacBandCapability.band">
             <td><code>band</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanBand'>WlanBand</a></code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#WlanBand'>WlanBand</a></code>
             </td>
             <td><p>The values of this struct apply to the band indicated in this field.</p>
 </td>
