@@ -18494,7 +18494,7 @@ Record a trace.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx trace start [--buffering-mode <buffering-mode>] [--buffer-size <buffer-size>] [--categories <categories>] [--duration <duration>] [--output <output>] [--background] [-v] [--trigger <trigger...>]
+Usage:  ffx trace start [--buffering-mode <buffering-mode>] [--buffer-size <buffer-size>] [--categories <categories>] [--duration <duration>] [--output <output>] [--background] [-v] [--trigger <trigger...>] [--no-symbolize]
 
 ```
 
@@ -18506,9 +18506,10 @@ __Options__ | &nbsp;
 | <nobr>--categories</nobr> | comma-separated list of categories to enable.  Defaults to "#default". Run `ffx config get trace.category_groups.default` to see what categories are included in #default. A trailing "*" may be used to indicate a prefix match. For example, "kernel*" includes any category that starts with kernel. A name prefixed with # indicates a category group that will be expanded from ffx config within the plugin *before* being sent to trace manager. A category group can either be added to global config by editing data/config.json in the ffx trace plugin, or by using ffx config set to add/edit a user configured category group. Available category groups can be discovered by running `ffx config get -s all trace.category_groups` A category may be limited to a specific trace provider using a '/'. For example --categories "scenic.cm/FrameDropped" will only enable the "FrameDropped" category for the scenic.cm trace provider and no other providers. Categories and category groups may be mixed, for example,     ffx trace start --categories #default,my_category Enables all the default categories as well as "my_category".
 | <nobr>--duration</nobr> | duration of trace capture in seconds.
 | <nobr>--output</nobr> | name of output trace file.  Defaults to trace.fxt.
-| <nobr>--background</nobr> | whether to run the trace in the background. Defaults to false, which means the trace will run in "interactive" mode.
+| <nobr>--background</nobr> | whether to run the trace in the background. Defaults to false, which means the trace will run in "interactive" mode. For a trace started in the background for a specified duration, symbolization is not done by default.
 | <nobr>-v, --verbose</nobr> | increase verbosity of output on trace stop. Defaults to false. This is ignored if duration is not set. Enabling this prints stats from trace providers including the number of records dropped, wrapped buffers count, % of durable buffer used and non durable bytes written.
 | <nobr>--trigger</nobr> | a trigger consists of an alert leading to an action. An alert is written into the code being traced, and an action here is what to do when the alert has happened. The list of supported actions are: 'terminate'. The expected format is "<alert>:<action>" ex:   -trigger "my_alert:terminate" This can be used with a duration, but keep in mind that this introduces a race between whether the alert leads to an action, and when the trace stops from the duration being reached. Triggers can only be used in the background outside of interactive mode.
+| <nobr>--no-symbolize</nobr> | prevent symbolization of the trace file. Defaults to false. If the 'kernel:ipc' category is not included in tracing, this flag does nothing. Otherwise this flag will prevent the symbolization of the kernel IPC traces, leaving the ordinals as is in the trace. This flag is only used if tracing is manually stopped.
 
 
 
@@ -18588,7 +18589,7 @@ Stops an active running trace.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx trace stop [--output <output>] [-v]
+Usage:  ffx trace stop [--output <output>] [-v] [--no-symbolize]
 
 ```
 
@@ -18597,6 +18598,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--output</nobr> | name of output trace file. Relative or absolute paths are both supported. If this is not supplied (the default), then the default target will be used as the method to stop the trace.
 | <nobr>-v, --verbose</nobr> | increase verbosity of command output. Defaults to false. Enabling this prints stats from trace providers including the number of records dropped, wrapped buffers count, % of durable buffer used and non durable bytes written.
+| <nobr>--no-symbolize</nobr> | prevent symbolization of the trace file. Defaults to false. If the 'kernel:ipc' category is not included in tracing, this flag does nothing. Otherwise this flag will prevent the symbolization of the kernel IPC traces, leaving only the ordinals in the trace.
 
 
 
