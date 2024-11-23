@@ -229,6 +229,53 @@ resources are cleaned up.</p>
 </table>
 
 
+## TaskProvider {#TaskProvider}
+*Defined in [fuchsia.component.runner/task_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/task_provider.fidl;l=12)*
+<p>Served by runners that want to make a zircon job available through their runtime directory.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### GetJob {#TaskProvider.GetJob}
+
+<p>Returns a job handle for the component requested.</p>
+<p>On success, returns a handle with the same rights as the runner's.</p>
+
+
+
+#### Request {#TaskProvider.GetJob_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#TaskProvider.GetJob_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#TaskProvider_GetJob_Result'>TaskProvider_GetJob_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+
+## **STRUCTS**
+
+### TaskProvider_GetJob_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TaskProvider_GetJob_Response data-text="TaskProvider_GetJob_Response"}
+*Defined in [fuchsia.component.runner/task_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/task_provider.fidl;l=16)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="TaskProvider_GetJob_Response.job">
+            <td><code>job</code></td>
+            <td>
+                <code>handle&lt;job&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 
 
@@ -479,6 +526,30 @@ leave this blank.</p>
         </tr>
 </table>
 
+
+## **UNIONS**
+
+### TaskProvider_GetJob_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TaskProvider_GetJob_Result data-text="TaskProvider_GetJob_Result"}
+*Defined in [fuchsia.component.runner/task_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/task_provider.fidl;l=16)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="TaskProvider_GetJob_Result.response">
+<td><h3 id="TaskProvider_GetJob_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TaskProvider_GetJob_Response'>TaskProvider_GetJob_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="TaskProvider_GetJob_Result.err">
+<td><h3 id="TaskProvider_GetJob_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 
 
