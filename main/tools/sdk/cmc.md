@@ -151,6 +151,11 @@ __OPTIONS:__
     -r, --includeroot <includeroot>
             base path for resolving include paths that start with "//" \[default: ]
 
+        --must-offer-dictionary <must_offer_dictionary>...
+            dictionaries to verify that all children and collections are used
+
+            If specified, for each offer named, cmc will require that the offer is in a use block. This can be used to
+            help find missing usages of important capabilities, like diagnostics
         --must-offer-protocol <must_offer_protocol>...
             protocols to verify that all children and collections are offered
 
