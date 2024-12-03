@@ -14422,7 +14422,7 @@ Extract a package archive from the repository
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx repository package extract-archive -o <out> [-r <repository>] package
+Usage:  ffx repository package extract-archive -o <out> [-r <repository>] [-p <port>] package
 
 ```
 
@@ -14431,6 +14431,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-o, --out</nobr> | output path for the extracted archive.
 | <nobr>-r, --repository</nobr> | extract package from this repository.
+| <nobr>-p, --port</nobr> | repository server port number. Required disambiguate multiple repositories with the same name.
 
 
 
@@ -14447,7 +14448,7 @@ Inspect and manage package repositories
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx repository package list [-r <repository>] [--full-hash] [--include-components <include-components>]
+Usage:  ffx repository package list [-r <repository>] [-p <port>] [--full-hash] [--include-components <include-components>]
 
 ```
 
@@ -14455,6 +14456,7 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-r, --repository</nobr> | list packages from this repository.
+| <nobr>-p, --port</nobr> | repository server port number. Required needed to disambiguate multiple repositories with the same name.
 | <nobr>--full-hash</nobr> | if true, package hashes will be displayed in full (i.e. not truncated).
 | <nobr>--include-components</nobr> | toggle whether components in each package will be fetched and shown in the output table
 
@@ -14473,7 +14475,7 @@ Inspect content of a package
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx repository package show [-r <repository>] [--full-hash] [--include-subpackages <include-subpackages>] package
+Usage:  ffx repository package show [-r <repository>] [-p <port>] [--full-hash] [--include-subpackages <include-subpackages>] package
 
 ```
 
@@ -14481,6 +14483,7 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-r, --repository</nobr> | list package contents from this repository.
+| <nobr>-p, --port</nobr> | repository server port number. Required to disambiguate multiple repositories with the same name.
 | <nobr>--full-hash</nobr> | if true, package hashes will be displayed in full (i.e. not truncated).
 | <nobr>--include-subpackages</nobr> | if true, show contents of subpackages contained in the package.
 
@@ -14714,7 +14717,7 @@ Stops the repository server
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx repository server stop [--all] [--product-bundle <product-bundle>] [name]
+Usage:  ffx repository server stop [--all] [--product-bundle <product-bundle>] [-p <port>] [name]
 
 ```
 
@@ -14723,6 +14726,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--all</nobr> | stop all repository servers.
 | <nobr>--product-bundle</nobr> | stop servers serving the product bundle location.
+| <nobr>-p, --port</nobr> | repository server port number. Required to disambiguate multiple repositories with the same name.
 
 
 
@@ -17530,7 +17534,7 @@ Make the target forget a specific repository
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target repository deregister [-r <repository>]
+Usage:  ffx target repository deregister [-r <repository>] [-p <port>]
 
 ```
 
@@ -17538,6 +17542,7 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-r, --repository</nobr> | remove the repository named `name` from the target, rather than the default.
+| <nobr>-p, --port</nobr> | repository server port number. Required to disambiguate multiple repositories with the same name.
 
 
 
@@ -17577,7 +17582,7 @@ Make the target aware of a specific repository
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target repository register [-r <repository>] [--storage-type <storage-type>] [--alias <alias...>] [--alias-conflict-mode <alias-conflict-mode>]
+Usage:  ffx target repository register [-r <repository>] [-p <port>] [--storage-type <storage-type>] [--alias <alias...>] [--alias-conflict-mode <alias-conflict-mode>]
 
 ```
 
@@ -17585,6 +17590,7 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-r, --repository</nobr> | register this repository, rather than the default.
+| <nobr>-p, --port</nobr> | repository server port number. Required to disambiguate multiple repositories with the same name.
 | <nobr>--storage-type</nobr> | enable persisting this repository across reboots.
 | <nobr>--alias</nobr> | set up a rewrite rule mapping each `alias` host to to the repository identified by `name`.
 | <nobr>--alias-conflict-mode</nobr> | resolution mechanism when alias registrations conflict. Must be either `error-out` or `replace`. Default is `replace`.
