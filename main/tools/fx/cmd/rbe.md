@@ -13,6 +13,13 @@ usage:
        To revoke gcloud credentials: gcloud auth revoke
        To revoke LOAS credentials: loas_destroy
 
+ fx rbe check_loas [options...]
+     For Google FTEs only.
+     Detect the LOAS certificate type (cached).
+     Options:
+       -f,--force: re-evaluate LOAS certificate type and update the
+         cache file, instead of just taking the cached result.
+
  fx rbe cleanlogs
      Clean up reproxy log dirs (from using fuchsia-reproxy-wrap.sh).
 
