@@ -57,6 +57,54 @@ waits for the destination core to ack the message.</p>
 
 
 
+## **TABLES**
+
+### ChannelInfo  {#ChannelInfo data-text="ChannelInfo"}
+
+
+*Defined in [fuchsia.hardware.mailbox/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/metadata.fidl;l=7)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ChannelInfo.channel">
+<td><h3 id="ChannelInfo.channel" class="add-link hide-from-toc">1</h3></td>
+            <td><code>channel</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Channel number, unique for this controller. Required.</p>
+</td>
+        </tr>
+</table>
+
+### ControllerInfo  {#ControllerInfo data-text="ControllerInfo"}
+
+
+*Defined in [fuchsia.hardware.mailbox/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/metadata.fidl;l=14)*
+<p>'MBOX'</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ControllerInfo.id">
+<td><h3 id="ControllerInfo.id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Board-specific controller ID. Optional.</p>
+</td>
+        </tr>
+        <tr id="ControllerInfo.channels">
+<td><h3 id="ControllerInfo.channels" class="add-link hide-from-toc">2</h3></td>
+            <td><code>channels</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ChannelInfo'>ChannelInfo</a>&gt;</code>
+            </td>
+            <td><p>Mailbox channels. Optional.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **UNIONS**
 
@@ -84,6 +132,20 @@ waits for the destination core to ack the message.</p>
 
 
 
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="CONTROLLER_INFO_METADATA_TYPE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/metadata.fidl;l=13">CONTROLLER_INFO_METADATA_TYPE</a></td>
+                <td>
+                    <code>1481589325</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p><code>ControllerInfo</code> is passed to mailbox controller drivers via metadata.</p>
+</td>
+        </tr>
+</table>
 
 ## **SERVICES**
 
