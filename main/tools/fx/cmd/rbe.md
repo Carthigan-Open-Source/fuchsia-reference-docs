@@ -23,6 +23,15 @@ usage:
  fx rbe cleanlogs
      Clean up reproxy log dirs (from using fuchsia-reproxy-wrap.sh).
 
+ fx rbe ensure_loas
+     Checks for valid LOAS credentials, and runs gcert if needed.
+
+ fx rbe ensure_oauth
+     Checks for valid OAuth token, and runs gcloud auth if needed.
+
+ fx rbe preflight
+     Ensure credentials for using remote build services is valid,
+     and prompt the user to re-auth if deemed necessary.
 ```
 
 [rbe source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/rbe)

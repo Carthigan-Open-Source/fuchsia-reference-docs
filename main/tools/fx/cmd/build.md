@@ -41,6 +41,9 @@ optional arguments:
   -j <count>               Specify an explicit max job count for both Ninja
                            and Bazel.
 
+  --skip-auth-check        Bypass pre-flight build service authentication
+                           checks.
+
   --verbose                Print extra information, such as the list of
                            Ninja targets corresponding to the input GN labels
                            to build. This does *not* enable Ninja --verbose flag,
