@@ -15,10 +15,11 @@ usage:
 
  fx rbe check_loas [options...]
      For Google FTEs only.
-     Detect the LOAS certificate type (cached).
+     Reports the type of LOAS certificate as "restricted" or "unrestricted".
      Options:
        -f,--force: re-evaluate LOAS certificate type and update the
          cache file, instead of just taking the cached result.
+     Use `fx-command-run rbe _check_loas_type` inside other fx scripts.
 
  fx rbe cleanlogs
      Clean up reproxy log dirs (from using fuchsia-reproxy-wrap.sh).
