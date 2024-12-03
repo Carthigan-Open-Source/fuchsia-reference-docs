@@ -335,6 +335,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.mailbox/index">fuchsia.hardware.mailbox</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.network/index">fuchsia.hardware.network</a></td>
     <td></td>
 </tr>
