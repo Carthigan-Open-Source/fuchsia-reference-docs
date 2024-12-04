@@ -10,7 +10,7 @@
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: gen-android-starnix-container --name <name> --outdir <outdir> --base <base> --system <system> [--vendor <vendor>] [--hal <hal...>] [--depfile <depfile>] [--fstab <fstab>] [--init <init...>]
+Usage: gen-android-starnix-container --name <name> --outdir <outdir> --base <base> --system <system> [--vendor <vendor>] [--hal <hal...>] [--depfile <depfile>] [--fstab <fstab>] [--init <init...>] [--skip-subpackages]
 
 Construct a starnix container that can include an Android system and HALs.
 
@@ -34,6 +34,8 @@ __OPTIONS:__
                     /vendor
   --init            path to extra init scripts, will go in /odm/etc/init. Can be
                     passed more than once.
+  --skip-subpackages
+                    whether to skip including HALs as subpackages.
   --help            display usage information
 
 
