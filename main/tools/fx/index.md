@@ -37,7 +37,7 @@ Command | Category | Description
 [exec](cmd/exec.md) | [Other](other/README.md) | read the current build config, then exec
 [fargo](cmd/fargo.md) | [Build](build/README.md) | Fargo is a prototype Fuchsia-specific wrapper around Cargo
 [fetch-build-artifacts](cmd/fetch-build-artifacts.md) | [Build](build/README.md) | TODO(https://fxbug.dev/42139110): under construction.
-[flash](cmd/flash.md) | [Device management](device_management/README.md) | flash and, optionally, pave a connected device
+[flash](cmd/flash.md) | [Device management](device_management/README.md) | flash a connected device
 [flash-remote](cmd/flash-remote.md) | [Other](other/README.md) | Remotely build, fetch and flash a Fuchsia image onto a device, see https://fuchsia.dev/fuchsia-src/development/sdk/ffx/flash-a-device
 [format-code](cmd/format-code.md) | [Source tree](source_tree/README.md) | runs source formatters on modified files
 [gen](cmd/gen.md) | [Build](build/README.md) | run `gn gen` against the Fuchsia build directories.
@@ -78,10 +78,6 @@ Command | Category | Description
 [ninjatrace2json](cmd/ninjatrace2json.md) | [Build](build/README.md) | Collect Ninja trace information for analysis in chrome://tracing
 [node-names](cmd/node-names.md) | [Device management](device_management/README.md) | find other names for the same node
 [ota](cmd/ota.md) | [Software delivery](software_delivery/README.md) | perform a system OTA on a connected device
-[pave](cmd/pave.md) | [Software delivery](software_delivery/README.md) | run bootserver for paving
-[pave-remote](cmd/pave-remote.md) | [Other](other/README.md) | Remotely build, fetch and pave
-[pave-zedboot](cmd/pave-zedboot.md) | [Software delivery](software_delivery/README.md) | run bootserver for paving zedboot
-[pave-zedboot-remote](cmd/pave-zedboot-remote.md) | [Other](other/README.md) | Remotely build, fetch and pave zedboot
 [qemu](cmd/qemu.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | start fuchsia in qemu with a FVM disk
 [rbe](cmd/rbe.md) | [Build](build/README.md) | check remote build configuration
 [reboot](cmd/reboot.md) | [Device management](device_management/README.md) | reboot a target fuchsia system

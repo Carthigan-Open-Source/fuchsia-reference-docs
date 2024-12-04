@@ -25,9 +25,6 @@ the GN graph relative to the build directory.
 
  MODE          One of the following:
                `images` -- returns the list of images
-               `pave`-- returns the list of images needed to pave;
-               `pave-zedboot`-- returns the list of images needed to pave
-               zedboot;
                `netboot`-- returns the list of images needed to netboot
                `flash`-- returns the list of images needed to flash
                `mkzedboot` -- returns the list of images needed to mkzedboot

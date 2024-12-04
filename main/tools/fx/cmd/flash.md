@@ -1,11 +1,10 @@
 # fx flash
 
-flash and, optionally, pave a connected device
+flash a connected device
 
 ```none
-usage: fx flash [-s <serial>] [--build|--no-build] [--pave]
+usage: fx flash [-s <serial>] [--build|--no-build]
   --build | --no-build    Build (or not) the required dependencies
-  --pave                  Pave device after flashing (recommended)
   -s                      Serial of device you wish to flash to (only necessary
                           if multiple devices in fastboot mode)
  --skip-verify            Skip hardware verification. This is dangerous, please be
