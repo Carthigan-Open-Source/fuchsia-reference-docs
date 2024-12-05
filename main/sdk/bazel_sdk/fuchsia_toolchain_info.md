@@ -61,7 +61,6 @@ included in the Fuchsia IDK.
 | symbol_index_config | symbol-index config files, required by symbolizer. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | zbi | zbi tool executable. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | zbi_manifest | zbi tool's manifest, required by ffx. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
-| default_target_api | Default platform target api. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | required | - |
 | exec_cpu | The exec cpu configuration. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | required | - |
 | sdk_id | The identifier for this sdk toolchain. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | required | - |
 | sdk_manifest | Top-level SDK manifest location. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
