@@ -19,7 +19,7 @@ can be provided if needed.
 | Name  | Description | Default |
 | :------------- | :------------- | :------------- |
 | name | The toolchain decl repository. | `"fuchsia_sdk_toolchain_decl"` |
-| toolchain_path | The fully qualified path to the toolchain. This should only<br>be needed if you are using a non-standard SDK. | `"@fuchsia_sdk//:fuchsia_toolchain_sdk"` |
+| toolchain_path | The fully qualified path to the toolchain. This should only<br>be needed if you are using a non-standard SDK. | `"@fuchsia_sdk//:fuchsia_toolchain_info"` |
 
 
 
