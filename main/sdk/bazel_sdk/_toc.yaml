@@ -175,6 +175,8 @@ toc:
       path: /reference/bazel_sdk/fuchsia_wrap_rust_binary.md
     - title: ota_realm
       path: /reference/bazel_sdk/ota_realm.md
+    - title: register_fuchsia_sdk_toolchain
+      path: /reference/bazel_sdk/register_fuchsia_sdk_toolchain.md
     - title: verbs.check_now
       path: /reference/bazel_sdk/verbs.check_now.md
     - title: verbs.create
