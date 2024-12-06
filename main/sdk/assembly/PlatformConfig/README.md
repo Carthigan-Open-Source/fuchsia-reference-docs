@@ -32,7 +32,7 @@ Platform configuration options.  These are the options that pertain to the platf
             <td><code>sysmem</code></td>
             <td><code><a class='link' href="../PlatformSysmemConfig">PlatformSysmemConfig</code></td>
             <td>Platform configuration options for sysmem (contiguous/protected memory support). These override (field-by-field) any values set in sysmem_defaults in the board config. See also BoardProvidedConfig.sysmem_format_costs which can be specified for the board.</td>
-            <td></td>
+            <td>\[object]</td>
         </tr>
         <tr id="storage">
             <td><code>storage</code></td>

@@ -32,7 +32,7 @@ A later entry with equal FormatCostKey will override an earlier entry (both with
         </tr>
         <tr id="contiguous_guard_pages_unused">
             <td><code>contiguous_guard_pages_unused</code></td>
-            <td><code>\[bool]</code></td>
+            <td><code>bool</code></td>
             <td>If true, sysmem will treat a fraction of currently-unused pages as guard pages and attempt to loan the rest back to zircon. If false, sysmem will attempt to loan all currently-unused pages back to zircon.
 
 Enabling this will enable periodic timers in sysmem which check unused pages for stray DMA writes. The default is false to avoid the periodic timers by default. When true, on detection of an improperly written page, sysmem will attempt to log debug info re. allocations that previously used the page.</td>

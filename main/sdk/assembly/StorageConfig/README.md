@@ -36,8 +36,8 @@ Platform configuration options for storage support.
         </tr>
         <tr id="disable_automount">
             <td><code>disable_automount</code></td>
-            <td><code>\[bool]</code></td>
-            <td>If unset, an internally defined system default is used.</td>
+            <td><code>bool</code></td>
+            <td>Prevents fshost from binding to detected block devices.</td>
             <td></td>
         </tr>
         <tr id="component_id_index">

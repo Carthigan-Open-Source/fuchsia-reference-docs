@@ -30,7 +30,7 @@ Diagnostics configuration options for the memory monitor configuration area.
         </tr>
         <tr id="capture_on_pressure_change">
             <td><code>capture_on_pressure_change</code></td>
-            <td><code>\[bool]</code></td>
+            <td><code>bool</code></td>
             <td>Control whether a pressure change should trigger a capture.</td>
             <td></td>
         </tr>

@@ -44,7 +44,7 @@ Platform configuration options for the UI area.
             <td><code>pointer_auto_focus</code></td>
             <td><code>bool</code></td>
             <td>Scenic shifts focus from view to view as the user interacts with the UI. Set to false for Smart displays, as they use a different programmatic focus change scheme.</td>
-            <td></td>
+            <td>true</td>
         </tr>
         <tr id="frame_scheduler_min_predicted_frame_duration_in_us">
             <td><code>frame_scheduler_min_predicted_frame_duration_in_us</code></td>

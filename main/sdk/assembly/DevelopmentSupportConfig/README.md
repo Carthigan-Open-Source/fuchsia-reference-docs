@@ -45,7 +45,7 @@ Follows the same resolution as `enabled` if absent.</td>
         <tr id="enabled">
             <td><code>enabled</code></td>
             <td><code>\[bool]</code></td>
-            <td>Override the build-type enablement of development support, to include development support in userdebug which doesn't have full development access.</td>
+            <td>Override the build-type enablement of development support, to include development support in userdebug which doesn't have full development access. If nothing is provided, a reasonable default is used based on the build type.</td>
             <td></td>
         </tr>
         <tr id="authorized_ssh_keys_path">
