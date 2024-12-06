@@ -252,6 +252,8 @@ toc:
       path: /reference/bazel_sdk/get_driver_component_manifests.md
     - title: get_fuchsia_api_levels
       path: /reference/bazel_sdk/get_fuchsia_api_levels.md
+    - title: get_fuchsia_sdk_toolchain
+      path: /reference/bazel_sdk/get_fuchsia_sdk_toolchain.md
     - title: rules_fuchsia_deps
       path: /reference/bazel_sdk/rules_fuchsia_deps.md
     - title: shell_task_rule
