@@ -129,7 +129,7 @@ receives ownership of the handle.</p>
         <tr>
             <td><code>quirks</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='#Quirk'>Quirk</a></code>
             </td>
         </tr>
         <tr>
