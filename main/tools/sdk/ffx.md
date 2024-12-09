@@ -5629,14 +5629,15 @@ Lists all components (relative to the scope where the archivist receives events 
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx inspect list [--manifest <manifest>] [--with-url] [--accessor <accessor>]
+Usage:  ffx inspect list [--manifest <manifest>] [--component <component>] [--with-url] [--accessor <accessor>]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--manifest</nobr> | the name of the manifest file that we are interested in. If this is provided, the output will only contain monikers for components whose url contains the provided name.
+| <nobr>--manifest</nobr> | DEPRECATED: use `--component` instead.
+| <nobr>--component</nobr> | a fuzzy-search query. May include URL, moniker, or manifest fragments. a fauzzy-search query for the component we are interested in. May include URL, moniker, or manifest fragments. If this is provided, the output will only contain monikers for components that matched the query.
 | <nobr>--with-url</nobr> | also print the URL of the component.
 | <nobr>--accessor</nobr> | A selector specifying what `fuchsia.diagnostics.ArchiveAccessor` to connect to. The selector will be in the form of: <moniker>:fuchsia.diagnostics.ArchiveAccessor(.pipeline_name)? Typically this is the output of `iquery list-accessors`. For example: `bootstrap/archivist:fuchsia.diagnostics.ArchiveAccessor.feedback` means that the command will connect to the `ArchiveAccecssor` filtered by the feedback pipeline exposed by `bootstrap/archivist`.
 
