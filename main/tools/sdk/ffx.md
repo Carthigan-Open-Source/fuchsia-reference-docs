@@ -10371,6 +10371,7 @@ __Subcommands__ | &nbsp;
 | [accept](#ffx_net_filter_create_rule_accept) | The `fuchsia.net.filter/Action.Accept` action.
 | [drop](#ffx_net_filter_create_rule_drop) | The `fuchsia.net.filter/Action.Drop` action.
 | [jump](#ffx_net_filter_create_rule_jump) | The `fuchsia.net.filter/Action.Jump` action.
+| [masquerade](#ffx_net_filter_create_rule_masquerade) | The `fuchsia.net.filter/Action.Masquerade` action. The source port range to use to rewrite the packet is optional, but --min-src-port and --max-src-port must either both be specified, or neither.
 | [redirect](#ffx_net_filter_create_rule_redirect) | The `fuchsia.net.filter/Action.Redirect` action. The destination port range to which to redirect the packet is optional, but --min-dst-port and --max-dst-port must either both be specified, or neither.
 | [return](#ffx_net_filter_create_rule_return) | The `fuchsia.net.filter/Action.Return` action.
 | [tproxy](#ffx_net_filter_create_rule_tproxy) | The `fuchsia.net.filter/Action.TransparentProxy` action. Both --addr and --port are optional, but at least one must be specified.
@@ -10451,21 +10452,44 @@ __Options__ | &nbsp;
 
 
 
-###### redirect {#ffx_net_filter_create_rule_redirect}
+###### masquerade {#ffx_net_filter_create_rule_masquerade}
 
-The `fuchsia.net.filter/Action.Redirect` action. The destination port range to which to redirect the packet is optional, but --min-dst-port and --max-dst-port must either both be specified, or neither.
+The `fuchsia.net.filter/Action.Masquerade` action. The source port range to use to rewrite the packet is optional, but --min-src-port and --max-src-port must either both be specified, or neither.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx net filter create rule redirect [--min-dst-port <min-dst-port>] [--max-dst-port <max-dst-port>]
+Usage:  ffx net filter create rule masquerade [--src-port <src-port>]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--min-dst-port</nobr> | the minimum destination port used to rewrite the packet (optional)
-| <nobr>--max-dst-port</nobr> | the maximum destination port used to rewrite the packet (optional)
+| <nobr>--src-port</nobr> | the source port range used to rewrite the packet (optional)
+
+
+
+
+
+
+
+
+
+
+###### redirect {#ffx_net_filter_create_rule_redirect}
+
+The `fuchsia.net.filter/Action.Redirect` action. The destination port range to which to redirect the packet is optional, but --min-dst-port and --max-dst-port must either both be specified, or neither.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net filter create rule redirect [--dst-port <dst-port>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--dst-port</nobr> | the destination port range used to rewrite the packet (optional)
 
 
 
