@@ -113,6 +113,10 @@ Platform configuration options for the component id index which describes consis
     <td>Platform-provided tools for development and debugging connectivity.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/CprngConfig">CprngConfig</a></td>
+    <td>Options for cprng behaviors</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/DataFilesystemFormat">DataFilesystemFormat</a></td>
     <td>The data format to use inside the fvm.</td>
 </tr>

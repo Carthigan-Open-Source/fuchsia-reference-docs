@@ -40,6 +40,12 @@ Platform configuration options for the kernel area.
             <td></td>
             <td></td>
         </tr>
+        <tr id="cprng">
+            <td><code>cprng</code></td>
+            <td><code><a class='link' href="../CprngConfig">CprngConfig</code></td>
+            <td>Configures cprng related behaviors</td>
+            <td>\[object]</td>
+        </tr>
         <tr id="continuous_eviction">
             <td><code>continuous_eviction</code></td>
             <td><code>bool</code></td>
