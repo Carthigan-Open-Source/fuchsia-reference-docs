@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## ConfigOverride {#ConfigOverride}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=337)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=353)*
 <p>Manages structured configuration override values for components.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -131,7 +131,7 @@ minutes have passed, whichever comes first.</p>
 </table>
 
 ## InstanceIterator {#InstanceIterator}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=363)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=379)*
 <p>An iterator over all instances in the realm</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -446,7 +446,7 @@ monikers must start with &quot;./&quot;.</p>
 </table>
 
 ## ManifestBytesIterator {#ManifestBytesIterator}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=371)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=387)*
 <p>An iterator over the bytes of an instance's manifest</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -474,7 +474,7 @@ monikers must start with &quot;./&quot;.</p>
 </table>
 
 ## RealmExplorer {#RealmExplorer}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=389)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=405)*
 <p>Offers basic introspection into component instances under a realm.</p>
 
 
@@ -558,6 +558,69 @@ component start time, unless extended by
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#RealmQuery_ConstructNamespace_Result'>RealmQuery_ConstructNamespace_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### DeprecatedOpen {#RealmQuery.DeprecatedOpen}
+
+<p>[DEPRECATED - Use OpenDirectory instead.]</p>
+<p>Makes an fuchsia.io.Directory/Open call on a directory in an instance.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
+
+
+
+#### Request {#RealmQuery.DeprecatedOpen_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>moniker</code></td>
+            <td>
+                <code>string:4096</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>dir_type</code></td>
+            <td>
+                <code><a class='link' href='#OpenDirType'>OpenDirType</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#OpenFlags'>OpenFlags</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#ModeType'>ModeType</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>path</code></td>
+            <td>
+                <code>string:4095</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>object</code></td>
+            <td>
+                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#RealmQuery.DeprecatedOpen_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#RealmQuery_DeprecatedOpen_Result'>RealmQuery_DeprecatedOpen_Result</a></code>
             </td>
         </tr>
 </table>
@@ -716,68 +779,6 @@ compatible with overnet.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#RealmQuery_GetStructuredConfig_Result'>RealmQuery_GetStructuredConfig_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### Open {#RealmQuery.Open}
-
-<p>Makes an fuchsia.io.Directory/Open call on a directory in an instance.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 25</span>  <span class="fidl-attribute fidl-version">Added: 11</span></div>
-
-
-
-#### Request {#RealmQuery.Open_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>moniker</code></td>
-            <td>
-                <code>string:4096</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>dir_type</code></td>
-            <td>
-                <code><a class='link' href='#OpenDirType'>OpenDirType</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>mode</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#ModeType'>ModeType</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>path</code></td>
-            <td>
-                <code>string:4095</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>object</code></td>
-            <td>
-                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#RealmQuery.Open_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#RealmQuery_Open_Result'>RealmQuery_Open_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1031,6 +1032,46 @@ Preserves the component's subdirectory itself within the storage backing directo
         </tr>
 </table>
 
+### DeprecatedOpenComponentStorage {#StorageAdmin.DeprecatedOpenComponentStorage}
+
+<p>[DEPRECATED - Use OpenStorage instead.]</p>
+<p>Opens the isolated directory for the given component. The open request will provision
+the storage if it hasn't been already.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
+
+
+
+#### Request {#StorageAdmin.DeprecatedOpenComponentStorage_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>relative_moniker</code></td>
+            <td>
+                <code>string:4096</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#OpenFlags'>OpenFlags</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#ModeType'>ModeType</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>object</code></td>
+            <td>
+                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ### GetStatus {#StorageAdmin.GetStatus}
 
 <p>Get the current status of the storage.</p>
@@ -1093,45 +1134,6 @@ Returns INSTANCE_NOT_FOUND if the realm does not exist, and INVALID_ARGS if
             </td>
         </tr>
 </table>
-
-### OpenComponentStorage {#StorageAdmin.OpenComponentStorage}
-
-<p>Opens the isolated directory for the given component. The open request will provision
-the storage if it hasn't been already.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 25</span></div>
-
-
-
-#### Request {#StorageAdmin.OpenComponentStorage_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>relative_moniker</code></td>
-            <td>
-                <code>string:4096</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>mode</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#ModeType'>ModeType</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>object</code></td>
-            <td>
-                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a></code>
-            </td>
-        </tr>
-</table>
-
 
 ### OpenComponentStorageById {#StorageAdmin.OpenComponentStorageById}
 
@@ -1211,7 +1213,7 @@ the storage if it hasn't been already.</p>
 </table>
 
 ## StorageIterator {#StorageIterator}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=100)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=115)*
 <p>An iterator protocol for returning a set of components using a storage capability. See
 |StorageAdmin.ListStorageInRealm| for more information.</p>
 
@@ -1268,12 +1270,12 @@ is exited we expect the system will reboot.</p>
 ## **STRUCTS**
 
 ### ConfigOverride_SetStructuredConfig_Response  {#ConfigOverride_SetStructuredConfig_Response data-text="ConfigOverride_SetStructuredConfig_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=347)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=363)*
 
 &lt;EMPTY&gt;
 
 ### ConfigOverride_UnsetStructuredConfig_Response  {#ConfigOverride_UnsetStructuredConfig_Response data-text="ConfigOverride_UnsetStructuredConfig_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=358)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=374)*
 
 &lt;EMPTY&gt;
 
@@ -1328,7 +1330,7 @@ is exited we expect the system will reboot.</p>
 &lt;EMPTY&gt;
 
 ### RealmQuery_ConnectToStorageAdmin_Response  {#RealmQuery_ConnectToStorageAdmin_Response data-text="RealmQuery_ConnectToStorageAdmin_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=331)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=320)*
 
 &lt;EMPTY&gt;
 
@@ -1347,6 +1349,11 @@ is exited we expect the system will reboot.</p>
             <td>No default</td>
         </tr>
 </table>
+
+### RealmQuery_DeprecatedOpen_Response  {#RealmQuery_DeprecatedOpen_Response data-text="RealmQuery_DeprecatedOpen_Response"}
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=347)*
+
+&lt;EMPTY&gt;
 
 ### RealmQuery_GetAllInstances_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RealmQuery_GetAllInstances_Response data-text="RealmQuery_GetAllInstances_Response"}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=290)*
@@ -1424,12 +1431,7 @@ is exited we expect the system will reboot.</p>
 </table>
 
 ### RealmQuery_OpenDirectory_Response  {#RealmQuery_OpenDirectory_Response data-text="RealmQuery_OpenDirectory_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=323)*
-
-&lt;EMPTY&gt;
-
-### RealmQuery_Open_Response  {#RealmQuery_Open_Response data-text="RealmQuery_Open_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=315)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=312)*
 
 &lt;EMPTY&gt;
 
@@ -1508,27 +1510,27 @@ from it.</p>
 </table>
 
 ### StorageAdmin_DeleteAllStorageContents_Response  {#StorageAdmin_DeleteAllStorageContents_Response data-text="StorageAdmin_DeleteAllStorageContents_Response"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=95)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=85)*
 
 &lt;EMPTY&gt;
 
 ### StorageAdmin_DeleteComponentStorage_Response  {#StorageAdmin_DeleteComponentStorage_Response data-text="StorageAdmin_DeleteComponentStorage_Response"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=86)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=76)*
 
 &lt;EMPTY&gt;
 
 ### StorageAdmin_ListStorageInRealm_Response  {#StorageAdmin_ListStorageInRealm_Response data-text="StorageAdmin_ListStorageInRealm_Response"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=72)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=62)*
 
 &lt;EMPTY&gt;
 
 ### StorageAdmin_OpenComponentStorageById_Response  {#StorageAdmin_OpenComponentStorageById_Response data-text="StorageAdmin_OpenComponentStorageById_Response"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=79)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=69)*
 
 &lt;EMPTY&gt;
 
 ### StorageAdmin_OpenStorage_Response  {#StorageAdmin_OpenStorage_Response data-text="StorageAdmin_OpenStorage_Response"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=63)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=53)*
 
 &lt;EMPTY&gt;
 
@@ -2045,7 +2047,7 @@ instance failed to start.</p>
 ### RealmQueryError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RealmQueryError data-text="RealmQueryError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=379)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=395)*
 <p>Errors that can be returned by the RealmQuery API.</p>
 
 <table>
@@ -2582,7 +2584,7 @@ including the collection name if the component is a child.</p>
 ### StorageStatus  {#StorageStatus data-text="StorageStatus"}
 
 
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=110)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=125)*
 <p>Metadata about status of the storage</p>
 
 <table>
@@ -2624,7 +2626,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### ConfigOverride_SetStructuredConfig_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConfigOverride_SetStructuredConfig_Result data-text="ConfigOverride_SetStructuredConfig_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=347)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=363)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ConfigOverride_SetStructuredConfig_Result.response">
@@ -2654,7 +2656,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### ConfigOverride_UnsetStructuredConfig_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConfigOverride_UnsetStructuredConfig_Result data-text="ConfigOverride_UnsetStructuredConfig_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=358)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=374)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ConfigOverride_UnsetStructuredConfig_Result.response">
@@ -2860,7 +2862,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### RealmQuery_ConnectToStorageAdmin_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RealmQuery_ConnectToStorageAdmin_Result data-text="RealmQuery_ConnectToStorageAdmin_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=331)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=320)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RealmQuery_ConnectToStorageAdmin_Result.response">
@@ -2898,6 +2900,28 @@ including the collection name if the component is a child.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ConstructNamespaceError'>ConstructNamespaceError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### RealmQuery_DeprecatedOpen_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RealmQuery_DeprecatedOpen_Result data-text="RealmQuery_DeprecatedOpen_Result"}
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=347)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="RealmQuery_DeprecatedOpen_Result.response">
+<td><h3 id="RealmQuery_DeprecatedOpen_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RealmQuery_DeprecatedOpen_Response'>RealmQuery_DeprecatedOpen_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="RealmQuery_DeprecatedOpen_Result.err">
+<td><h3 id="RealmQuery_DeprecatedOpen_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#OpenError'>OpenError</a></code>
             </td>
             <td></td>
         </tr>
@@ -3014,7 +3038,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### RealmQuery_OpenDirectory_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RealmQuery_OpenDirectory_Result data-text="RealmQuery_OpenDirectory_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=323)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=312)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RealmQuery_OpenDirectory_Result.response">
@@ -3027,28 +3051,6 @@ including the collection name if the component is a child.</p>
         </tr>
         <tr id="RealmQuery_OpenDirectory_Result.err">
 <td><h3 id="RealmQuery_OpenDirectory_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#OpenError'>OpenError</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### RealmQuery_Open_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RealmQuery_Open_Result data-text="RealmQuery_Open_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=315)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="RealmQuery_Open_Result.response">
-<td><h3 id="RealmQuery_Open_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#RealmQuery_Open_Response'>RealmQuery_Open_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="RealmQuery_Open_Result.err">
-<td><h3 id="RealmQuery_Open_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#OpenError'>OpenError</a></code>
@@ -3124,7 +3126,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### StorageAdmin_DeleteAllStorageContents_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_DeleteAllStorageContents_Result data-text="StorageAdmin_DeleteAllStorageContents_Result"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=95)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=85)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StorageAdmin_DeleteAllStorageContents_Result.response">
@@ -3146,7 +3148,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### StorageAdmin_DeleteComponentStorage_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_DeleteComponentStorage_Result data-text="StorageAdmin_DeleteComponentStorage_Result"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=86)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=76)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StorageAdmin_DeleteComponentStorage_Result.response">
@@ -3168,7 +3170,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### StorageAdmin_GetStatus_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_GetStatus_Result data-text="StorageAdmin_GetStatus_Result"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=89)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=79)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StorageAdmin_GetStatus_Result.response">
@@ -3190,7 +3192,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### StorageAdmin_ListStorageInRealm_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_ListStorageInRealm_Result data-text="StorageAdmin_ListStorageInRealm_Result"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=72)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=62)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StorageAdmin_ListStorageInRealm_Result.response">
@@ -3212,7 +3214,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### StorageAdmin_OpenComponentStorageById_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_OpenComponentStorageById_Result data-text="StorageAdmin_OpenComponentStorageById_Result"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=79)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=69)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StorageAdmin_OpenComponentStorageById_Result.response">
@@ -3234,7 +3236,7 @@ including the collection name if the component is a child.</p>
 </table>
 
 ### StorageAdmin_OpenStorage_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_OpenStorage_Result data-text="StorageAdmin_OpenStorage_Result"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=63)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=53)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StorageAdmin_OpenStorage_Result.response">
