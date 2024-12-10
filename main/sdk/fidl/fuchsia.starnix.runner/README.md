@@ -37,6 +37,39 @@
 </table>
 
 
+### RegisterWakeWatcher {#Manager.RegisterWakeWatcher}
+
+<p>Registers an eventpair that will be signaled when the container is suspended or resumed.
+The signals are ASLEEP(USER_1) and AWAKE(USER_0).</p>
+<p>The kernel returns AWAKE upon initial registration of the eventpair.</p>
+
+
+
+#### Request {#Manager.RegisterWakeWatcher_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ManagerRegisterWakeWatcherRequest'>ManagerRegisterWakeWatcherRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Manager.RegisterWakeWatcher_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Manager_RegisterWakeWatcher_Result'>Manager_RegisterWakeWatcher_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### Resume {#Manager.Resume}
 
 <p>Resumes all suspended Starnix kernels.</p>
@@ -125,6 +158,11 @@ encountered when suspending the container's processes.</p>
 
 ## **STRUCTS**
 
+### Manager_RegisterWakeWatcher_Response  {#Manager_RegisterWakeWatcher_Response data-text="Manager_RegisterWakeWatcher_Response"}
+*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=71)*
+
+&lt;EMPTY&gt;
+
 ### Manager_Suspend_Response  {#Manager_Suspend_Response data-text="Manager_Suspend_Response"}
 *Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=15)*
 
@@ -136,7 +174,7 @@ encountered when suspending the container's processes.</p>
 ### SuspendError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SuspendError data-text="SuspendError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=65)*
+*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=74)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -210,6 +248,24 @@ container is suspended.</p>
         </tr>
 </table>
 
+### ManagerRegisterWakeWatcherRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ManagerRegisterWakeWatcherRequest data-text="ManagerRegisterWakeWatcherRequest"}
+
+
+*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=68)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ManagerRegisterWakeWatcherRequest.watcher">
+<td><h3 id="ManagerRegisterWakeWatcherRequest.watcher" class="add-link hide-from-toc">1</h3></td>
+            <td><code>watcher</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td><p>The event that will be signaled when the container's wake status changes.</p>
+</td>
+        </tr>
+</table>
+
 ### ManagerResumeRequest  {#ManagerResumeRequest data-text="ManagerResumeRequest"}
 
 
@@ -277,6 +333,28 @@ in the container.</p>
 
 
 ## **UNIONS**
+
+### Manager_RegisterWakeWatcher_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_RegisterWakeWatcher_Result data-text="Manager_RegisterWakeWatcher_Result"}
+*Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=71)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Manager_RegisterWakeWatcher_Result.response">
+<td><h3 id="Manager_RegisterWakeWatcher_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Manager_RegisterWakeWatcher_Response'>Manager_RegisterWakeWatcher_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Manager_RegisterWakeWatcher_Result.framework_err">
+<td><h3 id="Manager_RegisterWakeWatcher_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### Manager_SuspendContainer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_SuspendContainer_Result data-text="Manager_SuspendContainer_Result"}
 *Defined in [fuchsia.starnix.runner/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.runner/manager.fidl;l=31)*
