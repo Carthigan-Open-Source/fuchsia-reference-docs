@@ -128,46 +128,6 @@ to acquire the given type of lock.</li>
         </tr>
 </table>
 
-### Clone {#Directory.Clone}
-
-<p>Create another connection to the same remote object.</p>
-<p><code>flags</code> may be any of:</p>
-<ul>
-<li><code>OpenFlags.RIGHT_*</code></li>
-<li><code>OpenFlags.APPEND</code></li>
-<li><code>OpenFlags.DESCRIBE</code></li>
-<li><code>OpenFlags.CLONE_SAME_RIGHTS</code></li>
-</ul>
-<p>All other flags are ignored.</p>
-<p>The <code>OpenFlags.RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
-cloned object.
-The cloned object must have rights less than or equal to the original object, otherwise
-returns <code>ZX_ERR_ACCESS_DENIED</code>.
-Alternatively, pass <code>OpenFlags.CLONE_SAME_RIGHTS</code> to inherit the rights on the source connection.
-It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together with
-<code>OpenFlags.CLONE_SAME_RIGHTS</code>.</p>
-
-
-
-#### Request {#Directory.Clone_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>object</code></td>
-            <td>
-                <code>server_end:<a class='link' href='#Node'>Node</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ### Clone2 {#Directory.Clone2}
 
 
@@ -280,6 +240,31 @@ on the successfully created node.</p>
             </td>
         </tr>
 </table>
+
+### DeprecatedClone {#Directory.DeprecatedClone}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Directory.DeprecatedClone_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>object</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#Node'>Node</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ### GetAttr {#Directory.GetAttr}
 
@@ -1326,7 +1311,7 @@ the event isn't referencing a particular entry (e.g. for the
 
 
 ## ExtendedAttributeIterator {#ExtendedAttributeIterator}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=664)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=673)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -1457,46 +1442,6 @@ to acquire the given type of lock.</li>
         </tr>
 </table>
 
-### Clone {#File.Clone}
-
-<p>Create another connection to the same remote object.</p>
-<p><code>flags</code> may be any of:</p>
-<ul>
-<li><code>OpenFlags.RIGHT_*</code></li>
-<li><code>OpenFlags.APPEND</code></li>
-<li><code>OpenFlags.DESCRIBE</code></li>
-<li><code>OpenFlags.CLONE_SAME_RIGHTS</code></li>
-</ul>
-<p>All other flags are ignored.</p>
-<p>The <code>OpenFlags.RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
-cloned object.
-The cloned object must have rights less than or equal to the original object, otherwise
-returns <code>ZX_ERR_ACCESS_DENIED</code>.
-Alternatively, pass <code>OpenFlags.CLONE_SAME_RIGHTS</code> to inherit the rights on the source connection.
-It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together with
-<code>OpenFlags.CLONE_SAME_RIGHTS</code>.</p>
-
-
-
-#### Request {#File.Clone_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>object</code></td>
-            <td>
-                <code>server_end:<a class='link' href='#Node'>Node</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ### Clone2 {#File.Clone2}
 
 
@@ -1543,6 +1488,31 @@ status.</p>
             </td>
         </tr>
 </table>
+
+### DeprecatedClone {#File.DeprecatedClone}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#File.DeprecatedClone_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>object</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#Node'>Node</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ### Describe {#File.Describe}
 
@@ -2596,7 +2566,7 @@ successful write of zero bytes.</li>
 </table>
 
 ## Linkable {#Linkable}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=677)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=686)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -2654,46 +2624,6 @@ because <code>LinkInto</code> will not prevent the source from being renamed or 
 <p>Node defines the minimal interface for entities which can be accessed in a filesystem.</p>
 
 
-### Clone {#Node.Clone}
-
-<p>Create another connection to the same remote object.</p>
-<p><code>flags</code> may be any of:</p>
-<ul>
-<li><code>OpenFlags.RIGHT_*</code></li>
-<li><code>OpenFlags.APPEND</code></li>
-<li><code>OpenFlags.DESCRIBE</code></li>
-<li><code>OpenFlags.CLONE_SAME_RIGHTS</code></li>
-</ul>
-<p>All other flags are ignored.</p>
-<p>The <code>OpenFlags.RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
-cloned object.
-The cloned object must have rights less than or equal to the original object, otherwise
-returns <code>ZX_ERR_ACCESS_DENIED</code>.
-Alternatively, pass <code>OpenFlags.CLONE_SAME_RIGHTS</code> to inherit the rights on the source connection.
-It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together with
-<code>OpenFlags.CLONE_SAME_RIGHTS</code>.</p>
-
-
-
-#### Request {#Node.Clone_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>object</code></td>
-            <td>
-                <code>server_end:<a class='link' href='#Node'>Node</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ### Clone2 {#Node.Clone2}
 
 
@@ -2740,6 +2670,31 @@ status.</p>
             </td>
         </tr>
 </table>
+
+### DeprecatedClone {#Node.DeprecatedClone}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Node.DeprecatedClone_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>object</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#Node'>Node</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ### GetAttr {#Node.GetAttr}
 
@@ -3391,46 +3346,6 @@ read access without actually read anything, and return an empty
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
-### Clone {#Symlink.Clone}
-
-<p>Create another connection to the same remote object.</p>
-<p><code>flags</code> may be any of:</p>
-<ul>
-<li><code>OpenFlags.RIGHT_*</code></li>
-<li><code>OpenFlags.APPEND</code></li>
-<li><code>OpenFlags.DESCRIBE</code></li>
-<li><code>OpenFlags.CLONE_SAME_RIGHTS</code></li>
-</ul>
-<p>All other flags are ignored.</p>
-<p>The <code>OpenFlags.RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
-cloned object.
-The cloned object must have rights less than or equal to the original object, otherwise
-returns <code>ZX_ERR_ACCESS_DENIED</code>.
-Alternatively, pass <code>OpenFlags.CLONE_SAME_RIGHTS</code> to inherit the rights on the source connection.
-It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together with
-<code>OpenFlags.CLONE_SAME_RIGHTS</code>.</p>
-
-
-
-#### Request {#Symlink.Clone_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>object</code></td>
-            <td>
-                <code>server_end:<a class='link' href='#Node'>Node</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ### Clone2 {#Symlink.Clone2}
 
 
@@ -3477,6 +3392,31 @@ status.</p>
             </td>
         </tr>
 </table>
+
+### DeprecatedClone {#Symlink.DeprecatedClone}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Symlink.DeprecatedClone_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>object</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#Node'>Node</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ### Describe {#Symlink.Describe}
 
@@ -4250,7 +4190,7 @@ not extend beyond the beginning of the file.</p>
 &lt;EMPTY&gt;
 
 ### DirectoryObject  {#DirectoryObject data-text="DirectoryObject"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=346)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=355)*
 
 &lt;EMPTY&gt;
 
@@ -4278,7 +4218,7 @@ new struct types.</p>
 &lt;EMPTY&gt;
 
 ### ExtendedAttributeIterator_GetNext_Response  {#ExtendedAttributeIterator_GetNext_Response data-text="ExtendedAttributeIterator_GetNext_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=669)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=678)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4301,7 +4241,7 @@ new struct types.</p>
 </table>
 
 ### FileObject [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FileObject data-text="FileObject"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=330)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=339)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4406,7 +4346,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo  {#FilesystemInfo data-text="FilesystemInfo"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=433)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=442)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4517,7 +4457,7 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### Linkable_LinkInto_Response  {#Linkable_LinkInto_Response data-text="Linkable_LinkInto_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=699)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=708)*
 
 &lt;EMPTY&gt;
 
@@ -4616,7 +4556,7 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### Node_GetFlags2_Response  {#Node_GetFlags2_Response data-text="Node_GetFlags2_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=410)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=419)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4631,27 +4571,27 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### Node_RemoveExtendedAttribute_Response  {#Node_RemoveExtendedAttribute_Response data-text="Node_RemoveExtendedAttribute_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=660)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=669)*
 
 &lt;EMPTY&gt;
 
 ### Node_SetExtendedAttribute_Response  {#Node_SetExtendedAttribute_Response data-text="Node_SetExtendedAttribute_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=649)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=658)*
 
 &lt;EMPTY&gt;
 
 ### Node_SetFlags2_Response  {#Node_SetFlags2_Response data-text="Node_SetFlags2_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=427)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=436)*
 
 &lt;EMPTY&gt;
 
 ### Node_Sync_Response  {#Node_Sync_Response data-text="Node_Sync_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=596)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=605)*
 
 &lt;EMPTY&gt;
 
 ### Node_UpdateAttributes_Response  {#Node_UpdateAttributes_Response data-text="Node_UpdateAttributes_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=584)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=593)*
 
 &lt;EMPTY&gt;
 
@@ -4671,12 +4611,12 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### Service  {#Service data-text="Service"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=327)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=336)*
 
 &lt;EMPTY&gt;
 
 ### SymlinkObject  {#SymlinkObject data-text="SymlinkObject"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=350)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=359)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4841,7 +4781,7 @@ The seek offset will be the file size plus <code>offset</code> bytes.</p>
 ### SetExtendedAttributeMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SetExtendedAttributeMode data-text="SetExtendedAttributeMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=637)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=646)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -4980,7 +4920,7 @@ right on a file connection, but the file itself does not have the
 ### ConnectorInfo  {#ConnectorInfo data-text="ConnectorInfo"}
 
 
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=505)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=514)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -5508,7 +5448,7 @@ target however it chooses.</p>
 </table>
 
 ### ExtendedAttributeIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ExtendedAttributeIterator_GetNext_Result data-text="ExtendedAttributeIterator_GetNext_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=669)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=678)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ExtendedAttributeIterator_GetNext_Result.response">
@@ -5726,7 +5666,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Linkable_LinkInto_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Linkable_LinkInto_Result data-text="Linkable_LinkInto_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=699)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=708)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Linkable_LinkInto_Result.response">
@@ -5748,7 +5688,7 @@ into a vmo buffer.</p>
 </table>
 
 ### NodeInfoDeprecated [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodeInfoDeprecated data-text="NodeInfoDeprecated"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=325)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=334)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="NodeInfoDeprecated.service">
@@ -5791,7 +5731,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_GetAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_GetAttributes_Result data-text="Node_GetAttributes_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=573)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=582)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_GetAttributes_Result.response">
@@ -5813,7 +5753,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_GetExtendedAttribute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Node_GetExtendedAttribute_Result data-text="Node_GetExtendedAttribute_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=622)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=631)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_GetExtendedAttribute_Result.response">
@@ -5835,7 +5775,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_GetFlags2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_GetFlags2_Result data-text="Node_GetFlags2_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=410)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=419)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_GetFlags2_Result.response">
@@ -5865,7 +5805,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_RemoveExtendedAttribute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_RemoveExtendedAttribute_Result data-text="Node_RemoveExtendedAttribute_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=660)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=669)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_RemoveExtendedAttribute_Result.response">
@@ -5887,7 +5827,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_SetExtendedAttribute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_SetExtendedAttribute_Result data-text="Node_SetExtendedAttribute_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=649)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=658)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_SetExtendedAttribute_Result.response">
@@ -5909,7 +5849,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_SetFlags2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_SetFlags2_Result data-text="Node_SetFlags2_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=427)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=436)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_SetFlags2_Result.response">
@@ -5939,7 +5879,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_Sync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_Sync_Result data-text="Node_Sync_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=596)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=605)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_Sync_Result.response">
@@ -5961,7 +5901,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_UpdateAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_UpdateAttributes_Result data-text="Node_UpdateAttributes_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=584)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=593)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_UpdateAttributes_Result.response">
@@ -6005,7 +5945,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Representation [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Representation data-text="Representation"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=496)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=505)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Representation.connector">
