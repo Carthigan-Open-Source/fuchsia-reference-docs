@@ -13,13 +13,13 @@ A FVM volume.
         <tr id="data">
             <td><code>data</code></td>
             <td><code><a class='link' href="../DataFvmVolumeConfig">DataFvmVolumeConfig</code></td>
-            <td>If specified, a data filesystem will be built for this product.</td>
-            <td></td>
+            <td>Configures the data filesystem which will be used for this product.</td>
+            <td>\[object]</td>
         </tr>
         <tr id="blob">
             <td><code>blob</code></td>
             <td><code><a class='link' href="../BlobFvmVolumeConfig">BlobFvmVolumeConfig</code></td>
-            <td>If specified, a blob filesystem will be built for this product.</td>
-            <td></td>
+            <td>Configures the blob filesystem which is built for this product.</td>
+            <td>\[object]</td>
         </tr>
 </table>
