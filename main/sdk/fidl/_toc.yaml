@@ -517,7 +517,7 @@ toc:
     version_added: "7"
   - title: fuchsia.power.system
     path: /reference/fidl/fuchsia.power.system
-    version_added: "HEAD"
+    version_added: "NEXT"
   - title: fuchsia.power.systemmode
     path: /reference/fidl/fuchsia.power.systemmode
     version_added: "7"
