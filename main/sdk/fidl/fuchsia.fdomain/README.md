@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Channel {#Channel}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=19)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=20)*
 
 
 ### CreateChannel {#Channel.CreateChannel}
@@ -199,7 +199,7 @@
 </table>
 
 ## Event {#Event}
-*Defined in [fuchsia.fdomain/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/event.fidl;l=7)*
+*Defined in [fuchsia.fdomain/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/event.fidl;l=8)*
 
 
 ### CreateEvent {#Event.CreateEvent}
@@ -233,7 +233,7 @@
 </table>
 
 ## EventPair {#EventPair}
-*Defined in [fuchsia.fdomain/event_pair.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/event_pair.fidl;l=7)*
+*Defined in [fuchsia.fdomain/event_pair.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/event_pair.fidl;l=8)*
 
 
 ### CreateEventPair {#EventPair.CreateEventPair}
@@ -267,7 +267,7 @@
 </table>
 
 ## FDomain {#FDomain}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=136)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=134)*
 
 
 ### AcknowledgeWriteError {#FDomain.AcknowledgeWriteError}
@@ -1045,7 +1045,7 @@
 </table>
 
 ## Socket {#Socket}
-*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=26)*
+*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=27)*
 
 
 ### CreateSocket {#Socket.CreateSocket}
@@ -1339,22 +1339,22 @@
 </table>
 
 ### Channel_CreateChannel_Response  {#Channel_CreateChannel_Response data-text="Channel_CreateChannel_Response"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=23)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=24)*
 
 &lt;EMPTY&gt;
 
 ### Channel_ReadChannelStreamingStart_Response  {#Channel_ReadChannelStreamingStart_Response data-text="Channel_ReadChannelStreamingStart_Response"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=46)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=47)*
 
 &lt;EMPTY&gt;
 
 ### Channel_ReadChannelStreamingStop_Response  {#Channel_ReadChannelStreamingStop_Response data-text="Channel_ReadChannelStreamingStop_Response"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=51)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=52)*
 
 &lt;EMPTY&gt;
 
 ### Channel_WriteChannel_Response  {#Channel_WriteChannel_Response data-text="Channel_WriteChannel_Response"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=39)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=40)*
 
 &lt;EMPTY&gt;
 
@@ -1369,52 +1369,52 @@
 &lt;EMPTY&gt;
 
 ### EventPair_CreateEventPair_Response  {#EventPair_CreateEventPair_Response data-text="EventPair_CreateEventPair_Response"}
-*Defined in [fuchsia.fdomain/event_pair.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/event_pair.fidl;l=11)*
+*Defined in [fuchsia.fdomain/event_pair.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/event_pair.fidl;l=12)*
 
 &lt;EMPTY&gt;
 
 ### Event_CreateEvent_Response  {#Event_CreateEvent_Response data-text="Event_CreateEvent_Response"}
-*Defined in [fuchsia.fdomain/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/event.fidl;l=11)*
+*Defined in [fuchsia.fdomain/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/event.fidl;l=12)*
 
 &lt;EMPTY&gt;
 
 ### FDomain_AcknowledgeWriteError_Response  {#FDomain_AcknowledgeWriteError_Response data-text="FDomain_AcknowledgeWriteError_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=197)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=195)*
 
 &lt;EMPTY&gt;
 
 ### FDomain_Close_Response  {#FDomain_Close_Response data-text="FDomain_Close_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=151)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=149)*
 
 &lt;EMPTY&gt;
 
 ### FDomain_Duplicate_Response  {#FDomain_Duplicate_Response data-text="FDomain_Duplicate_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=158)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=156)*
 
 &lt;EMPTY&gt;
 
 ### FDomain_Namespace_Response  {#FDomain_Namespace_Response data-text="FDomain_Namespace_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=146)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=144)*
 
 &lt;EMPTY&gt;
 
 ### FDomain_Replace_Response  {#FDomain_Replace_Response data-text="FDomain_Replace_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=166)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=164)*
 
 &lt;EMPTY&gt;
 
 ### FDomain_SignalPeer_Response  {#FDomain_SignalPeer_Response data-text="FDomain_SignalPeer_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=180)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=178)*
 
 &lt;EMPTY&gt;
 
 ### FDomain_Signal_Response  {#FDomain_Signal_Response data-text="FDomain_Signal_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=173)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=171)*
 
 &lt;EMPTY&gt;
 
 ### FDomain_WaitForSignals_Response  {#FDomain_WaitForSignals_Response data-text="FDomain_WaitForSignals_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=187)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=185)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1621,22 +1621,22 @@
 </table>
 
 ### Socket_CreateSocket_Response  {#Socket_CreateSocket_Response data-text="Socket_CreateSocket_Response"}
-*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=31)*
+*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=32)*
 
 &lt;EMPTY&gt;
 
 ### Socket_ReadSocketStreamingStart_Response  {#Socket_ReadSocketStreamingStart_Response data-text="Socket_ReadSocketStreamingStart_Response"}
-*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=66)*
+*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=67)*
 
 &lt;EMPTY&gt;
 
 ### Socket_ReadSocketStreamingStop_Response  {#Socket_ReadSocketStreamingStop_Response data-text="Socket_ReadSocketStreamingStop_Response"}
-*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=71)*
+*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=72)*
 
 &lt;EMPTY&gt;
 
 ### Socket_ReadSocket_Response  {#Socket_ReadSocket_Response data-text="Socket_ReadSocket_Response"}
-*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=45)*
+*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=46)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1651,12 +1651,12 @@
 </table>
 
 ### Socket_SetSocketDisposition_Response  {#Socket_SetSocketDisposition_Response data-text="Socket_SetSocketDisposition_Response"}
-*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=38)*
+*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=39)*
 
 &lt;EMPTY&gt;
 
 ### Socket_WriteSocket_Response  {#Socket_WriteSocket_Response data-text="Socket_WriteSocket_Response"}
-*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=57)*
+*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=58)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1777,7 +1777,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### ChannelSent [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ChannelSent data-text="ChannelSent"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=56)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=57)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ChannelSent.message">
@@ -1799,7 +1799,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Channel_CreateChannel_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_CreateChannel_Result data-text="Channel_CreateChannel_Result"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=23)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=24)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Channel_CreateChannel_Result.response">
@@ -1829,7 +1829,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Channel_ReadChannelStreamingStart_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_ReadChannelStreamingStart_Result data-text="Channel_ReadChannelStreamingStart_Result"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=46)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=47)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Channel_ReadChannelStreamingStart_Result.response">
@@ -1859,7 +1859,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Channel_ReadChannelStreamingStop_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_ReadChannelStreamingStop_Result data-text="Channel_ReadChannelStreamingStop_Result"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=51)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=52)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Channel_ReadChannelStreamingStop_Result.response">
@@ -1889,7 +1889,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Channel_ReadChannel_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_ReadChannel_Result data-text="Channel_ReadChannel_Result"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=29)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=30)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Channel_ReadChannel_Result.response">
@@ -1919,7 +1919,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Channel_WriteChannel_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_WriteChannel_Result data-text="Channel_WriteChannel_Result"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=39)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=40)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Channel_WriteChannel_Result.response">
@@ -2075,7 +2075,7 @@ Type: <code>uint32</code>
 </table>
 
 ### EventPair_CreateEventPair_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#EventPair_CreateEventPair_Result data-text="EventPair_CreateEventPair_Result"}
-*Defined in [fuchsia.fdomain/event_pair.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/event_pair.fidl;l=11)*
+*Defined in [fuchsia.fdomain/event_pair.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/event_pair.fidl;l=12)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="EventPair_CreateEventPair_Result.response">
@@ -2105,7 +2105,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Event_CreateEvent_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Event_CreateEvent_Result data-text="Event_CreateEvent_Result"}
-*Defined in [fuchsia.fdomain/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/event.fidl;l=11)*
+*Defined in [fuchsia.fdomain/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/event.fidl;l=12)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Event_CreateEvent_Result.response">
@@ -2135,7 +2135,7 @@ Type: <code>uint32</code>
 </table>
 
 ### FDomain_AcknowledgeWriteError_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_AcknowledgeWriteError_Result data-text="FDomain_AcknowledgeWriteError_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=197)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=195)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_AcknowledgeWriteError_Result.response">
@@ -2165,7 +2165,7 @@ Type: <code>uint32</code>
 </table>
 
 ### FDomain_Close_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_Close_Result data-text="FDomain_Close_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=151)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=149)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_Close_Result.response">
@@ -2195,7 +2195,7 @@ Type: <code>uint32</code>
 </table>
 
 ### FDomain_Duplicate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_Duplicate_Result data-text="FDomain_Duplicate_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=158)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=156)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_Duplicate_Result.response">
@@ -2225,7 +2225,7 @@ Type: <code>uint32</code>
 </table>
 
 ### FDomain_Namespace_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_Namespace_Result data-text="FDomain_Namespace_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=146)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=144)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_Namespace_Result.response">
@@ -2255,7 +2255,7 @@ Type: <code>uint32</code>
 </table>
 
 ### FDomain_Replace_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_Replace_Result data-text="FDomain_Replace_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=166)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=164)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_Replace_Result.response">
@@ -2285,7 +2285,7 @@ Type: <code>uint32</code>
 </table>
 
 ### FDomain_SignalPeer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_SignalPeer_Result data-text="FDomain_SignalPeer_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=180)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=178)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_SignalPeer_Result.response">
@@ -2315,7 +2315,7 @@ Type: <code>uint32</code>
 </table>
 
 ### FDomain_Signal_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_Signal_Result data-text="FDomain_Signal_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=173)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=171)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_Signal_Result.response">
@@ -2345,7 +2345,7 @@ Type: <code>uint32</code>
 </table>
 
 ### FDomain_WaitForSignals_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_WaitForSignals_Result data-text="FDomain_WaitForSignals_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=187)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=185)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_WaitForSignals_Result.response">
@@ -2397,7 +2397,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Handles [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Handles data-text="Handles"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=35)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=36)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Handles.handles">
@@ -2419,7 +2419,7 @@ Type: <code>uint32</code>
 </table>
 
 ### SocketMessage [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SocketMessage data-text="SocketMessage"}
-*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=76)*
+*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=77)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SocketMessage.data">
@@ -2441,7 +2441,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Socket_CreateSocket_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Socket_CreateSocket_Result data-text="Socket_CreateSocket_Result"}
-*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=31)*
+*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=32)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Socket_CreateSocket_Result.response">
@@ -2471,7 +2471,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Socket_ReadSocketStreamingStart_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Socket_ReadSocketStreamingStart_Result data-text="Socket_ReadSocketStreamingStart_Result"}
-*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=66)*
+*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=67)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Socket_ReadSocketStreamingStart_Result.response">
@@ -2501,7 +2501,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Socket_ReadSocketStreamingStop_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Socket_ReadSocketStreamingStop_Result data-text="Socket_ReadSocketStreamingStop_Result"}
-*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=71)*
+*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=72)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Socket_ReadSocketStreamingStop_Result.response">
@@ -2531,7 +2531,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Socket_ReadSocket_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Socket_ReadSocket_Result data-text="Socket_ReadSocket_Result"}
-*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=45)*
+*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=46)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Socket_ReadSocket_Result.response">
@@ -2561,7 +2561,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Socket_SetSocketDisposition_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Socket_SetSocketDisposition_Result data-text="Socket_SetSocketDisposition_Result"}
-*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=38)*
+*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=39)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Socket_SetSocketDisposition_Result.response">
@@ -2591,7 +2591,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Socket_WriteSocket_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Socket_WriteSocket_Result data-text="Socket_WriteSocket_Result"}
-*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=57)*
+*Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=58)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Socket_WriteSocket_Result.response">
