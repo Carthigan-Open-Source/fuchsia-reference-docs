@@ -5577,7 +5577,7 @@ __Subcommands__ | &nbsp;
 | [apply-selectors](#ffx_inspect_apply-selectors) | Apply selectors from a file interactively.
 | [list](#ffx_inspect_list) | Lists all components (relative to the scope where the archivist receives events from) of components that expose inspect.
 | [list-accessors](#ffx_inspect_list-accessors) | Lists all available ArchiveAccessor in the system and their selector for use in "accessor" arguments in other sub-commands.
-| [selectors](#ffx_inspect_selectors) | Lists all available full selectors (component selector + tree selector). If a selector is provided, it’ll only print selectors for that component. If a full selector (component + tree) is provided, it lists all selectors under the given node.
+| [selectors](#ffx_inspect_selectors) | Lists all available selectors for the given input of component queries or partial selectors.
 | [show](#ffx_inspect_show) | Prints the inspect hierarchies that match the given selectors. See https://fuchsia.dev/fuchsia-src/development/diagnostics/inspect#userspace_tools for more.
 
 
@@ -5675,7 +5675,7 @@ __Options__ | &nbsp;
 
 ### selectors {#ffx_inspect_selectors}
 
-Lists all available full selectors (component selector + tree selector). If a selector is provided, it’ll only print selectors for that component. If a full selector (component + tree) is provided, it lists all selectors under the given node.
+Lists all available selectors for the given input of component queries or partial selectors.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
