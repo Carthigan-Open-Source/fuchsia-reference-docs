@@ -128,12 +128,13 @@ to acquire the given type of lock.</li>
         </tr>
 </table>
 
-### Clone2 {#Directory.Clone2}
+### Clone {#Directory.Clone}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
-
-#### Request {#Directory.Clone2_Request}
+#### Request {#Directory.Clone_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1442,12 +1443,13 @@ to acquire the given type of lock.</li>
         </tr>
 </table>
 
-### Clone2 {#File.Clone2}
+### Clone {#File.Clone}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
-
-#### Request {#File.Clone2_Request}
+#### Request {#File.Clone_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -2624,12 +2626,13 @@ because <code>LinkInto</code> will not prevent the source from being renamed or 
 <p>Node defines the minimal interface for entities which can be accessed in a filesystem.</p>
 
 
-### Clone2 {#Node.Clone2}
+### Clone {#Node.Clone}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
-
-#### Request {#Node.Clone2_Request}
+#### Request {#Node.Clone_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -3346,12 +3349,13 @@ read access without actually read anything, and return an empty
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
-### Clone2 {#Symlink.Clone2}
+### Clone {#Symlink.Clone}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
-
-#### Request {#Symlink.Clone2_Request}
+#### Request {#Symlink.Clone_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>

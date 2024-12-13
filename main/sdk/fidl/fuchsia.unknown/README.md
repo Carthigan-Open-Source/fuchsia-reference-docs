@@ -15,12 +15,13 @@
 connection-scoped state, if any.</p>
 
 
-### Clone2 {#Cloneable.Clone2}
+### Clone {#Cloneable.Clone}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
-
-#### Request {#Cloneable.Clone2_Request}
+#### Request {#Cloneable.Clone_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -34,7 +35,7 @@ connection-scoped state, if any.</p>
 
 
 ## Closeable {#Closeable}
-*Defined in [fuchsia.unknown/unknown.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.unknown/unknown.fidl;l=21)*
+*Defined in [fuchsia.unknown/unknown.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.unknown/unknown.fidl;l=27)*
 <p>Provides a means of synchronously closing a connection.</p>
 
 
@@ -68,7 +69,7 @@ status.</p>
 </table>
 
 ## Queryable {#Queryable}
-*Defined in [fuchsia.unknown/unknown.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.unknown/unknown.fidl;l=37)*
+*Defined in [fuchsia.unknown/unknown.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.unknown/unknown.fidl;l=43)*
 <p>Provides a means of identifying a type-erased protocol.</p>
 
 
@@ -98,7 +99,7 @@ status.</p>
 ## **STRUCTS**
 
 ### Closeable_Close_Response  {#Closeable_Close_Response data-text="Closeable_Close_Response"}
-*Defined in [fuchsia.unknown/unknown.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.unknown/unknown.fidl;l=33)*
+*Defined in [fuchsia.unknown/unknown.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.unknown/unknown.fidl;l=39)*
 
 &lt;EMPTY&gt;
 
@@ -108,7 +109,7 @@ status.</p>
 ## **UNIONS**
 
 ### Closeable_Close_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Closeable_Close_Result data-text="Closeable_Close_Result"}
-*Defined in [fuchsia.unknown/unknown.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.unknown/unknown.fidl;l=33)*
+*Defined in [fuchsia.unknown/unknown.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.unknown/unknown.fidl;l=39)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Closeable_Close_Result.response">

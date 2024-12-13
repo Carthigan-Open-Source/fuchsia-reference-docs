@@ -107,12 +107,13 @@
         </tr>
 </table>
 
-### Clone2 {#BaseDatagramSocket.Clone2}
+### Clone {#BaseDatagramSocket.Clone}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
-
-#### Request {#BaseDatagramSocket.Clone2_Request}
+#### Request {#BaseDatagramSocket.Clone_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -2332,12 +2333,13 @@ mark can be set independently in each domain.</p>
         </tr>
 </table>
 
-### Clone2 {#BaseNetworkSocket.Clone2}
+### Clone {#BaseNetworkSocket.Clone}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
-
-#### Request {#BaseNetworkSocket.Clone2_Request}
+#### Request {#BaseNetworkSocket.Clone_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -4437,12 +4439,13 @@ mark can be set independently in each domain.</p>
 <p>A socket.</p>
 
 
-### Clone2 {#BaseSocket.Clone2}
+### Clone {#BaseSocket.Clone}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
-
-#### Request {#BaseSocket.Clone2_Request}
+#### Request {#BaseSocket.Clone_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -5382,12 +5385,13 @@ mark can be set independently in each domain.</p>
         </tr>
 </table>
 
-### Clone2 {#DatagramSocket.Clone2}
+### Clone {#DatagramSocket.Clone}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
-
-#### Request {#DatagramSocket.Clone2_Request}
+#### Request {#DatagramSocket.Clone_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -7973,12 +7977,13 @@ directly to this protocol will make those changes more difficult.</p>
         </tr>
 </table>
 
-### Clone2 {#StreamSocket.Clone2}
+### Clone {#StreamSocket.Clone}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
-
-#### Request {#StreamSocket.Clone2_Request}
+#### Request {#StreamSocket.Clone_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -10980,12 +10985,13 @@ directly to this protocol will make those changes more difficult.</p>
         </tr>
 </table>
 
-### Clone2 {#SynchronousDatagramSocket.Clone2}
+### Clone {#SynchronousDatagramSocket.Clone}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
-
-#### Request {#SynchronousDatagramSocket.Clone2_Request}
+#### Request {#SynchronousDatagramSocket.Clone_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>

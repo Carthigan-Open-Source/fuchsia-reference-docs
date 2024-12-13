@@ -157,12 +157,13 @@ directly to this protocol will make those changes more difficult.</p>
         </tr>
 </table>
 
-### Clone2 {#Socket.Clone2}
+### Clone {#Socket.Clone}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
-
-#### Request {#Socket.Clone2_Request}
+#### Request {#Socket.Clone_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>

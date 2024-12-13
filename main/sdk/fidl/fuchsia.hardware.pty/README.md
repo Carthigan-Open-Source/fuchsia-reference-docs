@@ -20,12 +20,13 @@ Controlling PTY.</p>
 *Defined in [fuchsia.hardware.pty/pty.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=46)*
 
 
-### Clone2 {#Device.Clone2}
+### Clone {#Device.Clone}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
-
-#### Request {#Device.Clone2_Request}
+#### Request {#Device.Clone_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
