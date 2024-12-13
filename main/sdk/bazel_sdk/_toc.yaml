@@ -167,10 +167,6 @@ toc:
       path: /reference/bazel_sdk/fuchsia_virtual_device.md
     - title: fuchsia_workflow
       path: /reference/bazel_sdk/fuchsia_workflow.md
-    - title: fuchsia_wrap_cc_binary
-      path: /reference/bazel_sdk/fuchsia_wrap_cc_binary.md
-    - title: fuchsia_wrap_cc_test
-      path: /reference/bazel_sdk/fuchsia_wrap_cc_test.md
     - title: fuchsia_wrap_rust_binary
       path: /reference/bazel_sdk/fuchsia_wrap_rust_binary.md
     - title: ota_realm
