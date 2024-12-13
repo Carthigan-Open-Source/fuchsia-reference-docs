@@ -478,9 +478,10 @@ unexpectedly.</p>
         <tr id="OnTerminate.REBOOT">
 <td><h3 id="OnTerminate.REBOOT" class="add-link hide-from-toc">REBOOT</h3></td>
             <td><code>1</code></td>
-            <td><p>Trigger a graceful system reboot if the component terminates for any
-reason. This is a specialized feature gated by Component Framework
-security policy.</p>
+            <td><p>Trigger a graceful system reboot if the component terminates, unless its controller reports
+via <a class='link' href='../fuchsia.component.runner/'>fuchsia.component.runner</a>/<a class='link' href='../fuchsia.component.runner/#ComponentController.OnStop'>ComponentController.OnStop</a> a <code>termination_status</code> of Ok and
+an <code>exit_code</code> that is either unset or 0. This is a specialized feature gated by Component
+Framework security policy.</p>
 </td>
         </tr>
 </table>
@@ -497,7 +498,7 @@ Type: <code>uint32</code>
 <td><h3 id="StartupMode.LAZY" class="add-link hide-from-toc">LAZY</h3></td>
             <td><code>0</code></td>
             <td><p>Start component instance only when it receives an incoming capability request or it's
-started directly with <code>fuchsia.component.Controller/Start</code>.</p>
+started directly with <a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Controller.Start'>Controller.Start</a>.</p>
 </td>
         </tr>
         <tr id="StartupMode.EAGER">
@@ -861,7 +862,7 @@ against this layout at build time and run time.</p>
 ### ConfigOverride  {#ConfigOverride data-text="ConfigOverride"}
 
 
-*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=73)*
+*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=74)*
 <p>A directive to override the value of a particular configuration field in the child.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
