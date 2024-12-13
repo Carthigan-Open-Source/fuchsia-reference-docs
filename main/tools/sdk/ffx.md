@@ -5629,14 +5629,13 @@ Lists all components (relative to the scope where the archivist receives events 
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx inspect list [--manifest <manifest>] [--component <component>] [--with-url] [--accessor <accessor>]
+Usage:  ffx inspect list [--component <component>] [--with-url] [--accessor <accessor>]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--manifest</nobr> | DEPRECATED: use `--component` instead.
 | <nobr>--component</nobr> | a fuzzy-search query. May include URL, moniker, or manifest fragments. a fauzzy-search query for the component we are interested in. May include URL, moniker, or manifest fragments. If this is provided, the output will only contain monikers for components that matched the query.
 | <nobr>--with-url</nobr> | also print the URL of the component.
 | <nobr>--accessor</nobr> | A selector specifying what `fuchsia.diagnostics.ArchiveAccessor` to connect to. The selector will be in the form of: <moniker>:fuchsia.diagnostics.ArchiveAccessor(.pipeline_name)? Typically this is the output of `iquery list-accessors`. For example: `bootstrap/archivist:fuchsia.diagnostics.ArchiveAccessor.feedback` means that the command will connect to the `ArchiveAccecssor` filtered by the feedback pipeline exposed by `bootstrap/archivist`.
@@ -5679,14 +5678,13 @@ Lists all available selectors for the given input of component queries or partia
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx inspect selectors [--manifest <manifest>] [--component <component>] [--accessor <accessor>] [selectors...]
+Usage:  ffx inspect selectors [--component <component>] [--accessor <accessor>] [selectors...]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--manifest</nobr> | DEPRECATED: use `--component` instead.
 | <nobr>--component</nobr> | a fuzzy-search query. May include URL, moniker, or manifest fragments. No selector-escaping for moniker is needed in this query. Selectors following --component should omit the component selector, as they will be spliced together by the tool with the correct escaping.
 | <nobr>--accessor</nobr> | A string specifying what `fuchsia.diagnostics.ArchiveAccessor` to connect to. This can be copied from the output of `ffx inspect list-accessors`. The selector will be in the form of: <moniker>:fuchsia.diagnostics.ArchiveAccessor.pipeline_name
 
@@ -5705,14 +5703,13 @@ Prints the inspect hierarchies that match the given selectors. See https://fuchs
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx inspect show [--manifest <manifest>] [--component <component>] [--accessor <accessor>] [--name <name>] [selectors...]
+Usage:  ffx inspect show [--component <component>] [--accessor <accessor>] [--name <name>] [selectors...]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--manifest</nobr> | DEPRECATED: use `--component` instead.
 | <nobr>--component</nobr> | a fuzzy-search query. May include URL, moniker, or manifest fragments. No selector-escaping for moniker is needed in this query. Selectors following --component should omit the component selector, as they will be spliced together by the tool with the correct escaping.
 | <nobr>--accessor</nobr> | A string specifying what `fuchsia.diagnostics.ArchiveAccessor` to connect to. This can be copied from the output of `ffx inspect list-accessors`. The selector will be in the form of: <moniker>:fuchsia.diagnostics.ArchiveAccessorName
 | <nobr>--name</nobr> | specifies a tree published by a component by name. If a selector is also provided, the specified name will be added to the selector.
