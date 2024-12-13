@@ -1887,7 +1887,7 @@ Driver if it sees excessive interrupt triggers in a given period.</p>
 ### BoardConfiguration  {#BoardConfiguration data-text="BoardConfiguration"}
 
 
-*Defined in [fuchsia.hardware.pci/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/metadata.fidl;l=14)*
+*Defined in [fuchsia.hardware.pci/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/metadata.fidl;l=15)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>

@@ -134,7 +134,7 @@ channel_id.</p>
 ### Metadata  {#Metadata data-text="Metadata"}
 
 
-*Defined in [fuchsia.hardware.adcimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adcimpl/metadata.fidl;l=17)*
+*Defined in [fuchsia.hardware.adcimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adcimpl/metadata.fidl;l=18)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -211,7 +211,7 @@ channel_id.</p>
             <td></td>
         </tr>
         <tr id="METADATA_TYPE_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adcimpl/metadata.fidl;l=24">METADATA_TYPE_NAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adcimpl/metadata.fidl;l=25">METADATA_TYPE_NAME</a></td>
                     <td><code>fuchsia.hardware.adcimpl.Metadata</code></td>
                     <td><code>String</code></td>
             <td></td>
