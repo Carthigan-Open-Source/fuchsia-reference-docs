@@ -22,6 +22,12 @@ Platform configuration options for the input area.
             <td>If set, Timekeeper will serve test-only protocols from the library `fuchsia.time.test`.</td>
             <td></td>
         </tr>
+        <tr id="serve_fuchsia_time_alarms">
+            <td><code>serve_fuchsia_time_alarms</code></td>
+            <td><code>bool</code></td>
+            <td>If set, Timekeeper will serve `fuchsia.time.alarms` and will connect to the appropriate hardware device to do so.</td>
+            <td></td>
+        </tr>
         <tr id="first_sampling_delay_sec">
             <td><code>first_sampling_delay_sec</code></td>
             <td><code>int64</code></td>
