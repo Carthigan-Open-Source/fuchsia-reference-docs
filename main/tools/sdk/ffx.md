@@ -5729,7 +5729,7 @@ Display logs from a target device
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx log [--filter <filter...>] [--moniker <moniker...>] [--exclude <exclude...>] [--tag <tag...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-boot <since-boot>] [--until <until>] [--until-boot <until-boot>] [--hide-tags] [--hide-file] [--no-color] [--show-metadata] [--show-full-moniker] [--clock <clock>] [--symbolize <symbolize>] [--select <select...>] [--set-severity <set-severity...>] [--pid <pid>] [--tid <tid>] [--force-select] [--force-set-severity] [subcommand...]
+Usage:  ffx log [--filter <filter...>] [--moniker <moniker...>] [--component <component...>] [--exclude <exclude...>] [--tag <tag...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-boot <since-boot>] [--until <until>] [--until-boot <until-boot>] [--hide-tags] [--hide-file] [--no-color] [--show-metadata] [--show-full-moniker] [--clock <clock>] [--symbolize <symbolize>] [--select <select...>] [--set-severity <set-severity...>] [--pid <pid>] [--tid <tid>] [--force-select] [--force-set-severity] [subcommand...]
 
 ```
 
@@ -5737,12 +5737,13 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--filter</nobr> | filter for a string in either the message, component or url. May be repeated.
-| <nobr>--moniker</nobr> | filter for a component moniker. May be repeated.
+| <nobr>--moniker</nobr> | DEPRECATED: use --component
+| <nobr>--component</nobr> | fuzzy search for a component by moniker or url. May be repeated.
 | <nobr>--exclude</nobr> | exclude a string in either the message, component or url. May be repeated.
 | <nobr>--tag</nobr> | filter for only logs with a given tag. May be repeated.
 | <nobr>--exclude-tags</nobr> | exclude logs with a given tag. May be repeated.
 | <nobr>--severity</nobr> | set the minimum severity. Accepted values (from lower to higher) are: trace, debug, info, warn (or warning), error, fatal. This field is case insensitive.
-| <nobr>--kernel</nobr> | outputs only kernel logs. Overrides any other moniker specified.
+| <nobr>--kernel</nobr> | outputs only kernel logs, unless combined with --component.
 | <nobr>--since</nobr> | show only logs after a certain time (exclusive)
 | <nobr>--since-boot</nobr> | show only logs after a certain time (as a boot timestamp: seconds from the target's boot time).
 | <nobr>--until</nobr> | show only logs until a certain time (exclusive)
