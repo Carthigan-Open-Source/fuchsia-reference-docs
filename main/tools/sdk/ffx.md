@@ -5729,7 +5729,7 @@ Display logs from a target device
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx log [--filter <filter...>] [--moniker <moniker...>] [--component <component...>] [--exclude <exclude...>] [--tag <tag...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-boot <since-boot>] [--until <until>] [--until-boot <until-boot>] [--hide-tags] [--hide-file] [--no-color] [--show-metadata] [--show-full-moniker] [--clock <clock>] [--symbolize <symbolize>] [--select <select...>] [--set-severity <set-severity...>] [--pid <pid>] [--tid <tid>] [--force-select] [--force-set-severity] [subcommand...]
+Usage:  ffx log [--filter <filter...>] [--moniker <moniker...>] [--component <component...>] [--exclude <exclude...>] [--tag <tag...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-boot <since-boot>] [--until <until>] [--until-boot <until-boot>] [--hide-tags] [--hide-file] [--no-color] [--show-metadata] [--show-full-moniker] [--clock <clock>] [--symbolize <symbolize>] [--set-severity <set-severity...>] [--pid <pid>] [--tid <tid>] [--force-set-severity] [subcommand...]
 
 ```
 
@@ -5755,11 +5755,9 @@ __Options__ | &nbsp;
 | <nobr>--show-full-moniker</nobr> | shows the full moniker in log output. By default this is false and only the last segment of the moniker is printed.
 | <nobr>--clock</nobr> | how to display log timestamps. Options are "utc", "local", or "boot" (i.e. nanos since target boot). Default is boot.
 | <nobr>--symbolize</nobr> | configure symbolization options. Valid options are: - pretty (default): pretty concise symbolization - off: disables all symbolization - classic: traditional, non-prettified symbolization
-| <nobr>--select</nobr> | DEPRECATED: use --set-severity
 | <nobr>--set-severity</nobr> | configure the log settings on the target device for components matching the given selector. This modifies the minimum log severity level emitted by components during the logging session. Specify using the format <component-selector>#<log-level>, with level as one of FATAL|ERROR|WARN|INFO|DEBUG|TRACE. May be repeated.
 | <nobr>--pid</nobr> | filters by pid
 | <nobr>--tid</nobr> | filters by tid
-| <nobr>--force-select</nobr> | DEPRECATED: use --force-set-severity
 | <nobr>--force-set-severity</nobr> | if enabled, selectors will be passed directly to Archivist without any filtering. If disabled and no matching components are found, the user will be prompted to either enable this or be given a list of selectors to choose from.
 
 
@@ -16389,8 +16387,6 @@ __Subcommands__ | &nbsp;
 ----------- | ------
 | [adb](#ffx_starnix_adb) | Bridge from host adb to adbd running inside starnix
 | [console](#ffx_starnix_console) | Attach a console to a starnix container
-| [resume](#ffx_starnix_resume) | Resume a Starnix kernel and all the processes running in it
-| [suspend](#ffx_starnix_suspend) | Suspend a Starnix kernel and all the processes running in it
 | [vmo](#ffx_starnix_vmo) | Return all processes that have references to a file backed by a vmo with koid
 
 
@@ -16505,62 +16501,6 @@ __Examples__
 
 
 <pre>ffx starnix console \[-e ENV=VAL -e ...] program \[argument ...]</pre>
-
-
-
-
-
-
-
-### resume {#ffx_starnix_resume}
-
-Resume a Starnix kernel and all the processes running in it
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx starnix resume
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-
-
-__Examples__
-
-
-<pre>ffx starnix resume</pre>
-
-
-
-
-
-
-
-### suspend {#ffx_starnix_suspend}
-
-Suspend a Starnix kernel and all the processes running in it
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx starnix suspend
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-
-
-__Examples__
-
-
-<pre>ffx starnix suspend</pre>
 
 
 
