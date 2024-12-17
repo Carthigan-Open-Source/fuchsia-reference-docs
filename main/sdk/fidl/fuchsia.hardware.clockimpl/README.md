@@ -419,7 +419,7 @@ See clock.fidl for documentation for each method.</p>
 &lt;EMPTY&gt;
 
 ### InitMetadata  {#InitMetadata data-text="InitMetadata"}
-*Defined in [fuchsia.hardware.clockimpl/init.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/init.fidl;l=39)*
+*Defined in [fuchsia.hardware.clockimpl/init.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/init.fidl;l=40)*
 <p>Passed to the clock core driver in metadata as DEVICE_METADATA_CLOCK_INIT. Steps are processed
 sequentially in the order that they appear in the vector. Processing occurs once during the
 clock core driver's bind hook.</p>
