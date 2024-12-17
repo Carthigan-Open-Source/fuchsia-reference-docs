@@ -783,7 +783,7 @@ Type: <code>uint8</code>
 ### SdmmcMetadata  {#SdmmcMetadata data-text="SdmmcMetadata"}
 
 
-*Defined in [fuchsia.hardware.sdmmc/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/metadata.fidl;l=9)*
+*Defined in [fuchsia.hardware.sdmmc/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/metadata.fidl;l=10)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1253,7 +1253,7 @@ effectively exists no maximum for a single operation.</p>
 </td>
         </tr>
         <tr id="METADATA_TYPE_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/metadata.fidl;l=40">METADATA_TYPE_NAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/metadata.fidl;l=41">METADATA_TYPE_NAME</a></td>
                     <td><code>fuchsia.hardware.sdmmc.SdmmcMetadata</code></td>
                     <td><code>String</code></td>
             <td></td>
