@@ -1326,6 +1326,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [pandora](#ffx_bluetooth_pandora) | Start/stop a Pandora gRPC test interface server and bluetooth-rootcanal virtual controller.
+| [peer](#ffx_bluetooth_peer) | Show details for a known peer.
 
 
 
@@ -1413,6 +1414,65 @@ __Options__ | &nbsp;
 
 
 
+
+
+
+
+
+
+
+### peer {#ffx_bluetooth_peer}
+
+Show details for a known peer.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth peer [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [list](#ffx_bluetooth_peer_list) | Show all known peers in a summarized view (optionally filtered).
+
+
+__Examples__
+
+
+<pre>ffx bluetooth peer</pre>
+
+
+
+
+
+
+
+#### list {#ffx_bluetooth_peer_list}
+
+Show all known peers in a summarized view (optionally filtered).
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth peer list [filter]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>ffx bluetooth peer list <filter></pre>
 
 
 
