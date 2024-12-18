@@ -1439,6 +1439,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [list](#ffx_bluetooth_peer_list) | Show all known peers in a summarized view (optionally filtered).
+| [show](#ffx_bluetooth_peer_show) | Show details for a known peer.
 
 
 __Examples__
@@ -1473,6 +1474,34 @@ __Examples__
 
 
 <pre>ffx bluetooth peer list <filter></pre>
+
+
+
+
+
+
+
+#### show {#ffx_bluetooth_peer_show}
+
+Show details for a known peer.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth peer show id_or_addr
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>ffx bluetooth peer show <id|addr></pre>
 
 
 
