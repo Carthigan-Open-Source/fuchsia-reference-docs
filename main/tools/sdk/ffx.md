@@ -14117,7 +14117,7 @@ Profile a running task or component
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx profiler attach [--url <url>] [--moniker <moniker>] [--pids <pids...>] [--tids <tids...>] [--job-ids <job-ids...>] [--system-wide] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--sample-period-us <sample-period-us>] [--color-output <color-output>]
+Usage:  ffx profiler attach [--url <url>] [--buffer-size-mb <buffer-size-mb>] [--moniker <moniker>] [--pids <pids...>] [--tids <tids...>] [--job-ids <job-ids...>] [--system-wide] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--sample-period-us <sample-period-us>] [--color-output <color-output>]
 
 ```
 
@@ -14125,6 +14125,7 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--url</nobr> | url of a component to profile. If there is no matching component, wait for one to appear.
+| <nobr>--buffer-size-mb</nobr> | buffer size in MiB to profile. Specifies the amount of memory allocated for storing profiling information.
 | <nobr>--moniker</nobr> | moniker of a component to profile. If there is no matching component, the profiler will
 | <nobr>--pids</nobr> | pids to profile
 | <nobr>--tids</nobr> | tids to profile
@@ -14153,7 +14154,7 @@ Record a profile.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx profiler launch --url <url> [--moniker <moniker>] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--sample-period-us <sample-period-us>] [--test] [--test-filters <test-filters...>] [--color-output <color-output>]
+Usage:  ffx profiler launch --url <url> [--buffer-size-mb <buffer-size-mb>] [--moniker <moniker>] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--sample-period-us <sample-period-us>] [--test] [--test-filters <test-filters...>] [--color-output <color-output>]
 
 ```
 
@@ -14161,6 +14162,7 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--url</nobr> | url of a component to launch and profile
+| <nobr>--buffer-size-mb</nobr> | buffer size in MiB to profile. Specifies the amount of memory allocated for storing profiling information.
 | <nobr>--moniker</nobr> | moniker of a component to attach to and profile. If specified in combination with `--url`, will attempt to launch the component at the given moniker.
 | <nobr>--duration</nobr> | how long in seconds to profile for. If unspecified, will interactively wait until <ENTER> is pressed.
 | <nobr>--output</nobr> | name of output trace file. Defaults to profile.pb.
