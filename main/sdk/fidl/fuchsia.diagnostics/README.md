@@ -712,10 +712,8 @@ within the data hierarchies owned by components matched by
             </td>
             <td><p>A set of fuchsia.inspect.Tree names to filter with before applying
 hierarchy/property selectors.</p>
-<p>Currently, leaving this field out is equivalent to TreeNames::all. This
-is a soft transition; eventually it will be equivalent to
-TreeNames::some([&quot;root&quot;]), where &quot;root&quot; is the default tree name.
-https://fxbug.dev/355732696 tracks this transition.</p>
+<p>Omitting a name-filter is equivalent to TreeNames::some([&quot;root&quot;]).
+Note that &quot;root&quot; is the default tree name.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 22</span></div>
 </td>
         </tr>
