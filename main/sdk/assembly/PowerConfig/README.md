@@ -16,4 +16,10 @@ Platform configuration options for the starnix area.
             <td>Whether power suspend/resume is supported.</td>
             <td></td>
         </tr>
+        <tr id="enable_non_hermetic_testing">
+            <td><code>enable_non_hermetic_testing</code></td>
+            <td><code>bool</code></td>
+            <td>Whether to include the power framework components that are needed for power system non-hermetic testing in the platform.</td>
+            <td></td>
+        </tr>
 </table>
