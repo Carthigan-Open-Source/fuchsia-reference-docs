@@ -1459,13 +1459,14 @@ Show all known peers in a summarized view (optionally filtered).
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx bluetooth peer list [filter]
+Usage:  ffx bluetooth peer list [--details] [filter]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+| <nobr>--details</nobr> | show details for all known peers
 
 
 
