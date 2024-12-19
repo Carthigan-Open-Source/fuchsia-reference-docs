@@ -700,7 +700,7 @@ arbitrary key-value pairs that clients can directly forward to the servers.</p>
 <p>Feedback is getting close to the limit defined by MAX_NUM_ANNOTATIONS_PROVIDED. Clients
 should migrate to |annotations2|, which will include all annotations included in
 |annotations| but has a higher limit for future growth.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
 </td>
         </tr>
         <tr id="Annotations.annotations2">
@@ -1195,7 +1195,7 @@ separately to index or augment them so we provide them separately as well.</p>
 <p>Feedback is getting close to the limit defined by MAX_NUM_ANNOTATIONS_PROVIDED. Clients
 should migrate to |annotations2|, which will include all annotations included in
 |annotations| but has a higher limit for future growth.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
 </td>
         </tr>
         <tr id="Snapshot.annotations2">
@@ -1366,7 +1366,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
 <p>Feedback is getting close to the limit defined by MAX_NUM_ANNOTATIONS_PROVIDED. Clients
 should migrate to using MAX_NUM_ANNOTATIONS2_PROVIDED with |annotations2|, which will include
 all annotations included in |annotations| but has a higher limit for future growth.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
 </td>
         </tr>
         <tr id="MAX_NUM_ATTACHMENTS_PER_CRASH_REPORT">
