@@ -33,7 +33,7 @@ Examples:
 
 | Name  | Description | Default |
 | :------------- | :------------- | :------------- |
-| cpu_map | A dictionary mapping Fuchsia cpu names to { key -&gt; value }<br>dictionaries. If the cpu name is listed in `valid_cpus`, then all<br>entries this dictionary will be added to the result, othewise<br>they will be ignored. | - |
+| cpu_map | A dictionary mapping Fuchsia cpu names to { key -&gt; value }<br>dictionaries. If the cpu name is listed in `valid_cpus`, then all<br>entries this dictionary will be added to the result, otherwise<br>they will be ignored. | - |
 | valid_cpus | A list of Fuchsia cpu names used to filter cpu_map. | - |
 | common | If not None, a dictionary whose items will be added<br>unconditionally to the final result. | `None` |
 

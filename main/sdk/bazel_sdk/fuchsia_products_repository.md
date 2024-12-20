@@ -3,7 +3,7 @@
 
 # fuchsia_products_repository
 
-Initalizes targets for SDK companion images.
+Initializes targets for SDK companion images.
 
 Example Usage:
 ```
