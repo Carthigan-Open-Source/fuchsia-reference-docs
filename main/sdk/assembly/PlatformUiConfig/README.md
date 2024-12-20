@@ -88,4 +88,10 @@ Platform configuration options for the UI area.
             <td>Whether to include brightness manager, and the relevant configs.</td>
             <td></td>
         </tr>
+        <tr id="attach_a11y_view">
+            <td><code>attach_a11y_view</code></td>
+            <td><code>bool</code></td>
+            <td></td>
+            <td>true</td>
+        </tr>
 </table>
