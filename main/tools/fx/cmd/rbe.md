@@ -30,6 +30,10 @@ usage:
  fx rbe ensure_oauth
      Checks for valid OAuth token, and runs gcloud auth if needed.
 
+ fx rbe last_logdir
+     Prints the path to the most recent RBE log dir corresponding to the
+     current build output dir.  If none exists, print nothing.
+
  fx rbe preflight
      Ensure credentials for using remote build services is valid,
      and prompt the user to re-auth if deemed necessary.
