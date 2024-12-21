@@ -888,7 +888,7 @@ Type: <code>uint32</code>
 ### Config  {#Config data-text="Config"}
 
 
-*Defined in [fuchsia.hardware.light/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/metadata.fidl;l=13)*
+*Defined in [fuchsia.hardware.light/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/metadata.fidl;l=8)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -938,7 +938,7 @@ Type: <code>uint32</code>
 ### Metadata  {#Metadata data-text="Metadata"}
 
 
-*Defined in [fuchsia.hardware.light/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/metadata.fidl;l=22)*
+*Defined in [fuchsia.hardware.light/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/metadata.fidl;l=18)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -1277,12 +1277,5 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint8</code></td>
             <td></td>
-        </tr>
-        <tr id="METADATA_TYPE_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/metadata.fidl;l=10">METADATA_TYPE_NAME</a></td>
-                    <td><code>fuchsia.hardware.light.Metadata</code></td>
-                    <td><code>String</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-</td>
         </tr>
 </table>

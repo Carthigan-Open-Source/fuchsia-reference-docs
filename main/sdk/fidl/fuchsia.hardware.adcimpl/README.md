@@ -210,12 +210,6 @@ channel_id.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-        <tr id="METADATA_TYPE_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adcimpl/metadata.fidl;l=25">METADATA_TYPE_NAME</a></td>
-                    <td><code>fuchsia.hardware.adcimpl.Metadata</code></td>
-                    <td><code>String</code></td>
-            <td></td>
-        </tr>
 </table>
 
 ## **SERVICES**

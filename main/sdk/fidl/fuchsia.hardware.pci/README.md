@@ -1318,7 +1318,7 @@ range of [0, 0x8) depending on device support.</p>
 </table>
 
 ### UseIntxWorkaroundType  {#UseIntxWorkaroundType data-text="UseIntxWorkaroundType"}
-*Defined in [fuchsia.hardware.pci/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/metadata.fidl;l=11)*
+*Defined in [fuchsia.hardware.pci/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/metadata.fidl;l=8)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 &lt;EMPTY&gt;
@@ -1887,7 +1887,7 @@ Driver if it sees excessive interrupt triggers in a given period.</p>
 ### BoardConfiguration  {#BoardConfiguration data-text="BoardConfiguration"}
 
 
-*Defined in [fuchsia.hardware.pci/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/metadata.fidl;l=15)*
+*Defined in [fuchsia.hardware.pci/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/metadata.fidl;l=12)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -2438,13 +2438,6 @@ Type: <code>uint16</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
-        </tr>
-        <tr id="METADATA_TYPE_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/metadata.fidl;l=8">METADATA_TYPE_NAME</a></td>
-                    <td><code>fuchsia.hardware.pci.BoardConfiguration</code></td>
-                    <td><code>String</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-</td>
         </tr>
         <tr id="READBAR_MAX_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=12">READBAR_MAX_SIZE</a></td>
