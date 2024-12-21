@@ -10,7 +10,6 @@ struct(
     abi_revision = "0xED74D73009C2B4E3",
     api_level = "10",
     as_u32 = 10,
-    status = "unsupported"
 )
 
 `as_u32` is interesting in the case of special API levels like `HEAD`.
