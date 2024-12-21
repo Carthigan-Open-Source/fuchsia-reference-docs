@@ -3,7 +3,7 @@
 
 # get_fuchsia_api_levels
 
-Returns the list of API levels in this SDK.
+Returns the list of API levels supported by this SDK version.
 
 Values are returned as a struct with the following fields:
 struct(
