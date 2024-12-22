@@ -71,7 +71,7 @@ closed to communicate this to the client.</p>
 
 
 ## Central {#Central}
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=93)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=99)*
 
 
 ### Connect {#Central.Connect}
@@ -1224,7 +1224,7 @@ initiated. In this case the <code>handle</code> will be closed.</li>
 </table>
 
 ## ScanResultWatcher {#ScanResultWatcher}
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=77)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=83)*
 <p>Represents an active scan procedure. This protocol remains valid for the
 duration of a scan and can be used to obtain scan results. The client can
 close the protocol to stop scanning. If a scan is stopped by the system, the
@@ -2410,6 +2410,18 @@ It should NOT be confused with information for an active connection
 obtained using the &quot;Path Loss Reporting&quot; feature.</p>
 </td>
         </tr>
+        <tr id="Filter.solicitation_uuid">
+<td><h3 id="Filter.solicitation_uuid" class="add-link hide-from-toc">7</h3></td>
+            <td><code>solicitation_uuid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
+            </td>
+            <td><p>Filter based on a service solicitation by service UUID.
+Service solicitation is an invitation to a peer to connect if they
+provide a service we want to use.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### IsochronousStreamOnEstablishedRequest  {#IsochronousStreamOnEstablishedRequest data-text="IsochronousStreamOnEstablishedRequest"}
@@ -2736,7 +2748,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/uri-scheme-name-string
 ### ScanOptions  {#ScanOptions data-text="ScanOptions"}
 
 
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=64)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=70)*
 <p>Parameters used during a scan.</p>
 
 <table>
