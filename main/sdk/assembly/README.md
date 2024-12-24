@@ -254,7 +254,7 @@ let relative = path.make_relative_to_dir("some/path")?; assert_eq!( relative, Fi
 </tr>
 <tr>
     <td><a href="/reference/assembly/InputDeviceType">InputDeviceType</a></td>
-    <td>Options for input devices that may be supported.</td>
+    <td>Generic types of supported input devices.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/IntlConfig">IntlConfig</a></td>

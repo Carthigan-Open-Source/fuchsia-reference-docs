@@ -1,6 +1,6 @@
 # InputDeviceType
 
-Options for input devices that may be supported.
+Generic types of supported input devices.
 
 <table>
     <tr><th>Variant</th></tr>
