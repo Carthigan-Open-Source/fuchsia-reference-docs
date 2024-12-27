@@ -65,8 +65,33 @@ specifies how to configure the stream.</p>
 </table>
 
 
+### WaitForReady {#ArchiveAccessor.WaitForReady}
+
+<p>Ensures that the connection with the server was established to prevent
+races when using other pipelined methods of this protocol.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#ArchiveAccessor.WaitForReady_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#ArchiveAccessor.WaitForReady_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ArchiveAccessor_WaitForReady_Result'>ArchiveAccessor_WaitForReady_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## BatchIterator {#BatchIterator}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=181)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=186)*
 <p>Conceptually, a directory iterator, where each element in the iterator is a single
 complete file that can be concatenated with other results.</p>
 
@@ -247,8 +272,13 @@ passed:</p>
 
 &lt;EMPTY&gt;
 
+### ArchiveAccessor_WaitForReady_Response  {#ArchiveAccessor_WaitForReady_Response data-text="ArchiveAccessor_WaitForReady_Response"}
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=181)*
+
+&lt;EMPTY&gt;
+
 ### BatchIterator_GetNext_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BatchIterator_GetNext_Response data-text="BatchIterator_GetNext_Response"}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=206)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=211)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -263,7 +293,7 @@ passed:</p>
 </table>
 
 ### BatchIterator_WaitForReady_Response  {#BatchIterator_WaitForReady_Response data-text="BatchIterator_WaitForReady_Response"}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=213)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=218)*
 
 &lt;EMPTY&gt;
 
@@ -803,8 +833,30 @@ NOTE: OPTIONAL</p>
 
 ## **UNIONS**
 
+### ArchiveAccessor_WaitForReady_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ArchiveAccessor_WaitForReady_Result data-text="ArchiveAccessor_WaitForReady_Result"}
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=181)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ArchiveAccessor_WaitForReady_Result.response">
+<td><h3 id="ArchiveAccessor_WaitForReady_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ArchiveAccessor_WaitForReady_Response'>ArchiveAccessor_WaitForReady_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ArchiveAccessor_WaitForReady_Result.framework_err">
+<td><h3 id="ArchiveAccessor_WaitForReady_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### BatchIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BatchIterator_GetNext_Result data-text="BatchIterator_GetNext_Result"}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=206)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=211)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BatchIterator_GetNext_Result.response">
@@ -834,7 +886,7 @@ NOTE: OPTIONAL</p>
 </table>
 
 ### BatchIterator_WaitForReady_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BatchIterator_WaitForReady_Result data-text="BatchIterator_WaitForReady_Result"}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=213)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=218)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BatchIterator_WaitForReady_Result.response">
