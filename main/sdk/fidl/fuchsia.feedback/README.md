@@ -554,7 +554,7 @@ returned in other encodings if need arises.</p>
 ### RebootReason [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RebootReason data-text="RebootReason"}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=39)*
+*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=49)*
 <p>Reasons why a device last rebooted.</p>
 
 <table>
@@ -623,12 +623,6 @@ of its critical processes crashed.</p>
 human or a program that interacts with the device on behalf of a human, such as SL4F or RCS.</p>
 </td>
         </tr>
-        <tr id="RebootReason.SYSTEM_UPDATE">
-<td><h3 id="RebootReason.SYSTEM_UPDATE" class="add-link hide-from-toc">SYSTEM_UPDATE</h3></td>
-            <td><code>10</code></td>
-            <td><p>The device rebooted because of an OTA.</p>
-</td>
-        </tr>
         <tr id="RebootReason.RETRY_SYSTEM_UPDATE">
 <td><h3 id="RebootReason.RETRY_SYSTEM_UPDATE" class="add-link hide-from-toc">RETRY_SYSTEM_UPDATE</h3></td>
             <td><code>17</code></td>
@@ -672,6 +666,19 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
 <td><h3 id="RebootReason.ZBI_SWAP" class="add-link hide-from-toc">ZBI_SWAP</h3></td>
             <td><code>18</code></td>
             <td><p>The device rebooted to apply the swap of Zircon boot images.</p>
+</td>
+        </tr>
+        <tr id="RebootReason.SYSTEM_UPDATE">
+<td><h3 id="RebootReason.SYSTEM_UPDATE" class="add-link hide-from-toc">SYSTEM_UPDATE</h3></td>
+            <td><code>10</code></td>
+            <td><p>The device rebooted because of an OTA.</p>
+</td>
+        </tr>
+        <tr id="RebootReason.NETSTACK_MIGRATION">
+<td><h3 id="RebootReason.NETSTACK_MIGRATION" class="add-link hide-from-toc">NETSTACK_MIGRATION</h3></td>
+            <td><code>20</code></td>
+            <td><p>The Netstack component is changing versions.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -1063,6 +1070,20 @@ always have a value this field is provided.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>The uptime of the device before it rebooted.</p>
+</td>
+        </tr>
+        <tr id="LastReboot.planned">
+<td><h3 id="LastReboot.planned" class="add-link hide-from-toc">4</h3></td>
+            <td><code>planned</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the last reboot was planned, i.e. the device rebooted in accordance to a schedule
+applied by the system.</p>
+<p>This field allows clients to know whether the last reboot was planned without having to
+parse the |reason| field.</p>
+<p>Planned reboots are by nature, graceful.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
