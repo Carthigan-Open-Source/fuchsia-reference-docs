@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Channel {#Channel}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=20)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=22)*
 
 
 ### CreateChannel {#Channel.CreateChannel}
@@ -24,7 +24,7 @@
         <tr>
             <td><code>handles</code></td>
             <td>
-                <code>array&lt;<a class='link' href='#NewHid'>NewHid</a>,&nbsp;2&gt;</code>
+                <code>array&lt;<a class='link' href='#NewHandleId'>NewHandleId</a>,&nbsp;2&gt;</code>
             </td>
         </tr>
 </table>
@@ -55,7 +55,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
         <tr>
@@ -78,7 +78,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
 </table>
@@ -108,7 +108,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
 </table>
@@ -138,7 +138,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
 </table>
@@ -168,7 +168,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
         <tr>
@@ -214,7 +214,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#NewHid'>NewHid</a></code>
+                <code><a class='link' href='#NewHandleId'>NewHandleId</a></code>
             </td>
         </tr>
 </table>
@@ -248,7 +248,7 @@
         <tr>
             <td><code>handles</code></td>
             <td>
-                <code>array&lt;<a class='link' href='#NewHid'>NewHid</a>,&nbsp;2&gt;</code>
+                <code>array&lt;<a class='link' href='#NewHandleId'>NewHandleId</a>,&nbsp;2&gt;</code>
             </td>
         </tr>
 </table>
@@ -267,7 +267,7 @@
 </table>
 
 ## FDomain {#FDomain}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=134)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=135)*
 
 
 ### AcknowledgeWriteError {#FDomain.AcknowledgeWriteError}
@@ -282,7 +282,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
 </table>
@@ -312,7 +312,7 @@
         <tr>
             <td><code>handles</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Hid'>Hid</a>&gt;</code>
+                <code>vector&lt;<a class='link' href='#HandleId'>HandleId</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -342,7 +342,7 @@
         <tr>
             <td><code>handles</code></td>
             <td>
-                <code>array&lt;<a class='link' href='#NewHid'>NewHid</a>,&nbsp;2&gt;</code>
+                <code>array&lt;<a class='link' href='#NewHandleId'>NewHandleId</a>,&nbsp;2&gt;</code>
             </td>
         </tr>
 </table>
@@ -372,7 +372,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#NewHid'>NewHid</a></code>
+                <code><a class='link' href='#NewHandleId'>NewHandleId</a></code>
             </td>
         </tr>
 </table>
@@ -402,7 +402,7 @@
         <tr>
             <td><code>handles</code></td>
             <td>
-                <code>array&lt;<a class='link' href='#NewHid'>NewHid</a>,&nbsp;2&gt;</code>
+                <code>array&lt;<a class='link' href='#NewHandleId'>NewHandleId</a>,&nbsp;2&gt;</code>
             </td>
         </tr>
 </table>
@@ -438,7 +438,7 @@
         <tr>
             <td><code>handles</code></td>
             <td>
-                <code>array&lt;<a class='link' href='#NewHid'>NewHid</a>,&nbsp;2&gt;</code>
+                <code>array&lt;<a class='link' href='#NewHandleId'>NewHandleId</a>,&nbsp;2&gt;</code>
             </td>
         </tr>
 </table>
@@ -468,13 +468,13 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
         <tr>
             <td><code>new_handle</code></td>
             <td>
-                <code><a class='link' href='#NewHid'>NewHid</a></code>
+                <code><a class='link' href='#NewHandleId'>NewHandleId</a></code>
             </td>
         </tr>
         <tr>
@@ -498,32 +498,32 @@
         </tr>
 </table>
 
-### Namespace {#FDomain.Namespace}
+### GetNamespace {#FDomain.GetNamespace}
 
 
 
 
-#### Request {#FDomain.Namespace_Request}
+#### Request {#FDomain.GetNamespace_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>new_handle</code></td>
             <td>
-                <code><a class='link' href='#NewHid'>NewHid</a></code>
+                <code><a class='link' href='#NewHandleId'>NewHandleId</a></code>
             </td>
         </tr>
 </table>
 
 
-#### Response {#FDomain.Namespace_Response}
+#### Response {#FDomain.GetNamespace_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#FDomain_Namespace_Result'>FDomain_Namespace_Result</a></code>
+                <code><a class='link' href='#FDomain_GetNamespace_Result'>FDomain_GetNamespace_Result</a></code>
             </td>
         </tr>
 </table>
@@ -541,7 +541,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
         <tr>
@@ -565,7 +565,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
         <tr>
@@ -588,7 +588,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
 </table>
@@ -618,7 +618,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
 </table>
@@ -648,7 +648,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
 </table>
@@ -678,7 +678,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
         <tr>
@@ -714,7 +714,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
 </table>
@@ -744,7 +744,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
 </table>
@@ -774,13 +774,13 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
         <tr>
             <td><code>new_handle</code></td>
             <td>
-                <code><a class='link' href='#NewHid'>NewHid</a></code>
+                <code><a class='link' href='#NewHandleId'>NewHandleId</a></code>
             </td>
         </tr>
         <tr>
@@ -816,7 +816,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
         <tr>
@@ -858,19 +858,19 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
         <tr>
             <td><code>set</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Signals'>Signals</a></code>
             </td>
         </tr>
         <tr>
             <td><code>clear</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Signals'>Signals</a></code>
             </td>
         </tr>
 </table>
@@ -900,19 +900,19 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
         <tr>
             <td><code>set</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Signals'>Signals</a></code>
             </td>
         </tr>
         <tr>
             <td><code>clear</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Signals'>Signals</a></code>
             </td>
         </tr>
 </table>
@@ -942,13 +942,13 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
         <tr>
             <td><code>signals</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Signals'>Signals</a></code>
             </td>
         </tr>
 </table>
@@ -978,7 +978,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
         <tr>
@@ -1020,7 +1020,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
         <tr>
@@ -1066,7 +1066,7 @@
         <tr>
             <td><code>handles</code></td>
             <td>
-                <code>array&lt;<a class='link' href='#NewHid'>NewHid</a>,&nbsp;2&gt;</code>
+                <code>array&lt;<a class='link' href='#NewHandleId'>NewHandleId</a>,&nbsp;2&gt;</code>
             </td>
         </tr>
 </table>
@@ -1097,7 +1097,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
         <tr>
@@ -1120,7 +1120,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
         <tr>
@@ -1156,7 +1156,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
 </table>
@@ -1186,7 +1186,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
 </table>
@@ -1216,7 +1216,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
         <tr>
@@ -1258,7 +1258,7 @@
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
         </tr>
         <tr>
@@ -1286,7 +1286,7 @@
 ## **STRUCTS**
 
 ### AioStopped  {#AioStopped data-text="AioStopped"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=30)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=32)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1300,12 +1300,12 @@
         </tr>
 </table>
 
-### BadHid  {#BadHid data-text="BadHid"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=40)*
+### BadHandleId  {#BadHandleId data-text="BadHandleId"}
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=41)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="BadHid.id">
+        <tr id="BadHandleId.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -1316,14 +1316,14 @@
 </table>
 
 ### ChannelMessage  {#ChannelMessage data-text="ChannelMessage"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=13)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=15)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="ChannelMessage.data">
             <td><code>data</code></td>
             <td>
-                <code>vector&lt;uint8&gt;</code>
+                <code>vector&lt;uint8&gt;:65536</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1331,7 +1331,7 @@
         <tr id="ChannelMessage.handles">
             <td><code>handles</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#HandleInfo'>HandleInfo</a>&gt;</code>
+                <code>vector&lt;<a class='link' href='#HandleInfo'>HandleInfo</a>&gt;:64</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1339,32 +1339,32 @@
 </table>
 
 ### Channel_CreateChannel_Response  {#Channel_CreateChannel_Response data-text="Channel_CreateChannel_Response"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=24)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=26)*
 
 &lt;EMPTY&gt;
 
 ### Channel_ReadChannelStreamingStart_Response  {#Channel_ReadChannelStreamingStart_Response data-text="Channel_ReadChannelStreamingStart_Response"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=47)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=53)*
 
 &lt;EMPTY&gt;
 
 ### Channel_ReadChannelStreamingStop_Response  {#Channel_ReadChannelStreamingStop_Response data-text="Channel_ReadChannelStreamingStop_Response"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=52)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=58)*
 
 &lt;EMPTY&gt;
 
 ### Channel_WriteChannel_Response  {#Channel_WriteChannel_Response data-text="Channel_WriteChannel_Response"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=40)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=46)*
 
 &lt;EMPTY&gt;
 
 ### ClosedDuringRead  {#ClosedDuringRead data-text="ClosedDuringRead"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=86)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=87)*
 
 &lt;EMPTY&gt;
 
 ### ErrorPending  {#ErrorPending data-text="ErrorPending"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=76)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=77)*
 
 &lt;EMPTY&gt;
 
@@ -1379,49 +1379,49 @@
 &lt;EMPTY&gt;
 
 ### FDomain_AcknowledgeWriteError_Response  {#FDomain_AcknowledgeWriteError_Response data-text="FDomain_AcknowledgeWriteError_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=195)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=196)*
 
 &lt;EMPTY&gt;
 
 ### FDomain_Close_Response  {#FDomain_Close_Response data-text="FDomain_Close_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=149)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=150)*
 
 &lt;EMPTY&gt;
 
 ### FDomain_Duplicate_Response  {#FDomain_Duplicate_Response data-text="FDomain_Duplicate_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=156)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=157)*
 
 &lt;EMPTY&gt;
 
-### FDomain_Namespace_Response  {#FDomain_Namespace_Response data-text="FDomain_Namespace_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=144)*
+### FDomain_GetNamespace_Response  {#FDomain_GetNamespace_Response data-text="FDomain_GetNamespace_Response"}
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=145)*
 
 &lt;EMPTY&gt;
 
 ### FDomain_Replace_Response  {#FDomain_Replace_Response data-text="FDomain_Replace_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=164)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=165)*
 
 &lt;EMPTY&gt;
 
 ### FDomain_SignalPeer_Response  {#FDomain_SignalPeer_Response data-text="FDomain_SignalPeer_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=178)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=179)*
 
 &lt;EMPTY&gt;
 
 ### FDomain_Signal_Response  {#FDomain_Signal_Response data-text="FDomain_Signal_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=171)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=172)*
 
 &lt;EMPTY&gt;
 
 ### FDomain_WaitForSignals_Response  {#FDomain_WaitForSignals_Response data-text="FDomain_WaitForSignals_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=185)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=186)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="FDomain_WaitForSignals_Response.signals">
             <td><code>signals</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Signals'>Signals</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1429,7 +1429,7 @@
 </table>
 
 ### HandleDisposition  {#HandleDisposition data-text="HandleDisposition"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=124)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=125)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1451,15 +1451,30 @@
         </tr>
 </table>
 
+### HandleId  {#HandleId data-text="HandleId"}
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=11)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="HandleId.id">
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### HandleInfo  {#HandleInfo data-text="HandleInfo"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=23)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=25)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="HandleInfo.handle">
             <td><code>handle</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1482,27 +1497,12 @@
         </tr>
 </table>
 
-### Hid  {#Hid data-text="Hid"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=11)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Hid.id">
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### NewHid  {#NewHid data-text="NewHid"}
+### NewHandleId  {#NewHandleId data-text="NewHandleId"}
 *Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=18)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="NewHid.id">
+        <tr id="NewHandleId.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -1512,12 +1512,12 @@
         </tr>
 </table>
 
-### NewHidOutOfRange  {#NewHidOutOfRange data-text="NewHidOutOfRange"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=46)*
+### NewHandleIdOutOfRange  {#NewHandleIdOutOfRange data-text="NewHandleIdOutOfRange"}
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=47)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="NewHidOutOfRange.id">
+        <tr id="NewHandleIdOutOfRange.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -1527,12 +1527,12 @@
         </tr>
 </table>
 
-### NewHidReused  {#NewHidReused data-text="NewHidReused"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=51)*
+### NewHandleIdReused  {#NewHandleIdReused data-text="NewHandleIdReused"}
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=52)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="NewHidReused.id">
+        <tr id="NewHandleIdReused.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -1540,7 +1540,7 @@
             <td></td>
             <td>No default</td>
         </tr>
-        <tr id="NewHidReused.same_call">
+        <tr id="NewHandleIdReused.same_call">
             <td><code>same_call</code></td>
             <td>
                 <code>bool</code>
@@ -1551,17 +1551,17 @@
 </table>
 
 ### NoErrorPending  {#NoErrorPending data-text="NoErrorPending"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=79)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=80)*
 
 &lt;EMPTY&gt;
 
 ### NoReadInProgress  {#NoReadInProgress data-text="NoReadInProgress"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=72)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=73)*
 
 &lt;EMPTY&gt;
 
 ### RightsUnknown  {#RightsUnknown data-text="RightsUnknown"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=100)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=101)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1576,14 +1576,14 @@
 </table>
 
 ### SignalsUnknown  {#SignalsUnknown data-text="SignalsUnknown"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=92)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=93)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="SignalsUnknown.signals">
             <td><code>signals</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Signals'>Signals</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1591,7 +1591,7 @@
 </table>
 
 ### SocketDispositionUnknown  {#SocketDispositionUnknown data-text="SocketDispositionUnknown"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=105)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=106)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1606,7 +1606,7 @@
 </table>
 
 ### SocketTypeUnknown  {#SocketTypeUnknown data-text="SocketTypeUnknown"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=110)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=111)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1671,7 +1671,7 @@
 </table>
 
 ### StreamingReadInProgress  {#StreamingReadInProgress data-text="StreamingReadInProgress"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=68)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=69)*
 
 &lt;EMPTY&gt;
 
@@ -1699,7 +1699,7 @@
 </table>
 
 ### WrongHandleType  {#WrongHandleType data-text="WrongHandleType"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=60)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=61)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1722,7 +1722,7 @@
 </table>
 
 ### WroteToSelf  {#WroteToSelf data-text="WroteToSelf"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=82)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=83)*
 
 &lt;EMPTY&gt;
 
@@ -1777,7 +1777,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### ChannelSent [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ChannelSent data-text="ChannelSent"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=57)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=63)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ChannelSent.message">
@@ -1799,7 +1799,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Channel_CreateChannel_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_CreateChannel_Result data-text="Channel_CreateChannel_Result"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=24)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=26)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Channel_CreateChannel_Result.response">
@@ -1829,7 +1829,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Channel_ReadChannelStreamingStart_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_ReadChannelStreamingStart_Result data-text="Channel_ReadChannelStreamingStart_Result"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=47)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=53)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Channel_ReadChannelStreamingStart_Result.response">
@@ -1859,7 +1859,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Channel_ReadChannelStreamingStop_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_ReadChannelStreamingStop_Result data-text="Channel_ReadChannelStreamingStop_Result"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=52)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=58)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Channel_ReadChannelStreamingStop_Result.response">
@@ -1889,7 +1889,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Channel_ReadChannel_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_ReadChannel_Result data-text="Channel_ReadChannel_Result"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=30)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=36)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Channel_ReadChannel_Result.response">
@@ -1919,7 +1919,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Channel_WriteChannel_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_WriteChannel_Result data-text="Channel_WriteChannel_Result"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=40)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=46)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Channel_WriteChannel_Result.response">
@@ -1949,38 +1949,38 @@ Type: <code>uint32</code>
 </table>
 
 ### Error [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Error data-text="Error"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=34)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=36)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Error.target_error">
 <td><h3 id="Error.target_error" class="add-link hide-from-toc">1</h3></td>
             <td><code>target_error</code></td>
             <td>
-                <code>int32</code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Error.bad_hid">
-<td><h3 id="Error.bad_hid" class="add-link hide-from-toc">2</h3></td>
-            <td><code>bad_hid</code></td>
+        <tr id="Error.bad_handle_id">
+<td><h3 id="Error.bad_handle_id" class="add-link hide-from-toc">2</h3></td>
+            <td><code>bad_handle_id</code></td>
             <td>
-                <code><a class='link' href='#BadHid'>BadHid</a></code>
+                <code><a class='link' href='#BadHandleId'>BadHandleId</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Error.new_hid_out_of_range">
-<td><h3 id="Error.new_hid_out_of_range" class="add-link hide-from-toc">3</h3></td>
-            <td><code>new_hid_out_of_range</code></td>
+        <tr id="Error.new_handle_id_out_of_range">
+<td><h3 id="Error.new_handle_id_out_of_range" class="add-link hide-from-toc">3</h3></td>
+            <td><code>new_handle_id_out_of_range</code></td>
             <td>
-                <code><a class='link' href='#NewHidOutOfRange'>NewHidOutOfRange</a></code>
+                <code><a class='link' href='#NewHandleIdOutOfRange'>NewHandleIdOutOfRange</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Error.new_hid_reused">
-<td><h3 id="Error.new_hid_reused" class="add-link hide-from-toc">4</h3></td>
-            <td><code>new_hid_reused</code></td>
+        <tr id="Error.new_handle_id_reused">
+<td><h3 id="Error.new_handle_id_reused" class="add-link hide-from-toc">4</h3></td>
+            <td><code>new_handle_id_reused</code></td>
             <td>
-                <code><a class='link' href='#NewHidReused'>NewHidReused</a></code>
+                <code><a class='link' href='#NewHandleIdReused'>NewHandleIdReused</a></code>
             </td>
             <td></td>
         </tr>
@@ -2135,7 +2135,7 @@ Type: <code>uint32</code>
 </table>
 
 ### FDomain_AcknowledgeWriteError_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_AcknowledgeWriteError_Result data-text="FDomain_AcknowledgeWriteError_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=195)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=196)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_AcknowledgeWriteError_Result.response">
@@ -2165,7 +2165,7 @@ Type: <code>uint32</code>
 </table>
 
 ### FDomain_Close_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_Close_Result data-text="FDomain_Close_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=149)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=150)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_Close_Result.response">
@@ -2195,7 +2195,7 @@ Type: <code>uint32</code>
 </table>
 
 ### FDomain_Duplicate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_Duplicate_Result data-text="FDomain_Duplicate_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=156)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=157)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_Duplicate_Result.response">
@@ -2224,28 +2224,28 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### FDomain_Namespace_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_Namespace_Result data-text="FDomain_Namespace_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=144)*
+### FDomain_GetNamespace_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_GetNamespace_Result data-text="FDomain_GetNamespace_Result"}
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=145)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="FDomain_Namespace_Result.response">
-<td><h3 id="FDomain_Namespace_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="FDomain_GetNamespace_Result.response">
+<td><h3 id="FDomain_GetNamespace_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#FDomain_Namespace_Response'>FDomain_Namespace_Response</a></code>
+                <code><a class='link' href='#FDomain_GetNamespace_Response'>FDomain_GetNamespace_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="FDomain_Namespace_Result.err">
-<td><h3 id="FDomain_Namespace_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="FDomain_GetNamespace_Result.err">
+<td><h3 id="FDomain_GetNamespace_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="FDomain_Namespace_Result.framework_err">
-<td><h3 id="FDomain_Namespace_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+        <tr id="FDomain_GetNamespace_Result.framework_err">
+<td><h3 id="FDomain_GetNamespace_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
@@ -2255,7 +2255,7 @@ Type: <code>uint32</code>
 </table>
 
 ### FDomain_Replace_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_Replace_Result data-text="FDomain_Replace_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=164)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=165)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_Replace_Result.response">
@@ -2285,7 +2285,7 @@ Type: <code>uint32</code>
 </table>
 
 ### FDomain_SignalPeer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_SignalPeer_Result data-text="FDomain_SignalPeer_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=178)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=179)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_SignalPeer_Result.response">
@@ -2315,7 +2315,7 @@ Type: <code>uint32</code>
 </table>
 
 ### FDomain_Signal_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_Signal_Result data-text="FDomain_Signal_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=171)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=172)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_Signal_Result.response">
@@ -2345,7 +2345,7 @@ Type: <code>uint32</code>
 </table>
 
 ### FDomain_WaitForSignals_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_WaitForSignals_Result data-text="FDomain_WaitForSignals_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=185)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=186)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_WaitForSignals_Result.response">
@@ -2375,14 +2375,14 @@ Type: <code>uint32</code>
 </table>
 
 ### HandleOp [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#HandleOp data-text="HandleOp"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=117)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=118)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="HandleOp.move">
 <td><h3 id="HandleOp.move" class="add-link hide-from-toc">1</h3></td>
             <td><code>move</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
             <td></td>
         </tr>
@@ -2390,21 +2390,21 @@ Type: <code>uint32</code>
 <td><h3 id="HandleOp.duplicate" class="add-link hide-from-toc">2</h3></td>
             <td><code>duplicate</code></td>
             <td>
-                <code><a class='link' href='#Hid'>Hid</a></code>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
             </td>
             <td></td>
         </tr>
 </table>
 
 ### Handles [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Handles data-text="Handles"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=36)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=42)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Handles.handles">
 <td><h3 id="Handles.handles" class="add-link hide-from-toc">1</h3></td>
             <td><code>handles</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Hid'>Hid</a>&gt;</code>
+                <code>vector&lt;<a class='link' href='#HandleId'>HandleId</a>&gt;</code>
             </td>
             <td></td>
         </tr>
@@ -2621,7 +2621,7 @@ Type: <code>uint32</code>
 </table>
 
 ### WriteChannelError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WriteChannelError data-text="WriteChannelError"}
-*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=7)*
+*Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=9)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WriteChannelError.error">
