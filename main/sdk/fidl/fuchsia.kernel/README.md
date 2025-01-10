@@ -667,6 +667,38 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
         </tr>
 </table>
 
+## StallResource {#StallResource}
+*Defined in [fuchsia.kernel/stall-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/stall-resource.fidl;l=13)*
+<p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
+<code>ZX_RSRC_SYSTEM_STALL_BASE</code> to programs that should be able to measure and
+be notified of stalls.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### Get {#StallResource.Get}
+
+<p>Get a stall resource handle.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#StallResource.Get_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#StallResource.Get_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr>
+</table>
+
 ## Stats {#Stats}
 *Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=116)*
 <p>Protocol for providing kernel stats. This is roughly a wrapper around zx_object_get_info for
