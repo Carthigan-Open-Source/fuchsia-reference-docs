@@ -3354,6 +3354,16 @@ drivers_documentation:
   short_description: Test root driver for power manager integration tests
   supported_system_configurations: []
 - areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: power-system-integration-example-test-driver
+  path: //src/power/testing/system-integration/example/test-driver
+  short_description: Test driver for power framework system integration test example.
+  supported_system_configurations: []
+- areas:
   - Storage
   families:
   - generic
