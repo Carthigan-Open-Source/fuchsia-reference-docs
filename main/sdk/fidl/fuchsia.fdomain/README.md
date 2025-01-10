@@ -498,12 +498,12 @@
         </tr>
 </table>
 
-### GetNamespace {#FDomain.GetNamespace}
+### Namespace {#FDomain.Namespace}
 
 
 
 
-#### Request {#FDomain.GetNamespace_Request}
+#### Request {#FDomain.Namespace_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -516,14 +516,14 @@
 </table>
 
 
-#### Response {#FDomain.GetNamespace_Response}
+#### Response {#FDomain.Namespace_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#FDomain_GetNamespace_Result'>FDomain_GetNamespace_Result</a></code>
+                <code><a class='link' href='#FDomain_Namespace_Result'>FDomain_Namespace_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1393,7 +1393,7 @@
 
 &lt;EMPTY&gt;
 
-### FDomain_GetNamespace_Response  {#FDomain_GetNamespace_Response data-text="FDomain_GetNamespace_Response"}
+### FDomain_Namespace_Response  {#FDomain_Namespace_Response data-text="FDomain_Namespace_Response"}
 *Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=145)*
 
 &lt;EMPTY&gt;
@@ -2224,28 +2224,28 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### FDomain_GetNamespace_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_GetNamespace_Result data-text="FDomain_GetNamespace_Result"}
+### FDomain_Namespace_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_Namespace_Result data-text="FDomain_Namespace_Result"}
 *Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=145)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="FDomain_GetNamespace_Result.response">
-<td><h3 id="FDomain_GetNamespace_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="FDomain_Namespace_Result.response">
+<td><h3 id="FDomain_Namespace_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#FDomain_GetNamespace_Response'>FDomain_GetNamespace_Response</a></code>
+                <code><a class='link' href='#FDomain_Namespace_Response'>FDomain_Namespace_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="FDomain_GetNamespace_Result.err">
-<td><h3 id="FDomain_GetNamespace_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="FDomain_Namespace_Result.err">
+<td><h3 id="FDomain_Namespace_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="FDomain_GetNamespace_Result.framework_err">
-<td><h3 id="FDomain_GetNamespace_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+        <tr id="FDomain_Namespace_Result.framework_err">
+<td><h3 id="FDomain_Namespace_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
