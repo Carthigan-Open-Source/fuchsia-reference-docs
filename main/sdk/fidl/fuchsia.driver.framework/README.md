@@ -247,7 +247,7 @@ not completed.</li>
             <td>
                 <code><a class='link' href='#NodePropertyKey'>NodePropertyKey</a></code>
             </td>
-            <td><p>Property key.</p>
+            <td><p>Property key. Only string-based keys are supported.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -428,7 +428,7 @@ composite node specification.</p>
                 <code>vector&lt;<a class='link' href='#NodeProperty'>NodeProperty</a>&gt;:64</code>
             </td>
             <td><p>Properties for matching against a composite driver's bind rules.
-Keys must be unique.</p>
+Keys must be unique and string-based.</p>
 </td>
             <td>No default</td>
         </tr>
