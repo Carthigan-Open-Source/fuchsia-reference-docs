@@ -97,6 +97,7 @@ If <code>id</code> doesn't identify an existing sound in the collection, the met
 <code>PlaySoundError.NO_SUCH_SOUND</code>. The most recent <code>PlaySound</code> call for a given valid id can
 be stopped using <code>StopPlayingSound</code>, in which case, this method returns
 <code>PlaySoundError.STOPPED</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -127,6 +128,43 @@ be stopped using <code>StopPlayingSound</code>, in which case, this method retur
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Player_PlaySound_Result'>Player_PlaySound_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### PlaySound2 {#Player.PlaySound2}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Player.PlaySound2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>usage</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderUsage2'>AudioRenderUsage2</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Player.PlaySound2_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Player_PlaySound2_Result'>Player_PlaySound2_Result</a></code>
             </td>
         </tr>
 </table>
@@ -196,8 +234,13 @@ or if the sound is not currently playing, this method does nothing. If more than
         </tr>
 </table>
 
+### Player_PlaySound2_Response  {#Player_PlaySound2_Response data-text="Player_PlaySound2_Response"}
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=70)*
+
+&lt;EMPTY&gt;
+
 ### Player_PlaySound_Response  {#Player_PlaySound_Response data-text="Player_PlaySound_Response"}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=62)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=64)*
 
 &lt;EMPTY&gt;
 
@@ -207,7 +250,7 @@ or if the sound is not currently playing, this method does nothing. If more than
 ### PlaySoundError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PlaySoundError data-text="PlaySoundError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=74)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=82)*
 <p>Error type for <code>Player.PlaySound</code>.</p>
 
 <table>
@@ -258,8 +301,38 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### Player_PlaySound2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Player_PlaySound2_Result data-text="Player_PlaySound2_Result"}
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=70)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Player_PlaySound2_Result.response">
+<td><h3 id="Player_PlaySound2_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Player_PlaySound2_Response'>Player_PlaySound2_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Player_PlaySound2_Result.err">
+<td><h3 id="Player_PlaySound2_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#PlaySoundError'>PlaySoundError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Player_PlaySound2_Result.framework_err">
+<td><h3 id="Player_PlaySound2_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Player_PlaySound_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Player_PlaySound_Result data-text="Player_PlaySound_Result"}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=62)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=64)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Player_PlaySound_Result.response">
