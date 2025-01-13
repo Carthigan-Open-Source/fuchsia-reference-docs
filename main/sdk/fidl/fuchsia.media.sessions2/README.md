@@ -588,7 +588,7 @@ this method does nothing.</p>
 
 
 ## Publisher {#Publisher}
-*Defined in [fuchsia.media.sessions2/publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/publisher.fidl;l=23)*
+*Defined in [fuchsia.media.sessions2/publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/publisher.fidl;l=28)*
 <p><code>Publisher</code> publishes media players so they may be discovered and
 controlled by clients who have permission to do so.</p>
 
@@ -1302,8 +1302,18 @@ Fuchsia domain.</p>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderUsage'>AudioRenderUsage</a></code>
             </td>
-            <td><p>The usage of the player's audio output. By default, this is assumed
-to be MEDIA.</p>
+            <td><p>The usage of the player's audio output. Either 'usage' or 'usage2'
+may be set, but not both. If neither is set, this is assumed to be MEDIA.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="PlayerRegistration.usage2">
+<td><h3 id="PlayerRegistration.usage2" class="add-link hide-from-toc">3</h3></td>
+            <td><code>usage2</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderUsage2'>AudioRenderUsage2</a></code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
