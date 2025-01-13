@@ -18,7 +18,7 @@ Creates a fuchsia virtual device for running in an emulator.
 | window_height_px | Height of the virtual device's screen, in pixels. | <a href="https://bazel.build/rules/lib/toplevel/attr#int">Integer</a> | optional | `800` |
 | memory_quantity | Memory of the virtual device. | <a href="https://bazel.build/rules/lib/toplevel/attr#int">Integer</a> | optional | `8192` |
 | memory_unit | Unit for memory of the virtual device (e.g. megabytes, gigabytes, etc.). | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `"megabytes"` |
-| storage_quantity | Storage of the virtual device. | <a href="https://bazel.build/rules/lib/toplevel/attr#int">Integer</a> | optional | `2` |
+| storage_quantity | Storage of the virtual device. | <a href="https://bazel.build/rules/lib/toplevel/attr#int">Integer</a> | optional | `10` |
 | storage_unit | Unit for storage of the virtual device (e.g. megabytes, gigabytes, etc.). | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `"gigabytes"` |
 | vsock_enabled | Whether the virtual device should expose a vsock | <a href="https://bazel.build/rules/lib/toplevel/attr#bool">Boolean</a> | optional | `False` |
 | vsock_cid | The context id the guest vsock should. Only used if vsock_enable = true. | <a href="https://bazel.build/rules/lib/toplevel/attr#int">Integer</a> | optional | `3` |
