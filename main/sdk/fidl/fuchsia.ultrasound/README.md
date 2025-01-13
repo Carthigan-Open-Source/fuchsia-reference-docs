@@ -84,7 +84,7 @@ device is configured for. The <code>fuchsia.media.AudioSampleFormat</code> will 
 <ul>
 <li>
 <p><code>SetUsage</code> is disallowed. Ultrasound renderers do not have an associated
-<code>fuchsia.media.AudioRenderUsage</code>.</p>
+<code>fuchsia.media.AudioRenderUsage2</code>.</p>
 </li>
 <li>
 <p><code>BindGainControl</code> is disallowed. Ultrasound renderers will always have unity gain.</p>

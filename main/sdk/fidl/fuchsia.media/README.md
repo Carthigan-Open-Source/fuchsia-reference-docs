@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## ActivityReporter {#ActivityReporter}
-*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=10)*
+*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=12)*
 <p>A protocol for monitoring the usage activity of the AudioRenderers and AudioCapturers.</p>
 
 
@@ -848,7 +848,7 @@ and thereafter with respect to the previously-reported status value.</p>
 </table>
 
 ## AudioCore {#AudioCore}
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=81)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=125)*
 
 
 ### BindUsageVolumeControl {#AudioCore.BindUsageVolumeControl}
@@ -3580,7 +3580,7 @@ Audio submitted to such a consumer is always rendered locally.</p>
 
 
 ## UsageGainListener {#UsageGainListener}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=77)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=83)*
 <p>A protocol for watching changes to usage gain settings.</p>
 <p>The channel will close when the device is not present.</p>
 
@@ -3619,7 +3619,7 @@ events will eventually be disconnected.</p>
 &lt;EMPTY&gt;
 
 ## UsageGainReporter {#UsageGainReporter}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=54)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=58)*
 <p>A protocol for setting up watchers of usage gain.</p>
 
 
@@ -3664,7 +3664,7 @@ an id at runtime.</p>
 
 
 ## UsageReporter {#UsageReporter}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=45)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=49)*
 <p>A protocol for setting up watchers of audio usages.</p>
 
 
@@ -4771,7 +4771,7 @@ Type: <code>uint32</code>
 ### AudioCaptureUsage [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioCaptureUsage data-text="AudioCaptureUsage"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=39)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=70)*
 <p>Usages annotating the purpose of the stream being used to capture audio. The
 AudioCaptureUsage is used by audio policy to dictate how audio streams
 interact with each other.</p>
@@ -4893,7 +4893,7 @@ Type: <code>uint32</code>
 ### AudioOutputRoutingPolicy [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioOutputRoutingPolicy data-text="AudioOutputRoutingPolicy"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=179)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=233)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -4937,7 +4937,7 @@ Type: <code>uint32</code>
 ### AudioRenderUsage [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioRenderUsage data-text="AudioRenderUsage"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=12)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=13)*
 <p>Usage annotating the purpose of the stream being used to render audio.
 An AudioRenderer's usage cannot be changed after creation.  The
 AudioRenderUsage is used by audio policy to dictate how audio streams
@@ -4983,6 +4983,56 @@ communication. Voice/Video chat should use this.</p>
         </tr>
 </table>
 
+### AudioRenderUsage2 [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioRenderUsage2 data-text="AudioRenderUsage2"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=42)*
+<p>Usage annotating the purpose of the stream being used to render audio. An AudioRenderer's
+usage cannot be changed after creation. The AudioRenderUsage2 value is used by audio policy
+to dictate how audio streams interact with each other. This enum expands the original (strict)
+enum |AudioRenderUsage| with additional stream types.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="AudioRenderUsage2.BACKGROUND">
+<td><h3 id="AudioRenderUsage2.BACKGROUND" class="add-link hide-from-toc">BACKGROUND</h3></td>
+            <td><code>0</code></td>
+            <td><p>Stream is intended to be used for ambient or background sound. Streams
+that can be interrupted without consequence should use this.</p>
+</td>
+        </tr>
+        <tr id="AudioRenderUsage2.MEDIA">
+<td><h3 id="AudioRenderUsage2.MEDIA" class="add-link hide-from-toc">MEDIA</h3></td>
+            <td><code>1</code></td>
+            <td><p>Stream is intended to be used for normal functionality. Streams that
+are part of normal functionality should use this.</p>
+</td>
+        </tr>
+        <tr id="AudioRenderUsage2.INTERRUPTION">
+<td><h3 id="AudioRenderUsage2.INTERRUPTION" class="add-link hide-from-toc">INTERRUPTION</h3></td>
+            <td><code>2</code></td>
+            <td><p>Stream is intended to interrupt any ongoing function of the device.
+Streams that are used for interruptions like notifications should use
+this.</p>
+</td>
+        </tr>
+        <tr id="AudioRenderUsage2.SYSTEM_AGENT">
+<td><h3 id="AudioRenderUsage2.SYSTEM_AGENT" class="add-link hide-from-toc">SYSTEM_AGENT</h3></td>
+            <td><code>3</code></td>
+            <td><p>Stream is for interaction with a system agent.  This should be used
+in response to a user initiated trigger.</p>
+</td>
+        </tr>
+        <tr id="AudioRenderUsage2.COMMUNICATION">
+<td><h3 id="AudioRenderUsage2.COMMUNICATION" class="add-link hide-from-toc">COMMUNICATION</h3></td>
+            <td><code>4</code></td>
+            <td><p>Stream is intended to be used for some form of real time user to user
+communication. Voice/Video chat should use this.</p>
+</td>
+        </tr>
+</table>
+
 ### AudioSampleFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioSampleFormat data-text="AudioSampleFormat"}
 Type: <code>uint32</code>
 
@@ -5020,7 +5070,7 @@ Type: <code>uint32</code>
 ### Behavior [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Behavior data-text="Behavior"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=64)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=101)*
 <p>The behaviors applied to streams when multiple are active.</p>
 
 <table>
@@ -7028,7 +7078,7 @@ formats.</p>
 </table>
 
 ### Usage [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Usage data-text="Usage"}
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=75)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=113)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Usage.render_usage">
@@ -7041,6 +7091,29 @@ formats.</p>
         </tr>
         <tr id="Usage.capture_usage">
 <td><h3 id="Usage.capture_usage" class="add-link hide-from-toc">2</h3></td>
+            <td><code>capture_usage</code></td>
+            <td>
+                <code><a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Usage2 [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Usage2 data-text="Usage2"}
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=119)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Usage2.render_usage">
+<td><h3 id="Usage2.render_usage" class="add-link hide-from-toc">1</h3></td>
+            <td><code>render_usage</code></td>
+            <td>
+                <code><a class='link' href='#AudioRenderUsage2'>AudioRenderUsage2</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Usage2.capture_usage">
+<td><h3 id="Usage2.capture_usage" class="add-link hide-from-toc">2</h3></td>
             <td><code>capture_usage</code></td>
             <td>
                 <code><a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a></code>
@@ -7337,7 +7410,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="CAPTURE_USAGE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=61">CAPTURE_USAGE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=92">CAPTURE_USAGE_COUNT</a></td>
                 <td>
                     <code>4</code>
                 </td>
@@ -7422,6 +7495,18 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
+        </tr>
+        <tr id="MAX_USAGE_COUNT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=98">MAX_USAGE_COUNT</a></td>
+                <td>
+                    <code>8</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>A reasonable upper-bound for the maximum number of render or capture usages. Use this value in
+FIDL APIs (e.g. for max vector size), instead of RENDER_USAGE_COUNT or CAPTURE_USAGE_COUNT
+directly. This way, an increase in these consts will not cause an ABI-breaking change.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
         </tr>
         <tr id="METADATA_LABEL_ALBUM">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=18">METADATA_LABEL_ALBUM</a></td>
@@ -7531,8 +7616,17 @@ specific presentation timestamp. The effective presentation time of such a
 packet depends on the context in which the <code>StreamPacket</code> is used.</p>
 </td>
         </tr>
+        <tr id="RENDER_USAGE2_COUNT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=65">RENDER_USAGE2_COUNT</a></td>
+                <td>
+                    <code>5</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
         <tr id="RENDER_USAGE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=34">RENDER_USAGE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=35">RENDER_USAGE_COUNT</a></td>
                 <td>
                     <code>5</code>
                 </td>
