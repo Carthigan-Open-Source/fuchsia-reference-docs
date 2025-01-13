@@ -474,8 +474,8 @@ __Subcommands__ | &nbsp;
 | [device](#ffx_audio_device) | Interact directly with device hardware.
 | [gen](#ffx_audio_gen) | Generate an audio signal. Outputs a WAV file written to stdout.
 | [list-devices](#ffx_audio_list-devices) | Prints all available audio devices on target
-| [play](#ffx_audio_play) | Reads a WAV file from stdin and sends the audio data to audio_core AudioRenderer API.
-| [record](#ffx_audio_record) | Records audio data from audio_core AudioCapturer API and outputs a WAV file to stdout.
+| [play](#ffx_audio_play) | Reads a WAV file from stdin and sends the audio data to audio_core's AudioRenderer API.
+| [record](#ffx_audio_record) | Records audio data from audio_core's AudioCapturer API and outputs a WAV file to stdout.
 
 
 __Examples__
@@ -1184,7 +1184,7 @@ $ ffx audio --machine json list-devices</pre>
 
 ### play {#ffx_audio_play}
 
-Reads a WAV file from stdin and sends the audio data to audio_core AudioRenderer API.
+Reads a WAV file from stdin and sends the audio data to audio_core's AudioRenderer API.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -1195,12 +1195,12 @@ Usage:  ffx audio play [--usage <usage>] [--buffer-size <buffer-size>] [--packet
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--usage</nobr> | purpose of the stream being used to render audio.Accepted values: BACKGROUND, MEDIA, SYSTEM-AGENT, COMMUNICATION, INTERRUPTION,ULTRASOUND. Default: MEDIA.
-| <nobr>--buffer-size</nobr> | buffer size (bytes) to allocate on device VMO.Used to send audio data from ffx tool to AudioRenderer.Defaults to size to hold 1 second of audio data.
-| <nobr>--packet-count</nobr> | how many packets to use when sending data to an AudioRenderer.Defaults to 4 packets.
+| <nobr>--usage</nobr> | purpose of the audio being played. Accepted values: ACCESSIBILITY (and A11Y), BACKGROUND, COMMUNICATION, INTERRUPTION, MEDIA, SYSTEM-AGENT, ULTRASOUND. Default: MEDIA.
+| <nobr>--buffer-size</nobr> | buffer size (bytes) to allocate on device VMO. Used to send audio data from ffx tool to AudioRenderer. Defaults to size to hold 1 second of audio data.
+| <nobr>--packet-count</nobr> | how many packets to use when sending data to an AudioRenderer. Defaults to 4 packets.
 | <nobr>--gain</nobr> | gain (decibels) for the renderer. Default: 0 dB
 | <nobr>--mute</nobr> | mute the renderer. Default: false
-| <nobr>--clock</nobr> | explicitly set the renderer's reference clock. By default,SetReferenceClock is not called, which leads to a flexible clock. Options include: 'flexible', 'monotonic', and 'custom,<rate adjustment>,<offset>' where rate adjustment and offset are integers. To set offset without rate adjustment, pass 0in place of rate adjustment.
+| <nobr>--clock</nobr> | explicitly set the renderer's reference clock. By default, SetReferenceClock is not called, which leads to a flexible clock. Options include: 'flexible', 'monotonic', and 'custom,<rate adjustment>,<offset>' where rate adjustment and offset are integers. To set offset without rate adjustment, pass 0 in place of rate adjustment.
 | <nobr>--file</nobr> | file in WAV format containing audio signal. If not specified,ffx command will read from stdin.
 
 
@@ -1220,7 +1220,7 @@ $ ffx audio play --file ~/path/to/sine.wav</pre>
 
 ### record {#ffx_audio_record}
 
-Records audio data from audio_core AudioCapturer API and outputs a WAV file to stdout.
+Records audio data from audio_core's AudioCapturer API and outputs a WAV file to stdout.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -1231,11 +1231,11 @@ Usage:  ffx audio record [--duration <duration>] --format <format> [--usage <usa
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--duration</nobr> | duration of output signal. Examples: 5ms or 3s. If not specified,press ENTER to stop recording.
+| <nobr>--duration</nobr> | duration of output signal. Examples: 5ms or 3s. If not specified, press ENTER to stop recording.
 | <nobr>--format</nobr> | output format (see 'ffx audio help' for more information).
-| <nobr>--usage</nobr> | purpose of the stream being recorded.Accepted values: BACKGROUND, FOREGROUND, SYSTEM-AGENT, COMMUNICATION, ULTRASOUND,or LOOPBACK. Default: COMMUNICATION.
-| <nobr>--buffer-size</nobr> | buffer size (bytes) to allocate on device VMO.Used to retrieve audio data from AudioCapturer.Defaults to size to hold 1 second of audio data.
-| <nobr>--clock</nobr> | explicitly set the capturer's reference clock. By default,SetReferenceClock is not called, which leads to a flexible clock. Options include: 'flexible', 'monotonic', and 'custom,<rate adjustment>,<offset>' where rate adjustment and offset are integers. To set offset without rate adjustment, pass 0in place of rate adjustment.
+| <nobr>--usage</nobr> | purpose of the stream being recorded. Accepted values: BACKGROUND, FOREGROUND, SYSTEM-AGENT, COMMUNICATION, ULTRASOUND, or LOOPBACK. Default: COMMUNICATION.
+| <nobr>--buffer-size</nobr> | buffer size (bytes) to allocate on device VMO. Used to retrieve audio data from AudioCapturer. Defaults to size to hold 1 second of audio data.
+| <nobr>--clock</nobr> | explicitly set the capturer's reference clock. By default, SetReferenceClock is not called, which leads to a flexible clock. Options include: 'flexible', 'monotonic', and 'custom,<rate adjustment>,<offset>' where rate adjustment and offset are integers. To set offset without rate adjustment, pass 0 in place of rate adjustment.
 | <nobr>--gain</nobr> | gain (decibels) for the capturer. Default: 0 dB
 | <nobr>--mute</nobr> | mute the capturer. Default: false
 
