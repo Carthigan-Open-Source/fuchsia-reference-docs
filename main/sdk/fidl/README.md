@@ -347,6 +347,10 @@
     <td> Generic Network Device interface.</td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.nfc/index">fuchsia.hardware.nfc</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.pci/index">fuchsia.hardware.pci</a></td>
     <td></td>
 </tr>

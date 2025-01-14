@@ -257,6 +257,9 @@ toc:
   - title: fuchsia.hardware.network.driver
     path: /reference/fidl/fuchsia.hardware.network.driver
     version_added: "HEAD"
+  - title: fuchsia.hardware.nfc
+    path: /reference/fidl/fuchsia.hardware.nfc
+    version_added: "HEAD"
   - title: fuchsia.hardware.pci
     path: /reference/fidl/fuchsia.hardware.pci
     version_added: "15"
