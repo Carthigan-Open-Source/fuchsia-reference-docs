@@ -136,7 +136,7 @@ device based on value passed for the loopback flag.</p>
 
 
 ## AudioCapturer {#AudioCapturer}
-*Defined in [fuchsia.media/audio_capturer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_capturer.fidl;l=271)*
+*Defined in [fuchsia.media/audio_capturer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_capturer.fidl;l=240)*
 <p>AudioCapturer</p>
 <p>An AudioCapturer is an interface returned from an fuchsia.media.Audio's
 CreateAudioCapturer method, which may be used by clients to capture audio
@@ -153,11 +153,11 @@ meaning that there are no pending capture regions (specified using CaptureAt)
 and that the system is not currently running in 'async' capture mode.</p>
 <p><strong>Buffers and memory management</strong></p>
 <p>Audio data is captured into a shared memory buffer (a VMO) supplied by the
-user to the AudioCapturer during the AddPayloadBuffer call.  Please note the
+user to the AudioCapturer during the AddPayloadBuffer call. Please note the
 following requirements related to the management of the payload buffer.</p>
 <ul>
 <li>The payload buffer must be supplied before any capture operation may
-start.  Any attempt to start capture (via either CaptureAt or
+start. Any attempt to start capture (via either CaptureAt or
 StartAsyncCapture) before a payload buffer has been established is an
 error.</li>
 <li>The payload buffer may not be changed while there are any capture
@@ -174,27 +174,27 @@ writable, mappable and transferable.</li>
 </ul>
 <p><strong>Synchronous vs. Asynchronous capture mode</strong></p>
 <p>The AudioCapturer interface can be used in one of two mutually exclusive
-modes: Synchronous and Asynchronous.  A description of each mode and their
+modes: Synchronous and Asynchronous. A description of each mode and their
 tradeoffs is given below.</p>
 <p><strong>Synchronous mode</strong></p>
-<p>By default, AudioCapturer instances are running in 'sync' mode.  They will
+<p>By default, AudioCapturer instances are running in 'sync' mode. They will
 only capture data when a user supplies at least one region to capture into
-using the CaptureAt method.  Regions supplied in this way will be filled in
+using the CaptureAt method. Regions supplied in this way will be filled in
 the order that they are received and returned to the client as StreamPackets
-via the return value of the CaptureAt method.  If an AudioCapturer instance
+via the return value of the CaptureAt method. If an AudioCapturer instance
 has data to capture, but no place to put it (because there are no more
 pending regions to fill), the next payload generated will indicate that their
 has been an overflow by setting the Discontinuity flag on the next produced
-StreamPacket.  Synchronous mode may not be used in conjunction with
-Asynchronous mode.  It is an error to attempt to call StartAsyncCapture while
+StreamPacket. Synchronous mode may not be used in conjunction with
+Asynchronous mode. It is an error to attempt to call StartAsyncCapture while
 the system still regions supplied by CaptureAt waiting to be filled.</p>
 <p>If a user has supplied regions to be filled by the AudioCapturer instance in
 the past, but wishes to reclaim those regions, they may do so using the
-DiscardAllPackets method.  Calling the DiscardAllPackets method will cause
+DiscardAllPackets method. Calling the DiscardAllPackets method will cause
 all pending regions to be returned, but with <code>NO_TIMESTAMP</code> as their
-StreamPacket's PTS.  See &quot;Timing and Overflows&quot;, below, for a discussion of
+StreamPacket's PTS. See &quot;Timing and Overflows&quot;, below, for a discussion of
 timestamps and discontinuity flags. After a DiscardAllPackets operation,
-an OnEndOfStream event will be produced.  While an AudioCapturer will never
+an OnEndOfStream event will be produced. While an AudioCapturer will never
 overwrite any region of the payload buffer after a completed region is
 returned, it may overwrite the unfilled portions of a partially filled
 buffer which has been returned as a result of a DiscardAllPackets operation.</p>
@@ -226,11 +226,11 @@ stopping.</li>
 </ul>
 <p><strong>Synchronizing with a StopAsyncCapture operation</strong></p>
 <p>Stopping asynchronous capture mode and returning to synchronous capture mode
-is an operation which takes time.  Aside from SetGain, users may not call any
+is an operation which takes time. Aside from SetGain, users may not call any
 other methods on the AudioCapturer interface after calling StopAsyncCapture
 (including calling StopAsyncCapture again) until after the stop operation has
-completed.  Because of this, it is important for users to be able to
-synchronize with the stop operation.  Two mechanisms are provided for doing
+completed. Because of this, it is important for users to be able to
+synchronize with the stop operation. Two mechanisms are provided for doing
 so.</p>
 <p>The first is to use StopAsyncCapture (not the NoReply variant). When the user's
 callback has been called, they can be certain that stop operation is complete
@@ -238,13 +238,13 @@ and that the AudioCapturer instance has returned to synchronous operation
 mode.</p>
 <p>The second way to determine that a stop operation has completed is to use the
 flags on the packets which get delivered via the user-supplied
-AudioCapturerCallback interface after calling StopAsyncCapture.  When
+AudioCapturerCallback interface after calling StopAsyncCapture. When
 asked to stop, any partially filled packet will be returned to the user, and
 the final packet returned will always have the end-of-stream flag (kFlagsEos)
-set on it to indicate that this is the final frame in the sequence.  If
+set on it to indicate that this is the final frame in the sequence. If
 there is no partially filled packet to return, the AudioCapturer will
 synthesize an empty packet with no timestamp, and offset/length set to zero,
-in order to deliver a packet with the end-of-stream flag set on it.  Once
+in order to deliver a packet with the end-of-stream flag set on it. Once
 users have seen the end-of-stream flag after calling stop, the AudioCapturer
 has finished the stop operation and returned to synchronous operating mode.</p>
 <p><strong>Timing and Overflows</strong></p>
@@ -254,17 +254,17 @@ given by the reference clock timeline. Note: this timestamp is actually a
 capture timestamp, not a presentation timestamp (it is more of a CTS than a
 PTS) and is meant to represent the underlying system's best estimate of the
 capture time of the first frame of audio, including all outboard and hardware
-introduced buffering delay.  As a result, all timestamps produced by an
+introduced buffering delay. As a result, all timestamps produced by an
 AudioCapturer should be expected to be in the past relative to 'now' on the
 stream's reference clock timeline.</p>
 <p>The one exception to the &quot;everything has an explicit timestamp&quot; rule is when
 discarding submitted regions while operating in synchronous mode. Discarded
 packets have no data in them, but FIDL demands that all pending
-method-return-value callbacks be executed.  Because of this, the regions will
+method-return-value callbacks be executed. Because of this, the regions will
 be returned to the user, but their timestamps will be set to
-<code>NO_TIMESTAMP</code>, and their payload sizes will be set to zero.  Any
+<code>NO_TIMESTAMP</code>, and their payload sizes will be set to zero. Any
 partially filled payload will have a valid timestamp, but a payload size
-smaller than originally requested.  The final discarded payload (if there
+smaller than originally requested. The final discarded payload (if there
 were any to discard) will be followed by an OnEndOfStream event.</p>
 <p>Two StreamPackets delivered by an AudioCapturer instance are 'continuous' if
 the first frame of audio contained in the second packet was captured exactly
@@ -286,13 +286,13 @@ discontinuous. After that, there are only two reasons that a StreamPacket
 will ever be discontinuous:</p>
 <ol>
 <li>The user is operating in synchronous mode and does not supply regions to
-be filled quickly enough.  If the next continuous frame of data has not
+be filled quickly enough. If the next continuous frame of data has not
 been captured by the time it needs to be purged from the source buffers,
 an overflow has occurred and the AudioCapturer will flag the next captured
 region as discontinuous.</li>
 <li>The user is operating in asynchronous mode and some internal error
 prevents the AudioCapturer instance from capturing the next frame of audio
-in a continuous fashion.  This might be high system load or a hardware
+in a continuous fashion. This might be high system load or a hardware
 error, but in general it is something which should never normally happen.
 In practice, however, if it does, the next produced packet will be flagged
 as being discontinuous.</li>
@@ -302,22 +302,22 @@ as being discontinuous.</li>
 user, and depending on the user's requirements, there are some advantages and
 disadvantages to each choice.</p>
 <p>Synchronous mode requires only a single Zircon channel under the hood and can
-achieve some small savings because of this.  In addition, the user has
-complete control over the buffer management.  Users specify exactly where
-audio will be captured to and in what order.  Because of this, if users do
+achieve some small savings because of this. In addition, the user has
+complete control over the buffer management. Users specify exactly where
+audio will be captured to and in what order. Because of this, if users do
 not need to always be capturing, it is simple to stop and restart the capture
-later (just by ceasing to supply packets, then resuming later on).  Payloads
+later (just by ceasing to supply packets, then resuming later on). Payloads
 do not need to be uniform in size either, clients may specify payloads of
 whatever granularity is appropriate.</p>
 <p>The primary downside of operating in synchronous mode is that two messages
-will need to be sent for every packet to be captured.  One to inform the
+will need to be sent for every packet to be captured. One to inform the
 AudioCapturer of the instance to capture into, and one to inform the user
-that the packet has been captured.  This may end up increasing overhead and
+that the packet has been captured. This may end up increasing overhead and
 potentially complicating client designs.</p>
 <p>Asynchronous mode has the advantage requiring only 1/2 of the messages,
 however, when operating in 'async' mode, AudioCapturer instances have no way
 of knowing if a user is processing the StreamPackets being sent in a timely
-fashion, and no way of automatically detecting an overflow condition.  Users
+fashion, and no way of automatically detecting an overflow condition. Users
 of 'async' mode should be careful to use a buffer large enough to ensure that
 they will be able to process their data before an AudioCapturer will be
 forced to overwrite it.</p>
@@ -567,7 +567,7 @@ invoked, otherwise the service will will close the connection.</p>
 
 ### SetPcmStreamType {#AudioCapturer.SetPcmStreamType}
 
-<p>Sets the stream type of the stream to be delivered.  Causes the source
+<p>Sets the stream type of the stream to be delivered. Causes the source
 material to be reformatted/resampled if needed in order to produce the
 requested stream type. Must be called before the payload buffer is
 established.</p>
@@ -617,9 +617,9 @@ this as the stream's reference clock, then rate-adjust it subsequently as needed
 
 ### SetUsage {#AudioCapturer.SetUsage}
 
-<p>Sets the usage of the capture stream.  This may be changed on the fly, but
-packets in flight may be affected by the new usage.  By default the
-Capturer is created with the FOREGROUND usage.</p>
+<p>Sets the usage of the capture stream. This may be changed on the fly, but packets in flight
+may be affected. By default, Capturers are created with the FOREGROUND usage.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -631,6 +631,27 @@ Capturer is created with the FOREGROUND usage.</p>
             <td><code>usage</code></td>
             <td>
                 <code><a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### SetUsage2 {#AudioCapturer.SetUsage2}
+
+<p>Sets the usage of the capture stream. This may be changed on the fly, but this may affect
+packets in flight. By default, Capturers are created with the FOREGROUND usage.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#AudioCapturer.SetUsage2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>usage</code></td>
+            <td>
+                <code><a class='link' href='#AudioCaptureUsage2'>AudioCaptureUsage2</a></code>
             </td>
         </tr>
 </table>
@@ -873,7 +894,7 @@ and thereafter with respect to the previously-reported status value.</p>
 </table>
 
 ## AudioCore {#AudioCore}
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=129)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=169)*
 
 
 ### BindUsageVolumeControl {#AudioCore.BindUsageVolumeControl}
@@ -1014,7 +1035,7 @@ can be created.</p>
 
 ### EnableDeviceSettings {#AudioCore.EnableDeviceSettings}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 15</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 15</span></div>
 
 
 
@@ -1102,9 +1123,9 @@ This is the same mapping as used by the VolumeControl from <code>BindUsageVolume
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>gain_db</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code>float32</code>
+                <code><a class='link' href='#AudioCore_GetDbFromVolume2_Result'>AudioCore_GetDbFromVolume2_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1182,9 +1203,9 @@ This is the same mapping as used by the VolumeControl from <code>BindUsageVolume
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>volume</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code>float32</code>
+                <code><a class='link' href='#AudioCore_GetVolumeFromDb2_Result'>AudioCore_GetVolumeFromDb2_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1216,6 +1237,7 @@ audio_core. The default behavior is 'NONE'.</p>
 ### SetCaptureUsageGain {#AudioCore.SetCaptureUsageGain}
 
 <p>Sets gain for this capture usage. By default, all capture usages are set to Unity (0 db).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -1227,6 +1249,32 @@ audio_core. The default behavior is 'NONE'.</p>
             <td><code>usage</code></td>
             <td>
                 <code><a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>gain_db</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr>
+</table>
+
+
+### SetCaptureUsageGain2 {#AudioCore.SetCaptureUsageGain2}
+
+<p>Sets gain for this capture usage. By default, all capture usages are set to Unity (0 db).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#AudioCore.SetCaptureUsageGain2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>usage</code></td>
+            <td>
+                <code><a class='link' href='#AudioCaptureUsage2'>AudioCaptureUsage2</a></code>
             </td>
         </tr>
         <tr>
@@ -2243,6 +2291,7 @@ this as the stream's reference clock, then rate-adjust it subsequently as needed
 
 <p>Sets the usage of the render stream. This method may not be called after
 <code>SetPcmStreamType</code> is called. The default usage is <code>MEDIA</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -4180,6 +4229,36 @@ events will eventually be disconnected.</p>
 
 &lt;EMPTY&gt;
 
+### AudioCore_GetDbFromVolume2_Response  {#AudioCore_GetDbFromVolume2_Response data-text="AudioCore_GetDbFromVolume2_Response"}
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=294)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="AudioCore_GetDbFromVolume2_Response.gain_db">
+            <td><code>gain_db</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### AudioCore_GetVolumeFromDb2_Response  {#AudioCore_GetVolumeFromDb2_Response data-text="AudioCore_GetVolumeFromDb2_Response"}
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=273)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="AudioCore_GetVolumeFromDb2_Response.volume">
+            <td><code>volume</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### AudioDeviceInfo  {#AudioDeviceInfo data-text="AudioDeviceInfo"}
 *Defined in [fuchsia.media/audio_device_enumerator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_device_enumerator.fidl;l=19)*
 
@@ -5122,7 +5201,7 @@ Type: <code>uint32</code>
 ### AudioCaptureUsage [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioCaptureUsage data-text="AudioCaptureUsage"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=74)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=75)*
 <p>Usages annotating the purpose of the stream being used to capture audio. The
 AudioCaptureUsage is used by audio policy to dictate how audio streams
 interact with each other.</p>
@@ -5160,6 +5239,50 @@ Examples: Assistant, Siri, Alexa</p>
             <td><code>3</code></td>
             <td><p>Stream is intended to be used for some form of real time user to user
 communication. Voice/Video chat should use this.</p>
+</td>
+        </tr>
+</table>
+
+### AudioCaptureUsage2 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioCaptureUsage2 data-text="AudioCaptureUsage2"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=103)*
+<p>Usages annotating the purpose of the stream being used to capture audio. The
+AudioCaptureUsage is used by audio policy to dictate how audio streams
+interact with each other.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="AudioCaptureUsage2.BACKGROUND">
+<td><h3 id="AudioCaptureUsage2.BACKGROUND" class="add-link hide-from-toc">BACKGROUND</h3></td>
+            <td><code>0</code></td>
+            <td><p>Stream is used to capture audio while in the background. These streams may be active at
+any the time and are considered privileged.
+Example: Listening for Hotwords</p>
+</td>
+        </tr>
+        <tr id="AudioCaptureUsage2.FOREGROUND">
+<td><h3 id="AudioCaptureUsage2.FOREGROUND" class="add-link hide-from-toc">FOREGROUND</h3></td>
+            <td><code>1</code></td>
+            <td><p>Stream is intended to be used for normal capture functionality. Streams that are used for
+audio capture while the stream creator is in the foreground should use this.
+Example: Voice Recorder</p>
+</td>
+        </tr>
+        <tr id="AudioCaptureUsage2.SYSTEM_AGENT">
+<td><h3 id="AudioCaptureUsage2.SYSTEM_AGENT" class="add-link hide-from-toc">SYSTEM_AGENT</h3></td>
+            <td><code>2</code></td>
+            <td><p>Stream is for interaction with a system agent. This should only be used once a user has
+signalled their intent to have the interaction with an interested party.
+Examples: Assistant, Siri, Alexa</p>
+</td>
+        </tr>
+        <tr id="AudioCaptureUsage2.COMMUNICATION">
+<td><h3 id="AudioCaptureUsage2.COMMUNICATION" class="add-link hide-from-toc">COMMUNICATION</h3></td>
+            <td><code>3</code></td>
+            <td><p>Stream is intended to be used for some form of real time user to user communication.
+Voice/Video chat should use this.</p>
 </td>
         </tr>
 </table>
@@ -5244,7 +5367,8 @@ Type: <code>uint32</code>
 ### AudioOutputRoutingPolicy [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioOutputRoutingPolicy data-text="AudioOutputRoutingPolicy"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=280)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=330)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5334,7 +5458,7 @@ communication. Voice/Video chat should use this.</p>
         </tr>
 </table>
 
-### AudioRenderUsage2 [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioRenderUsage2 data-text="AudioRenderUsage2"}
+### AudioRenderUsage2 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioRenderUsage2 data-text="AudioRenderUsage2"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=42)*
@@ -5425,11 +5549,11 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### Behavior [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Behavior data-text="Behavior"}
+### Behavior [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Behavior data-text="Behavior"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=105)*
-<p>The behaviors applied to streams when multiple are active.</p>
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=145)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6327,7 +6451,17 @@ input device.</p>
             <td>
                 <code><a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a></code>
             </td>
-            <td></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="InputAudioCapturerConfiguration.usage2">
+<td><h3 id="InputAudioCapturerConfiguration.usage2" class="add-link hide-from-toc">2</h3></td>
+            <td><code>usage2</code></td>
+            <td>
+                <code><a class='link' href='#AudioCaptureUsage2'>AudioCaptureUsage2</a></code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
         </tr>
 </table>
 
@@ -7159,7 +7293,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### AudioCapturerConfiguration [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioCapturerConfiguration data-text="AudioCapturerConfiguration"}
-*Defined in [fuchsia.media/audio_capturer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_capturer.fidl;l=20)*
+*Defined in [fuchsia.media/audio_capturer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_capturer.fidl;l=24)*
 <p>Configuration for an audio Capturer.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -7231,6 +7365,50 @@ mute the volume of all streams with this usage.</p>
             <td><code>place_holder</code></td>
             <td>
                 <code><a class='link' href='#Void'>Void</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### AudioCore_GetDbFromVolume2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioCore_GetDbFromVolume2_Result data-text="AudioCore_GetDbFromVolume2_Result"}
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=294)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="AudioCore_GetDbFromVolume2_Result.response">
+<td><h3 id="AudioCore_GetDbFromVolume2_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AudioCore_GetDbFromVolume2_Response'>AudioCore_GetDbFromVolume2_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="AudioCore_GetDbFromVolume2_Result.framework_err">
+<td><h3 id="AudioCore_GetDbFromVolume2_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### AudioCore_GetVolumeFromDb2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioCore_GetVolumeFromDb2_Result data-text="AudioCore_GetVolumeFromDb2_Result"}
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=273)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="AudioCore_GetVolumeFromDb2_Result.response">
+<td><h3 id="AudioCore_GetVolumeFromDb2_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AudioCore_GetVolumeFromDb2_Response'>AudioCore_GetVolumeFromDb2_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="AudioCore_GetVolumeFromDb2_Result.framework_err">
+<td><h3 id="AudioCore_GetVolumeFromDb2_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
@@ -7436,7 +7614,7 @@ formats.</p>
 </table>
 
 ### Usage [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Usage data-text="Usage"}
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=117)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=157)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Usage.render_usage">
@@ -7457,8 +7635,8 @@ formats.</p>
         </tr>
 </table>
 
-### Usage2 [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Usage2 data-text="Usage2"}
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=123)*
+### Usage2 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Usage2 data-text="Usage2"}
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=163)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -7474,7 +7652,7 @@ formats.</p>
 <td><h3 id="Usage2.capture_usage" class="add-link hide-from-toc">2</h3></td>
             <td><code>capture_usage</code></td>
             <td>
-                <code><a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a></code>
+                <code><a class='link' href='#AudioCaptureUsage2'>AudioCaptureUsage2</a></code>
             </td>
             <td></td>
         </tr>
@@ -7767,8 +7945,17 @@ Type: <code>uint32</code>
                     <td><code>String</code></td>
             <td></td>
         </tr>
+        <tr id="CAPTURE_USAGE2_COUNT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=124">CAPTURE_USAGE2_COUNT</a></td>
+                <td>
+                    <code>4</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
         <tr id="CAPTURE_USAGE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=96">CAPTURE_USAGE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=97">CAPTURE_USAGE_COUNT</a></td>
                 <td>
                     <code>4</code>
                 </td>
@@ -7855,13 +8042,13 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="MAX_USAGE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=102">MAX_USAGE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=130">MAX_USAGE_COUNT</a></td>
                 <td>
                     <code>8</code>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>A reasonable upper-bound for the maximum number of render or capture usages. Use this value in
-FIDL APIs (e.g. for max vector size), instead of RENDER_USAGE2_COUNT or CAPTURE_USAGE_COUNT
+FIDL APIs (e.g. for max vector size), instead of RENDER_USAGE2_COUNT or CAPTURE_USAGE2_COUNT
 directly. This way, an increase in these consts will not cause an ABI-breaking change.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>

@@ -587,7 +587,7 @@ read valid data from the device.</p>
 <td><h3 id="StandardCapturerConfig.usage" class="add-link hide-from-toc">1</h3></td>
             <td><code>usage</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioCaptureUsage'>AudioCaptureUsage</a></code>
+                <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioCaptureUsage2'>AudioCaptureUsage2</a></code>
             </td>
             <td><p>The usage of the audio stream.</p>
 <p>Required.</p>
