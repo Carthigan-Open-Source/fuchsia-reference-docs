@@ -345,7 +345,7 @@ remain open until the <a class='link' href='#Context'>Context</a> is destroyed.<
 
 
 ## Frame {#Frame}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=155)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=163)*
 
 
 ### AddBeforeLoadJavaScript {#Frame.AddBeforeLoadJavaScript}
@@ -1174,7 +1174,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
 
 
 ## MessagePort {#MessagePort}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=531)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=539)*
 <p>Represents one end of an HTML5 MessageChannel. Can be used to send and exchange Messages with
 the peered MessagePort in the Frame's script context. The port is destroyed when either end of
 the MessagePort channel is torn down.</p>
@@ -1421,7 +1421,7 @@ received. The returned <a class='link' href='#NavigationDecision'>NavigationDeci
 </table>
 
 ## PopupFrameCreationListener {#PopupFrameCreationListener}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=561)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=569)*
 
 
 ### OnPopupFrameCreated {#PopupFrameCreationListener.OnPopupFrameCreated}
@@ -1474,17 +1474,17 @@ the acknowledgement callback is invoked.</p>
 </table>
 
 ### Frame_AddBeforeLoadJavaScript_Response  {#Frame_AddBeforeLoadJavaScript_Response data-text="Frame_AddBeforeLoadJavaScript_Response"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=272)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=280)*
 
 &lt;EMPTY&gt;
 
 ### Frame_ExecuteJavaScriptNoResult_Response  {#Frame_ExecuteJavaScriptNoResult_Response data-text="Frame_ExecuteJavaScriptNoResult_Response"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=249)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=257)*
 
 &lt;EMPTY&gt;
 
 ### Frame_ExecuteJavaScript_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Frame_ExecuteJavaScript_Response data-text="Frame_ExecuteJavaScript_Response"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=240)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=248)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1499,12 +1499,12 @@ the acknowledgement callback is invoked.</p>
 </table>
 
 ### Frame_PostMessage_Response  {#Frame_PostMessage_Response data-text="Frame_PostMessage_Response"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=296)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=304)*
 
 &lt;EMPTY&gt;
 
 ### MessagePort_PostMessage_Response  {#MessagePort_PostMessage_Response data-text="MessagePort_PostMessage_Response"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=541)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=549)*
 
 &lt;EMPTY&gt;
 
@@ -2271,7 +2271,7 @@ If set and such filtering is not supported, the <a class='link' href='#Frame'>Fr
 ### CreateView2Args [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateView2Args data-text="CreateView2Args"}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=579)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=587)*
 <p>Args for Frame.CreateView2(), see above.</p>
 
 <table>
@@ -2331,7 +2331,7 @@ densely packed, so the stride is always <code>4 * width</code> and the total siz
 ### FrameCloseRequest  {#FrameCloseRequest data-text="FrameCloseRequest"}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=503)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=511)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2362,6 +2362,7 @@ densely packed, so the stride is always <code>4 * width</code> and the total siz
             <td><p>The <a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderUsage'>AudioRenderUsage</a> to set for every <a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderer'>AudioRenderer</a>
 instance created by the <a class='link' href='#Frame'>Frame</a>. If not set, the usage is <code>COMMUNICATION</code> for WebRTC
 streams and <code>MEDIA</code> for all other streams.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 </td>
         </tr>
         <tr id="FrameMediaSettings.audio_consumer_session_id">
@@ -2372,6 +2373,18 @@ streams and <code>MEDIA</code> for all other streams.</p>
             </td>
             <td><p>When set, enables usage of <a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioConsumer'>AudioConsumer</a> for audio playback. In that
 case the specified value is passed to <a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#SessionAudioConsumerFactory'>SessionAudioConsumerFactory</a>.</p>
+</td>
+        </tr>
+        <tr id="FrameMediaSettings.renderer_usage2">
+<td><h3 id="FrameMediaSettings.renderer_usage2" class="add-link hide-from-toc">3</h3></td>
+            <td><code>renderer_usage2</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderUsage2'>AudioRenderUsage2</a></code>
+            </td>
+            <td><p>The <a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderUsage2'>AudioRenderUsage2</a> to set for every <a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderer'>AudioRenderer</a>
+instance created by the <a class='link' href='#Frame'>Frame</a>. If not set, the usage is <code>COMMUNICATION</code> for WebRTC
+streams and <code>MEDIA</code> for all other streams.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -2559,7 +2572,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 ### PopupFrameCreationInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PopupFrameCreationInfo data-text="PopupFrameCreationInfo"}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=552)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=560)*
 <p>Specifies additional information about a newly created popup frame.</p>
 
 <table>
@@ -2861,7 +2874,7 @@ Requests are allowed by default.</p>
 ### WebMessage [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WebMessage data-text="WebMessage"}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=509)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=517)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2920,7 +2933,7 @@ Requests are allowed by default.</p>
 </table>
 
 ### Frame_AddBeforeLoadJavaScript_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Frame_AddBeforeLoadJavaScript_Result data-text="Frame_AddBeforeLoadJavaScript_Result"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=272)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=280)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Frame_AddBeforeLoadJavaScript_Result.response">
@@ -2942,7 +2955,7 @@ Requests are allowed by default.</p>
 </table>
 
 ### Frame_ExecuteJavaScriptNoResult_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Frame_ExecuteJavaScriptNoResult_Result data-text="Frame_ExecuteJavaScriptNoResult_Result"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=249)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=257)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Frame_ExecuteJavaScriptNoResult_Result.response">
@@ -2964,7 +2977,7 @@ Requests are allowed by default.</p>
 </table>
 
 ### Frame_ExecuteJavaScript_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Frame_ExecuteJavaScript_Result data-text="Frame_ExecuteJavaScript_Result"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=240)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=248)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Frame_ExecuteJavaScript_Result.response">
@@ -2986,7 +2999,7 @@ Requests are allowed by default.</p>
 </table>
 
 ### Frame_PostMessage_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Frame_PostMessage_Result data-text="Frame_PostMessage_Result"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=296)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=304)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Frame_PostMessage_Result.response">
@@ -3008,7 +3021,7 @@ Requests are allowed by default.</p>
 </table>
 
 ### IncomingTransferable [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#IncomingTransferable data-text="IncomingTransferable"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=524)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=532)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="IncomingTransferable.message_port">
@@ -3022,7 +3035,7 @@ Requests are allowed by default.</p>
 </table>
 
 ### MessagePort_PostMessage_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MessagePort_PostMessage_Result data-text="MessagePort_PostMessage_Result"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=541)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=549)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="MessagePort_PostMessage_Result.response">
@@ -3092,7 +3105,7 @@ Requests are allowed by default.</p>
 </table>
 
 ### OutgoingTransferable [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#OutgoingTransferable data-text="OutgoingTransferable"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=520)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=528)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="OutgoingTransferable.message_port">
@@ -3335,7 +3348,7 @@ Type: <code>uint64</code>
 ### NavigationEventListenerFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NavigationEventListenerFlags data-text="NavigationEventListenerFlags"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=573)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=581)*
 <p>Flags clients can set when connecting a <a class='link' href='#NavigationEventListener'>NavigationEventListener</a> to indicates interest in
 optional features.</p>
 

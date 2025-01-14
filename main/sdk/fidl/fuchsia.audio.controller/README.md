@@ -438,7 +438,7 @@ processing enabled.</p>
 ### Player_Play_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Player_Play_Response data-text="Player_Play_Response"}
 
 
-*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=77)*
+*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=71)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -617,7 +617,7 @@ provided by the capturer is used.</p>
 <td><h3 id="StandardRendererConfig.usage" class="add-link hide-from-toc">1</h3></td>
             <td><code>usage</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderUsage'>AudioRenderUsage</a></code>
+                <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderUsage2'>AudioRenderUsage2</a></code>
             </td>
             <td><p>The usage of the audio stream.</p>
 <p>One of 'usage' or 'usage2' is required.</p>
@@ -644,22 +644,12 @@ provided by the renderer is used.</p>
 <p>Optional. If not specified, defaults to four packets.</p>
 </td>
         </tr>
-        <tr id="StandardRendererConfig.usage2">
-<td><h3 id="StandardRendererConfig.usage2" class="add-link hide-from-toc">4</h3></td>
-            <td><code>usage2</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderUsage2'>AudioRenderUsage2</a></code>
-            </td>
-            <td><p>The usage of the audio stream.</p>
-<p>One of 'usage' or 'usage2' is required.</p>
-</td>
-        </tr>
 </table>
 
 ### UltrasoundRendererConfig  {#UltrasoundRendererConfig data-text="UltrasoundRendererConfig"}
 
 
-*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=55)*
+*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=49)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -817,7 +807,7 @@ monotonic clock.</p>
 </table>
 
 ### Player_Play_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Player_Play_Result data-text="Player_Play_Result"}
-*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=77)*
+*Defined in [fuchsia.audio.controller/play.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.controller/play.fidl;l=71)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Player_Play_Result.response">

@@ -1191,7 +1191,7 @@ This is the same mapping as used by the VolumeControl from <code>BindUsageVolume
 
 ### LoadDefaults {#AudioCore.LoadDefaults}
 
-<p>Re-loads the platform policy configuration.  Falls back to a default config if the platform
+<p>Re-loads the platform policy configuration. Falls back to a default config if the platform
 does not provide a config.</p>
 
 
@@ -1204,7 +1204,7 @@ does not provide a config.</p>
 ### ResetInteractions {#AudioCore.ResetInteractions}
 
 <p>Re-initializes the set of rules that are currently governing the interaction of streams in
-audio_core.  The default behavior is 'NONE'.</p>
+audio_core. The default behavior is 'NONE'.</p>
 
 
 
@@ -1215,8 +1215,7 @@ audio_core.  The default behavior is 'NONE'.</p>
 
 ### SetCaptureUsageGain {#AudioCore.SetCaptureUsageGain}
 
-<p>Sets the Usage gain applied to Capturers. By default, the gain for all
-capture usages is set to Unity (0 db).</p>
+<p>Sets gain for this capture usage. By default, all capture usages are set to Unity (0 db).</p>
 
 
 
@@ -1241,7 +1240,7 @@ capture usages is set to Unity (0 db).</p>
 
 ### SetInteraction {#AudioCore.SetInteraction}
 
-<p>Sets how audio_core handles interactions of multiple active streams simultaneously.  If
+<p>Sets how audio_core handles interactions of multiple active streams simultaneously. If
 streams of Usage <code>active</code> are processing audio, and streams of Usage <code>affected</code> are as well,
 the Behavior specified will be applied to the streams of Usage <code>affected</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
@@ -1275,7 +1274,7 @@ the Behavior specified will be applied to the streams of Usage <code>affected</c
 
 ### SetInteraction2 {#AudioCore.SetInteraction2}
 
-<p>Sets how audio_core handles interactions of multiple active streams simultaneously.  If
+<p>Sets how audio_core handles interactions of multiple active streams simultaneously. If
 streams of Usage <code>active</code> are processing audio, and streams of Usage <code>affected</code> are as well,
 the Behavior specified will be applied to the streams of Usage <code>affected</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
@@ -1309,8 +1308,7 @@ the Behavior specified will be applied to the streams of Usage <code>affected</c
 
 ### SetRenderUsageGain {#AudioCore.SetRenderUsageGain}
 
-<p>Sets the Usage gain applied to Renderers. By default, the gain for all
-render usages is set to Unity (0 db).</p>
+<p>Sets the gain for this render usage. By default, all render usages are set to Unity (0 db).</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
@@ -1336,8 +1334,7 @@ render usages is set to Unity (0 db).</p>
 
 ### SetRenderUsageGain2 {#AudioCore.SetRenderUsageGain2}
 
-<p>Sets the Usage gain applied to Renderers. By default, the gain for all
-render usages is set to Unity (0 db).</p>
+<p>Sets the gain for this render usage. By default, all render usages are set to Unity (0 db).</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
@@ -5135,7 +5132,7 @@ interact with each other.</p>
         <tr id="AudioCaptureUsage.BACKGROUND">
 <td><h3 id="AudioCaptureUsage.BACKGROUND" class="add-link hide-from-toc">BACKGROUND</h3></td>
             <td><code>0</code></td>
-            <td><p>Stream is used to capture audio while in the background.  These streams
+            <td><p>Stream is used to capture audio while in the background. These streams
 may be active at any the time and are considered privileged.
 Example: Listening for Hotwords</p>
 </td>
@@ -5152,7 +5149,7 @@ Example: Voice Recorder</p>
         <tr id="AudioCaptureUsage.SYSTEM_AGENT">
 <td><h3 id="AudioCaptureUsage.SYSTEM_AGENT" class="add-link hide-from-toc">SYSTEM_AGENT</h3></td>
             <td><code>2</code></td>
-            <td><p>Stream is for interaction with a system agent.  This should only be used
+            <td><p>Stream is for interaction with a system agent. This should only be used
 once a user has signalled their intent to have the interaction with an
 interested party.
 Examples: Assistant, Siri, Alexa</p>
@@ -5247,7 +5244,7 @@ Type: <code>uint32</code>
 ### AudioOutputRoutingPolicy [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioOutputRoutingPolicy data-text="AudioOutputRoutingPolicy"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=283)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=280)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5293,7 +5290,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=13)*
 <p>Usage annotating the purpose of the stream being used to render audio.
-An AudioRenderer's usage cannot be changed after creation.  The
+An AudioRenderer's usage cannot be changed after creation. The
 AudioRenderUsage is used by audio policy to dictate how audio streams
 interact with each other.</p>
 
@@ -5324,7 +5321,7 @@ this.</p>
         <tr id="AudioRenderUsage.SYSTEM_AGENT">
 <td><h3 id="AudioRenderUsage.SYSTEM_AGENT" class="add-link hide-from-toc">SYSTEM_AGENT</h3></td>
             <td><code>3</code></td>
-            <td><p>Stream is for interaction with a system agent.  This should be used
+            <td><p>Stream is for interaction with a system agent. This should be used
 in response to a user initiated trigger.</p>
 </td>
         </tr>
@@ -5374,7 +5371,7 @@ this.</p>
         <tr id="AudioRenderUsage2.SYSTEM_AGENT">
 <td><h3 id="AudioRenderUsage2.SYSTEM_AGENT" class="add-link hide-from-toc">SYSTEM_AGENT</h3></td>
             <td><code>3</code></td>
-            <td><p>Stream is for interaction with a system agent.  This should be used
+            <td><p>Stream is for interaction with a system agent. This should be used
 in response to a user initiated trigger.</p>
 </td>
         </tr>
@@ -7864,7 +7861,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>A reasonable upper-bound for the maximum number of render or capture usages. Use this value in
-FIDL APIs (e.g. for max vector size), instead of RENDER_USAGE_COUNT or CAPTURE_USAGE_COUNT
+FIDL APIs (e.g. for max vector size), instead of RENDER_USAGE2_COUNT or CAPTURE_USAGE_COUNT
 directly. This way, an increase in these consts will not cause an ABI-breaking change.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
