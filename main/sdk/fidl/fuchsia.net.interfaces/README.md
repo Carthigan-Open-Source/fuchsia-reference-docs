@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## State {#State}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=163)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=166)*
 <p>Network interface state inspection and observation.</p>
 
 
@@ -47,7 +47,7 @@ to enqueue an event.</li>
 
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=200)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=203)*
 <p>Observer protocol for changes to network interfaces (addition, deletion, and
 interface property changes).</p>
 
@@ -291,7 +291,7 @@ the same <code>Address.addr</code> value.</p>
 ### WatcherOptions  {#WatcherOptions data-text="WatcherOptions"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=175)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=178)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -348,7 +348,7 @@ all addresses are returned.</p>
 </table>
 
 ### Event [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Event data-text="Event"}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=221)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=224)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Event.existing">
@@ -427,6 +427,16 @@ sent.</p>
             <td><p>The interface's network device port class.</p>
 </td>
         </tr>
+        <tr id="PortClass.blackhole">
+<td><h3 id="PortClass.blackhole" class="add-link hide-from-toc">3</h3></td>
+            <td><code>blackhole</code></td>
+            <td>
+                <code><a class='link' href='#Empty'>Empty</a></code>
+            </td>
+            <td><p>The interface is a blackhole interface.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### PreferredLifetimeInfo [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PreferredLifetimeInfo data-text="PreferredLifetimeInfo"}
@@ -481,7 +491,7 @@ extended.</p>
 ### AddressPropertiesInterest [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AddressPropertiesInterest data-text="AddressPropertiesInterest"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=180)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=183)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
