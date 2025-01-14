@@ -17,6 +17,7 @@
 
 <p>Notifies the client whenever there is a change in the set of active AudioCaptureUsages.
 It returns immediately the first time that it is called.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -37,10 +38,36 @@ It returns immediately the first time that it is called.</p>
         </tr>
 </table>
 
+### WatchCaptureActivity2 {#ActivityReporter.WatchCaptureActivity2}
+
+<p>Notifies the client whenever there is a change in the set of active AudioCaptureUsages.
+It returns immediately the first time that it is called.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#ActivityReporter.WatchCaptureActivity2_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#ActivityReporter.WatchCaptureActivity2_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ActivityReporter_WatchCaptureActivity2_Result'>ActivityReporter_WatchCaptureActivity2_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### WatchRenderActivity {#ActivityReporter.WatchRenderActivity}
 
 <p>Notifies the client whenever there is a change in the set of active AudioRenderUsages.
 It returns immediately the first time that it is called.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -79,9 +106,9 @@ It returns immediately the first time that it is called.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>active_usages</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#AudioRenderUsage2'>AudioRenderUsage2</a>&gt;:8</code>
+                <code><a class='link' href='#ActivityReporter_WatchRenderActivity2_Result'>ActivityReporter_WatchRenderActivity2_Result</a></code>
             </td>
         </tr>
 </table>
@@ -4040,13 +4067,13 @@ an id at runtime.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>usage2</code></td>
+            <td><code>usage</code></td>
             <td>
                 <code><a class='link' href='#Usage2'>Usage2</a></code>
             </td>
         </tr>
         <tr>
-            <td><code>usage_watcher2</code></td>
+            <td><code>usage_watcher</code></td>
             <td>
                 <code>client_end:<a class='link' href='#UsageWatcher2'>UsageWatcher2</a></code>
             </td>
@@ -4099,7 +4126,7 @@ events will eventually be disconnected.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
-### OnStateChanged2 {#UsageWatcher2.OnStateChanged2}
+### OnStateChanged {#UsageWatcher2.OnStateChanged}
 
 <p>Called on first connection and whenever the watched usage changes. The provided
 usage will always be the bound usage; it is provided so that an implementation of
@@ -4109,12 +4136,12 @@ events will eventually be disconnected.</p>
 
 
 
-#### Request {#UsageWatcher2.OnStateChanged2_Request}
+#### Request {#UsageWatcher2.OnStateChanged_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>usage2</code></td>
+            <td><code>usage</code></td>
             <td>
                 <code><a class='link' href='#Usage2'>Usage2</a></code>
             </td>
@@ -4128,7 +4155,7 @@ events will eventually be disconnected.</p>
 </table>
 
 
-#### Response {#UsageWatcher2.OnStateChanged2_Response}
+#### Response {#UsageWatcher2.OnStateChanged_Response}
 
 &lt;EMPTY&gt;
 
@@ -4218,6 +4245,36 @@ events will eventually be disconnected.</p>
 <p>Raw AAC access units.</p>
 
 &lt;EMPTY&gt;
+
+### ActivityReporter_WatchCaptureActivity2_Response  {#ActivityReporter_WatchCaptureActivity2_Response data-text="ActivityReporter_WatchCaptureActivity2_Response"}
+*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=36)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="ActivityReporter_WatchCaptureActivity2_Response.active_usages">
+            <td><code>active_usages</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#AudioCaptureUsage2'>AudioCaptureUsage2</a>&gt;:8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ActivityReporter_WatchRenderActivity2_Response  {#ActivityReporter_WatchRenderActivity2_Response data-text="ActivityReporter_WatchRenderActivity2_Response"}
+*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=22)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="ActivityReporter_WatchRenderActivity2_Response.active_usages">
+            <td><code>active_usages</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#AudioRenderUsage2'>AudioRenderUsage2</a>&gt;:8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### AudioCompressedFormatAac  {#AudioCompressedFormatAac data-text="AudioCompressedFormatAac"}
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=101)*
@@ -7287,6 +7344,50 @@ mute the volume of all streams with this usage.</p>
             <td><code>adts</code></td>
             <td>
                 <code><a class='link' href='#AacTransportAdts'>AacTransportAdts</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### ActivityReporter_WatchCaptureActivity2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ActivityReporter_WatchCaptureActivity2_Result data-text="ActivityReporter_WatchCaptureActivity2_Result"}
+*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=36)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ActivityReporter_WatchCaptureActivity2_Result.response">
+<td><h3 id="ActivityReporter_WatchCaptureActivity2_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ActivityReporter_WatchCaptureActivity2_Response'>ActivityReporter_WatchCaptureActivity2_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ActivityReporter_WatchCaptureActivity2_Result.framework_err">
+<td><h3 id="ActivityReporter_WatchCaptureActivity2_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### ActivityReporter_WatchRenderActivity2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ActivityReporter_WatchRenderActivity2_Result data-text="ActivityReporter_WatchRenderActivity2_Result"}
+*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=22)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ActivityReporter_WatchRenderActivity2_Result.response">
+<td><h3 id="ActivityReporter_WatchRenderActivity2_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ActivityReporter_WatchRenderActivity2_Response'>ActivityReporter_WatchRenderActivity2_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ActivityReporter_WatchRenderActivity2_Result.framework_err">
+<td><h3 id="ActivityReporter_WatchRenderActivity2_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
