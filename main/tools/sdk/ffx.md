@@ -16114,7 +16114,7 @@ Usage:  ffx setui audio [-t <stream>] [-s <source>] [-l <level>] [-v <volume-mut
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>-t, --stream</nobr> | which stream should be modified. Valid options are background, media, interruption, system_agent, and communication
+| <nobr>-t, --stream</nobr> | which stream should be modified. Valid options are background, media, interruption, system_agent, communication and accessibility.
 | <nobr>-s, --source</nobr> | which source is changing the stream. Valid options are user, system, and system_with_feedback
 | <nobr>-l, --level</nobr> | the volume level specified as a float in the range \[0, 1]
 | <nobr>-v, --volume-muted</nobr> | whether or not the volume is muted
