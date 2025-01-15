@@ -175,7 +175,7 @@ each batch in order to continue receiving future messages.</p>
 <p>Send this socket to be drained.</p>
 <p>See <a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/system/ulib/syslog/include/lib/syslog/wire_format.h">wire_format.h</a>
 for what is expected to be received over the socket.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 26</span></div>
 
 
 

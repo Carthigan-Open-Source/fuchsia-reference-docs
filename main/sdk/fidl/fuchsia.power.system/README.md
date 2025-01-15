@@ -48,7 +48,7 @@ in a specific state, an opportunistic dependency can be created on
 dependent power elements will power down first. Ideally, this forces the
 entire system into a configuration with a lower power consumption as the
 power level of <code>ExecutionState</code> decreases.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 ## **PROTOCOLS**
@@ -62,7 +62,7 @@ platform. The hardware platform consists of the components required to
 execute code on the device. This typically includes the CPU, memory,
 operating system, and other components required for these components to
 function (clock trees, power domains, etc.).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 ### AcquireWakeLease {#ActivityGovernor.AcquireWakeLease}
@@ -70,7 +70,7 @@ function (clock trees, power domains, etc.).</p>
 <p>Creates a lease that blocks suspension of the hardware platform.</p>
 <p>The hardware platform will not suspend as long as a valid
 <a class='link' href='#LeaseToken'>LeaseToken</a> exists.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -506,7 +506,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=71)*
 <p>Errors returned by <code>ActivityGovernor/AcquireWakeLease</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1024,7 +1024,7 @@ dependencies.</p>
                     <code>64</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
 </table>
@@ -1037,7 +1037,7 @@ dependencies.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=64">LeaseToken</a></td>
             <td>
                 <code>zx/Handle</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
 </table>

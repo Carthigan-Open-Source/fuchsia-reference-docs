@@ -91,7 +91,7 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
 <p>Sets audio settings. Any field not explicitly set in the table performs a
 no-op, and will not make any changes.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 
@@ -124,7 +124,7 @@ no-op, and will not make any changes.</p>
 
 <p>Sets audio settings. Only table fields that are set will lead to any changes; otherwise
 existing settings are unchanged.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -159,7 +159,7 @@ existing settings are unchanged.</p>
 subsequent calls return when the value changes.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 
@@ -185,7 +185,7 @@ will be closed.</p>
 <p>Gets the current [AudioSettings2]. Returns immediately on first call;
 subsequent calls return when the value changes.</p>
 <p>If this call fails, it is considered a fatal error and the channel will be closed.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -1586,7 +1586,7 @@ that explains what is happening visually while there is no dialogue.</p>
 
 
 *Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=111)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1606,7 +1606,7 @@ There should only be one AudioStreamSettings for each fuchsia.media.AudioRenderU
 
 
 *Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=121)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1626,7 +1626,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage2.</p>
 
 
 *Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=83)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1664,7 +1664,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage2.</p>
 
 
 *Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=96)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>

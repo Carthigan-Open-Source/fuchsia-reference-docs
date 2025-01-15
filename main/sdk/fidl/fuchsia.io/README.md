@@ -130,7 +130,7 @@ to acquire the given type of lock.</li>
 
 ### Clone {#Directory.Clone}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -245,7 +245,7 @@ on the successfully created node.</p>
 ### DeprecatedClone {#Directory.DeprecatedClone}
 
 <p>DEPRECATED - Use <code>fuchsia.unknown/Cloneable.Clone</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span>  <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span>  <span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -1446,7 +1446,7 @@ to acquire the given type of lock.</li>
 
 ### Clone {#File.Clone}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -1495,7 +1495,7 @@ status.</p>
 ### DeprecatedClone {#File.DeprecatedClone}
 
 <p>DEPRECATED - Use <code>fuchsia.unknown/Cloneable.Clone</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span>  <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span>  <span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -2630,7 +2630,7 @@ because <code>LinkInto</code> will not prevent the source from being renamed or 
 
 ### Clone {#Node.Clone}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -2679,7 +2679,7 @@ status.</p>
 ### DeprecatedClone {#Node.DeprecatedClone}
 
 <p>DEPRECATED - Use <code>fuchsia.unknown/Cloneable.Clone</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span>  <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span>  <span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -3354,7 +3354,7 @@ read access without actually read anything, and return an empty
 
 ### Clone {#Symlink.Clone}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -3403,7 +3403,7 @@ status.</p>
 ### DeprecatedClone {#Symlink.DeprecatedClone}
 
 <p>DEPRECATED - Use <code>fuchsia.unknown/Cloneable.Clone</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span>  <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span>  <span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 

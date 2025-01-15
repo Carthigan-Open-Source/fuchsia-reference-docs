@@ -109,7 +109,7 @@
 
 ### Clone {#BaseDatagramSocket.Clone}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -2335,7 +2335,7 @@ mark can be set independently in each domain.</p>
 
 ### Clone {#BaseNetworkSocket.Clone}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -4441,7 +4441,7 @@ mark can be set independently in each domain.</p>
 
 ### Clone {#BaseSocket.Clone}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -5387,7 +5387,7 @@ mark can be set independently in each domain.</p>
 
 ### Clone {#DatagramSocket.Clone}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -7979,7 +7979,7 @@ directly to this protocol will make those changes more difficult.</p>
 
 ### Clone {#StreamSocket.Clone}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -10987,7 +10987,7 @@ directly to this protocol will make those changes more difficult.</p>
 
 ### Clone {#SynchronousDatagramSocket.Clone}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 

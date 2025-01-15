@@ -1,9 +1,9 @@
 toc:
 - versioning:
     library_name: fidl
-    versions: ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "20", "22", "23", "25", "HEAD"]
+    versions: ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "20", "22", "23", "25", "26", "HEAD"]
     selector_label: API Level
-    default_version: "25"
+    default_version: "26"
 - title: Overview
   path: /reference/fidl/README.md
 - title: API
@@ -520,7 +520,7 @@ toc:
     version_added: "7"
   - title: fuchsia.power.system
     path: /reference/fidl/fuchsia.power.system
-    version_added: "NEXT"
+    version_added: "26"
   - title: fuchsia.power.systemmode
     path: /reference/fidl/fuchsia.power.systemmode
     version_added: "7"
@@ -592,7 +592,7 @@ toc:
     version_added: "11"
   - title: fuchsia.tracing.controller
     path: /reference/fidl/fuchsia.tracing.controller
-    version_added: "NEXT"
+    version_added: "26"
   - title: fuchsia.tracing.perfetto
     path: /reference/fidl/fuchsia.tracing.perfetto
     version_added: "8"

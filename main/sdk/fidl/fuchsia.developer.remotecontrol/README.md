@@ -68,7 +68,7 @@ by the given moniker exposes a capability of the requested name.</p>
 <p>[DEPRECATED - Use ConnectCapability instead.]</p>
 <p>Connects a channel to a service, given a moniker and a channel iff the component identified
 by the given moniker exposes a capability of the requested name.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span>  <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span>  <span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -154,7 +154,7 @@ by the given moniker exposes a capability of the requested name.</p>
 
 ### GetBootTime {#RemoteControl.GetBootTime}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 

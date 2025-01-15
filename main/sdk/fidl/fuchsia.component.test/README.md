@@ -276,7 +276,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 
 <p>Adds a child realm which can be built with the client end of
 <code>child_realm</code>, and whose contents are initialized from <code>decl</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -328,7 +328,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 <p>Adds a child realm which can be built with the client end of
 <code>child_realm</code>, and whose contents are initialized from <code>relative_url</code>.
 <code>relative_url</code> must be a fragment-only URL.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -903,7 +903,7 @@ expected that the client library has already replaced the realm's declaration wi
 passthrough component manager declaration, with the exception of the root url.
 This method will arrange for [Builder.Build] to install the realm's generated url as the
 root url in this component manager.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 

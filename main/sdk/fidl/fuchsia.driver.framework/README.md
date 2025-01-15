@@ -319,7 +319,7 @@ must be a string value.</p>
 
 ### NodeProperty2  {#NodeProperty2 data-text="NodeProperty2"}
 *Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=86)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -346,7 +346,7 @@ must be a string value.</p>
 ### NodePropertyEntry  {#NodePropertyEntry data-text="NodePropertyEntry"}
 *Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=16)*
 <p>Contains the node properties that belong to a node.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 19</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span> <span class="fidl-attribute fidl-version">Added: 19</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -375,7 +375,7 @@ its parents' properties.</p>
 ### NodePropertyEntry2  {#NodePropertyEntry2 data-text="NodePropertyEntry2"}
 *Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=31)*
 <p>Contains the node properties that belong to a node.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -441,7 +441,7 @@ Keys must be unique and string-based.</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=128)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -567,7 +567,7 @@ Type: <code>uint32</code>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=161)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -712,7 +712,7 @@ in its name.</p>
 <td><h3 id="NodeError.UNSUPPORTED_ARGS" class="add-link hide-from-toc">UNSUPPORTED_ARGS</h3></td>
             <td><code>12</code></td>
             <td><p>The Node contains unsupported arguments, such as deprecated property keys or offers.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
 </table>
@@ -724,7 +724,7 @@ in its name.</p>
 
 
 *Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=176)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1226,7 +1226,7 @@ and the &quot;default&quot; entry will reference the primary composite parent
 node's properties. The composite parent node's properties are those that
 were provided in the composite node specification and not the original
 properties of the parent.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 19</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span> <span class="fidl-attribute fidl-version">Added: 19</span></div>
 </td>
         </tr>
         <tr id="DriverStartArgs.node_offers">
@@ -1247,7 +1247,7 @@ properties of the parent.</p>
             </td>
             <td><p>Provides a token representing this node which can be exchanged with the
 driver framework to discern additional information about this node.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
         <tr id="DriverStartArgs.node_properties_2">
@@ -1256,7 +1256,7 @@ driver framework to discern additional information about this node.</p>
             <td>
                 <code><a class='link' href='#NodePropertyDictionary2'>NodePropertyDictionary2</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
 </table>
@@ -1307,7 +1307,7 @@ before adding the child node.</p>
             </td>
             <td><p>Properties of the node. Deprecated: all new usages should set properties2 and leave
 this field blank.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 </td>
         </tr>
         <tr id="NodeAddArgs.devfs_args">
@@ -1339,7 +1339,7 @@ before adding the child node.</p>
             </td>
             <td><p>Information that feeds into a structured bus topology for the device. It should
 only be specified by bus drivers, ideally those which are included by default.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
         <tr id="NodeAddArgs.properties2">
@@ -1350,7 +1350,7 @@ only be specified by bus drivers, ideally those which are included by default.</
             </td>
             <td><p>Properties of the node. If set, the <code>properties</code> field must be blank. Otherwise,
 adding the node will return an error.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
 </table>
@@ -1449,7 +1449,7 @@ a driver host.</p>
 
 ### DeviceAddress [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DeviceAddress data-text="DeviceAddress"}
 *Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=143)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DeviceAddress.int_value">
@@ -1685,7 +1685,7 @@ a driver host.</p>
                     <code>10</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
         <tr id="MAX_DEVICE_ADDRESS_STR_LEN">
@@ -1694,7 +1694,7 @@ a driver host.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
         <tr id="MAX_NAMESPACE_COUNT">
@@ -1777,21 +1777,21 @@ a driver host.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=42">NodeProperties</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_PROPERTY_COUNT'>MAX_PROPERTY_COUNT</a></code>]</td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
         <tr id="NodePropertyDictionary">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=27">NodePropertyDictionary</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='../fidl/'>fidl</a>/<a class='link' href='../fidl/#MAX'>MAX</a></code>]</td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 19</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span> <span class="fidl-attribute fidl-version">Added: 19</span></div>
 </td>
         </tr>
         <tr id="NodePropertyDictionary2">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=42">NodePropertyDictionary2</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='../fidl/'>fidl</a>/<a class='link' href='../fidl/#MAX'>MAX</a></code>]</td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
         <tr id="NodePropertyKeyString">

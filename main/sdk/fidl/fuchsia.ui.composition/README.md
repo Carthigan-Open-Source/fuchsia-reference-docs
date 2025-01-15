@@ -683,7 +683,7 @@ after the presented operations have been executed.</p>
 
 <p>Removes all child Transforms from a parent Transform and replaces them with the new child
 transforms in <code>new_child_transform_ids</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -2831,7 +2831,7 @@ Type: <code>uint16</code>
                 <td><code>int32</code></td>
             <td><p>A maximum of 64 child transforms is enough for the expected usage of these APIs. Callers may
 beyond this limit using <a class='link' href='#AddChild'>AddChild</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
         <tr id="MAX_HIT_REGION_COUNT">

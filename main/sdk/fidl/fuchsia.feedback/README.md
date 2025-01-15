@@ -241,7 +241,7 @@ display, or there is not enough memory to allocate the screenshot image.</p>
 <p>The screenshot is provided separately from the snapshot as callers might want to block on
 this call before changing the view while collecting a snapshot in the background is fine.
 There are also a lot of clients that are not interested in the screenshot.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 26</span></div>
 
 
 
@@ -436,7 +436,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 ### Screenshot [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Screenshot data-text="Screenshot"}
 *Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=163)*
 <p>An encoded image of the screen.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 26</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -540,7 +540,7 @@ Type: <code>uint32</code>
 <p>The encoding used for the image.</p>
 <p>Today, only PNG is supported, but in the future the screenshot could be
 returned in other encodings if need arises.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 26</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -678,7 +678,7 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
 <td><h3 id="RebootReason.NETSTACK_MIGRATION" class="add-link hide-from-toc">NETSTACK_MIGRATION</h3></td>
             <td><code>20</code></td>
             <td><p>The Netstack component is changing versions.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
 </table>
@@ -707,7 +707,7 @@ arbitrary key-value pairs that clients can directly forward to the servers.</p>
 <p>Feedback is getting close to the limit defined by MAX_NUM_ANNOTATIONS_PROVIDED. Clients
 should migrate to |annotations2|, which will include all annotations included in
 |annotations| but has a higher limit for future growth.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 26</span> <span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
 </td>
         </tr>
         <tr id="Annotations.annotations2">
@@ -1083,7 +1083,7 @@ applied by the system.</p>
 <p>This field allows clients to know whether the last reboot was planned without having to
 parse the |reason| field.</p>
 <p>Planned reboots are by nature, graceful.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
 </table>
@@ -1216,7 +1216,7 @@ separately to index or augment them so we provide them separately as well.</p>
 <p>Feedback is getting close to the limit defined by MAX_NUM_ANNOTATIONS_PROVIDED. Clients
 should migrate to |annotations2|, which will include all annotations included in
 |annotations| but has a higher limit for future growth.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 26</span> <span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
 </td>
         </tr>
         <tr id="Snapshot.annotations2">
@@ -1387,7 +1387,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
 <p>Feedback is getting close to the limit defined by MAX_NUM_ANNOTATIONS_PROVIDED. Clients
 should migrate to using MAX_NUM_ANNOTATIONS2_PROVIDED with |annotations2|, which will include
 all annotations included in |annotations| but has a higher limit for future growth.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 26</span> <span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
 </td>
         </tr>
         <tr id="MAX_NUM_ATTACHMENTS_PER_CRASH_REPORT">

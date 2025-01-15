@@ -74,7 +74,7 @@ provided data ZBI.</p>
 <code>ZX_ERR_INVALID_ARGS</code> is returned if the options are
 malformed (i.e. <code>reasons</code> is absent or empty).</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -153,7 +153,7 @@ malformed (i.e. <code>reasons</code> is absent or empty).</li>
 
 <p>Asks the device to reboot.</p>
 <p>Deprecated: Replaced by <code>PerformReboot</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 
@@ -262,7 +262,7 @@ before the system power state is changed. The channel will be used once to
 send a notification to the watcher. Once the watcher responds or the timeout
 expires, the channel will be closed by the client of RebootMethodsWatcher.</p>
 <p>Deprecated: Replaced by <code>RebootWatcher</code></p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 ### OnReboot {#RebootMethodsWatcher.OnReboot}
@@ -302,7 +302,7 @@ Register channel will be used at most once to notify the watcher of an
 impending reboot and allow it the chance to respond.</p>
 <p>Watchers can unregister by closing the underlying channel.</p>
 <p>Deprecated: Replaced by <code>RegisterWatcher</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 
@@ -332,7 +332,7 @@ the request.</p>
 <p>The provided <code>watcher</code> channel will be used at most once to notify the
 watcher of an impending reboot and allow it the chance to respond.</p>
 <p>Watchers can unregister by closing their <code>RebootWatcher</code> channel.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -367,7 +367,7 @@ the request.</p>
 watcher of an impending reboot and allow it the chance to respond.</p>
 <p>Watchers can unregister by closing their <code>RebootMethodsWatcher</code> channel.</p>
 <p>Deprecated: Replaced by <code>RegisterWatcher</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -395,7 +395,7 @@ Watchers will be given 'MAX_REBOOT_WATCHER_RESPONSE_TIME_SECONDS' to return
 before the system power state is changed. The channel will be used once to
 send a notification to the watcher. Once the watcher responds or the timeout
 expires, the channel will be closed by the client of RebootWatcher.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 ### OnReboot {#RebootWatcher.OnReboot}
@@ -472,7 +472,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.hardware.power.statecontrol/reboot_reason.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/reboot_reason.fidl;l=12)*
 <p>Why the system reboots.</p>
 <p>Deprecated: Replaced by <code>RebootReason2</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -540,7 +540,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.power.statecontrol/reboot_reason.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/reboot_reason.fidl;l=45)*
 <p>Why the system reboots.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -617,7 +617,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=101)*
 <p>The options specified when a reboot is requested.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -825,7 +825,7 @@ Type: <code>uint32</code>
                 <td><code>uint8</code></td>
             <td><p>The maximum number of reboot reasons that can be attributed to a single
 reboot request.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
         <tr id="MAX_REBOOT_WATCHER_RESPONSE_TIME_SECONDS">

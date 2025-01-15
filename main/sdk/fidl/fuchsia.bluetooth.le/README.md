@@ -2419,7 +2419,7 @@ obtained using the &quot;Path Loss Reporting&quot; feature.</p>
             <td><p>Filter based on a service solicitation by service UUID.
 Service solicitation is an invitation to a peer to connect if they
 provide a service we want to use.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
 </table>

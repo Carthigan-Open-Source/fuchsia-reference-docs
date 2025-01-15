@@ -1084,7 +1084,7 @@ a driver capabilities from various frequency bands.</p>
 IEEE Std 802.11-2016 9.4.1.46, but its values are not the same.</p>
 <p>TODO(https://fxbug.dev/376442944): Create a spec-compliant Band ID type
 and migrate the platform to use it.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

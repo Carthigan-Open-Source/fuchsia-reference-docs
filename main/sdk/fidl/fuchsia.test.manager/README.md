@@ -1500,7 +1500,7 @@ support stopping running test suites.</p>
             <td><p>If true, indicates the test creates an exception channel. In this case, the test manager
 will refrain from creating its own exception channels to avoid conflicts. Default value
 is false.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
 </table>
@@ -1630,7 +1630,7 @@ data is more performant than delivering the debug data one test at a time.</p>
             <td><p>If true, indicates the test creates an exception channel. In this case, the test manager
 will refrain from creating its own exception channels to avoid conflicts. Default value
 is false.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
 </table>

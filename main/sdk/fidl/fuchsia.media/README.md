@@ -17,7 +17,7 @@
 
 <p>Notifies the client whenever there is a change in the set of active AudioCaptureUsages.
 It returns immediately the first time that it is called.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 
@@ -42,7 +42,7 @@ It returns immediately the first time that it is called.</p>
 
 <p>Notifies the client whenever there is a change in the set of active AudioCaptureUsages.
 It returns immediately the first time that it is called.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -67,7 +67,7 @@ It returns immediately the first time that it is called.</p>
 
 <p>Notifies the client whenever there is a change in the set of active AudioRenderUsages.
 It returns immediately the first time that it is called.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 
@@ -92,7 +92,7 @@ It returns immediately the first time that it is called.</p>
 
 <p>Notifies the client whenever there is a change in the set of active AudioRenderUsages.
 It returns immediately the first time that it is called.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -646,7 +646,7 @@ this as the stream's reference clock, then rate-adjust it subsequently as needed
 
 <p>Sets the usage of the capture stream. This may be changed on the fly, but packets in flight
 may be affected. By default, Capturers are created with the FOREGROUND usage.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 
@@ -667,7 +667,7 @@ may be affected. By default, Capturers are created with the FOREGROUND usage.</p
 
 <p>Sets the usage of the capture stream. This may be changed on the fly, but this may affect
 packets in flight. By default, Capturers are created with the FOREGROUND usage.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -927,7 +927,7 @@ and thereafter with respect to the previously-reported status value.</p>
 ### BindUsageVolumeControl {#AudioCore.BindUsageVolumeControl}
 
 <p>Binds to a volume control protocol for the given usage.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 
@@ -953,7 +953,7 @@ and thereafter with respect to the previously-reported status value.</p>
 ### BindUsageVolumeControl2 {#AudioCore.BindUsageVolumeControl2}
 
 <p>Binds to a volume control protocol for the given usage.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -1062,7 +1062,7 @@ can be created.</p>
 
 ### EnableDeviceSettings {#AudioCore.EnableDeviceSettings}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 15</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 26</span> <span class="fidl-attribute fidl-version">Deprecated: 15</span></div>
 
 
 
@@ -1083,7 +1083,7 @@ can be created.</p>
 
 <p>Queries the decibel value that maps to a volume percentage [0, 1] for a particular <code>usage</code>.
 This is the same mapping as used by the VolumeControl from <code>BindUsageVolumeControl</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 
@@ -1122,7 +1122,7 @@ This is the same mapping as used by the VolumeControl from <code>BindUsageVolume
 
 <p>Queries the decibel value that maps to a volume percentage [0, 1] for a particular <code>usage</code>.
 This is the same mapping as used by the VolumeControl from <code>BindUsageVolumeControl</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -1162,7 +1162,7 @@ This is the same mapping as used by the VolumeControl from <code>BindUsageVolume
 <p>Queries the volume percentage [0, 1] that maps to a <code>gain_db</code> value for a particular
 <code>usage</code>. This is the same mapping as used by the VolumeControl from
 <code>BindUsageVolumeControl</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 
@@ -1202,7 +1202,7 @@ This is the same mapping as used by the VolumeControl from <code>BindUsageVolume
 <p>Queries the volume percentage [0, 1] that maps to a <code>gain_db</code> value for a particular
 <code>usage</code>. This is the same mapping as used by the VolumeControl from
 <code>BindUsageVolumeControl</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -1264,7 +1264,7 @@ audio_core. The default behavior is 'NONE'.</p>
 ### SetCaptureUsageGain {#AudioCore.SetCaptureUsageGain}
 
 <p>Sets gain for this capture usage. By default, all capture usages are set to Unity (0 db).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 
@@ -1290,7 +1290,7 @@ audio_core. The default behavior is 'NONE'.</p>
 ### SetCaptureUsageGain2 {#AudioCore.SetCaptureUsageGain2}
 
 <p>Sets gain for this capture usage. By default, all capture usages are set to Unity (0 db).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -1318,7 +1318,7 @@ audio_core. The default behavior is 'NONE'.</p>
 <p>Sets how audio_core handles interactions of multiple active streams simultaneously. If
 streams of Usage <code>active</code> are processing audio, and streams of Usage <code>affected</code> are as well,
 the Behavior specified will be applied to the streams of Usage <code>affected</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 
@@ -1352,7 +1352,7 @@ the Behavior specified will be applied to the streams of Usage <code>affected</c
 <p>Sets how audio_core handles interactions of multiple active streams simultaneously. If
 streams of Usage <code>active</code> are processing audio, and streams of Usage <code>affected</code> are as well,
 the Behavior specified will be applied to the streams of Usage <code>affected</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -1384,7 +1384,7 @@ the Behavior specified will be applied to the streams of Usage <code>affected</c
 ### SetRenderUsageGain {#AudioCore.SetRenderUsageGain}
 
 <p>Sets the gain for this render usage. By default, all render usages are set to Unity (0 db).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 
@@ -1410,7 +1410,7 @@ the Behavior specified will be applied to the streams of Usage <code>affected</c
 ### SetRenderUsageGain2 {#AudioCore.SetRenderUsageGain2}
 
 <p>Sets the gain for this render usage. By default, all render usages are set to Unity (0 db).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -2318,7 +2318,7 @@ this as the stream's reference clock, then rate-adjust it subsequently as needed
 
 <p>Sets the usage of the render stream. This method may not be called after
 <code>SetPcmStreamType</code> is called. The default usage is <code>MEDIA</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 
@@ -2339,7 +2339,7 @@ this as the stream's reference clock, then rate-adjust it subsequently as needed
 
 <p>Sets the usage of the render stream. This method may not be called after
 <code>SetPcmStreamType</code> is called. The default usage is <code>MEDIA</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -3841,7 +3841,7 @@ via <code>OnPacketProduced</code>.</p>
 ## Usage2AudioConsumerFactory {#Usage2AudioConsumerFactory}
 *Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=36)*
 <p>Interface for creating audio consumers for local rendering.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 ### CreateAudioConsumer {#Usage2AudioConsumerFactory.CreateAudioConsumer}
@@ -3873,7 +3873,7 @@ Audio submitted to such a consumer is always rendered locally.</p>
 ## UsageAudioConsumerFactory {#UsageAudioConsumerFactory}
 *Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=26)*
 <p>Interface for creating audio consumers for local rendering.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 ### CreateAudioConsumer {#UsageAudioConsumerFactory.CreateAudioConsumer}
@@ -3956,7 +3956,7 @@ a <code>device_unique_id</code> is needed to identify the device.</p>
 <p><code>AudioDeviceEnumerator</code> provides programmatic access to devices
 and their unique ids if it is necessary for a client to select
 an id at runtime.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 
@@ -3997,7 +3997,7 @@ a <code>device_unique_id</code> is needed to identify the device.</p>
 <p><code>AudioDeviceEnumerator</code> provides programmatic access to devices
 and their unique ids if it is necessary for a client to select
 an id at runtime.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -4033,7 +4033,7 @@ an id at runtime.</p>
 
 ### Watch {#UsageReporter.Watch}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 
@@ -4058,7 +4058,7 @@ an id at runtime.</p>
 
 ### Watch2 {#UsageReporter.Watch2}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -4085,7 +4085,7 @@ an id at runtime.</p>
 *Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=47)*
 <p>A protocol for listening to changes to the policy state of an audio usage.</p>
 <p>User actions, such as lowering the volume or muting a stream, are not reflected in this API.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 ### OnStateChanged {#UsageWatcher.OnStateChanged}
@@ -4123,7 +4123,7 @@ events will eventually be disconnected.</p>
 
 ## UsageWatcher2 {#UsageWatcher2}
 *Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=62)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 ### OnStateChanged {#UsageWatcher2.OnStateChanged}
@@ -5307,7 +5307,7 @@ Type: <code>uint32</code>
 <p>Usages annotating the purpose of the stream being used to capture audio. The
 AudioCaptureUsage is used by audio policy to dictate how audio streams
 interact with each other.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5425,7 +5425,7 @@ Type: <code>uint32</code>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=330)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5523,7 +5523,7 @@ Type: <code>uint32</code>
 usage cannot be changed after creation. The AudioRenderUsage2 value is used by audio policy
 to dictate how audio streams interact with each other. This enum expands the original (strict)
 enum |AudioRenderUsage| with additional stream types.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5610,7 +5610,7 @@ Type: <code>uint32</code>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=145)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6508,7 +6508,7 @@ input device.</p>
             <td>
                 <code><a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 </td>
         </tr>
         <tr id="InputAudioCapturerConfiguration.usage2">
@@ -6517,7 +6517,7 @@ input device.</p>
             <td>
                 <code><a class='link' href='#AudioCaptureUsage2'>AudioCaptureUsage2</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
 </table>
@@ -7738,7 +7738,7 @@ formats.</p>
 
 ### Usage2 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Usage2 data-text="Usage2"}
 *Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=163)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Usage2.render_usage">
@@ -8052,7 +8052,7 @@ Type: <code>uint32</code>
                     <code>4</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
         <tr id="CAPTURE_USAGE_COUNT">
@@ -8151,7 +8151,7 @@ Type: <code>uint32</code>
             <td><p>A reasonable upper-bound for the maximum number of render or capture usages. Use this value in
 FIDL APIs (e.g. for max vector size), instead of RENDER_USAGE2_COUNT or CAPTURE_USAGE2_COUNT
 directly. This way, an increase in these consts will not cause an ABI-breaking change.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
         <tr id="METADATA_LABEL_ALBUM">
@@ -8268,7 +8268,7 @@ packet depends on the context in which the <code>StreamPacket</code> is used.</p
                     <code>6</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
         <tr id="RENDER_USAGE_COUNT">

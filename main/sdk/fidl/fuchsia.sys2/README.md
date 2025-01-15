@@ -566,7 +566,7 @@ component start time, unless extended by
 
 <p>[DEPRECATED - Use OpenDirectory instead.]</p>
 <p>Makes an fuchsia.io.Directory/Open call on a directory in an instance.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 26</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
 
 
 
@@ -1037,7 +1037,7 @@ Preserves the component's subdirectory itself within the storage backing directo
 <p>[DEPRECATED - Use OpenStorage instead.]</p>
 <p>Opens the isolated directory for the given component. The open request will provision
 the storage if it hasn't been already.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 26</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
 
 
 

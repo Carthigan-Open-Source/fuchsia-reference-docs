@@ -17,7 +17,7 @@ connection-scoped state, if any.</p>
 
 ### Clone {#Cloneable.Clone}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
