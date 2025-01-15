@@ -91,6 +91,7 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
 <p>Sets audio settings. Any field not explicitly set in the table performs a
 no-op, and will not make any changes.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -119,12 +120,46 @@ no-op, and will not make any changes.</p>
         </tr>
 </table>
 
+### Set2 {#Audio.Set2}
+
+<p>Sets audio settings. Only table fields that are set will lead to any changes; otherwise
+existing settings are unchanged.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Audio.Set2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#AudioSettings2'>AudioSettings2</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Audio.Set2_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Audio_Set2_Result'>Audio_Set2_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### Watch {#Audio.Watch}
 
 <p>Gets the current [AudioSettings]. Returns immediately on first call;
 subsequent calls return when the value changes.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -141,6 +176,32 @@ will be closed.</p>
             <td><code>settings</code></td>
             <td>
                 <code><a class='link' href='#AudioSettings'>AudioSettings</a></code>
+            </td>
+        </tr>
+</table>
+
+### Watch2 {#Audio.Watch2}
+
+<p>Gets the current [AudioSettings2]. Returns immediately on first call;
+subsequent calls return when the value changes.</p>
+<p>If this call fails, it is considered a fatal error and the channel will be closed.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Audio.Watch2_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Audio.Watch2_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Audio_Watch2_Result'>Audio_Watch2_Result</a></code>
             </td>
         </tr>
 </table>
@@ -947,10 +1008,30 @@ will be closed.</p>
 
 &lt;EMPTY&gt;
 
-### Audio_Set_Response  {#Audio_Set_Response data-text="Audio_Set_Response"}
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=27)*
+### Audio_Set2_Response  {#Audio_Set2_Response data-text="Audio_Set2_Response"}
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=49)*
 
 &lt;EMPTY&gt;
+
+### Audio_Set_Response  {#Audio_Set_Response data-text="Audio_Set_Response"}
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=42)*
+
+&lt;EMPTY&gt;
+
+### Audio_Watch2_Response  {#Audio_Watch2_Response data-text="Audio_Watch2_Response"}
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=31)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Audio_Watch2_Response.settings">
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#AudioSettings2'>AudioSettings2</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Autorepeat  {#Autorepeat data-text="Autorepeat"}
 *Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=13)*
@@ -1035,7 +1116,7 @@ generated per second.</p>
 ### AudioStreamSettingSource [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioStreamSettingSource data-text="AudioStreamSettingSource"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=31)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=53)*
 <p>The source of the volume settings. The volume is set according to the source.</p>
 
 <table>
@@ -1504,7 +1585,8 @@ that explains what is happening visually while there is no dialogue.</p>
 ### AudioSettings  {#AudioSettings data-text="AudioSettings"}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=70)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=111)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1514,8 +1596,28 @@ that explains what is happening visually while there is no dialogue.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#AudioStreamSettings'>AudioStreamSettings</a>&gt;:5</code>
             </td>
+            <td><p>Contains the volume setting for 'legacy' audio stream settings (those in AudioRenderUsage).
+There should only be one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
+</td>
+        </tr>
+</table>
+
+### AudioSettings2  {#AudioSettings2 data-text="AudioSettings2"}
+
+
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=121)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="AudioSettings2.streams">
+<td><h3 id="AudioSettings2.streams" class="add-link hide-from-toc">1</h3></td>
+            <td><code>streams</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#AudioStreamSettings2'>AudioStreamSettings2</a>&gt;:8</code>
+            </td>
             <td><p>Contains the volume setting for all audio stream settings. There should only be
-one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
+one AudioStreamSettings for each fuchsia.media.AudioRenderUsage2.</p>
 </td>
         </tr>
 </table>
@@ -1523,7 +1625,8 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 ### AudioStreamSettings  {#AudioStreamSettings data-text="AudioStreamSettings"}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=58)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=83)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1547,6 +1650,44 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
         </tr>
         <tr id="AudioStreamSettings.user_volume">
 <td><h3 id="AudioStreamSettings.user_volume" class="add-link hide-from-toc">3</h3></td>
+            <td><code>user_volume</code></td>
+            <td>
+                <code><a class='link' href='#Volume'>Volume</a></code>
+            </td>
+            <td><p>User level volume setting. If the <code>source</code> is USER, then the volume is set to
+<code>user_volume</code>.</p>
+</td>
+        </tr>
+</table>
+
+### AudioStreamSettings2  {#AudioStreamSettings2 data-text="AudioStreamSettings2"}
+
+
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=96)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="AudioStreamSettings2.stream">
+<td><h3 id="AudioStreamSettings2.stream" class="add-link hide-from-toc">1</h3></td>
+            <td><code>stream</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderUsage2'>AudioRenderUsage2</a></code>
+            </td>
+            <td><p>The audio stream which the settings are applying to.</p>
+</td>
+        </tr>
+        <tr id="AudioStreamSettings2.source">
+<td><h3 id="AudioStreamSettings2.source" class="add-link hide-from-toc">2</h3></td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#AudioStreamSettingSource'>AudioStreamSettingSource</a></code>
+            </td>
+            <td><p>The volume of <code>stream</code> is set according to the volume settings from <code>source</code>.</p>
+</td>
+        </tr>
+        <tr id="AudioStreamSettings2.user_volume">
+<td><h3 id="AudioStreamSettings2.user_volume" class="add-link hide-from-toc">3</h3></td>
             <td><code>user_volume</code></td>
             <td>
                 <code><a class='link' href='#Volume'>Volume</a></code>
@@ -2184,7 +2325,7 @@ over during setup.</p>
 ### Volume  {#Volume data-text="Volume"}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=47)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=69)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2236,8 +2377,38 @@ regardless of <code>level</code>.</p>
         </tr>
 </table>
 
+### Audio_Set2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Audio_Set2_Result data-text="Audio_Set2_Result"}
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=49)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Audio_Set2_Result.response">
+<td><h3 id="Audio_Set2_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Audio_Set2_Response'>Audio_Set2_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Audio_Set2_Result.err">
+<td><h3 id="Audio_Set2_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Audio_Set2_Result.framework_err">
+<td><h3 id="Audio_Set2_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Audio_Set_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Audio_Set_Result data-text="Audio_Set_Result"}
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=27)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=42)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Audio_Set_Result.response">
@@ -2253,6 +2424,28 @@ regardless of <code>level</code>.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Audio_Watch2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Audio_Watch2_Result data-text="Audio_Watch2_Result"}
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=31)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Audio_Watch2_Result.response">
+<td><h3 id="Audio_Watch2_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Audio_Watch2_Response'>Audio_Watch2_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Audio_Watch2_Result.framework_err">
+<td><h3 id="Audio_Watch2_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
