@@ -2927,7 +2927,7 @@ because higher layers will not be able to complete required actions (e.g. SAE).<
 <td><h3 id="WlanFullmacImplStartBssRequest.ssid" class="add-link hide-from-toc">1</h3></td>
             <td><code>ssid</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#CSsid'>CSsid</a></code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
             </td>
             <td></td>
         </tr>
@@ -3023,7 +3023,7 @@ firmware changes the region setting dynamically.</p>
 <td><h3 id="WlanFullmacImplStartScanRequest.ssids" class="add-link hide-from-toc">4</h3></td>
             <td><code>ssids</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#CSsid'>CSsid</a>&gt;</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a>&gt;</code>
             </td>
             <td><p>List of SSIDs to scan for. An empty list of ssids is the same as specifying
 a list containing only the wildcard SSID.</p>
@@ -3065,7 +3065,7 @@ frame to ieee80211.SSID_LIST_MAX SSIDs.</p>
 <td><h3 id="WlanFullmacImplStopBssRequest.ssid" class="add-link hide-from-toc">1</h3></td>
             <td><code>ssid</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#CSsid'>CSsid</a></code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
             </td>
             <td></td>
         </tr>
