@@ -2095,16 +2095,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: mock-device
-  path: //src/devices/tests/mock-device
-  short_description: Driver Framework mock device test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: root-driver
   path: //src/devices/tests/multibind-composite-test/drivers
   short_description: Driver Framework node group test driver
