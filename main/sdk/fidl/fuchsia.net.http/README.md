@@ -22,8 +22,7 @@ the loader interface.</p>
 response.</p>
 <p>The loader will follow redirects (up to an implementation-defined limit)
 and return the final response as a reply to this message. To cancel the
-request, either close the loader interface or close the peer to the
-<code>event</code> included in the <code>request</code>.</p>
+request, close the loader interface.</p>
 
 
 
@@ -82,7 +81,7 @@ to the <code>LoaderClient</code>.</p>
 
 
 ## LoaderClient {#LoaderClient}
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=157)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=156)*
 <p>A client interface used with <code>Loader.Start</code>.</p>
 <p>Closing the underlying channel will cancel the associated HTTP transaction.</p>
 
