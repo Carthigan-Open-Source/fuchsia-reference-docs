@@ -1785,20 +1785,20 @@ drivers_documentation:
 - areas:
   - Power
   families: []
-  manufacturer: Amlogic
+  manufacturer: ''
   models: []
-  name: aml-suspend
-  path: //src/devices/suspend/drivers/aml-suspend
-  short_description: Manage suspend for AMLogic SoC
+  name: generic-suspend
+  path: //src/devices/suspend/drivers/generic-suspend
+  short_description: Manage suspend for Generic SoCs
   supported_system_configurations: []
 - areas:
   - Power
   families: []
-  manufacturer: Amlogic
+  manufacturer: ''
   models: []
-  name: aml-suspend-with-fake-syscall
-  path: //src/devices/suspend/drivers/aml-suspend
-  short_description: Manage suspend for AMLogic SoC
+  name: generic-suspend-with-fake-syscall
+  path: //src/devices/suspend/drivers/generic-suspend
+  short_description: Manage suspend for Generic SoCs
   supported_system_configurations: []
 - areas:
   - Misc
