@@ -16,12 +16,6 @@ Platform configuration options for storage support.
             <td>Enable the automatic garbage collection of mutable storage.</td>
             <td></td>
         </tr>
-        <tr id="live_usb_enabled">
-            <td><code>live_usb_enabled</code></td>
-            <td><code>bool</code></td>
-            <td>DEPRECATED.  To be removed.</td>
-            <td></td>
-        </tr>
         <tr id="filesystems">
             <td><code>filesystems</code></td>
             <td><code><a class='link' href="../ProductFilesystemConfig">ProductFilesystemConfig</code></td>
