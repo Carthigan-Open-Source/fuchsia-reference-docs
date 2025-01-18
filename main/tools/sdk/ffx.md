@@ -18073,7 +18073,7 @@ Check and perform the system update operation
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target update check-now [--service-initiated] [--monitor] [--product-bundle] [product_bundle_path]
+Usage:  ffx target update check-now [--service-initiated] [--monitor] [--product-bundle] [--product-bundle-port <product-bundle-port>] [product_bundle_path]
 
 ```
 
@@ -18083,6 +18083,7 @@ __Options__ | &nbsp;
 | <nobr>--service-initiated</nobr> | the update check was initiated by a service, in the background.
 | <nobr>--monitor</nobr> | monitor for state update.
 | <nobr>--product-bundle</nobr> | use the product bundle to use as the source of the update.
+| <nobr>--product-bundle-port</nobr> | port to start the OTA repo server on when using --product_bundle. This is configured by `repository.ota_port` and defaults to 0, which indicates a random unassigned port.
 
 
 
@@ -18117,7 +18118,7 @@ Trigger the system updater manually
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target update force-install [--reboot <reboot>] [--product-bundle] update_pkg_url [product_bundle_path]
+Usage:  ffx target update force-install [--reboot <reboot>] [--product-bundle] [--product-bundle-port <product-bundle-port>] update_pkg_url [product_bundle_path]
 
 ```
 
@@ -18126,6 +18127,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--reboot</nobr> | automatically trigger a reboot into the new system
 | <nobr>--product-bundle</nobr> | use the product bundle to use as the source of the update.
+| <nobr>--product-bundle-port</nobr> | port to start the OTA repo server on when using --product_bundle. This is configured by `repository.ota_port` and defaults to 0, which indicates a random unassigned port.
 
 
 
