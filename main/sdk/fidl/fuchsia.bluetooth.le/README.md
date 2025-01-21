@@ -818,6 +818,39 @@ controller's supported range.</p>
         </tr>
 </table>
 
+### Write {#IsochronousStream.Write}
+
+<p>Send data to an established ISO stream (host =&gt; controller).</p>
+<p>Returns ZX_ERR_INTERNAL for any errors encountered.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#IsochronousStream.Write_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#IsochronousStreamWriteRequest'>IsochronousStreamWriteRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#IsochronousStream.Write_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#IsochronousStream_Write_Result'>IsochronousStream_Write_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Peripheral {#Peripheral}
 *Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=155)*
 
@@ -1356,6 +1389,11 @@ These are full URIs (they are encoded/decoded automatically)</p>
 
 ### IsochronousStream_SetupDataPath_Response  {#IsochronousStream_SetupDataPath_Response data-text="IsochronousStream_SetupDataPath_Response"}
 *Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=118)*
+
+&lt;EMPTY&gt;
+
+### IsochronousStream_Write_Response  {#IsochronousStream_Write_Response data-text="IsochronousStream_Write_Response"}
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=150)*
 
 &lt;EMPTY&gt;
 
@@ -2492,6 +2530,24 @@ Required.</p>
         </tr>
 </table>
 
+### IsochronousStreamWriteRequest  {#IsochronousStreamWriteRequest data-text="IsochronousStreamWriteRequest"}
+
+
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=147)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="IsochronousStreamWriteRequest.data">
+<td><h3 id="IsochronousStreamWriteRequest.data" class="add-link hide-from-toc">1</h3></td>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td><p>The data frame itself.</p>
+</td>
+        </tr>
+</table>
+
 ### IsochronousStream_Read_Response  {#IsochronousStream_Read_Response data-text="IsochronousStream_Read_Response"}
 
 
@@ -2913,6 +2969,36 @@ and not supported.</p>
         </tr>
         <tr id="IsochronousStream_SetupDataPath_Result.framework_err">
 <td><h3 id="IsochronousStream_SetupDataPath_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### IsochronousStream_Write_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#IsochronousStream_Write_Result data-text="IsochronousStream_Write_Result"}
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=150)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="IsochronousStream_Write_Result.response">
+<td><h3 id="IsochronousStream_Write_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#IsochronousStream_Write_Response'>IsochronousStream_Write_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="IsochronousStream_Write_Result.err">
+<td><h3 id="IsochronousStream_Write_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="IsochronousStream_Write_Result.framework_err">
+<td><h3 id="IsochronousStream_Write_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
