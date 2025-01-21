@@ -10949,6 +10949,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [add](#ffx_net_if_add) | add interfaces
 | [addr](#ffx_net_if_addr) | commands for updating network interface addresses
 | [bridge](#ffx_net_if_bridge) | creates a bridge between network interfaces
 | [config](#ffx_net_if_config) | get or set interface configuration
@@ -10959,6 +10960,56 @@ __Subcommands__ | &nbsp;
 | [ip-forward](#ffx_net_if_ip-forward) | get or set IP forwarding for an interface
 | [list](#ffx_net_if_list) | lists network interfaces (supports ffx machine output)
 | [mld](#ffx_net_if_mld) | get or set MLD configuration
+| [remove](#ffx_net_if_remove) | remove interfaces
+
+
+
+
+
+
+
+
+#### add {#ffx_net_if_add}
+
+add interfaces
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net if add [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [blackhole](#ffx_net_if_add_blackhole) | add a blackhole interface
+
+
+
+
+
+
+
+
+##### blackhole {#ffx_net_if_add_blackhole}
+
+add a blackhole interface
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net if add blackhole name
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
 
 
 
@@ -11474,6 +11525,29 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--version</nobr> | the version of MLD to perform.
+
+
+
+
+
+
+
+
+
+
+#### remove {#ffx_net_if_remove}
+
+remove interfaces
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net if remove nicid or name:ifname
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
 
 
 
