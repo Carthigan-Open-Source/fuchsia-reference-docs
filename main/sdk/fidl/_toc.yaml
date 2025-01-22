@@ -560,6 +560,9 @@ toc:
   - title: fuchsia.starnix.runner
     path: /reference/fidl/fuchsia.starnix.runner
     version_added: "HEAD"
+  - title: fuchsia.storage.ftl
+    path: /reference/fidl/fuchsia.storage.ftl
+    version_added: "NEXT"
   - title: fuchsia.sys2
     path: /reference/fidl/fuchsia.sys2
     version_added: "7"

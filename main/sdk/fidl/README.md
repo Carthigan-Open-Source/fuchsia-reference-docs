@@ -781,6 +781,12 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.storage.ftl/index">fuchsia.storage.ftl</a></td>
+    <td> Provides control of the FTL outside of the normal block operations
+ (read/write/trim/etc) or filesystem operations (mount/unmount/format/etc).
+</td>
+</tr>
+<tr>
     <td><a href="fuchsia.sys2/index">fuchsia.sys2</a></td>
     <td></td>
 </tr>
