@@ -14803,7 +14803,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [list](#ffx_repository_server_list) | Retrieves the status of the repository server. If server is running will also return socket address. Note that all repositories under `ffx repository list` will be running as subpaths at the returned address.
-| [start](#ffx_repository_server_start) | Starts the repository server. Note that all repositories listed from `ffx repository list` will be started as subpaths.
+| [start](#ffx_repository_server_start) | Starts the package repository server.
 | [status](#ffx_repository_server_status) | Retrieves the status of the repository server. If server is running will also return socket address. Note that all repositories under `ffx repository list` will be running as subpaths at the returned address.
 | [stop](#ffx_repository_server_stop) | Stops the repository server
 
@@ -14841,7 +14841,7 @@ __Options__ | &nbsp;
 
 #### start {#ffx_repository_server_start}
 
-Starts the repository server. Note that all repositories listed from `ffx repository list` will be started as subpaths.
+Starts the package repository server.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -14854,8 +14854,8 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--address</nobr> | address on which to start the repository. Note that this can be either IPV4 or IPV6. For example, \[::]:8083 or 127.0.0.1:8083 Default is read from config `repository.server.listen` or `\[::]:8083` if not set.
 | <nobr>--background</nobr> | run server as a background process. This is mutually exclusive with --daemon and --foreground.
-| <nobr>--daemon</nobr> | run server in as part of the ffx daemon. This is the default mode. This switch is mutually exclusive with --background and --foreground.
-| <nobr>--foreground</nobr> | run server as a foreground process. This is mutually exclusive with --daemon and --background.
+| <nobr>--daemon</nobr> | run server in as part of the ffx daemon. This switch is mutually exclusive with --background and --foreground. The daemon mode is deprecated. If it is used, please file a bug at go/ffx-bug describing why daemon mode was needed.
+| <nobr>--foreground</nobr> | run server as a foreground process.  This is the default mode. This is mutually exclusive with --daemon and --background.
 | <nobr>-r, --repository</nobr> | register this repository. Default is `devhost`.
 | <nobr>--trusted-root</nobr> | path to the root metadata that was used to sign the repository TUF metadata. This establishes the root of trust for this repository. If the TUF metadata was not signed by this root metadata, running this command will result in an error. Default is to use 1.root.json from the repository.
 | <nobr>--repo-path</nobr> | location of the package repo. Default is given by the build directory obtained from the ffx context.
