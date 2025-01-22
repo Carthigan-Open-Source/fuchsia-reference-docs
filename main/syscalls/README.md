@@ -246,7 +246,7 @@
 * [system_set_processor_power_state](system_set_processor_power_state.md) - Updates the current processor power level state as observed by the kernel.
 * [system_suspend_enter](system_suspend_enter.md) - 
 
-## DDK
+## Driver
 
 * [bti_create](bti_create.md) - Create a new bus transaction initiator.
 * [bti_pin](bti_pin.md) - Pin pages and grant devices access to them.

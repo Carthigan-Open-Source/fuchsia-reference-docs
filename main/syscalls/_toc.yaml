@@ -375,7 +375,7 @@ toc:
     path: /reference/syscalls/system_set_processor_power_state.md
   - title: "zx_system_suspend_enter"
     path: /reference/syscalls/system_suspend_enter.md
-- title: "DDK"
+- title: "Driver"
   section:
   - title: "zx_bti_create"
     path: /reference/syscalls/bti_create.md
