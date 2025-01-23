@@ -14637,7 +14637,7 @@ Inspect and manage package repositories
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx repository package list [-r <repository>] [-p <port>] [--full-hash] [--include-components <include-components>]
+Usage:  ffx repository package list [-r <repository>] [-p <port>] [--full-hash] [--include-components <include-components>] [--include-size <include-size>]
 
 ```
 
@@ -14648,6 +14648,7 @@ __Options__ | &nbsp;
 | <nobr>-p, --port</nobr> | repository server port number. Required needed to disambiguate multiple repositories with the same name.
 | <nobr>--full-hash</nobr> | if true, package hashes will be displayed in full (i.e. not truncated).
 | <nobr>--include-components</nobr> | toggle whether components in each package will be fetched and shown in the output table
+| <nobr>--include-size</nobr> | toggle whether the sum of the uncompressed size of all blobs in each package will be calculated and shown in the output table
 
 
 
