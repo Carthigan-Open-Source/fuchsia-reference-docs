@@ -995,6 +995,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.wlan.stats/index">fuchsia.wlan.stats</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="zx/index">zx</a></td>
     <td></td>
 </tr>
