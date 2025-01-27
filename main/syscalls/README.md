@@ -263,10 +263,6 @@
 * [resource_create](resource_create.md) - Create a resource object.
 * [smc_call](smc_call.md) - Make Secure Monitor Call (SMC) from user space.
 
-## Display drivers
-
-* [framebuffer_get_info](framebuffer_get_info.md) - TODO(https://fxbug.dev/42108078)
-
 ## Tracing
 
 * [ktrace_control](ktrace_control.md) - TODO(https://fxbug.dev/42108078)

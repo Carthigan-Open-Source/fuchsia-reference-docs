@@ -405,10 +405,6 @@ toc:
     path: /reference/syscalls/resource_create.md
   - title: "zx_smc_call"
     path: /reference/syscalls/smc_call.md
-- title: "Display drivers"
-  section:
-  - title: "zx_framebuffer_get_info"
-    path: /reference/syscalls/framebuffer_get_info.md
 - title: "Tracing"
   section:
   - title: "zx_ktrace_control"
