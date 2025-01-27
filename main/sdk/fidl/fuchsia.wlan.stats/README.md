@@ -10,7 +10,7 @@
 ## **STRUCTS**
 
 ### AntennaId  {#AntennaId data-text="AntennaId"}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=39)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=37)*
 <p>Identifier for antenna.</p>
 
 <table>
@@ -35,7 +35,7 @@
 </table>
 
 ### HistBucket  {#HistBucket data-text="HistBucket"}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=10)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=8)*
 <p>Histogram bucket.</p>
 
 <table>
@@ -62,7 +62,7 @@ described below in the comments for each type.</p>
 </table>
 
 ### IfaceCounterStats  {#IfaceCounterStats data-text="IfaceCounterStats"}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=135)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=131)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -108,51 +108,8 @@ described below in the comments for each type.</p>
         </tr>
 </table>
 
-### IfaceHistogramStats  {#IfaceHistogramStats data-text="IfaceHistogramStats"}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=143)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="IfaceHistogramStats.noise_floor_histograms">
-            <td><code>noise_floor_histograms</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#NoiseFloorHistogram'>NoiseFloorHistogram</a>&gt;:8</code>
-            </td>
-            <td><p>Noise floor histogram(s).</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="IfaceHistogramStats.rssi_histograms">
-            <td><code>rssi_histograms</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#RssiHistogram'>RssiHistogram</a>&gt;:8</code>
-            </td>
-            <td><p>Received signal strength indicator (RSSI) histogram(s).</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="IfaceHistogramStats.rx_rate_index_histograms">
-            <td><code>rx_rate_index_histograms</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#RxRateIndexHistogram'>RxRateIndexHistogram</a>&gt;:8</code>
-            </td>
-            <td><p>Received rate index histogram(s).</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="IfaceHistogramStats.snr_histograms">
-            <td><code>snr_histograms</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#SnrHistogram'>SnrHistogram</a>&gt;:8</code>
-            </td>
-            <td><p>Signal to noise ratio (SNR) histogram(s).</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### NoiseFloorHistogram  {#NoiseFloorHistogram data-text="NoiseFloorHistogram"}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=53)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=51)*
 <p>Histogram for noise floor samples.</p>
 
 <table>
@@ -198,7 +155,7 @@ means there were 50 frames counted that had a noise floor of -90 dBm.</p>
 </table>
 
 ### RssiHistogram  {#RssiHistogram data-text="RssiHistogram"}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=101)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=99)*
 <p>Histogram for received signal strength indicator (RSSI).</p>
 
 <table>
@@ -244,7 +201,7 @@ there were 50 frames counted that had a signal level of -30 dBm.</p>
 </table>
 
 ### RxRateIndexHistogram  {#RxRateIndexHistogram data-text="RxRateIndexHistogram"}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=67)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=65)*
 <p>Histogram for received data rate.</p>
 
 <table>
@@ -309,7 +266,7 @@ to N-MCS 15 (BW40:SGI).</p>
 </table>
 
 ### SnrHistogram  {#SnrHistogram data-text="SnrHistogram"}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=115)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=113)*
 <p>Histogram for signal to noise ratio (SNR).</p>
 
 <table>
@@ -360,7 +317,7 @@ counted that had a SNR of 60 dB.</p>
 ### AntennaFreq [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AntennaFreq data-text="AntennaFreq"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=31)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=29)*
 <p>Antenna frequency.</p>
 
 <table>
@@ -382,7 +339,7 @@ Type: <code>uint8</code>
 ### HistScope [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HistScope data-text="HistScope"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=47)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=45)*
 <p>The scope of the histogram, e.g. if the histogram contains data for the entire station, or has
 data for just a single antenna.</p>
 
@@ -401,6 +358,53 @@ data for just a single antenna.</p>
 </table>
 
 
+## **TABLES**
+
+### IfaceHistogramStats  {#IfaceHistogramStats data-text="IfaceHistogramStats"}
+
+
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=139)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="IfaceHistogramStats.noise_floor_histograms">
+<td><h3 id="IfaceHistogramStats.noise_floor_histograms" class="add-link hide-from-toc">1</h3></td>
+            <td><code>noise_floor_histograms</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NoiseFloorHistogram'>NoiseFloorHistogram</a>&gt;:8</code>
+            </td>
+            <td><p>Noise floor histogram(s).</p>
+</td>
+        </tr>
+        <tr id="IfaceHistogramStats.rssi_histograms">
+<td><h3 id="IfaceHistogramStats.rssi_histograms" class="add-link hide-from-toc">2</h3></td>
+            <td><code>rssi_histograms</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#RssiHistogram'>RssiHistogram</a>&gt;:8</code>
+            </td>
+            <td><p>Received signal strength indicator (RSSI) histogram(s).</p>
+</td>
+        </tr>
+        <tr id="IfaceHistogramStats.rx_rate_index_histograms">
+<td><h3 id="IfaceHistogramStats.rx_rate_index_histograms" class="add-link hide-from-toc">3</h3></td>
+            <td><code>rx_rate_index_histograms</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#RxRateIndexHistogram'>RxRateIndexHistogram</a>&gt;:8</code>
+            </td>
+            <td><p>Received rate index histogram(s).</p>
+</td>
+        </tr>
+        <tr id="IfaceHistogramStats.snr_histograms">
+<td><h3 id="IfaceHistogramStats.snr_histograms" class="add-link hide-from-toc">4</h3></td>
+            <td><code>snr_histograms</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SnrHistogram'>SnrHistogram</a>&gt;:8</code>
+            </td>
+            <td><p>Signal to noise ratio (SNR) histogram(s).</p>
+</td>
+        </tr>
+</table>
+
 
 
 
@@ -409,7 +413,7 @@ data for just a single antenna.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_HISTOGRAMS_PER_TYPE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=131">MAX_HISTOGRAMS_PER_TYPE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=129">MAX_HISTOGRAMS_PER_TYPE</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -420,7 +424,7 @@ antennas used by the interface.</p>
 </td>
         </tr>
         <tr id="MAX_NOISE_FLOOR_SAMPLES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=22">MAX_NOISE_FLOOR_SAMPLES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=20">MAX_NOISE_FLOOR_SAMPLES</a></td>
                 <td>
                     <code>255</code>
                 </td>
@@ -432,7 +436,7 @@ Noise floor values range from -255 to -1 dBm.</p>
 </td>
         </tr>
         <tr id="MAX_RSSI_SAMPLES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=26">MAX_RSSI_SAMPLES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=24">MAX_RSSI_SAMPLES</a></td>
                 <td>
                     <code>255</code>
                 </td>
@@ -441,7 +445,7 @@ Noise floor values range from -255 to -1 dBm.</p>
 </td>
         </tr>
         <tr id="MAX_RX_RATE_INDEX_SAMPLES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=24">MAX_RX_RATE_INDEX_SAMPLES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=22">MAX_RX_RATE_INDEX_SAMPLES</a></td>
                 <td>
                     <code>196</code>
                 </td>
@@ -450,7 +454,7 @@ Noise floor values range from -255 to -1 dBm.</p>
 </td>
         </tr>
         <tr id="MAX_SNR_SAMPLES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=28">MAX_SNR_SAMPLES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=26">MAX_SNR_SAMPLES</a></td>
                 <td>
                     <code>256</code>
                 </td>
