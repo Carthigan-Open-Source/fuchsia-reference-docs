@@ -14853,7 +14853,7 @@ Usage:  ffx repository server start [--address <address>] [--background] [--daem
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--address</nobr> | address on which to start the repository. Note that this can be either IPV4 or IPV6. For example, \[::]:8083 or 127.0.0.1:8083 Default is read from config `repository.server.listen` or `\[::]:8083` if not set.
+| <nobr>--address</nobr> | address on which to serve the repository. Note that this can be either IPV4 or IPV6. For example, \[::]:8083 or 127.0.0.1:8083 Default is `\[::]:8083`.
 | <nobr>--background</nobr> | run server as a background process. This is mutually exclusive with --daemon and --foreground.
 | <nobr>--daemon</nobr> | run server in as part of the ffx daemon. This switch is mutually exclusive with --background and --foreground. The daemon mode is deprecated. If it is used, please file a bug at go/ffx-bug describing why daemon mode was needed.
 | <nobr>--foreground</nobr> | run server as a foreground process.  This is the default mode. This is mutually exclusive with --daemon and --background.
@@ -18636,7 +18636,7 @@ Record a trace.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx trace start [--buffering-mode <buffering-mode>] [--buffer-size <buffer-size>] [--categories <categories>] [--duration <duration>] [--output <output>] [--background] [-v] [--trigger <trigger...>] [--no-symbolize]
+Usage:  ffx trace start [--buffering-mode <buffering-mode>] [--buffer-size <buffer-size>] [--categories <categories>] [--duration <duration>] [--output <output>] [--background] [-v] [--trigger <trigger...>] [--no-symbolize] [--no-verify-trace]
 
 ```
 
@@ -18652,6 +18652,7 @@ __Options__ | &nbsp;
 | <nobr>-v, --verbose</nobr> | increase verbosity of output on trace stop. Defaults to false. This is ignored if duration is not set. Enabling this prints stats from trace providers including the number of records dropped, wrapped buffers count, % of durable buffer used and non durable bytes written.
 | <nobr>--trigger</nobr> | a trigger consists of an alert leading to an action. An alert is written into the code being traced, and an action here is what to do when the alert has happened. The list of supported actions are: 'terminate'. The expected format is "<alert>:<action>" ex:   -trigger "my_alert:terminate" This can be used with a duration, but keep in mind that this introduces a race between whether the alert leads to an action, and when the trace stops from the duration being reached. Triggers can only be used in the background outside of interactive mode.
 | <nobr>--no-symbolize</nobr> | prevent symbolization of the trace file. Defaults to false. If the 'kernel:ipc' category is not included in tracing, this flag does nothing. Otherwise this flag will prevent the symbolization of the kernel IPC traces, leaving the ordinals as is in the trace. This flag is only used if tracing is manually stopped.
+| <nobr>--no-verify-trace</nobr> | prevent checking the trace data when stopping tracing. Defaults to false. If this flag is enabled, trace result analysis will not be triggered.
 
 
 
@@ -18731,7 +18732,7 @@ Stops an active running trace.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx trace stop [--output <output>] [-v] [--no-symbolize]
+Usage:  ffx trace stop [--output <output>] [-v] [--no-symbolize] [--no-verify-trace]
 
 ```
 
@@ -18741,6 +18742,7 @@ __Options__ | &nbsp;
 | <nobr>--output</nobr> | name of output trace file. Relative or absolute paths are both supported. If this is not supplied (the default), then the default target will be used as the method to stop the trace.
 | <nobr>-v, --verbose</nobr> | increase verbosity of command output. Defaults to false. Enabling this prints stats from trace providers including the number of records dropped, wrapped buffers count, % of durable buffer used and non durable bytes written.
 | <nobr>--no-symbolize</nobr> | prevent symbolization of the trace file. Defaults to false. If the 'kernel:ipc' category is not included in tracing, this flag does nothing. Otherwise this flag will prevent the symbolization of the kernel IPC traces, leaving only the ordinals in the trace.
+| <nobr>--no-verify-trace</nobr> | prevent checking the trace data when stopping tracing. Defaults to false. If this flag is enabled, trace result analysis will not be triggered.
 
 
 
