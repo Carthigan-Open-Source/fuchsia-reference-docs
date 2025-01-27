@@ -266,7 +266,6 @@
 ## Display drivers
 
 * [framebuffer_get_info](framebuffer_get_info.md) - TODO(https://fxbug.dev/42108078)
-* [framebuffer_set_range](framebuffer_set_range.md) - TODO(https://fxbug.dev/42108078)
 
 ## Tracing
 

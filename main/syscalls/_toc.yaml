@@ -409,8 +409,6 @@ toc:
   section:
   - title: "zx_framebuffer_get_info"
     path: /reference/syscalls/framebuffer_get_info.md
-  - title: "zx_framebuffer_set_range"
-    path: /reference/syscalls/framebuffer_set_range.md
 - title: "Tracing"
   section:
   - title: "zx_ktrace_control"
