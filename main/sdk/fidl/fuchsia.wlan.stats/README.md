@@ -61,53 +61,6 @@ described below in the comments for each type.</p>
         </tr>
 </table>
 
-### IfaceCounterStats  {#IfaceCounterStats data-text="IfaceCounterStats"}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=131)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="IfaceCounterStats.rx_unicast_total">
-            <td><code>rx_unicast_total</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="IfaceCounterStats.rx_unicast_drop">
-            <td><code>rx_unicast_drop</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="IfaceCounterStats.rx_multicast">
-            <td><code>rx_multicast</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="IfaceCounterStats.tx_total">
-            <td><code>tx_total</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="IfaceCounterStats.tx_drop">
-            <td><code>tx_drop</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### NoiseFloorHistogram  {#NoiseFloorHistogram data-text="NoiseFloorHistogram"}
 *Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=51)*
 <p>Histogram for noise floor samples.</p>
@@ -359,6 +312,55 @@ data for just a single antenna.</p>
 
 
 ## **TABLES**
+
+### IfaceCounterStats  {#IfaceCounterStats data-text="IfaceCounterStats"}
+
+
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=131)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="IfaceCounterStats.rx_unicast_total">
+<td><h3 id="IfaceCounterStats.rx_unicast_total" class="add-link hide-from-toc">1</h3></td>
+            <td><code>rx_unicast_total</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="IfaceCounterStats.rx_unicast_drop">
+<td><h3 id="IfaceCounterStats.rx_unicast_drop" class="add-link hide-from-toc">2</h3></td>
+            <td><code>rx_unicast_drop</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="IfaceCounterStats.rx_multicast">
+<td><h3 id="IfaceCounterStats.rx_multicast" class="add-link hide-from-toc">3</h3></td>
+            <td><code>rx_multicast</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="IfaceCounterStats.tx_total">
+<td><h3 id="IfaceCounterStats.tx_total" class="add-link hide-from-toc">4</h3></td>
+            <td><code>tx_total</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="IfaceCounterStats.tx_drop">
+<td><h3 id="IfaceCounterStats.tx_drop" class="add-link hide-from-toc">5</h3></td>
+            <td><code>tx_drop</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### IfaceHistogramStats  {#IfaceHistogramStats data-text="IfaceHistogramStats"}
 
