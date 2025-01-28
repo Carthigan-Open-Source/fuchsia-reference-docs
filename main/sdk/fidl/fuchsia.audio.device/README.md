@@ -405,7 +405,7 @@ driver will not respond to subsequent <code>WatchTopology</code> calls from that
 signal-processing topology changes, which occurs as a result of a <code>SetTopology</code> call.
 The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
 method is called again while there is already a pending <code>WatchTopology</code> for this client.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
@@ -651,7 +651,7 @@ driver will not respond to subsequent <code>WatchTopology</code> calls from that
 signal-processing topology changes, which occurs as a result of a <code>SetTopology</code> call.
 The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
 method is called again while there is already a pending <code>WatchTopology</code> for this client.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 

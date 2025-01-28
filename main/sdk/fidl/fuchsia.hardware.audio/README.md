@@ -1147,7 +1147,7 @@ first <code>WatchDelayInfo</code> sent by the client. The driver will not respon
 <code>WatchDelayInfo</code> calls until the delay info changes from what was most recently reported.
 If <code>WatchDelayInfo</code> is called for a second time before the first call has completed, the
 channel must be closed with an error <code>ZX_ERR_BAD_STATE</code> returned.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
@@ -2445,7 +2445,7 @@ notification updates to recover the hardware's clock.</p>
 
 *Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=10)*
 <p>Delay information as returned by the driver.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2934,7 +2934,7 @@ generating the data as determined by the <code>CreateRingBuffer</code> and <code
 processing abstracted by the driver. Those delays are communicated by <code>internal_delay</code> and
 <code>external_delay</code> fields in <code>DelayInfo</code>; they are orthogonal to this value.</p>
 <p>Required.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
