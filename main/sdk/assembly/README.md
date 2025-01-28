@@ -430,7 +430,7 @@ This config exists in both board and platform configs, to allow board config to 
 
 This also includes configuration for those packages:
 
-<code>json5 packages: &#123; base: \[ &#123; manifest: "path/to/package_a/package_manifest.json", &#125;, &#123; manifest: "path/to/package_b/package_manifest.json", config_data: &#123; "foo.cfg": "path/to/some/source/file/foo.cfg", "bar/more/data.json": "path/to/some.json", &#125;, &#125;, ], cache: \[] &#125; <code></td>
+<code>json5 packages: &#123; base: &#123; package_a: &#123; manifest: "path/to/package_a/package_manifest.json", &#125;, package_b: &#123; manifest: "path/to/package_b/package_manifest.json", config_data: &#123; "foo.cfg": "path/to/some/source/file/foo.cfg", "bar/more/data.json": "path/to/some.json", &#125;, &#125;, ], cache: \[] &#125; <code></td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/ProductSessionConfig">ProductSessionConfig</a></td>
