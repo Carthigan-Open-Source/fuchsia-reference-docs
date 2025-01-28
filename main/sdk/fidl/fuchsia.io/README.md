@@ -268,6 +268,68 @@ on the successfully created node.</p>
 </table>
 
 
+### DeprecatedGetFlags {#Directory.DeprecatedGetFlags}
+
+<p>[DEPRECATED - Use new GetFlags method instead.]</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Directory.DeprecatedGetFlags_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Directory.DeprecatedGetFlags_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
+            </td>
+        </tr>
+</table>
+
+### DeprecatedSetFlags {#Directory.DeprecatedSetFlags}
+
+<p>[DEPRECATED - Use new SetFlags method instead.]</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Directory.DeprecatedSetFlags_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Directory.DeprecatedSetFlags_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetAttr {#Directory.GetAttr}
 
 <p>Acquires information about the node.</p>
@@ -402,8 +464,16 @@ particular structure is imposed on them.</p>
 
 ### GetFlags {#Directory.GetFlags}
 
-<p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.</p>
+<p>Queries the flags that apply to this node after it has been opened/created. This method does
+not require any rights.</p>
+<p>Note that the final set of flags that apply to the connection may differ from those
+specified with the <code>fuchsia.io/Directory.Open</code> request used to create it:</p>
+<ul>
+<li><code>Flags.PERM_INHERIT_*</code>: Only applies when determining connection rights.</li>
+<li><code>Flags.PROTOCOL_*</code>: Only the protocol of the connection will be present.</li>
+<li><code>Flags.FLAG_*</code>: Only applies when opening the resource, not part of the connection.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
@@ -417,47 +487,9 @@ particular structure is imposed on them.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetFlags2 {#Directory.GetFlags2}
-
-<p>Queries the flags that apply to this node after it has been opened/created. This method does
-not require any rights.</p>
-<p>Note that the final set of flags that apply to the connection may differ from those
-specified with the <code>fuchsia.io/Directory.Open</code> request used to create it:</p>
-<ul>
-<li><code>Flags.PERM_INHERIT_*</code>: Only applies when determining connection rights.</li>
-<li><code>Flags.PROTOCOL_*</code>: Only the protocol of the connection will be present.</li>
-<li><code>Flags.FLAG_*</code>: Only applies when opening the resource, not part of the connection.</li>
-</ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Directory.GetFlags2_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Directory.GetFlags2_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#Node_GetFlags2_Result'>Node_GetFlags2_Result</a></code>
+                <code><a class='link' href='#Node_GetFlags_Result'>Node_GetFlags_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1048,42 +1080,6 @@ null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
 
 ### SetFlags {#Directory.SetFlags}
 
-<p>Changes the <code>Directory.Open</code> flags used to access the file.
-Supported flags which can be turned on / off:</p>
-<ul>
-<li><code>OpenFlags.APPEND</code></li>
-</ul>
-<p>This method does not require any rights.</p>
-
-
-
-#### Request {#Directory.SetFlags_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Directory.SetFlags_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-        </tr>
-</table>
-
-### SetFlags2 {#Directory.SetFlags2}
-
 <p>Sets the flags that apply to this node after it has been opened. This method does not
 require any rights.</p>
 <p>Only <code>Flags.FILE_APPEND</code> is currently supported. Calling this method without any flags will
@@ -1093,11 +1089,11 @@ clear append mode.</p>
 <li><code>ZX_ERR_NOT_SUPPORTED</code>: The object does not support this feature or the specified flags.</li>
 <li><code>ZX_ERR_INVALID_ARGS</code>: <code>flags</code> other than <code>Flags.FILE_APPEND</code> were specified.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
-#### Request {#Directory.SetFlags2_Request}
+#### Request {#Directory.SetFlags_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1110,14 +1106,14 @@ clear append mode.</p>
 </table>
 
 
-#### Response {#Directory.SetFlags2_Response}
+#### Response {#Directory.SetFlags_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#Node_SetFlags2_Result'>Node_SetFlags2_Result</a></code>
+                <code><a class='link' href='#Node_SetFlags_Result'>Node_SetFlags_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1313,7 +1309,7 @@ the event isn't referencing a particular entry (e.g. for the
 
 
 ## ExtendedAttributeIterator {#ExtendedAttributeIterator}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=677)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=702)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -1517,6 +1513,68 @@ status.</p>
         </tr>
 </table>
 
+
+### DeprecatedGetFlags {#File.DeprecatedGetFlags}
+
+<p>[DEPRECATED - Use new GetFlags method instead.]</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#File.DeprecatedGetFlags_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#File.DeprecatedGetFlags_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
+            </td>
+        </tr>
+</table>
+
+### DeprecatedSetFlags {#File.DeprecatedSetFlags}
+
+<p>[DEPRECATED - Use new SetFlags method instead.]</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#File.DeprecatedSetFlags_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#File.DeprecatedSetFlags_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+</table>
 
 ### Describe {#File.Describe}
 
@@ -1768,8 +1826,16 @@ particular structure is imposed on them.</p>
 
 ### GetFlags {#File.GetFlags}
 
-<p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.</p>
+<p>Queries the flags that apply to this node after it has been opened/created. This method does
+not require any rights.</p>
+<p>Note that the final set of flags that apply to the connection may differ from those
+specified with the <code>fuchsia.io/Directory.Open</code> request used to create it:</p>
+<ul>
+<li><code>Flags.PERM_INHERIT_*</code>: Only applies when determining connection rights.</li>
+<li><code>Flags.PROTOCOL_*</code>: Only the protocol of the connection will be present.</li>
+<li><code>Flags.FLAG_*</code>: Only applies when opening the resource, not part of the connection.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
@@ -1783,47 +1849,9 @@ particular structure is imposed on them.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetFlags2 {#File.GetFlags2}
-
-<p>Queries the flags that apply to this node after it has been opened/created. This method does
-not require any rights.</p>
-<p>Note that the final set of flags that apply to the connection may differ from those
-specified with the <code>fuchsia.io/Directory.Open</code> request used to create it:</p>
-<ul>
-<li><code>Flags.PERM_INHERIT_*</code>: Only applies when determining connection rights.</li>
-<li><code>Flags.PROTOCOL_*</code>: Only the protocol of the connection will be present.</li>
-<li><code>Flags.FLAG_*</code>: Only applies when opening the resource, not part of the connection.</li>
-</ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#File.GetFlags2_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#File.GetFlags2_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#Node_GetFlags2_Result'>Node_GetFlags2_Result</a></code>
+                <code><a class='link' href='#Node_GetFlags_Result'>Node_GetFlags_Result</a></code>
             </td>
         </tr>
 </table>
@@ -2321,42 +2349,6 @@ null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
 
 ### SetFlags {#File.SetFlags}
 
-<p>Changes the <code>Directory.Open</code> flags used to access the file.
-Supported flags which can be turned on / off:</p>
-<ul>
-<li><code>OpenFlags.APPEND</code></li>
-</ul>
-<p>This method does not require any rights.</p>
-
-
-
-#### Request {#File.SetFlags_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File.SetFlags_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-        </tr>
-</table>
-
-### SetFlags2 {#File.SetFlags2}
-
 <p>Sets the flags that apply to this node after it has been opened. This method does not
 require any rights.</p>
 <p>Only <code>Flags.FILE_APPEND</code> is currently supported. Calling this method without any flags will
@@ -2366,11 +2358,11 @@ clear append mode.</p>
 <li><code>ZX_ERR_NOT_SUPPORTED</code>: The object does not support this feature or the specified flags.</li>
 <li><code>ZX_ERR_INVALID_ARGS</code>: <code>flags</code> other than <code>Flags.FILE_APPEND</code> were specified.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
-#### Request {#File.SetFlags2_Request}
+#### Request {#File.SetFlags_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -2383,14 +2375,14 @@ clear append mode.</p>
 </table>
 
 
-#### Response {#File.SetFlags2_Response}
+#### Response {#File.SetFlags_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#Node_SetFlags2_Result'>Node_SetFlags2_Result</a></code>
+                <code><a class='link' href='#Node_SetFlags_Result'>Node_SetFlags_Result</a></code>
             </td>
         </tr>
 </table>
@@ -2574,7 +2566,7 @@ successful write of zero bytes.</li>
 </table>
 
 ## Linkable {#Linkable}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=690)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=715)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -2710,6 +2702,68 @@ status.</p>
 </table>
 
 
+### DeprecatedGetFlags {#Node.DeprecatedGetFlags}
+
+<p>[DEPRECATED - Use new GetFlags method instead.]</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Node.DeprecatedGetFlags_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Node.DeprecatedGetFlags_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
+            </td>
+        </tr>
+</table>
+
+### DeprecatedSetFlags {#Node.DeprecatedSetFlags}
+
+<p>[DEPRECATED - Use new SetFlags method instead.]</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Node.DeprecatedSetFlags_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Node.DeprecatedSetFlags_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetAttr {#Node.GetAttr}
 
 <p>Acquires information about the node.</p>
@@ -2844,8 +2898,16 @@ particular structure is imposed on them.</p>
 
 ### GetFlags {#Node.GetFlags}
 
-<p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.</p>
+<p>Queries the flags that apply to this node after it has been opened/created. This method does
+not require any rights.</p>
+<p>Note that the final set of flags that apply to the connection may differ from those
+specified with the <code>fuchsia.io/Directory.Open</code> request used to create it:</p>
+<ul>
+<li><code>Flags.PERM_INHERIT_*</code>: Only applies when determining connection rights.</li>
+<li><code>Flags.PROTOCOL_*</code>: Only the protocol of the connection will be present.</li>
+<li><code>Flags.FLAG_*</code>: Only applies when opening the resource, not part of the connection.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
@@ -2859,47 +2921,9 @@ particular structure is imposed on them.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetFlags2 {#Node.GetFlags2}
-
-<p>Queries the flags that apply to this node after it has been opened/created. This method does
-not require any rights.</p>
-<p>Note that the final set of flags that apply to the connection may differ from those
-specified with the <code>fuchsia.io/Directory.Open</code> request used to create it:</p>
-<ul>
-<li><code>Flags.PERM_INHERIT_*</code>: Only applies when determining connection rights.</li>
-<li><code>Flags.PROTOCOL_*</code>: Only the protocol of the connection will be present.</li>
-<li><code>Flags.FLAG_*</code>: Only applies when opening the resource, not part of the connection.</li>
-</ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Node.GetFlags2_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Node.GetFlags2_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#Node_GetFlags2_Result'>Node_GetFlags2_Result</a></code>
+                <code><a class='link' href='#Node_GetFlags_Result'>Node_GetFlags_Result</a></code>
             </td>
         </tr>
 </table>
@@ -3164,42 +3188,6 @@ null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
 
 ### SetFlags {#Node.SetFlags}
 
-<p>Changes the <code>Directory.Open</code> flags used to access the file.
-Supported flags which can be turned on / off:</p>
-<ul>
-<li><code>OpenFlags.APPEND</code></li>
-</ul>
-<p>This method does not require any rights.</p>
-
-
-
-#### Request {#Node.SetFlags_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Node.SetFlags_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-        </tr>
-</table>
-
-### SetFlags2 {#Node.SetFlags2}
-
 <p>Sets the flags that apply to this node after it has been opened. This method does not
 require any rights.</p>
 <p>Only <code>Flags.FILE_APPEND</code> is currently supported. Calling this method without any flags will
@@ -3209,11 +3197,11 @@ clear append mode.</p>
 <li><code>ZX_ERR_NOT_SUPPORTED</code>: The object does not support this feature or the specified flags.</li>
 <li><code>ZX_ERR_INVALID_ARGS</code>: <code>flags</code> other than <code>Flags.FILE_APPEND</code> were specified.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
-#### Request {#Node.SetFlags2_Request}
+#### Request {#Node.SetFlags_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -3226,14 +3214,14 @@ clear append mode.</p>
 </table>
 
 
-#### Response {#Node.SetFlags2_Response}
+#### Response {#Node.SetFlags_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#Node_SetFlags2_Result'>Node_SetFlags2_Result</a></code>
+                <code><a class='link' href='#Node_SetFlags_Result'>Node_SetFlags_Result</a></code>
             </td>
         </tr>
 </table>
@@ -3434,6 +3422,68 @@ status.</p>
 </table>
 
 
+### DeprecatedGetFlags {#Symlink.DeprecatedGetFlags}
+
+<p>[DEPRECATED - Use new GetFlags method instead.]</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Symlink.DeprecatedGetFlags_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Symlink.DeprecatedGetFlags_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
+            </td>
+        </tr>
+</table>
+
+### DeprecatedSetFlags {#Symlink.DeprecatedSetFlags}
+
+<p>[DEPRECATED - Use new SetFlags method instead.]</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Symlink.DeprecatedSetFlags_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Symlink.DeprecatedSetFlags_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+</table>
+
 ### Describe {#Symlink.Describe}
 
 
@@ -3590,8 +3640,16 @@ particular structure is imposed on them.</p>
 
 ### GetFlags {#Symlink.GetFlags}
 
-<p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.</p>
+<p>Queries the flags that apply to this node after it has been opened/created. This method does
+not require any rights.</p>
+<p>Note that the final set of flags that apply to the connection may differ from those
+specified with the <code>fuchsia.io/Directory.Open</code> request used to create it:</p>
+<ul>
+<li><code>Flags.PERM_INHERIT_*</code>: Only applies when determining connection rights.</li>
+<li><code>Flags.PROTOCOL_*</code>: Only the protocol of the connection will be present.</li>
+<li><code>Flags.FLAG_*</code>: Only applies when opening the resource, not part of the connection.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
@@ -3605,47 +3663,9 @@ particular structure is imposed on them.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetFlags2 {#Symlink.GetFlags2}
-
-<p>Queries the flags that apply to this node after it has been opened/created. This method does
-not require any rights.</p>
-<p>Note that the final set of flags that apply to the connection may differ from those
-specified with the <code>fuchsia.io/Directory.Open</code> request used to create it:</p>
-<ul>
-<li><code>Flags.PERM_INHERIT_*</code>: Only applies when determining connection rights.</li>
-<li><code>Flags.PROTOCOL_*</code>: Only the protocol of the connection will be present.</li>
-<li><code>Flags.FLAG_*</code>: Only applies when opening the resource, not part of the connection.</li>
-</ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#Symlink.GetFlags2_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Symlink.GetFlags2_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#Node_GetFlags2_Result'>Node_GetFlags2_Result</a></code>
+                <code><a class='link' href='#Node_GetFlags_Result'>Node_GetFlags_Result</a></code>
             </td>
         </tr>
 </table>
@@ -3963,42 +3983,6 @@ null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
 
 ### SetFlags {#Symlink.SetFlags}
 
-<p>Changes the <code>Directory.Open</code> flags used to access the file.
-Supported flags which can be turned on / off:</p>
-<ul>
-<li><code>OpenFlags.APPEND</code></li>
-</ul>
-<p>This method does not require any rights.</p>
-
-
-
-#### Request {#Symlink.SetFlags_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Symlink.SetFlags_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-        </tr>
-</table>
-
-### SetFlags2 {#Symlink.SetFlags2}
-
 <p>Sets the flags that apply to this node after it has been opened. This method does not
 require any rights.</p>
 <p>Only <code>Flags.FILE_APPEND</code> is currently supported. Calling this method without any flags will
@@ -4008,11 +3992,11 @@ clear append mode.</p>
 <li><code>ZX_ERR_NOT_SUPPORTED</code>: The object does not support this feature or the specified flags.</li>
 <li><code>ZX_ERR_INVALID_ARGS</code>: <code>flags</code> other than <code>Flags.FILE_APPEND</code> were specified.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
-#### Request {#Symlink.SetFlags2_Request}
+#### Request {#Symlink.SetFlags_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -4025,14 +4009,14 @@ clear append mode.</p>
 </table>
 
 
-#### Response {#Symlink.SetFlags2_Response}
+#### Response {#Symlink.SetFlags_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#Node_SetFlags2_Result'>Node_SetFlags2_Result</a></code>
+                <code><a class='link' href='#Node_SetFlags_Result'>Node_SetFlags_Result</a></code>
             </td>
         </tr>
 </table>
@@ -4238,7 +4222,7 @@ new struct types.</p>
 &lt;EMPTY&gt;
 
 ### ExtendedAttributeIterator_GetNext_Response  {#ExtendedAttributeIterator_GetNext_Response data-text="ExtendedAttributeIterator_GetNext_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=682)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=707)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4366,7 +4350,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo  {#FilesystemInfo data-text="FilesystemInfo"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=446)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=471)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4477,7 +4461,7 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### Linkable_LinkInto_Response  {#Linkable_LinkInto_Response data-text="Linkable_LinkInto_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=717)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=742)*
 
 &lt;EMPTY&gt;
 
@@ -4575,12 +4559,12 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
         </tr>
 </table>
 
-### Node_GetFlags2_Response  {#Node_GetFlags2_Response data-text="Node_GetFlags2_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=423)*
+### Node_GetFlags_Response  {#Node_GetFlags_Response data-text="Node_GetFlags_Response"}
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=448)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Node_GetFlags2_Response.flags">
+        <tr id="Node_GetFlags_Response.flags">
             <td><code>flags</code></td>
             <td>
                 <code><a class='link' href='#Flags'>Flags</a></code>
@@ -4591,27 +4575,27 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### Node_RemoveExtendedAttribute_Response  {#Node_RemoveExtendedAttribute_Response data-text="Node_RemoveExtendedAttribute_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=673)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=698)*
 
 &lt;EMPTY&gt;
 
 ### Node_SetExtendedAttribute_Response  {#Node_SetExtendedAttribute_Response data-text="Node_SetExtendedAttribute_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=662)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=687)*
 
 &lt;EMPTY&gt;
 
-### Node_SetFlags2_Response  {#Node_SetFlags2_Response data-text="Node_SetFlags2_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=440)*
+### Node_SetFlags_Response  {#Node_SetFlags_Response data-text="Node_SetFlags_Response"}
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=465)*
 
 &lt;EMPTY&gt;
 
 ### Node_Sync_Response  {#Node_Sync_Response data-text="Node_Sync_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=609)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=634)*
 
 &lt;EMPTY&gt;
 
 ### Node_UpdateAttributes_Response  {#Node_UpdateAttributes_Response data-text="Node_UpdateAttributes_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=597)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=622)*
 
 &lt;EMPTY&gt;
 
@@ -4801,7 +4785,7 @@ The seek offset will be the file size plus <code>offset</code> bytes.</p>
 ### SetExtendedAttributeMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SetExtendedAttributeMode data-text="SetExtendedAttributeMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=650)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=675)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -4940,7 +4924,7 @@ right on a file connection, but the file itself does not have the
 ### ConnectorInfo  {#ConnectorInfo data-text="ConnectorInfo"}
 
 
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=518)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=543)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -5468,7 +5452,7 @@ target however it chooses.</p>
 </table>
 
 ### ExtendedAttributeIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ExtendedAttributeIterator_GetNext_Result data-text="ExtendedAttributeIterator_GetNext_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=682)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=707)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ExtendedAttributeIterator_GetNext_Result.response">
@@ -5686,7 +5670,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Linkable_LinkInto_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Linkable_LinkInto_Result data-text="Linkable_LinkInto_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=717)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=742)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Linkable_LinkInto_Result.response">
@@ -5751,7 +5735,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_GetAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_GetAttributes_Result data-text="Node_GetAttributes_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=586)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=611)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_GetAttributes_Result.response">
@@ -5773,7 +5757,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_GetExtendedAttribute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Node_GetExtendedAttribute_Result data-text="Node_GetExtendedAttribute_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=635)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=660)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_GetExtendedAttribute_Result.response">
@@ -5794,28 +5778,28 @@ into a vmo buffer.</p>
         </tr>
 </table>
 
-### Node_GetFlags2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_GetFlags2_Result data-text="Node_GetFlags2_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=423)*
+### Node_GetFlags_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_GetFlags_Result data-text="Node_GetFlags_Result"}
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=448)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Node_GetFlags2_Result.response">
-<td><h3 id="Node_GetFlags2_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="Node_GetFlags_Result.response">
+<td><h3 id="Node_GetFlags_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Node_GetFlags2_Response'>Node_GetFlags2_Response</a></code>
+                <code><a class='link' href='#Node_GetFlags_Response'>Node_GetFlags_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Node_GetFlags2_Result.err">
-<td><h3 id="Node_GetFlags2_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="Node_GetFlags_Result.err">
+<td><h3 id="Node_GetFlags_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Node_GetFlags2_Result.framework_err">
-<td><h3 id="Node_GetFlags2_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+        <tr id="Node_GetFlags_Result.framework_err">
+<td><h3 id="Node_GetFlags_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
@@ -5825,7 +5809,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_RemoveExtendedAttribute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_RemoveExtendedAttribute_Result data-text="Node_RemoveExtendedAttribute_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=673)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=698)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_RemoveExtendedAttribute_Result.response">
@@ -5847,7 +5831,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_SetExtendedAttribute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_SetExtendedAttribute_Result data-text="Node_SetExtendedAttribute_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=662)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=687)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_SetExtendedAttribute_Result.response">
@@ -5868,28 +5852,28 @@ into a vmo buffer.</p>
         </tr>
 </table>
 
-### Node_SetFlags2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_SetFlags2_Result data-text="Node_SetFlags2_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=440)*
+### Node_SetFlags_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_SetFlags_Result data-text="Node_SetFlags_Result"}
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=465)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Node_SetFlags2_Result.response">
-<td><h3 id="Node_SetFlags2_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="Node_SetFlags_Result.response">
+<td><h3 id="Node_SetFlags_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Node_SetFlags2_Response'>Node_SetFlags2_Response</a></code>
+                <code><a class='link' href='#Node_SetFlags_Response'>Node_SetFlags_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Node_SetFlags2_Result.err">
-<td><h3 id="Node_SetFlags2_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="Node_SetFlags_Result.err">
+<td><h3 id="Node_SetFlags_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Node_SetFlags2_Result.framework_err">
-<td><h3 id="Node_SetFlags2_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+        <tr id="Node_SetFlags_Result.framework_err">
+<td><h3 id="Node_SetFlags_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
@@ -5899,7 +5883,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_Sync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_Sync_Result data-text="Node_Sync_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=609)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=634)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_Sync_Result.response">
@@ -5921,7 +5905,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_UpdateAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_UpdateAttributes_Result data-text="Node_UpdateAttributes_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=597)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=622)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_UpdateAttributes_Result.response">
@@ -5965,7 +5949,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Representation [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Representation data-text="Representation"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=509)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=534)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Representation.connector">
