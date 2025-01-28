@@ -16,6 +16,12 @@ Platform configuration options for the starnix area.
             <td>Whether power suspend/resume is supported.</td>
             <td></td>
         </tr>
+        <tr id="storage_power_management_enabled">
+            <td><code>storage_power_management_enabled</code></td>
+            <td><code>bool</code></td>
+            <td>Whether storage power management is supported. This will only work on |suspend_enabled| is also true. TODO(https://fxbug.dev/383772372): Remove when no longer needed.</td>
+            <td>true</td>
+        </tr>
         <tr id="metrics_logging_config">
             <td><code>metrics_logging_config</code></td>
             <td><code>Option<Utf8PathBuf></code></td>
