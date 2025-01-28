@@ -16,7 +16,7 @@ A new implementation of fuchsia_product_configuration that takes raw a json conf
 | cache_packages | Fuchsia packages to be included in cache. | `None` |
 | base_driver_packages | Base driver packages to include in product. | `None` |
 | ota_configuration | OTA configuration to use with the product. | `None` |
-| relative_paths | Whether to generate an Assembly product configuration<br>with relative path, so it can be relocated. | `False` |
+| relative_paths | - | `False` |
 | kwargs | Common bazel rule args passed through to the implementation rule. | - |
 
 

@@ -12,8 +12,8 @@
 | :------------- | :------------- | :------------- |
 | name | - | - |
 | product_config_dir | - | - |
-| product_config_filename | - | - |
 | build_type | - | - |
+| product_config_filename | - | `""` |
 | kwargs | - | - |
 
 
