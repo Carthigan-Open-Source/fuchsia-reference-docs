@@ -1,4 +1,6 @@
 toc:
+- title: assembly_generate_config
+  path: "/reference/tools/sdk/assembly_generate_config.md"
 - title: bindc
   path: "/reference/tools/sdk/bindc.md"
 - title: blobfs-compression
