@@ -95,6 +95,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.boot.metadata/index">fuchsia.boot.metadata</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.buildinfo/index">fuchsia.buildinfo</a></td>
     <td></td>
 </tr>
