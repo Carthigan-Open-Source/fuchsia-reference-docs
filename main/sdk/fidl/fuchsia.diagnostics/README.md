@@ -191,6 +191,40 @@ in the system.</p>
 </table>
 
 
+### SetComponentInterest {#LogSettings.SetComponentInterest}
+
+<p>Requests a change in interest for the matched components.</p>
+<p>Each component holds a set of requested interests.</p>
+<p>When a new request on LogSettings#SetComponentInterest is received,
+the sets for matched components receive the new minimum interest.
+If the interest is less than the previous minimum interest, then a
+<code>SetComponentInterest</code> request is sent with the new minimum interest.</p>
+<p>If a connection to <code>LogSettings</code> sends another <code>SetComponentInterest</code>
+request, its previous interest request will be undone.</p>
+<p>When the connection to <code>LogSettings</code> is finished, the interests are
+undone, unless persist is set to true. Each matched component minimum
+interest is updated with the new minimum interest in the set.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#LogSettings.SetComponentInterest_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#LogSettingsSetComponentInterestRequest'>LogSettingsSetComponentInterestRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#LogSettings.SetComponentInterest_Response}
+
+&lt;EMPTY&gt;
+
 ### SetInterest {#LogSettings.SetInterest}
 
 <p>Requests a change in interest for the matched components.</p>
@@ -204,7 +238,7 @@ request, its previous interest request will be undone.</p>
 <p>When the connection to <code>LogSettings</code> is finished, the interests are
 undone. Each matched component minimum interest is updated with the
 new minimum interest in the set.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 12</span></div>
 
 
 
@@ -601,6 +635,34 @@ e.g. for filtering messages or controlling their generation.</p>
             <td><p>Minimum desired severity. Components should include records at or
 above this severity.</p>
 <p>If not present, interpreted as Severity.INFO.</p>
+</td>
+        </tr>
+</table>
+
+### LogSettingsSetComponentInterestRequest  {#LogSettingsSetComponentInterestRequest data-text="LogSettingsSetComponentInterestRequest"}
+
+
+*Defined in [fuchsia.diagnostics/log_settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_settings.fidl;l=64)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="LogSettingsSetComponentInterestRequest.selectors">
+<td><h3 id="LogSettingsSetComponentInterestRequest.selectors" class="add-link hide-from-toc">1</h3></td>
+            <td><code>selectors</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#LogInterestSelector'>LogInterestSelector</a>&gt;:64</code>
+            </td>
+            <td><p>List of selectors. Required.</p>
+</td>
+        </tr>
+        <tr id="LogSettingsSetComponentInterestRequest.persist">
+<td><h3 id="LogSettingsSetComponentInterestRequest.persist" class="add-link hide-from-toc">2</h3></td>
+            <td><code>persist</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether or not to persist the setting change after disconnection.
+Optional. Defaults to false.</p>
 </td>
         </tr>
 </table>
