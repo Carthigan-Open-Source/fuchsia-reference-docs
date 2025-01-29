@@ -149,6 +149,10 @@ Platform configuration options for the component id index which describes consis
     <td>Platform configuration options for driver framework support.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/Earcons">Earcons</a></td>
+    <td>Earcons are "audible icons"</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/ExampleConfig">ExampleConfig</a></td>
     <td>This struct configures the example subsystem which is used for documentation and testing. The example subsystem is only configured when the example enabled option is set.</td>
 </tr>
@@ -483,6 +487,10 @@ no description</td>
 <tr>
     <td><a href="/reference/assembly/SystemRecovery">SystemRecovery</a></td>
     <td>Which system recovery implementation to include in the image</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/SystemSoundsConfig">SystemSoundsConfig</a></td>
+    <td>Platform configuration options for system sounds</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/TeeClient">TeeClient</a></td>

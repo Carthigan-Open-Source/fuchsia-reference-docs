@@ -28,6 +28,14 @@ Platform configuration options.  These are the options that pertain to the platf
             <td>Platform configuration options for time maintenance and timekeeping.</td>
             <td>\[object]</td>
         </tr>
+        <tr id="system_sounds">
+            <td><code>system_sounds</code></td>
+            <td><code><a class='link' href="../SystemSoundsConfig">SystemSoundsConfig</code></td>
+            <td>System sounds configuration
+
+sounds to play on various system events.</td>
+            <td>\[object]</td>
+        </tr>
         <tr id="sysmem">
             <td><code>sysmem</code></td>
             <td><code><a class='link' href="../PlatformSysmemConfig">PlatformSysmemConfig</code></td>
