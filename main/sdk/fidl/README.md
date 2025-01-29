@@ -697,6 +697,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.power/index">fuchsia.power</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.power.broker/index">fuchsia.power.broker</a></td>
     <td></td>
 </tr>
