@@ -34,14 +34,6 @@ This file must be raw text for displaying.</td>
 This is a a map of channel names to indices, when the current OTA channel matches one of the names in the file, if a stored index is less than the index value in the file, a factory reset is triggered.</td>
             <td></td>
         </tr>
-        <tr id="factory_reset_trigger">
-            <td><code>factory_reset_trigger</code></td>
-            <td><code>bool</code></td>
-            <td>Whether to include the factory-reset-trigger package.
-
-This field is deprecated, and ignored if the 'factory_reset_trigger_config' field is provided.</td>
-            <td></td>
-        </tr>
         <tr id="check_for_managed_mode">
             <td><code>check_for_managed_mode</code></td>
             <td><code>bool</code></td>
