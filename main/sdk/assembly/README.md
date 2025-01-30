@@ -161,6 +161,10 @@ Platform configuration options for the component id index which describes consis
     <td>Platform configuration options for the factory data store.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/FactoryStoreProvidersConfig">FactoryStoreProvidersConfig</a></td>
+    <td>Platform configuration options for the factory store providers</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/FeatureControl">FeatureControl</a></td>
     <td>Options for features that may either be forced on, forced off, or allowed to be either on or off. Features default to disabled.</td>
 </tr>

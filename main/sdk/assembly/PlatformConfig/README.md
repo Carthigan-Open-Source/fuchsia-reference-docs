@@ -154,6 +154,12 @@ SetUI is added to the platform config on all Standard systems.</td>
 This is the most-significant determination of the availability of major subsystems.</td>
             <td>standard</td>
         </tr>
+        <tr id="factory_store_providers">
+            <td><code>factory_store_providers</code></td>
+            <td><code><a class='link' href="../FactoryStoreProvidersConfig">FactoryStoreProvidersConfig</code></td>
+            <td>Platform configuration for the factory store providers</td>
+            <td>\[object]</td>
+        </tr>
         <tr id="example_config">
             <td><code>example_config</code></td>
             <td><code><a class='link' href="../ExampleConfig">ExampleConfig</code></td>
