@@ -481,6 +481,12 @@ no description</td>
     <td>Specifies the configuration for the Bluetooth Snoop component (`bt-snoop`).</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/StarnixVolumeConfig">StarnixVolumeConfig</a></td>
+    <td>Platform configuration options for the main Starnix volume.
+
+If set, this field specifies the name of the volume which the main Starnix component will store its mutable data in.  If unset, Starnix will rely on a storage capability instead.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/StorageConfig">StorageConfig</a></td>
     <td>Platform configuration options for storage support.</td>
 </tr>

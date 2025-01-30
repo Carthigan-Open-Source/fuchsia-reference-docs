@@ -10,6 +10,12 @@ Platform configuration options for storage support.
             <td>Enables storage-host.  See RFC (https://fxrev.dev/1077832) for details.</td>
             <td></td>
         </tr>
+        <tr id="starnix_volume">
+            <td><code>starnix_volume</code></td>
+            <td><code><a class='link' href="../StarnixVolumeConfig">StarnixVolumeConfig</code></td>
+            <td></td>
+            <td>\[object]</td>
+        </tr>
         <tr id="mutable_storage_garbage_collection">
             <td><code>mutable_storage_garbage_collection</code></td>
             <td><code>bool</code></td>
