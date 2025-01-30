@@ -42,6 +42,11 @@ Physical interrupts are obtained by drivers through various DDK APIs.
 Physical interrupts honor the options `ZX_INTERRUPT_EDGE_LOW`, `ZX_INTERRUPT_EDGE_HIGH`,
 `ZX_INTERRUPT_LEVEL_LOW`, `ZX_INTERRUPT_LEVEL_HIGH`, and `ZX_INTERRUPT_REMAP_IRQ`.
 
+Both physical and virtual interrupts honor the option `ZX_INTERRUPT_TIMESTAMP_MONO`.
+An interrupt created with this option will return a monotonic timestamp from
+[`zx_interrupt_wait()`], and will assume timestamps passed to [`zx_interrupt_trigger()`]
+are on the monotonic timeline. By default, these timestamps operate on the boot timeline.
+
 The handles will have `ZX_RIGHT_INSPECT`, `ZX_RIGHT_DUPLICATE`, `ZX_RIGHT_TRANSFER`
 (allowing them to be sent to another process via [`zx_channel_write()`]), `ZX_RIGHT_READ`,
 `ZX_RIGHT_WRITE` (required for [`zx_interrupt_ack()`]), `ZX_RIGHT_WAIT` (required for

@@ -22,7 +22,7 @@ Triggers a virtual interrupt object.
 
 zx_status_t zx_interrupt_trigger(zx_handle_t handle,
                                  uint32_t options,
-                                 zx_instant_boot_t timestamp);
+                                 zx_time_t timestamp);
 ```
 
 ## Description
@@ -32,6 +32,10 @@ causing an interrupt message packet to arrive on the bound port, if it is bound
 to a port, or [`zx_interrupt_wait()`] to return if it is waiting on this interrupt.
 
 *options* must be zero.
+
+*timestamp* is by default interpreted as a timestamp on `ZX_CLOCK_BOOT`. However, if
+the interrupt was created with the `ZX_INTERRUPT_TIMESTAMP_MONO` option, then this
+timestamp will be interpreted as a timestamp on `ZX_CLOCK_MONOTONIC`.
 
 ## Rights
 

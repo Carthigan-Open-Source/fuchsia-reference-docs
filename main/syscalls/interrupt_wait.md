@@ -20,7 +20,7 @@ Wait for an interrupt.
 ```c
 #include <zircon/syscalls.h>
 
-zx_status_t zx_interrupt_wait(zx_handle_t handle, zx_instant_boot_t* out_timestamp);
+zx_status_t zx_interrupt_wait(zx_handle_t handle, zx_time_t* out_timestamp);
 ```
 
 ## Description
@@ -41,8 +41,10 @@ The wait may be aborted with [`zx_interrupt_destroy()`] or by closing the handle
 ## Return value
 
 `zx_interrupt_wait()` returns `ZX_OK` on success, and *out_timestamp*, if
-non-NULL, returns the timestamp of when the interrupt was triggered (relative
-to `ZX_CLOCK_BOOT`)
+non-NULL, returns the timestamp of when the interrupt was triggered. By default,
+this timestamp is relative to `ZX_CLOCK_BOOT`. However, if the interrupt was
+created using the `ZX_INTERRUPT_TIMESTAMP_MONO` flag, this timestamp will be
+relative to `ZX_CLOCK_MONOTONIC`.
 
 ## Errors
 
