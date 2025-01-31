@@ -1438,6 +1438,8 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [connect](#ffx_bluetooth_peer_connect) | Connect to a peer.
+| [disconnect](#ffx_bluetooth_peer_disconnect) | Disconnect from a peer.
 | [list](#ffx_bluetooth_peer_list) | Show all known peers in a summarized view (optionally filtered).
 | [show](#ffx_bluetooth_peer_show) | Show details for a known peer.
 
@@ -1446,6 +1448,62 @@ __Examples__
 
 
 <pre>ffx bluetooth peer</pre>
+
+
+
+
+
+
+
+#### connect {#ffx_bluetooth_peer_connect}
+
+Connect to a peer.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth peer connect id_or_addr
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>ffx bluetooth peer connect <id|addr></pre>
+
+
+
+
+
+
+
+#### disconnect {#ffx_bluetooth_peer_disconnect}
+
+Disconnect from a peer.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth peer disconnect id_or_addr
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>ffx bluetooth peer disconnect <id|addr></pre>
 
 
 
