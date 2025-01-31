@@ -3280,9 +3280,20 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: virtual-audio-dfv2-driver
+  path: //src/media/audio/drivers/virtual-audio-dfv2
+  short_description: Virtual audio DFv2 driver used for integration testing
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: virtual_audio_driver
   path: //src/media/audio/drivers/virtual_audio
-  short_description: Virtual audio driver used for integration testing
+  short_description: Virtual audio DFv1 driver used for integration testing
   supported_system_configurations: []
 - areas:
   - DriverFramework
