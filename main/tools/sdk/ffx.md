@@ -340,7 +340,7 @@ Arguments for performing a high-level product assembly operation.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx assembly product --product <product> --board-info <board-info> --outdir <outdir> [--gendir <gendir>] --input-bundles-dir <input-bundles-dir> [--legacy-bundle <legacy-bundle>] [--package-validation <package-validation>] [--custom-kernel-aib <custom-kernel-aib>] [--developer-overrides <developer-overrides>]
+Usage:  ffx assembly product --product <product> --board-info <board-info> --outdir <outdir> [--gendir <gendir>] --input-bundles-dir <input-bundles-dir> [--legacy-bundle <legacy-bundle>] [--package-validation <package-validation>] [--custom-kernel-aib <custom-kernel-aib>] [--suppress-overrides-warning] [--developer-overrides <developer-overrides>]
 
 ```
 
@@ -355,6 +355,7 @@ __Options__ | &nbsp;
 | <nobr>--legacy-bundle</nobr> | the path to the legacy assembly input bundle directory
 | <nobr>--package-validation</nobr> | disable validation of the assembly's packages
 | <nobr>--custom-kernel-aib</nobr> | path to an AIB containing a customized kernel zbi to use instead of the one in the platform AIBs.
+| <nobr>--suppress-overrides-warning</nobr> | whether to hide the warning that shows the overrides that are enabled. This can be helpful to disable for test assemblies.
 | <nobr>--developer-overrides</nobr> | path to a file specifying developer-level overrides for assembly.
 
 
