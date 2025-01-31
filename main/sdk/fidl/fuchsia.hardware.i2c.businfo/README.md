@@ -14,8 +14,8 @@
 ### I2CBusMetadata  {#I2CBusMetadata data-text="I2CBusMetadata"}
 
 
-*Defined in [fuchsia.hardware.i2c.businfo/businfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c.businfo/businfo.fidl;l=40)*
-<p>Passed to the i2c driver in metadata as DEVICE_METADATA_I2C_CHANNELS.</p>
+*Defined in [fuchsia.hardware.i2c.businfo/businfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c.businfo/businfo.fidl;l=41)*
+<p>Provided by the i2c platform device as metadata.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
