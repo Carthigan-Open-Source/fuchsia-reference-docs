@@ -7602,7 +7602,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ## Provider {#Provider}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1208)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1223)*
 <p>Provider implements the POSIX sockets API.</p>
 <p><em>Warning:</em> This protocol is not yet ready for direct use by clients.
 Instead, clients should use the BSD sockets API to interact with sockets.
@@ -7681,6 +7681,51 @@ TODO(https://fxbug.dev/42165881): Remove this method once no more callers rely o
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Provider_DatagramSocketDeprecated_Result'>Provider_DatagramSocketDeprecated_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### DatagramSocketWithOptions {#Provider.DatagramSocketWithOptions}
+
+<p>Requests a datagram socket with the specifed parameters and the creation
+options.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Provider.DatagramSocketWithOptions_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>domain</code></td>
+            <td>
+                <code><a class='link' href='#Domain'>Domain</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>proto</code></td>
+            <td>
+                <code><a class='link' href='#DatagramSocketProtocol'>DatagramSocketProtocol</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>opts</code></td>
+            <td>
+                <code><a class='link' href='#SocketCreationOptions'>SocketCreationOptions</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Provider.DatagramSocketWithOptions_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Provider_DatagramSocketWithOptions_Result'>Provider_DatagramSocketWithOptions_Result</a></code>
             </td>
         </tr>
 </table>
@@ -7838,6 +7883,51 @@ describing the network interfaces on the system.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Provider_StreamSocket_Result'>Provider_StreamSocket_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### StreamSocketWithOptions {#Provider.StreamSocketWithOptions}
+
+<p>Requests a stream socket with the specifed parameters and the creation
+options.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Provider.StreamSocketWithOptions_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>domain</code></td>
+            <td>
+                <code><a class='link' href='#Domain'>Domain</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>proto</code></td>
+            <td>
+                <code><a class='link' href='#StreamSocketProtocol'>StreamSocketProtocol</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>opts</code></td>
+            <td>
+                <code><a class='link' href='#SocketCreationOptions'>SocketCreationOptions</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Provider.StreamSocketWithOptions_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Provider_StreamSocketWithOptions_Result'>Provider_StreamSocketWithOptions_Result</a></code>
             </td>
         </tr>
 </table>
@@ -14163,8 +14253,31 @@ address to which the socket is bound).</p>
         </tr>
 </table>
 
+### Marks  {#Marks data-text="Marks"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1210)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Marks.domain">
+            <td><code>domain</code></td>
+            <td>
+                <code><a class='link' href='#MarkDomain'>MarkDomain</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="Marks.mark">
+            <td><code>mark</code></td>
+            <td>
+                <code><a class='link' href='#OptionalUint32'>OptionalUint32</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Provider_DatagramSocketDeprecated_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_DatagramSocketDeprecated_Response data-text="Provider_DatagramSocketDeprecated_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1222)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1248)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14179,7 +14292,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### Provider_InterfaceIndexToName_Response  {#Provider_InterfaceIndexToName_Response data-text="Provider_InterfaceIndexToName_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1239)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1277)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14194,7 +14307,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### Provider_InterfaceNameToFlags_Response  {#Provider_InterfaceNameToFlags_Response data-text="Provider_InterfaceNameToFlags_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1253)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1291)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14209,7 +14322,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### Provider_InterfaceNameToIndex_Response  {#Provider_InterfaceNameToIndex_Response data-text="Provider_InterfaceNameToIndex_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1246)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1284)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14223,8 +14336,23 @@ address to which the socket is bound).</p>
         </tr>
 </table>
 
+### Provider_StreamSocketWithOptions_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_StreamSocketWithOptions_Response data-text="Provider_StreamSocketWithOptions_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1231)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Provider_StreamSocketWithOptions_Response.s">
+            <td><code>s</code></td>
+            <td>
+                <code>client_end:<a class='link' href='#StreamSocket'>StreamSocket</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Provider_StreamSocket_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_StreamSocket_Response data-text="Provider_StreamSocket_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1213)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1239)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -15418,6 +15546,27 @@ sending an IPv6 packet.</p>
                 <code><a class='link' href='#DatagramSocketSendControlData'>DatagramSocketSendControlData</a></code>
             </td>
             <td><p>Ancillary control message data used for sending the payload.</p>
+</td>
+        </tr>
+</table>
+
+### SocketCreationOptions  {#SocketCreationOptions data-text="SocketCreationOptions"}
+
+
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1207)*
+<p>Options that can be provided at socket creation.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SocketCreationOptions.marks">
+<td><h3 id="SocketCreationOptions.marks" class="add-link hide-from-toc">1</h3></td>
+            <td><code>marks</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Marks'>Marks</a>&gt;:2</code>
+            </td>
+            <td><p>The marks for the created socket. The marks are operated in order and if there are
+multiple marks for the same domain, the last value wins.</p>
 </td>
         </tr>
 </table>
@@ -17374,7 +17523,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### Provider_DatagramSocketDeprecated_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_DatagramSocketDeprecated_Result data-text="Provider_DatagramSocketDeprecated_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1222)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1248)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Provider_DatagramSocketDeprecated_Result.response">
@@ -17395,8 +17544,52 @@ readiness or shutdown-ness.</p>
         </tr>
 </table>
 
+### Provider_DatagramSocketWithOptions_Response [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_DatagramSocketWithOptions_Response data-text="Provider_DatagramSocketWithOptions_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1268)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Provider_DatagramSocketWithOptions_Response.datagram_socket">
+<td><h3 id="Provider_DatagramSocketWithOptions_Response.datagram_socket" class="add-link hide-from-toc">1</h3></td>
+            <td><code>datagram_socket</code></td>
+            <td>
+                <code>client_end:<a class='link' href='#DatagramSocket'>DatagramSocket</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Provider_DatagramSocketWithOptions_Response.synchronous_datagram_socket">
+<td><h3 id="Provider_DatagramSocketWithOptions_Response.synchronous_datagram_socket" class="add-link hide-from-toc">2</h3></td>
+            <td><code>synchronous_datagram_socket</code></td>
+            <td>
+                <code>client_end:<a class='link' href='#SynchronousDatagramSocket'>SynchronousDatagramSocket</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Provider_DatagramSocketWithOptions_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_DatagramSocketWithOptions_Result data-text="Provider_DatagramSocketWithOptions_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1268)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Provider_DatagramSocketWithOptions_Result.response">
+<td><h3 id="Provider_DatagramSocketWithOptions_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Provider_DatagramSocketWithOptions_Response'>Provider_DatagramSocketWithOptions_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Provider_DatagramSocketWithOptions_Result.err">
+<td><h3 id="Provider_DatagramSocketWithOptions_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Provider_DatagramSocket_Response [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_DatagramSocket_Response data-text="Provider_DatagramSocket_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1230)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1256)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Provider_DatagramSocket_Response.datagram_socket">
@@ -17418,7 +17611,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### Provider_DatagramSocket_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_DatagramSocket_Result data-text="Provider_DatagramSocket_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1230)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1256)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Provider_DatagramSocket_Result.response">
@@ -17440,7 +17633,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### Provider_InterfaceIndexToName_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Provider_InterfaceIndexToName_Result data-text="Provider_InterfaceIndexToName_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1239)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1277)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Provider_InterfaceIndexToName_Result.response">
@@ -17462,7 +17655,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### Provider_InterfaceNameToFlags_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Provider_InterfaceNameToFlags_Result data-text="Provider_InterfaceNameToFlags_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1253)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1291)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Provider_InterfaceNameToFlags_Result.response">
@@ -17484,7 +17677,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### Provider_InterfaceNameToIndex_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Provider_InterfaceNameToIndex_Result data-text="Provider_InterfaceNameToIndex_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1246)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1284)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Provider_InterfaceNameToIndex_Result.response">
@@ -17505,8 +17698,30 @@ readiness or shutdown-ness.</p>
         </tr>
 </table>
 
+### Provider_StreamSocketWithOptions_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_StreamSocketWithOptions_Result data-text="Provider_StreamSocketWithOptions_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1231)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Provider_StreamSocketWithOptions_Result.response">
+<td><h3 id="Provider_StreamSocketWithOptions_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Provider_StreamSocketWithOptions_Response'>Provider_StreamSocketWithOptions_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Provider_StreamSocketWithOptions_Result.err">
+<td><h3 id="Provider_StreamSocketWithOptions_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Provider_StreamSocket_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_StreamSocket_Result data-text="Provider_StreamSocket_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1213)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1239)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Provider_StreamSocket_Result.response">
@@ -18448,6 +18663,16 @@ of the fast protocol.</p>
 is defined in <code>//zircon/system/public/zircon/types.h</code> and bounds the number of eventpairs
 in a single call to <code>zx_object_wait_many</code>. The bias leaves room to allow clients to wait
 for errors on the zircon socket in the same call.</p>
+</td>
+        </tr>
+        <tr id="MAX_SOCKET_CREATION_MARKS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1203">MAX_SOCKET_CREATION_MARKS</a></td>
+                <td>
+                    <code>2</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum number of socket marks that can be specified in <a class='link' href='#SocketCreationOptions'>SocketCreationOptions</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
         <tr id="SIGNAL_DATAGRAM_ERROR">
