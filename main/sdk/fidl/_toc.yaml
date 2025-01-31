@@ -563,9 +563,6 @@ toc:
   - title: fuchsia.starnix.container
     path: /reference/fidl/fuchsia.starnix.container
     version_added: "18"
-  - title: fuchsia.starnix.runner
-    path: /reference/fidl/fuchsia.starnix.runner
-    version_added: "HEAD"
   - title: fuchsia.storage.ftl
     path: /reference/fidl/fuchsia.storage.ftl
     version_added: "NEXT"
