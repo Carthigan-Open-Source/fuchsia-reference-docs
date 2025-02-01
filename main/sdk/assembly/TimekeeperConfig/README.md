@@ -40,4 +40,10 @@ Platform configuration options for the input area.
             <td>The time to wait until retrying to sample the pull time source, expressed in seconds.</td>
             <td>300</td>
         </tr>
+        <tr id="always_on_counter">
+            <td><code>always_on_counter</code></td>
+            <td><code>bool</code></td>
+            <td>If set, the hardware has a counter that is always on and operates even if the rest of the hardware system is in a low power state.</td>
+            <td></td>
+        </tr>
 </table>
