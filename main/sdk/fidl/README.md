@@ -319,6 +319,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.cpu.ctrl/index">fuchsia.hardware.cpu.ctrl</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.gpio/index">fuchsia.hardware.gpio</a></td>
     <td></td>
 </tr>

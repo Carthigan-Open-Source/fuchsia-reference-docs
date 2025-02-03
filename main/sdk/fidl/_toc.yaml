@@ -236,6 +236,9 @@ toc:
   - title: fuchsia.hardware.clockimpl
     path: /reference/fidl/fuchsia.hardware.clockimpl
     version_added: "22"
+  - title: fuchsia.hardware.cpu.ctrl
+    path: /reference/fidl/fuchsia.hardware.cpu.ctrl
+    version_added: "HEAD"
   - title: fuchsia.hardware.gpio
     path: /reference/fidl/fuchsia.hardware.gpio
     version_added: "25"
