@@ -5997,7 +5997,7 @@ Sets the severity, but doesn't view any logs.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx log set-severity [--no-persist] [--force] [--component <component...>]
+Usage:  ffx log set-severity [--no-persist] [--force] [interest_selector...]
 
 ```
 
@@ -6006,7 +6006,6 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--no-persist</nobr> | if true, doesn't persist the interest setting and blocks forever, keeping the connection open. Interest settings will be reset when the command exits.
 | <nobr>--force</nobr> | if enabled, selectors will be passed directly to Archivist without any filtering. If disabled and no matching components are found, the user will be prompted to either enable this or be given a list of selectors to choose from.
-| <nobr>--component</nobr> | configure the log settings on the target device for components matching the given selector. This modifies the minimum log severity level emitted by components during the logging session. Specify using the format <component-selector>#<log-level>, with level as one of FATAL|ERROR|WARN|INFO|DEBUG|TRACE. May be repeated. Cannot be used in conjunction with --set-severity-persist.
 
 
 
