@@ -18,10 +18,4 @@ This is a high-level operation that takes a more abstract description of what is
             <td></td>
             <td></td>
         </tr>
-        <tr id="file_relative_paths">
-            <td><code>file_relative_paths</code></td>
-            <td><code>bool</code></td>
-            <td></td>
-            <td></td>
-        </tr>
 </table>
