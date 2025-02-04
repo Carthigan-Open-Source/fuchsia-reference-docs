@@ -347,7 +347,7 @@ Usage:  ffx assembly product --product <product> --board-info <board-info> --out
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--product</nobr> | the configuration file that describes the product assembly to perform.
+| <nobr>--product</nobr> | the product configuration directory.
 | <nobr>--board-info</nobr> | the file containing information about the board that the product is being assembled to run on.
 | <nobr>--outdir</nobr> | the directory to write assembled outputs to.
 | <nobr>--gendir</nobr> | the directory to write generated intermediate files to.

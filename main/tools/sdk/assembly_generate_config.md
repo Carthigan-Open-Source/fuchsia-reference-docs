@@ -41,7 +41,7 @@ __SUBCOMMANDS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_generate_config hybrid-product --input <input> [--config-path <config-path>] [--replace-package <replace-package...>] --output <output>
+Usage: assembly_generate_config hybrid-product --input <input> [--replace-package <replace-package...>] --output <output>
 
 Arguments to generate a hybrid product config.
 
@@ -54,7 +54,6 @@ __OPTIONS:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --input           the input product config directory.
-  --config-path     an optional path to the config file inside the directory.
   --replace-package a package to replace in the input.
   --output          the directory to write the product config to.
   --help            display usage information
