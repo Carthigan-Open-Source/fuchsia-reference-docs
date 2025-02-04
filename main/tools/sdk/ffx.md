@@ -12754,8 +12754,58 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [collaborative-reboot](#ffx_power_collaborative-reboot) | Interact with collaborative reboot
 | [debugcmd](#ffx_power_debugcmd) | Send a debug command to the Power Manager
 | [system-activity](#ffx_power_system-activity) | Manipulate SAG power elements
+
+
+
+
+
+
+
+
+### collaborative-reboot {#ffx_power_collaborative-reboot}
+
+Interact with collaborative reboot
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx power collaborative-reboot [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [perform-pending-reboot](#ffx_power_collaborative-reboot_perform-pending-reboot) | Perform a pending Collaborative Reboot, if any.
+
+
+
+
+
+
+
+
+#### perform-pending-reboot {#ffx_power_collaborative-reboot_perform-pending-reboot}
+
+Perform a pending Collaborative Reboot, if any.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx power collaborative-reboot perform-pending-reboot
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
 
 
 
