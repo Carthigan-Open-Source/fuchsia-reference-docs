@@ -13,7 +13,6 @@
 | name | - | - |
 | product_config_dir | - | - |
 | build_type | - | - |
-| product_config_filename | - | `""` |
 | kwargs | - | - |
 
 
