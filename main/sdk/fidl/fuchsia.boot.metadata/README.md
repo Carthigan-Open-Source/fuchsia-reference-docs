@@ -9,13 +9,13 @@
 
 ## **STRUCTS**
 
-### PartitionMap  {#PartitionMap data-text="PartitionMap"}
+### PartitionMapEntry  {#PartitionMapEntry data-text="PartitionMapEntry"}
 *Defined in [fuchsia.boot.metadata/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot.metadata/metadata.fidl;l=21)*
 <p>This is a direct copy of <a class='link' href='#zbi.PartitionMap'>zbi.PartitionMap</a>.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="PartitionMap.block_count">
+        <tr id="PartitionMapEntry.block_count">
             <td><code>block_count</code></td>
             <td>
                 <code>uint64</code>
@@ -24,7 +24,7 @@
 </td>
             <td>No default</td>
         </tr>
-        <tr id="PartitionMap.block_size">
+        <tr id="PartitionMapEntry.block_size">
             <td><code>block_size</code></td>
             <td>
                 <code>uint64</code>
@@ -33,7 +33,7 @@
 </td>
             <td>No default</td>
         </tr>
-        <tr id="PartitionMap.partition_count">
+        <tr id="PartitionMapEntry.partition_count">
             <td><code>partition_count</code></td>
             <td>
                 <code>uint32</code>
@@ -42,7 +42,7 @@
 </td>
             <td>No default</td>
         </tr>
-        <tr id="PartitionMap.reserved">
+        <tr id="PartitionMapEntry.reserved">
             <td><code>reserved</code></td>
             <td>
                 <code>uint32</code>
@@ -51,7 +51,7 @@
 </td>
             <td>No default</td>
         </tr>
-        <tr id="PartitionMap.guid">
+        <tr id="PartitionMapEntry.guid">
             <td><code>guid</code></td>
             <td>
                 <code><a class='link' href='#PartitionGuid'>PartitionGuid</a></code>
@@ -97,7 +97,7 @@
 <td><h3 id="PartitionMapMetadata.partition_map" class="add-link hide-from-toc">1</h3></td>
             <td><code>partition_map</code></td>
             <td>
-                <code><a class='link' href='#PartitionMap'>PartitionMap</a></code>
+                <code>vector&lt;<a class='link' href='#PartitionMapEntry'>PartitionMapEntry</a>&gt;</code>
             </td>
             <td><p>The partition map as described in the Zircon Boot Image.</p>
 </td>
