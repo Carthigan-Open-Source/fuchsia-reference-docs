@@ -554,7 +554,7 @@ returned in other encodings if need arises.</p>
 ### RebootReason [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RebootReason data-text="RebootReason"}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=49)*
+*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=55)*
 <p>Reasons why a device last rebooted.</p>
 
 <table>
@@ -1069,7 +1069,8 @@ always have a value this field is provided.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
-            <td><p>The uptime of the device before it rebooted.</p>
+            <td><p>The uptime of the device before it rebooted. This is the amount of time since boot,
+including any time spent in suspend-to-idle.</p>
 </td>
         </tr>
         <tr id="LastReboot.planned">
@@ -1084,6 +1085,17 @@ applied by the system.</p>
 parse the |reason| field.</p>
 <p>Planned reboots are by nature, graceful.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
+</td>
+        </tr>
+        <tr id="LastReboot.runtime">
+<td><h3 id="LastReboot.runtime" class="add-link hide-from-toc">5</h3></td>
+            <td><code>runtime</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>The runtime of the device before it rebooted. This is the amount of time since boot
+excluding any time spent in suspend-to-idle.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
