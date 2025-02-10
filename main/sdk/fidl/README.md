@@ -768,11 +768,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.session.power/index">fuchsia.session.power</a></td>
-    <td> APIs for power aspects of the session.
-</td>
-</tr>
-<tr>
     <td><a href="fuchsia.settings/index">fuchsia.settings</a></td>
     <td></td>
 </tr>
