@@ -1010,6 +1010,18 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
+  name: bus-kpci
+  path: //src/devices/bus/drivers/pci
+  short_description: PCI bus driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - PCI
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
   name: bus-pci
   path: //src/devices/bus/drivers/pci
   short_description: PCI bus driver
