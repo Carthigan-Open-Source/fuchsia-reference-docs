@@ -785,6 +785,13 @@ Assistant Key.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 </td>
         </tr>
+        <tr id="Key.SLEEP">
+<td><h3 id="Key.SLEEP" class="add-link hide-from-toc">SLEEP</h3></td>
+            <td><code>4294901763</code></td>
+            <td><p>Sleep Button.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
         <tr id="Key.UNKNOWN_0055">
 <td><h3 id="Key.UNKNOWN_0055" class="add-link hide-from-toc">UNKNOWN_0055</h3></td>
             <td><code>4294901845</code></td>
