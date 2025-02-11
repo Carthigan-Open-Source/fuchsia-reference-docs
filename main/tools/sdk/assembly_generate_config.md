@@ -41,7 +41,7 @@ __SUBCOMMANDS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_generate_config hybrid-product --input <input> [--replace-package <replace-package...>] --output <output>
+Usage: assembly_generate_config hybrid-product --input <input> [--replace-package <replace-package...>] --output <output> [--depfile <depfile>]
 
 Arguments to generate a hybrid product config.
 
@@ -56,6 +56,7 @@ __OPTIONS:__
   --input           the input product config directory.
   --replace-package a package to replace in the input.
   --output          the directory to write the product config to.
+  --depfile         a depfile to write.
   --help            display usage information
 
 
@@ -65,7 +66,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_generate_config product --config <config> --output <output>
+Usage: assembly_generate_config product --config <config> --output <output> [--depfile <depfile>]
 
 Arguments to generate a product config.
 
@@ -79,6 +80,7 @@ __OPTIONS:__
 
   --config          the input product config with absolute paths.
   --output          the directory to write the product config to.
+  --depfile         a depfile to write.
   --help            display usage information
 
 
