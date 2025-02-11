@@ -33,6 +33,63 @@ __SUBCOMMANDS:__
 
   product           Arguments to generate a product config.
   hybrid-product    Arguments to generate a hybrid product config.
+  board-input-bundle
+                    Arguments to generate a board input bundle.
+
+
+```
+
+## board-input-bundle
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: assembly_generate_config board-input-bundle --output <output> [--drivers <drivers>] [--base-packages <base-packages...>] [--bootfs-packages <bootfs-packages...>] [--cpu-manager-config <cpu-manager-config>] [--energy-model-config <energy-model-config>] [--kernel-boot-args <kernel-boot-args...>] [--power-manager-config <power-manager-config>] [--power-metrics-recorder-config <power-metrics-recorder-config>] [--system-power-mode-config <system-power-mode-config>] [--thermal-config <thermal-config>] [--thread-roles <thread-roles...>] [--sysmem-format-costs-config <sysmem-format-costs-config...>] [--depfile <depfile>]
+
+Arguments to generate a board input bundle.
+
+
+```
+
+__OPTIONS:__
+
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --output          the directory to write the board input bundle to.
+  --drivers         the path to the file that describes all the drivers to add
+                    to the bundle. The format of this file is a json list of
+                    dictionaries that specify the following fields: 1)
+                    'package': The path to the package manifest 2) 'set': The
+                    package set that it belongs to ("bootfs" or "base") 3)
+                    'components': A list of the driver components in this
+                    package.
+  --base-packages   the paths to package manifests for all packages to add to
+                    the base package set.
+  --bootfs-packages the paths to package manifests for all packages to add to
+                    the bootfs package set.
+  --cpu-manager-config
+                    cpu-manager configuration
+  --energy-model-config
+                    energy model configuration for processor power management
+  --kernel-boot-args
+                    arguments to pass to the kernel on boot
+  --power-manager-config
+                    power-manager configuration
+  --power-metrics-recorder-config
+                    power metrics recorder configuration
+  --system-power-mode-config
+                    system power modes configuration
+  --thermal-config  thermal management configuration
+  --thread-roles    thread role configuration files
+  --sysmem-format-costs-config
+                    sysmem format costs configuration files Each file's content
+                    bytes are a persistent fidl fuchsia.sysmem2.FormatCosts.
+                    Normally json\[5] would be preferable for config, but we
+                    generate this config in rust using FIDL types (to avoid
+                    repetition and to take advantage of FIDL rust codegen), and
+                    there's no json schema for FIDL types.
+  --depfile         a depfile to write.
+  --help            display usage information
 
 
 ```
