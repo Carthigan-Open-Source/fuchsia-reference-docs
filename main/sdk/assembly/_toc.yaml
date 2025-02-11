@@ -289,77 +289,77 @@ toc:
         path: /reference/assembly/ProductSessionConfig
       - title: initial_element
         path: /reference/assembly/InitialElement
-- title: WlanRoamingMode
-  path: /reference/assembly/WlanRoamingMode
-- title: HfpCodecId
-  path: /reference/assembly/HfpCodecId
 - title: MemoryMonitorVersion
   path: /reference/assembly/MemoryMonitorVersion
-- title: ReservedFvmVolumeConfig
-  path: /reference/assembly/ReservedFvmVolumeConfig
+- title: HfpAudioGatewayFeature
+  path: /reference/assembly/HfpAudioGatewayFeature
+- title: BluetoothProfilesConfig
+  path: /reference/assembly/BluetoothProfilesConfig
+- title: DeviceIdConfig
+  path: /reference/assembly/DeviceIdConfig
+- title: DriverDetails
+  path: /reference/assembly/DriverDetails
 - title: TrustedApp
   path: /reference/assembly/TrustedApp
+- title: OOMRebootTimeout
+  path: /reference/assembly/OOMRebootTimeout
+- title: ProductConfigData
+  path: /reference/assembly/ProductConfigData
+- title: Snoop
+  path: /reference/assembly/Snoop
 - title: MapConfig
   path: /reference/assembly/MapConfig
+- title: DataFilesystemFormat
+  path: /reference/assembly/DataFilesystemFormat
+- title: HfpConfig
+  path: /reference/assembly/HfpConfig
+- title: A2dpConfig
+  path: /reference/assembly/A2dpConfig
+- title: OtaConfigs
+  path: /reference/assembly/OtaConfigs
+- title: ProductPackageDetails
+  path: /reference/assembly/ProductPackageDetails
+- title: TeeClient
+  path: /reference/assembly/TeeClient
+- title: PolicyConfig
+  path: /reference/assembly/PolicyConfig
+- title: AvrcpConfig
+  path: /reference/assembly/AvrcpConfig
+- title: BlobFvmVolumeConfig
+  path: /reference/assembly/BlobFvmVolumeConfig
+- title: InputDeviceType
+  path: /reference/assembly/InputDeviceType
+- title: BluetoothCoreConfig
+  path: /reference/assembly/BluetoothCoreConfig
+- title: BlobfsLayout
+  path: /reference/assembly/BlobfsLayout
+- title: VerifyComponent
+  path: /reference/assembly/VerifyComponent
+- title: UrlOrMoniker
+  path: /reference/assembly/UrlOrMoniker
+- title: Severity
+  path: /reference/assembly/Severity
 - title: UsbPeripheralFunction
   path: /reference/assembly/UsbPeripheralFunction
 - title: WlanRoamingProfile
   path: /reference/assembly/WlanRoamingProfile
-- title: Snoop
-  path: /reference/assembly/Snoop
-- title: DeviceIdConfig
-  path: /reference/assembly/DeviceIdConfig
-- title: BluetoothCoreConfig
-  path: /reference/assembly/BluetoothCoreConfig
-- title: AvrcpConfig
-  path: /reference/assembly/AvrcpConfig
-- title: OtaConfigs
-  path: /reference/assembly/OtaConfigs
-- title: BlobFvmVolumeConfig
-  path: /reference/assembly/BlobFvmVolumeConfig
-- title: A2dpConfig
-  path: /reference/assembly/A2dpConfig
-- title: HfpAudioGatewayFeature
-  path: /reference/assembly/HfpAudioGatewayFeature
-- title: DataFilesystemFormat
-  path: /reference/assembly/DataFilesystemFormat
-- title: Severity
-  path: /reference/assembly/Severity
-- title: ComponentInitialInterest
-  path: /reference/assembly/ComponentInitialInterest
-- title: VerifyComponent
-  path: /reference/assembly/VerifyComponent
-- title: BluetoothProfilesConfig
-  path: /reference/assembly/BluetoothProfilesConfig
-- title: BlobfsLayout
-  path: /reference/assembly/BlobfsLayout
 - title: DataFvmVolumeConfig
   path: /reference/assembly/DataFvmVolumeConfig
-- title: InputDeviceType
-  path: /reference/assembly/InputDeviceType
-- title: UrlOrMoniker
-  path: /reference/assembly/UrlOrMoniker
-- title: ProductConfigData
-  path: /reference/assembly/ProductConfigData
 - title: PipelineType
   path: /reference/assembly/PipelineType
-- title: TeeClient
-  path: /reference/assembly/TeeClient
 - title: ArchivistPipeline
   path: /reference/assembly/ArchivistPipeline
-- title: FvmVolumeConfig
-  path: /reference/assembly/FvmVolumeConfig
-- title: DriverDetails
-  path: /reference/assembly/DriverDetails
+- title: ReservedFvmVolumeConfig
+  path: /reference/assembly/ReservedFvmVolumeConfig
 - title: AudioCoreConfig
   path: /reference/assembly/AudioCoreConfig
-- title: OOMRebootTimeout
-  path: /reference/assembly/OOMRebootTimeout
-- title: HfpConfig
-  path: /reference/assembly/HfpConfig
-- title: PolicyConfig
-  path: /reference/assembly/PolicyConfig
-- title: ProductPackageDetails
-  path: /reference/assembly/ProductPackageDetails
+- title: WlanRoamingMode
+  path: /reference/assembly/WlanRoamingMode
 - title: TeeClientFeatures
   path: /reference/assembly/TeeClientFeatures
+- title: HfpCodecId
+  path: /reference/assembly/HfpCodecId
+- title: FvmVolumeConfig
+  path: /reference/assembly/FvmVolumeConfig
+- title: ComponentInitialInterest
+  path: /reference/assembly/ComponentInitialInterest
