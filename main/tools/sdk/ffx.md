@@ -340,7 +340,7 @@ Arguments for performing a high-level product assembly operation.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx assembly product --product <product> --board-info <board-info> --outdir <outdir> [--gendir <gendir>] --input-bundles-dir <input-bundles-dir> [--legacy-bundle <legacy-bundle>] [--package-validation <package-validation>] [--custom-kernel-aib <custom-kernel-aib>] [--suppress-overrides-warning] [--developer-overrides <developer-overrides>]
+Usage:  ffx assembly product --product <product> --board-info <board-info> --outdir <outdir> [--gendir <gendir>] --input-bundles-dir <input-bundles-dir> [--legacy-bundle <legacy-bundle>] [--legacy-bundle-must-be-empty] [--package-validation <package-validation>] [--custom-kernel-aib <custom-kernel-aib>] [--suppress-overrides-warning] [--developer-overrides <developer-overrides>]
 
 ```
 
@@ -353,6 +353,7 @@ __Options__ | &nbsp;
 | <nobr>--gendir</nobr> | the directory to write generated intermediate files to.
 | <nobr>--input-bundles-dir</nobr> | the directory in which to find the platform assembly input bundles
 | <nobr>--legacy-bundle</nobr> | the path to the legacy assembly input bundle directory
+| <nobr>--legacy-bundle-must-be-empty</nobr> | enforce that the legacy AIB is empty
 | <nobr>--package-validation</nobr> | disable validation of the assembly's packages
 | <nobr>--custom-kernel-aib</nobr> | path to an AIB containing a customized kernel zbi to use instead of the one in the platform AIBs.
 | <nobr>--suppress-overrides-warning</nobr> | whether to hide the warning that shows the overrides that are enabled. This can be helpful to disable for test assemblies.
