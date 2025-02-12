@@ -14747,7 +14747,7 @@ Extract a package archive from the repository
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx repository package extract-archive -o <out> [-r <repository>] [-p <port>] package
+Usage:  ffx repository package extract-archive -o <out> [-r <repository>] [-p <port>] [--repo-path <repo-path>] package
 
 ```
 
@@ -14757,6 +14757,7 @@ __Options__ | &nbsp;
 | <nobr>-o, --out</nobr> | output path for the extracted archive.
 | <nobr>-r, --repository</nobr> | extract package from this repository.
 | <nobr>-p, --port</nobr> | repository server port number. Required disambiguate multiple repositories with the same name.
+| <nobr>--repo-path</nobr> | list packages stored in the repository stored on disk.
 
 
 
@@ -14773,15 +14774,16 @@ Inspect and manage package repositories
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx repository package list [-r <repository>] [-p <port>] [--full-hash] [--include-components <include-components>] [--include-size <include-size>]
+Usage:  ffx repository package list [-r <repository>] [-p <port>] [--repo-path <repo-path>] [--full-hash] [--include-components <include-components>] [--include-size <include-size>]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>-r, --repository</nobr> | list packages from this repository.
+| <nobr>-r, --repository</nobr> | list packages from a running repository with this name.
 | <nobr>-p, --port</nobr> | repository server port number. Required needed to disambiguate multiple repositories with the same name.
+| <nobr>--repo-path</nobr> | list packages stored in the repository stored on disk.
 | <nobr>--full-hash</nobr> | if true, package hashes will be displayed in full (i.e. not truncated).
 | <nobr>--include-components</nobr> | toggle whether components in each package will be fetched and shown in the output table
 | <nobr>--include-size</nobr> | toggle whether the sum of the uncompressed size of all blobs in each package will be calculated and shown in the output table
@@ -14801,7 +14803,7 @@ Inspect content of a package
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx repository package show [-r <repository>] [-p <port>] [--full-hash] [--include-subpackages <include-subpackages>] package
+Usage:  ffx repository package show [-r <repository>] [-p <port>] [--repo-path <repo-path>] [--full-hash] [--include-subpackages <include-subpackages>] package
 
 ```
 
@@ -14810,6 +14812,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-r, --repository</nobr> | list package contents from this repository.
 | <nobr>-p, --port</nobr> | repository server port number. Required to disambiguate multiple repositories with the same name.
+| <nobr>--repo-path</nobr> | list packages stored in the repository stored on disk.
 | <nobr>--full-hash</nobr> | if true, package hashes will be displayed in full (i.e. not truncated).
 | <nobr>--include-subpackages</nobr> | if true, show contents of subpackages contained in the package.
 
