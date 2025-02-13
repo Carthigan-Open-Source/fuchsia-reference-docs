@@ -24,7 +24,6 @@ included in the Fuchsia IDK.
 | cmc_manifest | cmc tool's manifest, required by ffx. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | cmc_includes | The collection of cml files to include in the cmc invocation | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | elf_test_runner_shard | The path to the elf test runner's cml shard. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | required | - |
-| far | far tool executable. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | ffx | ffx tool executable. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | ffx_assembly | ffx-assembly tool executable. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | ffx_assembly_fho_meta | ffx-assembly tool metadata. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
