@@ -245,6 +245,7 @@
 * [system_set_processor_power_domain](system_set_processor_power_domain.md) - Informs the kernel of the processor power levels within a given power
 * [system_set_processor_power_state](system_set_processor_power_state.md) - Updates the current processor power level state as observed by the kernel.
 * [system_suspend_enter](system_suspend_enter.md) - 
+* [system_watch_memory_stall](system_watch_memory_stall.md) - Retrieve an event that becomes signaled if the memory stall level
 
 ## Driver
 
