@@ -222,48 +222,10 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [board-input-bundle](#ffx_assembly_board-input-bundle) | Arguments for creating a Board Input Bundle for use by Assembly.
 | [create-system](#ffx_assembly_create-system) | create the system images.
 | [create-update](#ffx_assembly_create-update) | construct an UpdatePackage using images and package.
 | [product](#ffx_assembly_product) | Arguments for performing a high-level product assembly operation.
 | [size-check](#ffx_assembly_size-check) | Perform size checks (on packages or product based on the sub-command).
-
-
-
-
-
-
-
-
-### board-input-bundle {#ffx_assembly_board-input-bundle}
-
-Arguments for creating a Board Input Bundle for use by Assembly.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx assembly board-input-bundle --outdir <outdir> [--depfile <depfile>] [--drivers <drivers>] [--base-packages <base-packages...>] [--bootfs-packages <bootfs-packages...>] [--cpu-manager-config <cpu-manager-config>] [--energy-model-config <energy-model-config>] [--kernel-boot-args <kernel-boot-args...>] [--power-manager-config <power-manager-config>] [--power-metrics-recorder-config <power-metrics-recorder-config>] [--system-power-mode-config <system-power-mode-config>] [--thermal-config <thermal-config>] [--thread-roles <thread-roles...>] [--sysmem-format-costs-config <sysmem-format-costs-config...>]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-| <nobr>--outdir</nobr> | the directory to write the board input bundle to.
-| <nobr>--depfile</nobr> | the path to write a depfile to, which contains all the files read in the process of creating the bundle.  The output file listed in the depfile is '$outdir/board_input_bundle.json'.
-| <nobr>--drivers</nobr> | the path to the file that describes all the drivers to add to the bundle. The format of this file is a json list of dictionaries that specify the following fields: 1) 'package': The path to the package manifest 2) 'set': The package set that it belongs to ("bootfs" or "base") 3) 'components': A list of the driver components in this pacakge.
-| <nobr>--base-packages</nobr> | the paths to package manifests for all packages to add to the base package set.
-| <nobr>--bootfs-packages</nobr> | the paths to package manifests for all packages to add to the bootfs package set.
-| <nobr>--cpu-manager-config</nobr> | cpu-manager configuration
-| <nobr>--energy-model-config</nobr> | energy model configuration for processor power management
-| <nobr>--kernel-boot-args</nobr> | arguments to pass to the kernel on boot
-| <nobr>--power-manager-config</nobr> | power-manager configuration
-| <nobr>--power-metrics-recorder-config</nobr> | power metrics recorder configuration
-| <nobr>--system-power-mode-config</nobr> | system power modes configuration
-| <nobr>--thermal-config</nobr> | thermal management configuration
-| <nobr>--thread-roles</nobr> | thread role configuration files
-| <nobr>--sysmem-format-costs-config</nobr> | sysmem format costs configuration files Each file's content bytes are a persistent fidl fuchsia.sysmem2.FormatCosts. Normally json\[5] would be preferable for config, but we generate this config in rust using FIDL types (to avoid repetition and to take advantage of FIDL rust codegen), and there's no json schema for FIDL types.
-
-
 
 
 
