@@ -2311,3 +2311,19 @@ we see devices with more than the max amount.</p>
             <td></td>
         </tr>
 </table>
+
+## **SERVICES**
+
+### Service {#Service data-text="Service"}
+
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=83)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="input_device">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=84">input_device</a></td>
+            <td>
+                <code>fuchsia.input.report/InputDevice</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>

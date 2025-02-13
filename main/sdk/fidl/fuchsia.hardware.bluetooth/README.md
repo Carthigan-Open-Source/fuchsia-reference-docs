@@ -3396,6 +3396,19 @@ Update when adding new commands that might require a larger buffer.</p>
 
 ## **SERVICES**
 
+### EmulatorService {#EmulatorService data-text="EmulatorService"}
+
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=374)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="device">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=375">device</a></td>
+            <td>
+                <code>fuchsia.hardware.bluetooth/Emulator</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
 ### HciService {#HciService data-text="HciService"}
 
 *Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=193)*
@@ -3419,6 +3432,19 @@ Update when adding new commands that might require a larger buffer.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=196">snoop</a></td>
             <td>
                 <code>fuchsia.hardware.bluetooth/Snoop</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
+### Service {#Service data-text="Service"}
+
+*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=91)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="vendor">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=92">vendor</a></td>
+            <td>
+                <code>fuchsia.hardware.bluetooth/Vendor</code>
             </td>
             <td>Channel</td>
         </tr>

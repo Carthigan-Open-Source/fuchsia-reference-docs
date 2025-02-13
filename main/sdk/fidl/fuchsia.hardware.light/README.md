@@ -1279,3 +1279,19 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
 </table>
+
+## **SERVICES**
+
+### LightService {#LightService data-text="LightService"}
+
+*Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=208)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="light">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=209">light</a></td>
+            <td>
+                <code>fuchsia.hardware.light/Light</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
