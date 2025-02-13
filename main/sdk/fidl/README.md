@@ -323,6 +323,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.hrtimer/index">fuchsia.hardware.hrtimer</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.i2c/index">fuchsia.hardware.i2c</a></td>
     <td></td>
 </tr>
