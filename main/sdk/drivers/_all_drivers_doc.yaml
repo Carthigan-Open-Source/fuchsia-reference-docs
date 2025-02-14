@@ -2526,6 +2526,46 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: reload_test_nested_composite_a
+  path: //src/devices/tests/v2/reload-driver-nested-composite/drivers
+  short_description: Driver Framework reload driver integration test drivers
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: reload_test_nested_composite_b
+  path: //src/devices/tests/v2/reload-driver-nested-composite/drivers
+  short_description: Driver Framework reload driver integration test drivers
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/reload-driver-nested-composite/drivers
+  short_description: Driver Framework reload driver integration test drivers
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: reload_test_nested_top_b
+  path: //src/devices/tests/v2/reload-driver-nested-composite/drivers
+  short_description: Driver Framework reload driver integration test drivers
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: target_1_no_colocate
   path: //src/devices/tests/v2/replace-driver
   short_description: Driver Framework reload driver integration test target_1 driver
