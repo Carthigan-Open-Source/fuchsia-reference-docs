@@ -10,6 +10,12 @@ Platform configuration options for the input area.
             <td>If set, the UTC clock will be started if we attempt to read the RTC, but the reading of the RTC is known invalid.</td>
             <td></td>
         </tr>
+        <tr id="use_persistent_storage">
+            <td><code>use_persistent_storage</code></td>
+            <td><code>bool</code></td>
+            <td>If set, assembly should configure and route persistent storage to Timekeeper.</td>
+            <td></td>
+        </tr>
         <tr id="time_source_endpoint_url">
             <td><code>time_source_endpoint_url</code></td>
             <td><code>string</code></td>
@@ -20,6 +26,14 @@ Platform configuration options for the input area.
             <td><code>serve_test_protocols</code></td>
             <td><code>bool</code></td>
             <td>If set, Timekeeper will serve test-only protocols from the library `fuchsia.time.test`.</td>
+            <td></td>
+        </tr>
+        <tr id="serve_fuchsia_time_external_adjust">
+            <td><code>serve_fuchsia_time_external_adjust</code></td>
+            <td><code>bool</code></td>
+            <td>If set, Timekeeper should serve the FIDL protocol that allows external time adjustment, `fuchsia.time.external/Adjust`.
+
+This is a security sensitive protocol, and very few assemblies are expected to have it turned on.</td>
             <td></td>
         </tr>
         <tr id="serve_fuchsia_time_alarms">
