@@ -575,6 +575,14 @@ no description</td>
     <td>no description</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/VirtconColorScheme">VirtconColorScheme</a></td>
+    <td>no description</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/VirtconConfig">VirtconConfig</a></td>
+    <td>Platform configuration options for the virtual console</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/VisualDebuggingLevel">VisualDebuggingLevel</a></td>
     <td>VisualDebuggingLevel used to enable visualized debug features. It has 3 level for now:</td>
 </tr>
