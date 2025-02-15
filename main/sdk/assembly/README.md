@@ -207,6 +207,10 @@ let relative = path.make_relative_to_dir("some/path")?; assert_eq!( relative, Fi
     <td>Whether the filesystem should be placed in a separate partition, in a ramdisk, or nonexistent.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/FireConfig">FireConfig</a></td>
+    <td>Diagnostics configuration options for Sampler FIRE projects.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/FontsConfig">FontsConfig</a></td>
     <td>Assembly platform configuratio schema for the Fonts subsystem.</td>
 </tr>
