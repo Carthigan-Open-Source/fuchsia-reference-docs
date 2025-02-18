@@ -277,6 +277,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.gnss.types/index">fuchsia.gnss.types</a></td>
+    <td> Types related to GNSS locations.</td>
+</tr>
+<tr>
     <td><a href="fuchsia.gpu.agis/index">fuchsia.gpu.agis</a></td>
     <td> AGIS - Android GPU Inspector Service
 </td>
@@ -317,6 +321,11 @@
 <tr>
     <td><a href="fuchsia.hardware.cpu.ctrl/index">fuchsia.hardware.cpu.ctrl</a></td>
     <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.gnss/index">fuchsia.hardware.gnss</a></td>
+    <td> Protocols and types related to GNSS locations.
+</td>
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.gpio/index">fuchsia.hardware.gpio</a></td>
@@ -616,10 +625,6 @@
 </tr>
 <tr>
     <td><a href="fuchsia.mem/index">fuchsia.mem</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.memory.attribution.plugin/index">fuchsia.memory.attribution.plugin</a></td>
     <td></td>
 </tr>
 <tr>

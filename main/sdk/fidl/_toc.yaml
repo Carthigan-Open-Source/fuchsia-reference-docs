@@ -206,6 +206,9 @@ toc:
   - title: fuchsia.fs
     path: /reference/fidl/fuchsia.fs
     version_added: "11"
+  - title: fuchsia.gnss.types
+    path: /reference/fidl/fuchsia.gnss.types
+    version_added: "HEAD"
   - title: fuchsia.gpu.agis
     path: /reference/fidl/fuchsia.gpu.agis
     version_added: "9"
@@ -235,6 +238,9 @@ toc:
     version_added: "22"
   - title: fuchsia.hardware.cpu.ctrl
     path: /reference/fidl/fuchsia.hardware.cpu.ctrl
+    version_added: "HEAD"
+  - title: fuchsia.hardware.gnss
+    path: /reference/fidl/fuchsia.hardware.gnss
     version_added: "HEAD"
   - title: fuchsia.hardware.gpio
     path: /reference/fidl/fuchsia.hardware.gpio
@@ -452,9 +458,6 @@ toc:
   - title: fuchsia.mem
     path: /reference/fidl/fuchsia.mem
     version_added: "7"
-  - title: fuchsia.memory.attribution.plugin
-    path: /reference/fidl/fuchsia.memory.attribution.plugin
-    version_added: "HEAD"
   - title: fuchsia.memory.debug
     path: /reference/fidl/fuchsia.memory.debug
     version_added: "12"
