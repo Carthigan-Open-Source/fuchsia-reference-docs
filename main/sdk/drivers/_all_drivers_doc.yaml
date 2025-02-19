@@ -3363,8 +3363,8 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: virtual_audio_driver
-  path: //src/media/audio/drivers/virtual_audio
+  name: virtual-audio-legacy-driver
+  path: //src/media/audio/drivers/virtual-audio-legacy
   short_description: Virtual audio DFv1 driver used for integration testing
   supported_system_configurations: []
 - areas:
