@@ -310,7 +310,7 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--product</nobr> | the product configuration directory.
-| <nobr>--board-info</nobr> | the file containing information about the board that the product is being assembled to run on.
+| <nobr>--board-info</nobr> | the board configuration directory.
 | <nobr>--outdir</nobr> | the directory to write assembled outputs to.
 | <nobr>--gendir</nobr> | the directory to write generated intermediate files to.
 | <nobr>--input-bundles-dir</nobr> | the directory in which to find the platform assembly input bundles
