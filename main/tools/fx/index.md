@@ -97,6 +97,7 @@ Command | Category | Description
 [set](cmd/set.md) | [Build](build/README.md) | set up a build directory
 [set-build-dir](cmd/set-build-dir.md) | [Build](build/README.md) | set the default build directory used by other fx commands
 [set-device](cmd/set-device.md) | [Device discovery](device_discovery/README.md) | set the default device to interact with
+[set-main-pb](cmd/set-main-pb.md) | [Build](build/README.md) | set which product bundle to build in a multi-product environment
 [setup-macos](cmd/setup-macos.md) | [Other](other/README.md) | register host tools at MacOS Application Firewall
 [setup-ufw](cmd/setup-ufw.md) | [Other](other/README.md) | setup Linux firewall rules to allow Fuchsia device and emulator traffic.
 [sftp](cmd/sftp.md) | [Device management](device_management/README.md) | invoke sftp with the build ssh config

@@ -55,6 +55,8 @@ toc:
   path: /reference/tools/fx/cmd/set.md
 - title: "set-build-dir"
   path: /reference/tools/fx/cmd/set-build-dir.md
+- title: "set-main-pb"
+  path: /reference/tools/fx/cmd/set-main-pb.md
 - title: "use"
   path: /reference/tools/fx/cmd/use.md
 - title: "add-host-test"

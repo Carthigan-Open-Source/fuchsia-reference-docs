@@ -30,6 +30,7 @@ Command | Description
 [self-build](../cmd/self-build.md) | build the minimal host dependencies to run fx main workflows
 [set](../cmd/set.md) | set up a build directory
 [set-build-dir](../cmd/set-build-dir.md) | set the default build directory used by other fx commands
+[set-main-pb](../cmd/set-main-pb.md) | set which product bundle to build in a multi-product environment
 [use](../cmd/use.md) | re-use a previous build directory set up by `fx set`
 [add-host-test](../cmd/add-host-test.md) | add a GN label to args.gn and regen
 [add-test](../cmd/add-test.md) | add a GN label to args.gn and regen
