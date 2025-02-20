@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## RoleManager {#RoleManager}
-*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=44)*
+*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=45)*
 <p>Allows callers to modify the runtime profiles of zircon objects.</p>
 
 
@@ -87,7 +87,7 @@ roles can be configured to emit.</li>
 </table>
 
 ### RoleName  {#RoleName data-text="RoleName"}
-*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=31)*
+*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=32)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -108,7 +108,7 @@ roles can be configured to emit.</li>
 ### RoleManagerSetRoleRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RoleManagerSetRoleRequest data-text="RoleManagerSetRoleRequest"}
 
 
-*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=57)*
+*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=58)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -141,7 +141,7 @@ roles can be configured to emit.</li>
 ### RoleManager_SetRole_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RoleManager_SetRole_Response data-text="RoleManager_SetRole_Response"}
 
 
-*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=61)*
+*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=62)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -189,7 +189,7 @@ roles can be configured to emit.</li>
 </table>
 
 ### RoleManager_SetRole_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RoleManager_SetRole_Result data-text="RoleManager_SetRole_Result"}
-*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=61)*
+*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=62)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RoleManager_SetRole_Result.response">
@@ -219,7 +219,7 @@ roles can be configured to emit.</li>
 </table>
 
 ### RoleTarget [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RoleTarget data-text="RoleTarget"}
-*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=37)*
+*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=38)*
 <p>A Zircon object to which a profile can be applied.
 Currently, only threads and vmars are supported.</p>
 <table>
