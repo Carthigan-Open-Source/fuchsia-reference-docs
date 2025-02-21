@@ -6,7 +6,7 @@ Configuration options for build info.
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="version">
             <td><code>version</code></td>
-            <td><code><a class='link' href="../FileRelativePathBuf">FileRelativePathBuf</code></td>
+            <td><code>Utf8PathBuf</code></td>
             <td>Path to the version file.</td>
             <td></td>
         </tr>
@@ -18,13 +18,13 @@ Configuration options for build info.
         </tr>
         <tr id="latest_commit_date">
             <td><code>latest_commit_date</code></td>
-            <td><code><a class='link' href="../FileRelativePathBuf">FileRelativePathBuf</code></td>
+            <td><code>Utf8PathBuf</code></td>
             <td>Path to the latest commit date.</td>
             <td></td>
         </tr>
         <tr id="jiri_snapshot">
             <td><code>jiri_snapshot</code></td>
-            <td><code><a class='link' href="../FileRelativePathBuf">FileRelativePathBuf</code></td>
+            <td><code>Utf8PathBuf</code></td>
             <td>Path to the jiri snapshot.</td>
             <td></td>
         </tr>

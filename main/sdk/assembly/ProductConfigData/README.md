@@ -6,7 +6,7 @@ no description
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="source">
             <td><code>source</code></td>
-            <td><code><a class='link' href="../FileRelativePathBuf">FileRelativePathBuf</code></td>
+            <td><code>Utf8PathBuf</code></td>
             <td>Path to the config file on the host.</td>
             <td></td>
         </tr>

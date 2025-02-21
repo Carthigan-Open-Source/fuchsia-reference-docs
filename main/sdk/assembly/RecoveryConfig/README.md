@@ -12,7 +12,7 @@ Platform configuration options for recovery.
         </tr>
         <tr id="logo">
             <td><code>logo</code></td>
-            <td><code><a class='link' href="../FileRelativePathBuf">FileRelativePathBuf</code></td>
+            <td><code>Option<Utf8PathBuf></code></td>
             <td>The path to the logo for the recovery process to use.
 
 This must be a rive file (.riv).</td>
@@ -20,7 +20,7 @@ This must be a rive file (.riv).</td>
         </tr>
         <tr id="instructions">
             <td><code>instructions</code></td>
-            <td><code><a class='link' href="../FileRelativePathBuf">FileRelativePathBuf</code></td>
+            <td><code>Option<Utf8PathBuf></code></td>
             <td>The path to the instructions to display.
 
 This file must be raw text for displaying.</td>

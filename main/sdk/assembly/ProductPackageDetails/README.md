@@ -6,7 +6,7 @@ Describes in more detail a package to add to the assembly.
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="manifest">
             <td><code>manifest</code></td>
-            <td><code><a class='link' href="../FileRelativePathBuf">FileRelativePathBuf</code></td>
+            <td><code>Utf8PathBuf</code></td>
             <td>Path to the package manifest for this package.</td>
             <td></td>
         </tr>
