@@ -108,8 +108,9 @@
 * [fifo_read](fifo_read.md) - Read data from a fifo.
 * [fifo_write](fifo_write.md) - Write data to a fifo.
 
-## Events and Event Pairs
+## Events, Event Pairs, and Counters
 
+* [counter_create](counter_create.md) - ## Declaration
 * [event_create](event_create.md) - Create an event.
 * [eventpair_create](eventpair_create.md) - Create an event pair.
 * [system_get_event](system_get_event.md) - Retrieve a handle to a system event.
