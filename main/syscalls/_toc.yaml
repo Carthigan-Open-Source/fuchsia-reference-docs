@@ -165,8 +165,14 @@ toc:
     path: /reference/syscalls/fifo_write.md
 - title: "Events, Event Pairs, and Counters"
   section:
+  - title: "zx_counter_add"
+    path: /reference/syscalls/counter_add.md
   - title: "zx_counter_create"
     path: /reference/syscalls/counter_create.md
+  - title: "zx_counter_read"
+    path: /reference/syscalls/counter_read.md
+  - title: "zx_counter_write"
+    path: /reference/syscalls/counter_write.md
   - title: "zx_event_create"
     path: /reference/syscalls/event_create.md
   - title: "zx_eventpair_create"

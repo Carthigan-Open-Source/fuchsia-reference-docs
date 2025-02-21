@@ -110,7 +110,10 @@
 
 ## Events, Event Pairs, and Counters
 
-* [counter_create](counter_create.md) - ## Declaration
+* [counter_add](counter_add.md) - Add a value to a counter.
+* [counter_create](counter_create.md) - Create a counter.
+* [counter_read](counter_read.md) - Read the value of a counter.
+* [counter_write](counter_write.md) - Write a value to a counter.
 * [event_create](event_create.md) - Create an event.
 * [eventpair_create](eventpair_create.md) - Create an event pair.
 * [system_get_event](system_get_event.md) - Retrieve a handle to a system event.
