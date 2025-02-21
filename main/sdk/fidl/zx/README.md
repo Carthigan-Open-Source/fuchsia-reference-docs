@@ -167,6 +167,11 @@ Type: <code>uint32</code>
             <td><code>33</code></td>
             <td></td>
         </tr>
+        <tr id="ObjType.COUNTER">
+<td><h3 id="ObjType.COUNTER" class="add-link hide-from-toc">COUNTER</h3></td>
+            <td><code>34</code></td>
+            <td></td>
+        </tr>
 </table>
 
 
