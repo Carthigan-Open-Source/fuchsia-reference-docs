@@ -230,6 +230,59 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### MarkDomain [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MarkDomain data-text="MarkDomain"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=94)*
+<p>Domains for a mark. This allows multiple marks to be set and retrieved
+independently.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="MarkDomain.MARK_1">
+<td><h3 id="MarkDomain.MARK_1" class="add-link hide-from-toc">MARK_1</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="MarkDomain.MARK_2">
+<td><h3 id="MarkDomain.MARK_2" class="add-link hide-from-toc">MARK_2</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+</table>
+
+
+## **TABLES**
+
+### Marks  {#Marks data-text="Marks"}
+
+
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=101)*
+<p>Includes all the marks the platform supports.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Marks.mark_1">
+<td><h3 id="Marks.mark_1" class="add-link hide-from-toc">1</h3></td>
+            <td><code>mark_1</code></td>
+            <td>
+                <code><a class='link' href='#Mark'>Mark</a></code>
+            </td>
+            <td><p>The mark in the <code>MARK_1</code> domain.</p>
+</td>
+        </tr>
+        <tr id="Marks.mark_2">
+<td><h3 id="Marks.mark_2" class="add-link hide-from-toc">2</h3></td>
+            <td><code>mark_2</code></td>
+            <td>
+                <code><a class='link' href='#Mark'>Mark</a></code>
+            </td>
+            <td><p>The mark in the <code>MARK_2</code> domain.</p>
+</td>
+        </tr>
+</table>
 
 
 ## **UNIONS**
@@ -321,8 +374,16 @@ by a period (e.g. abc.com has two labels, 'abc' and 'com').</p>
             <td><p>A unique non-zero interface identifier.</p>
 </td>
         </tr>
+        <tr id="Mark">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=89">Mark</a></td>
+            <td>
+                <code>uint32</code></td>
+            <td><p>A mark that is used to make route decisions and can be attached to packets.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
         <tr id="RouteMetric">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=88">RouteMetric</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=109">RouteMetric</a></td>
             <td>
                 <code>uint32</code></td>
             <td><p>The metric of a route. Lower metrics indicate higher priority.</p>

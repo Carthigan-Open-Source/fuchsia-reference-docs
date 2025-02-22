@@ -244,10 +244,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.fdomain/index">fuchsia.fdomain</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.feedback/index">fuchsia.feedback</a></td>
     <td></td>
 </tr>

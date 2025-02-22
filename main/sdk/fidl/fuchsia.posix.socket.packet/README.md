@@ -419,7 +419,7 @@ mark can be retrieved independently in each domain.</p>
         <tr>
             <td><code>domain</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#MarkDomain'>MarkDomain</a></code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MarkDomain'>MarkDomain</a></code>
             </td>
         </tr>
 </table>
@@ -918,7 +918,7 @@ mark can be set independently in each domain.</p>
         <tr>
             <td><code>domain</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#MarkDomain'>MarkDomain</a></code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MarkDomain'>MarkDomain</a></code>
             </td>
         </tr>
         <tr>
