@@ -12,27 +12,25 @@
 *Defined in [fuchsia.driver.metadata/fuchsia.driver.metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/fuchsia.driver.metadata.fidl;l=9)*
 
 
-### GetMetadata {#Metadata.GetMetadata}
+### GetPersistedMetadata {#Metadata.GetPersistedMetadata}
 
-<p>Provide the serialized metadata stored by the driver. Expected usage sees the unserialized
-metadata as some generic FIDL object. The actual type of the unserialzied metadata is
-decided outside of this method.</p>
+<p>Retrieve the persisted metadata provided by the server.</p>
 
 
 
-#### Request {#Metadata.GetMetadata_Request}
+#### Request {#Metadata.GetPersistedMetadata_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#Metadata.GetMetadata_Response}
+#### Response {#Metadata.GetPersistedMetadata_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#Metadata_GetMetadata_Result'>Metadata_GetMetadata_Result</a></code>
+                <code><a class='link' href='#Metadata_GetPersistedMetadata_Result'>Metadata_GetPersistedMetadata_Result</a></code>
             </td>
         </tr>
 </table>
@@ -40,17 +38,19 @@ decided outside of this method.</p>
 
 ## **STRUCTS**
 
-### Metadata_GetMetadata_Response  {#Metadata_GetMetadata_Response data-text="Metadata_GetMetadata_Response"}
-*Defined in [fuchsia.driver.metadata/fuchsia.driver.metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/fuchsia.driver.metadata.fidl;l=13)*
+### Metadata_GetPersistedMetadata_Response  {#Metadata_GetPersistedMetadata_Response data-text="Metadata_GetPersistedMetadata_Response"}
+*Defined in [fuchsia.driver.metadata/fuchsia.driver.metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/fuchsia.driver.metadata.fidl;l=11)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Metadata_GetMetadata_Response.metadata">
-            <td><code>metadata</code></td>
+        <tr id="Metadata_GetPersistedMetadata_Response.persisted_metadata">
+            <td><code>persisted_metadata</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td><p>The persisted metadata. Assumed to be a persisted FIDL object. The actual type of the
+FIDL object is decided outside of this function.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -60,20 +60,20 @@ decided outside of this method.</p>
 
 ## **UNIONS**
 
-### Metadata_GetMetadata_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Metadata_GetMetadata_Result data-text="Metadata_GetMetadata_Result"}
-*Defined in [fuchsia.driver.metadata/fuchsia.driver.metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/fuchsia.driver.metadata.fidl;l=13)*
+### Metadata_GetPersistedMetadata_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Metadata_GetPersistedMetadata_Result data-text="Metadata_GetPersistedMetadata_Result"}
+*Defined in [fuchsia.driver.metadata/fuchsia.driver.metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/fuchsia.driver.metadata.fidl;l=11)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Metadata_GetMetadata_Result.response">
-<td><h3 id="Metadata_GetMetadata_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="Metadata_GetPersistedMetadata_Result.response">
+<td><h3 id="Metadata_GetPersistedMetadata_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Metadata_GetMetadata_Response'>Metadata_GetMetadata_Response</a></code>
+                <code><a class='link' href='#Metadata_GetPersistedMetadata_Response'>Metadata_GetPersistedMetadata_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Metadata_GetMetadata_Result.err">
-<td><h3 id="Metadata_GetMetadata_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="Metadata_GetPersistedMetadata_Result.err">
+<td><h3 id="Metadata_GetPersistedMetadata_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
