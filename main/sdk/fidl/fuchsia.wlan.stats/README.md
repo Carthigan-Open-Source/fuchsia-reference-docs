@@ -264,6 +264,29 @@ counted that had a SNR of 60 dB.</p>
         </tr>
 </table>
 
+### UnnamedCounter  {#UnnamedCounter data-text="UnnamedCounter"}
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=129)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="UnnamedCounter.id">
+            <td><code>id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="UnnamedCounter.count">
+            <td><code>count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 ## **ENUMS**
 
@@ -316,7 +339,7 @@ data for just a single antenna.</p>
 ### ConnectionCounters  {#ConnectionCounters data-text="ConnectionCounters"}
 
 
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=136)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=140)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -336,8 +359,16 @@ reconnection, or roaming attempt, as it's expected that the connection-
 related counters would reset on a new connection.</p>
 </td>
         </tr>
+        <tr id="ConnectionCounters.driver_specific_counters">
+<td><h3 id="ConnectionCounters.driver_specific_counters" class="add-link hide-from-toc">2</h3></td>
+            <td><code>driver_specific_counters</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#UnnamedCounter'>UnnamedCounter</a>&gt;:127</code>
+            </td>
+            <td></td>
+        </tr>
         <tr id="ConnectionCounters.rx_unicast_total">
-<td><h3 id="ConnectionCounters.rx_unicast_total" class="add-link hide-from-toc">2</h3></td>
+<td><h3 id="ConnectionCounters.rx_unicast_total" class="add-link hide-from-toc">3</h3></td>
             <td><code>rx_unicast_total</code></td>
             <td>
                 <code>uint64</code>
@@ -345,7 +376,7 @@ related counters would reset on a new connection.</p>
             <td></td>
         </tr>
         <tr id="ConnectionCounters.rx_unicast_drop">
-<td><h3 id="ConnectionCounters.rx_unicast_drop" class="add-link hide-from-toc">3</h3></td>
+<td><h3 id="ConnectionCounters.rx_unicast_drop" class="add-link hide-from-toc">4</h3></td>
             <td><code>rx_unicast_drop</code></td>
             <td>
                 <code>uint64</code>
@@ -353,7 +384,7 @@ related counters would reset on a new connection.</p>
             <td></td>
         </tr>
         <tr id="ConnectionCounters.rx_multicast">
-<td><h3 id="ConnectionCounters.rx_multicast" class="add-link hide-from-toc">4</h3></td>
+<td><h3 id="ConnectionCounters.rx_multicast" class="add-link hide-from-toc">5</h3></td>
             <td><code>rx_multicast</code></td>
             <td>
                 <code>uint64</code>
@@ -361,7 +392,7 @@ related counters would reset on a new connection.</p>
             <td></td>
         </tr>
         <tr id="ConnectionCounters.tx_total">
-<td><h3 id="ConnectionCounters.tx_total" class="add-link hide-from-toc">5</h3></td>
+<td><h3 id="ConnectionCounters.tx_total" class="add-link hide-from-toc">6</h3></td>
             <td><code>tx_total</code></td>
             <td>
                 <code>uint64</code>
@@ -369,7 +400,7 @@ related counters would reset on a new connection.</p>
             <td></td>
         </tr>
         <tr id="ConnectionCounters.tx_drop">
-<td><h3 id="ConnectionCounters.tx_drop" class="add-link hide-from-toc">6</h3></td>
+<td><h3 id="ConnectionCounters.tx_drop" class="add-link hide-from-toc">7</h3></td>
             <td><code>tx_drop</code></td>
             <td>
                 <code>uint64</code>
@@ -381,7 +412,7 @@ related counters would reset on a new connection.</p>
 ### IfaceCounterStats  {#IfaceCounterStats data-text="IfaceCounterStats"}
 
 
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=131)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=134)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -394,12 +425,20 @@ related counters would reset on a new connection.</p>
             <td><p>Counters related to the current connection. May not be set if the client is not connected.</p>
 </td>
         </tr>
+        <tr id="IfaceCounterStats.driver_specific_counters">
+<td><h3 id="IfaceCounterStats.driver_specific_counters" class="add-link hide-from-toc">2</h3></td>
+            <td><code>driver_specific_counters</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#UnnamedCounter'>UnnamedCounter</a>&gt;:127</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### IfaceHistogramStats  {#IfaceHistogramStats data-text="IfaceHistogramStats"}
 
 
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=154)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=176)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -441,6 +480,51 @@ related counters would reset on a new connection.</p>
         </tr>
 </table>
 
+### InspectCounterConfig  {#InspectCounterConfig data-text="InspectCounterConfig"}
+
+
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=161)*
+<p>Config to associate a driver-specific counter ID with a counter name that is
+to be used in Inspect.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="InspectCounterConfig.counter_id">
+<td><h3 id="InspectCounterConfig.counter_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>counter_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="InspectCounterConfig.counter_name">
+<td><h3 id="InspectCounterConfig.counter_name" class="add-link hide-from-toc">2</h3></td>
+            <td><code>counter_name</code></td>
+            <td>
+                <code>string:127</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### TelemetrySupport  {#TelemetrySupport data-text="TelemetrySupport"}
+
+
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=166)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="TelemetrySupport.inspect_counter_configs">
+<td><h3 id="TelemetrySupport.inspect_counter_configs" class="add-link hide-from-toc">1</h3></td>
+            <td><code>inspect_counter_configs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#InspectCounterConfig'>InspectCounterConfig</a>&gt;:127</code>
+            </td>
+            <td><p>Specifies counters that should be logged into Inspect time series</p>
+</td>
+        </tr>
+</table>
+
 
 
 
@@ -448,8 +532,24 @@ related counters would reset on a new connection.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="COUNTER_NAME_MAX_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=127">COUNTER_NAME_MAX_LENGTH</a></td>
+                <td>
+                    <code>127</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
+        <tr id="MAX_DRIVER_SPECIFIC_COUNTERS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=126">MAX_DRIVER_SPECIFIC_COUNTERS</a></td>
+                <td>
+                    <code>127</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
         <tr id="MAX_HISTOGRAMS_PER_TYPE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=129">MAX_HISTOGRAMS_PER_TYPE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=174">MAX_HISTOGRAMS_PER_TYPE</a></td>
                 <td>
                     <code>8</code>
                 </td>
