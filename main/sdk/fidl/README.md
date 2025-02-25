@@ -160,10 +160,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.component.types/index">fuchsia.component.types</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.dash/index">fuchsia.dash</a></td>
     <td></td>
 </tr>
