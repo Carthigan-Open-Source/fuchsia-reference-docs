@@ -178,6 +178,57 @@ be returned. The variant of <code>destination</code> determines variant of
         </tr>
 </table>
 
+### Resolve2 {#State.Resolve2}
+
+<p>Resolves the route to a destination.</p>
+<ul>
+<li>request <code>destination</code> the IP address to resolve a route to. If the
+unspecified address (all zeroes) is provided, the default route will
+be returned. The variant of <code>destination</code> determines variant of
+<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a> fields in the resolved route.</li>
+<li>request <code>options</code> contains optional information used for the route resolution.</li>
+</ul>
+<ul>
+<li>response <code>result</code> contains the resolved route to <code>destination</code>.</li>
+</ul>
+<ul>
+<li>error <code>ADDRESS_UNREACHABLE</code> if <code>destination</code> can't be resolved.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#State.Resolve2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>destination</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#ResolveOptions'>ResolveOptions</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#State.Resolve2_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#State_Resolve2_Result'>State_Resolve2_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## StateV4 {#StateV4}
 *Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=56)*
 <p>Provides observability to the system's IPv4 routing state.</p>
@@ -402,7 +453,7 @@ system.</p>
 ## **STRUCTS**
 
 ### All  {#All data-text="All"}
-*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=138)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=172)*
 
 &lt;EMPTY&gt;
 
@@ -537,7 +588,7 @@ matches the packet.</p>
 </table>
 
 ### Main  {#Main data-text="Main"}
-*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=136)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=170)*
 
 &lt;EMPTY&gt;
 
@@ -699,7 +750,7 @@ them.</p>
 </table>
 
 ### State_GetRouteTableName_Response  {#State_GetRouteTableName_Response data-text="State_GetRouteTableName_Response"}
-*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=123)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=157)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -713,8 +764,27 @@ them.</p>
         </tr>
 </table>
 
+### State_Resolve2_Response  {#State_Resolve2_Response data-text="State_Resolve2_Response"}
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=132)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="State_Resolve2_Response.result">
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ResolveResult'>ResolveResult</a></code>
+            </td>
+            <td><p>A resolved route.</p>
+<p>Contains the information for the &quot;next-hop&quot; or immediate-destination
+that is the result of a route resolution. A resolved route is only
+meaningful in the context of a requested destination.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### State_Resolve_Response  {#State_Resolve_Response data-text="State_Resolve_Response"}
-*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=99)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=95)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -745,10 +815,24 @@ meaningful in the context of a requested destination.</p>
 
 ## **ENUMS**
 
+### ResolveError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ResolveError data-text="ResolveError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=145)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="ResolveError.ADDRESS_UNREACHABLE">
+<td><h3 id="ResolveError.ADDRESS_UNREACHABLE" class="add-link hide-from-toc">ADDRESS_UNREACHABLE</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+</table>
+
 ### State_GetRouteTableName_Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#State_GetRouteTableName_Error data-text="State_GetRouteTableName_Error"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=125)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=159)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -957,6 +1041,28 @@ the system's routing table.</p>
                 <code><a class='link' href='#TableId'>TableId</a></code>
             </td>
             <td><p>The ID of the table to which this route belongs.</p>
+</td>
+        </tr>
+</table>
+
+### ResolveOptions  {#ResolveOptions data-text="ResolveOptions"}
+
+
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=123)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ResolveOptions.marks">
+<td><h3 id="ResolveOptions.marks" class="add-link hide-from-toc">1</h3></td>
+            <td><code>marks</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Marks'>Marks</a></code>
+            </td>
+            <td><p>The marks used for the route resolution.</p>
+<p>For mark domains that are not present, the route resolution will
+happen with no marks for the domain. This field is also optional.
+If absent, all mark domains are considered to be unmarked for the
+route resolution.</p>
 </td>
         </tr>
 </table>
@@ -1272,8 +1378,33 @@ the rule to be chosen.</p>
         </tr>
 </table>
 
+### ResolveResult [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ResolveResult data-text="ResolveResult"}
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=138)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ResolveResult.direct">
+<td><h3 id="ResolveResult.direct" class="add-link hide-from-toc">1</h3></td>
+            <td><code>direct</code></td>
+            <td>
+                <code><a class='link' href='#Destination'>Destination</a></code>
+            </td>
+            <td><p>The requested destination is directly reachable.</p>
+</td>
+        </tr>
+        <tr id="ResolveResult.gateway">
+<td><h3 id="ResolveResult.gateway" class="add-link hide-from-toc">2</h3></td>
+            <td><code>gateway</code></td>
+            <td>
+                <code><a class='link' href='#Destination'>Destination</a></code>
+            </td>
+            <td><p>The requested destination is reachable through a gateway, thus
+the next hop is the gateway.</p>
+</td>
+        </tr>
+</table>
+
 ### Resolved [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Resolved data-text="Resolved"}
-*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=105)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=101)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Resolved.direct">
@@ -1471,7 +1602,7 @@ responsibility of &quot;which route is best&quot; to the system.</p>
 </table>
 
 ### State_GetRouteTableName_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#State_GetRouteTableName_Result data-text="State_GetRouteTableName_Result"}
-*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=123)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=157)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="State_GetRouteTableName_Result.response">
@@ -1492,8 +1623,30 @@ responsibility of &quot;which route is best&quot; to the system.</p>
         </tr>
 </table>
 
+### State_Resolve2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#State_Resolve2_Result data-text="State_Resolve2_Result"}
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=132)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="State_Resolve2_Result.response">
+<td><h3 id="State_Resolve2_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#State_Resolve2_Response'>State_Resolve2_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="State_Resolve2_Result.err">
+<td><h3 id="State_Resolve2_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#ResolveError'>ResolveError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### State_Resolve_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#State_Resolve_Result data-text="State_Resolve_Result"}
-*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=99)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=95)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="State_Resolve_Result.response">
@@ -1515,7 +1668,7 @@ responsibility of &quot;which route is best&quot; to the system.</p>
 </table>
 
 ### TableInterest [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TableInterest data-text="TableInterest"}
-*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=132)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=166)*
 <p>Specifies which table(s) the watcher is interested in.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 <table>
