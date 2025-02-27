@@ -230,6 +230,34 @@ This will avoid watching for device removal by the clients.</p>
         </tr>
 </table>
 
+## TopologicalPath {#TopologicalPath}
+*Defined in [fuchsia.device.fs/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.fs/controller.fidl;l=64)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### GetTopologicalPath {#TopologicalPath.GetTopologicalPath}
+
+<p>Return the topological path for this device</p>
+
+
+
+#### Request {#TopologicalPath.GetTopologicalPath_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#TopologicalPath.GetTopologicalPath_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#TopologicalPath_GetTopologicalPath_Result'>TopologicalPath_GetTopologicalPath_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
@@ -267,6 +295,21 @@ This will avoid watching for device removal by the clients.</p>
 *Defined in [fuchsia.device.fs/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.fs/controller.fidl;l=49)*
 
 &lt;EMPTY&gt;
+
+### TopologicalPath_GetTopologicalPath_Response  {#TopologicalPath_GetTopologicalPath_Response data-text="TopologicalPath_GetTopologicalPath_Response"}
+*Defined in [fuchsia.device.fs/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.fs/controller.fidl;l=66)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="TopologicalPath_GetTopologicalPath_Response.path">
+            <td><code>path</code></td>
+            <td>
+                <code>string:1024</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 
 
@@ -455,6 +498,28 @@ This option should only be used by the compat shim or in tests</p>
         </tr>
 </table>
 
+### TopologicalPath_GetTopologicalPath_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TopologicalPath_GetTopologicalPath_Result data-text="TopologicalPath_GetTopologicalPath_Result"}
+*Defined in [fuchsia.device.fs/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.fs/controller.fidl;l=66)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="TopologicalPath_GetTopologicalPath_Result.response">
+<td><h3 id="TopologicalPath_GetTopologicalPath_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TopologicalPath_GetTopologicalPath_Response'>TopologicalPath_GetTopologicalPath_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="TopologicalPath_GetTopologicalPath_Result.err">
+<td><h3 id="TopologicalPath_GetTopologicalPath_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 
 ## **BITS**
 
@@ -505,6 +570,15 @@ within /dev/. No devices can be created with this name.</p>
                     <td><code>String</code></td>
             <td><p>This name is reserved for accessing the device specific protocol
 within /dev/. No devices can be created with this name.</p>
+</td>
+        </tr>
+        <tr id="DEVICE_TOPOLOGY_NAME">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.fs/names.fidl;l=17">DEVICE_TOPOLOGY_NAME</a></td>
+                    <td><code>device_topology</code></td>
+                    <td><code>String</code></td>
+            <td><p>This name is reserved for accessing the fuchsia.device.fs/TopologicalPath protocol
+within /dev/. No devices can be created with this name.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
         <tr id="MAX_DEVICE_PATH_LEN">
