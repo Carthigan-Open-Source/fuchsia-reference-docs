@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Keyboard {#Keyboard}
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=13)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=14)*
 <p>A tool to inject keyboard events into Input Pipeline.</p>
 <p>Please extend as necessary.</p>
 
@@ -38,6 +38,30 @@ reports received.</p>
 
 
 #### Response {#Keyboard.SimulateKeyEvent_Response}
+
+&lt;EMPTY&gt;
+
+### SimulateKeyPress {#Keyboard.SimulateKeyPress}
+
+<p>Simulate one key press includes down and up event.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Keyboard.SimulateKeyPress_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#KeyboardSimulateKeyPressRequest'>KeyboardSimulateKeyPressRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Keyboard.SimulateKeyPress_Response}
 
 &lt;EMPTY&gt;
 
@@ -73,7 +97,7 @@ keys respectively.</p>
 &lt;EMPTY&gt;
 
 ## KeyboardInputListener {#KeyboardInputListener}
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=52)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=59)*
 <p>A tool for client applications to report text input to interested parties
 (e.g. a test fixture).</p>
 <p>NOTE: The reporter is the <em>client</em> of this service.</p>
@@ -852,7 +876,7 @@ move focus to the <textarea> before inject key events.</p>
 ### KeyboardInputListenerReportTextInputRequest  {#KeyboardInputListenerReportTextInputRequest data-text="KeyboardInputListenerReportTextInputRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=63)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=70)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -889,7 +913,7 @@ move focus to the <textarea> before inject key events.</p>
 ### KeyboardSimulateKeyEventRequest  {#KeyboardSimulateKeyEventRequest data-text="KeyboardSimulateKeyEventRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=35)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=36)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -903,10 +927,27 @@ move focus to the <textarea> before inject key events.</p>
         </tr>
 </table>
 
+### KeyboardSimulateKeyPressRequest  {#KeyboardSimulateKeyPressRequest data-text="KeyboardSimulateKeyPressRequest"}
+
+
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=42)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="KeyboardSimulateKeyPressRequest.key_code">
+<td><h3 id="KeyboardSimulateKeyPressRequest.key_code" class="add-link hide-from-toc">1</h3></td>
+            <td><code>key_code</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### KeyboardSimulateUsAsciiTextEntryRequest  {#KeyboardSimulateUsAsciiTextEntryRequest data-text="KeyboardSimulateUsAsciiTextEntryRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=25)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=26)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
