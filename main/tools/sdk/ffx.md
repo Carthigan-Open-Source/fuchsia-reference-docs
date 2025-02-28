@@ -14911,7 +14911,7 @@ Starts the package repository server.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx repository server start [--address <address>] [--background] [--daemon] [--foreground] [-r <repository>] [--trusted-root <trusted-root>] [--repo-path <repo-path>] [--product-bundle <product-bundle>] [--alias <alias...>] [--storage-type <storage-type>] [--alias-conflict-mode <alias-conflict-mode>] [--port-path <port-path>] [--no-device] [--refresh-metadata] [--auto-publish <auto-publish>]
+Usage:  ffx repository server start [--address <address>] [--background] [--foreground] [-r <repository>] [--trusted-root <trusted-root>] [--repo-path <repo-path>] [--product-bundle <product-bundle>] [--alias <alias...>] [--storage-type <storage-type>] [--alias-conflict-mode <alias-conflict-mode>] [--port-path <port-path>] [--no-device] [--refresh-metadata] [--auto-publish <auto-publish>]
 
 ```
 
@@ -14920,7 +14920,6 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--address</nobr> | address on which to serve the repository. Note that this can be either IPV4 or IPV6. For example, \[::]:8083 or 127.0.0.1:8083 Default is `\[::]:8083`.
 | <nobr>--background</nobr> | run server as a background process. This is mutually exclusive with --daemon and --foreground.
-| <nobr>--daemon</nobr> | run server in as part of the ffx daemon. This switch is mutually exclusive with --background and --foreground. The daemon mode is deprecated. If it is used, please file a bug at go/ffx-bug describing why daemon mode was needed.
 | <nobr>--foreground</nobr> | run server as a foreground process.  This is the default mode. This is mutually exclusive with --daemon and --background.
 | <nobr>-r, --repository</nobr> | register this repository. Default is `devhost`.
 | <nobr>--trusted-root</nobr> | path to the root metadata that was used to sign the repository TUF metadata. This establishes the root of trust for this repository. If the TUF metadata was not signed by this root metadata, running this command will result in an error. Default is to use 1.root.json from the repository.
