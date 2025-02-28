@@ -551,6 +551,17 @@ drivers_documentation:
   short_description: USB function device for host communication
   supported_system_configurations: []
 - areas:
+  - Connectivity
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: overnet-usb-service
+  path: //src/connectivity/overnet/usb/overnet-usb-service
+  short_description: Provides an overnet stream to RCS
+  supported_system_configurations: []
+- areas:
   - USB
   families:
   - generic
