@@ -425,6 +425,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.spi.businfo/index">fuchsia.hardware.spi.businfo</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.spiimpl/index">fuchsia.hardware.spiimpl</a></td>
     <td></td>
 </tr>

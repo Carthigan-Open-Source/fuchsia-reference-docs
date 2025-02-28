@@ -311,6 +311,9 @@ toc:
   - title: fuchsia.hardware.spi
     path: /reference/fidl/fuchsia.hardware.spi
     version_added: "HEAD"
+  - title: fuchsia.hardware.spi.businfo
+    path: /reference/fidl/fuchsia.hardware.spi.businfo
+    version_added: "HEAD"
   - title: fuchsia.hardware.spiimpl
     path: /reference/fidl/fuchsia.hardware.spiimpl
     version_added: "HEAD"
