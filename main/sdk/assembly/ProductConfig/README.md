@@ -48,6 +48,14 @@ Default to None which creates a "paused" config that launches nothing to start.<
             <td>The file paths to various build information.</td>
             <td></td>
         </tr>
+        <tr id="bootfs_files">
+            <td><code>bootfs_files</code></td>
+            <td><code>vector</code></td>
+            <td>The set of files to be placed in BOOTFS in the ZBI.
+
+This is only usable in the empty, embeddable, and bootstrap feature set levels.</td>
+            <td></td>
+        </tr>
         <tr id="base_drivers">
             <td><code>base_drivers</code></td>
             <td><code>vector</code></td>

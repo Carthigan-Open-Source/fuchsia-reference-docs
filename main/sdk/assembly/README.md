@@ -187,6 +187,10 @@ The standard (default) level is `Minimal`. It is the level that should be used b
     <td>Configuration options for the feedback configuration area.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/FileEntry_for_String">FileEntry_for_String</a></td>
+    <td>A mapping between a file source and destination.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/FilesystemImageMode">FilesystemImageMode</a></td>
     <td>Whether the filesystem should be placed in a separate partition, in a ramdisk, or nonexistent.</td>
 </tr>

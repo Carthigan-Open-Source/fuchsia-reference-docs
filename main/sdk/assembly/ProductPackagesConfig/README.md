@@ -14,6 +14,14 @@ This also includes configuration for those packages:
             <td>Paths to package manifests, or more detailed json entries for packages to add to the 'cache' package set, which are keyed by package name.</td>
             <td></td>
         </tr>
+        <tr id="bootfs">
+            <td><code>bootfs</code></td>
+            <td><code>object</code></td>
+            <td>Paths to package manifests, or more detailed json entries for packages to add to the 'bootfs' package set, which are keyed by package name.
+
+This is only usable in the empty, embeddable, and bootstrap feature set levels.</td>
+            <td></td>
+        </tr>
         <tr id="base">
             <td><code>base</code></td>
             <td><code>object</code></td>
