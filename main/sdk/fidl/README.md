@@ -798,10 +798,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.testing.harness/index">fuchsia.testing.harness</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.thermal/index">fuchsia.thermal</a></td>
     <td></td>
 </tr>
