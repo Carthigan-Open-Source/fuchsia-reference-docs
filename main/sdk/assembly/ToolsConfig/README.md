@@ -16,4 +16,10 @@ Platform-provided tools for development and debugging.
             <td>Tools for connectivity.</td>
             <td>\[object]</td>
         </tr>
+        <tr id="audio">
+            <td><code>audio</code></td>
+            <td><code><a class='link' href="../AudioToolsConfig">AudioToolsConfig</code></td>
+            <td>Tools for audio.</td>
+            <td>\[object]</td>
+        </tr>
 </table>

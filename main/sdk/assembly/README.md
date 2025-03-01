@@ -35,6 +35,10 @@ The audio stack to use in the platform.</td>
     <td>Configuration options for the AudioCore stack.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/AudioToolsConfig">AudioToolsConfig</a></td>
+    <td>Platform-provided tools for development and debugging of audio.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/AvrcpConfig">AvrcpConfig</a></td>
     <td>Configuration options for Bluetooth media info and controls (bt-avrcp).</td>
 </tr>
