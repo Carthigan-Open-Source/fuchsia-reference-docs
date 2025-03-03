@@ -8,7 +8,7 @@ Initializes targets for SDK companion images.
 Example Usage:
 ```
 # Initializing the repo:
-load("@fuchsia_sdk//fuchsia:deps.bzl", "fuchsia_products_repository")
+load("@rules_fuchsia//fuchsia:deps.bzl", "fuchsia_products_repository")
 
 fuchsia_products_repository(
     name = "fuchsia_products",
