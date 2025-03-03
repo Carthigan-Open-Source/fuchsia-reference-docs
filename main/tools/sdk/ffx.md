@@ -14397,7 +14397,6 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [add](#ffx_repository_add) | Make the daemon aware of specific product bundle repositories
 | [add-from-pm](#ffx_repository_add-from-pm) | Make the daemon aware of a specific pm-built repository
 | [create](#ffx_repository_create) | Create a repository.
 | [default](#ffx_repository_default) | Manage the default repository
@@ -14406,30 +14405,6 @@ __Subcommands__ | &nbsp;
 | [publish](#ffx_repository_publish) | Publish packages.
 | [remove](#ffx_repository_remove) | Remove repository from deamon server configuration.
 | [server](#ffx_repository_server) | Inspect and manage the repository server
-
-
-
-
-
-
-
-
-### add {#ffx_repository_add}
-
-Make the daemon aware of specific product bundle repositories
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx repository add [-p <prefix>] product_bundle_dir
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-| <nobr>-p, --prefix</nobr> | repositories will have the prefix `NAME`. Defaults to `devhost`.
-
-
 
 
 
