@@ -14,7 +14,8 @@
 
 ### GetPersistedMetadata {#Metadata.GetPersistedMetadata}
 
-<p>Retrieve the persisted metadata provided by the server.</p>
+<p>Retrieve the persisted metadata provided by the server. Returns ZX_ERR_NOT_FOUND if the
+server does not have metadata to provide.</p>
 
 
 
@@ -39,7 +40,7 @@
 ## **STRUCTS**
 
 ### Metadata_GetPersistedMetadata_Response  {#Metadata_GetPersistedMetadata_Response data-text="Metadata_GetPersistedMetadata_Response"}
-*Defined in [fuchsia.driver.metadata/fuchsia.driver.metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/fuchsia.driver.metadata.fidl;l=11)*
+*Defined in [fuchsia.driver.metadata/fuchsia.driver.metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/fuchsia.driver.metadata.fidl;l=12)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -61,7 +62,7 @@ FIDL object is decided outside of this function.</p>
 ## **UNIONS**
 
 ### Metadata_GetPersistedMetadata_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Metadata_GetPersistedMetadata_Result data-text="Metadata_GetPersistedMetadata_Result"}
-*Defined in [fuchsia.driver.metadata/fuchsia.driver.metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/fuchsia.driver.metadata.fidl;l=11)*
+*Defined in [fuchsia.driver.metadata/fuchsia.driver.metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/fuchsia.driver.metadata.fidl;l=12)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Metadata_GetPersistedMetadata_Result.response">
@@ -89,11 +90,11 @@ FIDL object is decided outside of this function.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.driver.metadata/fuchsia.driver.metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/fuchsia.driver.metadata.fidl;l=18)*
+*Defined in [fuchsia.driver.metadata/fuchsia.driver.metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/fuchsia.driver.metadata.fidl;l=19)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="metadata">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/fuchsia.driver.metadata.fidl;l=19">metadata</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/fuchsia.driver.metadata.fidl;l=20">metadata</a></td>
             <td>
                 <code>fuchsia.driver.metadata/Metadata</code>
             </td>
