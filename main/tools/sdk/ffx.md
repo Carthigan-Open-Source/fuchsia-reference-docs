@@ -4997,7 +4997,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [create](#ffx_efi_create) | Creates efi partition, copies zircon.bin, bootdata.bin, EFI/BOOT/BOOTX64.EFI, zedboot.bin, etc...
+| [create](#ffx_efi_create) | Creates efi partition, copies zircon.bin, bootdata.bin, the efi bootloader file, zedboot.bin, etc...
 
 
 
@@ -5008,11 +5008,11 @@ __Subcommands__ | &nbsp;
 
 ### create {#ffx_efi_create}
 
-Creates efi partition, copies zircon.bin, bootdata.bin, EFI/BOOT/BOOTX64.EFI, zedboot.bin, etc...
+Creates efi partition, copies zircon.bin, bootdata.bin, the efi bootloader file, zedboot.bin, etc...
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx efi create -o <output> [--zircon <zircon>] [--bootdata <bootdata>] [--efi-bootloader <efi-bootloader>] [--zedboot <zedboot>] [--cmdline <cmdline>]
+Usage:  ffx efi create -o <output> [--zircon <zircon>] [--bootdata <bootdata>] [--arch <arch>] [--efi-bootloader <efi-bootloader>] [--zedboot <zedboot>] [--cmdline <cmdline>]
 
 ```
 
@@ -5022,7 +5022,8 @@ __Options__ | &nbsp;
 | <nobr>-o, --output</nobr> | target file/disk to write EFI partition to
 | <nobr>--zircon</nobr> | optional path to source file for zircon.bin
 | <nobr>--bootdata</nobr> | optional path to source file for bootdata.bin
-| <nobr>--efi-bootloader</nobr> | optional path to source file for EFI/BOOT/BOOTX64.EFI
+| <nobr>--arch</nobr> | cpu architecture of the target
+| <nobr>--efi-bootloader</nobr> | optional path to source file for the efi bootloader file (e.g. EFI/BOOT/BOOTX64.EFI for X64)
 | <nobr>--zedboot</nobr> | optional path to a source file for zedboot.bin
 | <nobr>--cmdline</nobr> | optional bootloader cmdline file
 
