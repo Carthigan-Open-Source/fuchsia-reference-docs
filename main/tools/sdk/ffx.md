@@ -14795,7 +14795,6 @@ __Subcommands__ | &nbsp;
 ----------- | ------
 | [list](#ffx_repository_server_list) | Retrieves the status of the repository server. If server is running will also return socket address. Note that all repositories under `ffx repository list` will be running as subpaths at the returned address.
 | [start](#ffx_repository_server_start) | Starts the package repository server.
-| [status](#ffx_repository_server_status) | Retrieves the status of the repository server. If server is running will also return socket address. Note that all repositories under `ffx repository list` will be running as subpaths at the returned address.
 | [stop](#ffx_repository_server_stop) | Stops the repository server
 
 
@@ -14857,29 +14856,6 @@ __Options__ | &nbsp;
 | <nobr>--no-device</nobr> | if true, will not register repositories to device. Default is `false`.
 | <nobr>--refresh-metadata</nobr> | refresh repository metadata during startup. Note that this is not necessary if package-tool runs in the background taking care of it, e.g. as part of `fx serve`. Default is `false`.
 | <nobr>--auto-publish</nobr> | auto publish packages listed in the given manifest. This uses time based versioning when publishing and ignores missing packages. The manifest is a json file a single member "content", which contains a list named "manifest". The list is a list of package manifests, relative paths are relative to the directory of the auto-publish manifest.
-
-
-
-
-
-
-
-
-
-
-#### status {#ffx_repository_server_status}
-
-Retrieves the status of the repository server. If server is running will also return socket address. Note that all repositories under `ffx repository list` will be running as subpaths at the returned address.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx repository server status
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
 
 
 
