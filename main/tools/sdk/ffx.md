@@ -14397,7 +14397,6 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [add-from-pm](#ffx_repository_add-from-pm) | Make the daemon aware of a specific pm-built repository
 | [create](#ffx_repository_create) | Create a repository.
 | [default](#ffx_repository_default) | Manage the default repository
 | [list](#ffx_repository_list) | List all repositories
@@ -14405,31 +14404,6 @@ __Subcommands__ | &nbsp;
 | [publish](#ffx_repository_publish) | Publish packages.
 | [remove](#ffx_repository_remove) | Remove repository from deamon server configuration.
 | [server](#ffx_repository_server) | Inspect and manage the repository server
-
-
-
-
-
-
-
-
-### add-from-pm {#ffx_repository_add-from-pm}
-
-Make the daemon aware of a specific pm-built repository
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx repository add-from-pm [-r <repository>] [--alias <alias...>] pm_repo_path
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-| <nobr>-r, --repository</nobr> | repositories will be named `NAME`. Defaults to `devhost`.
-| <nobr>--alias</nobr> | alias this repository to these names when this repository is registered on a target.
-
-
 
 
 
