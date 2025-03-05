@@ -14400,7 +14400,6 @@ __Subcommands__ | &nbsp;
 ----------- | ------
 | [create](#ffx_repository_create) | Create a repository.
 | [default](#ffx_repository_default) | Manage the default repository
-| [list](#ffx_repository_list) | List all repositories
 | [package](#ffx_repository_package) | List the packages inside a repository
 | [publish](#ffx_repository_publish) | Publish packages.
 | [remove](#ffx_repository_remove) | Remove repository from deamon server configuration.
@@ -14597,29 +14596,6 @@ __Notes__
 
 * <pre>Clears the `repository.default` configuration key. By default clears the
 'User Configuration'. Returns a warning if the key is already empty.</pre>
-
-
-
-
-### list {#ffx_repository_list}
-
-List all repositories
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx repository list
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-
-
-
-
 
 
 
