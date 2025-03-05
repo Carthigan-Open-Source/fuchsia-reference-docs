@@ -302,7 +302,7 @@ passed:</p>
 ## **STRUCTS**
 
 ### All  {#All data-text="All"}
-*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=155)*
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=146)*
 
 &lt;EMPTY&gt;
 
@@ -358,7 +358,7 @@ passed:</p>
 </table>
 
 ### PropertySelector  {#PropertySelector data-text="PropertySelector"}
-*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=106)*
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=101)*
 <p>A selector defining a set of nodes to match, and on those matched nodes a set of named
 properties to match.</p>
 
@@ -398,7 +398,7 @@ on any node matched by node_path.</p>
 </table>
 
 ### SubtreeSelector  {#SubtreeSelector data-text="SubtreeSelector"}
-*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=88)*
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=83)*
 <p>A selector defining a set of nodes to match, for which the entire subtree including
 those nodes are selected.</p>
 
@@ -581,7 +581,7 @@ the stream, newly arrived data is buffered.</p>
 ### ComponentSelector  {#ComponentSelector data-text="ComponentSelector"}
 
 
-*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=75)*
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=70)*
 <p>Specifies a pattern of component monikers which
 identify components being selected for.</p>
 <p>Component selectors support wildcarding, which will glob a single &quot;level&quot; of a
@@ -759,7 +759,7 @@ NOTE: OPTIONAL</p>
 ### Selector  {#Selector data-text="Selector"}
 
 
-*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=171)*
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=162)*
 <p>Structured selector containing all required information for pattern-matching onto
 string-named properties owned by nodes in a data hierarchy, where data hierarchies belong
 to specific components.</p>
@@ -1069,7 +1069,7 @@ See https://fuchsia.dev/fuchsia-src/reference/diagnostics/selectors for more inf
 </table>
 
 ### StringSelector [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StringSelector data-text="StringSelector"}
-*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=23)*
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=28)*
 <p>StringSelector is an union defining different ways to describe a pattern to match
 strings against.</p>
 <table>
@@ -1096,7 +1096,6 @@ in the middle.</p>
 <p>In addition, the &quot;**&quot; literal is treated as a special sequence that may match
 multiple levels in a component selector only. See |ComponentSelector| for
 details.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
         <tr id="StringSelector.exact_match">
@@ -1105,15 +1104,12 @@ details.</p>
             <td>
                 <code>string:1024</code>
             </td>
-            <td><p>This is a provided string that defines an exact string to match against. No
-characters are treated as special, or carry special syntax.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
-</td>
+            <td></td>
         </tr>
 </table>
 
 ### TreeNames [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TreeNames data-text="TreeNames"}
-*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=145)*
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=140)*
 <p>TreeNames are the set of names of fuchsia.inspect.Trees for a component that
 were parsed out of a selector. The hierarchy and property selector portions
 will only be applied to trees that match this set.</p>
@@ -1127,7 +1123,6 @@ will only be applied to trees that match this set.</p>
                 <code>vector&lt;string:1024&gt;</code>
             </td>
             <td><p>A specified subset of tree names.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
         <tr id="TreeNames.all">
@@ -1143,7 +1138,7 @@ trees.</p>
 </table>
 
 ### TreeSelector [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TreeSelector data-text="TreeSelector"}
-*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=131)*
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=126)*
 <p>TreeSelector represents a selection request on a hierarchy of named nodes, with
 named properties on those nodes.</p>
 <table>
@@ -1204,7 +1199,7 @@ canonical selectors we've ecountered.</p>
 </td>
         </tr>
         <tr id="MAX_DATA_HIERARCHY_DEPTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=19">MAX_DATA_HIERARCHY_DEPTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=24">MAX_DATA_HIERARCHY_DEPTH</a></td>
                 <td>
                     <code>100</code>
                 </td>
@@ -1221,7 +1216,7 @@ canonical selectors we've ecountered.</p>
 </td>
         </tr>
         <tr id="MAX_MONIKER_SEGMENTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=15">MAX_MONIKER_SEGMENTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=20">MAX_MONIKER_SEGMENTS</a></td>
                 <td>
                     <code>25</code>
                 </td>
@@ -1229,12 +1224,12 @@ canonical selectors we've ecountered.</p>
             <td></td>
         </tr>
         <tr id="MAX_STRING_SELECTOR_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=11">MAX_STRING_SELECTOR_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=16">MAX_STRING_SELECTOR_LENGTH</a></td>
                 <td>
-                    <code>100</code>
+                    <code>1024</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
         <tr id="MONIKER_ARG_NAME">
