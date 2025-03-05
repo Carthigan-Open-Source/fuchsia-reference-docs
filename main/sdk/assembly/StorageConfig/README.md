@@ -14,7 +14,7 @@ Platform configuration options for storage support.
             <td><code>starnix_volume</code></td>
             <td><code><a class='link' href="../StarnixVolumeConfig">StarnixVolumeConfig</code></td>
             <td></td>
-            <td>\[object]</td>
+            <td></td>
         </tr>
         <tr id="mutable_storage_garbage_collection">
             <td><code>mutable_storage_garbage_collection</code></td>
@@ -26,13 +26,13 @@ Platform configuration options for storage support.
             <td><code>filesystems</code></td>
             <td><code><a class='link' href="../ProductFilesystemConfig">ProductFilesystemConfig</code></td>
             <td></td>
-            <td>\[object]</td>
+            <td></td>
         </tr>
         <tr id="factory_data">
             <td><code>factory_data</code></td>
             <td><code><a class='link' href="../FactoryDataConfig">FactoryDataConfig</code></td>
             <td></td>
-            <td>\[object]</td>
+            <td></td>
         </tr>
         <tr id="disable_automount">
             <td><code>disable_automount</code></td>
@@ -44,6 +44,6 @@ Platform configuration options for storage support.
             <td><code>component_id_index</code></td>
             <td><code><a class='link' href="../ComponentIdIndexConfig">ComponentIdIndexConfig</code></td>
             <td></td>
-            <td>\[object]</td>
+            <td></td>
         </tr>
 </table>

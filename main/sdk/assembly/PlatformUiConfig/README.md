@@ -14,13 +14,13 @@ Platform configuration options for the UI area.
             <td><code>visual_debugging_level</code></td>
             <td><code><a class='link' href="../VisualDebuggingLevel">VisualDebuggingLevel</code></td>
             <td>Set visual_debugging_level to enable visual debugging features.</td>
-            <td>none</td>
+            <td></td>
         </tr>
         <tr id="viewing_distance">
             <td><code>viewing_distance</code></td>
             <td><code><a class='link' href="../ViewingDistance">ViewingDistance</code></td>
             <td></td>
-            <td>unknown</td>
+            <td></td>
         </tr>
         <tr id="supported_input_devices">
             <td><code>supported_input_devices</code></td>
@@ -38,7 +38,7 @@ Platform configuration options for the UI area.
             <td><code>renderer</code></td>
             <td><code><a class='link' href="../RendererType">RendererType</code></td>
             <td>The renderer Scenic should use.</td>
-            <td>vulkan</td>
+            <td></td>
         </tr>
         <tr id="pointer_auto_focus">
             <td><code>pointer_auto_focus</code></td>
@@ -50,7 +50,7 @@ Platform configuration options for the UI area.
             <td><code>frame_scheduler_min_predicted_frame_duration_in_us</code></td>
             <td><code>uint64</code></td>
             <td>The minimum frame duration for frame scheduler.</td>
-            <td>0</td>
+            <td></td>
         </tr>
         <tr id="enabled">
             <td><code>enabled</code></td>
@@ -62,7 +62,7 @@ Platform configuration options for the UI area.
             <td><code>display_rotation</code></td>
             <td><code>uint64</code></td>
             <td></td>
-            <td>0</td>
+            <td></td>
         </tr>
         <tr id="display_pixel_density">
             <td><code>display_pixel_density</code></td>
@@ -74,7 +74,7 @@ Platform configuration options for the UI area.
             <td><code>display_mode</code></td>
             <td><code><a class='link' href="../DisplayModeConfig">DisplayModeConfig</code></td>
             <td></td>
-            <td>\[object]</td>
+            <td></td>
         </tr>
         <tr id="display_composition">
             <td><code>display_composition</code></td>

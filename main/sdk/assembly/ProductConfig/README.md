@@ -40,7 +40,7 @@ Default to None which creates a "paused" config that launches nothing to start.<
             <td><code>component_policy</code></td>
             <td><code><a class='link' href="../ComponentPolicyConfig">ComponentPolicyConfig</code></td>
             <td>The policy given to component_manager that restricts where sensitive capabilities can be routed.</td>
-            <td>\[object]</td>
+            <td></td>
         </tr>
         <tr id="build_info">
             <td><code>build_info</code></td>

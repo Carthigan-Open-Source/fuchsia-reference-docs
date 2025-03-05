@@ -8,7 +8,7 @@ Platform configuration options for the wlan area.
             <td><code>roaming_policy</code></td>
             <td><code><a class='link' href="../WlanRoamingPolicy">WlanRoamingPolicy</code></td>
             <td>Defines roaming behavior for device.</td>
-            <td>disabled</td>
+            <td></td>
         </tr>
         <tr id="recovery_profile">
             <td><code>recovery_profile</code></td>
@@ -26,7 +26,7 @@ Platform configuration options for the wlan area.
             <td><code>policy_layer</code></td>
             <td><code><a class='link' href="../WlanPolicyLayer">WlanPolicyLayer</code></td>
             <td></td>
-            <td>platform</td>
+            <td></td>
         </tr>
         <tr id="legacy_privacy_support">
             <td><code>legacy_privacy_support</code></td>

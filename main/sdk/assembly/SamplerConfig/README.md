@@ -26,6 +26,6 @@ Diagnostics configuration options for the sampler configuration area.
             <td><code>fire</code></td>
             <td><code><a class='link' href="../FireConfig">FireConfig</code></td>
             <td>The FIRE config to pass to sampler.</td>
-            <td>\[object]</td>
+            <td></td>
         </tr>
 </table>

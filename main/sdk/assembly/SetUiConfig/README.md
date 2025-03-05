@@ -14,7 +14,7 @@ Platform configuration options for the input area.
             <td><code>use_icu</code></td>
             <td><code><a class='link' href="../ICUType">ICUType</code></td>
             <td>If set, the setui config is added to the product configuration.</td>
-            <td>with_icu</td>
+            <td></td>
         </tr>
         <tr id="light_hardware_config">
             <td><code>light_hardware_config</code></td>

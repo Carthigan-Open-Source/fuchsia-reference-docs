@@ -26,7 +26,7 @@ A representative struct of all the configurable details of the software delivery
             <td><code>on_verification_failure</code></td>
             <td><code><a class='link' href="../VerificationFailureAction">VerificationFailureAction</code></td>
             <td></td>
-            <td>reboot</td>
+            <td></td>
         </tr>
         <tr id="include_configurator">
             <td><code>include_configurator</code></td>

@@ -14,7 +14,7 @@ Configuration for the Omaha Client
             <td><code>policy_config</code></td>
             <td><code><a class='link' href="../PolicyConfig">PolicyConfig</code></td>
             <td></td>
-            <td>\[object]</td>
+            <td></td>
         </tr>
         <tr id="include_empty_eager_config">
             <td><code>include_empty_eager_config</code></td>

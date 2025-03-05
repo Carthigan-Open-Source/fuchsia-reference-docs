@@ -8,18 +8,18 @@ Platform-provided tools for development and debugging.
             <td><code>storage</code></td>
             <td><code><a class='link' href="../StorageToolsConfig">StorageToolsConfig</code></td>
             <td>Tools for storage.</td>
-            <td>\[object]</td>
+            <td></td>
         </tr>
         <tr id="connectivity">
             <td><code>connectivity</code></td>
             <td><code><a class='link' href="../ConnectivityToolsConfig">ConnectivityToolsConfig</code></td>
             <td>Tools for connectivity.</td>
-            <td>\[object]</td>
+            <td></td>
         </tr>
         <tr id="audio">
             <td><code>audio</code></td>
             <td><code><a class='link' href="../AudioToolsConfig">AudioToolsConfig</code></td>
             <td>Tools for audio.</td>
-            <td>\[object]</td>
+            <td></td>
         </tr>
 </table>

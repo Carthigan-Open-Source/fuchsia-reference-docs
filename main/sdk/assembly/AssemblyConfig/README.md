@@ -10,7 +10,7 @@ This is a high-level operation that takes a more abstract description of what is
             <td><code>product</code></td>
             <td><code><a class='link' href="../ProductConfig">ProductConfig</code></td>
             <td></td>
-            <td>\[object]</td>
+            <td></td>
         </tr>
         <tr id="platform">
             <td><code>platform</code></td>

@@ -8,6 +8,6 @@ Platform configuration options for usb.
             <td><code>peripheral</code></td>
             <td><code><a class='link' href="../UsbPeripheralConfig">UsbPeripheralConfig</code></td>
             <td>Set this if the platform has a USB peripheral device that needs to be configured.</td>
-            <td>\[object]</td>
+            <td></td>
         </tr>
 </table>

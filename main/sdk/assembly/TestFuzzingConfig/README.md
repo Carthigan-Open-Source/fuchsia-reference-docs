@@ -8,7 +8,7 @@ Platform configuration options for driver load testing.
             <td><code>max_load_delay_ms</code></td>
             <td><code>uint64</code></td>
             <td></td>
-            <td>0</td>
+            <td></td>
         </tr>
         <tr id="enable_test_shutdown_delays">
             <td><code>enable_test_shutdown_delays</code></td>

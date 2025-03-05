@@ -22,7 +22,7 @@ The unified binary provides space savings for space-constrained products, tradin
             <td><code>netstack_version</code></td>
             <td><code><a class='link' href="../NetstackVersion">NetstackVersion</code></td>
             <td></td>
-            <td>netstack3</td>
+            <td></td>
         </tr>
         <tr id="netstack_thread_count">
             <td><code>netstack_thread_count</code></td>

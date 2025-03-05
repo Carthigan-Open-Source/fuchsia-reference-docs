@@ -38,6 +38,6 @@ A configuration for a component which depends on TEE-based protocols. Examples i
             <td><code>additional_required_features</code></td>
             <td><code><a class='link' href="../TeeClientFeatures">TeeClientFeatures</code></td>
             <td>Additional features required for the component to function.</td>
-            <td>\[object]</td>
+            <td></td>
         </tr>
 </table>

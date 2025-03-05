@@ -8,13 +8,13 @@ Configuration options for Bluetooth Device Identification profile (bt-device-id)
             <td><code>version</code></td>
             <td><code>uint16</code></td>
             <td>Device release number. Mandatory if `enabled` is true.</td>
-            <td>0</td>
+            <td></td>
         </tr>
         <tr id="vendor_id">
             <td><code>vendor_id</code></td>
             <td><code>uint16</code></td>
             <td>Uniquely identifies the Vendor of the device. Mandatory if `enabled` is true.</td>
-            <td>0</td>
+            <td></td>
         </tr>
         <tr id="service_description">
             <td><code>service_description</code></td>
@@ -26,7 +26,7 @@ Configuration options for Bluetooth Device Identification profile (bt-device-id)
             <td><code>product_id</code></td>
             <td><code>uint16</code></td>
             <td>Uniquely identifies the product - typically a value assigned by the Vendor. Mandatory if `enabled` is true.</td>
-            <td>0</td>
+            <td></td>
         </tr>
         <tr id="primary">
             <td><code>primary</code></td>

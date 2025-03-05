@@ -10,13 +10,13 @@ Configurations related to page scanner behavior.
             <td>This option configures the maximal number of candidate pages the zero page scanner will consider every second.
 
 The page scanner must be running for this option to have any effect. It can be enabled at boot unless `disable_at_boot` is set to True.</td>
-            <td>default</td>
+            <td></td>
         </tr>
         <tr id="page_table_eviction_policy">
             <td><code>page_table_eviction_policy</code></td>
             <td><code><a class='link' href="../PagetableEvictionPolicy">PagetableEvictionPolicy</code></td>
             <td>Sets the reclamation policy for user page tables that are not accessed.</td>
-            <td>always</td>
+            <td></td>
         </tr>
         <tr id="disable_eviction">
             <td><code>disable_eviction</code></td>

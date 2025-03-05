@@ -14,13 +14,13 @@ Platform configuration options for the kernel area.
             <td><code>oom_behavior</code></td>
             <td><code><a class='link' href="../OOMBehavior">OOMBehavior</code></td>
             <td>What should happen if the device runs out-of-memory.</td>
-            <td>\[object]</td>
+            <td></td>
         </tr>
         <tr id="memory_reclamation_strategy">
             <td><code>memory_reclamation_strategy</code></td>
             <td><code><a class='link' href="../MemoryReclamationStrategy">MemoryReclamationStrategy</code></td>
             <td>Configuration for the kernel memory reclamation strategy.</td>
-            <td>balanced</td>
+            <td></td>
         </tr>
         <tr id="memory_limit_mb">
             <td><code>memory_limit_mb</code></td>
@@ -44,7 +44,7 @@ Platform configuration options for the kernel area.
             <td><code>cprng</code></td>
             <td><code><a class='link' href="../CprngConfig">CprngConfig</code></td>
             <td>Configures cprng related behaviors</td>
-            <td>\[object]</td>
+            <td></td>
         </tr>
         <tr id="continuous_eviction">
             <td><code>continuous_eviction</code></td>
