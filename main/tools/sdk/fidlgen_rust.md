@@ -23,6 +23,8 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  -common
+    	if given, generate only the common (non-resource) data structures.
   -fdomain
     	if given, generate FDomain bindings.
   -include-drivers
@@ -35,6 +37,8 @@ __OPTIONS:__
     	path to the rustfmt tool.
   -rustfmt-config string
     	path to rustfmt.toml.
+  -use_common string
+    	if given, depend on the given crate name for the common (non-resource) data structures.
 
 ```
 
