@@ -14402,7 +14402,6 @@ __Subcommands__ | &nbsp;
 | [default](#ffx_repository_default) | Manage the default repository
 | [package](#ffx_repository_package) | List the packages inside a repository
 | [publish](#ffx_repository_publish) | Publish packages.
-| [remove](#ffx_repository_remove) | Remove repository from deamon server configuration.
 | [server](#ffx_repository_server) | Inspect and manage the repository server
 
 
@@ -14743,30 +14742,6 @@ __Options__ | &nbsp;
 | <nobr>--ignore-missing-packages</nobr> | ignore if package paths do not exist
 | <nobr>--blob-manifest</nobr> | path to write the blob manifest to
 | <nobr>--blob-repo-dir</nobr> | path to the blobs directory (default '$repo_path/repository/blobs')
-
-
-
-
-
-
-
-
-
-
-### remove {#ffx_repository_remove}
-
-Remove repository from deamon server configuration.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx repository remove [--all] [name]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-| <nobr>--all</nobr> | remove all repositories
 
 
 
