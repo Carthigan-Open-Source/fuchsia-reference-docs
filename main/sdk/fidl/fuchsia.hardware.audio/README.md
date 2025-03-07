@@ -3674,6 +3674,32 @@ notification updates to recover the hardware's clock.</p>
             <td>Channel</td>
         </tr>
 </table>
+### StreamConfigConnectorInputService {#StreamConfigConnectorInputService data-text="StreamConfigConnectorInputService"}
+
+*Defined in [fuchsia.hardware.audio/stream_config_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config_connector.fidl;l=37)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="stream_config_connector">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config_connector.fidl;l=38">stream_config_connector</a></td>
+            <td>
+                <code>fuchsia.hardware.audio/StreamConfigConnector</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
+### StreamConfigConnectorOutputService {#StreamConfigConnectorOutputService data-text="StreamConfigConnectorOutputService"}
+
+*Defined in [fuchsia.hardware.audio/stream_config_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config_connector.fidl;l=44)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="stream_config_connector">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config_connector.fidl;l=45">stream_config_connector</a></td>
+            <td>
+                <code>fuchsia.hardware.audio/StreamConfigConnector</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
 ### StreamConfigConnectorService {#StreamConfigConnectorService data-text="StreamConfigConnectorService"}
 
 *Defined in [fuchsia.hardware.audio/stream_config_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config_connector.fidl;l=30)*
