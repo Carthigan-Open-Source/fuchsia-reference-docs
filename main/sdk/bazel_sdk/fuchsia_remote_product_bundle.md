@@ -20,7 +20,8 @@ The following tasks will be created:
 | name | The target name. | - |
 | transfer_url | The transfer url to fetch the product bundle. | - |
 | product_version | The sdk version associated with this product bundle. | - |
-| product_name | The name of the product bundle.<br>Defaults to `name`. | `None` |
+| product_name | - | `None` |
+| product_bundle_name | The name of the product bundle.<br>Defaults to `name`. | `None` |
 | kwargs | Extra attributes to pass along to the build rule. | - |
 
 

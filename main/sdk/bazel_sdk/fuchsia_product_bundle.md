@@ -14,7 +14,6 @@ created.
 ```
 fuchsia_product_bundle(
     name = "product_bundle",
-    board_name = "<your_board>",
     product_bundle_name = "<your_product_name>",
     partitions_config = ":your_partitions_config",
     main = ":your_image",
