@@ -2130,7 +2130,7 @@ often is a bitvector representing whether each performance counter is enabled or
         <tr id="device">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=563">device</a></td>
             <td>
-                <code>fuchsia.gpu.magma/Device</code>
+                <code>fuchsia.gpu.magma/CombinedDevice</code>
             </td>
             <td>Channel</td>
         </tr>
