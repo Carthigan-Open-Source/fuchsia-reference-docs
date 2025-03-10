@@ -68,7 +68,7 @@ by the given moniker exposes a capability of the requested name.</p>
 <p>[DEPRECATED - Use ConnectCapability instead.]</p>
 <p>Connects a channel to a service, given a moniker and a channel iff the component identified
 by the given moniker exposes a capability of the requested name.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span>  <span class="fidl-attribute fidl-version">Added: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -298,7 +298,7 @@ by the given moniker exposes a capability of the requested name.</p>
 &lt;EMPTY&gt;
 
 ### RemoteControl_DeprecatedOpenCapability_Response  {#RemoteControl_DeprecatedOpenCapability_Response data-text="RemoteControl_DeprecatedOpenCapability_Response"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=100)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=99)*
 
 &lt;EMPTY&gt;
 
@@ -548,7 +548,7 @@ Type: <code>uint32</code>
 </table>
 
 ### RemoteControl_DeprecatedOpenCapability_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RemoteControl_DeprecatedOpenCapability_Result data-text="RemoteControl_DeprecatedOpenCapability_Result"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=100)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=99)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RemoteControl_DeprecatedOpenCapability_Result.response">
