@@ -48,6 +48,14 @@ Follows the same resolution as `enabled` if absent.</td>
             <td>Override the build-type enablement of development support, to include development support in userdebug which doesn't have full development access. If nothing is provided, a reasonable default is used based on the build type.</td>
             <td></td>
         </tr>
+        <tr id="enable_userboot_next_component_manager">
+            <td><code>enable_userboot_next_component_manager</code></td>
+            <td><code>bool</code></td>
+            <td>Enable userboot.next for running a boot-time test.
+
+Only valid on eng builds.</td>
+            <td></td>
+        </tr>
         <tr id="enable_netsvc_netboot">
             <td><code>enable_netsvc_netboot</code></td>
             <td><code>bool</code></td>
