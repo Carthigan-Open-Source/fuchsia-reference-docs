@@ -10,6 +10,22 @@ Platform configuration options for the input area.
             <td>If set, the UTC clock will be started if we attempt to read the RTC, but the reading of the RTC is known invalid.</td>
             <td></td>
         </tr>
+        <tr id="utc_max_allowed_delta_past_sec">
+            <td><code>utc_max_allowed_delta_past_sec</code></td>
+            <td><code>uint64</code></td>
+            <td>Maximum absolute difference between proposed UTC reference and actual UTC reference, expressed in seconds, when the proposed UTC reference is in the "past" with respect of actual UTC reference.
+
+This is always expressed as a non-negative value.</td>
+            <td>0</td>
+        </tr>
+        <tr id="utc_max_allowed_delta_future_sec">
+            <td><code>utc_max_allowed_delta_future_sec</code></td>
+            <td><code>uint64</code></td>
+            <td>Maximum absolute difference between proposed UTC reference and actual UTC reference, expressed in seconds, when the proposed UTC reference is in the "future" with respect of actual UTC reference.
+
+This is always expressed as a non-negative value.</td>
+            <td>0</td>
+        </tr>
         <tr id="use_persistent_storage">
             <td><code>use_persistent_storage</code></td>
             <td><code>bool</code></td>
