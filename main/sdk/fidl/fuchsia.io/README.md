@@ -5217,10 +5217,10 @@ The only filesystem to support this at the time of writing is Fxfs.</p>
 implementations. The value can only be set or returned if it is
 <a class='link' href='#MAX_SELINUX_CONTEXT_ATTRIBUTE_LEN'>MAX_SELINUX_CONTEXT_ATTRIBUTE_LEN</a> characters or less to constrain the size of the
 response. If the value is not currently found on the node the response the field will not
-be included in the repsonse. If the value is found on the node but the server is not
+be included in the response. If the value is found on the node but the server is not
 returning it here due to size or implementation, then it will return
 <code>use_extended_attributes</code> to indicate using the ['fuchsia.io/Node.GetExtendedAttribute`]
-to retreive it.</p>
+to retrieve it.</p>
 <p>ZX_ERR_INVALID_ARGS will be returned if there is an attempt set this attribute with the
 <code>use_extended_attributes</code> member.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -5951,7 +5951,7 @@ into a vmo buffer.</p>
 for protocol discovery and connection.</p>
 <p>It supports connecting to arbitrary protocols exported by the
 filesystem server at a path, including ones that do not compose
-<a class='link' href='#Node2'>Node2</a>.</p>
+<a class='link' href='#Node'>Node</a>.</p>
 <p>See <a class='link' href='#NodeProtocolKinds.CONNECTOR'>NodeProtocolKinds.CONNECTOR</a>.</p>
 </td>
         </tr>
@@ -6885,7 +6885,7 @@ a &quot;must create&quot; flag.</p>
 &quot;must create&quot; in other contexts is due to the assumption that some POSIX flags are compatible
 with the members in <code>Flags</code>. In particular the POSIX <code>O_EXCL</code> has the same value as
 <code>Flags.FLAG_MUST_CREATE</code>. We are not able to define different bit members of the same value,
-hence it is defined seperately outside of <code>Flags</code>.</p>
+hence it is defined separately outside of <code>Flags</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
