@@ -277,79 +277,79 @@ toc:
         path: /reference/assembly/ProductSessionConfig
       - title: initial_element
         path: /reference/assembly/InitialElement
-- title: Snoop
-  path: /reference/assembly/Snoop
-- title: HfpCodecId
-  path: /reference/assembly/HfpCodecId
-- title: MapConfig
-  path: /reference/assembly/MapConfig
+- title: ComponentInitialInterest
+  path: /reference/assembly/ComponentInitialInterest
+- title: UrlOrMoniker
+  path: /reference/assembly/UrlOrMoniker
 - title: DataFilesystemFormat
   path: /reference/assembly/DataFilesystemFormat
+- title: MemoryMonitorVersion
+  path: /reference/assembly/MemoryMonitorVersion
+- title: DataFvmVolumeConfig
+  path: /reference/assembly/DataFvmVolumeConfig
+- title: BluetoothProfilesConfig
+  path: /reference/assembly/BluetoothProfilesConfig
+- title: FvmVolumeConfig
+  path: /reference/assembly/FvmVolumeConfig
+- title: PolicyConfig
+  path: /reference/assembly/PolicyConfig
+- title: TeeClient
+  path: /reference/assembly/TeeClient
+- title: BlobfsLayout
+  path: /reference/assembly/BlobfsLayout
 - title: ProductConfigData
   path: /reference/assembly/ProductConfigData
+- title: ProductPackageDetails
+  path: /reference/assembly/ProductPackageDetails
+- title: OtaConfigs
+  path: /reference/assembly/OtaConfigs
+- title: UsbPeripheralFunction
+  path: /reference/assembly/UsbPeripheralFunction
+- title: WlanRoamingMode
+  path: /reference/assembly/WlanRoamingMode
+- title: OOMRebootTimeout
+  path: /reference/assembly/OOMRebootTimeout
+- title: VerifyComponent
+  path: /reference/assembly/VerifyComponent
 - title: DriverDetails
   path: /reference/assembly/DriverDetails
 - title: PipelineType
   path: /reference/assembly/PipelineType
-- title: FvmVolumeConfig
-  path: /reference/assembly/FvmVolumeConfig
-- title: TeeClient
-  path: /reference/assembly/TeeClient
-- title: PolicyConfig
-  path: /reference/assembly/PolicyConfig
-- title: WlanRoamingProfile
-  path: /reference/assembly/WlanRoamingProfile
-- title: AvrcpConfig
-  path: /reference/assembly/AvrcpConfig
-- title: ReservedFvmVolumeConfig
-  path: /reference/assembly/ReservedFvmVolumeConfig
-- title: TrustedApp
-  path: /reference/assembly/TrustedApp
-- title: A2dpConfig
-  path: /reference/assembly/A2dpConfig
-- title: HfpConfig
-  path: /reference/assembly/HfpConfig
-- title: InputDeviceType
-  path: /reference/assembly/InputDeviceType
-- title: OtaConfigs
-  path: /reference/assembly/OtaConfigs
-- title: UrlOrMoniker
-  path: /reference/assembly/UrlOrMoniker
-- title: BlobfsLayout
-  path: /reference/assembly/BlobfsLayout
-- title: VerifyComponent
-  path: /reference/assembly/VerifyComponent
-- title: ComponentInitialInterest
-  path: /reference/assembly/ComponentInitialInterest
+- title: MapConfig
+  path: /reference/assembly/MapConfig
 - title: HfpAudioGatewayFeature
   path: /reference/assembly/HfpAudioGatewayFeature
-- title: DataFvmVolumeConfig
-  path: /reference/assembly/DataFvmVolumeConfig
-- title: BluetoothCoreConfig
-  path: /reference/assembly/BluetoothCoreConfig
-- title: OOMRebootTimeout
-  path: /reference/assembly/OOMRebootTimeout
+- title: InputDeviceType
+  path: /reference/assembly/InputDeviceType
+- title: HfpCodecId
+  path: /reference/assembly/HfpCodecId
+- title: AvrcpConfig
+  path: /reference/assembly/AvrcpConfig
+- title: A2dpConfig
+  path: /reference/assembly/A2dpConfig
 - title: TeeClientConfigData
   path: /reference/assembly/TeeClientConfigData
 - title: BlobFvmVolumeConfig
   path: /reference/assembly/BlobFvmVolumeConfig
-- title: Severity
-  path: /reference/assembly/Severity
-- title: WlanRoamingMode
-  path: /reference/assembly/WlanRoamingMode
-- title: DeviceIdConfig
-  path: /reference/assembly/DeviceIdConfig
-- title: ProductPackageDetails
-  path: /reference/assembly/ProductPackageDetails
+- title: HfpConfig
+  path: /reference/assembly/HfpConfig
+- title: BluetoothCoreConfig
+  path: /reference/assembly/BluetoothCoreConfig
 - title: TeeClientFeatures
   path: /reference/assembly/TeeClientFeatures
-- title: UsbPeripheralFunction
-  path: /reference/assembly/UsbPeripheralFunction
-- title: BluetoothProfilesConfig
-  path: /reference/assembly/BluetoothProfilesConfig
 - title: AudioCoreConfig
   path: /reference/assembly/AudioCoreConfig
+- title: WlanRoamingProfile
+  path: /reference/assembly/WlanRoamingProfile
+- title: DeviceIdConfig
+  path: /reference/assembly/DeviceIdConfig
+- title: Snoop
+  path: /reference/assembly/Snoop
+- title: TrustedApp
+  path: /reference/assembly/TrustedApp
+- title: Severity
+  path: /reference/assembly/Severity
+- title: ReservedFvmVolumeConfig
+  path: /reference/assembly/ReservedFvmVolumeConfig
 - title: ArchivistPipeline
   path: /reference/assembly/ArchivistPipeline
-- title: MemoryMonitorVersion
-  path: /reference/assembly/MemoryMonitorVersion
