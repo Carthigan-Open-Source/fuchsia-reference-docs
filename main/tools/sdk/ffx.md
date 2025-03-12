@@ -17901,6 +17901,7 @@ __Subcommands__ | &nbsp;
 | [channel](#ffx_target_update_channel) | View and manage update channels
 | [check-now](#ffx_target_update_check-now) | Check and perform the system update operation
 | [force-install](#ffx_target_update_force-install) | Trigger the system updater manually
+| [wait-for-commit](#ffx_target_update_wait-for-commit) | Wait for the update to be committed.
 
 
 
@@ -18175,6 +18176,29 @@ system. Requires an <update_pkg_url> in the following format:
 
 Takes an optional `--reboot <true|false>` to trigger a system reboot
 after update has been successfully applied.</pre>
+
+
+
+
+#### wait-for-commit {#ffx_target_update_wait-for-commit}
+
+Wait for the update to be committed.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target update wait-for-commit
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
 
 
 
