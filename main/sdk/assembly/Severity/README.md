@@ -4,22 +4,22 @@ Severities a log message can have, often called the log's "level".
 
 <table>
     <tr><th>Variant</th></tr>
-        <tr id="&quot;Debug&quot;">
-            <td><code>&quot;Debug&quot;</code></td>
+        <tr id="&quot;DEBUG&quot;">
+            <td><code>&quot;DEBUG&quot;</code></td>
         </tr>
-        <tr id="&quot;Error&quot;">
-            <td><code>&quot;Error&quot;</code></td>
+        <tr id="&quot;ERROR&quot;">
+            <td><code>&quot;ERROR&quot;</code></td>
         </tr>
-        <tr id="&quot;Fatal&quot;">
-            <td><code>&quot;Fatal&quot;</code></td>
+        <tr id="&quot;FATAL&quot;">
+            <td><code>&quot;FATAL&quot;</code></td>
         </tr>
-        <tr id="&quot;Info&quot;">
-            <td><code>&quot;Info&quot;</code></td>
+        <tr id="&quot;INFO&quot;">
+            <td><code>&quot;INFO&quot;</code></td>
         </tr>
-        <tr id="&quot;Trace&quot;">
-            <td><code>&quot;Trace&quot;</code></td>
+        <tr id="&quot;TRACE&quot;">
+            <td><code>&quot;TRACE&quot;</code></td>
         </tr>
-        <tr id="&quot;Warn&quot;">
-            <td><code>&quot;Warn&quot;</code></td>
+        <tr id="&quot;WARN&quot;">
+            <td><code>&quot;WARN&quot;</code></td>
         </tr>
 </table>
