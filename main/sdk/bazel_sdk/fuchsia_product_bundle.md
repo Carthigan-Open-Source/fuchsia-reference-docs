@@ -30,7 +30,6 @@ fuchsia_product_bundle(
 | Name  | Description | Default |
 | :------------- | :------------- | :------------- |
 | name | - | - |
-| board_name | - | `None` |
 | product_bundle_name | - | `None` |
 | partitions_config | - | `None` |
 | main | - | `None` |
