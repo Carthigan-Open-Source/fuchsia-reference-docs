@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## BootupWatcher {#BootupWatcher}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=143)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=150)*
 <p>Interface for watching when bootup is complete, in which there are no more bind and driver start
 activity.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 21</span>  <span class="fidl-attribute fidl-version">Added: 20</span></div>
@@ -81,6 +81,34 @@ composites are left.</p>
             <td><code>specs</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#CompositeInfo'>CompositeInfo</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+## DriverHostInfoIterator {#DriverHostInfoIterator}
+*Defined in [fuchsia.driver.development/iterators.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/iterators.fidl;l=39)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+### GetNext {#DriverHostInfoIterator.GetNext}
+
+<p>Returns empty when no more entries left.</p>
+
+
+
+#### Request {#DriverHostInfoIterator.GetNext_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#DriverHostInfoIterator.GetNext_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>driver_hosts</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DriverHostInfo'>DriverHostInfo</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -299,6 +327,26 @@ that there are no specs with that name.</p>
             <td><code>iterator</code></td>
             <td>
                 <code>server_end:<a class='link' href='#CompositeNodeSpecIterator'>CompositeNodeSpecIterator</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### GetDriverHostInfo {#Manager.GetDriverHostInfo}
+
+<p>Returns a list of all driver hosts that are known to the system.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Manager.GetDriverHostInfo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>iterator</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#DriverHostInfoIterator'>DriverHostInfoIterator</a></code>
             </td>
         </tr>
 </table>
@@ -536,12 +584,12 @@ is reversed by releasing the |release_fence| that is returned.</p>
 ## **STRUCTS**
 
 ### Manager_AddTestNode_Response  {#Manager_AddTestNode_Response data-text="Manager_AddTestNode_Response"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=110)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=117)*
 
 &lt;EMPTY&gt;
 
 ### Manager_BindAllUnboundNodes_Response  {#Manager_BindAllUnboundNodes_Response data-text="Manager_BindAllUnboundNodes_Response"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=102)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=109)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -557,22 +605,22 @@ is reversed by releasing the |release_fence| that is returned.</p>
 </table>
 
 ### Manager_DisableDriver_Response  {#Manager_DisableDriver_Response data-text="Manager_DisableDriver_Response"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=90)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=97)*
 
 &lt;EMPTY&gt;
 
 ### Manager_EnableDriver_Response  {#Manager_EnableDriver_Response data-text="Manager_EnableDriver_Response"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=98)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=105)*
 
 &lt;EMPTY&gt;
 
 ### Manager_RemoveTestNode_Response  {#Manager_RemoveTestNode_Response data-text="Manager_RemoveTestNode_Response"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=116)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=123)*
 
 &lt;EMPTY&gt;
 
 ### Manager_RestartDriverHosts_Response  {#Manager_RestartDriverHosts_Response data-text="Manager_RestartDriverHosts_Response"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=77)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=84)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -587,7 +635,7 @@ is reversed by releasing the |release_fence| that is returned.</p>
 </table>
 
 ### Manager_RestartWithDictionary_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Manager_RestartWithDictionary_Response data-text="Manager_RestartWithDictionary_Response"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=132)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=139)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -640,6 +688,100 @@ Releasing this will reset the operation.</p>
                 <code><a class='link' href='#CompositeInfo'>CompositeInfo</a></code>
             </td>
             <td></td>
+        </tr>
+</table>
+
+### DispatcherInfo  {#DispatcherInfo data-text="DispatcherInfo"}
+
+
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=98)*
+<p>Contains information for a dispatcher.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DispatcherInfo.driver">
+<td><h3 id="DispatcherInfo.driver" class="add-link hide-from-toc">1</h3></td>
+            <td><code>driver</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
+            </td>
+            <td><p>The driver which created this dispatcher.</p>
+</td>
+        </tr>
+        <tr id="DispatcherInfo.name">
+<td><h3 id="DispatcherInfo.name" class="add-link hide-from-toc">2</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The name of the dispatcher.</p>
+</td>
+        </tr>
+        <tr id="DispatcherInfo.options">
+<td><h3 id="DispatcherInfo.options" class="add-link hide-from-toc">3</h3></td>
+            <td><code>options</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The options the dispatcher was created with.</p>
+</td>
+        </tr>
+        <tr id="DispatcherInfo.scheduler_role">
+<td><h3 id="DispatcherInfo.scheduler_role" class="add-link hide-from-toc">4</h3></td>
+            <td><code>scheduler_role</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The scheduler role of the dispatcher.</p>
+</td>
+        </tr>
+</table>
+
+### DriverHostInfo  {#DriverHostInfo data-text="DriverHostInfo"}
+
+
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=114)*
+<p>Contains information for a driver host.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DriverHostInfo.process_koid">
+<td><h3 id="DriverHostInfo.process_koid" class="add-link hide-from-toc">1</h3></td>
+            <td><code>process_koid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
+            </td>
+            <td><p>The process KOID of the driver host.</p>
+</td>
+        </tr>
+        <tr id="DriverHostInfo.threads">
+<td><h3 id="DriverHostInfo.threads" class="add-link hide-from-toc">2</h3></td>
+            <td><code>threads</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ThreadInfo'>ThreadInfo</a>&gt;</code>
+            </td>
+            <td><p>The list of threads of the driver host.</p>
+</td>
+        </tr>
+        <tr id="DriverHostInfo.drivers">
+<td><h3 id="DriverHostInfo.drivers" class="add-link hide-from-toc">3</h3></td>
+            <td><code>drivers</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a>&gt;</code>
+            </td>
+            <td><p>List of drivers loaded into this driver host.</p>
+</td>
+        </tr>
+        <tr id="DriverHostInfo.dispatchers">
+<td><h3 id="DriverHostInfo.dispatchers" class="add-link hide-from-toc">4</h3></td>
+            <td><code>dispatchers</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DispatcherInfo'>DispatcherInfo</a>&gt;</code>
+            </td>
+            <td><p>List of dispatchers .</p>
+</td>
         </tr>
 </table>
 
@@ -790,7 +932,7 @@ start, and the node is no longer running its driver instance.</p>
 ### TestNodeAddArgs  {#TestNodeAddArgs data-text="TestNodeAddArgs"}
 
 
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=83)*
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=128)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -814,6 +956,44 @@ start, and the node is no longer running its driver instance.</p>
         </tr>
 </table>
 
+### ThreadInfo  {#ThreadInfo data-text="ThreadInfo"}
+
+
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=85)*
+<p>Contains information for a thread.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ThreadInfo.koid">
+<td><h3 id="ThreadInfo.koid" class="add-link hide-from-toc">1</h3></td>
+            <td><code>koid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
+            </td>
+            <td><p>The koid for the thread.</p>
+</td>
+        </tr>
+        <tr id="ThreadInfo.name">
+<td><h3 id="ThreadInfo.name" class="add-link hide-from-toc">2</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The name of the thread.</p>
+</td>
+        </tr>
+        <tr id="ThreadInfo.scheduler_role">
+<td><h3 id="ThreadInfo.scheduler_role" class="add-link hide-from-toc">3</h3></td>
+            <td><code>scheduler_role</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The scheduler role of the thread.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **UNIONS**
 
@@ -833,7 +1013,7 @@ start, and the node is no longer running its driver instance.</p>
 </table>
 
 ### Manager_AddTestNode_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_AddTestNode_Result data-text="Manager_AddTestNode_Result"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=110)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=117)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Manager_AddTestNode_Result.response">
@@ -863,7 +1043,7 @@ start, and the node is no longer running its driver instance.</p>
 </table>
 
 ### Manager_BindAllUnboundNodes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_BindAllUnboundNodes_Result data-text="Manager_BindAllUnboundNodes_Result"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=102)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=109)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Manager_BindAllUnboundNodes_Result.response">
@@ -893,7 +1073,7 @@ start, and the node is no longer running its driver instance.</p>
 </table>
 
 ### Manager_DisableDriver_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_DisableDriver_Result data-text="Manager_DisableDriver_Result"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=90)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=97)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Manager_DisableDriver_Result.response">
@@ -923,7 +1103,7 @@ start, and the node is no longer running its driver instance.</p>
 </table>
 
 ### Manager_EnableDriver_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_EnableDriver_Result data-text="Manager_EnableDriver_Result"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=98)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=105)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Manager_EnableDriver_Result.response">
@@ -953,7 +1133,7 @@ start, and the node is no longer running its driver instance.</p>
 </table>
 
 ### Manager_RemoveTestNode_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_RemoveTestNode_Result data-text="Manager_RemoveTestNode_Result"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=116)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=123)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Manager_RemoveTestNode_Result.response">
@@ -983,7 +1163,7 @@ start, and the node is no longer running its driver instance.</p>
 </table>
 
 ### Manager_RestartDriverHosts_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_RestartDriverHosts_Result data-text="Manager_RestartDriverHosts_Result"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=77)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=84)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Manager_RestartDriverHosts_Result.response">
@@ -1013,7 +1193,7 @@ start, and the node is no longer running its driver instance.</p>
 </table>
 
 ### Manager_RestartWithDictionary_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Manager_RestartWithDictionary_Result data-text="Manager_RestartWithDictionary_Result"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=132)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=139)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Manager_RestartWithDictionary_Result.response">
@@ -1040,7 +1220,7 @@ start, and the node is no longer running its driver instance.</p>
 ### RestartRematchFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RestartRematchFlags data-text="RestartRematchFlags"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=95)*
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=140)*
 <p>These flags indicate when a |fuchsia.driver.index.DriverIndex::MatchDriver| call should be
 made for a node that is restarting in order to find a new driver, instead of reusing the driver
 that was previously bound to the node.</p>
