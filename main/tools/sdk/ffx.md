@@ -3822,7 +3822,6 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [conformance](#ffx_driver_conformance) | Download or run driver conformance tests.
-| [debug-bind](#ffx_driver_debug-bind) | Allows you to debug bind decisions.
 | [device](#ffx_driver_device) | Performs specified subcommand on device
 | [disable](#ffx_driver_disable) | Disables the given driver, and restart its nodes with rematching.
 | [dump](#ffx_driver_dump) | Dump device tree
@@ -3933,42 +3932,6 @@ __Options__ | &nbsp;
 
 
 
-
-
-### debug-bind {#ffx_driver_debug-bind}
-
-Allows you to debug bind decisions.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx driver debug-bind [-p] [-i] [-s] driver_path device_path
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-| <nobr>-p, --print-properties</nobr> | print out the device properties.
-| <nobr>-i, --print-instructions</nobr> | print out the bind program instructions.
-| <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
-
-
-
-
-__Examples__
-
-
-<pre>To debug why a driver did or didn't bind to a particular device:
-
-    $ driver debug-bind '/boot/driver/usb_video.so' 'sys/platform/pci/00:1f.6'</pre>
-
-
-
-
-
-__Errors__ | &nbsp;
------------ | ------
-| 1 | Failed to connect to the bind debugger service
 
 
 ### device {#ffx_driver_device}
