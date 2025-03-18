@@ -73,7 +73,7 @@ to acquire the given type of lock.</li>
 </table>
 
 ## Directory {#Directory}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=365)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=360)*
 <p>Directory defines a node which is capable of containing other Objects.</p>
 
 
@@ -324,7 +324,7 @@ on the successfully created node.</p>
         <tr>
             <td><code>path</code></td>
             <td>
-                <code>string:4095</code>
+                <code><a class='link' href='#Path'>Path</a></code>
             </td>
         </tr>
         <tr>
@@ -589,7 +589,7 @@ atomically in an unspecified order.</p>
         <tr>
             <td><code>src</code></td>
             <td>
-                <code>string:255</code>
+                <code><a class='link' href='#Name'>Name</a></code>
             </td>
         </tr>
         <tr>
@@ -601,7 +601,7 @@ atomically in an unspecified order.</p>
         <tr>
             <td><code>dst</code></td>
             <td>
-                <code>string:255</code>
+                <code><a class='link' href='#Name'>Name</a></code>
             </td>
         </tr>
 </table>
@@ -1270,7 +1270,7 @@ watcher request channel.</p>
 </table>
 
 ## DirectoryWatcher {#DirectoryWatcher}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=333)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=328)*
 <p>DirectoryWatcher transmits messages from a filesystem server
 about events happening in the filesystem. Clients can register
 new watchers using the <code>Directory.Watch</code> method, where they can
@@ -4152,17 +4152,17 @@ not extend beyond the beginning of the file.</p>
 &lt;EMPTY&gt;
 
 ### Directory_CreateSymlink_Response  {#Directory_CreateSymlink_Response data-text="Directory_CreateSymlink_Response"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=633)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=625)*
 
 &lt;EMPTY&gt;
 
 ### Directory_Rename_Response  {#Directory_Rename_Response data-text="Directory_Rename_Response"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=587)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=579)*
 
 &lt;EMPTY&gt;
 
 ### Directory_Unlink_Response  {#Directory_Unlink_Response data-text="Directory_Unlink_Response"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=555)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=547)*
 
 &lt;EMPTY&gt;
 
@@ -4637,7 +4637,7 @@ on that file.</p>
 ### DirentType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DirentType data-text="DirentType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=296)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=291)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -4767,7 +4767,7 @@ doesn't already exist.</p>
 ### WatchEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchEvent data-text="WatchEvent"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=335)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=330)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5271,7 +5271,7 @@ target however it chooses.</p>
 ### UnlinkOptions  {#UnlinkOptions data-text="UnlinkOptions"}
 
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=548)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=540)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -5339,7 +5339,7 @@ target however it chooses.</p>
 </table>
 
 ### Directory_CreateSymlink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory_CreateSymlink_Result data-text="Directory_CreateSymlink_Result"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=633)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=625)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory_CreateSymlink_Result.response">
@@ -5361,7 +5361,7 @@ target however it chooses.</p>
 </table>
 
 ### Directory_Rename_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory_Rename_Result data-text="Directory_Rename_Result"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=587)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=579)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory_Rename_Result.response">
@@ -5383,7 +5383,7 @@ target however it chooses.</p>
 </table>
 
 ### Directory_Unlink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory_Unlink_Result data-text="Directory_Unlink_Result"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=555)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=547)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory_Unlink_Result.response">
@@ -6692,7 +6692,7 @@ conflicts during node creation.</p>
 ### UnlinkFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UnlinkFlags data-text="UnlinkFlags"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=549)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=541)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6770,7 +6770,7 @@ the file.</p>
 ### WatchMask [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchMask data-text="WatchMask"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=350)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=345)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6848,7 +6848,7 @@ permissions will be inherited.</p>
 </td>
         </tr>
         <tr id="INO_UNKNOWN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=314">INO_UNKNOWN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=309">INO_UNKNOWN</a></td>
                 <td>
                     <code>18446744073709551615</code>
                 </td>
@@ -6902,12 +6902,13 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
         <tr id="MAX_FILENAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=292">MAX_FILENAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=29">MAX_FILENAME</a></td>
                 <td>
                     <code>255</code>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>The maximum length, in bytes, of a single filesystem component.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span> <span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 </td>
         </tr>
         <tr id="MAX_FS_NAME_BUFFER">
@@ -6949,7 +6950,7 @@ Values larger than this size are passed in a vmo.</p>
 </td>
         </tr>
         <tr id="MAX_PATH_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=46">MAX_PATH_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=50">MAX_PATH_LENGTH</a></td>
                 <td>
                     <code>4095</code>
                 </td>
@@ -7138,7 +7139,7 @@ name.</p>
 </td>
         </tr>
         <tr id="Id">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=68">Id</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=72">Id</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>The type to identify a node, if the implementation supports some notion of
@@ -7175,7 +7176,7 @@ E.g. <code>foo</code></p>
 </td>
         </tr>
         <tr id="Path">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=43">Path</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=47">Path</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_PATH_LENGTH'>MAX_PATH_LENGTH</a></code>]</td>
             <td><p>A path is a string of one or more components, separated by &quot;/&quot;.
@@ -7211,7 +7212,7 @@ even if the node does not have support for the operation.</p>
             <td></td>
         </tr>
         <tr id="Token">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=50">Token</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=54">Token</a></td>
             <td>
                 <code>zx/Handle</code></td>
             <td><p>The type to identify a connection to a node.
