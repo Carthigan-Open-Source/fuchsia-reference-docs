@@ -35,6 +35,8 @@ __SUBCOMMANDS:__
   hybrid-product    Arguments to generate a hybrid product config.
   board-input-bundle
                     Arguments to generate a board input bundle.
+  board-input-bundle-set
+                    Arguments to generate a board input bundle set.
   board             Arguments to generate a board config.
   hybrid-board      Arguments to generate a hybrid board config.
 
@@ -45,7 +47,7 @@ __SUBCOMMANDS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_generate_config board --config <config> [--board-input-bundles <board-input-bundles...>] --output <output> [--depfile <depfile>]
+Usage: assembly_generate_config board --config <config> [--board-input-bundles <board-input-bundles...>] [--board-input-bundle-sets <board-input-bundle-sets...>] --output <output> [--depfile <depfile>]
 
 Arguments to generate a board config.
 
@@ -60,6 +62,8 @@ __OPTIONS:__
   --config          the input board config with absolute paths.
   --board-input-bundles
                     paths to board input bundles to include.
+  --board-input-bundle-sets
+                    paths to baord input bundle sets to make available.
   --output          the directory to write the board config to.
   --depfile         a depfile to write.
   --help            display usage information
@@ -123,13 +127,13 @@ __OPTIONS:__
 
 ```
 
-## hybrid-board
+## board-input-bundle-set
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_generate_config hybrid-board --config <config> --output <output> --replace-bibs-from-board <replace-bibs-from-board> [--depfile <depfile>]
+Usage: assembly_generate_config board-input-bundle-set --name <name> [--board-input-bundles <board-input-bundles...>] --output <output> [--depfile <depfile>]
 
-Arguments to generate a hybrid board config.
+Arguments to generate a board input bundle set.
 
 
 ```
@@ -139,15 +143,39 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --config          the input board config with absolute paths.
+  --name            the name of the set.
+  --board-input-bundles
+                    paths to board input bundles to include.
   --output          the directory to write the board config to.
-  --replace-bibs-from-board
-                    a board that contains BIBs that should be added to `config`.
   --depfile         a depfile to write.
   --help            display usage information
 
 
 ```
+
+## hybrid-board
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: assembly_generate_config hybrid-board --config <config> --output <output> [--replace-bibs-from-board <replace-bibs-from-board>] [--replace-bib-sets <replace-bib-sets...>] [--depfile <depfile>]
+
+Arguments to generate a hybrid board config.
+
+
+```
+
+__OPTIONS:__
+
+
+  --config          the input board config with absolute paths.
+  --output          the directory to write the board config to.
+  --replace-bibs-from-board
+                    a board that contains BIBs that should be added to `config`.
+  --replace-bib-sets
+                    replace all the bibs from these sets that are found in
+                    `config`.
+  --depfile         a depfile to write.
+  --help            display usage information
 
 ## hybrid-product
 
