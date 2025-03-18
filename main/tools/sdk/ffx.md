@@ -5754,14 +5754,14 @@ Lists all available selectors for the given input of component queries or partia
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx inspect selectors [--component <component>] [--accessor <accessor>] [selectors...]
+Usage:  ffx inspect selectors [--data <data...>] [--accessor <accessor>] [selectors...]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--component</nobr> | a fuzzy-search query. May include URL, moniker, or manifest fragments. No selector-escaping for moniker is needed in this query. Selectors following --component should omit the component selector, as they will be spliced together by the tool with the correct escaping.
+| <nobr>--data</nobr> | tree selectors to splice onto a component query specified as a positional argument For example, `show foo.cm --data root:bar` becomes the selector `path/to/foo:root:bar`.
 | <nobr>--accessor</nobr> | A string specifying what `fuchsia.diagnostics.ArchiveAccessor` to connect to. This can be copied from the output of `ffx inspect list-accessors`. The selector will be in the form of: <moniker>:fuchsia.diagnostics.ArchiveAccessor.pipeline_name
 
 
@@ -5779,15 +5779,15 @@ Prints the inspect hierarchies that match the given selectors. See https://fuchs
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx inspect show [--component <component>] [--accessor <accessor>] [--name <name>] [selectors...]
+Usage:  ffx inspect show [--data <data...>] [--accessor <accessor>] [--name <name>] [selectors...]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--component</nobr> | a fuzzy-search query. May include URL, moniker, or manifest fragments. No selector-escaping for moniker is needed in this query. Selectors following --component should omit the component selector, as they will be spliced together by the tool with the correct escaping.
-| <nobr>--accessor</nobr> | A string specifying what `fuchsia.diagnostics.ArchiveAccessor` to connect to. This can be copied from the output of `ffx inspect list-accessors`. The selector will be in the form of: <moniker>:fuchsia.diagnostics.ArchiveAccessorName
+| <nobr>--data</nobr> | tree selectors to splice onto a component query specified as a positional argument For example, `show foo.cm --data root:bar` becomes the selector `path/to/foo:root:bar`.
+| <nobr>--accessor</nobr> | string specifying what `fuchsia.diagnostics.ArchiveAccessor` to connect to. This can be copied from the output of `ffx inspect list-accessors`. The selector will be in the form of: <moniker>:fuchsia.diagnostics.ArchiveAccessorName
 | <nobr>--name</nobr> | specifies a tree published by a component by name. If a selector is also provided, the specified name will be added to the selector.
 
 
