@@ -11,7 +11,7 @@
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 
-Tool for assembly, compilation, and validation of component manifests.
+Tool for assembly, compilation, and validation of component manifests
 
 USAGE:
     cmc [OPTIONS] <SUBCOMMAND>
@@ -46,10 +46,10 @@ __SUBCOMMANDS:__
     format                 format a json file
     help                   Prints this message or the help of the given subcommand(s)
     include                recursively process contents from includes, and optionally validate the result
-    merge                  merge the listed manifest files. Does NOT validate the resulting manifest.
+    merge                  merge the listed manifest files. Does NOT validate the resulting manifest
     print-cml-reference    print generated .cml reference documentation
     validate               validate that one or more cml files are valid
-    validate-references    validate a component manifest against package manifest.
+    validate-references    validate a component manifest against package manifest
 
 ```
 
@@ -130,20 +130,20 @@ __OPTIONS:__
     -V, --version
             Prints version information
 
-        --config-package-path <config_package_path>
+        --config-package-path <config-package-path>
             path within the component's package at which its configuration will be available
 
     -d, --depfile <depfile>
             depfile for includes
 
             If specified, include paths will be listed here, delimited by newlines.
-        --experimental-force-runner <experimental_force_runner>
+        --experimental-force-runner <experimental-force-runner>
             override runner to this value in resulting CML
 
             If specified, the program.runner field will be set to this value. This option is EXPERIMENTAL and subject to
             removal without warning.
     -f, --features <features>...
-            The set of non-standard features to compile with. Only applies to CML files.
+            The set of non-standard features to compile with. Only applies to CML files
 
     -p, --includepath <includepath>...
             base paths for resolving includes \[default: ]
@@ -151,18 +151,18 @@ __OPTIONS:__
     -r, --includeroot <includeroot>
             base path for resolving include paths that start with "//" \[default: ]
 
-        --must-offer-dictionary <must_offer_dictionary>...
+        --must-offer-dictionary <must-offer-dictionary>...
             dictionaries to verify that all children and collections are used
 
             If specified, for each offer named, cmc will require that the offer is in a use block. This can be used to
             help find missing usages of important capabilities, like diagnostics
-        --must-offer-protocol <must_offer_protocol>...
+        --must-offer-protocol <must-offer-protocol>...
             protocols to verify that all children and collections are offered
 
             If specified, for each offer named, cmc will require that all children or collections in `files` have been
             offered a capability named for the offer specified.  This can be used to help find missing offers of
             important capabilities, like fuchsia.logger.LogSink
-        --must-use-protocol <must_use_protocol>...
+        --must-use-protocol <must-use-protocol>...
             protocols to verify that all children and collections are used
 
             If specified, for each offer named, cmc will require that the offer is in a use block. This can be used to
@@ -217,10 +217,10 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-        --cml         deprecated and ignored. Please do not use (https://fxbug.dev/42060365).
+        --cml         deprecated and ignored. Please do not use (https://fxbug.dev/42060365)
     -h, --help        Prints help information
     -i, --in-place    replace the input file with the formatted output (implies `--output <inputfile>`)
-    -p, --pretty      deprecated and ignored. Please do not use (https://fxbug.dev/42060365).
+    -p, --pretty      deprecated and ignored. Please do not use (https://fxbug.dev/42060365)
     -V, --version     Prints version information
 
     -o, --output <output>    file to write the formatted results to, will print to stdout if not provided
@@ -263,7 +263,7 @@ __OPTIONS:__
 
             If specified, include paths will be listed here, delimited by newlines.
     -f, --features <features>...
-            The set of non-standard features to compile with. Only applies to CML files.
+            The set of non-standard features to compile with. Only applies to CML files
 
     -p, --includepath <includepath>...
             base paths for resolving includes \[default: ]
@@ -348,7 +348,7 @@ __OPTIONS:__
     -V, --version    Prints version information
 
     -o, --output <file path>    If provided, will output generated reference documentation to a text file at the file
-                                path provided.
+                                path provided
 
 ```
 
@@ -374,13 +374,13 @@ __OPTIONS:__
     -V, --version
             Prints version information
 
-        --must-offer-protocol <must_offer_protocol>...
+        --must-offer-protocol <must-offer-protocol>...
             verifies that all children and collections are offered the given protocols
 
             If specified, for each protocol named, cmc will require that all children or collections in `files` have
             been offered the given protocol. This can be used to help find missing offers of capabilities like
             `fuchsia.logger.LogSink`
-        --must-use-protocol <must_use_protocol>...
+        --must-use-protocol <must-use-protocol>...
             verifies that components use the given protocols
 
             If specified, for each protocol named, cmc will require that each component in `files` uses the given
@@ -395,7 +395,7 @@ ARGS:
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 cmc-validate-references
-validate a component manifest against package manifest.
+validate a component manifest against package manifest
 
 USAGE:
     cmc validate-references [OPTIONS] --component-manifest <Component Manifest> --package-manifest <Package Manifest>
