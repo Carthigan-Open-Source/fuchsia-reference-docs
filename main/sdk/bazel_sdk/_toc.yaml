@@ -19,6 +19,8 @@ toc:
       path: /reference/bazel_sdk/fuchsia_board_configuration.md
     - title: fuchsia_board_input_bundle
       path: /reference/bazel_sdk/fuchsia_board_input_bundle.md
+    - title: fuchsia_board_input_bundle_set
+      path: /reference/bazel_sdk/fuchsia_board_input_bundle_set.md
     - title: fuchsia_bootloader_partition
       path: /reference/bazel_sdk/fuchsia_bootloader_partition.md
     - title: fuchsia_bootstrap_partition
@@ -117,6 +119,8 @@ toc:
       path: /reference/bazel_sdk/fuchsia_prebuilt_assembly_developer_overrides.md
     - title: fuchsia_prebuilt_board_input_bundle
       path: /reference/bazel_sdk/fuchsia_prebuilt_board_input_bundle.md
+    - title: fuchsia_prebuilt_board_input_bundle_set
+      path: /reference/bazel_sdk/fuchsia_prebuilt_board_input_bundle_set.md
     - title: fuchsia_prebuilt_package
       path: /reference/bazel_sdk/fuchsia_prebuilt_package.md
     - title: fuchsia_prebuilt_partitions_configuration
