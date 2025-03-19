@@ -265,7 +265,7 @@ counted that had a SNR of 60 dB.</p>
 </table>
 
 ### UnnamedCounter  {#UnnamedCounter data-text="UnnamedCounter"}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=129)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=131)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -281,6 +281,29 @@ counted that had a SNR of 60 dB.</p>
             <td><code>count</code></td>
             <td>
                 <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### UnnamedGauge  {#UnnamedGauge data-text="UnnamedGauge"}
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=136)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="UnnamedGauge.id">
+            <td><code>id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="UnnamedGauge.value">
+            <td><code>value</code></td>
+            <td>
+                <code>int64</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -312,6 +335,41 @@ Type: <code>uint8</code>
         </tr>
 </table>
 
+### GaugeStatistic [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GaugeStatistic data-text="GaugeStatistic"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=176)*
+<p>Statistics supported by the Gauge type.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="GaugeStatistic.MIN">
+<td><h3 id="GaugeStatistic.MIN" class="add-link hide-from-toc">MIN</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="GaugeStatistic.MAX">
+<td><h3 id="GaugeStatistic.MAX" class="add-link hide-from-toc">MAX</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="GaugeStatistic.SUM">
+<td><h3 id="GaugeStatistic.SUM" class="add-link hide-from-toc">SUM</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="GaugeStatistic.LAST">
+<td><h3 id="GaugeStatistic.LAST" class="add-link hide-from-toc">LAST</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+        <tr id="GaugeStatistic.MEAN">
+<td><h3 id="GaugeStatistic.MEAN" class="add-link hide-from-toc">MEAN</h3></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr>
+</table>
+
 ### HistScope [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HistScope data-text="HistScope"}
 Type: <code>uint8</code>
 
@@ -339,7 +397,7 @@ data for just a single antenna.</p>
 ### ConnectionCounters  {#ConnectionCounters data-text="ConnectionCounters"}
 
 
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=140)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=148)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -367,8 +425,16 @@ related counters would reset on a new connection.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="ConnectionCounters.driver_specific_gauges">
+<td><h3 id="ConnectionCounters.driver_specific_gauges" class="add-link hide-from-toc">3</h3></td>
+            <td><code>driver_specific_gauges</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#UnnamedGauge'>UnnamedGauge</a>&gt;:127</code>
+            </td>
+            <td></td>
+        </tr>
         <tr id="ConnectionCounters.rx_unicast_total">
-<td><h3 id="ConnectionCounters.rx_unicast_total" class="add-link hide-from-toc">3</h3></td>
+<td><h3 id="ConnectionCounters.rx_unicast_total" class="add-link hide-from-toc">4</h3></td>
             <td><code>rx_unicast_total</code></td>
             <td>
                 <code>uint64</code>
@@ -376,7 +442,7 @@ related counters would reset on a new connection.</p>
             <td></td>
         </tr>
         <tr id="ConnectionCounters.rx_unicast_drop">
-<td><h3 id="ConnectionCounters.rx_unicast_drop" class="add-link hide-from-toc">4</h3></td>
+<td><h3 id="ConnectionCounters.rx_unicast_drop" class="add-link hide-from-toc">5</h3></td>
             <td><code>rx_unicast_drop</code></td>
             <td>
                 <code>uint64</code>
@@ -384,7 +450,7 @@ related counters would reset on a new connection.</p>
             <td></td>
         </tr>
         <tr id="ConnectionCounters.rx_multicast">
-<td><h3 id="ConnectionCounters.rx_multicast" class="add-link hide-from-toc">5</h3></td>
+<td><h3 id="ConnectionCounters.rx_multicast" class="add-link hide-from-toc">6</h3></td>
             <td><code>rx_multicast</code></td>
             <td>
                 <code>uint64</code>
@@ -392,7 +458,7 @@ related counters would reset on a new connection.</p>
             <td></td>
         </tr>
         <tr id="ConnectionCounters.tx_total">
-<td><h3 id="ConnectionCounters.tx_total" class="add-link hide-from-toc">6</h3></td>
+<td><h3 id="ConnectionCounters.tx_total" class="add-link hide-from-toc">7</h3></td>
             <td><code>tx_total</code></td>
             <td>
                 <code>uint64</code>
@@ -400,7 +466,7 @@ related counters would reset on a new connection.</p>
             <td></td>
         </tr>
         <tr id="ConnectionCounters.tx_drop">
-<td><h3 id="ConnectionCounters.tx_drop" class="add-link hide-from-toc">7</h3></td>
+<td><h3 id="ConnectionCounters.tx_drop" class="add-link hide-from-toc">8</h3></td>
             <td><code>tx_drop</code></td>
             <td>
                 <code>uint64</code>
@@ -412,7 +478,7 @@ related counters would reset on a new connection.</p>
 ### IfaceCounterStats  {#IfaceCounterStats data-text="IfaceCounterStats"}
 
 
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=134)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=141)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -433,12 +499,20 @@ related counters would reset on a new connection.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="IfaceCounterStats.driver_specific_gauges">
+<td><h3 id="IfaceCounterStats.driver_specific_gauges" class="add-link hide-from-toc">3</h3></td>
+            <td><code>driver_specific_gauges</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#UnnamedGauge'>UnnamedGauge</a>&gt;:127</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### IfaceHistogramStats  {#IfaceHistogramStats data-text="IfaceHistogramStats"}
 
 
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=176)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=205)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -483,7 +557,7 @@ related counters would reset on a new connection.</p>
 ### InspectCounterConfig  {#InspectCounterConfig data-text="InspectCounterConfig"}
 
 
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=161)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=170)*
 <p>Config to associate a driver-specific counter ID with a counter name that is
 to be used in Inspect.</p>
 
@@ -507,10 +581,46 @@ to be used in Inspect.</p>
         </tr>
 </table>
 
+### InspectGaugeConfig  {#InspectGaugeConfig data-text="InspectGaugeConfig"}
+
+
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=186)*
+<p>Config to associate a driver-specific gauge ID with a gauge name that is
+to be used in Inspect.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="InspectGaugeConfig.gauge_id">
+<td><h3 id="InspectGaugeConfig.gauge_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>gauge_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="InspectGaugeConfig.gauge_name">
+<td><h3 id="InspectGaugeConfig.gauge_name" class="add-link hide-from-toc">2</h3></td>
+            <td><code>gauge_name</code></td>
+            <td>
+                <code>string:127</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="InspectGaugeConfig.statistics">
+<td><h3 id="InspectGaugeConfig.statistics" class="add-link hide-from-toc">3</h3></td>
+            <td><code>statistics</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#GaugeStatistic'>GaugeStatistic</a>&gt;:5</code>
+            </td>
+            <td><p>An Inspect time series would be created per statistic.</p>
+</td>
+        </tr>
+</table>
+
 ### TelemetrySupport  {#TelemetrySupport data-text="TelemetrySupport"}
 
 
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=166)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=193)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -523,6 +633,15 @@ to be used in Inspect.</p>
             <td><p>Specifies counters that should be logged into Inspect time series</p>
 </td>
         </tr>
+        <tr id="TelemetrySupport.inspect_gauge_configs">
+<td><h3 id="TelemetrySupport.inspect_gauge_configs" class="add-link hide-from-toc">2</h3></td>
+            <td><code>inspect_gauge_configs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#InspectGaugeConfig'>InspectGaugeConfig</a>&gt;:127</code>
+            </td>
+            <td><p>Specifies gauges that should be logged into Inspect time series</p>
+</td>
+        </tr>
 </table>
 
 
@@ -532,10 +651,10 @@ to be used in Inspect.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
-        <tr id="COUNTER_NAME_MAX_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=127">COUNTER_NAME_MAX_LENGTH</a></td>
+        <tr id="GAUGE_STATISTIC_MAX_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=129">GAUGE_STATISTIC_MAX_LENGTH</a></td>
                 <td>
-                    <code>127</code>
+                    <code>5</code>
                 </td>
                 <td><code>uint8</code></td>
             <td></td>
@@ -548,8 +667,16 @@ to be used in Inspect.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
+        <tr id="MAX_DRIVER_SPECIFIC_GAUGES">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=127">MAX_DRIVER_SPECIFIC_GAUGES</a></td>
+                <td>
+                    <code>127</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
         <tr id="MAX_HISTOGRAMS_PER_TYPE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=174">MAX_HISTOGRAMS_PER_TYPE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=203">MAX_HISTOGRAMS_PER_TYPE</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -597,5 +724,13 @@ Noise floor values range from -255 to -1 dBm.</p>
                 <td><code>uint16</code></td>
             <td><p>SNR values range from 0 to 255 dB.</p>
 </td>
+        </tr>
+        <tr id="STAT_NAME_MAX_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=128">STAT_NAME_MAX_LENGTH</a></td>
+                <td>
+                    <code>127</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
         </tr>
 </table>
