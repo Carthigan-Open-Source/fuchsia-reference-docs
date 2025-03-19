@@ -77,8 +77,6 @@ toc:
       path: /reference/bazel_sdk/fuchsia_hybrid_board_configuration.md
     - title: fuchsia_hybrid_product_configuration
       path: /reference/bazel_sdk/fuchsia_hybrid_product_configuration.md
-    - title: fuchsia_legacy_bundle
-      path: /reference/bazel_sdk/fuchsia_legacy_bundle.md
     - title: fuchsia_licenses_classification
       path: /reference/bazel_sdk/fuchsia_licenses_classification.md
     - title: fuchsia_licenses_collection
