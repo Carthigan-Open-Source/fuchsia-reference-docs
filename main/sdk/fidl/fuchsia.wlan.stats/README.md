@@ -394,15 +394,15 @@ data for just a single antenna.</p>
 
 ## **TABLES**
 
-### ConnectionCounters  {#ConnectionCounters data-text="ConnectionCounters"}
+### ConnectionStats  {#ConnectionStats data-text="ConnectionStats"}
 
 
 *Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=148)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="ConnectionCounters.connection_id">
-<td><h3 id="ConnectionCounters.connection_id" class="add-link hide-from-toc">1</h3></td>
+        <tr id="ConnectionStats.connection_id">
+<td><h3 id="ConnectionStats.connection_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>connection_id</code></td>
             <td>
                 <code>uint8</code>
@@ -417,93 +417,59 @@ reconnection, or roaming attempt, as it's expected that the connection-
 related counters would reset on a new connection.</p>
 </td>
         </tr>
-        <tr id="ConnectionCounters.driver_specific_counters">
-<td><h3 id="ConnectionCounters.driver_specific_counters" class="add-link hide-from-toc">2</h3></td>
+        <tr id="ConnectionStats.driver_specific_counters">
+<td><h3 id="ConnectionStats.driver_specific_counters" class="add-link hide-from-toc">2</h3></td>
             <td><code>driver_specific_counters</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#UnnamedCounter'>UnnamedCounter</a>&gt;:127</code>
             </td>
             <td></td>
         </tr>
-        <tr id="ConnectionCounters.driver_specific_gauges">
-<td><h3 id="ConnectionCounters.driver_specific_gauges" class="add-link hide-from-toc">3</h3></td>
+        <tr id="ConnectionStats.driver_specific_gauges">
+<td><h3 id="ConnectionStats.driver_specific_gauges" class="add-link hide-from-toc">3</h3></td>
             <td><code>driver_specific_gauges</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#UnnamedGauge'>UnnamedGauge</a>&gt;:127</code>
             </td>
             <td></td>
         </tr>
-        <tr id="ConnectionCounters.rx_unicast_total">
-<td><h3 id="ConnectionCounters.rx_unicast_total" class="add-link hide-from-toc">4</h3></td>
+        <tr id="ConnectionStats.rx_unicast_total">
+<td><h3 id="ConnectionStats.rx_unicast_total" class="add-link hide-from-toc">4</h3></td>
             <td><code>rx_unicast_total</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
         </tr>
-        <tr id="ConnectionCounters.rx_unicast_drop">
-<td><h3 id="ConnectionCounters.rx_unicast_drop" class="add-link hide-from-toc">5</h3></td>
+        <tr id="ConnectionStats.rx_unicast_drop">
+<td><h3 id="ConnectionStats.rx_unicast_drop" class="add-link hide-from-toc">5</h3></td>
             <td><code>rx_unicast_drop</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
         </tr>
-        <tr id="ConnectionCounters.rx_multicast">
-<td><h3 id="ConnectionCounters.rx_multicast" class="add-link hide-from-toc">6</h3></td>
+        <tr id="ConnectionStats.rx_multicast">
+<td><h3 id="ConnectionStats.rx_multicast" class="add-link hide-from-toc">6</h3></td>
             <td><code>rx_multicast</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
         </tr>
-        <tr id="ConnectionCounters.tx_total">
-<td><h3 id="ConnectionCounters.tx_total" class="add-link hide-from-toc">7</h3></td>
+        <tr id="ConnectionStats.tx_total">
+<td><h3 id="ConnectionStats.tx_total" class="add-link hide-from-toc">7</h3></td>
             <td><code>tx_total</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
         </tr>
-        <tr id="ConnectionCounters.tx_drop">
-<td><h3 id="ConnectionCounters.tx_drop" class="add-link hide-from-toc">8</h3></td>
+        <tr id="ConnectionStats.tx_drop">
+<td><h3 id="ConnectionStats.tx_drop" class="add-link hide-from-toc">8</h3></td>
             <td><code>tx_drop</code></td>
             <td>
                 <code>uint64</code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### IfaceCounterStats  {#IfaceCounterStats data-text="IfaceCounterStats"}
-
-
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=141)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="IfaceCounterStats.connection_counters">
-<td><h3 id="IfaceCounterStats.connection_counters" class="add-link hide-from-toc">1</h3></td>
-            <td><code>connection_counters</code></td>
-            <td>
-                <code><a class='link' href='#ConnectionCounters'>ConnectionCounters</a></code>
-            </td>
-            <td><p>Counters related to the current connection. May not be set if the client is not connected.</p>
-</td>
-        </tr>
-        <tr id="IfaceCounterStats.driver_specific_counters">
-<td><h3 id="IfaceCounterStats.driver_specific_counters" class="add-link hide-from-toc">2</h3></td>
-            <td><code>driver_specific_counters</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#UnnamedCounter'>UnnamedCounter</a>&gt;:127</code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="IfaceCounterStats.driver_specific_gauges">
-<td><h3 id="IfaceCounterStats.driver_specific_gauges" class="add-link hide-from-toc">3</h3></td>
-            <td><code>driver_specific_gauges</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#UnnamedGauge'>UnnamedGauge</a>&gt;:127</code>
             </td>
             <td></td>
         </tr>
@@ -551,6 +517,40 @@ related counters would reset on a new connection.</p>
             </td>
             <td><p>Signal to noise ratio (SNR) histogram(s).</p>
 </td>
+        </tr>
+</table>
+
+### IfaceStats  {#IfaceStats data-text="IfaceStats"}
+
+
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=141)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="IfaceStats.connection_stats">
+<td><h3 id="IfaceStats.connection_stats" class="add-link hide-from-toc">1</h3></td>
+            <td><code>connection_stats</code></td>
+            <td>
+                <code><a class='link' href='#ConnectionStats'>ConnectionStats</a></code>
+            </td>
+            <td><p>Stats related to the current connection. May not be set if the client is not connected.</p>
+</td>
+        </tr>
+        <tr id="IfaceStats.driver_specific_counters">
+<td><h3 id="IfaceStats.driver_specific_counters" class="add-link hide-from-toc">2</h3></td>
+            <td><code>driver_specific_counters</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#UnnamedCounter'>UnnamedCounter</a>&gt;:127</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="IfaceStats.driver_specific_gauges">
+<td><h3 id="IfaceStats.driver_specific_gauges" class="add-link hide-from-toc">3</h3></td>
+            <td><code>driver_specific_gauges</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#UnnamedGauge'>UnnamedGauge</a>&gt;:127</code>
+            </td>
+            <td></td>
         </tr>
 </table>
 

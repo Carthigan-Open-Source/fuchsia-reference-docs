@@ -146,28 +146,6 @@ vendor driver.</p>
 
 &lt;EMPTY&gt;
 
-### GetIfaceCounterStats {#WlanFullmacImpl.GetIfaceCounterStats}
-
-
-
-
-#### Request {#WlanFullmacImpl.GetIfaceCounterStats_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#WlanFullmacImpl.GetIfaceCounterStats_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#WlanFullmacImpl_GetIfaceCounterStats_Result'>WlanFullmacImpl_GetIfaceCounterStats_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### GetIfaceHistogramStats {#WlanFullmacImpl.GetIfaceHistogramStats}
 
 
@@ -186,6 +164,28 @@ vendor driver.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanFullmacImpl_GetIfaceHistogramStats_Result'>WlanFullmacImpl_GetIfaceHistogramStats_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetIfaceStats {#WlanFullmacImpl.GetIfaceStats}
+
+
+
+
+#### Request {#WlanFullmacImpl.GetIfaceStats_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#WlanFullmacImpl.GetIfaceStats_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImpl_GetIfaceStats_Result'>WlanFullmacImpl_GetIfaceStats_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1100,21 +1100,6 @@ Fullmac must send this start indication for all roam attempts.</p>
         </tr>
 </table>
 
-### WlanFullmacImpl_GetIfaceCounterStats_Response  {#WlanFullmacImpl_GetIfaceCounterStats_Response data-text="WlanFullmacImpl_GetIfaceCounterStats_Response"}
-*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=501)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="WlanFullmacImpl_GetIfaceCounterStats_Response.stats">
-            <td><code>stats</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.wlan.stats/'>fuchsia.wlan.stats</a>/<a class='link' href='../fuchsia.wlan.stats/#IfaceCounterStats'>IfaceCounterStats</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### WlanFullmacImpl_GetIfaceHistogramStats_Response  {#WlanFullmacImpl_GetIfaceHistogramStats_Response data-text="WlanFullmacImpl_GetIfaceHistogramStats_Response"}
 *Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=504)*
 
@@ -1124,6 +1109,21 @@ Fullmac must send this start indication for all roam attempts.</p>
             <td><code>stats</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.stats/'>fuchsia.wlan.stats</a>/<a class='link' href='../fuchsia.wlan.stats/#IfaceHistogramStats'>IfaceHistogramStats</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanFullmacImpl_GetIfaceStats_Response  {#WlanFullmacImpl_GetIfaceStats_Response data-text="WlanFullmacImpl_GetIfaceStats_Response"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=501)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanFullmacImpl_GetIfaceStats_Response.stats">
+            <td><code>stats</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.stats/'>fuchsia.wlan.stats</a>/<a class='link' href='../fuchsia.wlan.stats/#IfaceStats'>IfaceStats</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2776,28 +2776,6 @@ Required.</p>
 
 ## **UNIONS**
 
-### WlanFullmacImpl_GetIfaceCounterStats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanFullmacImpl_GetIfaceCounterStats_Result data-text="WlanFullmacImpl_GetIfaceCounterStats_Result"}
-*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=501)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="WlanFullmacImpl_GetIfaceCounterStats_Result.response">
-<td><h3 id="WlanFullmacImpl_GetIfaceCounterStats_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#WlanFullmacImpl_GetIfaceCounterStats_Response'>WlanFullmacImpl_GetIfaceCounterStats_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="WlanFullmacImpl_GetIfaceCounterStats_Result.err">
-<td><h3 id="WlanFullmacImpl_GetIfaceCounterStats_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### WlanFullmacImpl_GetIfaceHistogramStats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanFullmacImpl_GetIfaceHistogramStats_Result data-text="WlanFullmacImpl_GetIfaceHistogramStats_Result"}
 *Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=504)*
 <table>
@@ -2812,6 +2790,28 @@ Required.</p>
         </tr>
         <tr id="WlanFullmacImpl_GetIfaceHistogramStats_Result.err">
 <td><h3 id="WlanFullmacImpl_GetIfaceHistogramStats_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanFullmacImpl_GetIfaceStats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanFullmacImpl_GetIfaceStats_Result data-text="WlanFullmacImpl_GetIfaceStats_Result"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=501)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImpl_GetIfaceStats_Result.response">
+<td><h3 id="WlanFullmacImpl_GetIfaceStats_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImpl_GetIfaceStats_Response'>WlanFullmacImpl_GetIfaceStats_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImpl_GetIfaceStats_Result.err">
+<td><h3 id="WlanFullmacImpl_GetIfaceStats_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
