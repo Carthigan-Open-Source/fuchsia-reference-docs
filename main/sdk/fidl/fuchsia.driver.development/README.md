@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## BootupWatcher {#BootupWatcher}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=150)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=162)*
 <p>Interface for watching when bootup is complete, in which there are no more bind and driver start
 activity.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 21</span>  <span class="fidl-attribute fidl-version">Added: 20</span></div>
@@ -424,6 +424,41 @@ or that the node has more than the maximum number of properties (PROPERTIES_MAX)
 </table>
 
 
+### RebindCompositesWithDriver {#Manager.RebindCompositesWithDriver}
+
+<p>Rebinds any composites and composite specs that have the given driver_url. This means the
+spec is rematched with possibly another driver, or none if the only matching driver is
+disabled, and any active nodes created from this spec are removed and re-bound.</p>
+<p>Returns the number of affected composite nodes.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Manager.RebindCompositesWithDriver_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>driver_url</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Manager.RebindCompositesWithDriver_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Manager_RebindCompositesWithDriver_Result'>Manager_RebindCompositesWithDriver_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### RemoveTestNode {#Manager.RemoveTestNode}
 
 <p>Removes the test node. The node is removed asynchronously and is
@@ -613,6 +648,21 @@ is reversed by releasing the |release_fence| that is returned.</p>
 *Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=105)*
 
 &lt;EMPTY&gt;
+
+### Manager_RebindCompositesWithDriver_Response  {#Manager_RebindCompositesWithDriver_Response data-text="Manager_RebindCompositesWithDriver_Response"}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=153)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Manager_RebindCompositesWithDriver_Response.count">
+            <td><code>count</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Manager_RemoveTestNode_Response  {#Manager_RemoveTestNode_Response data-text="Manager_RemoveTestNode_Response"}
 *Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=123)*
@@ -1127,6 +1177,28 @@ start, and the node is no longer running its driver instance.</p>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Manager_RebindCompositesWithDriver_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_RebindCompositesWithDriver_Result data-text="Manager_RebindCompositesWithDriver_Result"}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=153)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Manager_RebindCompositesWithDriver_Result.response">
+<td><h3 id="Manager_RebindCompositesWithDriver_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Manager_RebindCompositesWithDriver_Response'>Manager_RebindCompositesWithDriver_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Manager_RebindCompositesWithDriver_Result.err">
+<td><h3 id="Manager_RebindCompositesWithDriver_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
