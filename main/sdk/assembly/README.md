@@ -219,6 +219,16 @@ The standard (default) level is `Minimal`. It is the level that should be used b
     <td>Platform configuration options for the graphics are.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/HandsFreeConfig">HandsFreeConfig</a></td>
+    <td>Failed to generate docs for complex HandsFreeConfig enum: b/332348955
+
+Configuration options for Bluetooth hands free calling (Hands Free role).</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/HandsFreeEnabledConfig">HandsFreeEnabledConfig</a></td>
+    <td>HFP Hands Free Features See HFP v1.9 Table 6.4 for the list of features and Table 3.2 for a description of the features.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/HealthCheckConfig">HealthCheckConfig</a></td>
     <td>Platform configuration options for OTA health checks.
 
@@ -234,7 +244,7 @@ The standard (default) level is `Minimal`. It is the level that should be used b
 </tr>
 <tr>
     <td><a href="/reference/assembly/HfpConfig">HfpConfig</a></td>
-    <td>Configuration options for Bluetooth hands free (bt-hfp).</td>
+    <td>Configuration options for Bluetooth hands free calling (Audio Gateway role).</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/ICUConfig">ICUConfig</a></td>

@@ -1,9 +1,15 @@
 # HfpConfig
 
-Configuration options for Bluetooth hands free (bt-hfp).
+Configuration options for Bluetooth hands free calling (Audio Gateway role).
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="hands_free">
+            <td><code>hands_free</code></td>
+            <td><code><a class='link' href="../HandsFreeConfig">HandsFreeConfig</code></td>
+            <td>Specifies the configuration for `bt-hfp-hands-free`.</td>
+            <td></td>
+        </tr>
         <tr id="enabled">
             <td><code>enabled</code></td>
             <td><code>bool</code></td>
