@@ -165,7 +165,6 @@ Command | Category | Description
 [gen-cargo](cmd/gen-cargo.md) | [Source tree](source_tree/README.md) | generate symlinks to Rust Cargo.toml output files
 [gerrit-split-cl](cmd/gerrit-split-cl.md) | [Code submission and review](code_submission_and_review/README.md) | Submits chains of CLs to Gerrit
 [gerrit-submit](cmd/gerrit-submit.md) | [Code submission and review](code_submission_and_review/README.md) | Submits chains of CLs to Gerrit
-[get-main-pb](cmd/get-main-pb.md) | [Build](build/README.md) | print the current main product bundle's label
 [get-main-pb-path](cmd/get-main-pb-path.md) | [Build](build/README.md) | get the output path to the provided product bundle
 [gnu](cmd/gnu.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Provides a shortcut to the prebuilt GNU diagnostic tools
 [grep](cmd/grep.md) | [Source tree](source_tree/README.md) | print lines in the Fuchsia sources matching the given pattern

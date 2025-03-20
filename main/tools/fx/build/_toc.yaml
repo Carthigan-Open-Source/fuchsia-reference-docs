@@ -69,8 +69,6 @@ toc:
   path: /reference/tools/fx/cmd/check-deps.md
 - title: "compdb"
   path: /reference/tools/fx/cmd/compdb.md
-- title: "get-main-pb"
-  path: /reference/tools/fx/cmd/get-main-pb.md
 - title: "get-main-pb-path"
   path: /reference/tools/fx/cmd/get-main-pb-path.md
 - title: "list-packages"

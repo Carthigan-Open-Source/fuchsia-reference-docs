@@ -37,7 +37,6 @@ Command | Description
 [build-main-pb](../cmd/build-main-pb.md) | build the current default product bundle
 [check-deps](../cmd/check-deps.md) | checks dependency graph in areas
 [compdb](../cmd/compdb.md) | DEPRECATED
-[get-main-pb](../cmd/get-main-pb.md) | print the current main product bundle's label
 [get-main-pb-path](../cmd/get-main-pb-path.md) | get the output path to the provided product bundle
 [list-packages](../cmd/list-packages.md) | List which packages are built.
 [ls-buildid](../cmd/ls-buildid.md) | Find binaries among build directories, the checkout, and cloud storage
