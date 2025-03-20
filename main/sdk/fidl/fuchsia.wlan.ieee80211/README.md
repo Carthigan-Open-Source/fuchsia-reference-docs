@@ -180,6 +180,36 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### KeyType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#KeyType data-text="KeyType"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=81)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="KeyType.PAIRWISE">
+<td><h3 id="KeyType.PAIRWISE" class="add-link hide-from-toc">PAIRWISE</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="KeyType.GROUP">
+<td><h3 id="KeyType.GROUP" class="add-link hide-from-toc">GROUP</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="KeyType.IGTK">
+<td><h3 id="KeyType.IGTK" class="add-link hide-from-toc">IGTK</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="KeyType.PEER">
+<td><h3 id="KeyType.PEER" class="add-link hide-from-toc">PEER</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+</table>
+
 ### ReasonCode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ReasonCode data-text="ReasonCode"}
 Type: <code>uint16</code>
 
@@ -1100,6 +1130,94 @@ and migrate the platform to use it.</p>
         </tr>
 </table>
 
+
+## **TABLES**
+
+### SetKeyDescriptor  {#SetKeyDescriptor data-text="SetKeyDescriptor"}
+
+
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=90)*
+<p>IEEE Std 802.11-2020 6.3.19.1.2</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SetKeyDescriptor.key">
+<td><h3 id="SetKeyDescriptor.key" class="add-link hide-from-toc">1</h3></td>
+            <td><code>key</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;:32</code>
+            </td>
+            <td><p>The key value as bytes.
+802.11 specifies a bit string for this field, but we represent it as a byte array for
+convenience.
+Required.</p>
+</td>
+        </tr>
+        <tr id="SetKeyDescriptor.key_id">
+<td><h3 id="SetKeyDescriptor.key_id" class="add-link hide-from-toc">2</h3></td>
+            <td><code>key_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Index for rotating keys, e.g. group keys.
+This value is always 0 for key types which aren't rotating, e.g. pairwise keys.
+Required.</p>
+</td>
+        </tr>
+        <tr id="SetKeyDescriptor.key_type">
+<td><h3 id="SetKeyDescriptor.key_type" class="add-link hide-from-toc">3</h3></td>
+            <td><code>key_type</code></td>
+            <td>
+                <code><a class='link' href='#KeyType'>KeyType</a></code>
+            </td>
+            <td><p>Whether this key is a pairwise, group or peer key.
+Required.</p>
+</td>
+        </tr>
+        <tr id="SetKeyDescriptor.peer_addr">
+<td><h3 id="SetKeyDescriptor.peer_addr" class="add-link hide-from-toc">4</h3></td>
+            <td><code>peer_addr</code></td>
+            <td>
+                <code><a class='link' href='#MacAddr'>MacAddr</a></code>
+            </td>
+            <td><p>The peer MAC address for pairwise and peer keys.
+For group keys this value is always the broadcast address.
+Required.</p>
+</td>
+        </tr>
+        <tr id="SetKeyDescriptor.rsc">
+<td><h3 id="SetKeyDescriptor.rsc" class="add-link hide-from-toc">5</h3></td>
+            <td><code>rsc</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Receive Sequence Counter for group keys only.
+In all other cases the RSC will be 0.
+Optional.</p>
+</td>
+        </tr>
+        <tr id="SetKeyDescriptor.cipher_oui">
+<td><h3 id="SetKeyDescriptor.cipher_oui" class="add-link hide-from-toc">6</h3></td>
+            <td><code>cipher_oui</code></td>
+            <td>
+                <code>array&lt;uint8,&nbsp;3&gt;</code>
+            </td>
+            <td><p>IEEE Cipher suite selector. See IEEE Std 802.11-2016, 9.4.2.25.2, Table 9-131
+Required.</p>
+</td>
+        </tr>
+        <tr id="SetKeyDescriptor.cipher_type">
+<td><h3 id="SetKeyDescriptor.cipher_type" class="add-link hide-from-toc">7</h3></td>
+            <td><code>cipher_type</code></td>
+            <td>
+                <code><a class='link' href='#CipherSuiteType'>CipherSuiteType</a></code>
+            </td>
+            <td><p>The cipher type.
+Required.</p>
+</td>
+        </tr>
+</table>
 
 
 
