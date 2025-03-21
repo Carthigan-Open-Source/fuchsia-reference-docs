@@ -38,7 +38,7 @@ TODO(https://fxbug.dev/42108078)
 ## Rights
 
 *handle* must have resource kind `ZX_RSRC_KIND_SYSTEM` with base
-`ZX_RSRC_SYSTEM_DEBUG_BASE`.
+`ZX_RSRC_SYSTEM_TRACING_BASE`.
 
 ## Return value
 
