@@ -115,9 +115,14 @@ spans unmapped regions.
 `ZX_ERR_NOT_SUPPORTED`  *op* was not `ZX_VMO_OP_DECOMMIT`, or one or more mapped VMOs do not
 support the requested *op*.
 
-`ZX_ERR_OUT_OF_RANGE`  The range specified by *address* and *size* is not wholly within the VM
-address range specified by *handle*, or any VMOs mapped in this range are resized down such
-that access in the specified range should generate a fault.
+`ZX_ERR_OUT_OF_RANGE` Returned for any of the following reasons:
+
+- the range specified by *address* and *size* is not wholly within the VM address range
+specified by *handle*.
+- any VMOs mapped in this range are resized down such that access in the specified range
+should generate a fault.
+- any of the mappings in this range were created with `ZX_VM_FAULT_BEYOND_STREAM_SIZE` and
+have regions that would generate a fault outside of the stream size.
 
 `ZX_ERR_WRONG_TYPE`  *handle* is not a VMAR handle.
 
