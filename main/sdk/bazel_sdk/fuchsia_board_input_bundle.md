@@ -21,4 +21,5 @@ Generates a board input bundle.
 | thermal_config | Path to thermal configuration | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | thread_roles | Path to thread role configuration files | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 | sysmem_format_costs_config | Path to sysmem format costs files | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
+| release_version | Release version string | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `"unversioned"` |
 
