@@ -75,7 +75,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_generate_config board-input-bundle --name <name> --output <output> [--drivers <drivers>] [--base-packages <base-packages...>] [--bootfs-packages <bootfs-packages...>] [--cpu-manager-config <cpu-manager-config>] [--energy-model-config <energy-model-config>] [--kernel-boot-args <kernel-boot-args...>] [--power-manager-config <power-manager-config>] [--power-metrics-recorder-config <power-metrics-recorder-config>] [--system-power-mode-config <system-power-mode-config>] [--thermal-config <thermal-config>] [--thread-roles <thread-roles...>] [--sysmem-format-costs-config <sysmem-format-costs-config...>] [--depfile <depfile>]
+Usage: assembly_generate_config board-input-bundle --name <name> --output <output> [--drivers <drivers>] [--base-packages <base-packages...>] [--bootfs-packages <bootfs-packages...>] [--cpu-manager-config <cpu-manager-config>] [--energy-model-config <energy-model-config>] [--kernel-boot-args <kernel-boot-args...>] [--power-manager-config <power-manager-config>] [--power-metrics-recorder-config <power-metrics-recorder-config>] [--system-power-mode-config <system-power-mode-config>] [--thermal-config <thermal-config>] [--thread-roles <thread-roles...>] [--sysmem-format-costs-config <sysmem-format-costs-config...>] [--release-version <release-version>] [--depfile <depfile>]
 
 Arguments to generate a board input bundle.
 
@@ -121,6 +121,7 @@ __OPTIONS:__
                     generate this config in rust using FIDL types (to avoid
                     repetition and to take advantage of FIDL rust codegen), and
                     there's no json schema for FIDL types.
+  --release-version release version that this BIB corresponds to.
   --depfile         a depfile to write.
   --help            display usage information
 
