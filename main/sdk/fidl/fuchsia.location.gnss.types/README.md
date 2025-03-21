@@ -1,7 +1,7 @@
 <link rel="stylesheet" href="../style.css" />
 
 [TOC]
-# fuchsia.gnss.types
+# fuchsia.location.gnss.types
 
 <p>Types related to GNSS locations.</p>
 <p>This FIDL provides shared types used by GNSS drivers or services.</p>
@@ -12,7 +12,7 @@
 ## **STRUCTS**
 
 ### LatLong  {#LatLong data-text="LatLong"}
-*Defined in [fuchsia.gnss.types/gnss_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gnss.types/gnss_types.fidl;l=12)*
+*Defined in [fuchsia.location.gnss.types/gnss_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.gnss.types/gnss_types.fidl;l=12)*
 <p>Horizontal location on earth.</p>
 
 <table>
@@ -40,10 +40,74 @@
 
 ## **ENUMS**
 
+### Error [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.location.gnss.types/gnss_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.gnss.types/gnss_types.fidl;l=126)*
+<p>Errors returned in case of failures.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="Error.MODEM_OFFLINE">
+<td><h3 id="Error.MODEM_OFFLINE" class="add-link hide-from-toc">MODEM_OFFLINE</h3></td>
+            <td><code>1</code></td>
+            <td><p>Modem is offline.</p>
+</td>
+        </tr>
+        <tr id="Error.GNSS_DISABLED">
+<td><h3 id="Error.GNSS_DISABLED" class="add-link hide-from-toc">GNSS_DISABLED</h3></td>
+            <td><code>2</code></td>
+            <td><p>GNSS is disabled.</p>
+</td>
+        </tr>
+        <tr id="Error.TIMEOUT">
+<td><h3 id="Error.TIMEOUT" class="add-link hide-from-toc">TIMEOUT</h3></td>
+            <td><code>3</code></td>
+            <td><p>Timeout occurred while waiting for an action.</p>
+</td>
+        </tr>
+        <tr id="Error.NO_FIX_AVAILABLE">
+<td><h3 id="Error.NO_FIX_AVAILABLE" class="add-link hide-from-toc">NO_FIX_AVAILABLE</h3></td>
+            <td><code>4</code></td>
+            <td><p>No cached fix available.</p>
+</td>
+        </tr>
+        <tr id="Error.INTERNAL_ERROR">
+<td><h3 id="Error.INTERNAL_ERROR" class="add-link hide-from-toc">INTERNAL_ERROR</h3></td>
+            <td><code>5</code></td>
+            <td><p>Failed due to internal error.</p>
+</td>
+        </tr>
+        <tr id="Error.ACTIVE_SESSION_ONGOING">
+<td><h3 id="Error.ACTIVE_SESSION_ONGOING" class="add-link hide-from-toc">ACTIVE_SESSION_ONGOING</h3></td>
+            <td><code>6</code></td>
+            <td><p>Active location session is ongoing.</p>
+</td>
+        </tr>
+        <tr id="Error.MISSING_PARAMETERS">
+<td><h3 id="Error.MISSING_PARAMETERS" class="add-link hide-from-toc">MISSING_PARAMETERS</h3></td>
+            <td><code>7</code></td>
+            <td><p>All required parameters are not available.</p>
+</td>
+        </tr>
+        <tr id="Error.NOT_SUPPORTED">
+<td><h3 id="Error.NOT_SUPPORTED" class="add-link hide-from-toc">NOT_SUPPORTED</h3></td>
+            <td><code>8</code></td>
+            <td><p>Unsupported feature.</p>
+</td>
+        </tr>
+        <tr id="Error.BAD_STATE">
+<td><h3 id="Error.BAD_STATE" class="add-link hide-from-toc">BAD_STATE</h3></td>
+            <td><code>9</code></td>
+            <td><p>Bad state.</p>
+</td>
+        </tr>
+</table>
+
 ### FixType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FixType data-text="FixType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.gnss.types/gnss_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gnss.types/gnss_types.fidl;l=81)*
+*Defined in [fuchsia.location.gnss.types/gnss_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.gnss.types/gnss_types.fidl;l=81)*
 <p>Fix types depending on how GNSS receivers determine the fix.</p>
 
 <table>
@@ -76,7 +140,7 @@ calculation to a server.</p>
 ### Altitude  {#Altitude data-text="Altitude"}
 
 
-*Defined in [fuchsia.gnss.types/gnss_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gnss.types/gnss_types.fidl;l=30)*
+*Defined in [fuchsia.location.gnss.types/gnss_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.gnss.types/gnss_types.fidl;l=30)*
 <p>Altitude with accuracy.</p>
 
 <table>
@@ -106,7 +170,7 @@ Optional.</p>
 ### Bearing  {#Bearing data-text="Bearing"}
 
 
-*Defined in [fuchsia.gnss.types/gnss_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gnss.types/gnss_types.fidl;l=50)*
+*Defined in [fuchsia.location.gnss.types/gnss_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.gnss.types/gnss_types.fidl;l=50)*
 <p>Bearing with accuracy.</p>
 
 <table>
@@ -136,7 +200,7 @@ Optional.</p>
 ### FixParams  {#FixParams data-text="FixParams"}
 
 
-*Defined in [fuchsia.gnss.types/gnss_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gnss.types/gnss_types.fidl;l=93)*
+*Defined in [fuchsia.location.gnss.types/gnss_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.gnss.types/gnss_types.fidl;l=93)*
 <p>Parameters for fix calculation.</p>
 
 <table>
@@ -179,7 +243,7 @@ Required.</p>
 ### HorizontalLocation  {#HorizontalLocation data-text="HorizontalLocation"}
 
 
-*Defined in [fuchsia.gnss.types/gnss_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gnss.types/gnss_types.fidl;l=20)*
+*Defined in [fuchsia.location.gnss.types/gnss_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.gnss.types/gnss_types.fidl;l=20)*
 <p>Horizontal location with accuracy.</p>
 
 <table>
@@ -209,9 +273,9 @@ Optional.</p>
 ### Location  {#Location data-text="Location"}
 
 
-*Defined in [fuchsia.gnss.types/gnss_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gnss.types/gnss_types.fidl;l=63)*
+*Defined in [fuchsia.location.gnss.types/gnss_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.gnss.types/gnss_types.fidl;l=63)*
 <p>GNSS location.</p>
-<p>Location provider leaves optional fields blank if the corresponding
+<p>Location provider leaves optional fields blank if the corresponding.
 information is unavailable.</p>
 
 <table>
@@ -270,7 +334,7 @@ Optional.</p>
 ### Speed  {#Speed data-text="Speed"}
 
 
-*Defined in [fuchsia.gnss.types/gnss_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gnss.types/gnss_types.fidl;l=40)*
+*Defined in [fuchsia.location.gnss.types/gnss_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.gnss.types/gnss_types.fidl;l=40)*
 <p>Speed with accuracy.</p>
 
 <table>
@@ -298,5 +362,43 @@ Optional.</p>
 </table>
 
 
+
+## **BITS**
+
+### Capabilities [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Capabilities data-text="Capabilities"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.location.gnss.types/gnss_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.gnss.types/gnss_types.fidl;l=109)*
+<p>Bit masks indicating capabilities that are supported by platform and engine.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="Capabilities.CAPABILITY_SCHEDULING">
+<td><h3 id="Capabilities.CAPABILITY_SCHEDULING" class="add-link hide-from-toc">CAPABILITY_SCHEDULING</h3></td>
+            <td>1</td>
+            <td><p>Capability bit mask indicating that GNSS supports scheduling fixes.</p>
+</td>
+        </tr>
+        <tr id="Capabilities.CAPABILITY_MSB">
+<td><h3 id="Capabilities.CAPABILITY_MSB" class="add-link hide-from-toc">CAPABILITY_MSB</h3></td>
+            <td>2</td>
+            <td><p>Capability bit mask indicating that GNSS supports Mobile Station-Based
+AGNSS mode.</p>
+</td>
+        </tr>
+        <tr id="Capabilities.CAPABILITY_MSA">
+<td><h3 id="Capabilities.CAPABILITY_MSA" class="add-link hide-from-toc">CAPABILITY_MSA</h3></td>
+            <td>4</td>
+            <td><p>Capability bit mask indicating that GNSS supports Mobile Station-Assisted
+AGNSS mode.</p>
+</td>
+        </tr>
+        <tr id="Capabilities.CAPABILITY_SINGLE_SHOT">
+<td><h3 id="Capabilities.CAPABILITY_SINGLE_SHOT" class="add-link hide-from-toc">CAPABILITY_SINGLE_SHOT</h3></td>
+            <td>8</td>
+            <td><p>Capability bit mask indicating that GNSS supports single-shot fixes.</p>
+</td>
+        </tr>
+</table>
 
 

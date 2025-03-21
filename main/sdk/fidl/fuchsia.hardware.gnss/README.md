@@ -10,7 +10,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=41)*
+*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=34)*
 <p>Device protocol used to connect to a GPS device.</p>
 <p>The GNSS (Global Navigation Satellite System) interface provides access to
 location data obtained from GNSS receivers.</p>
@@ -20,9 +20,9 @@ location data obtained from GNSS receivers.</p>
 
 <p>Disable GNSS device and reset to initial status.
 Clears any cached fix available
-Calling this while GNSS device already enabled is a no-op.</p>
+Calling this while the GNSS device is already enabled is a no-op.</p>
 <h2>Errors</h2>
-<p>Returns <code>INTERNAL_ERROR</code> incase of any driver issue.</p>
+<p>Returns <code>INTERNAL_ERROR</code> in case of any driver issue.</p>
 
 
 
@@ -46,10 +46,10 @@ Calling this while GNSS device already enabled is a no-op.</p>
 ### Enable {#Device.Enable}
 
 <p>Enable GNSS device and reset to initial status.
-Calling this while GNSS device already enabled is a no-op.</p>
+Calling this while the GNSS device is already enabled is a no-op.</p>
 <h2>Errors</h2>
 <p>Returns MODEM_OFFLINE if modem is offline.
-Returns INTERNAL_ERROR incase of any other driver issue.</p>
+Returns INTERNAL_ERROR in case of any other driver issue.</p>
 
 
 
@@ -66,6 +66,29 @@ Returns INTERNAL_ERROR incase of any other driver issue.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Device_Enable_Result'>Device_Enable_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetCapabilities {#Device.GetCapabilities}
+
+<p>Get the device's supported capabilities.</p>
+
+
+
+#### Request {#Device.GetCapabilities_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Device.GetCapabilities_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetCapabilities_Result'>Device_GetCapabilities_Result</a></code>
             </td>
         </tr>
 </table>
@@ -104,10 +127,9 @@ specified accuracy.</p>
 <p>Returns <code>GNSS_DISABLED</code> if GNSS is disabled.
 Returns <code>MISSING_PARAMETERS</code> if all required fix parameters
 are not provided in the request.
-Returns <code>TIMEOUT</code> if time out occurred before obtaining a location
-of desired accuracy.
 Returns <code>ACTIVE_SESSION_ONGOING</code> if an active session is ongoing.
-Returns <code>INTERNAL_ERROR</code> incase of any other driver issue.</p>
+Returns <code>NOT_SUPPORTED</code> if this feature is not supported.
+Returns <code>INTERNAL_ERROR</code> in case of any other driver issue.</p>
 
 
 
@@ -118,7 +140,7 @@ Returns <code>INTERNAL_ERROR</code> incase of any other driver issue.</p>
         <tr>
             <td><code>params</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.gnss.types/'>fuchsia.gnss.types</a>/<a class='link' href='../fuchsia.gnss.types/#FixParams'>FixParams</a></code>
+                <code><a class='link' href='../fuchsia.location.gnss.types/'>fuchsia.location.gnss.types</a>/<a class='link' href='../fuchsia.location.gnss.types/#FixParams'>FixParams</a></code>
             </td>
         </tr>
 </table>
@@ -136,112 +158,179 @@ Returns <code>INTERNAL_ERROR</code> incase of any other driver issue.</p>
         </tr>
 </table>
 
+### StartTimeBasedLocationTracking {#Device.StartTimeBasedLocationTracking}
+
+<p>Start a location tracking session.</p>
+<h2>Errors</h2>
+<p>Returns <code>GNSS_DISABLED</code> if GNSS is disabled.
+Returns <code>MISSING_PARAMETERS</code> if all required fix parameters
+are not provided in the request.
+Returns <code>ACTIVE_SESSION_ONGOING</code> if an active session is ongoing.
+Returns <code>NOT_SUPPORTED</code> if this feature is not supported.
+Returns <code>INTERNAL_ERROR</code> in case of any other driver issue.</p>
+
+
+
+#### Request {#Device.StartTimeBasedLocationTracking_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>params</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.location.gnss.types/'>fuchsia.location.gnss.types</a>/<a class='link' href='../fuchsia.location.gnss.types/#FixParams'>FixParams</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>interval_msec</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>listener</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#LocationListener'>LocationListener</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Device.StartTimeBasedLocationTracking_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_StartTimeBasedLocationTracking_Result'>Device_StartTimeBasedLocationTracking_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+## LocationListener {#LocationListener}
+*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=12)*
+<p>Listener for location updates.</p>
+
+
+### GetNextLocation {#LocationListener.GetNextLocation}
+
+<p>Hanging-get to obtain next location in the tracking session.</p>
+<p>This call blocks until a new location is is available.</p>
+<h2>Errors</h2>
+<p>Returns <code>GNSS_DISABLED</code> if GNSS is disabled.
+Returns <code>TIMEOUT</code> if time out occurred before obtaining an initial
+location of desired accuracy.
+Returns <code>INTERNAL_ERROR</code> in case of any unspecified issue.
+Returns <code>BAD_STATE</code> when there is a pending GetNextLocation call.</p>
+
+
+
+#### Request {#LocationListener.GetNextLocation_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#LocationListener.GetNextLocation_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#LocationListener_GetNextLocation_Result'>LocationListener_GetNextLocation_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
 ### Device_Disable_Response  {#Device_Disable_Response data-text="Device_Disable_Response"}
-*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=58)*
+*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=51)*
 
 &lt;EMPTY&gt;
 
 ### Device_Enable_Response  {#Device_Enable_Response data-text="Device_Enable_Response"}
-*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=49)*
+*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=42)*
 
 &lt;EMPTY&gt;
 
+### Device_GetCapabilities_Response  {#Device_GetCapabilities_Response data-text="Device_GetCapabilities_Response"}
+*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=103)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Device_GetCapabilities_Response.capabilities">
+            <td><code>capabilities</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.location.gnss.types/'>fuchsia.location.gnss.types</a>/<a class='link' href='../fuchsia.location.gnss.types/#Capabilities'>Capabilities</a></code>
+            </td>
+            <td><p>Capability bit mask.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Device_GetLastFix_Response  {#Device_GetLastFix_Response data-text="Device_GetLastFix_Response"}
-*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=86)*
+*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=97)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="Device_GetLastFix_Response.location">
             <td><code>location</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.gnss.types/'>fuchsia.gnss.types</a>/<a class='link' href='../fuchsia.gnss.types/#Location'>Location</a></code>
+                <code><a class='link' href='../fuchsia.location.gnss.types/'>fuchsia.location.gnss.types</a>/<a class='link' href='../fuchsia.location.gnss.types/#Location'>Location</a></code>
             </td>
-            <td><p>GNSS location</p>
+            <td><p>GNSS location.</p>
 </td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Device_GetSingleShotFix_Response  {#Device_GetSingleShotFix_Response data-text="Device_GetSingleShotFix_Response"}
-*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=75)*
+*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=67)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="Device_GetSingleShotFix_Response.location">
             <td><code>location</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.gnss.types/'>fuchsia.gnss.types</a>/<a class='link' href='../fuchsia.gnss.types/#Location'>Location</a></code>
+                <code><a class='link' href='../fuchsia.location.gnss.types/'>fuchsia.location.gnss.types</a>/<a class='link' href='../fuchsia.location.gnss.types/#Location'>Location</a></code>
             </td>
-            <td><p>GNSS location</p>
+            <td><p>GNSS location.</p>
 </td>
             <td>No default</td>
         </tr>
 </table>
 
+### Device_StartTimeBasedLocationTracking_Response  {#Device_StartTimeBasedLocationTracking_Response data-text="Device_StartTimeBasedLocationTracking_Response"}
+*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=89)*
 
-## **ENUMS**
+&lt;EMPTY&gt;
 
-### Error [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=12)*
-<p>Errors returned in case of failures.</p>
+### LocationListener_GetNextLocation_Response  {#LocationListener_GetNextLocation_Response data-text="LocationListener_GetNextLocation_Response"}
+*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=23)*
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="Error.MODEM_OFFLINE">
-<td><h3 id="Error.MODEM_OFFLINE" class="add-link hide-from-toc">MODEM_OFFLINE</h3></td>
-            <td><code>1</code></td>
-            <td><p>Modem is offline.</p>
-</td>
-        </tr>
-        <tr id="Error.GNSS_DISABLED">
-<td><h3 id="Error.GNSS_DISABLED" class="add-link hide-from-toc">GNSS_DISABLED</h3></td>
-            <td><code>2</code></td>
-            <td><p>GNSS is disabled.</p>
-</td>
-        </tr>
-        <tr id="Error.TIMEOUT">
-<td><h3 id="Error.TIMEOUT" class="add-link hide-from-toc">TIMEOUT</h3></td>
-            <td><code>3</code></td>
-            <td><p>Timeout occurred while waiting for an action.</p>
-</td>
-        </tr>
-        <tr id="Error.NO_FIX_AVAILABLE">
-<td><h3 id="Error.NO_FIX_AVAILABLE" class="add-link hide-from-toc">NO_FIX_AVAILABLE</h3></td>
-            <td><code>4</code></td>
-            <td><p>No cached fix available.</p>
-</td>
-        </tr>
-        <tr id="Error.INTERNAL_ERROR">
-<td><h3 id="Error.INTERNAL_ERROR" class="add-link hide-from-toc">INTERNAL_ERROR</h3></td>
-            <td><code>5</code></td>
-            <td><p>Failed due to driver issue,</p>
-</td>
-        </tr>
-        <tr id="Error.ACTIVE_SESSION_ONGOING">
-<td><h3 id="Error.ACTIVE_SESSION_ONGOING" class="add-link hide-from-toc">ACTIVE_SESSION_ONGOING</h3></td>
-            <td><code>6</code></td>
-            <td><p>Active location session is ongoing.</p>
-</td>
-        </tr>
-        <tr id="Error.MISSING_PARAMETERS">
-<td><h3 id="Error.MISSING_PARAMETERS" class="add-link hide-from-toc">MISSING_PARAMETERS</h3></td>
-            <td><code>7</code></td>
-            <td><p>All required parameters are not available.</p>
-</td>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="LocationListener_GetNextLocation_Response.location">
+            <td><code>location</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.location.gnss.types/'>fuchsia.location.gnss.types</a>/<a class='link' href='../fuchsia.location.gnss.types/#Location'>Location</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
         </tr>
 </table>
+
 
 
 
 ## **UNIONS**
 
 ### Device_Disable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_Disable_Result data-text="Device_Disable_Result"}
-*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=58)*
+*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=51)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_Disable_Result.response">
@@ -256,7 +345,7 @@ Type: <code>uint32</code>
 <td><h3 id="Device_Disable_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code><a class='link' href='../fuchsia.location.gnss.types/'>fuchsia.location.gnss.types</a>/<a class='link' href='../fuchsia.location.gnss.types/#Error'>Error</a></code>
             </td>
             <td></td>
         </tr>
@@ -271,7 +360,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Device_Enable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_Enable_Result data-text="Device_Enable_Result"}
-*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=49)*
+*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=42)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_Enable_Result.response">
@@ -286,7 +375,7 @@ Type: <code>uint32</code>
 <td><h3 id="Device_Enable_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code><a class='link' href='../fuchsia.location.gnss.types/'>fuchsia.location.gnss.types</a>/<a class='link' href='../fuchsia.location.gnss.types/#Error'>Error</a></code>
             </td>
             <td></td>
         </tr>
@@ -300,8 +389,30 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### Device_GetCapabilities_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetCapabilities_Result data-text="Device_GetCapabilities_Result"}
+*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=103)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_GetCapabilities_Result.response">
+<td><h3 id="Device_GetCapabilities_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetCapabilities_Response'>Device_GetCapabilities_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_GetCapabilities_Result.framework_err">
+<td><h3 id="Device_GetCapabilities_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Device_GetLastFix_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetLastFix_Result data-text="Device_GetLastFix_Result"}
-*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=86)*
+*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=97)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetLastFix_Result.response">
@@ -316,7 +427,7 @@ Type: <code>uint32</code>
 <td><h3 id="Device_GetLastFix_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code><a class='link' href='../fuchsia.location.gnss.types/'>fuchsia.location.gnss.types</a>/<a class='link' href='../fuchsia.location.gnss.types/#Error'>Error</a></code>
             </td>
             <td></td>
         </tr>
@@ -331,7 +442,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Device_GetSingleShotFix_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetSingleShotFix_Result data-text="Device_GetSingleShotFix_Result"}
-*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=75)*
+*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=67)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetSingleShotFix_Result.response">
@@ -346,12 +457,72 @@ Type: <code>uint32</code>
 <td><h3 id="Device_GetSingleShotFix_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code><a class='link' href='../fuchsia.location.gnss.types/'>fuchsia.location.gnss.types</a>/<a class='link' href='../fuchsia.location.gnss.types/#Error'>Error</a></code>
             </td>
             <td></td>
         </tr>
         <tr id="Device_GetSingleShotFix_Result.framework_err">
 <td><h3 id="Device_GetSingleShotFix_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Device_StartTimeBasedLocationTracking_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_StartTimeBasedLocationTracking_Result data-text="Device_StartTimeBasedLocationTracking_Result"}
+*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=89)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_StartTimeBasedLocationTracking_Result.response">
+<td><h3 id="Device_StartTimeBasedLocationTracking_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_StartTimeBasedLocationTracking_Response'>Device_StartTimeBasedLocationTracking_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_StartTimeBasedLocationTracking_Result.err">
+<td><h3 id="Device_StartTimeBasedLocationTracking_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.location.gnss.types/'>fuchsia.location.gnss.types</a>/<a class='link' href='../fuchsia.location.gnss.types/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_StartTimeBasedLocationTracking_Result.framework_err">
+<td><h3 id="Device_StartTimeBasedLocationTracking_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### LocationListener_GetNextLocation_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LocationListener_GetNextLocation_Result data-text="LocationListener_GetNextLocation_Result"}
+*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=23)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="LocationListener_GetNextLocation_Result.response">
+<td><h3 id="LocationListener_GetNextLocation_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#LocationListener_GetNextLocation_Response'>LocationListener_GetNextLocation_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="LocationListener_GetNextLocation_Result.err">
+<td><h3 id="LocationListener_GetNextLocation_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.location.gnss.types/'>fuchsia.location.gnss.types</a>/<a class='link' href='../fuchsia.location.gnss.types/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="LocationListener_GetNextLocation_Result.framework_err">
+<td><h3 id="LocationListener_GetNextLocation_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
@@ -367,11 +538,11 @@ Type: <code>uint32</code>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=92)*
+*Defined in [fuchsia.hardware.gnss/gnss_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=109)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=93">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gnss/gnss_device.fidl;l=110">device</a></td>
             <td>
                 <code>fuchsia.hardware.gnss/Device</code>
             </td>

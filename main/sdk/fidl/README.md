@@ -252,10 +252,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.gnss.types/index">fuchsia.gnss.types</a></td>
-    <td> Types related to GNSS locations.</td>
-</tr>
-<tr>
     <td><a href="fuchsia.gpu.agis/index">fuchsia.gpu.agis</a></td>
     <td> AGIS - Android GPU Inspector Service
 </td>
@@ -520,6 +516,10 @@
     <td><a href="fuchsia.location/index">fuchsia.location</a></td>
     <td> Types which are useful across multiple location libraries.
 </td>
+</tr>
+<tr>
+    <td><a href="fuchsia.location.gnss.types/index">fuchsia.location.gnss.types</a></td>
+    <td> Types related to GNSS locations.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.location.namedplace/index">fuchsia.location.namedplace</a></td>

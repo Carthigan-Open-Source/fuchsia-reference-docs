@@ -188,9 +188,6 @@ toc:
   - title: fuchsia.fs
     path: /reference/fidl/fuchsia.fs
     version_added: "11"
-  - title: fuchsia.gnss.types
-    path: /reference/fidl/fuchsia.gnss.types
-    version_added: "HEAD"
   - title: fuchsia.gpu.agis
     path: /reference/fidl/fuchsia.gpu.agis
     version_added: "9"
@@ -383,6 +380,9 @@ toc:
   - title: fuchsia.location
     path: /reference/fidl/fuchsia.location
     version_added: "7"
+  - title: fuchsia.location.gnss.types
+    path: /reference/fidl/fuchsia.location.gnss.types
+    version_added: "HEAD"
   - title: fuchsia.location.namedplace
     path: /reference/fidl/fuchsia.location.namedplace
     version_added: "7"
