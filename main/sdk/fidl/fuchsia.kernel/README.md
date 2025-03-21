@@ -800,6 +800,37 @@ PerCpuStats) over a time duration.</p>
         </tr>
 </table>
 
+## TracingResource {#TracingResource}
+*Defined in [fuchsia.kernel/tracing-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/tracing-resource.fidl;l=13)*
+<p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
+<code>ZX_RSRC_SYSTEM_TRACING_BASE</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### Get {#TracingResource.Get}
+
+<p>Get a tracing resource handle.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#TracingResource.Get_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#TracingResource.Get_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr>
+</table>
+
 ## VmexResource {#VmexResource}
 *Defined in [fuchsia.kernel/vmex-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/vmex-resource.fidl;l=12)*
 <p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
