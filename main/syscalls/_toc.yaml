@@ -245,6 +245,8 @@ toc:
     path: /reference/syscalls/vmar_destroy.md
   - title: "zx_vmar_map"
     path: /reference/syscalls/vmar_map.md
+  - title: "zx_vmar_map_clock"
+    path: /reference/syscalls/vmar_map_clock.md
   - title: "zx_vmar_map_iob"
     path: /reference/syscalls/vmar_map_iob.md
   - title: "zx_vmar_op_range"
@@ -283,10 +285,14 @@ toc:
     path: /reference/syscalls/clock_get_boot.md
   - title: "zx_clock_get_details"
     path: /reference/syscalls/clock_get_details.md
+  - title: "zx_clock_get_details_mapped"
+    path: /reference/syscalls/clock_get_details_mapped.md
   - title: "zx_clock_get_monotonic"
     path: /reference/syscalls/clock_get_monotonic.md
   - title: "zx_clock_read"
     path: /reference/syscalls/clock_read.md
+  - title: "zx_clock_read_mapped"
+    path: /reference/syscalls/clock_read_mapped.md
   - title: "zx_clock_update"
     path: /reference/syscalls/clock_update.md
   - title: "zx_deadline_after"

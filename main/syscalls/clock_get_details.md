@@ -13,7 +13,7 @@ regeneration instructions.
 
 ## Summary
 
-Fetch all of the low level details of the clock's current status.
+Fetch all of the low level details of the clock's current state.
 
 ## Declaration
 

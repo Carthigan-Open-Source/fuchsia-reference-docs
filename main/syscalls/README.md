@@ -158,6 +158,7 @@
 * [vmar_allocate](vmar_allocate.md) - Allocate a new subregion.
 * [vmar_destroy](vmar_destroy.md) - Destroy a virtual memory address region.
 * [vmar_map](vmar_map.md) - Add a memory mapping.
+* [vmar_map_clock](vmar_map_clock.md) - Map a kernel clock object's state.
 * [vmar_map_iob](vmar_map_iob.md) - Map the memory regions attached to an IOBuffer. This call has
 * [vmar_op_range](vmar_op_range.md) - Perform an operation on VMOs mapped into this VMAR.
 * [vmar_protect](vmar_protect.md) - Set protection of virtual memory pages.
@@ -182,9 +183,11 @@
 
 * [clock_create](clock_create.md) - Create a new clock object.
 * [clock_get_boot](clock_get_boot.md) - Acquire the current boot time.
-* [clock_get_details](clock_get_details.md) - Fetch all of the low level details of the clock's current status.
+* [clock_get_details](clock_get_details.md) - Fetch all of the low level details of the clock's current state.
+* [clock_get_details_mapped](clock_get_details_mapped.md) - Fetch all of the low level details of a mapped clock's current state. Behaves identically to
 * [clock_get_monotonic](clock_get_monotonic.md) - Acquire the current monotonic time.
 * [clock_read](clock_read.md) - Perform a basic read of the clock.
+* [clock_read_mapped](clock_read_mapped.md) - Perform a basic read of a mapped clock's state. Behaves identically to a call to
 * [clock_update](clock_update.md) - Make adjustments to a clock object.
 * [deadline_after](deadline_after.md) - Convert a time relative to now to an absolute deadline.
 * [nanosleep](nanosleep.md) - High resolution sleep.
