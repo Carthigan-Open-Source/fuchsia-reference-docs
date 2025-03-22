@@ -427,8 +427,6 @@ toc:
     path: /reference/syscalls/ktrace_control.md
   - title: "zx_ktrace_read"
     path: /reference/syscalls/ktrace_read.md
-  - title: "zx_ktrace_write"
-    path: /reference/syscalls/ktrace_write.md
   - title: "zx_mtrace_control"
     path: /reference/syscalls/mtrace_control.md
 - title: "Restricted Mode (Work in progress)"

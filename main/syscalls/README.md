@@ -275,7 +275,6 @@
 
 * [ktrace_control](ktrace_control.md) - TODO(https://fxbug.dev/42108078)
 * [ktrace_read](ktrace_read.md) - TODO(https://fxbug.dev/42108078)
-* [ktrace_write](ktrace_write.md) - TODO(https://fxbug.dev/42108078)
 * [mtrace_control](mtrace_control.md) - TODO(https://fxbug.dev/42108078)
 
 ## Restricted Mode (Work in progress)
