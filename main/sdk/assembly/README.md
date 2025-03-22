@@ -35,6 +35,16 @@ The audio stack to use in the platform.</td>
     <td>Configuration options for the AudioCore stack.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/AudioGatewayConfig">AudioGatewayConfig</a></td>
+    <td>Failed to generate docs for complex AudioGatewayConfig enum: b/332348955
+
+Configuration options for the Bluetooth HFP Audio Gateway component ('bt-hfp-audio-gateway').</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/AudioGatewayEnabledConfig">AudioGatewayEnabledConfig</a></td>
+    <td>HFP Audio Gateway Features See HFP v1.9 Page 100 for details. Features not included are disabled by default, with the exception of the following which are always enabled: - Enhanced Call Status - Extended Error Result Codes - Codec Negotiation - HF Indicators - eSCO S4</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/AudioToolsConfig">AudioToolsConfig</a></td>
     <td>Platform-provided tools for development and debugging of audio.</td>
 </tr>
@@ -222,7 +232,7 @@ The standard (default) level is `Minimal`. It is the level that should be used b
     <td><a href="/reference/assembly/HandsFreeConfig">HandsFreeConfig</a></td>
     <td>Failed to generate docs for complex HandsFreeConfig enum: b/332348955
 
-Configuration options for Bluetooth hands free calling (Hands Free role).</td>
+Configuration options for the Bluetooth HFP Hands Free component ('bt-hfp-hands-free').</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/HandsFreeEnabledConfig">HandsFreeEnabledConfig</a></td>
@@ -235,16 +245,12 @@ Configuration options for Bluetooth hands free calling (Hands Free role).</td>
 `verify_components` are capable of blocking an update if they do not report a healthy status.</td>
 </tr>
 <tr>
-    <td><a href="/reference/assembly/HfpAudioGatewayFeature">HfpAudioGatewayFeature</a></td>
-    <td>HFP Audio Gateway Features See HFP v1.9 Page 100 for details.</td>
-</tr>
-<tr>
     <td><a href="/reference/assembly/HfpCodecId">HfpCodecId</a></td>
     <td>Codec IDs defined by the Bluetooth HFP Specification See HFP v1.9 Appendix B</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/HfpConfig">HfpConfig</a></td>
-    <td>Configuration options for Bluetooth hands free calling (Audio Gateway role).</td>
+    <td>Configuration options for Bluetooth hands free calling.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/ICUConfig">ICUConfig</a></td>

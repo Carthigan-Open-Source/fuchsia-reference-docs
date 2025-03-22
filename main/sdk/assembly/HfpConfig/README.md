@@ -1,6 +1,6 @@
 # HfpConfig
 
-Configuration options for Bluetooth hands free calling (Audio Gateway role).
+Configuration options for Bluetooth hands free calling.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -30,8 +30,8 @@ Configuration options for Bluetooth hands free calling (Audio Gateway role).
         </tr>
         <tr id="audio_gateway">
             <td><code>audio_gateway</code></td>
-            <td><code>vector</code></td>
-            <td>The set of AudioGateway features that are enabled. Features not included are disabled by default, with the exception of the following which are always enabled: - Enhanced Call Status - Extended Error Result Codes - Codec Negotiation - HF Indicators - eSCO S4</td>
+            <td><code><a class='link' href="../AudioGatewayConfig">AudioGatewayConfig</code></td>
+            <td>Specifies the configuration for `bt-hfp-audio-gateway`.</td>
             <td></td>
         </tr>
 </table>
