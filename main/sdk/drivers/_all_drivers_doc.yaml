@@ -562,6 +562,17 @@ drivers_documentation:
   short_description: Provides an overnet stream to RCS
   supported_system_configurations: []
 - areas:
+  - Connectivity
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-vsock-service
+  path: //src/connectivity/overnet/usb/usb-vsock-service
+  short_description: Provides a vsock implementation over a USB device
+  supported_system_configurations: []
+- areas:
   - USB
   families:
   - generic
