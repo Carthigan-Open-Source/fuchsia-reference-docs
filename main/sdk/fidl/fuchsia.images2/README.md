@@ -189,10 +189,10 @@ contained within (in contrast with Vulkan).</p>
             <td><code>1</code></td>
             <td><p>RGB only, 8 bits per each of R/G/B/A sample</p>
 <p>If A is actually X (not set to meaningful values), that can be specified
-by settting ['fuchsia.sysemm2.ImageFormatConstraints.is_alpha_present']
+by settting ['fuchsia.sysmem2/ImageFormatConstraints.is_alpha_present']
 to false.</p>
 <p>If A is known to be set to meaningful values, that can be specified by
-setting ['fuchsia.sysemm2.ImageFormatConstraints.is_alpha_present'] to
+setting ['fuchsia.sysmem2/ImageFormatConstraints.is_alpha_present'] to
 true.</p>
 <p>Compatible with VK_FORMAT_R8G8B8A8_UNORM.</p>
 </td>
@@ -203,7 +203,7 @@ true.</p>
             <td><p>RGB only, 8 bits per each of R/G/B/X sample</p>
 <p>Compatible with VK_FORMAT_R8G8B8A8_UNORM, when treated as opaque.</p>
 <p>Deprecated. Use <code>R8G8B8A8</code> with
-['fuchsia.sysemm2.ImageFormatConstraints.is_alpha_present'] set to false
+['fuchsia.sysmem2/ImageFormatConstraints.is_alpha_present'] set to false
 instead.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 24</span> <span class="fidl-attribute fidl-version">Added: 12</span></div>
 </td>
@@ -214,10 +214,10 @@ instead.</p>
             <td><p>32bpp BGRA, 1 plane.  RGB only, 8 bits per each of B/G/R/A sample.</p>
 <p>Compatible with VK_FORMAT_B8G8R8A8_UNORM.</p>
 <p>If A is actually X (not set to meaningful values), that can be specified
-by settting ['fuchsia.sysemm2.ImageFormatConstraints.is_alpha_present']
+by settting ['fuchsia.sysmem2/ImageFormatConstraints.is_alpha_present']
 to false.</p>
 <p>If A is known to be set to meaningful values, that can be specified by
-setting ['fuchsia.sysemm2.ImageFormatConstraints.is_alpha_present'] to
+setting ['fuchsia.sysmem2/ImageFormatConstraints.is_alpha_present'] to
 true.</p>
 <p>In sysmem(1), this is BGRA32.</p>
 </td>
@@ -228,7 +228,7 @@ true.</p>
             <td><p>32bpp BGRA, 1 plane.  RGB only, 8 bits per each of B/G/R/X sample.</p>
 <p>Compatible with VK_FORMAT_B8G8R8A8_UNORM, when treated as opaque.</p>
 <p>Deprecated. Use <code>B8G8R8A8</code> with
-<a class='link' href='../fuchsia.sysemm2/'>fuchsia.sysemm2</a>/<a class='link' href='../fuchsia.sysemm2/#ImageFormatConstraints.is_alpha_present'>ImageFormatConstraints.is_alpha_present</a> set to false
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#ImageFormatConstraints.is_alpha_present'>ImageFormatConstraints.is_alpha_present</a> set to false
 instead.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 24</span> <span class="fidl-attribute fidl-version">Added: 12</span></div>
 </td>
@@ -307,10 +307,10 @@ determined by looking at the members of
             <td><p>8bpp RGB, 1 plane. 2 bits R, 2 bits G, 2 bits B</p>
 <p>Not compatible with any vulkan format.</p>
 <p>If X is actually X (not set to meaningful values), that can be specified
-by settting ['fuchsia.sysemm2.ImageFormatConstraints.is_alpha_present']
+by settting ['fuchsia.sysmem2/ImageFormatConstraints.is_alpha_present']
 to false.</p>
 <p>If X is known to be set to meaningful values, that can be specified by
-setting ['fuchsia.sysemm2.ImageFormatConstraints.is_alpha_present'] to
+setting ['fuchsia.sysmem2/ImageFormatConstraints.is_alpha_present'] to
 true.</p>
 <p>In sysmem(1), this is RGB2220.</p>
 </td>
@@ -342,10 +342,10 @@ true.</p>
             <td><code>115</code></td>
             <td><p>32bpp RGBA, 1 plane. 2 bits A, 10 bits R/G/B.</p>
 <p>If A is actually X (not set to meaningful values), that can be specified
-by settting ['fuchsia.sysemm2.ImageFormatConstraints.is_alpha_present']
+by settting ['fuchsia.sysmem2/ImageFormatConstraints.is_alpha_present']
 to false.</p>
 <p>If A is known to be set to meaningful values, that can be specified by
-setting ['fuchsia.sysemm2.ImageFormatConstraints.is_alpha_present'] to
+setting ['fuchsia.sysmem2/ImageFormatConstraints.is_alpha_present'] to
 true.</p>
 <p>Compatible with VK_FORMAT_A2R10G10B10_UNORM_PACK32.</p>
 </td>
@@ -355,10 +355,10 @@ true.</p>
             <td><code>116</code></td>
             <td><p>32bpp BGRA, 1 plane. 2 bits A, 10 bits R/G/B.</p>
 <p>If A is actually X (not set to meaningful values), that can be specified
-by settting ['fuchsia.sysemm2.ImageFormatConstraints.is_alpha_present']
+by settting ['fuchsia.sysmem2/ImageFormatConstraints.is_alpha_present']
 to false.</p>
 <p>If A is known to be set to meaningful values, that can be specified by
-setting ['fuchsia.sysemm2.ImageFormatConstraints.is_alpha_present'] to
+setting ['fuchsia.sysmem2/ImageFormatConstraints.is_alpha_present'] to
 true.</p>
 <p>Compatible with VK_FORMAT_A2B10G10R10_UNORM_PACK32.</p>
 </td>
