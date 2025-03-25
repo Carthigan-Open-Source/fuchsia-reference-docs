@@ -95,7 +95,7 @@ or Probe Response frame.</p>
 </table>
 
 ### DataPlaneExtension  {#DataPlaneExtension data-text="DataPlaneExtension"}
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=51)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=54)*
 <p>Indicates where the data plane is implemented.
 This is a MAC sublayer extension, usable for fullmac or softmac. This
 extension is not part of the 802.11-2016 spec.</p>
@@ -113,7 +113,7 @@ extension is not part of the 802.11-2016 spec.</p>
 </table>
 
 ### DeviceExtension  {#DeviceExtension data-text="DeviceExtension"}
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=65)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=68)*
 <p>Feature-like information specific to the device.
 This is a MAC sublayer extension. This extension is not part of the
 802.11-2016 spec.</p>
@@ -152,7 +152,7 @@ fuchsia.hardware.ethernet/EthernetFeature.</p>
 </table>
 
 ### DfsFeature  {#DfsFeature data-text="DfsFeature"}
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=113)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=116)*
 <p>Dynamic Frequency Selection.
 See IEEE 802.11-2016 11.9.
 This is a spectrum management feature, usable for fullmac or softmac.</p>
@@ -174,9 +174,10 @@ that require DFS).</p>
 </table>
 
 ### DiscoverySupport  {#DiscoverySupport data-text="DiscoverySupport"}
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=28)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=31)*
 <p>Features related to discovery of potential BSSs.
 See IEEE 802.11-2016 11.1.4.2 and 11.1.4.3.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -199,7 +200,7 @@ See IEEE 802.11-2016 11.1.4.2 and 11.1.4.3.</p>
 </table>
 
 ### MacSublayerSupport  {#MacSublayerSupport data-text="MacSublayerSupport"}
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=79)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=82)*
 <p>Features related to the MAC sublayer (below MLME).
 See IEEE 802.11-2016 10.</p>
 
@@ -232,7 +233,7 @@ See IEEE 802.11-2016 10.</p>
 </table>
 
 ### MfpFeature  {#MfpFeature data-text="MfpFeature"}
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=99)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=102)*
 <p>Management Frame Protection.
 See IEEE 802.11-2016 4.5.4.9.
 This is a security feature, usable for fullmac or softmac.</p>
@@ -250,10 +251,11 @@ This is a security feature, usable for fullmac or softmac.</p>
 </table>
 
 ### ProbeResponseOffloadExtension  {#ProbeResponseOffloadExtension data-text="ProbeResponseOffloadExtension"}
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=21)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=23)*
 <p>Indicates where and how probe responses are to be handled.
 See IEEE 802.11-2016 11.1.4.3.
 This is a discovery extension, expected to be used for softmac only.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -269,7 +271,7 @@ This is a discovery extension, expected to be used for softmac only.</p>
 </table>
 
 ### RateSelectionOffloadExtension  {#RateSelectionOffloadExtension data-text="RateSelectionOffloadExtension"}
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=36)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=39)*
 <p>Indicates where and how rate selection logic is orchestrated.
 See IEEE 802.11-2016 10.7.
 This is a MAC sublayer extension, expected to be used for softmac only.</p>
@@ -288,7 +290,7 @@ This is a MAC sublayer extension, expected to be used for softmac only.</p>
 </table>
 
 ### SaeFeature  {#SaeFeature data-text="SaeFeature"}
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=88)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=91)*
 <p>Simultaneous Authentication of Equals.
 See IEEE 802.11-2016 12.4.
 This is a security feature, usable for fullmac or softmac.</p>
@@ -316,10 +318,11 @@ This is a security feature, usable for fullmac or softmac.</p>
 </table>
 
 ### ScanOffloadExtension  {#ScanOffloadExtension data-text="ScanOffloadExtension"}
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=10)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=11)*
 <p>Indicates where and how scan logic is orchestrated.
 See IEEE 802.11-2016 11.1.4.2 and 11.1.4.3.
 This is a discovery extension, expected to be used for softmac only.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -344,7 +347,7 @@ This is a discovery extension, expected to be used for softmac only.</p>
 </table>
 
 ### SecuritySupport  {#SecuritySupport data-text="SecuritySupport"}
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=105)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=108)*
 <p>Features related to security / access control and data confidentiality.
 See IEEE 802.11-2016 4.5.4 and 802.11-2016 12.</p>
 
@@ -369,7 +372,7 @@ See IEEE 802.11-2016 4.5.4 and 802.11-2016 12.</p>
 </table>
 
 ### SpectrumManagementSupport  {#SpectrumManagementSupport data-text="SpectrumManagementSupport"}
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=123)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=126)*
 <p>Features related to spectrum management.
 See IEEE 802.11-2016 4.5.5, 11.8, and 11.9.</p>
 
@@ -668,7 +671,7 @@ Type: <code>uint32</code>
 ### DataPlaneType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DataPlaneType data-text="DataPlaneType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=42)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=45)*
 <p>Indicates where data plane is implemented.</p>
 
 <table>
@@ -709,7 +712,7 @@ See IEEE 802.11-2016 Table 19-1 and Table 21-1.</p>
 ### MacImplementationType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MacImplementationType data-text="MacImplementationType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=56)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=59)*
 <p>Indicates where MAC layer is implemented.</p>
 
 <table>
