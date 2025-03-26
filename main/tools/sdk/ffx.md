@@ -4403,7 +4403,7 @@ List devices
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx driver list-devices [-s] [-v] [--exact] [--fail-on-missing] [device]
+Usage:  ffx driver list-devices [-s] [-v] [--exact] [--fail-on-missing] [-u] [device]
 
 ```
 
@@ -4414,6 +4414,7 @@ __Options__ | &nbsp;
 | <nobr>-v, --verbose</nobr> | list all device properties.
 | <nobr>--exact</nobr> | require an exact match on the device filter, instead of a substring match.
 | <nobr>--fail-on-missing</nobr> | return a non-zero exit code if no matching devices are found.
+| <nobr>-u, --unbound</nobr> | list only unbound nodes.
 
 
 
