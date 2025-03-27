@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Collector {#Collector}
-*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=179)*
+*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=187)*
 <p>Protocol to request and retrieve memory profiles.</p>
 
 
@@ -71,7 +71,7 @@
 
 
 ## SnapshotReceiver {#SnapshotReceiver}
-*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=135)*
+*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=143)*
 <p>Protocol to transmit a snapshot as a stream of elements.</p>
 
 
@@ -124,7 +124,7 @@ empty vector to signal the end of the stream.</p>
 &lt;EMPTY&gt;
 
 ## StoredSnapshotIterator {#StoredSnapshotIterator}
-*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=168)*
+*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=176)*
 <p>Protocol to retrieve a list of StoredSnapshots.</p>
 
 
@@ -172,7 +172,7 @@ empty vector to signal the end of the stream.</p>
 </table>
 
 ### StoredSnapshotIterator_GetNext_Response  {#StoredSnapshotIterator_GetNext_Response data-text="StoredSnapshotIterator_GetNext_Response"}
-*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=172)*
+*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=180)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -291,7 +291,7 @@ needs a unique match.</p>
 ### BlockContents  {#BlockContents data-text="BlockContents"}
 
 
-*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=117)*
+*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=125)*
 <p>The contents of an allocated memory block.</p>
 <p>In order to avoid exceeding the channel's maximum message size, bigger blocks can be split in
 chunks. Receivers should be prepared to handle multiple BlockContents with the same address and
@@ -323,7 +323,7 @@ the size field of the corresponding Allocation.</p>
 ### CollectorDownloadStoredSnapshotRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CollectorDownloadStoredSnapshotRequest data-text="CollectorDownloadStoredSnapshotRequest"}
 
 
-*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=210)*
+*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=218)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -353,7 +353,7 @@ the size field of the corresponding Allocation.</p>
 ### CollectorListStoredSnapshotsRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CollectorListStoredSnapshotsRequest data-text="CollectorListStoredSnapshotsRequest"}
 
 
-*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=199)*
+*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=207)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -381,7 +381,7 @@ the size field of the corresponding Allocation.</p>
 ### CollectorTakeLiveSnapshotRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CollectorTakeLiveSnapshotRequest data-text="CollectorTakeLiveSnapshotRequest"}
 
 
-*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=181)*
+*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=189)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -461,6 +461,26 @@ the size field of the corresponding Allocation.</p>
             <td><p>The build ID of the ELF file.</p>
 </td>
         </tr>
+        <tr id="ExecutableRegion.vaddr">
+<td><h3 id="ExecutableRegion.vaddr" class="add-link hide-from-toc">5</h3></td>
+            <td><code>vaddr</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The address of the memory region relative to the file's load address.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="ExecutableRegion.name">
+<td><h3 id="ExecutableRegion.name" class="add-link hide-from-toc">6</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Description of the memory region (e.g. ELF soname or VMO name).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### StackTrace  {#StackTrace data-text="StackTrace"}
@@ -499,7 +519,7 @@ last entry refers to the frame at the root of the call stack.</p>
 ### StoredSnapshot  {#StoredSnapshot data-text="StoredSnapshot"}
 
 
-*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=153)*
+*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=161)*
 <p>A snapshot that is stored on the device and that can be downloaded.</p>
 <p>Application-initiated snapshots belong to this category.</p>
 
@@ -611,7 +631,7 @@ thread changed its name between different allocations).</p>
 </table>
 
 ### SnapshotElement [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SnapshotElement data-text="SnapshotElement"}
-*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=126)*
+*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=134)*
 <p>An element that is part of a snapshot.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -658,7 +678,7 @@ thread changed its name between different allocations).</p>
 </table>
 
 ### StoredSnapshotIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StoredSnapshotIterator_GetNext_Result data-text="StoredSnapshotIterator_GetNext_Result"}
-*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=172)*
+*Defined in [fuchsia.memory.heapdump.client/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.heapdump.client/client.fidl;l=180)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StoredSnapshotIterator_GetNext_Result.response">
