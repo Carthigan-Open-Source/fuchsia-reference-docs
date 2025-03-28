@@ -230,6 +230,41 @@ connected on the requested transport.</li>
         </tr>
 </table>
 
+### SetConnectionPolicy {#Access.SetConnectionPolicy}
+
+<p>Set the BR/EDR and LE connection policy for the active host.</p>
+<ul>
+<li>error Reports Error.FAILED if the requested connection policy couldn't be applied.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Access.SetConnectionPolicy_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#AccessSetConnectionPolicyRequest'>AccessSetConnectionPolicyRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Access.SetConnectionPolicy_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Access_SetConnectionPolicy_Result'>Access_SetConnectionPolicy_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### SetDeviceClass {#Access.SetDeviceClass}
 
 <p>Set the local device class that will be visible to nearby peers when the system is in
@@ -1046,17 +1081,17 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 ## **STRUCTS**
 
 ### Access_Connect_Response  {#Access_Connect_Response data-text="Access_Connect_Response"}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=130)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=142)*
 
 &lt;EMPTY&gt;
 
 ### Access_Disconnect_Response  {#Access_Disconnect_Response data-text="Access_Disconnect_Response"}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=140)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=152)*
 
 &lt;EMPTY&gt;
 
 ### Access_Forget_Response  {#Access_Forget_Response data-text="Access_Forget_Response"}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=172)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=184)*
 
 &lt;EMPTY&gt;
 
@@ -1066,12 +1101,17 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 &lt;EMPTY&gt;
 
 ### Access_Pair_Response  {#Access_Pair_Response data-text="Access_Pair_Response"}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=163)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=175)*
+
+&lt;EMPTY&gt;
+
+### Access_SetConnectionPolicy_Response  {#Access_SetConnectionPolicy_Response data-text="Access_SetConnectionPolicy_Response"}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=104)*
 
 &lt;EMPTY&gt;
 
 ### Access_StartDiscovery_Response  {#Access_StartDiscovery_Response data-text="Access_StartDiscovery_Response"}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=104)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=116)*
 
 &lt;EMPTY&gt;
 
@@ -1580,6 +1620,27 @@ Type: <code>uint32</code>
 
 
 ## **TABLES**
+
+### AccessSetConnectionPolicyRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AccessSetConnectionPolicyRequest data-text="AccessSetConnectionPolicyRequest"}
+
+
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=98)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="AccessSetConnectionPolicyRequest.suppress_bredr_connections">
+<td><h3 id="AccessSetConnectionPolicyRequest.suppress_bredr_connections" class="add-link hide-from-toc">1</h3></td>
+            <td><code>suppress_bredr_connections</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#ProcedureToken'>ProcedureToken</a></code>
+            </td>
+            <td><p>Suppress all new connections over the BR/EDR transport. The active host will disable
+page scan while the <code>ProcedureToken</code> is held open.
+NOTE: The system will remain non-connectable until all <a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Access'>Access</a>
+clients drop their tokens.</p>
+</td>
+        </tr>
+</table>
 
 ### BondingData  {#BondingData data-text="BondingData"}
 
@@ -2208,7 +2269,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 ## **UNIONS**
 
 ### Access_Connect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Access_Connect_Result data-text="Access_Connect_Result"}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=130)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=142)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Access_Connect_Result.response">
@@ -2230,7 +2291,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 </table>
 
 ### Access_Disconnect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Access_Disconnect_Result data-text="Access_Disconnect_Result"}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=140)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=152)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Access_Disconnect_Result.response">
@@ -2252,7 +2313,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 </table>
 
 ### Access_Forget_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Access_Forget_Result data-text="Access_Forget_Result"}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=172)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=184)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Access_Forget_Result.response">
@@ -2296,7 +2357,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 </table>
 
 ### Access_Pair_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Access_Pair_Result data-text="Access_Pair_Result"}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=163)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=175)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Access_Pair_Result.response">
@@ -2317,8 +2378,30 @@ requirements of Secure Connections Only mode are disconnected.</p>
         </tr>
 </table>
 
-### Access_StartDiscovery_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Access_StartDiscovery_Result data-text="Access_StartDiscovery_Result"}
+### Access_SetConnectionPolicy_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Access_SetConnectionPolicy_Result data-text="Access_SetConnectionPolicy_Result"}
 *Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=104)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Access_SetConnectionPolicy_Result.response">
+<td><h3 id="Access_SetConnectionPolicy_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Access_SetConnectionPolicy_Response'>Access_SetConnectionPolicy_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Access_SetConnectionPolicy_Result.err">
+<td><h3 id="Access_SetConnectionPolicy_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Access_StartDiscovery_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Access_StartDiscovery_Result data-text="Access_StartDiscovery_Result"}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=116)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Access_StartDiscovery_Result.response">
