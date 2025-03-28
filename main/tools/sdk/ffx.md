@@ -5826,7 +5826,7 @@ __Options__ | &nbsp;
 | <nobr>--hide-tags</nobr> | hide the tag field from output (does not exclude any log messages)
 | <nobr>--hide-file</nobr> | hide the file and line number field from output (does not exclude any log messages)
 | <nobr>--no-color</nobr> | disable coloring logs according to severity. Note that you can permanently disable this with `ffx config set log_cmd.color false`
-| <nobr>--case-sensitive</nobr> | if enabled, text filtering options are case-sensitive this applies to --filter and --exclude.
+| <nobr>--case-sensitive</nobr> | if enabled, text filtering options are case-sensitive this applies to --filter, --exclude, --tag, and --exclude-tag.
 | <nobr>--show-metadata</nobr> | shows process-id and thread-id in log output
 | <nobr>--show-full-moniker</nobr> | shows the full moniker in log output. By default this is false and only the last segment of the moniker is printed.
 | <nobr>--clock</nobr> | how to display log timestamps. Options are "utc", "local", or "boot" (i.e. nanos since target boot). Default is boot.
