@@ -21,7 +21,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-c, --config</nobr> | override configuration values (key=value, JSON string, or path to a JSON config file)
 | <nobr>-e, --env</nobr> | override the path to the environment configuration file (file path)
-| <nobr>--machine</nobr> | produce output for a machine in the specified format; available formats: "json", "json-pretty"
+| <nobr>--machine</nobr> | produce output for a machine in the specified format; available formats: "json", "json-pretty", "raw"
 | <nobr>--schema</nobr> | produce the JSON schema for the MachineWriter output. The `--machine` option is required when producing the schema.
 | <nobr>--stamp</nobr> | create a stamp file at the given path containing the exit code
 | <nobr>-t, --target</nobr> | apply operations across single or multiple targets
