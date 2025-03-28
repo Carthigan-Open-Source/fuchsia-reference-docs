@@ -16,6 +16,7 @@ Loads a particular version of the Fuchsia IDK.
 | local_paths | Paths to local SDK directories. | <a href="https://bazel.build/rules/lib/toplevel/attr#string_list">String List</a> | optional | `[]` |
 | local_sdk_version_file | An optional file used to mark the version of the SDK pointed to by local_paths. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | buildifier | An optional label to the buildifier tool, used to reformat all generated Bazel files. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
+| visibility_templates | Allows for the addition of additional visibility lists.<br><br>This attribute lets the caller specify a set of additional visibility<br>parameters to be passed into the templates when we generate the repositry.<br>For a list of keys refer to the generate_sdk_build_rules.bzl file.<br><br>When you pass in the labels you must specify the fully qualified name of<br>the label to ensure that we reference the correct labels. For example,<br>if you are wanting to refer to a target within the root repository you should<br>use a path like @@//foo:__pkg__. If you were to pass in this value as<br>//foo:__pkg__ then it will be passed into the template in a way that makes<br>bazel think it belongs to the repository you are generating. | <a href="https://bazel.build/rules/lib/toplevel/attr#string_list_dict">String List Dict</a> | optional | `{}` |
 
 
 
