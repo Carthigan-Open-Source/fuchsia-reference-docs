@@ -134,7 +134,6 @@ execution of the component.</p>
 component is publishing diagnostics about the runtime of the
 component. The component manager may optionally expose this data
 to clients.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
@@ -146,7 +145,7 @@ to clients.</p>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#ComponentDiagnostics'>ComponentDiagnostics</a></code>
+                <code><a class='link' href='../fuchsia.diagnostics.types/'>fuchsia.diagnostics.types</a>/<a class='link' href='../fuchsia.diagnostics.types/#ComponentDiagnostics'>ComponentDiagnostics</a></code>
             </td>
         </tr>
 </table>
@@ -285,7 +284,7 @@ resources are cleaned up.</p>
 ### ComponentControllerOnEscrowRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentControllerOnEscrowRequest data-text="ComponentControllerOnEscrowRequest"}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=270)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=264)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -316,24 +315,6 @@ the result of some expensive calculation. It can create a
 dictionary, put the event pair inside with an appropriate key
 (e.g. <code>&quot;my_event_pair&quot;</code>), then check for that entry on startup.</p>
 </td>
-        </tr>
-</table>
-
-### ComponentDiagnostics [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentDiagnostics data-text="ComponentDiagnostics"}
-
-
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=348)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="ComponentDiagnostics.tasks">
-<td><h3 id="ComponentDiagnostics.tasks" class="add-link hide-from-toc">1</h3></td>
-            <td><code>tasks</code></td>
-            <td>
-                <code><a class='link' href='#ComponentTasks'>ComponentTasks</a></code>
-            </td>
-            <td></td>
         </tr>
 </table>
 
@@ -516,7 +497,7 @@ during its previous execution via <a class='link' href='#ComponentController.OnE
 ### ComponentStopInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentStopInfo data-text="ComponentStopInfo"}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=300)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=294)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -545,65 +526,8 @@ leave this blank.</p>
         </tr>
 </table>
 
-### ComponentTasks [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentTasks data-text="ComponentTasks"}
-
-
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=328)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="ComponentTasks.component_task">
-<td><h3 id="ComponentTasks.component_task" class="add-link hide-from-toc">1</h3></td>
-            <td><code>component_task</code></td>
-            <td>
-                <code><a class='link' href='#Task'>Task</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="ComponentTasks.parent_task">
-<td><h3 id="ComponentTasks.parent_task" class="add-link hide-from-toc">2</h3></td>
-            <td><code>parent_task</code></td>
-            <td>
-                <code><a class='link' href='#Task'>Task</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 
 ## **UNIONS**
-
-### Task [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Task data-text="Task"}
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=318)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Task.job">
-<td><h3 id="Task.job" class="add-link hide-from-toc">1</h3></td>
-            <td><code>job</code></td>
-            <td>
-                <code>handle&lt;job&gt;</code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Task.process">
-<td><h3 id="Task.process" class="add-link hide-from-toc">2</h3></td>
-            <td><code>process</code></td>
-            <td>
-                <code>handle&lt;process&gt;</code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Task.thread">
-<td><h3 id="Task.thread" class="add-link hide-from-toc">3</h3></td>
-            <td><code>thread</code></td>
-            <td>
-                <code>handle&lt;thread&gt;</code>
-            </td>
-            <td></td>
-        </tr>
-</table>
 
 ### TaskProvider_GetJob_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TaskProvider_GetJob_Result data-text="TaskProvider_GetJob_Result"}
 *Defined in [fuchsia.component.runner/task_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/task_provider.fidl;l=16)*
