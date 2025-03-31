@@ -277,85 +277,85 @@ toc:
         path: /reference/assembly/ProductSessionConfig
       - title: initial_element
         path: /reference/assembly/InitialElement
-- title: BlobFvmVolumeConfig
-  path: /reference/assembly/BlobFvmVolumeConfig
-- title: ProductConfigData
-  path: /reference/assembly/ProductConfigData
-- title: OOMRebootTimeout
-  path: /reference/assembly/OOMRebootTimeout
-- title: WlanRoamingMode
-  path: /reference/assembly/WlanRoamingMode
 - title: HfpConfig
   path: /reference/assembly/HfpConfig
-- title: ReservedFvmVolumeConfig
-  path: /reference/assembly/ReservedFvmVolumeConfig
+- title: BlobFvmVolumeConfig
+  path: /reference/assembly/BlobFvmVolumeConfig
+- title: PolicyConfig
+  path: /reference/assembly/PolicyConfig
+- title: Severity
+  path: /reference/assembly/Severity
+- title: WlanRoamingMode
+  path: /reference/assembly/WlanRoamingMode
 - title: WlanRoamingProfile
   path: /reference/assembly/WlanRoamingProfile
-- title: TrustedApp
-  path: /reference/assembly/TrustedApp
+- title: OOMRebootTimeout
+  path: /reference/assembly/OOMRebootTimeout
+- title: HandsFreeEnabledConfig
+  path: /reference/assembly/HandsFreeEnabledConfig
 - title: ArchivistPipeline
   path: /reference/assembly/ArchivistPipeline
-- title: HandsFreeConfig
-  path: /reference/assembly/HandsFreeConfig
-- title: AudioGatewayEnabledConfig
-  path: /reference/assembly/AudioGatewayEnabledConfig
-- title: HfpCodecId
-  path: /reference/assembly/HfpCodecId
-- title: BluetoothProfilesConfig
-  path: /reference/assembly/BluetoothProfilesConfig
-- title: DriverDetails
-  path: /reference/assembly/DriverDetails
-- title: TeeClientConfigData
-  path: /reference/assembly/TeeClientConfigData
-- title: DataFvmVolumeConfig
-  path: /reference/assembly/DataFvmVolumeConfig
-- title: AvrcpConfig
-  path: /reference/assembly/AvrcpConfig
+- title: AudioGatewayConfig
+  path: /reference/assembly/AudioGatewayConfig
 - title: Snoop
   path: /reference/assembly/Snoop
 - title: DataFilesystemFormat
   path: /reference/assembly/DataFilesystemFormat
-- title: PolicyConfig
-  path: /reference/assembly/PolicyConfig
-- title: FvmVolumeConfig
-  path: /reference/assembly/FvmVolumeConfig
-- title: Severity
-  path: /reference/assembly/Severity
-- title: HandsFreeEnabledConfig
-  path: /reference/assembly/HandsFreeEnabledConfig
-- title: UrlOrMoniker
-  path: /reference/assembly/UrlOrMoniker
-- title: TeeClientFeatures
-  path: /reference/assembly/TeeClientFeatures
-- title: A2dpConfig
-  path: /reference/assembly/A2dpConfig
-- title: DeviceIdConfig
-  path: /reference/assembly/DeviceIdConfig
-- title: AudioGatewayConfig
-  path: /reference/assembly/AudioGatewayConfig
-- title: PipelineType
-  path: /reference/assembly/PipelineType
 - title: AudioCoreConfig
   path: /reference/assembly/AudioCoreConfig
-- title: InputDeviceType
-  path: /reference/assembly/InputDeviceType
-- title: OtaConfigs
-  path: /reference/assembly/OtaConfigs
+- title: A2dpConfig
+  path: /reference/assembly/A2dpConfig
+- title: HfpCodecId
+  path: /reference/assembly/HfpCodecId
 - title: BluetoothCoreConfig
   path: /reference/assembly/BluetoothCoreConfig
+- title: TrustedApp
+  path: /reference/assembly/TrustedApp
+- title: HandsFreeConfig
+  path: /reference/assembly/HandsFreeConfig
+- title: DataFvmVolumeConfig
+  path: /reference/assembly/DataFvmVolumeConfig
 - title: VerifyComponent
   path: /reference/assembly/VerifyComponent
+- title: ReservedFvmVolumeConfig
+  path: /reference/assembly/ReservedFvmVolumeConfig
 - title: BlobfsLayout
   path: /reference/assembly/BlobfsLayout
+- title: TeeClient
+  path: /reference/assembly/TeeClient
+- title: TeeClientFeatures
+  path: /reference/assembly/TeeClientFeatures
+- title: ProductPackageDetails
+  path: /reference/assembly/ProductPackageDetails
+- title: PipelineType
+  path: /reference/assembly/PipelineType
+- title: FvmVolumeConfig
+  path: /reference/assembly/FvmVolumeConfig
+- title: BluetoothProfilesConfig
+  path: /reference/assembly/BluetoothProfilesConfig
+- title: DeviceIdConfig
+  path: /reference/assembly/DeviceIdConfig
 - title: ComponentInitialInterest
   path: /reference/assembly/ComponentInitialInterest
+- title: InputDeviceType
+  path: /reference/assembly/InputDeviceType
 - title: MemoryMonitorVersion
   path: /reference/assembly/MemoryMonitorVersion
 - title: UsbPeripheralFunction
   path: /reference/assembly/UsbPeripheralFunction
-- title: ProductPackageDetails
-  path: /reference/assembly/ProductPackageDetails
-- title: TeeClient
-  path: /reference/assembly/TeeClient
+- title: TeeClientConfigData
+  path: /reference/assembly/TeeClientConfigData
+- title: AudioGatewayEnabledConfig
+  path: /reference/assembly/AudioGatewayEnabledConfig
+- title: UrlOrMoniker
+  path: /reference/assembly/UrlOrMoniker
 - title: MapConfig
   path: /reference/assembly/MapConfig
+- title: ProductConfigData
+  path: /reference/assembly/ProductConfigData
+- title: AvrcpConfig
+  path: /reference/assembly/AvrcpConfig
+- title: DriverDetails
+  path: /reference/assembly/DriverDetails
+- title: OtaConfigs
+  path: /reference/assembly/OtaConfigs
