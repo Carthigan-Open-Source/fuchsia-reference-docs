@@ -104,7 +104,6 @@ Command | Category | Description
 [shell](cmd/shell.md) | [Device management](device_management/README.md) | start a remote interactive shell in the target device
 [ssh](cmd/ssh.md) | [Device management](device_management/README.md) | invoke ssh with the ssh keys and configuration for Fuchsia devices.
 [status](cmd/status.md) | [Other](other/README.md) | print relevant information about the developer setup
-[symbolize](cmd/symbolize.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Deprecated, please use "ffx debug symbolize"
 [sync-to](cmd/sync-to.md) | [Source tree](source_tree/README.md) | Sync the local Fuchsia source tree to a given state
 [syslog](cmd/syslog.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | DEPRECATED! deprecated alias for fx log
 [test](cmd/test.md) | [Test](test/README.md) | Entry point for all Fuchsia tests (host, target, and end-to-end)
@@ -214,7 +213,6 @@ Command | Category | Description
 [snapshot](cmd/snapshot.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Obtain and parse a snapshot from a connected target.
 [sniff](cmd/sniff.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Fuchsia packet capture and display tool
 [sniff.py](cmd/sniff.py.md) | [Other](other/README.md) | 
-[symbol-index](cmd/symbol-index.md) | [Build](build/README.md) | (deprecated) manipulate the symbol-index file
 [sync-from-stem](cmd/sync-from-stem.md) | [Source tree](source_tree/README.md) | sync integration and deps to a state matching fuchsia.git state
 [system-status](cmd/system-status.md) | [Device management](device_management/README.md) | Get a summary of system status
 [test-rustdoc](cmd/test-rustdoc.md) | [Test](test/README.md) | runs "fx rustdoc" on all rust targets
