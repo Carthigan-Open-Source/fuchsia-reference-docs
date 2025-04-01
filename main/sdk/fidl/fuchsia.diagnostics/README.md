@@ -167,7 +167,7 @@ BatchIterator hasn't been connected, this method will hang until it is.</p>
 </table>
 
 ## LogSettings {#LogSettings}
-*Defined in [fuchsia.diagnostics/log_settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_settings.fidl;l=22)*
+*Defined in [fuchsia.diagnostics/log_settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_settings.fidl;l=34)*
 <p>This protocol allows clients to modify the logging behavior of components
 in the system.</p>
 
@@ -332,8 +332,8 @@ passed:</p>
 &lt;EMPTY&gt;
 
 ### LogInterestSelector  {#LogInterestSelector data-text="LogInterestSelector"}
-*Defined in [fuchsia.diagnostics/log_settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_settings.fidl;l=11)*
-<p>A specified Interest coupled with its designated target,</p>
+*Defined in [fuchsia.diagnostics/log_settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_settings.fidl;l=23)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -349,7 +349,7 @@ passed:</p>
         <tr id="LogInterestSelector.interest">
             <td><code>interest</code></td>
             <td>
-                <code><a class='link' href='#Interest'>Interest</a></code>
+                <code><a class='link' href='../fuchsia.diagnostics.types/'>fuchsia.diagnostics.types</a>/<a class='link' href='../fuchsia.diagnostics.types/#Interest'>Interest</a></code>
             </td>
             <td><p>The interest level that will be sent to components matching the selector.</p>
 </td>
@@ -509,8 +509,9 @@ to the client over the result iterator.</p>
 ### Severity [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Severity data-text="Severity"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.diagnostics/severity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/severity.fidl;l=16)*
+*Defined in [fuchsia.diagnostics/severity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/severity.fidl;l=17)*
 <p>The severity of a given record.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -629,9 +630,10 @@ the current selector.</p>
 ### Interest  {#Interest data-text="Interest"}
 
 
-*Defined in [fuchsia.diagnostics/interest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/interest.fidl;l=8)*
+*Defined in [fuchsia.diagnostics/interest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/interest.fidl;l=9)*
 <p>Interest expresses the scope of clients' desired diagnostics data,
 e.g. for filtering messages or controlling their generation.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -651,7 +653,7 @@ above this severity.</p>
 ### LogSettingsSetComponentInterestRequest  {#LogSettingsSetComponentInterestRequest data-text="LogSettingsSetComponentInterestRequest"}
 
 
-*Defined in [fuchsia.diagnostics/log_settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_settings.fidl;l=64)*
+*Defined in [fuchsia.diagnostics/log_settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_settings.fidl;l=76)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1231,7 +1233,7 @@ canonical selectors we've ecountered.</p>
             <td></td>
         </tr>
         <tr id="MAX_LOG_SELECTORS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_settings.fidl;l=8">MAX_LOG_SELECTORS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_settings.fidl;l=10">MAX_LOG_SELECTORS</a></td>
                 <td>
                     <code>64</code>
                 </td>
