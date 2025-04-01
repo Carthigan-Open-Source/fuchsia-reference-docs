@@ -137,7 +137,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_generate_config board-input-bundle-set --name <name> [--board-input-bundles <board-input-bundles...>] --output <output> [--depfile <depfile>]
+Usage: assembly_generate_config board-input-bundle-set --name <name> [--board-input-bundles <board-input-bundles...>] [--version <version>] [--version-file <version-file>] --output <output> [--depfile <depfile>]
 
 Arguments to generate a board input bundle set.
 
@@ -152,6 +152,9 @@ __OPTIONS:__
   --name            the name of the set.
   --board-input-bundles
                     paths to board input bundles to include.
+  --version         release version that this BIB corresponds to.
+  --version-file    path to a file containing the release version that this BIB
+                    matches.
   --output          the directory to write the board config to.
   --depfile         a depfile to write.
   --help            display usage information
