@@ -543,6 +543,10 @@ If set, this field specifies the name of the volume which the main Starnix compo
     <td>Configuration for how to run a trusted application in Fuchsia.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/TrustedAppType">TrustedAppType</a></td>
+    <td>no description</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/Type">Type</a></td>
     <td>The type if intl configuration to be used.</td>
 </tr>
