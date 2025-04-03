@@ -802,6 +802,11 @@ meaningful in the context of a requested destination.</p>
         </tr>
 </table>
 
+### Unbound  {#Unbound data-text="Unbound"}
+*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=69)*
+
+&lt;EMPTY&gt;
+
 ### Unmarked  {#Unmarked data-text="Unmarked"}
 *Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=46)*
 
@@ -849,7 +854,7 @@ Type: <code>uint32</code>
 ### BaseMatcher  {#BaseMatcher data-text="BaseMatcher"}
 
 
-*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=76)*
+*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=78)*
 <p>The common matcher that can be matched to both IPv4 and IPv6 packets.</p>
 <p>A matcher matches a packet if all of the present fields match the
 corresponding properties.</p>
@@ -1349,6 +1354,15 @@ received.</p>
             <td><p>Matches the device iff the names match.</p>
 <p>The name is not a pattern or regex, it needs to be an exact match for
 the rule to be chosen.</p>
+</td>
+        </tr>
+        <tr id="InterfaceMatcher.unbound">
+<td><h3 id="InterfaceMatcher.unbound" class="add-link hide-from-toc">2</h3></td>
+            <td><code>unbound</code></td>
+            <td>
+                <code><a class='link' href='#Unbound'>Unbound</a></code>
+            </td>
+            <td><p>Matches iff the outgoing traffic is not bound to a device.</p>
 </td>
         </tr>
 </table>
