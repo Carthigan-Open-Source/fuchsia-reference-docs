@@ -461,6 +461,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.vreg/index">fuchsia.hardware.vreg</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hwinfo/index">fuchsia.hwinfo</a></td>
     <td></td>
 </tr>
