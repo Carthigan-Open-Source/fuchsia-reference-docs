@@ -24,6 +24,12 @@ The Product-provided configuration details.
 Default to None which creates a "paused" config that launches nothing to start.</td>
             <td></td>
         </tr>
+        <tr id="release_version">
+            <td><code>release_version</code></td>
+            <td><code>\[string]</code></td>
+            <td>Release version that this product config corresponds to. TODO(https://fxbug.dev/397489730): Make this a mandatory field once these changes have rolled into all downstream repositories.</td>
+            <td></td>
+        </tr>
         <tr id="packages">
             <td><code>packages</code></td>
             <td><code><a class='link' href="../ProductPackagesConfig">ProductPackagesConfig</code></td>
