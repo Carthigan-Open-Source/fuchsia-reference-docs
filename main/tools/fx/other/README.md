@@ -31,6 +31,7 @@ Command | Description
 [flash-kola](../cmd/flash-kola.md) | Flash Fuchsia onto a Kola board that has an unmodified bootloader.
 [gce](../cmd/gce.md) | Google Compute Engine commands
 [gen-cargo](../cmd/gen-cargo.md) | Runs a Rust helper script inside the fx environment
+[gum](../cmd/gum.md) | gum is a utility for adding interactivity to scripts
 [init-partition-tables](../cmd/init-partition-tables.md) | run bootserver for initializing partition tables
 [iquery](../cmd/iquery.md) | 
 [make-fuchsia-vol](../cmd/make-fuchsia-vol.md) | build a fuchsia persistent disk
