@@ -179,6 +179,9 @@ toc:
   - title: fuchsia.factory.wlan
     path: /reference/fidl/fuchsia.factory.wlan
     version_added: "7"
+  - title: fuchsia.fdomain
+    path: /reference/fidl/fuchsia.fdomain
+    version_added: "NEXT"
   - title: fuchsia.feedback
     path: /reference/fidl/fuchsia.feedback
     version_added: "7"
