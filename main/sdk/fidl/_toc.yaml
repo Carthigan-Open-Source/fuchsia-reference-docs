@@ -281,6 +281,9 @@ toc:
   - title: fuchsia.hardware.pty
     path: /reference/fidl/fuchsia.hardware.pty
     version_added: "11"
+  - title: fuchsia.hardware.qualcomm.router
+    path: /reference/fidl/fuchsia.hardware.qualcomm.router
+    version_added: "HEAD"
   - title: fuchsia.hardware.radar
     path: /reference/fidl/fuchsia.hardware.radar
     version_added: "7"
