@@ -16,6 +16,12 @@ Platform configuration options for enabling development support.
             <td>Tools to enable along with development support</td>
             <td></td>
         </tr>
+        <tr id="include_tracing">
+            <td><code>include_tracing</code></td>
+            <td><code>bool</code></td>
+            <td>Override tracing inclusion on the target.</td>
+            <td></td>
+        </tr>
         <tr id="include_sl4f">
             <td><code>include_sl4f</code></td>
             <td><code>bool</code></td>
