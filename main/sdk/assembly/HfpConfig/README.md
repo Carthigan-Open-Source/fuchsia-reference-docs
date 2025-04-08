@@ -10,12 +10,6 @@ Configuration options for Bluetooth hands free calling.
             <td>Specifies the configuration for `bt-hfp-hands-free`.</td>
             <td></td>
         </tr>
-        <tr id="enabled">
-            <td><code>enabled</code></td>
-            <td><code>bool</code></td>
-            <td>Enable hands free calling audio gateway (`bt-hfp-audio-gateway`).</td>
-            <td></td>
-        </tr>
         <tr id="controller_encodes">
             <td><code>controller_encodes</code></td>
             <td><code>vector</code></td>
