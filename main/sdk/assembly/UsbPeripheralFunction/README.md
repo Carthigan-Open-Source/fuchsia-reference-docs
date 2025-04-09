@@ -22,7 +22,7 @@ no description
         <tr id="&quot;ums&quot;">
             <td><code>&quot;ums&quot;</code></td>
         </tr>
-        <tr id="&quot;v_sock_bridge&quot;">
-            <td><code>&quot;v_sock_bridge&quot;</code></td>
+        <tr id="&quot;vsock_bridge&quot;">
+            <td><code>&quot;vsock_bridge&quot;</code></td>
         </tr>
 </table>
