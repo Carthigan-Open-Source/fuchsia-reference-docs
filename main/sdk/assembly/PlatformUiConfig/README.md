@@ -52,6 +52,12 @@ Platform configuration options for the UI area.
             <td>The minimum frame duration for frame scheduler.</td>
             <td></td>
         </tr>
+        <tr id="frame_prediction_margin_in_us">
+            <td><code>frame_prediction_margin_in_us</code></td>
+            <td><code>uint64</code></td>
+            <td>Safety margin added to prediction time to reduce impact of noise and misprediction. Unfortunately this means minimum possible latency is increased by the same amount.</td>
+            <td></td>
+        </tr>
         <tr id="enabled">
             <td><code>enabled</code></td>
             <td><code>bool</code></td>
