@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## CompositeNodeManager {#CompositeNodeManager}
-*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=69)*
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=105)*
 <p>Protocol through which board drivers can create composite node specs.</p>
 <p>Composite node specs are created at runtime to dynamically bridge the
 static bind rules of a composite driver with the dynamic bind properties
@@ -274,8 +274,47 @@ values must be the same type.</p>
         </tr>
 </table>
 
+### BindRule2  {#BindRule2 data-text="BindRule2"}
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=30)*
+<p>Represents a bind rule in a parent specification.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="BindRule2.key">
+            <td><code>key</code></td>
+            <td>
+                <code><a class='link' href='#NodePropertyKeyString'>NodePropertyKeyString</a></code>
+            </td>
+            <td><p>Property key.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="BindRule2.condition">
+            <td><code>condition</code></td>
+            <td>
+                <code><a class='link' href='#Condition'>Condition</a></code>
+            </td>
+            <td><p>Condition for evaluating the property values in
+the matching process. The values must be ACCEPT
+or REJECT.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="BindRule2.values">
+            <td><code>values</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NodePropertyValue'>NodePropertyValue</a>&gt;:64</code>
+            </td>
+            <td><p>A list of property values. Must not be empty. The property
+values must be the same type.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### CompositeNodeManager_AddSpec_Response  {#CompositeNodeManager_AddSpec_Response data-text="CompositeNodeManager_AddSpec_Response"}
-*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=71)*
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=107)*
 
 &lt;EMPTY&gt;
 
@@ -407,7 +446,7 @@ its parents' properties.</p>
 &lt;EMPTY&gt;
 
 ### ParentSpec  {#ParentSpec data-text="ParentSpec"}
-*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=30)*
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=46)*
 <p>Specification for a node that parents the composite node created from the
 composite node specification.</p>
 
@@ -426,6 +465,35 @@ composite node specification.</p>
             <td><code>properties</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#NodeProperty'>NodeProperty</a>&gt;:64</code>
+            </td>
+            <td><p>Properties for matching against a composite driver's bind rules.
+Keys must be unique and string-based.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ParentSpec2  {#ParentSpec2 data-text="ParentSpec2"}
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=58)*
+<p>Specification for a node that parents the composite node created from the
+composite node specification.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="ParentSpec2.bind_rules">
+            <td><code>bind_rules</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#BindRule2'>BindRule2</a>&gt;:64</code>
+            </td>
+            <td><p>Parent's bind rules. Property keys must be unique. Must not be empty.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="ParentSpec2.properties">
+            <td><code>properties</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NodeProperty2'>NodeProperty2</a>&gt;:64</code>
             </td>
             <td><p>Properties for matching against a composite driver's bind rules.
 Keys must be unique and string-based.</p>
@@ -505,7 +573,7 @@ Type: <code>uint32</code>
 ### CompositeNodeSpecError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CompositeNodeSpecError data-text="CompositeNodeSpecError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=50)*
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=83)*
 <p>Error codes for the CompositeNodeManager protocol.</p>
 
 <table>
@@ -534,6 +602,13 @@ created composite node spec.</p>
             <td><code>4</code></td>
             <td><p>The spec failed to be added to the driver index.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
+</td>
+        </tr>
+        <tr id="CompositeNodeSpecError.DUPLICATE_PARENTS">
+<td><h3 id="CompositeNodeSpecError.DUPLICATE_PARENTS" class="add-link hide-from-toc">DUPLICATE_PARENTS</h3></td>
+            <td><code>5</code></td>
+            <td><p>The <code>parents</code> and <code>parents2</code> fields were both specified.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -859,7 +934,7 @@ has matched to the properties in this spec's parents.</p>
 ### CompositeNodeSpec  {#CompositeNodeSpec data-text="CompositeNodeSpec"}
 
 
-*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=40)*
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=68)*
 <p>Struct that represents a composite node specification.</p>
 
 <table>
@@ -881,6 +956,17 @@ has matched to the properties in this spec's parents.</p>
             </td>
             <td><p>The nodes in the composite node spec. Must not be empty. The first node is
 the primary node.</p>
+</td>
+        </tr>
+        <tr id="CompositeNodeSpec.parents2">
+<td><h3 id="CompositeNodeSpec.parents2" class="add-link hide-from-toc">3</h3></td>
+            <td><code>parents2</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ParentSpec2'>ParentSpec2</a>&gt;</code>
+            </td>
+            <td><p>The nodes in the composite node spec. Must not be empty. The first node is
+the primary node.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -1429,7 +1515,7 @@ Will not be provided when the symbol originates from the primary parent.</p>
 ## **UNIONS**
 
 ### CompositeNodeManager_AddSpec_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CompositeNodeManager_AddSpec_Result data-text="CompositeNodeManager_AddSpec_Result"}
-*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=71)*
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=107)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="CompositeNodeManager_AddSpec_Result.response">
