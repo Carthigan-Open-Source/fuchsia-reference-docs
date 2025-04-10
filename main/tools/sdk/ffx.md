@@ -17036,7 +17036,7 @@ __Subcommands__ | &nbsp;
 ----------- | ------
 | [get](#ffx_target_default_get) | Get the default configured target
 | [set](#ffx_target_default_set) | Set the default target
-| [unset](#ffx_target_default_unset) | Clears the default configured target
+| [unset](#ffx_target_default_unset) | Clears the configured default target
 
 
 __Examples__
@@ -17067,15 +17067,13 @@ Get the default configured target
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target default get [-l <level>] [-b <build-dir>]
+Usage:  ffx target default get
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>-l, --level</nobr> | config level, such as 'user', 'build', or 'global' - defaults to searching all levels
-| <nobr>-b, --build-dir</nobr> | optional directory to associate the provided build config
 
 
 
@@ -17084,7 +17082,8 @@ __Options__ | &nbsp;
 
 __Notes__
 
-* <pre>Returns the default configured target from the 'User Configuration'.
+* <pre>Returns the effective default configured target from configuration,
+$FUCHSIA_NODENAME, and $FUCHSIA_DEVICE_ADDR.
 Returns an empty string if no default is configured.</pre>
 
 
@@ -17096,15 +17095,13 @@ Set the default target
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target default set [-l <level>] [-b <build-dir>] nodename
+Usage:  ffx target default set nodename
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>-l, --level</nobr> | config level, such as 'user', 'build', or 'global'
-| <nobr>-b, --build-dir</nobr> | optional directory to associate the provided build config
 
 
 
@@ -17114,23 +17111,14 @@ __Examples__
 
 <pre>To set the default target:
 
-   $ ffx target default set <target name>
-
-To set the 'target.default` key at the global configuration:
-
-   $ ffx target default set -l global <target name>
-
-To specify a default target for a specific build directory:
-
-   $ ffx target default set -l build -b ~/fuchsia/out <target name></pre>
+   $ ffx target default set <target name></pre>
 
 
 
 __Notes__
 
-* <pre>Sets the `target.default` configuration key. By default sets the key in
-the 'User Configuration'. Can be used in conjuction with `ffx target list`
-to list the names of the discovered targets.
+* <pre>Sets the `target.default` configuration key in 'User Configuration'
+scope.
 
 After setting the default target, `ffx target list` will mark the default
 with a `*` in the output list.</pre>
@@ -17140,19 +17128,17 @@ with a `*` in the output list.</pre>
 
 #### unset {#ffx_target_default_unset}
 
-Clears the default configured target
+Clears the configured default target
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target default unset [-l <level>] [-b <build-dir>]
+Usage:  ffx target default unset
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>-l, --level</nobr> | config level, such as 'user', 'build', or 'global'
-| <nobr>-b, --build-dir</nobr> | optional directory to associate the provided build config
 
 
 
@@ -17162,22 +17148,15 @@ __Examples__
 
 <pre>To clear the default target:
 
-    $ ffx target default unset
-
-To clear the `target.default` key from global configuration:
-
-    $ ffx target default unset -l global
-
-To specify a specific build directory:
-
-    $ ffx target default unset -l build -b ~/fuchsia/out</pre>
+    $ ffx target default unset</pre>
 
 
 
 __Notes__
 
-* <pre>Clears the `target.default` configuration key. By default clears the
-'User Configuration'. Returns a warning if the key is already empty.</pre>
+* <pre>Clears the `target.default` configuration key on all configuration
+levels. Returns a warning if it's already unset. Returns an error if it's not
+possible to clear it.</pre>
 
 
 
