@@ -13788,7 +13788,7 @@ Query memory related information
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx profile memory [--debug-json] [--process-koids <process-koids...>] [--process-names <process-names...>] [--interval <interval>] [--buckets] [--undigested] [--csv] [--exact-sizes] [subcommand...]
+Usage:  ffx profile memory [--debug-json] [--process-koids <process-koids...>] [--process-names <process-names...>] [--interval <interval>] [--buckets] [--undigested] [--csv] [--exact-sizes] [--stdin-input] [--backend <backend>] [subcommand...]
 
 ```
 
@@ -13803,6 +13803,8 @@ __Options__ | &nbsp;
 | <nobr>--undigested</nobr> | displays the detailed view of only the undigested memory (memory not part of any bucket) instead of the full memory.
 | <nobr>--csv</nobr> | outputs csv that for every process shows the device uptime in seconds, the process koid, the process name, and the private, scale, and total memory usage. This option is not supported with other output options like --machine.
 | <nobr>--exact-sizes</nobr> | outputs the exact byte sizes, as opposed to a human-friendly format. Does not impact machine oriented outputs, such as CSV and JSON outputs.
+| <nobr>--stdin-input</nobr> | loads the unprocessed memory information as json from stdin.
+| <nobr>--backend</nobr> | selects where to read the memory information from. 'default', 'memory_monitor_1', or 'memory_monitor_2' are supported.
 
 
 __Subcommands__ | &nbsp;
