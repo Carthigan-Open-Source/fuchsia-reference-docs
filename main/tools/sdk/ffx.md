@@ -13706,7 +13706,7 @@ Download stored snapshot
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx profile heapdump download [--collector <collector>] --snapshot-id <snapshot-id> [--with-tags] --output-file <output-file>
+Usage:  ffx profile heapdump download [--collector <collector>] --snapshot-id <snapshot-id> [--with-tags] --output-file <output-file> [--symbolize]
 
 ```
 
@@ -13717,6 +13717,7 @@ __Options__ | &nbsp;
 | <nobr>--snapshot-id</nobr> | snapshot ID to be downloaded
 | <nobr>--with-tags</nobr> | write per-block metadata (as tags) in the protobuf file
 | <nobr>--output-file</nobr> | output protobuf file
+| <nobr>--symbolize</nobr> | symbolize the generated profile
 
 
 
@@ -13759,7 +13760,7 @@ Snapshot current heap memory usage
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx profile heapdump snapshot [--collector <collector>] [--by-name <by-name>] [--by-koid <by-koid>] --output-file <output-file> [--with-tags] [--output-contents-dir <output-contents-dir>]
+Usage:  ffx profile heapdump snapshot [--collector <collector>] [--by-name <by-name>] [--by-koid <by-koid>] --output-file <output-file> [--with-tags] [--output-contents-dir <output-contents-dir>] [--symbolize]
 
 ```
 
@@ -13772,6 +13773,7 @@ __Options__ | &nbsp;
 | <nobr>--output-file</nobr> | output protobuf file
 | <nobr>--with-tags</nobr> | write per-block metadata (as tags) in the protobuf file
 | <nobr>--output-contents-dir</nobr> | optional directory to dump each blocks' contents into
+| <nobr>--symbolize</nobr> | symbolize the generated profile
 
 
 
