@@ -73,6 +73,10 @@ toc:
     path: /reference/syscalls/iob_allocate_id.md
   - title: "zx_iob_create"
     path: /reference/syscalls/iob_create.md
+  - title: "zx_iob_create_shared_region"
+    path: /reference/syscalls/iob_create_shared_region.md
+  - title: "zx_iob_writev"
+    path: /reference/syscalls/iob_writev.md
 - title: "Processes"
   section:
   - title: "zx_process_create"

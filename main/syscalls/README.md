@@ -44,6 +44,8 @@
 
 * [iob_allocate_id](iob_allocate_id.md) - Allocates an ID out of an IOBuffer region of discipline
 * [iob_create](iob_create.md) - Create an IOBuffer with a set of options.
+* [iob_create_shared_region](iob_create_shared_region.md) - Creates a shared region that can be used with multiple IOBuffer objects.
+* [iob_writev](iob_writev.md) - Performs a mediated write to an IOBuffer region.
 
 ## Processes
 
