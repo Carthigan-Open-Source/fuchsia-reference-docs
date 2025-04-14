@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## CapabilitiesConnector {#CapabilitiesConnector}
-*Defined in [fuchsia.lowpan.thread/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/capabilities.fidl;l=31)*
+*Defined in [fuchsia.lowpan.thread/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/capabilities.fidl;l=36)*
 <p>Protocol for connecting to <a class='link' href='#Capabilities'>Capabilities</a> on a LoWPAN device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
@@ -205,7 +205,7 @@ does not support this protocol.</li>
 
 
 ## Feature {#Feature}
-*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=89)*
+*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=93)*
 <p>Protocol for fetching and updating the OpenThread feature configuration
 for a specific LoWPAN interface.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
@@ -263,7 +263,7 @@ interface.</p>
 &lt;EMPTY&gt;
 
 ## FeatureConnector {#FeatureConnector}
-*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=63)*
+*Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=67)*
 <p>Protocol for connecting to <a class='link' href='#Feature'>Feature</a> on a LoWPAN device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -397,7 +397,7 @@ does not support this protocol.</li>
 
 
 ## ThreadCapabilities {#ThreadCapabilities}
-*Defined in [fuchsia.lowpan.thread/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/capabilities.fidl;l=56)*
+*Defined in [fuchsia.lowpan.thread/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/capabilities.fidl;l=61)*
 <p>Protocol for retrieving supported capabilities of the thread stack.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
@@ -557,6 +557,17 @@ If nat64 is true, Openthread supports nat64, false otherwise.</p>
 If dhcpv6_pd is true, Openthread supports dhcpv6pd, false otherwise.</p>
 </td>
         </tr>
+        <tr id="Capabilities.epskc">
+<td><h3 id="Capabilities.epskc" class="add-link hide-from-toc">3</h3></td>
+            <td><code>epskc</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Describes if epskc is supported.
+If epskc is true, Openthread supports epskc, false otherwise.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
+</td>
+        </tr>
 </table>
 
 ### FeatureConfig  {#FeatureConfig data-text="FeatureConfig"}
@@ -648,6 +659,16 @@ be used in lowpan-ot-driver.</p>
             </td>
             <td><p>Determines if Link Metrics Manager is enabled or disabled.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
+</td>
+        </tr>
+        <tr id="FeatureConfig.epskc_enabled">
+<td><h3 id="FeatureConfig.epskc_enabled" class="add-link hide-from-toc">9</h3></td>
+            <td><code>epskc_enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Determines if ePSKc is enabled or disabled.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
 </table>
