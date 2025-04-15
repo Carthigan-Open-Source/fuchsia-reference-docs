@@ -35,6 +35,10 @@ The audio stack to use in the platform.</td>
     <td>Configuration options for the AudioCore stack.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/AudioDeviceRegistryConfig">AudioDeviceRegistryConfig</a></td>
+    <td>Configuration options for the AudioDeviceRegistry stack.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/AudioGatewayConfig">AudioGatewayConfig</a></td>
     <td>Failed to generate docs for complex AudioGatewayConfig enum: b/332348955
 
