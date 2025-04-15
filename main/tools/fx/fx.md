@@ -11,22 +11,22 @@ fx help flags: fx help [OPTION]
   --deprecated      Do not hide deprecated commands
 
 Global fx options: fx [OPTION]  ...
-  --dir=BUILD_DIR           Path to the build directory to use when running COMMAND.
-  -d=DEVICE[:SSH_PORT]      Target a specific device.
-                            DEVICE may be a Fuchsia device name to be resolved using
-                            ffx or an IP address.
-                            An IPv4 address must be specified directly, while an IPv6
-                            need to be surrounded by brackets.
-                            SSH_PORT, if specified, will be used for all commands
-                            that rely on SSH to connect to the device instead of the
-                            default SSH port (22).
-                            Note: See "fx help set-device" for more help and to set
-                            the default device for a BUILD_DIR.
-  -i                        Iterative mode.  Repeat the command whenever a file is
-                            modified under your Fuchsia directory, not including
-                            out/.
-  -x                        Print commands and their arguments as they are executed.
-  -xx                       Print extra logging of the fx tool itself (implies -x)
+  --dir=BUILD_DIR                  Path to the build directory to use when running COMMAND.
+  -t|--target DEVICE[:SSH_PORT]    Target a specific device.
+                                   DEVICE may be a Fuchsia device name to be resolved using
+                                   ffx or an IP address.
+                                   An IPv4 address must be specified directly, while an IPv6
+                                   need to be surrounded by brackets.
+                                   SSH_PORT, if specified, will be used for all commands
+                                   that rely on SSH to connect to the device instead of the
+                                   default SSH port (22).
+                                   Note: See "fx help set-device" for more help and to set
+                                   the default device for a BUILD_DIR.
+  -i                               Iterative mode. Repeat the command whenever a file is
+                                   modified under your Fuchsia directory, not including
+                                   out/.
+  -x                               Print commands and their arguments as they are executed.
+  -xx                              Print extra logging of the fx tool itself (implies -x)
   --enable|disable=FEATURE  Enable or disable a feature (non-persistent). Valid features:
       fxtest_auto_publishes_packages
             (default=enabled, current=enabled)
