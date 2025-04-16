@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Vreg {#Vreg}
-*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=10)*
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=20)*
 
 
 ### Disable {#Vreg.Disable}
@@ -100,6 +100,36 @@
         </tr>
 </table>
 
+### SetState {#Vreg.SetState}
+
+
+
+
+#### Request {#Vreg.SetState_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#VregSetStateRequest'>VregSetStateRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Vreg.SetState_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Vreg_SetState_Result'>Vreg_SetState_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### SetVoltageStep {#Vreg.SetVoltageStep}
 
 
@@ -134,17 +164,17 @@
 ## **STRUCTS**
 
 ### Vreg_Disable_Response  {#Vreg_Disable_Response data-text="Vreg_Disable_Response"}
-*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=35)*
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=55)*
 
 &lt;EMPTY&gt;
 
 ### Vreg_Enable_Response  {#Vreg_Enable_Response data-text="Vreg_Enable_Response"}
-*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=31)*
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=51)*
 
 &lt;EMPTY&gt;
 
 ### Vreg_GetRegulatorParams_Response  {#Vreg_GetRegulatorParams_Response data-text="Vreg_GetRegulatorParams_Response"}
-*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=44)*
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=64)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -175,7 +205,7 @@
 </table>
 
 ### Vreg_GetVoltageStep_Response  {#Vreg_GetVoltageStep_Response data-text="Vreg_GetVoltageStep_Response"}
-*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=19)*
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=29)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -189,11 +219,37 @@
         </tr>
 </table>
 
-### Vreg_SetVoltageStep_Response  {#Vreg_SetVoltageStep_Response data-text="Vreg_SetVoltageStep_Response"}
-*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=16)*
+### Vreg_SetState_Response  {#Vreg_SetState_Response data-text="Vreg_SetState_Response"}
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=41)*
 
 &lt;EMPTY&gt;
 
+### Vreg_SetVoltageStep_Response  {#Vreg_SetVoltageStep_Response data-text="Vreg_SetVoltageStep_Response"}
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=26)*
+
+&lt;EMPTY&gt;
+
+
+## **ENUMS**
+
+### RegulatorMode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RegulatorMode data-text="RegulatorMode"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=14)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="RegulatorMode.LOW_POWER">
+<td><h3 id="RegulatorMode.LOW_POWER" class="add-link hide-from-toc">LOW_POWER</h3></td>
+            <td><code>256</code></td>
+            <td></td>
+        </tr>
+        <tr id="RegulatorMode.HIGH_PERFORMANCE">
+<td><h3 id="RegulatorMode.HIGH_PERFORMANCE" class="add-link hide-from-toc">HIGH_PERFORMANCE</h3></td>
+            <td><code>512</code></td>
+            <td></td>
+        </tr>
+</table>
 
 
 ## **TABLES**
@@ -246,11 +302,52 @@ steps.</p>
         </tr>
 </table>
 
+### VregSetStateRequest  {#VregSetStateRequest data-text="VregSetStateRequest"}
+
+
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=36)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="VregSetStateRequest.step">
+<td><h3 id="VregSetStateRequest.step" class="add-link hide-from-toc">1</h3></td>
+            <td><code>step</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="VregSetStateRequest.enable">
+<td><h3 id="VregSetStateRequest.enable" class="add-link hide-from-toc">2</h3></td>
+            <td><code>enable</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="VregSetStateRequest.current_ua">
+<td><h3 id="VregSetStateRequest.current_ua" class="add-link hide-from-toc">3</h3></td>
+            <td><code>current_ua</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="VregSetStateRequest.mode">
+<td><h3 id="VregSetStateRequest.mode" class="add-link hide-from-toc">4</h3></td>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#RegulatorMode'>RegulatorMode</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 
 ## **UNIONS**
 
 ### Vreg_Disable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Vreg_Disable_Result data-text="Vreg_Disable_Result"}
-*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=35)*
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=55)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Vreg_Disable_Result.response">
@@ -272,7 +369,7 @@ steps.</p>
 </table>
 
 ### Vreg_Enable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Vreg_Enable_Result data-text="Vreg_Enable_Result"}
-*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=31)*
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=51)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Vreg_Enable_Result.response">
@@ -294,7 +391,7 @@ steps.</p>
 </table>
 
 ### Vreg_GetRegulatorParams_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Vreg_GetRegulatorParams_Result data-text="Vreg_GetRegulatorParams_Result"}
-*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=44)*
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=64)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Vreg_GetRegulatorParams_Result.response">
@@ -316,7 +413,7 @@ steps.</p>
 </table>
 
 ### Vreg_GetVoltageStep_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Vreg_GetVoltageStep_Result data-text="Vreg_GetVoltageStep_Result"}
-*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=19)*
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=29)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Vreg_GetVoltageStep_Result.response">
@@ -337,8 +434,30 @@ steps.</p>
         </tr>
 </table>
 
+### Vreg_SetState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Vreg_SetState_Result data-text="Vreg_SetState_Result"}
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=41)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Vreg_SetState_Result.response">
+<td><h3 id="Vreg_SetState_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Vreg_SetState_Response'>Vreg_SetState_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Vreg_SetState_Result.err">
+<td><h3 id="Vreg_SetState_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Vreg_SetVoltageStep_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Vreg_SetVoltageStep_Result data-text="Vreg_SetVoltageStep_Result"}
-*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=16)*
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=26)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Vreg_SetVoltageStep_Result.response">
@@ -366,11 +485,11 @@ steps.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=56)*
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=76)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="vreg">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=57">vreg</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=77">vreg</a></td>
             <td>
                 <code>fuchsia.hardware.vreg/Vreg</code>
             </td>
