@@ -229,6 +229,14 @@ The standard (default) level is `Minimal`. It is the level that should be used b
     <td>A FVM volume.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/GlobalPlatformTee">GlobalPlatformTee</a></td>
+    <td>Configuration of platform-provided TEE stack.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/GlobalPlatformTeeClient">GlobalPlatformTeeClient</a></td>
+    <td>A configuration for a component which depends on TEE-based protocols. Examples include components which implement DRM, or authentication services.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/GraphicsConfig">GraphicsConfig</a></td>
     <td>Platform configuration options for the graphics are.</td>
 </tr>
@@ -459,6 +467,10 @@ This also includes configuration for those packages:
 <code>json5 session: &#123; url: "fuchsia-pkg://fuchsia.com/my_session#meta/my_session.cm", initial_element: &#123; collection: "elements", url: "fuchsia-pkg://fuchsia.com/my_component#meta/my_component.cm" view_id_annotation: "my_component" &#125; &#125; <code></td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/ProprietaryTee">ProprietaryTee</a></td>
+    <td>Configuration of TEE stack with product-provided components that use custom proprietary TEE protocols.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/RecoveryConfig">RecoveryConfig</a></td>
     <td>Platform configuration options for recovery.</td>
 </tr>
@@ -515,8 +527,10 @@ If set, this field specifies the name of the volume which the main Starnix compo
     <td>Platform configuration options for system sounds</td>
 </tr>
 <tr>
-    <td><a href="/reference/assembly/TeeClient">TeeClient</a></td>
-    <td>A configuration for a component which depends on TEE-based protocols. Examples include components which implement DRM, or authentication services.</td>
+    <td><a href="/reference/assembly/Tee">Tee</a></td>
+    <td>Failed to generate docs for complex Tee enum: b/332348955
+
+Configuration strategy for TEE.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/TeeClientConfigData">TeeClientConfigData</a></td>

@@ -1,4 +1,4 @@
-# TeeClient
+# GlobalPlatformTeeClient
 
 A configuration for a component which depends on TEE-based protocols. Examples include components which implement DRM, or authentication services.
 

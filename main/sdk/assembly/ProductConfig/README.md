@@ -13,7 +13,15 @@ The Product-provided configuration details.
         <tr id="tee_clients">
             <td><code>tee_clients</code></td>
             <td><code>vector</code></td>
-            <td>Components which depend on trusted applications running in the TEE.</td>
+            <td>Components which depend on trusted applications running in the TEE.
+
+*NOTE*: This configuration parameter is deprecated. Use `tee = Tee::GlobalPlatform(tee_clients)` instead.</td>
+            <td></td>
+        </tr>
+        <tr id="tee">
+            <td><code>tee</code></td>
+            <td><code><a class='link' href="../Tee">Tee</code></td>
+            <td>Configuration strategy for TEE.</td>
             <td></td>
         </tr>
         <tr id="session">
