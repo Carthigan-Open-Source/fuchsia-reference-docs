@@ -24,5 +24,5 @@ Loads a particular version of the Fuchsia IDK.
 
 This repository rule depends on the following environment variables:
 
-* `LOCAL_FUCHSIA_PLATFORM_BUILD`
+* `LOCAL_FUCHSIA_SDK_DIRECTORY`
 
