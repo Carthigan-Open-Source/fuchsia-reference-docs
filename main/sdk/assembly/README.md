@@ -187,7 +187,7 @@ Platform configuration options for the component id index which describes consis
     <td>Options for features that may either be forced on, forced off, or allowed to be either on or off. Features default to disabled.</td>
 </tr>
 <tr>
-    <td><a href="/reference/assembly/FeatureSupportLevel">FeatureSupportLevel</a></td>
+    <td><a href="/reference/assembly/FeatureSetLevel">FeatureSetLevel</a></td>
     <td>The platform's base service level.
 
 This is the basis for the contract with the product as to what the minimal set of services that are available in the platform will be.  Features can be enabled on top of this most-basic level, but some features will require a higher basic level of support.

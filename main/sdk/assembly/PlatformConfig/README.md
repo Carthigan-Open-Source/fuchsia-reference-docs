@@ -148,7 +148,7 @@ SetUI is added to the platform config on all Standard systems.</td>
         </tr>
         <tr id="feature_set_level">
             <td><code>feature_set_level</code></td>
-            <td><code><a class='link' href="../FeatureSupportLevel">FeatureSupportLevel</code></td>
+            <td><code><a class='link' href="../FeatureSetLevel">FeatureSetLevel</code></td>
             <td>The minimum service-level that the platform will provide, or the main set of platform features that are necessary (or desired) by the product.
 
 This is the most-significant determination of the availability of major subsystems.</td>
@@ -199,7 +199,7 @@ NOTE: This is not for use by products! It's for testing assembly itself.</td>
 
 https://fuchsia.dev/fuchsia-src/contribute/governance/rfcs/0115_build_types
 
-After the FeatureSupportLevel, this is the next most-influential determinant of the makeup of the platform.  It selects platform components and configuration, and is used to disallow various platform configuration settings when producing Userdebug and User images.</td>
+After the FeatureSetLevel, this is the next most-influential determinant of the makeup of the platform.  It selects platform components and configuration, and is used to disallow various platform configuration settings when producing Userdebug and User images.</td>
             <td></td>
         </tr>
         <tr id="bluetooth">

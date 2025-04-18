@@ -1,4 +1,4 @@
-# FeatureSupportLevel
+# FeatureSetLevel
 
 The platform's base service level.
 
