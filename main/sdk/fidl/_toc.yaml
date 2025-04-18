@@ -278,9 +278,6 @@ toc:
   - title: fuchsia.hardware.power.statecontrol
     path: /reference/fidl/fuchsia.hardware.power.statecontrol
     version_added: "7"
-  - title: fuchsia.hardware.powerlevel
-    path: /reference/fidl/fuchsia.hardware.powerlevel
-    version_added: "HEAD"
   - title: fuchsia.hardware.pty
     path: /reference/fidl/fuchsia.hardware.pty
     version_added: "11"
