@@ -23,6 +23,9 @@ The standard (default) level is `Minimal`. It is the level that should be used b
         <tr id="&quot;standard&quot;">
             <td><code>&quot;standard&quot;</code></td>
         </tr>
+        <tr id="&quot;test_kernel_only&quot;">
+            <td><code>&quot;test_kernel_only&quot;</code></td>
+        </tr>
         <tr id="&quot;test_no_platform&quot;">
             <td><code>&quot;test_no_platform&quot;</code></td>
         </tr>
