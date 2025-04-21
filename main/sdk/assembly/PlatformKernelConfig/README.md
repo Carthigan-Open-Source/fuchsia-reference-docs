@@ -16,6 +16,12 @@ Platform configuration options for the kernel area.
             <td>What should happen if the device runs out-of-memory.</td>
             <td></td>
         </tr>
+        <tr id="oom">
+            <td><code>oom</code></td>
+            <td><code><a class='link' href="../OomConfig">OomConfig</code></td>
+            <td></td>
+            <td></td>
+        </tr>
         <tr id="memory_reclamation_strategy">
             <td><code>memory_reclamation_strategy</code></td>
             <td><code><a class='link' href="../MemoryReclamationStrategy">MemoryReclamationStrategy</code></td>

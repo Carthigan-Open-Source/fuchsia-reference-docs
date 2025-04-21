@@ -349,6 +349,10 @@ What should happen if the device runs out-of-memory.</td>
     <td>The reboot timeout if the device runs out-of-memory.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/OomConfig">OomConfig</a></td>
+    <td>no description</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/OtaConfigs">OtaConfigs</a></td>
     <td>Configuration for the Omaha Client</td>
 </tr>
