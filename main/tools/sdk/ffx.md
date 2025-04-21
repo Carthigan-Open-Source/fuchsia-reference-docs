@@ -12237,7 +12237,7 @@ edit the metadata of an existing package archive (<archive>), placing the result
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx package archive edit -a <archive> [--package-name <package-name>] -o <output>
+Usage:  ffx package archive edit -a <archive> [--package-name <package-name>] [--unsafe-override-abi-revision <unsafe-override-abi-revision>] -o <output>
 
 ```
 
@@ -12246,6 +12246,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-a, --archive</nobr> | package archive
 | <nobr>--package-name</nobr> | if specified, change the name of the package (i.e., what appears in meta/package) to <package_name>.
+| <nobr>--unsafe-override-abi-revision</nobr> | if specified, replace the ABI revision in the package. Do not do this unless you're certain you know what you're doing!
 | <nobr>-o, --output</nobr> | the name of the resulting archive. Can be the same as <archive> to overwrite <archive>
 
 
