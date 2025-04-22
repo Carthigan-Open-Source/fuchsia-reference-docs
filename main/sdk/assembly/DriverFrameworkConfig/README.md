@@ -4,12 +4,6 @@ Platform configuration options for driver framework support.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="use_rust_driver_host">
-            <td><code>use_rust_driver_host</code></td>
-            <td><code>bool</code></td>
-            <td>Whether to use the rust driver host or to use the c++ one instead. If unspecified, this will default to `true`.</td>
-            <td></td>
-        </tr>
         <tr id="test_fuzzing_config">
             <td><code>test_fuzzing_config</code></td>
             <td><code><a class='link' href="../TestFuzzingConfig">TestFuzzingConfig</code></td>
