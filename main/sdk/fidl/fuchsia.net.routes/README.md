@@ -1135,6 +1135,7 @@ corresponding properties.</p>
                 <code><a class='link' href='#BaseMatcher'>BaseMatcher</a></code>
             </td>
             <td><p>The rest of the matcher that is common between IP versions.</p>
+<p>Interpreted as an empty table if absent.</p>
 </td>
         </tr>
 </table>
@@ -1165,7 +1166,8 @@ corresponding properties.</p>
             <td>
                 <code><a class='link' href='#BaseMatcher'>BaseMatcher</a></code>
             </td>
-            <td><p>The rest of the matchers that is common between IP versions.</p>
+            <td><p>The rest of the matcher that is common between IP versions.</p>
+<p>Interpreted as an empty table if absent.</p>
 </td>
         </tr>
 </table>
