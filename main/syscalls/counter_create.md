@@ -45,7 +45,7 @@ Caller job policy must allow `ZX_POL_NEW_COUNTER`.
 
 ## Return value
 
-`zx_counter_create()` returns `ZX_OK` and a valid event handle (via *out*) on
+`zx_counter_create()` returns `ZX_OK` and a valid counter handle (via *out*) on
 success.
 
 On failure, an error value is returned.

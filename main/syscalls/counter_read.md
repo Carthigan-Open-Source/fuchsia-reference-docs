@@ -20,7 +20,7 @@ Read the value of a counter.
 ```c
 #include <zircon/syscalls.h>
 
-zx_status_t zx_event_read(zx_handle_t handle, int64_t* value);
+zx_status_t zx_counter_read(zx_handle_t handle, int64_t* value);
 ```
 
 ## Description

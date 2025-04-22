@@ -20,7 +20,7 @@ Write a value to a counter.
 ```c
 #include <zircon/syscalls.h>
 
-zx_status_t zx_event_write(zx_handle_t handle, int64_t value);
+zx_status_t zx_counter_write(zx_handle_t handle, int64_t value);
 ```
 
 ## Description
