@@ -884,7 +884,7 @@ acknowledge packets.</p>
 </table>
 
 ## Vendor {#Vendor}
-*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=55)*
+*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=67)*
 <p>The BtVendor protocol may be implemented by vendor drivers to support feature interrogation
 and vendor command encoding.</p>
 
@@ -1216,7 +1216,7 @@ The zircon channel is closed in the event of an error.</p>
 </table>
 
 ### Vendor_EncodeCommand_Response  {#Vendor_EncodeCommand_Response data-text="Vendor_EncodeCommand_Response"}
-*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=63)*
+*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=75)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1231,7 +1231,7 @@ The zircon channel is closed in the event of an error.</p>
 </table>
 
 ### Vendor_OpenHciTransport_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Vendor_OpenHciTransport_Response data-text="Vendor_OpenHciTransport_Response"}
-*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=78)*
+*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=90)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1246,7 +1246,7 @@ The zircon channel is closed in the event of an error.</p>
 </table>
 
 ### Vendor_OpenHci_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Vendor_OpenHci_Response data-text="Vendor_OpenHci_Response"}
-*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=71)*
+*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=83)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1261,7 +1261,7 @@ The zircon channel is closed in the event of an error.</p>
 </table>
 
 ### Vendor_OpenSnoop_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Vendor_OpenSnoop_Response data-text="Vendor_OpenSnoop_Response"}
-*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=85)*
+*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=97)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1869,7 +1869,7 @@ Type: <code>uint8</code>
 ### VendorAclDirection [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VendorAclDirection data-text="VendorAclDirection"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=35)*
+*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=47)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1888,7 +1888,7 @@ Type: <code>uint8</code>
 ### VendorAclPriority [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VendorAclPriority data-text="VendorAclPriority"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=30)*
+*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=42)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1977,6 +1977,27 @@ The version should be detected using the LE Get Vendor Capabilities Command.</p>
                 <code>uint8</code>
             </td>
             <td></td>
+        </tr>
+</table>
+
+### AudioOffloadSettings  {#AudioOffloadSettings data-text="AudioOffloadSettings"}
+
+
+*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=23)*
+<p>Various settings for audio offload data paths, which vary by controller
+manufacturer and firmware version.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="AudioOffloadSettings.sco_offload_index">
+<td><h3 id="AudioOffloadSettings.sco_offload_index" class="add-link hide-from-toc">1</h3></td>
+            <td><code>sco_offload_index</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>The index to use when SCO OFFLOAD DataPath is requested.</p>
+</td>
         </tr>
 </table>
 
@@ -2394,7 +2415,7 @@ scannable advertising packets and scan response events.</p>
 ### VendorFeatures  {#VendorFeatures data-text="VendorFeatures"}
 
 
-*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=21)*
+*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=29)*
 <p>Table of features supported by the vendor.</p>
 
 <table>
@@ -2419,12 +2440,23 @@ If missing, the command is not supported.</p>
 If missing, Android Vendor Extensions are not supported.</p>
 </td>
         </tr>
+        <tr id="VendorFeatures.audio_offload_settings">
+<td><h3 id="VendorFeatures.audio_offload_settings" class="add-link hide-from-toc">3</h3></td>
+            <td><code>audio_offload_settings</code></td>
+            <td>
+                <code><a class='link' href='#AudioOffloadSettings'>AudioOffloadSettings</a></code>
+            </td>
+            <td><p>Specify some alternative settings for audio offload paths.
+If missing, use the reasonable defaults or configured settings.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### VendorSetAclPriorityParams  {#VendorSetAclPriorityParams data-text="VendorSetAclPriorityParams"}
 
 
-*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=40)*
+*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=52)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3114,7 +3146,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### VendorCommand [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#VendorCommand data-text="VendorCommand"}
-*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=49)*
+*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=61)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="VendorCommand.set_acl_priority">
@@ -3128,7 +3160,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Vendor_EncodeCommand_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Vendor_EncodeCommand_Result data-text="Vendor_EncodeCommand_Result"}
-*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=63)*
+*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=75)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Vendor_EncodeCommand_Result.response">
@@ -3158,7 +3190,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Vendor_GetFeatures_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Vendor_GetFeatures_Result data-text="Vendor_GetFeatures_Result"}
-*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=57)*
+*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=69)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Vendor_GetFeatures_Result.response">
@@ -3180,7 +3212,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Vendor_OpenHciTransport_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Vendor_OpenHciTransport_Result data-text="Vendor_OpenHciTransport_Result"}
-*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=78)*
+*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=90)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Vendor_OpenHciTransport_Result.response">
@@ -3210,7 +3242,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Vendor_OpenHci_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Vendor_OpenHci_Result data-text="Vendor_OpenHci_Result"}
-*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=71)*
+*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=83)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Vendor_OpenHci_Result.response">
@@ -3240,7 +3272,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Vendor_OpenSnoop_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Vendor_OpenSnoop_Result data-text="Vendor_OpenSnoop_Result"}
-*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=85)*
+*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=97)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Vendor_OpenSnoop_Result.response">
@@ -3438,11 +3470,11 @@ Update when adding new commands that might require a larger buffer.</p>
 </table>
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=91)*
+*Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=103)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="vendor">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=92">vendor</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=104">vendor</a></td>
             <td>
                 <code>fuchsia.hardware.bluetooth/Vendor</code>
             </td>
