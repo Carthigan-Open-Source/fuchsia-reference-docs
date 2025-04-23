@@ -184,7 +184,7 @@ Type: <code>uint32</code>
 Type: <code>uint8</code>
 
 *Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=81)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1138,7 +1138,7 @@ and migrate the platform to use it.</p>
 
 *Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=90)*
 <p>IEEE Std 802.11-2020 6.3.19.1.2</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>

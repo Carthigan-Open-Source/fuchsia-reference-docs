@@ -42,7 +42,7 @@ If the driver detects that it does not have a valid time to report, then it will
 <p>Set the RTC time.
 If the RTC time is not valid, the driver will return an <code>ZX_ERR_OUT_OF_RANGE</code> error.</p>
 <p>Deprecated, see b/382085965. Do not add new uses of this method, implement Set2() below.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span></div>
 
 
 
@@ -75,7 +75,7 @@ If the RTC time is not valid, the driver will return an <code>ZX_ERR_OUT_OF_RANG
 
 <p>Set the RTC time.
 If the RTC time is not valid, the driver will return an <code>ZX_ERR_OUT_OF_RANGE</code> error.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 

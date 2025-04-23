@@ -15,7 +15,7 @@ Type: <code>uint8</code>
 
 *Defined in [fuchsia.diagnostics.types/interest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.types/interest.fidl;l=21)*
 <p>The severity of a given record.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -64,7 +64,7 @@ Type: <code>uint8</code>
 
 
 *Defined in [fuchsia.diagnostics.types/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.types/component.fidl;l=41)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -82,7 +82,7 @@ Type: <code>uint8</code>
 
 
 *Defined in [fuchsia.diagnostics.types/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.types/component.fidl;l=21)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -110,7 +110,7 @@ Type: <code>uint8</code>
 *Defined in [fuchsia.diagnostics.types/interest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.types/interest.fidl;l=9)*
 <p>Interest expresses the scope of clients' desired diagnostics data,
 e.g. for filtering messages or controlling their generation.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -132,7 +132,7 @@ above this severity.</p>
 
 ### Task [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Task data-text="Task"}
 *Defined in [fuchsia.diagnostics.types/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.types/component.fidl;l=11)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Task.job">

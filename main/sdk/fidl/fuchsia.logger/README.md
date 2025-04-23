@@ -17,7 +17,7 @@
 
 <p>Dumps all cached logs by calling LogMany() followed by Done() on <code>log_listener</code>.
 A null <code>options</code> indicates no filtering is requested.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span></div>
 
 
 
@@ -71,7 +71,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 <p>Listens to new log entries by calling Log() on <code>log_listener</code>.
 A null <code>options</code> indicates no filtering is requested.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span></div>
 
 
 
@@ -224,7 +224,7 @@ conveyed, clients should emit messages based on their default
 e.g. compile time configuration. Each client may only poll this once at a time.
 Invoking WaitForInterestChange a second time before the first call returns will
 result in an error being returned.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 

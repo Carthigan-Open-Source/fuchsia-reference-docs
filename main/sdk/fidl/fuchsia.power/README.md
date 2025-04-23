@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.power
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 ## **PROTOCOLS**
@@ -25,7 +25,7 @@ apply, it can download the update, and schedule a collaborative reboot.
 Later, when the product identifies that it is an appropriate time for the
 device to reboot (say, after it's observed a sufficient period of user
 inactivity), it can initate the collaborative reboot.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 ### PerformPendingReboot {#CollaborativeRebootInitiator.PerformPendingReboot}

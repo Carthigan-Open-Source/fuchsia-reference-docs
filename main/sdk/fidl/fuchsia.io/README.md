@@ -245,7 +245,7 @@ on the successfully created node.</p>
 ### DeprecatedClone {#Directory.DeprecatedClone}
 
 <p>DEPRECATED - Use <code>fuchsia.unknown/Cloneable.Clone</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 27</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -271,7 +271,7 @@ on the successfully created node.</p>
 ### DeprecatedGetFlags {#Directory.DeprecatedGetFlags}
 
 <p>[DEPRECATED - Use new GetFlags method instead.]</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -301,7 +301,7 @@ on the successfully created node.</p>
 ### DeprecatedOpen {#Directory.DeprecatedOpen}
 
 <p>DEPRECATED - Use <code>fuchsia.io/Directory.Open</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -339,7 +339,7 @@ on the successfully created node.</p>
 ### DeprecatedSetFlags {#Directory.DeprecatedSetFlags}
 
 <p>[DEPRECATED - Use new SetFlags method instead.]</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -511,7 +511,7 @@ specified with the <code>fuchsia.io/Directory.Open</code> request used to create
 <li><code>Flags.PROTOCOL_*</code>: Only the protocol of the connection will be present.</li>
 <li><code>Flags.FLAG_*</code>: Only applies when opening the resource, not part of the connection.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -704,7 +704,7 @@ epitaph sent on the <code>object</code> channel.</p>
 <li><code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid</li>
 <li>See <a class='link' href='#Flags'>Flags</a> for other errors which may be communicated based on <code>flags</code></li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -1069,7 +1069,7 @@ clear append mode.</p>
 <li><code>ZX_ERR_NOT_SUPPORTED</code>: The object does not support this feature or the specified flags.</li>
 <li><code>ZX_ERR_INVALID_ARGS</code>: <code>flags</code> other than <code>Flags.FILE_APPEND</code> were specified.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -1471,7 +1471,7 @@ status.</p>
 ### DeprecatedClone {#File.DeprecatedClone}
 
 <p>DEPRECATED - Use <code>fuchsia.unknown/Cloneable.Clone</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 27</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -1497,7 +1497,7 @@ status.</p>
 ### DeprecatedGetFlags {#File.DeprecatedGetFlags}
 
 <p>[DEPRECATED - Use new GetFlags method instead.]</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -1527,7 +1527,7 @@ status.</p>
 ### DeprecatedSetFlags {#File.DeprecatedSetFlags}
 
 <p>[DEPRECATED - Use new SetFlags method instead.]</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -1815,7 +1815,7 @@ specified with the <code>fuchsia.io/Directory.Open</code> request used to create
 <li><code>Flags.PROTOCOL_*</code>: Only the protocol of the connection will be present.</li>
 <li><code>Flags.FLAG_*</code>: Only applies when opening the resource, not part of the connection.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -2329,7 +2329,7 @@ clear append mode.</p>
 <li><code>ZX_ERR_NOT_SUPPORTED</code>: The object does not support this feature or the specified flags.</li>
 <li><code>ZX_ERR_INVALID_ARGS</code>: <code>flags</code> other than <code>Flags.FILE_APPEND</code> were specified.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -2650,7 +2650,7 @@ status.</p>
 ### DeprecatedClone {#Node.DeprecatedClone}
 
 <p>DEPRECATED - Use <code>fuchsia.unknown/Cloneable.Clone</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 27</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -2676,7 +2676,7 @@ status.</p>
 ### DeprecatedGetFlags {#Node.DeprecatedGetFlags}
 
 <p>[DEPRECATED - Use new GetFlags method instead.]</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -2706,7 +2706,7 @@ status.</p>
 ### DeprecatedSetFlags {#Node.DeprecatedSetFlags}
 
 <p>[DEPRECATED - Use new SetFlags method instead.]</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -2878,7 +2878,7 @@ specified with the <code>fuchsia.io/Directory.Open</code> request used to create
 <li><code>Flags.PROTOCOL_*</code>: Only the protocol of the connection will be present.</li>
 <li><code>Flags.FLAG_*</code>: Only applies when opening the resource, not part of the connection.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -3159,7 +3159,7 @@ clear append mode.</p>
 <li><code>ZX_ERR_NOT_SUPPORTED</code>: The object does not support this feature or the specified flags.</li>
 <li><code>ZX_ERR_INVALID_ARGS</code>: <code>flags</code> other than <code>Flags.FILE_APPEND</code> were specified.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -3361,7 +3361,7 @@ status.</p>
 ### DeprecatedClone {#Symlink.DeprecatedClone}
 
 <p>DEPRECATED - Use <code>fuchsia.unknown/Cloneable.Clone</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 27</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -3387,7 +3387,7 @@ status.</p>
 ### DeprecatedGetFlags {#Symlink.DeprecatedGetFlags}
 
 <p>[DEPRECATED - Use new GetFlags method instead.]</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -3417,7 +3417,7 @@ status.</p>
 ### DeprecatedSetFlags {#Symlink.DeprecatedSetFlags}
 
 <p>[DEPRECATED - Use new SetFlags method instead.]</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -3611,7 +3611,7 @@ specified with the <code>fuchsia.io/Directory.Open</code> request used to create
 <li><code>Flags.PROTOCOL_*</code>: Only the protocol of the connection will be present.</li>
 <li><code>Flags.FLAG_*</code>: Only applies when opening the resource, not part of the connection.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -3945,7 +3945,7 @@ clear append mode.</p>
 <li><code>ZX_ERR_NOT_SUPPORTED</code>: The object does not support this feature or the specified flags.</li>
 <li><code>ZX_ERR_INVALID_ARGS</code>: <code>flags</code> other than <code>Flags.FILE_APPEND</code> were specified.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -5193,7 +5193,7 @@ The only filesystem to support this at the time of writing is Fxfs.</p>
 
 *Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=12)*
 <p>Information that describes the target node.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -5912,7 +5912,7 @@ into a vmo buffer.</p>
                 <code><a class='link' href='#NodeInfo'>NodeInfo</a></code>
             </td>
             <td><p>The <a class='link' href='#Node'>Node</a> protocol was negotiated for this connection.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
         <tr id="Representation.directory">
@@ -6932,7 +6932,7 @@ This capacity is currently set somewhat arbitrarily.</p>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>The maximum length, in bytes, of a single filesystem component.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span> <span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span> <span class="fidl-attribute fidl-version">Deprecated: 27</span></div>
 </td>
         </tr>
         <tr id="MAX_FS_NAME_BUFFER">

@@ -154,7 +154,7 @@ This call will be responded to before the protocol is closed on the server side.
 *Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=189)*
 <p>Represents a service which is registered by this profile. Closing this protocol will remove the
 service registration.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 27</span></div>
 
 
 ### Connected {#ConnectionReceiver.Connected}
@@ -208,7 +208,7 @@ It is expected that this protocol will be subsequently closed after issuing this
 *Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=209)*
 <p>Represents a service which is registered by this profile. Closing this protocol will remove the
 service registration.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 ### Connected {#ConnectionReceiver2.Connected}
@@ -1575,7 +1575,7 @@ Required.</p>
             </td>
             <td><p>Receives connections made to the advertised services.
 Either <code>receiver</code> or <code>connection_receiver</code> is required.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 27</span></div>
 </td>
         </tr>
         <tr id="ProfileAdvertiseRequest.parameters">
@@ -1596,7 +1596,7 @@ Optional. See <code>ChannelParameters</code> for defaults.</p>
             </td>
             <td><p>Receives connections made to the advertised services.
 Either <code>receiver</code> or <code>connection_receiver</code> is required.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
 </table>

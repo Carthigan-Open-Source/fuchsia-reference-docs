@@ -193,7 +193,7 @@ operation is only valid when operating in the Central role for a connection.</p>
 be removed and disconnected.</p>
 <p>On failure, returns an error code, see <code>CreateCigError</code>. On success, returns a unique
 id allocated by the host.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -652,7 +652,7 @@ Returns ZX_ERR_INTERNAL for all other failures.</p>
 
 ## ConnectedIsochronousGroup {#ConnectedIsochronousGroup}
 *Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=272)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 ### EstablishStreams {#ConnectedIsochronousGroup.EstablishStreams}
@@ -912,7 +912,7 @@ controller's supported range.</p>
 
 <p>Send data to an established ISO stream (host =&gt; controller).</p>
 <p>Returns ZX_ERR_INTERNAL for any errors encountered.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -1794,7 +1794,7 @@ Type: <code>uint32</code>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=91)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1814,7 +1814,7 @@ Type: <code>uint32</code>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=97)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1834,7 +1834,7 @@ Type: <code>uint32</code>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=170)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1864,7 +1864,7 @@ for one or more CISes are invalid.</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=184)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -2323,7 +2323,7 @@ range of PSM values.</p>
 
 
 *Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=103)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2473,7 +2473,7 @@ Peripheral to the Central.</p>
 
 
 *Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=159)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2503,7 +2503,7 @@ Required.</p>
 
 
 *Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=135)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3557,7 +3557,7 @@ and not supported.</p>
                 <td><code>uint16</code></td>
             <td><p>An ISO data packet can be no larger than the maximum 12-bit unsigned integer.
 See Bluetooth Core Spec Version 6.0 | Vol 4, Part E, Section 5.4.5</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
         <tr id="MAX_MANUFACTURER_DATA_LENGTH">
@@ -3584,7 +3584,7 @@ See Bluetooth Core Spec Version 6.0 | Vol 4, Part E, Section 5.4.5</p>
                 <td><code>uint8</code></td>
             <td><p>The maximum number of connected isochronous streams that can be added to
 a connected isochronous group.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
         <tr id="MAX_URI_LENGTH">

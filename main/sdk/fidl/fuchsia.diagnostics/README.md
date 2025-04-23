@@ -204,7 +204,7 @@ request, its previous interest request will be undone.</p>
 <p>When the connection to <code>LogSettings</code> is finished, the interests are
 undone, unless persist is set to true. Each matched component minimum
 interest is updated with the new minimum interest in the set.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -238,7 +238,7 @@ request, its previous interest request will be undone.</p>
 <p>When the connection to <code>LogSettings</code> is finished, the interests are
 undone. Each matched component minimum interest is updated with the
 new minimum interest in the set.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 12</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span>  <span class="fidl-attribute fidl-version">Added: 12</span></div>
 
 
 
@@ -333,7 +333,7 @@ passed:</p>
 
 ### LogInterestSelector  {#LogInterestSelector data-text="LogInterestSelector"}
 *Defined in [fuchsia.diagnostics/log_settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_settings.fidl;l=23)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -511,7 +511,7 @@ Type: <code>uint8</code>
 
 *Defined in [fuchsia.diagnostics/severity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/severity.fidl;l=17)*
 <p>The severity of a given record.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -633,7 +633,7 @@ the current selector.</p>
 *Defined in [fuchsia.diagnostics/interest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/interest.fidl;l=9)*
 <p>Interest expresses the scope of clients' desired diagnostics data,
 e.g. for filtering messages or controlling their generation.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1031,7 +1031,7 @@ The VMO will contain up to 1mb of diagnostics data.</p>
             </td>
             <td><p>A diagnostics schema encoded as text.
 The VMO will contain up to 1mb of diagnostics data.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span></div>
 </td>
         </tr>
         <tr id="FormattedContent.cbor">
@@ -1255,7 +1255,7 @@ canonical selectors we've ecountered.</p>
                     <code>1024</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
         <tr id="MONIKER_ARG_NAME">

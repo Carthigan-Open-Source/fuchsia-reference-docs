@@ -277,7 +277,7 @@ values must be the same type.</p>
 ### BindRule2  {#BindRule2 data-text="BindRule2"}
 *Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=30)*
 <p>Represents a bind rule in a parent specification.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -477,7 +477,7 @@ Keys must be unique and string-based.</p>
 *Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=58)*
 <p>Specification for a node that parents the composite node created from the
 composite node specification.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -608,7 +608,7 @@ created composite node spec.</p>
 <td><h3 id="CompositeNodeSpecError.DUPLICATE_PARENTS" class="add-link hide-from-toc">DUPLICATE_PARENTS</h3></td>
             <td><code>5</code></td>
             <td><p>The <code>parents</code> and <code>parents2</code> fields were both specified.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
 </table>
@@ -966,7 +966,7 @@ the primary node.</p>
             </td>
             <td><p>The nodes in the composite node spec. Must not be empty. The first node is
 the primary node.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
 </table>
@@ -1506,7 +1506,7 @@ a driver host.</p>
             </td>
             <td><p>Module name that provided the symbol.
 Will not be provided when the symbol originates from the primary parent.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
 </table>
@@ -1800,7 +1800,7 @@ Will not be provided when the symbol originates from the primary parent.</p>
                     <code>128</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
         <tr id="MAX_NAMESPACE_COUNT">

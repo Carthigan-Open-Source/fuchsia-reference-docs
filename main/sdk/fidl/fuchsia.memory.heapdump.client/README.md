@@ -468,7 +468,7 @@ the size field of the corresponding Allocation.</p>
                 <code>uint64</code>
             </td>
             <td><p>The address of the memory region relative to the file's load address.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
         <tr id="ExecutableRegion.name">
@@ -478,7 +478,7 @@ the size field of the corresponding Allocation.</p>
                 <code>string</code>
             </td>
             <td><p>Description of the memory region (e.g. ELF soname or VMO name).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
 </table>

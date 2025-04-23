@@ -1095,7 +1095,7 @@ parse the |reason| field.</p>
             </td>
             <td><p>The runtime of the device before it rebooted. This is the amount of time since boot
 excluding any time spent in suspend-to-idle.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
 </table>

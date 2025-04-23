@@ -151,7 +151,7 @@ driver will not respond to subsequent <code>WatchTopology</code> calls from that
 signal-processing topology changes, which occurs as a result of a <code>SetTopology</code> call.
 The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
 method is called again while there is already a pending <code>WatchTopology</code> for this client.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -382,7 +382,7 @@ driver will not respond to subsequent <code>WatchTopology</code> calls from that
 signal-processing topology changes, which occurs as a result of a <code>SetTopology</code> call.
 The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
 method is called again while there is already a pending <code>WatchTopology</code> for this client.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -1246,7 +1246,7 @@ the latency can't be set by a client, it can only provided by the server in a
             </td>
             <td><p>If included, an opaque object of octets for exchanging vendor specific information.</p>
 <p>Optional.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
         <tr id="ElementState.started">
@@ -1771,7 +1771,7 @@ Invalid if included for any other element type.</p>
             <td><p>If included, an opaque object of octets for exchanging vendor specific information.
 This can send vendor-specific data to any element, not just the VendorSpecific type.</p>
 <p>Optional.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
         <tr id="SettableElementState.started">
@@ -2302,7 +2302,7 @@ to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
                     <code>4096</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
         <tr id="MAX_COUNT_DYNAMICS_BANDS">

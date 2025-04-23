@@ -66,7 +66,7 @@ composites are left.</p>
 
 ## DriverHostInfoIterator {#DriverHostInfoIterator}
 *Defined in [fuchsia.driver.development/iterators.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/iterators.fidl;l=39)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 ### GetNext {#DriverHostInfoIterator.GetNext}
@@ -314,7 +314,7 @@ that there are no specs with that name.</p>
 ### GetDriverHostInfo {#Manager.GetDriverHostInfo}
 
 <p>Returns a list of all driver hosts that are known to the system.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -409,7 +409,7 @@ or that the node has more than the maximum number of properties (PROPERTIES_MAX)
 spec is rematched with possibly another driver, or none if the only matching driver is
 disabled, and any active nodes created from this spec are removed and re-bound.</p>
 <p>Returns the number of affected composite nodes.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -725,7 +725,7 @@ Releasing this will reset the operation.</p>
 
 *Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=98)*
 <p>Contains information for a dispatcher.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -772,7 +772,7 @@ Releasing this will reset the operation.</p>
 
 *Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=114)*
 <p>Contains information for a driver host.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -990,7 +990,7 @@ start, and the node is no longer running its driver instance.</p>
 
 *Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=85)*
 <p>Contains information for a thread.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>

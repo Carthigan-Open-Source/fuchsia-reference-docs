@@ -176,7 +176,7 @@ server while holding this token. Additionally, this means the first call
 <a class='link' href='#RegisterSuspendBlockerError.INVALID_ARGS'>RegisterSuspendBlockerError.INVALID_ARGS</a> is returned.</p>
 <p>If an error occurs while registering <code>suspend_blocker</code>, it will be
 dropped, closing the channel.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -442,7 +442,7 @@ return <a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/
 *Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=177)*
 <p>An entity that blocks suspend until it handles transitions across hardware
 platform suspend and resume.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 ### AfterResume {#SuspendBlocker.AfterResume}
@@ -751,7 +751,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=167)*
 <p>Error codes for responses from <code>RegisterSuspendBlocker</code> in
 <a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#ActivityGovernor'>ActivityGovernor</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

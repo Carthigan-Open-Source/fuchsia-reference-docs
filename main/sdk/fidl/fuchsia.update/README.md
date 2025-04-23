@@ -240,7 +240,7 @@ update was pending reboot.</li>
 </ul>
 <p>Deprecated: Replaced by
 <code>fuchsia.power/CollaborativeRebootInitiator.PerformPendingReboot</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 27</span></div>
 
 
 

@@ -1,9 +1,9 @@
 toc:
 - versioning:
     library_name: fidl
-    versions: ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "20", "22", "23", "25", "26", "HEAD"]
+    versions: ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "20", "22", "23", "25", "26", "27", "HEAD"]
     selector_label: API Level
-    default_version: "26"
+    default_version: "27"
 - title: Overview
   path: /reference/fidl/README.md
 - title: API
@@ -181,7 +181,7 @@ toc:
     version_added: "7"
   - title: fuchsia.fdomain
     path: /reference/fidl/fuchsia.fdomain
-    version_added: "NEXT"
+    version_added: "27"
   - title: fuchsia.feedback
     path: /reference/fidl/fuchsia.feedback
     version_added: "7"
@@ -508,7 +508,7 @@ toc:
     version_added: "11"
   - title: fuchsia.power
     path: /reference/fidl/fuchsia.power
-    version_added: "NEXT"
+    version_added: "27"
   - title: fuchsia.power.broker
     path: /reference/fidl/fuchsia.power.broker
     version_added: "HEAD"

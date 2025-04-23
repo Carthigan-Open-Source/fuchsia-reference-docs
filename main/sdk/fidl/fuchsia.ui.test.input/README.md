@@ -44,7 +44,7 @@ reports received.</p>
 ### SimulateKeyPress {#Keyboard.SimulateKeyPress}
 
 <p>Simulate one key press includes down and up event.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -1603,7 +1603,7 @@ registration.</p>
 Per step delay = duration / ( move_event_count + 1).
 DOWN - wait per step delay - CHANGE_1 - wait per step delay - ... -
 CHANGE_n - wait per step delay - UP.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
 </table>

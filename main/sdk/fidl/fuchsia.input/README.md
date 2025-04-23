@@ -789,7 +789,7 @@ Assistant Key.</p>
 <td><h3 id="Key.SLEEP" class="add-link hide-from-toc">SLEEP</h3></td>
             <td><code>4294901763</code></td>
             <td><p>Sleep Button.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
         <tr id="Key.UNKNOWN_0055">

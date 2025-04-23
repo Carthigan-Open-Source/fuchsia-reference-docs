@@ -210,7 +210,7 @@ the DriverTestRealm.</p>
 
 ### DriverLog  {#DriverLog data-text="DriverLog"}
 *Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=28)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -649,7 +649,7 @@ Default: empty</p>
                 <code>handle&lt;vmo&gt;</code>
             </td>
             <td><p>Devicetree blob that should be handed to the board driver.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
         <tr id="RealmArgs.platform_vid">
@@ -659,7 +659,7 @@ Default: empty</p>
                 <code>uint32</code>
             </td>
             <td><p>Platform Vendor ID which should be specified to the platform bus driver.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
         <tr id="RealmArgs.platform_pid">
@@ -669,7 +669,7 @@ Default: empty</p>
                 <code>uint32</code>
             </td>
             <td><p>Platform ID which should be specified to the platform bus driver.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
 </table>

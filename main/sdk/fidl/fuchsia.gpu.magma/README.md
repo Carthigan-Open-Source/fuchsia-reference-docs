@@ -723,7 +723,7 @@ EnablePerformanceCounterAccess before calling this method.</p>
 <p>Submits a series of commands for execution on the hardware without using a command buffer.
 <code>semaphores</code> must refer to events that have been imported, and will be signaled after
 the commands are completed.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span></div>
 
 
 
@@ -2076,7 +2076,7 @@ the hardware being in protected mode for part of the time.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The batch size used to send multiple immediate commands in a single message.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span></div>
 </td>
         </tr>
         <tr id="MAX_INLINE_COMMANDS_DATA_SIZE">
