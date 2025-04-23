@@ -2882,6 +2882,17 @@ drivers_documentation:
   short_description: Logging test driver
   supported_system_configurations: []
 - areas:
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-fastboot-function
+  path: //src/firmware/drivers/usb-fastboot-function
+  short_description: USB Fastboot
+  supported_system_configurations: []
+- areas:
   - Display
   families: []
   manufacturer: AMLogic
