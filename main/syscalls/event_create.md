@@ -26,8 +26,8 @@ zx_status_t zx_event_create(uint32_t options, zx_handle_t* out);
 ## Description
 
 `zx_event_create()` creates an event, which is an object that is signalable. That
-is, its `ZX_USER_SIGNAL_n` (where *n* is 0 through 7) signals can be
-manipulated using [`zx_object_signal()`].
+is, the signals `ZX_EVENT_SIGNALED` and `ZX_USER_SIGNAL_n` (where *n* is 0 through
+7) can be manipulated using [`zx_object_signal()`].
 
 The newly-created handle will have the [basic
 rights](/docs/concepts/kernel/rights.md#zx_rights_basic) plus `ZX_RIGHT_SIGNAL`.
