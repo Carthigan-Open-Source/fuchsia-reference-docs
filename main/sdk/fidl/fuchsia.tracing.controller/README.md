@@ -351,7 +351,7 @@ to the READY state.</p>
 ### StartError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StartError data-text="StartError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=179)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=195)*
 <p>Error codes from Start operations.</p>
 
 <table>
@@ -385,7 +385,7 @@ Type: <code>uint32</code>
 ### StopError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StopError data-text="StopError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=191)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=207)*
 <p>Error codes from Stop operations.</p>
 
 <table>
@@ -416,7 +416,7 @@ Type: <code>uint32</code>
 ### FxtVersion  {#FxtVersion data-text="FxtVersion"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=244)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=260)*
 <p>Version of trace record format.</p>
 <p>Default to the latest available version, which is currently 0.1.</p>
 <p>More information about the format of trace records can be found here:
@@ -447,7 +447,7 @@ https://fuchsia.dev/fuchsia-src/reference/tracing/trace-format</p>
 ### ProviderInfo  {#ProviderInfo data-text="ProviderInfo"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=227)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=243)*
 <p>Result of <code>GetProviders</code>.</p>
 
 <table>
@@ -517,7 +517,7 @@ https://fuchsia.dev/fuchsia-src/reference/tracing/trace-format</p>
 ### ProviderStats  {#ProviderStats data-text="ProviderStats"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=163)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=179)*
 <p>Statistics data per provider collected over the course of the tracing session</p>
 
 <table>
@@ -583,7 +583,7 @@ https://fuchsia.dev/fuchsia-src/reference/tracing/trace-format</p>
 ### StartOptions  {#StartOptions data-text="StartOptions"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=201)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=217)*
 <p>Additional options to control trace data collection.</p>
 
 <table>
@@ -618,7 +618,7 @@ limit then the extra categories past the limit are discarded.</p>
 ### StopOptions  {#StopOptions data-text="StopOptions"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=218)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=234)*
 <p>Additional options to control stopping of a trace.</p>
 
 <table>
@@ -640,7 +640,7 @@ trace and start a new one.</p>
 ### StopResult  {#StopResult data-text="StopResult"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=174)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=190)*
 <p>Result of a terminate request.</p>
 
 <table>
@@ -715,6 +715,26 @@ trace and start a new one.</p>
             </td>
             <td><p>Maximum trace format version supported byt the client.
 If not set, this defaults to the latest available trace format version.</p>
+</td>
+        </tr>
+        <tr id="TraceConfig.defer_transfer">
+<td><h3 id="TraceConfig.defer_transfer" class="add-link hide-from-toc">7</h3></td>
+            <td><code>defer_transfer</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>When true, the session will buffer the trace within the
+fuchsia.tracing.controller server and only send the trace over the
+output socket to the client once the trace completes.</p>
+<p>It is recommended that defering the trace transfer be set to true when
+using streaming mode and the fuchsia.tracing.controller client is across
+the host-device boundary, such as with ffx. In this, or other cases
+where sending the trace data could cause exess cpu overhead, the disk
+writing cost is preferrable to the cost of sending to the client.</p>
+<p>NOTE: defer_transfer only has effect during BufferingMode.STREAMING as
+other modes don't otherwise send trace data to the client during a
+trace.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
