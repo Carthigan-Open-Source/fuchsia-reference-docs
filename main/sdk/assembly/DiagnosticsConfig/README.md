@@ -10,6 +10,12 @@ Diagnostics configuration options for the diagnostics area.
             <td></td>
             <td></td>
         </tr>
+        <tr id="no_console">
+            <td><code>no_console</code></td>
+            <td><code>bool</code></td>
+            <td>Disable the console.</td>
+            <td></td>
+        </tr>
         <tr id="memory_monitor">
             <td><code>memory_monitor</code></td>
             <td><code><a class='link' href="../MemoryMonitorConfig">MemoryMonitorConfig</code></td>
