@@ -14,6 +14,7 @@ Command | Description
 [blobstats](../cmd/blobstats.md) | compute some blobfs statistics from the build
 [bt-snoop-from-snapshot](../cmd/bt-snoop-from-snapshot.md) | extract a snoop log from a snapshot as pcap formatted data
 [cpu-stats](../cmd/cpu-stats.md) | generate a report of CPU stats from a snapshot
+[crosvm](../cmd/crosvm.md) | Run crosvm
 [extract-pprof](../cmd/extract-pprof.md) | Extract pprof data from inspect.json
 [fidlcat](../cmd/fidlcat.md) | Deprecated, please use "ffx debug fidl"
 [fuzz](../cmd/fuzz.md) | DEPRECATED! run a fuzz test on target a device

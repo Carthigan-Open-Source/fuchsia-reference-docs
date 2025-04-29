@@ -23,6 +23,8 @@ toc:
   path: /reference/tools/fx/cmd/bt-snoop-from-snapshot.md
 - title: "cpu-stats"
   path: /reference/tools/fx/cmd/cpu-stats.md
+- title: "crosvm"
+  path: /reference/tools/fx/cmd/crosvm.md
 - title: "extract-pprof"
   path: /reference/tools/fx/cmd/extract-pprof.md
 - title: "fidlcat"
