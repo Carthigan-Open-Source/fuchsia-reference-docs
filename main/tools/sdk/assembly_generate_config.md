@@ -31,6 +31,97 @@ __SUBCOMMANDS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  generate          An intermediate pass-through struct to manage the `generate`
+                    subcommand
+  extract           An intermediate pass-through struct to manage the `extract`
+                    subcommand
+
+
+```
+
+## extract
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: assembly_generate_config extract <command> [<args>]
+
+An intermediate pass-through struct to manage the `extract` subcommand
+
+
+```
+
+__OPTIONS:__
+
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+
+```
+
+__SUBCOMMANDS:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  product-package   Arguments to extract a package from an assembly product
+                    config container.
+
+
+```
+
+### product-package
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: assembly_generate_config extract product-package --config <config> --package-name <package-name> --outdir <outdir> --output-package-manifest <output-package-manifest> [--depfile <depfile>]
+
+Arguments to extract a package from an assembly product config container.
+
+
+```
+
+__OPTIONS:__
+
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --config          the input product config with absolute paths.
+  --package-name    the name of the package to extract.
+  --outdir          the directory to write the package contents to.
+  --output-package-manifest
+                    the filename to write the package manifest to.
+  --depfile         a depfile to write.
+  --help            display usage information
+
+
+```
+
+## generate
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: assembly_generate_config generate <command> [<args>]
+
+An intermediate pass-through struct to manage the `generate` subcommand
+
+
+```
+
+__OPTIONS:__
+
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+
+```
+
+__SUBCOMMANDS:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   product           Arguments to generate a product config.
   hybrid-product    Arguments to generate a hybrid product config.
   board-input-bundle
@@ -44,11 +135,11 @@ __SUBCOMMANDS:__
 
 ```
 
-## board
+### board
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_generate_config board --config <config> [--board-input-bundles <board-input-bundles...>] [--board-input-bundle-sets <board-input-bundle-sets...>] --output <output> [--version <version>] [--version-file <version-file>] [--depfile <depfile>]
+Usage: assembly_generate_config generate board --config <config> [--board-input-bundles <board-input-bundles...>] [--board-input-bundle-sets <board-input-bundle-sets...>] --output <output> [--version <version>] [--version-file <version-file>] [--depfile <depfile>]
 
 Arguments to generate a board config.
 
@@ -75,11 +166,11 @@ __OPTIONS:__
 
 ```
 
-## board-input-bundle
+### board-input-bundle
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_generate_config board-input-bundle --name <name> --output <output> [--drivers <drivers>] [--base-packages <base-packages...>] [--bootfs-packages <bootfs-packages...>] [--cpu-manager-config <cpu-manager-config>] [--energy-model-config <energy-model-config>] [--kernel-boot-args <kernel-boot-args...>] [--power-manager-config <power-manager-config>] [--power-metrics-recorder-config <power-metrics-recorder-config>] [--system-power-mode-config <system-power-mode-config>] [--thermal-config <thermal-config>] [--thread-roles <thread-roles...>] [--sysmem-format-costs-config <sysmem-format-costs-config...>] [--version <version>] [--version-file <version-file>] [--depfile <depfile>]
+Usage: assembly_generate_config generate board-input-bundle --name <name> --output <output> [--drivers <drivers>] [--base-packages <base-packages...>] [--bootfs-packages <bootfs-packages...>] [--cpu-manager-config <cpu-manager-config>] [--energy-model-config <energy-model-config>] [--kernel-boot-args <kernel-boot-args...>] [--power-manager-config <power-manager-config>] [--power-metrics-recorder-config <power-metrics-recorder-config>] [--system-power-mode-config <system-power-mode-config>] [--thermal-config <thermal-config>] [--thread-roles <thread-roles...>] [--sysmem-format-costs-config <sysmem-format-costs-config...>] [--version <version>] [--version-file <version-file>] [--depfile <depfile>]
 
 Arguments to generate a board input bundle.
 
@@ -134,11 +225,11 @@ __OPTIONS:__
 
 ```
 
-## board-input-bundle-set
+### board-input-bundle-set
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_generate_config board-input-bundle-set --name <name> [--board-input-bundles <board-input-bundles...>] [--version <version>] [--version-file <version-file>] --output <output> [--depfile <depfile>]
+Usage: assembly_generate_config generate board-input-bundle-set --name <name> [--board-input-bundles <board-input-bundles...>] [--version <version>] [--version-file <version-file>] --output <output> [--depfile <depfile>]
 
 Arguments to generate a board input bundle set.
 
@@ -163,11 +254,11 @@ __OPTIONS:__
 
 ```
 
-## hybrid-board
+### hybrid-board
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_generate_config hybrid-board --config <config> --output <output> [--replace-bibs-from-board <replace-bibs-from-board>] [--replace-bib-sets <replace-bib-sets...>] [--depfile <depfile>]
+Usage: assembly_generate_config generate hybrid-board --config <config> --output <output> [--replace-bibs-from-board <replace-bibs-from-board>] [--replace-bib-sets <replace-bib-sets...>] [--depfile <depfile>]
 
 Arguments to generate a hybrid board config.
 
@@ -187,11 +278,11 @@ __OPTIONS:__
   --depfile         a depfile to write.
   --help            display usage information
 
-## hybrid-product
+### hybrid-product
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_generate_config hybrid-product --input <input> [--replace-package <replace-package...>] --output <output> [--depfile <depfile>]
+Usage: assembly_generate_config generate hybrid-product --input <input> [--replace-package <replace-package...>] --output <output> [--depfile <depfile>]
 
 Arguments to generate a hybrid product config.
 
@@ -212,11 +303,11 @@ __OPTIONS:__
 
 ```
 
-## partitions
+### partitions
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_generate_config partitions --config <config> --output <output> [--depfile <depfile>]
+Usage: assembly_generate_config generate partitions --config <config> --output <output> [--depfile <depfile>]
 
 Arguments to generate a partitions config.
 
@@ -236,11 +327,11 @@ __OPTIONS:__
 
 ```
 
-## product
+### product
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_generate_config product --config <config> --output <output> [--depfile <depfile>]
+Usage: assembly_generate_config generate product --config <config> --output <output> [--depfile <depfile>]
 
 Arguments to generate a product config.
 
