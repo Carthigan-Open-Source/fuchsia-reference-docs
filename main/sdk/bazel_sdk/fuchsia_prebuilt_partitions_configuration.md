@@ -11,5 +11,5 @@ Instantiates a prebuilt partitions configuration.
 | :------------- | :------------- | :------------- | :------------- | :------------- |
 | name | A unique name for this target. | <a href="https://bazel.build/concepts/labels#target-names">Name</a> | required | - |
 | files | A filegroup target capturing all prebuilt partition config artifacts. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
-| partitions_config | For manually specifying the prebuilt partition config file.<br>This file must be present within `files` as well. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
+| partitions_config | Deprecated. This no longer does anything. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 
