@@ -39,6 +39,7 @@ __SUBCOMMANDS:__
                     Arguments to generate a board input bundle set.
   board             Arguments to generate a board config.
   hybrid-board      Arguments to generate a hybrid board config.
+  partitions        Arguments to generate a partitions config.
 
 
 ```
@@ -205,6 +206,30 @@ __OPTIONS:__
   --input           the input product config directory.
   --replace-package a package to replace in the input.
   --output          the directory to write the product config to.
+  --depfile         a depfile to write.
+  --help            display usage information
+
+
+```
+
+## partitions
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: assembly_generate_config partitions --config <config> --output <output> [--depfile <depfile>]
+
+Arguments to generate a partitions config.
+
+
+```
+
+__OPTIONS:__
+
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --config          the input partitions config with absolute paths.
+  --output          the directory to write the partitions config to.
   --depfile         a depfile to write.
   --help            display usage information
 
