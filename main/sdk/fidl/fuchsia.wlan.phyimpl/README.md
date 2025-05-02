@@ -445,6 +445,14 @@ requires more than two octets.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="WlanPhyImpl_ClearCountry_Result.framework_err">
+<td><h3 id="WlanPhyImpl_ClearCountry_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### WlanPhyImpl_CreateIface_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_CreateIface_Result data-text="WlanPhyImpl_CreateIface_Result"}
@@ -464,6 +472,14 @@ requires more than two octets.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanPhyImpl_CreateIface_Result.framework_err">
+<td><h3 id="WlanPhyImpl_CreateIface_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
@@ -489,6 +505,14 @@ requires more than two octets.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="WlanPhyImpl_DestroyIface_Result.framework_err">
+<td><h3 id="WlanPhyImpl_DestroyIface_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### WlanPhyImpl_GetCountry_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_GetCountry_Result data-text="WlanPhyImpl_GetCountry_Result"}
@@ -508,6 +532,14 @@ requires more than two octets.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanPhyImpl_GetCountry_Result.framework_err">
+<td><h3 id="WlanPhyImpl_GetCountry_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
@@ -533,6 +565,14 @@ requires more than two octets.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="WlanPhyImpl_GetPowerSaveMode_Result.framework_err">
+<td><h3 id="WlanPhyImpl_GetPowerSaveMode_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### WlanPhyImpl_GetSupportedMacRoles_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_GetSupportedMacRoles_Result data-text="WlanPhyImpl_GetSupportedMacRoles_Result"}
@@ -552,6 +592,14 @@ requires more than two octets.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanPhyImpl_GetSupportedMacRoles_Result.framework_err">
+<td><h3 id="WlanPhyImpl_GetSupportedMacRoles_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
@@ -577,6 +625,14 @@ requires more than two octets.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="WlanPhyImpl_SetCountry_Result.framework_err">
+<td><h3 id="WlanPhyImpl_SetCountry_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### WlanPhyImpl_SetPowerSaveMode_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_SetPowerSaveMode_Result data-text="WlanPhyImpl_SetPowerSaveMode_Result"}
@@ -596,6 +652,14 @@ requires more than two octets.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanPhyImpl_SetPowerSaveMode_Result.framework_err">
+<td><h3 id="WlanPhyImpl_SetPowerSaveMode_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
