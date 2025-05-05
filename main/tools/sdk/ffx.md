@@ -16775,6 +16775,7 @@ __Subcommands__ | &nbsp;
 | [clear-preferred-ssh-address](#ffx_target_clear-preferred-ssh-address) | Clears a previously configured SSH address
 | [default](#ffx_target_default) | Manage the default target
 | [echo](#ffx_target_echo) | run echo test against the target
+| [fastboot](#ffx_target_fastboot) | Perform fastboot operations on a target device
 | [flash](#ffx_target_flash) | Flash an image to a target device
 | [get-ssh-address](#ffx_target_get-ssh-address) | Get the target's ssh address
 | [get-time](#ffx_target_get-time) | Returns the current time in the system monotonic clock.
@@ -17181,6 +17182,213 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--repeat</nobr> | run the echo test repeatedly until the command is killed
+
+
+
+
+
+
+
+
+
+
+### fastboot {#ffx_target_fastboot}
+
+Perform fastboot operations on a target device
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target fastboot [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [continue](#ffx_target_fastboot_continue) | Continue subcommand
+| [flash](#ffx_target_fastboot_flash) | Flash subcommand
+| [getvar](#ffx_target_fastboot_getvar) | Get Variable subcommand
+| [oem](#ffx_target_fastboot_oem) | Oem subcommand
+| [reboot](#ffx_target_fastboot_reboot) | Reboot subcommand
+| [sparse](#ffx_target_fastboot_sparse) | Sparse subcommand.
+| [stage](#ffx_target_fastboot_stage) | Stage subcommand
+
+
+__Examples__
+
+
+<pre>To flash a specific image:
+
+    $ ffx target fastboot flash super foo.zbi</pre>
+
+
+
+
+
+
+
+#### continue {#ffx_target_fastboot_continue}
+
+Continue subcommand
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target fastboot continue
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+#### flash {#ffx_target_fastboot_flash}
+
+Flash subcommand
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target fastboot flash partition file
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+#### getvar {#ffx_target_fastboot_getvar}
+
+Get Variable subcommand
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target fastboot getvar var_name
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+#### oem {#ffx_target_fastboot_oem}
+
+Oem subcommand
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target fastboot oem command
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+#### reboot {#ffx_target_fastboot_reboot}
+
+Reboot subcommand
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target fastboot reboot [bootloader]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+#### sparse {#ffx_target_fastboot_sparse}
+
+Sparse subcommand.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target fastboot sparse [--size <size>] file out_dir
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--size</nobr> | size to split the image into. If unset defaults to target's max download size
+
+
+
+
+
+
+__Notes__
+
+* <pre>Takes the provided file and out_dir and breaks the input file into
+a set of files named in format n-tmp.img, each of which is no larger than
+`size` (defaulting to Target's max download size) and is in the Android
+Sparse Image Format.</pre>
+
+
+
+
+#### stage {#ffx_target_fastboot_stage}
+
+Stage subcommand
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target fastboot stage file
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
 
 
 
