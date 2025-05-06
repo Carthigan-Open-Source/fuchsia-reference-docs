@@ -73,7 +73,7 @@ to acquire the given type of lock.</li>
 </table>
 
 ## Directory {#Directory}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=360)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=363)*
 <p>Directory defines a node which is capable of containing other Objects.</p>
 
 
@@ -1270,7 +1270,7 @@ watcher request channel.</p>
 </table>
 
 ## DirectoryWatcher {#DirectoryWatcher}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=328)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=331)*
 <p>DirectoryWatcher transmits messages from a filesystem server
 about events happening in the filesystem. Clients can register
 new watchers using the <code>Directory.Watch</code> method, where they can
@@ -4152,17 +4152,17 @@ not extend beyond the beginning of the file.</p>
 &lt;EMPTY&gt;
 
 ### Directory_CreateSymlink_Response  {#Directory_CreateSymlink_Response data-text="Directory_CreateSymlink_Response"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=629)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=632)*
 
 &lt;EMPTY&gt;
 
 ### Directory_Rename_Response  {#Directory_Rename_Response data-text="Directory_Rename_Response"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=583)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=586)*
 
 &lt;EMPTY&gt;
 
 ### Directory_Unlink_Response  {#Directory_Unlink_Response data-text="Directory_Unlink_Response"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=551)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=554)*
 
 &lt;EMPTY&gt;
 
@@ -4637,7 +4637,7 @@ on that file.</p>
 ### DirentType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DirentType data-text="DirentType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=291)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=294)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -4767,7 +4767,7 @@ doesn't already exist.</p>
 ### WatchEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchEvent data-text="WatchEvent"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=330)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=333)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5210,7 +5210,7 @@ The only filesystem to support this at the time of writing is Fxfs.</p>
 ### Options  {#Options data-text="Options"}
 
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=179)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=182)*
 <p>Options which can be used when opening nodes. Unlike <a class='link' href='#Flags'>Flags</a>, these options are designed for
 specific use cases (e.g. to reduce round-trip latency when requesting attributes).</p>
 
@@ -5271,7 +5271,7 @@ target however it chooses.</p>
 ### UnlinkOptions  {#UnlinkOptions data-text="UnlinkOptions"}
 
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=544)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=547)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -5339,7 +5339,7 @@ target however it chooses.</p>
 </table>
 
 ### Directory_CreateSymlink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory_CreateSymlink_Result data-text="Directory_CreateSymlink_Result"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=629)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=632)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory_CreateSymlink_Result.response">
@@ -5361,7 +5361,7 @@ target however it chooses.</p>
 </table>
 
 ### Directory_Rename_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory_Rename_Result data-text="Directory_Rename_Result"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=583)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=586)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory_Rename_Result.response">
@@ -5383,7 +5383,7 @@ target however it chooses.</p>
 </table>
 
 ### Directory_Unlink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory_Unlink_Result data-text="Directory_Unlink_Result"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=551)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=554)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory_Unlink_Result.response">
@@ -6081,7 +6081,7 @@ Type: <code>uint64</code>
 <p>Flags used to specify how a node should be opened. Note that ranges of bits are reserved
 for specific use cases:</p>
 <ul>
-<li>Bits  1-16: Permission flags <code>PERM_*</code> (e.g. <a class='link' href='#Flags.PERM_READ'>Flags.PERM_READ</a>).</li>
+<li>Bits  1-16: Permission flags <code>PERM_*</code> (e.g. <a class='link' href='#Flags.PERM_READ_BYTES'>Flags.PERM_READ_BYTES</a>).</li>
 <li>Bits 17-32: POSIX compatibile <code>O_*</code> flags (e.g. <a class='link' href='#Flags.FILE_TRUNCATE'>Flags.FILE_TRUNCATE</a> or <code>O_TRUNC</code>).</li>
 <li>Bits 33-64: Fuchsia-specific flags.</li>
 </ul>
@@ -6094,14 +6094,14 @@ for specific use cases:</p>
             <td><p>Allows opening child nodes with <a class='link' href='#PROTOCOL_SERVICE'>PROTOCOL_SERVICE</a>.</p>
 </td>
         </tr>
-        <tr id="Flags.PERM_READ">
-<td><h3 id="Flags.PERM_READ" class="add-link hide-from-toc">PERM_READ</h3></td>
+        <tr id="Flags.PERM_READ_BYTES">
+<td><h3 id="Flags.PERM_READ_BYTES" class="add-link hide-from-toc">PERM_READ_BYTES</h3></td>
             <td>2</td>
             <td><p>Read byte contents of a file.</p>
 </td>
         </tr>
-        <tr id="Flags.PERM_WRITE">
-<td><h3 id="Flags.PERM_WRITE" class="add-link hide-from-toc">PERM_WRITE</h3></td>
+        <tr id="Flags.PERM_WRITE_BYTES">
+<td><h3 id="Flags.PERM_WRITE_BYTES" class="add-link hide-from-toc">PERM_WRITE_BYTES</h3></td>
             <td>4</td>
             <td><p>Write byte contents to a file.</p>
 </td>
@@ -6118,8 +6118,8 @@ for specific use cases:</p>
             <td><p>Get/query attributes of a node.</p>
 </td>
         </tr>
-        <tr id="Flags.PERM_SET_ATTRIBUTES">
-<td><h3 id="Flags.PERM_SET_ATTRIBUTES" class="add-link hide-from-toc">PERM_SET_ATTRIBUTES</h3></td>
+        <tr id="Flags.PERM_UPDATE_ATTRIBUTES">
+<td><h3 id="Flags.PERM_UPDATE_ATTRIBUTES" class="add-link hide-from-toc">PERM_UPDATE_ATTRIBUTES</h3></td>
             <td>32</td>
             <td><p>Set/update attributes of a node.</p>
 </td>
@@ -6137,20 +6137,20 @@ for specific use cases:</p>
 otherwise requests will fail with <code>ZX_ERR_INVALID_ARGS</code>.</p>
 </td>
         </tr>
-        <tr id="Flags.PERM_MODIFY">
-<td><h3 id="Flags.PERM_MODIFY" class="add-link hide-from-toc">PERM_MODIFY</h3></td>
+        <tr id="Flags.PERM_MODIFY_DIRECTORY">
+<td><h3 id="Flags.PERM_MODIFY_DIRECTORY" class="add-link hide-from-toc">PERM_MODIFY_DIRECTORY</h3></td>
             <td>256</td>
-            <td><p>Modify directory entries (create/rename/link/unlink). Must be specified with PERM_ENUMERATE
-otherwise requests will fail with <code>ZX_ERR_INVALID_ARGS</code>.</p>
+            <td><p>Modify directory entries (create/rename/link/unlink). Must be specified with
+PERM_ENUMERATE otherwise requests will fail with <code>ZX_ERR_INVALID_ARGS</code>.</p>
 </td>
         </tr>
         <tr id="Flags.PERM_INHERIT_WRITE">
 <td><h3 id="Flags.PERM_INHERIT_WRITE" class="add-link hide-from-toc">PERM_INHERIT_WRITE</h3></td>
             <td>8192</td>
-            <td><p>Inherit write permissions when available (PERM_WRITE, PERM_SET_ATTRIBUTES, PERM_MODIFY,
-PERM_ENUMERATE). Servers must ensure this flag is removed if the parent connection lacks any
-of these rights. See <a class='link' href='#INHERITED_WRITE_PERMISSIONS'>INHERITED_WRITE_PERMISSIONS</a> for the exact set of permissions that
-will be inherited.</p>
+            <td><p>Inherit write permissions when available (PERM_WRITE_BYTES, PERM_UPDATE_ATTRIBUTES,
+PERM_MODIFY_DIRECTORY, /// PERM_ENUMERATE). Servers must ensure this flag is removed
+if the parent connection lacks any of these rights. See <a class='link' href='#INHERITED_WRITE_PERMISSIONS'>INHERITED_WRITE_PERMISSIONS</a>
+for the exact set of permissions that will be inherited.</p>
 </td>
         </tr>
         <tr id="Flags.PERM_INHERIT_EXECUTE">
@@ -6253,7 +6253,7 @@ before all writes. Equivalent to POSIX <code>O_APPEND</code>.</p>
 ### ModeType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ModeType data-text="ModeType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=281)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=284)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6501,7 +6501,7 @@ depending on the flags used during opening.</p>
 ### OpenFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OpenFlags data-text="OpenFlags"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=190)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=193)*
 <p>DEPRECATED - Use Flags instead.</p>
 
 <table>
@@ -6716,7 +6716,7 @@ conflicts during node creation.</p>
 ### UnlinkFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UnlinkFlags data-text="UnlinkFlags"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=545)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=548)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6794,7 +6794,7 @@ the file.</p>
 ### WatchMask [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchMask data-text="WatchMask"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=345)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=348)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6848,7 +6848,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="FLAG_TEMPORARY_AS_NOT_LINKABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=175">FLAG_TEMPORARY_AS_NOT_LINKABLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=178">FLAG_TEMPORARY_AS_NOT_LINKABLE</a></td>
             <td><p>Specifies that this object is not linkable. This is only intended to be used in the context of
 creating a temporary unnamed objects. When that is not the case, the node protocol defines if it
 is linkable (i.e. if it composes the <code>Linkable</code> protocol). When this flag is set along with
@@ -6865,14 +6865,14 @@ hence it is defined separately outside of <code>Flags</code>.</p>
 </td>
         </tr>
         <tr id="INHERITED_WRITE_PERMISSIONS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=145">INHERITED_WRITE_PERMISSIONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=148">INHERITED_WRITE_PERMISSIONS</a></td>
             <td><p>Set of rights that <a class='link' href='#Flags.PERM_INHERIT_WRITE'>Flags.PERM_INHERIT_WRITE</a> will inherit from the parent connection if
 specified. Note that if any of these permissions are missing from the connection, none of these
 permissions will be inherited.</p>
 </td>
         </tr>
         <tr id="INO_UNKNOWN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=309">INO_UNKNOWN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=312">INO_UNKNOWN</a></td>
                 <td>
                     <code>18446744073709551615</code>
                 </td>
@@ -6882,15 +6882,15 @@ from Readdir and GetAttr.</p>
 </td>
         </tr>
         <tr id="MASK_KNOWN_PERMISSIONS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=136">MASK_KNOWN_PERMISSIONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=139">MASK_KNOWN_PERMISSIONS</a></td>
             <td></td>
         </tr>
         <tr id="MASK_KNOWN_PROTOCOLS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=139">MASK_KNOWN_PROTOCOLS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=142">MASK_KNOWN_PROTOCOLS</a></td>
             <td></td>
         </tr>
         <tr id="MASK_PERMISSION_FLAGS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=132">MASK_PERMISSION_FLAGS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=135">MASK_PERMISSION_FLAGS</a></td>
                 <td>
                     <code>65535</code>
                 </td>
@@ -6898,7 +6898,7 @@ from Readdir and GetAttr.</p>
             <td></td>
         </tr>
         <tr id="MASK_POSIX_FLAGS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=134">MASK_POSIX_FLAGS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=137">MASK_POSIX_FLAGS</a></td>
                 <td>
                     <code>4294967295</code>
                 </td>
@@ -6916,7 +6916,7 @@ from Readdir and GetAttr.</p>
 </td>
         </tr>
         <tr id="MAX_BUF">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=287">MAX_BUF</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=290">MAX_BUF</a></td>
                 <td>
                     <code>8192</code>
                 </td>
@@ -7073,27 +7073,27 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
         <tr id="OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=278">OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=281">OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE</a></td>
             <td><p>Flags used when opening a node reference must fall within this mask.</p>
 </td>
         </tr>
         <tr id="OPEN_RIGHTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=274">OPEN_RIGHTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=277">OPEN_RIGHTS</a></td>
             <td><p>All known rights.</p>
 </td>
         </tr>
         <tr id="PERM_EXECUTABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=157">PERM_EXECUTABLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=160">PERM_EXECUTABLE</a></td>
             <td><p>Set of permissions that are expected when opening a node as executable.</p>
 </td>
         </tr>
         <tr id="PERM_READABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=149">PERM_READABLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=152">PERM_READABLE</a></td>
             <td><p>Set of permissions that are expected when opening a node as readable.</p>
 </td>
         </tr>
         <tr id="PERM_WRITABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=153">PERM_WRITABLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=156">PERM_WRITABLE</a></td>
             <td><p>Set of permissions that are expected when opening a node as writable.</p>
 </td>
         </tr>
