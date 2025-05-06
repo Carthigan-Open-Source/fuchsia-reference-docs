@@ -67,6 +67,7 @@ __Subcommands__ | &nbsp;
 | [sdk](#ffx_sdk) | Modify or query the installed SDKs
 | [session](#ffx_session) | Control the session component.
 | [setui](#ffx_setui) | Modify and query settings.
+| [speedtest](#ffx_speedtest) | Developer tool for testing fffx latency and throughput to the target.
 | [starnix](#ffx_starnix) | Control starnix containers
 | [storage](#ffx_storage) | Manage Fuchsia Filesystems.
 | [target](#ffx_target) | Interact with a target device or emulator
@@ -16437,6 +16438,85 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-i, --interfaces</nobr> | a supported group of interfaces, specified as a comma-delimited string of the valid values eth and wifi, e.g. "-i eth,wifi" or "-i wifi"
+
+
+
+
+
+
+
+
+
+
+## speedtest {#ffx_speedtest}
+
+Developer tool for testing fffx latency and throughput to the target.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx speedtest [-r <repeat>] [-I <delay>] [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-r, --repeat</nobr> | how many times to repeat the test. Set zero to run until interrupted.
+| <nobr>-I, --delay</nobr> | time to delay between repetitions, in milliseconds.
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [ping](#ffx_speedtest_ping) | Calculates latency to the target with simple channel messages.
+| [socket](#ffx_speedtest_socket) | Calculates throughput to the target using zircon socket abstractions.
+
+
+
+
+
+
+
+
+### ping {#ffx_speedtest_ping}
+
+Calculates latency to the target with simple channel messages.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx speedtest ping [-c <count>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-c, --count</nobr> | the number of probes to send to calculate average latency.
+
+
+
+
+
+
+
+
+
+
+### socket {#ffx_speedtest_socket}
+
+Calculates throughput to the target using zircon socket abstractions.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx speedtest socket [-L <transfer-mb>] [-b <buffer-kb>] [-R]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-L, --transfer-mb</nobr> | transfer size in Mega Bytes (MB).
+| <nobr>-b, --buffer-kb</nobr> | buffer size in Kilo Bytes (KiB).
+| <nobr>-R, --rx</nobr> | perform target->host transfer. host->target transfer is performed by default.
 
 
 
