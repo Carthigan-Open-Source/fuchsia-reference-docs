@@ -86,7 +86,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --config          the input product config with absolute paths.
+  --config          the input product config container directory.
   --package-name    the name of the package to extract.
   --outdir          the directory to write the package contents to.
   --output-package-manifest
