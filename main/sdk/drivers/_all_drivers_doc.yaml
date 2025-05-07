@@ -1402,6 +1402,15 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: virtio_pmem
+  path: //src/devices/misc/drivers/virtio-pmem
+  short_description: Virtio persistent memory driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: ''
+  models: []
   name: virtio_rng
   path: //src/devices/misc/drivers/virtio-rng
   short_description: Virtio emulation entropy driver
