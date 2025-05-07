@@ -1310,6 +1310,28 @@ drivers_documentation:
   short_description: Intel I2C driver
   supported_system_configurations: []
 - areas:
+  - Platform
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: interconnect
+  path: //src/devices/interconnect/drivers/interconnect
+  short_description: Core interconnect driver
+  supported_system_configurations: []
+- areas:
+  - Platform
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: fake_interconnect
+  path: //src/devices/interconnect/drivers/interconnect
+  short_description: Core interconnect driver
+  supported_system_configurations: []
+- areas:
   - Light
   families: []
   manufacturer: AMS
