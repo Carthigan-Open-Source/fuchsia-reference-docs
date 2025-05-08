@@ -32,6 +32,12 @@ This is always expressed as a non-negative value.</td>
             <td>If set, assembly should configure and route persistent storage to Timekeeper.</td>
             <td></td>
         </tr>
+        <tr id="use_connectivity">
+            <td><code>use_connectivity</code></td>
+            <td><code>bool</code></td>
+            <td>If set, Timekeeper will use connectivity information to gauge whether to sample external time sources or not.</td>
+            <td></td>
+        </tr>
         <tr id="time_source_endpoint_url">
             <td><code>time_source_endpoint_url</code></td>
             <td><code>string</code></td>
