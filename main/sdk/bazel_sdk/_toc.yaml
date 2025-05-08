@@ -125,6 +125,8 @@ toc:
       path: /reference/bazel_sdk/fuchsia_prebuilt_partitions_configuration.md
     - title: fuchsia_prebuilt_product_configuration
       path: /reference/bazel_sdk/fuchsia_prebuilt_product_configuration.md
+    - title: fuchsia_prebuilt_product_configuration_extract_package
+      path: /reference/bazel_sdk/fuchsia_prebuilt_product_configuration_extract_package.md
     - title: fuchsia_prebuilt_test_package
       path: /reference/bazel_sdk/fuchsia_prebuilt_test_package.md
     - title: fuchsia_product
