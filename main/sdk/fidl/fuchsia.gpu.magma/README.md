@@ -1200,7 +1200,7 @@ descending order of preference.</p>
 </table>
 
 ## TestDevice2 {#TestDevice2}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=598)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=605)*
 <p>Additional methods for reporting tests run in the MSD.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -2247,27 +2247,47 @@ often is a bitvector representing whether each performance counter is enabled or
 </table>
 ### TestService {#TestService data-text="TestService"}
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=606)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=613)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=607">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=614">device</a></td>
             <td>
                 <code>fuchsia.gpu.magma/CombinedDevice</code>
             </td>
             <td>Channel</td>
         </tr>
         <tr id="power_element_provider">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=608">power_element_provider</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=615">power_element_provider</a></td>
             <td>
                 <code>fuchsia.gpu.magma/PowerElementProvider</code>
             </td>
             <td>Channel</td>
         </tr>
         <tr id="test_device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=609">test_device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=616">test_device</a></td>
             <td>
                 <code>fuchsia.gpu.magma/TestDevice2</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
+### TrustedService {#TrustedService data-text="TrustedService"}
+
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=598)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="device">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=599">device</a></td>
+            <td>
+                <code>fuchsia.gpu.magma/CombinedDevice</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+        <tr id="power_element_provider">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=600">power_element_provider</a></td>
+            <td>
+                <code>fuchsia.gpu.magma/PowerElementProvider</code>
             </td>
             <td>Channel</td>
         </tr>
