@@ -35,10 +35,6 @@ toc:
   path: /reference/tools/fx/cmd/gdb.md
 - title: "gnu"
   path: /reference/tools/fx/cmd/gnu.md
-- title: "power-digest"
-  path: /reference/tools/fx/cmd/power-digest.md
-- title: "power-viz"
-  path: /reference/tools/fx/cmd/power-viz.md
 - title: "pprof"
   path: /reference/tools/fx/cmd/pprof.md
 - title: "run-boot-test"
