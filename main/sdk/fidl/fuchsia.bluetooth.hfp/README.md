@@ -9,8 +9,12 @@
 ## **PROTOCOLS**
 
 ## Call {#Call}
-*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=350)*
-<p>Controls the lifecycle of a call that has been routed through a headset.</p>
+*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=354)*
+<p>Controls the lifecycle of a call that has been routed through a headset. A
+client that wishes to know when a call is terminated should keep this
+protocol open until it has received a Terminated state update from the
+WatchState call.  However, closing the protocol will also hang up the call
+safely.</p>
 
 
 ### RequestActive {#Call.RequestActive}
@@ -577,7 +581,7 @@ headset.  <code>RequestOutgoingCall</code> can be called before or after
 ## **STRUCTS**
 
 ### Call_SendDtmfCode_Response  {#Call_SendDtmfCode_Response data-text="Call_SendDtmfCode_Response"}
-*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=380)*
+*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=384)*
 
 &lt;EMPTY&gt;
 
@@ -690,7 +694,7 @@ optional transition from OUTGOING_DIALING.</p>
         <tr id="CallState.ONGOING_HELD">
 <td><h3 id="CallState.ONGOING_HELD" class="add-link hide-from-toc">ONGOING_HELD</h3></td>
             <td><code>5</code></td>
-            <td><p>A call is in progress but another call is active.</p>
+            <td><p>A call is held.  Another call may be active or not.</p>
 </td>
         </tr>
         <tr id="CallState.ONGOING_ACTIVE">
@@ -702,7 +706,7 @@ optional transition from OUTGOING_DIALING.</p>
         <tr id="CallState.TERMINATED">
 <td><h3 id="CallState.TERMINATED" class="add-link hide-from-toc">TERMINATED</h3></td>
             <td><code>7</code></td>
-            <td><p>The call has been termianted.</p>
+            <td><p>The call has been terminated.</p>
 </td>
         </tr>
         <tr id="CallState.TRANSFERRED_TO_AG">
@@ -1009,7 +1013,7 @@ place. See HFP v1.8 Section 4.16.</p>
 </table>
 
 ### Call_SendDtmfCode_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Call_SendDtmfCode_Result data-text="Call_SendDtmfCode_Result"}
-*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=380)*
+*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=384)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Call_SendDtmfCode_Result.response">
