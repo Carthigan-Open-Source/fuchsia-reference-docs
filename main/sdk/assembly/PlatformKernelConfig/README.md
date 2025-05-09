@@ -46,6 +46,12 @@ Platform configuration options for the kernel area.
             <td></td>
             <td></td>
         </tr>
+        <tr id="ktrace">
+            <td><code>ktrace</code></td>
+            <td><code><a class='link' href="../KtraceConfig">KtraceConfig</code></td>
+            <td></td>
+            <td></td>
+        </tr>
         <tr id="cprng">
             <td><code>cprng</code></td>
             <td><code><a class='link' href="../CprngConfig">CprngConfig</code></td>

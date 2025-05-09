@@ -289,6 +289,10 @@ Configuration options for the Bluetooth HFP Hands Free component ('bt-hfp-hands-
     <td>Platform configuration options for the input area.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/KtraceConfig">KtraceConfig</a></td>
+    <td>Options for ktrace behaviors.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/LocationConfig">LocationConfig</a></td>
     <td>Platform configuration options for the location services</td>
 </tr>
