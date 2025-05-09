@@ -39,7 +39,6 @@ optional arguments:
                         More complicated arguments, e.g., lists, require
                         their own special syntax. See GN documentation
                         for the syntax of each kind of argument.
-  --auto-dir            Act like `fx --dir out/PRODUCT.BOARD set ...`.
   --ccache|--no-ccache  Whether to use ccache during the build. Ccache attempts
                         to make builds faster by caching build artifacts.
                         Defaults to detecting whether the CCACHE_DIR environment
@@ -127,7 +126,7 @@ optional arguments:
 Example:
 
   $ fx set core.x64 --with-test //bundles/tests
-  -> build directory: out/default
+  -> build directory: out/core.x64
      board: //boards/x64.gni
      product: //products/core.gni
      developer_test_labels: //bundles/tests (all test packages)
