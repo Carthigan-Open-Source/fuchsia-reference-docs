@@ -1,0 +1,158 @@
+<link rel="stylesheet" href="../style.css" />
+
+[TOC]
+# fuchsia.hardware.haptics
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+## **PROTOCOLS**
+
+## Device {#Device}
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=10)*
+
+
+### StartVibration {#Device.StartVibration}
+
+<p>Starts a vibration. Doesn't return until the vibration has completed or if <code>StopVibration()</code>
+is called. Returns ZX_ERR_BAD_STATE if there is a vibration already playing.</p>
+
+
+
+#### Request {#Device.StartVibration_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Device.StartVibration_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_StartVibration_Result'>Device_StartVibration_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### StopVibration {#Device.StopVibration}
+
+<p>Stops the vibration that is currently playing. Does nothing if there isn't a vibration
+currently playing. All pending <code>StartVibration()</code> requests are completed immediately.</p>
+
+
+
+#### Request {#Device.StopVibration_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Device.StopVibration_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_StopVibration_Result'>Device_StopVibration_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+
+## **STRUCTS**
+
+### Device_StartVibration_Response  {#Device_StartVibration_Response data-text="Device_StartVibration_Response"}
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=13)*
+
+&lt;EMPTY&gt;
+
+### Device_StopVibration_Response  {#Device_StopVibration_Response data-text="Device_StopVibration_Response"}
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=17)*
+
+&lt;EMPTY&gt;
+
+
+
+
+## **UNIONS**
+
+### Device_StartVibration_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_StartVibration_Result data-text="Device_StartVibration_Result"}
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=13)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_StartVibration_Result.response">
+<td><h3 id="Device_StartVibration_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_StartVibration_Response'>Device_StartVibration_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_StartVibration_Result.err">
+<td><h3 id="Device_StartVibration_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_StartVibration_Result.framework_err">
+<td><h3 id="Device_StartVibration_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Device_StopVibration_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_StopVibration_Result data-text="Device_StopVibration_Result"}
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=17)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_StopVibration_Result.response">
+<td><h3 id="Device_StopVibration_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_StopVibration_Response'>Device_StopVibration_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_StopVibration_Result.err">
+<td><h3 id="Device_StopVibration_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_StopVibration_Result.framework_err">
+<td><h3 id="Device_StopVibration_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+
+
+
+## **SERVICES**
+
+### Service {#Service data-text="Service"}
+
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=20)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="device">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=21">device</a></td>
+            <td>
+                <code>fuchsia.hardware.haptics/Device</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>

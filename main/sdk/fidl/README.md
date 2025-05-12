@@ -307,6 +307,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.haptics/index">fuchsia.hardware.haptics</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.hrtimer/index">fuchsia.hardware.hrtimer</a></td>
     <td></td>
 </tr>

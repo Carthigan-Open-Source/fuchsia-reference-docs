@@ -227,6 +227,9 @@ toc:
   - title: fuchsia.hardware.gpio
     path: /reference/fidl/fuchsia.hardware.gpio
     version_added: "25"
+  - title: fuchsia.hardware.haptics
+    path: /reference/fidl/fuchsia.hardware.haptics
+    version_added: "HEAD"
   - title: fuchsia.hardware.hrtimer
     path: /reference/fidl/fuchsia.hardware.hrtimer
     version_added: "HEAD"
