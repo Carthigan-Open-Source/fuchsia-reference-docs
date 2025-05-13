@@ -75,5 +75,7 @@ toc:
   path: /reference/tools/fx/cmd/list-packages.md
 - title: "ls-buildid"
   path: /reference/tools/fx/cmd/ls-buildid.md
+- title: "update-bazel-vendor-dir"
+  path: /reference/tools/fx/cmd/update-bazel-vendor-dir.md
 - title: "validate-sdk"
   path: /reference/tools/fx/cmd/validate-sdk.md

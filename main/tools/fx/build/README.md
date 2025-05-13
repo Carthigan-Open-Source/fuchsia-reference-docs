@@ -40,4 +40,5 @@ Command | Description
 [get-main-pb-path](../cmd/get-main-pb-path.md) | get the output path to the provided product bundle
 [list-packages](../cmd/list-packages.md) | List which packages are built.
 [ls-buildid](../cmd/ls-buildid.md) | Find binaries among build directories, the checkout, and cloud storage
+[update-bazel-vendor-dir](../cmd/update-bazel-vendor-dir.md) | Update the Bazel vendor directory to include all necessary Bazel deps.
 [validate-sdk](../cmd/validate-sdk.md) | Attempt to build a few known SDK-based OOT repos based on a core SDK
