@@ -17132,19 +17132,14 @@ __Examples__
 
 <pre>For one-off overrides for the default use `--target` option:
 
-    $ ffx --target <target name> <subcommand>
-
-Or use the `--config` option:
-
-    $ ffx --config target.default=<target name> <subcommand></pre>
+    $ ffx --target <target name> <subcommand></pre>
 
 
 
 __Notes__
 
-* <pre>Manages the default configured target for all operations. The default
-target is designated by a `*` next to the name. This is an alias for the
-`target.default` configuration key.</pre>
+* <pre>Manages the default configured target for all operations. In
+`ffx target list` the default target is designated by a `*` next to the name.</pre>
 
 
 
@@ -17205,8 +17200,7 @@ __Examples__
 
 __Notes__
 
-* <pre>Sets the `target.default` configuration key in 'User Configuration'
-scope.
+* <pre>Sets the default target in 'User Configuration' scope.
 
 After setting the default target, `ffx target list` will mark the default
 with a `*` in the output list.</pre>
@@ -17242,9 +17236,9 @@ __Examples__
 
 __Notes__
 
-* <pre>Clears the `target.default` configuration key on all configuration
-levels. Returns a warning if it's already unset. Returns an error if it's not
-possible to clear it.</pre>
+* <pre>Unsets the default target on all configuration levels. Returns a
+warning if it's already unset. Returns an error if it's not possible to clear
+it.</pre>
 
 
 
@@ -17566,8 +17560,8 @@ __Options__ | &nbsp;
 
 __Notes__
 
-* <pre>Return the SSH address of the default target defined in the
-`target.default` key. By default this comes from the 'User Configuration'.
+* <pre>Return the SSH address of the default target, which can be retrieved
+with `ffx target default get`.
 
 The command takes a <timeout> value in seconds with a default of `1.0`
 and overrides the value in the `target.interaction.timeout` key.</pre>
