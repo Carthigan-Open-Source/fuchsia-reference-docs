@@ -160,6 +160,33 @@ likely to be retrieved from Firmware.</p>
         </tr>
 </table>
 
+### GetPowerState {#WlanPhyImpl.GetPowerState}
+
+<p>Returns the current power state of the wlan chip. After successful initialization
+of the wlan driver, the state is set to true (power on) by default. power_on set to
+true indicates that the wlan chip is powered on and false indicates the wlan chip
+is powered off.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#WlanPhyImpl.GetPowerState_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#WlanPhyImpl.GetPowerState_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanPhyImpl_GetPowerState_Result'>WlanPhyImpl_GetPowerState_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetSupportedMacRoles {#WlanPhyImpl.GetSupportedMacRoles}
 
 <p>MAC roles supported for ifaces on the physical device.</p>
@@ -179,6 +206,92 @@ likely to be retrieved from Firmware.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#WlanPhyImpl_GetSupportedMacRoles_Result'>WlanPhyImpl_GetSupportedMacRoles_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### PowerDown {#WlanPhyImpl.PowerDown}
+
+<p>Power up/down/reset the wlan chip.
+If supported, PowerDown will power down the wlan chip if it is currently powered on.
+Any existing interfaces should have already been deleted before making this call or else the
+driver will fail the call with error code ZX_ERR_INTERNAL.
+Other possible error codes are: <br />
+ZX_ERR_NOT_SUPPORTED: the feature is not supported by the driver.
+ZX_ERR_BAD_STATE: the wlan chip is already powered down.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#WlanPhyImpl.PowerDown_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#WlanPhyImpl.PowerDown_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanPhyImpl_PowerDown_Result'>WlanPhyImpl_PowerDown_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### PowerUp {#WlanPhyImpl.PowerUp}
+
+<p>If supported, PowerUp will power up the wlan chip if it is currently powered down.
+Possible error codes are: <br />
+ZX_ERR_NOT_SUPPORTED: the feature is not supported by the driver.
+ZX_ERR_BAD_STATE: the wlan chip is already powered up.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#WlanPhyImpl.PowerUp_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#WlanPhyImpl.PowerUp_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanPhyImpl_PowerUp_Result'>WlanPhyImpl_PowerUp_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### Reset {#WlanPhyImpl.Reset}
+
+<p>If supported, Reset functionality implements PowerDown then PowerUp in an attempt to
+recover from an error state. For example, if an interface gets into a bad state or if
+firmware crashes, the firmware/chip may be unable to perform some actions and Reset
+may be able to clear the bad state.
+Possible error codes are: <br />
+ZX_ERR_NOT_SUPPORTED: the feature is not supported by the driver.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#WlanPhyImpl.Reset_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#WlanPhyImpl.Reset_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanPhyImpl_Reset_Result'>WlanPhyImpl_Reset_Result</a></code>
             </td>
         </tr>
 </table>
@@ -260,6 +373,21 @@ ZX_ERR_NOT_SUPPORTED: Specified Power Save mode not supported.</p>
 
 ### WlanPhyImpl_DestroyIface_Response  {#WlanPhyImpl_DestroyIface_Response data-text="WlanPhyImpl_DestroyIface_Response"}
 *Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=62)*
+
+&lt;EMPTY&gt;
+
+### WlanPhyImpl_PowerDown_Response  {#WlanPhyImpl_PowerDown_Response data-text="WlanPhyImpl_PowerDown_Response"}
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=103)*
+
+&lt;EMPTY&gt;
+
+### WlanPhyImpl_PowerUp_Response  {#WlanPhyImpl_PowerUp_Response data-text="WlanPhyImpl_PowerUp_Response"}
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=110)*
+
+&lt;EMPTY&gt;
+
+### WlanPhyImpl_Reset_Response  {#WlanPhyImpl_Reset_Response data-text="WlanPhyImpl_Reset_Response"}
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=119)*
 
 &lt;EMPTY&gt;
 
@@ -385,6 +513,23 @@ protocol. This field is required.</p>
             </td>
             <td><p>This field is required.</p>
 </td>
+        </tr>
+</table>
+
+### WlanPhyImpl_GetPowerState_Response  {#WlanPhyImpl_GetPowerState_Response data-text="WlanPhyImpl_GetPowerState_Response"}
+
+
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=126)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanPhyImpl_GetPowerState_Response.power_on">
+<td><h3 id="WlanPhyImpl_GetPowerState_Response.power_on" class="add-link hide-from-toc">1</h3></td>
+            <td><code>power_on</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
@@ -575,6 +720,36 @@ requires more than two octets.</p>
         </tr>
 </table>
 
+### WlanPhyImpl_GetPowerState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_GetPowerState_Result data-text="WlanPhyImpl_GetPowerState_Result"}
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=126)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanPhyImpl_GetPowerState_Result.response">
+<td><h3 id="WlanPhyImpl_GetPowerState_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WlanPhyImpl_GetPowerState_Response'>WlanPhyImpl_GetPowerState_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanPhyImpl_GetPowerState_Result.err">
+<td><h3 id="WlanPhyImpl_GetPowerState_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanPhyImpl_GetPowerState_Result.framework_err">
+<td><h3 id="WlanPhyImpl_GetPowerState_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### WlanPhyImpl_GetSupportedMacRoles_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_GetSupportedMacRoles_Result data-text="WlanPhyImpl_GetSupportedMacRoles_Result"}
 *Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=31)*
 <table>
@@ -597,6 +772,96 @@ requires more than two octets.</p>
         </tr>
         <tr id="WlanPhyImpl_GetSupportedMacRoles_Result.framework_err">
 <td><h3 id="WlanPhyImpl_GetSupportedMacRoles_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanPhyImpl_PowerDown_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_PowerDown_Result data-text="WlanPhyImpl_PowerDown_Result"}
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=103)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanPhyImpl_PowerDown_Result.response">
+<td><h3 id="WlanPhyImpl_PowerDown_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WlanPhyImpl_PowerDown_Response'>WlanPhyImpl_PowerDown_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanPhyImpl_PowerDown_Result.err">
+<td><h3 id="WlanPhyImpl_PowerDown_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanPhyImpl_PowerDown_Result.framework_err">
+<td><h3 id="WlanPhyImpl_PowerDown_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanPhyImpl_PowerUp_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_PowerUp_Result data-text="WlanPhyImpl_PowerUp_Result"}
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=110)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanPhyImpl_PowerUp_Result.response">
+<td><h3 id="WlanPhyImpl_PowerUp_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WlanPhyImpl_PowerUp_Response'>WlanPhyImpl_PowerUp_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanPhyImpl_PowerUp_Result.err">
+<td><h3 id="WlanPhyImpl_PowerUp_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanPhyImpl_PowerUp_Result.framework_err">
+<td><h3 id="WlanPhyImpl_PowerUp_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WlanPhyImpl_Reset_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_Reset_Result data-text="WlanPhyImpl_Reset_Result"}
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=119)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanPhyImpl_Reset_Result.response">
+<td><h3 id="WlanPhyImpl_Reset_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WlanPhyImpl_Reset_Response'>WlanPhyImpl_Reset_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanPhyImpl_Reset_Result.err">
+<td><h3 id="WlanPhyImpl_Reset_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanPhyImpl_Reset_Result.framework_err">
+<td><h3 id="WlanPhyImpl_Reset_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
@@ -685,11 +950,11 @@ requires more than two octets.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=96)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=131)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="wlan_phy_impl">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=97">wlan_phy_impl</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=132">wlan_phy_impl</a></td>
             <td>
                 <code>fuchsia.wlan.phyimpl/WlanPhyImpl</code>
             </td>
