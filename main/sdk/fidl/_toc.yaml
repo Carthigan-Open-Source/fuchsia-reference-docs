@@ -353,6 +353,9 @@ toc:
   - title: fuchsia.hardware.usb.request
     path: /reference/fidl/fuchsia.hardware.usb.request
     version_added: "HEAD"
+  - title: fuchsia.hardware.uwb
+    path: /reference/fidl/fuchsia.hardware.uwb
+    version_added: "HEAD"
   - title: fuchsia.hardware.vreg
     path: /reference/fidl/fuchsia.hardware.vreg
     version_added: "HEAD"

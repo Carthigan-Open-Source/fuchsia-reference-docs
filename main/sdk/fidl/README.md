@@ -481,6 +481,11 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.uwb/index">fuchsia.hardware.uwb</a></td>
+    <td> APIs for interacting with Ultra-Wideband vendor drivers.
+</td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.vreg/index">fuchsia.hardware.vreg</a></td>
     <td></td>
 </tr>
