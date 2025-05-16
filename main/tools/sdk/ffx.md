@@ -241,7 +241,7 @@ create the system images.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx assembly create-system --image-assembly-config <image-assembly-config> [--include-account] --outdir <outdir> [--gendir <gendir>] [--base-package-name <base-package-name>]
+Usage:  ffx assembly create-system --image-assembly-config <image-assembly-config> [--include-account] --outdir <outdir> --gendir <gendir> [--base-package-name <base-package-name>]
 
 ```
 
