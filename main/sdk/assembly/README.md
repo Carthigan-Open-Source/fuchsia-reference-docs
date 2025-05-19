@@ -469,6 +469,10 @@ This also includes configuration for those packages:
 <code>json5 packages: &#123; base: &#123; package_a: &#123; manifest: "path/to/package_a/package_manifest.json", &#125;, package_b: &#123; manifest: "path/to/package_b/package_manifest.json", config_data: &#123; "foo.cfg": "path/to/some/source/file/foo.cfg", "bar/more/data.json": "path/to/some.json", &#125;, &#125;, ], cache: \[] &#125; <code></td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/ProductReleaseInfo">ProductReleaseInfo</a></td>
+    <td>Release information for products and their associated product input bundles.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/ProductSessionConfig">ProductSessionConfig</a></td>
     <td>Product configuration options for the session:
 
@@ -481,6 +485,10 @@ This also includes configuration for those packages:
 <tr>
     <td><a href="/reference/assembly/RecoveryConfig">RecoveryConfig</a></td>
     <td>Platform configuration options for recovery.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ReleaseInfo">ReleaseInfo</a></td>
+    <td>Release information for a single assembly input.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/RendererType">RendererType</a></td>

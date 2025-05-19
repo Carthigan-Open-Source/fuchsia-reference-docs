@@ -35,7 +35,13 @@ Default to None which creates a "paused" config that launches nothing to start.<
         <tr id="release_version">
             <td><code>release_version</code></td>
             <td><code>\[string]</code></td>
-            <td>Release version that this product config corresponds to. TODO(https://fxbug.dev/397489730): Make this a mandatory field once these changes have rolled into all downstream repositories.</td>
+            <td>Release version that this product config corresponds to. TODO(https://fxbug.dev/416239346): Remove once all downstream repositories start using release_info below.</td>
+            <td></td>
+        </tr>
+        <tr id="release_info">
+            <td><code>release_info</code></td>
+            <td><code><a class='link' href="../ProductReleaseInfo">ProductReleaseInfo</code></td>
+            <td>Release information about this assembly container artifact. TODO(https://fxbug.dev/416239346): Make this a mandatory field once these changes have rolled into all downstream repositories.</td>
             <td></td>
         </tr>
         <tr id="packages">
