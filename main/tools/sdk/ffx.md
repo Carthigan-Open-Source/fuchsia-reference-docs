@@ -400,8 +400,8 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--auth</nobr> | use specific auth mode for oauth2 (see examples; default: pkce).
-| <nobr>--assembly-manifest</nobr> | path to assembly_manifest.json.
-| <nobr>--base-assembly-manifest</nobr> | path to the bast assembly_manifest.json which will be used to compare with the current assembly_manifest.json to produce a diff.
+| <nobr>--assembly-manifest</nobr> | path to the images.json.
+| <nobr>--base-assembly-manifest</nobr> | path to the past images.json which will be used to compare with the current images.json to produce a diff.
 | <nobr>-v, --verbose</nobr> | whether to show the verbose output.
 | <nobr>--visualization-dir</nobr> | path to the directory where HTML visualization should be stored.
 | <nobr>--gerrit-output</nobr> | path where to write the gerrit size report.
