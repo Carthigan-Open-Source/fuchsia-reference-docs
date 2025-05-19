@@ -139,7 +139,7 @@ __SUBCOMMANDS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_config generate board --config <config> [--board-input-bundles <board-input-bundles...>] [--board-input-bundle-sets <board-input-bundle-sets...>] --output <output> [--version <version>] [--version-file <version-file>] [--depfile <depfile>]
+Usage: assembly_config generate board --config <config> [--board-input-bundles <board-input-bundles...>] [--board-input-bundle-sets <board-input-bundle-sets...>] --output <output> [--version <version>] [--version-file <version-file>] [--repo <repo>] [--repo-file <repo-file>] [--depfile <depfile>]
 
 Arguments to generate a board config.
 
@@ -160,6 +160,8 @@ __OPTIONS:__
   --version         release version that this board config corresponds to.
   --version-file    path to a file containing the release version that this
                     config matches.
+  --repo            name of repository where this board is released.
+  --repo-file       path to a file containing the repository information.
   --depfile         a depfile to write.
   --help            display usage information
 
@@ -170,7 +172,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_config generate board-input-bundle --name <name> --output <output> [--drivers <drivers>] [--base-packages <base-packages...>] [--bootfs-packages <bootfs-packages...>] [--cpu-manager-config <cpu-manager-config>] [--energy-model-config <energy-model-config>] [--kernel-boot-args <kernel-boot-args...>] [--power-manager-config <power-manager-config>] [--power-metrics-recorder-config <power-metrics-recorder-config>] [--system-power-mode-config <system-power-mode-config>] [--thermal-config <thermal-config>] [--thread-roles <thread-roles...>] [--sysmem-format-costs-config <sysmem-format-costs-config...>] [--version <version>] [--version-file <version-file>] [--depfile <depfile>]
+Usage: assembly_config generate board-input-bundle --name <name> --output <output> [--drivers <drivers>] [--base-packages <base-packages...>] [--bootfs-packages <bootfs-packages...>] [--cpu-manager-config <cpu-manager-config>] [--energy-model-config <energy-model-config>] [--kernel-boot-args <kernel-boot-args...>] [--power-manager-config <power-manager-config>] [--power-metrics-recorder-config <power-metrics-recorder-config>] [--system-power-mode-config <system-power-mode-config>] [--thermal-config <thermal-config>] [--thread-roles <thread-roles...>] [--sysmem-format-costs-config <sysmem-format-costs-config...>] [--version <version>] [--version-file <version-file>] [--repo <repo>] [--repo-file <repo-file>] [--depfile <depfile>]
 
 Arguments to generate a board input bundle.
 
@@ -219,6 +221,8 @@ __OPTIONS:__
   --version         release version that this BIB corresponds to.
   --version-file    path to a file containing the release version that this BIB
                     matches.
+  --repo            name of repository where this board is released.
+  --repo-file       path to a file containing the repository information.
   --depfile         a depfile to write.
   --help            display usage information
 
@@ -229,7 +233,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_config generate board-input-bundle-set --name <name> [--board-input-bundles <board-input-bundles...>] [--version <version>] [--version-file <version-file>] --output <output> [--depfile <depfile>]
+Usage: assembly_config generate board-input-bundle-set --name <name> [--board-input-bundles <board-input-bundles...>] [--version <version>] [--version-file <version-file>] [--repo <repo>] [--repo-file <repo-file>] --output <output> [--depfile <depfile>]
 
 Arguments to generate a board input bundle set.
 
@@ -247,6 +251,8 @@ __OPTIONS:__
   --version         release version that this BIB corresponds to.
   --version-file    path to a file containing the release version that this BIB
                     matches.
+  --repo            name of repository where this board is released.
+  --repo-file       path to a file containing the repository information.
   --output          the directory to write the board config to.
   --depfile         a depfile to write.
   --help            display usage information
@@ -331,7 +337,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_config generate product --config <config> --output <output> [--depfile <depfile>]
+Usage: assembly_config generate product --config <config> [--repo <repo>] [--repo-file <repo-file>] --output <output> [--depfile <depfile>]
 
 Arguments to generate a product config.
 
@@ -344,6 +350,8 @@ __OPTIONS:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --config          the input product config with absolute paths.
+  --repo            name of repository where this product is released.
+  --repo-file       path to a file containing the repository information.
   --output          the directory to write the product config to.
   --depfile         a depfile to write.
   --help            display usage information
