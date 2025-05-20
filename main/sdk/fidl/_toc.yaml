@@ -506,6 +506,9 @@ toc:
   - title: fuchsia.overnet.protocol
     path: /reference/fidl/fuchsia.overnet.protocol
     version_added: "16"
+  - title: fuchsia.pkg.resolution
+    path: /reference/fidl/fuchsia.pkg.resolution
+    version_added: "HEAD"
   - title: fuchsia.posix
     path: /reference/fidl/fuchsia.posix
     version_added: "11"

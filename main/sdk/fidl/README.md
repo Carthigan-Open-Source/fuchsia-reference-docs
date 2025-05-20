@@ -698,6 +698,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.pkg.resolution/index">fuchsia.pkg.resolution</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.posix/index">fuchsia.posix</a></td>
     <td></td>
 </tr>
