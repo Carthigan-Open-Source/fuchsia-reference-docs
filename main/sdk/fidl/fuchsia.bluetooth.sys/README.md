@@ -431,6 +431,42 @@ added, modified, or removed from the entries reported since the most recent call
         </tr>
 </table>
 
+## AddressLookup {#AddressLookup}
+*Defined in [fuchsia.bluetooth.sys/address_lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/address_lookup.fidl;l=17)*
+<p>Protocol used for finding a peer's bluetooth address.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### Lookup {#AddressLookup.Lookup}
+
+
+
+
+#### Request {#AddressLookup.Lookup_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#AddressLookupLookupRequest'>AddressLookupLookupRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#AddressLookup.Lookup_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#AddressLookup_Lookup_Result'>AddressLookup_Lookup_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Bootstrap {#Bootstrap}
 *Defined in [fuchsia.bluetooth.sys/bootstrap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/bootstrap.fidl;l=22)*
 <p>Protocol used to initialize persistent core Bluetooth data. This protocol populates data that
@@ -1115,6 +1151,21 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 
 &lt;EMPTY&gt;
 
+### AddressLookup_Lookup_Response  {#AddressLookup_Lookup_Response data-text="AddressLookup_Lookup_Response"}
+*Defined in [fuchsia.bluetooth.sys/address_lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/address_lookup.fidl;l=20)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="AddressLookup_Lookup_Response.bd_addr">
+            <td><code>bd_addr</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Bootstrap_Commit_Response  {#Bootstrap_Commit_Response data-text="Bootstrap_Commit_Response"}
 *Defined in [fuchsia.bluetooth.sys/bootstrap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/bootstrap.fidl;l=37)*
 
@@ -1467,6 +1518,26 @@ communication; it merely enforces stricter policies on all encrypted communicati
         </tr>
 </table>
 
+### LookupError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LookupError data-text="LookupError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.sys/address_lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/address_lookup.fidl;l=9)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="LookupError.NOT_FOUND">
+<td><h3 id="LookupError.NOT_FOUND" class="add-link hide-from-toc">NOT_FOUND</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="LookupError.MISSING_ARGUMENT">
+<td><h3 id="LookupError.MISSING_ARGUMENT" class="add-link hide-from-toc">MISSING_ARGUMENT</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+</table>
+
 ### OutputCapability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OutputCapability data-text="OutputCapability"}
 Type: <code>uint32</code>
 
@@ -1639,6 +1710,23 @@ page scan while the <code>ProcedureToken</code> is held open.
 NOTE: The system will remain non-connectable until all <a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Access'>Access</a>
 clients drop their tokens.</p>
 </td>
+        </tr>
+</table>
+
+### AddressLookupLookupRequest  {#AddressLookupLookupRequest data-text="AddressLookupLookupRequest"}
+
+
+*Defined in [fuchsia.bluetooth.sys/address_lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/address_lookup.fidl;l=18)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="AddressLookupLookupRequest.peer_id">
+<td><h3 id="AddressLookupLookupRequest.peer_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>peer_id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
@@ -2417,6 +2505,36 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### AddressLookup_Lookup_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AddressLookup_Lookup_Result data-text="AddressLookup_Lookup_Result"}
+*Defined in [fuchsia.bluetooth.sys/address_lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/address_lookup.fidl;l=20)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="AddressLookup_Lookup_Result.response">
+<td><h3 id="AddressLookup_Lookup_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AddressLookup_Lookup_Response'>AddressLookup_Lookup_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="AddressLookup_Lookup_Result.err">
+<td><h3 id="AddressLookup_Lookup_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#LookupError'>LookupError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="AddressLookup_Lookup_Result.framework_err">
+<td><h3 id="AddressLookup_Lookup_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
