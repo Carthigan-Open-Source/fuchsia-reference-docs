@@ -4924,7 +4924,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
                 <code>uint64</code>
             </td>
             <td><p>Time of last change to the metadata in nanoseconds since the Unix epoch, UTC.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="ImmutableNodeAttributes.options">
