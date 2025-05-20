@@ -16862,6 +16862,7 @@ __Subcommands__ | &nbsp;
 | [get-time](#ffx_target_get-time) | Returns the current time in the system monotonic clock.
 | [list](#ffx_target_list) | List all targets
 | [off](#ffx_target_off) | Powers off a target
+| [package](#ffx_target_package) | Interact with target package management
 | [reboot](#ffx_target_reboot) | Reboots a target
 | [remove](#ffx_target_remove) | Make the daemon forget a specific target
 | [repository](#ffx_target_repository) | Interact with target repository registration
@@ -17718,6 +17719,60 @@ select` or `ffx component knock` can be used.</pre>
 __Errors__ | &nbsp;
 ----------- | ------
 | 1 | Timeout while powering off target.
+
+
+### package {#ffx_target_package}
+
+Interact with target package management
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target package [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [resolve](#ffx_target_package_resolve) | Resolve packages from configured repositories on a target
+
+
+
+
+__Notes__
+
+* <pre>The `package` subcommand contains various commands for package management on-target.
+
+    Most of the commands depend on the RCS (Remote Control Service) on the target.</pre>
+
+
+
+
+#### resolve {#ffx_target_package_resolve}
+
+Resolve packages from configured repositories on a target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target package resolve [package]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
 
 
 ### reboot {#ffx_target_reboot}
