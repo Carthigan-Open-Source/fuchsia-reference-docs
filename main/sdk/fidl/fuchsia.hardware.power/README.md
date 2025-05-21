@@ -525,8 +525,8 @@ Used to associate power consumers that belong to the same power domain.</p>
 ### DomainMetadata  {#DomainMetadata data-text="DomainMetadata"}
 
 
-*Defined in [fuchsia.hardware.power/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/metadata.fidl;l=15)*
-<p>Passed to the power core driver in metadata as DEVICE_METADATA_POWER_DOMAINS.</p>
+*Defined in [fuchsia.hardware.power/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/metadata.fidl;l=16)*
+<p>Passed to the power core driver in metadata.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
