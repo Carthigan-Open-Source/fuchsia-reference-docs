@@ -4,6 +4,12 @@ Configuration options for the feedback configuration area.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="snapshot_exclusion">
+            <td><code>snapshot_exclusion</code></td>
+            <td><code><a class='link' href="../SnapshotExclusionConfig">SnapshotExclusionConfig</code></td>
+            <td>Configuration options for excluding items from snapshots.</td>
+            <td></td>
+        </tr>
         <tr id="remote_device_id_provider">
             <td><code>remote_device_id_provider</code></td>
             <td><code>bool</code></td>

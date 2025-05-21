@@ -517,6 +517,10 @@ no description</td>
     <td>Severities a log message can have, often called the log's "level".</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/SnapshotExclusionConfig">SnapshotExclusionConfig</a></td>
+    <td>Configuration options for excluding items from snapshots.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/Snoop">Snoop</a></td>
     <td>Specifies the configuration for the Bluetooth Snoop component (`bt-snoop`).</td>
 </tr>
