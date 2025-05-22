@@ -13,13 +13,13 @@ Configuration options for the feedback configuration area.
         <tr id="remote_device_id_provider">
             <td><code>remote_device_id_provider</code></td>
             <td><code>bool</code></td>
-            <td></td>
+            <td>If true, Feedback will retrieve the device ID via the fuchsia.feedback.DeviceIdProvider FIDL protocol rather than using its local implementation.</td>
             <td></td>
         </tr>
         <tr id="large_disk">
             <td><code>large_disk</code></td>
             <td><code>bool</code></td>
-            <td></td>
+            <td>If true, Feedback will apply the config found at //src/developer/forensics/feedback/configs/product/large_disk.json. Compared to the default, this will persist snapshots to disk if the network is unavailable.</td>
             <td></td>
         </tr>
         <tr id="include_kernel_logs_in_last_reboot_info">
@@ -31,7 +31,7 @@ Configuration options for the feedback configuration area.
         <tr id="flash_ts_feedback_id_component_url">
             <td><code>flash_ts_feedback_id_component_url</code></td>
             <td><code>\[string]</code></td>
-            <td></td>
+            <td>The URL of the component, if any, that satisfies the requirements found at //src/developer/forensics/flash_ts_feedback_id/meta/README.md. Namely, the component that implements the fuchsia.feedback.DeviceIdProvider and google.flashts.Reader protocols.</td>
             <td></td>
         </tr>
 </table>
