@@ -1239,7 +1239,7 @@ typedef struct zx_info_bti {
 } zx_info_bti_t;
 ```
 
-### Topic ZX_INFO_IOB
+### ZX_INFO_IOB
 
 *handle* type: `IOBuffer`
 
@@ -1258,7 +1258,7 @@ typedef struct zx_info_iob {
 } zx_info_iob_t;
 ```
 
-### Topic ZX_INFO_IOB_REGIONS
+### ZX_INFO_IOB_REGIONS
 
 Returns information about each region of an IOB as an array of `zx_iob_region_info_t`
 
