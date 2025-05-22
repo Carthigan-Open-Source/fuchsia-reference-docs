@@ -11,7 +11,7 @@
 ## CaseIterator {#CaseIterator}
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=579)*
 <p>Iterator for listing available test cases.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 
 ### GetNext {#CaseIterator.GetNext}
@@ -122,7 +122,7 @@ after running all the tests.</p>
 
 ## Query {#Query}
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=555)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 
 ### Enumerate {#Query.Enumerate}
@@ -221,7 +221,7 @@ after running all the tests.</p>
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=602)*
 <p>This is the entry point of running test suites. A test &quot;run&quot; consists of
 multiple test &quot;suites&quot; which consists of running multiple &quot;test cases&quot;.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 
 ### AddSuite {#RunBuilder.AddSuite}
@@ -357,7 +357,7 @@ channel once it is done.</p>
 the events are drained.
 If the client disconnects, the tests will be terminated immediately and all
 results discarded.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 
 ### GetEvents {#RunController.GetEvents}
@@ -425,7 +425,7 @@ and all results discarded.</p>
 <p>Iterator over events for the run. This method is a hanging get; it
 returns an empty vector only when there will be no further events
 (the run completed).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 
 
@@ -617,7 +617,7 @@ iteration is complete.</p>
 
 ### CaseArtifact [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CaseArtifact data-text="CaseArtifact"}
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=853)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -641,7 +641,7 @@ iteration is complete.</p>
 
 ### CaseFinished  {#CaseFinished data-text="CaseFinished"}
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=865)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -657,7 +657,7 @@ iteration is complete.</p>
 
 ### CaseFound  {#CaseFound data-text="CaseFound"}
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=839)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -683,7 +683,7 @@ iteration is complete.</p>
 
 ### CaseStarted  {#CaseStarted data-text="CaseStarted"}
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=848)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -699,7 +699,7 @@ iteration is complete.</p>
 
 ### CaseStopped  {#CaseStopped data-text="CaseStopped"}
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=859)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -765,19 +765,19 @@ closed, the directory is no longer retained.</p>
 
 ### RunStarted  {#RunStarted data-text="RunStarted"}
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=769)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 &lt;EMPTY&gt;
 
 ### RunStopped  {#RunStopped data-text="RunStopped"}
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=772)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 &lt;EMPTY&gt;
 
 ### Stderr [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Stderr data-text="Stderr"}
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=930)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -793,7 +793,7 @@ closed, the directory is no longer retained.</p>
 
 ### Stdout [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Stdout data-text="Stdout"}
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=925)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -809,7 +809,7 @@ closed, the directory is no longer retained.</p>
 
 ### SuiteArtifact [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SuiteArtifact data-text="SuiteArtifact"}
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=870)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -855,13 +855,13 @@ closed, the directory is no longer retained.</p>
 
 ### SuiteStarted  {#SuiteStarted data-text="SuiteStarted"}
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=836)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 &lt;EMPTY&gt;
 
 ### SuiteStopped  {#SuiteStopped data-text="SuiteStopped"}
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=875)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -888,7 +888,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=881)*
 <p>Represent status of a test case run execution.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -991,7 +991,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=778)*
 <p>Option which specifies which kind of iterator the client supports</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1096,7 +1096,7 @@ Type: <code>uint32</code>
 preference, from lowest priority to highest priority.
 for example, if all Cases PASSED except one that FAILED, the status for the
 whole suite will be FAILED.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1187,7 +1187,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=589)*
 <p>Description of an enumerated test case.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1356,7 +1356,7 @@ for details.</p>
 
 
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=749)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1383,7 +1383,7 @@ for details.</p>
 
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=647)*
 <p>Optional additional instructions for executing a test suite.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1653,7 +1653,7 @@ support stopping running test suites.</p>
 
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=711)*
 <p>Optional instructions for how to execute and schedule suites in the test run.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1704,7 +1704,7 @@ Defaults to false.</p>
 
 
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=785)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2145,7 +2145,7 @@ This uses the protocol specified in fuchsia.diagnostics.host.ArchiveReader.</p>
 <p>Various events for run execution. The first event for a test run will
 always be <code>run_started</code>. <code>run_stopped</code> fires when the test run stops
 and will always fire after <code>run_started</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RunEventPayload.run_started">
@@ -2242,7 +2242,7 @@ In the case where the client completely drains all events for a suite,
 cases, even if the test component fails to report a result.
 In the case a test is hung, GetEvents will hang and not complete, unless
 a timeout has been specified in RunOptions.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SuiteEventPayload.case_found">
@@ -2477,7 +2477,7 @@ event.</p>
             <td>
                 <code>string</code>[<code><a class='link' href='../fuchsia.test/'>fuchsia.test</a>/<a class='link' href='../fuchsia.test/#MAX_TEST_NAME'>MAX_TEST_NAME</a></code>]</td>
             <td><p>Human-readable name for a test case.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 </td>
         </tr>
         <tr id="TestCaseId">
