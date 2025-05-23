@@ -44,7 +44,9 @@ improved clarity.</p>
 
 
 ## Reader {#Reader}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=434)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=482)*
+<p>This protocol is required for Composite audio drivers, and unsupported for other audio driver
+types (Codec, Dai, StreamConfig).</p>
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_signal_processing">[Signal Processing Interface]</a>.</p>
 
@@ -52,9 +54,7 @@ improved clarity.</p>
 ### GetElements {#Reader.GetElements}
 
 <p>Returns a vector of supported processing elements.
-Must return one or more processing elements, or <code>ZX_ERR_NOT_SUPPORTED</code>.
-If <code>GetTopologies</code> returns one or more topologies, then <code>GetElements</code> must return one or
-more elements.</p>
+This vector must include one or more processing elements.</p>
 
 
 
@@ -78,13 +78,12 @@ more elements.</p>
 ### GetTopologies {#Reader.GetTopologies}
 
 <p>Returns a vector of supported topologies.
-Must return one or more topologies, or <code>ZX_ERR_NOT_SUPPORTED</code>.
-If more than one topology is returned, then the client may choose any of the topologies from
-the list with <code>SetTopology</code>.
-If only one topology is returned, then the topology definition is informational only since
-the one and only topology used can't be changed with <code>SetTopology</code>.
-If <code>GetElements</code> returns one or more elements, then <code>GetTopologies</code> must return one or
-more topologies.</p>
+This vector must include one or more topologies.
+If more than one topology is returned, then the client may select any topology from the
+list by calling <code>SetTopology</code>.
+If only one topology is returned, <code>SetTopology</code> can still be called but causes no change.</p>
+<p>Each Element must be included in at least one Topology, but need not be included in every
+Topology.</p>
 
 
 
@@ -108,13 +107,15 @@ more topologies.</p>
 ### WatchElementState {#Reader.WatchElementState}
 
 <p>Get the processing element state via a hanging get.
-For a given <code>processing_element_id</code>, the driver will reply to the first <code>WatchElementState</code>
-sent by the client. The driver will not respond to subsequent client <code>WatchElementState</code>
-calls for a given <code>processing_element_id</code> until any field of the <code>Element</code> table changes
-from what was most recently reported for that <code>processing_element_id</code>.</p>
+For a given <code>processing_element_id</code>, the driver will immediately reply to the first
+<code>WatchElementState</code> sent by the client. The driver will not respond to subsequent client
+<code>WatchElementState</code> calls for that <code>processing_element_id</code> until any portion of the
+<code>ElementState</code> has changed from what was most recently reported for that element.</p>
+<p>The driver will close the protocol channel with an error of <code>ZX_ERR_INVALID_ARGS</code>, if
+<code>processing_element_id</code> does not match an ElementId returned by <code>GetElements</code>.</p>
 <p>The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
 method is called again while there is already a pending <code>WatchElementState</code> for this client
-and processing_element_id.</p>
+and <code>processing_element_id</code>.</p>
 
 
 
@@ -146,10 +147,10 @@ and processing_element_id.</p>
 ### WatchTopology {#Reader.WatchTopology}
 
 <p>Get the current topology via a hanging get.
-The driver will immediately reply to the first <code>WatchTopology</code> sent by each client. The
-driver will not respond to subsequent <code>WatchTopology</code> calls from that client until the
-signal-processing topology changes, which occurs as a result of a <code>SetTopology</code> call.
-The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
+The driver will immediately reply to the first <code>WatchTopology</code> sent by each client.
+The driver will not respond to subsequent <code>WatchTopology</code> calls from that client until the
+signal processing topology changes; this occurs as a result of a <code>SetTopology</code> call.</p>
+<p>The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
 method is called again while there is already a pending <code>WatchTopology</code> for this client.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
@@ -173,7 +174,9 @@ method is called again while there is already a pending <code>WatchTopology</cod
 </table>
 
 ## SignalProcessing {#SignalProcessing}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=374)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=408)*
+<p>This protocol is required for Composite audio drivers, and unsupported for other audio driver
+types (Codec, Dai, StreamConfig).</p>
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_signal_processing">[Signal Processing Interface]</a>.</p>
 
@@ -181,9 +184,7 @@ method is called again while there is already a pending <code>WatchTopology</cod
 ### GetElements {#SignalProcessing.GetElements}
 
 <p>Returns a vector of supported processing elements.
-Must return one or more processing elements, or <code>ZX_ERR_NOT_SUPPORTED</code>.
-If <code>GetTopologies</code> returns one or more topologies, then <code>GetElements</code> must return one or
-more elements.</p>
+This vector must include one or more processing elements.</p>
 
 
 
@@ -207,13 +208,12 @@ more elements.</p>
 ### GetTopologies {#SignalProcessing.GetTopologies}
 
 <p>Returns a vector of supported topologies.
-Must return one or more topologies, or <code>ZX_ERR_NOT_SUPPORTED</code>.
-If more than one topology is returned, then the client may choose any of the topologies from
-the list with <code>SetTopology</code>.
-If only one topology is returned, then the topology definition is informational only since
-the one and only topology used can't be changed with <code>SetTopology</code>.
-If <code>GetElements</code> returns one or more elements, then <code>GetTopologies</code> must return one or
-more topologies.</p>
+This vector must include one or more topologies.
+If more than one topology is returned, then the client may select any topology from the
+list by calling <code>SetTopology</code>.
+If only one topology is returned, <code>SetTopology</code> can still be called but causes no change.</p>
+<p>Each Element must be included in at least one Topology, but need not be included in every
+Topology.</p>
 
 
 
@@ -236,31 +236,38 @@ more topologies.</p>
 
 ### SetElementState {#SignalProcessing.SetElementState}
 
-<p>Controls a processing element using a unique ElementId returned by <code>GetElements</code>.
-Note that <code>SettableElementState</code> is a subset of <code>ElementState</code>, because some fields returned
-from <code>WatchElementState</code> (e.g. <code>latency</code>) can only be observed (not set) by the client.</p>
-<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
-by <code>GetElements</code> or the type of <code>SettableTypeSpecificElementState</code> does not
-match the <code>ElementType</code> of the processing element returned by
-<code>GetElements</code> for this id.
-The driver may return <code>ZX_ERR_INVALID_ARGS</code> if the <code>state</code> values are invalid, i.e. any
-of the values violates rules specified in this protocol, e.g. trying to change an
-<code>EQUALIZER</code> processing element's <code>EqualizerBandState</code> <code>frequency</code> when this processing
-element did not advertise <code>CAN_CONTROL_FREQUENCY</code> in its <code>supported_controls</code>.</p>
-<p><code>SetElementState</code> may be called before or after non-<code>SignalProcessing</code> protocol
-calls. If called after non-<code>SignalProcessing</code> protocol calls then
-<code>SetElementState</code> may or may not require renegotiation of the driver state as
-reached with calls of the protocol composing <code>SignalProcessing</code>, e.g. <code>Dai</code>.
-For instance, <code>SetElementState</code> changing an <code>AGL</code> processing element's parameters
-may not require renegotiation of the <code>Dai</code> state because changing a gain parameter usually
-does not change the set of supported audio formats.
-By contrast, if <code>SetElementState</code> changes the parameters of a <code>CONNECTION_POINT</code>
-element, the change may require renegotiation because it may invalidate the set of
-supported formats returned in a previous <code>GetDaiFormats</code> <code>Dai</code> protocol call.</p>
-<p>It is the driver's job to determine when renegotiation is required. If renegotiation is
-required, then <code>SetElementState</code> must return <code>ZX_ERR_BAD_STATE</code> and the client must
-close the protocol channel such that the protocol negotiations are started over.
-The client then must make the <code>SetElementState</code> call that returned
+<p>Controls the processing element specified by <code>processing_element_id</code>, a unique ElementId
+returned by <code>GetElements</code>.
+The <code>state</code> specified in calls to <code>SetElementState</code> is a <code>SettableElementState</code>. This is a
+subset of <code>ElementState</code> because some fields returned by <code>WatchElementState</code> (e.g. <code>latency</code>
+or <code>plug_state</code>) can only be observed (not set) by the client.</p>
+<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>processing_element_id</code> does not match a known ElementId
+returned by <code>GetElements</code>, or if <code>state</code> is not valid for the element. This entails any
+violation of the rules specified in this protocol.</p>
+<p>Examples:
+<code>state</code> specifies that an element should be stopped or bypassed, but the corresponding
+element does not specify (or explicitly set to false) <code>can_stop</code> or <code>can_bypass</code>.
+<code>state</code> includes a <code>type_specific</code> entry, but that <code>SettableTypeSpecificElementState</code> does
+not match the <code>ElementType</code> of the element corresponding to <code>processing_element_id</code>.
+<code>state</code> changes an <code>EqualizerBandState</code> for an <code>EQUALIZER</code> element (so far so good), but
+specifies a change to <code>frequency</code> when this element did not set <code>CAN_CONTROL_FREQUENCY</code>
+in its <code>supported_controls</code>.
+<code>state</code> specifies a <code>GainElementState</code> for a <code>GAIN</code> element with a <code>gain</code> value that is
+-infinity, NAN, or outside the Element's stated <a class='link' href='#min_gain`, `max_gain'>min_gain<code>, </code>max_gain</a> range.</p>
+<p>Callers may intersperse method calls to the <code>SignalProcessing</code> protocol with calls to other
+driver protocols. Some non-<code>SignalProcessing</code> configuration changes may require a
+renegotiation of the driver state before certain elements can receive a <code>SetElementState</code>.
+For example, if a <code>DaiFormat</code> is changed, then <code>SetElementState</code> changing an <code>AGL</code> element's
+parameters may not require renegotiation of driver state because changing gain parameters
+usually does not change the set of supported audio formats.
+By contrast, following the same <code>DaiFormat</code> change, before <code>SetElementState</code> can be called
+on a <code>CONNECTION_POINT</code> element, the driver state may need to be reestablished because the
+format change may invalidate the set of supported formats returned in a previous
+<code>GetDaiFormats</code> protocol call for another part of the Topology.</p>
+<p>It is the driver's job to determine when renegotiation is required. When this is needed,
+the related <code>SetElementState</code> call must return <code>ZX_ERR_BAD_STATE</code> and the client must
+close the protocol channel entirely, such that the protocol negotiations are started over.
+The client then must re-invoke the <code>SetElementState</code> call that returned
 <code>ZX_ERR_BAD_STATE</code> before any non-<code>SignalProcessing</code> protocol calls.</p>
 
 
@@ -298,12 +305,13 @@ The client then must make the <code>SetElementState</code> call that returned
 
 ### SetTopology {#SignalProcessing.SetTopology}
 
-<p>Sets the topology to be used using an id to the vector returned by <code>GetTopologies</code>.
-The current topology is communicated by <code>WatchTopology</code> responses. To change which topology
-is active, a client uses <code>SetTopology</code>.
-If the specified <code>topology_id</code> is not within the<code>topologies</code> returned by <code>GetTopologies</code>,
-this call will return <code>ZX_ERR_INVALID_ARGS</code>.
-If <code>GetTopologies</code> returns only one <code>Topology</code>, <code>SetTopology</code> is optional and has no effect.</p>
+<p>Sets the currently active topology by specifying a <code>topology_id</code>, which matches to an entry
+in the vector returned by <code>GetTopologies</code>.
+The currently active topology is communicated by <code>WatchTopology</code> responses. To change which
+topology is active, a client uses <code>SetTopology</code>.</p>
+<p>If <code>GetTopologies</code> returns only one <code>Topology</code>, <code>SetTopology</code> is optional and has no effect.</p>
+<p>This call will fail and return <code>ZX_ERR_INVALID_ARGS</code> if the specified <code>topology_id</code> is not
+found within the<code>topologies</code> returned by <code>GetTopologies</code>.</p>
 <p><code>SetTopology</code> may be called before or after non-<code>SignalProcessing</code> protocol calls.
 If called after non-<code>SignalProcessing</code> protocol calls, then <code>SetTopology</code> may return
 <code>ZX_ERR_BAD_STATE</code> to indicate that the operation can not proceed without renegotiation of
@@ -339,13 +347,15 @@ the driver state. See <code>SetElementState</code> for further discussion.</p>
 ### WatchElementState {#SignalProcessing.WatchElementState}
 
 <p>Get the processing element state via a hanging get.
-For a given <code>processing_element_id</code>, the driver will reply to the first <code>WatchElementState</code>
-sent by the client. The driver will not respond to subsequent client <code>WatchElementState</code>
-calls for a given <code>processing_element_id</code> until any field of the <code>Element</code> table changes
-from what was most recently reported for that <code>processing_element_id</code>.</p>
+For a given <code>processing_element_id</code>, the driver will immediately reply to the first
+<code>WatchElementState</code> sent by the client. The driver will not respond to subsequent client
+<code>WatchElementState</code> calls for that <code>processing_element_id</code> until any portion of the
+<code>ElementState</code> has changed from what was most recently reported for that element.</p>
+<p>The driver will close the protocol channel with an error of <code>ZX_ERR_INVALID_ARGS</code>, if
+<code>processing_element_id</code> does not match an ElementId returned by <code>GetElements</code>.</p>
 <p>The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
 method is called again while there is already a pending <code>WatchElementState</code> for this client
-and processing_element_id.</p>
+and <code>processing_element_id</code>.</p>
 
 
 
@@ -377,10 +387,10 @@ and processing_element_id.</p>
 ### WatchTopology {#SignalProcessing.WatchTopology}
 
 <p>Get the current topology via a hanging get.
-The driver will immediately reply to the first <code>WatchTopology</code> sent by each client. The
-driver will not respond to subsequent <code>WatchTopology</code> calls from that client until the
-signal-processing topology changes, which occurs as a result of a <code>SetTopology</code> call.
-The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
+The driver will immediately reply to the first <code>WatchTopology</code> sent by each client.
+The driver will not respond to subsequent <code>WatchTopology</code> calls from that client until the
+signal processing topology changes; this occurs as a result of a <code>SetTopology</code> call.</p>
+<p>The driver will close the protocol channel with an error of <code>ZX_ERR_BAD_STATE</code>, if this
 method is called again while there is already a pending <code>WatchTopology</code> for this client.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
@@ -407,8 +417,9 @@ method is called again while there is already a pending <code>WatchTopology</cod
 ## **STRUCTS**
 
 ### EdgePair  {#EdgePair data-text="EdgePair"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=351)*
-<p>Edge pairs between processing elements used to define ordering in processing elements
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=365)*
+<p>Edge pairs between processing elements, used to specify how audio flows sequentially through
+a collection of processing elements
 arrangements.</p>
 
 <table>
@@ -432,7 +443,7 @@ arrangements.</p>
 </table>
 
 ### Reader_GetElements_Response  {#Reader_GetElements_Response data-text="Reader_GetElements_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=440)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=485)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -447,7 +458,7 @@ arrangements.</p>
 </table>
 
 ### Reader_GetTopologies_Response  {#Reader_GetTopologies_Response data-text="Reader_GetTopologies_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=468)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=515)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -462,7 +473,7 @@ arrangements.</p>
 </table>
 
 ### Reader_WatchTopology_Response  {#Reader_WatchTopology_Response data-text="Reader_WatchTopology_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=479)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=527)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -477,12 +488,12 @@ arrangements.</p>
 </table>
 
 ### SignalProcessing_SetElementState_Response  {#SignalProcessing_SetElementState_Response data-text="SignalProcessing_SetElementState_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=414)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=474)*
 
 &lt;EMPTY&gt;
 
 ### SignalProcessing_SetTopology_Response  {#SignalProcessing_SetTopology_Response data-text="SignalProcessing_SetTopology_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=429)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=428)*
 
 &lt;EMPTY&gt;
 
@@ -563,6 +574,8 @@ Input below the level is unaffected, and peaks above the level are attenuated.</
 <td><h3 id="ElementType.ENDPOINT" class="add-link hide-from-toc">ENDPOINT</h3></td>
             <td><code>12</code></td>
             <td><p>The start/end of a pipeline.</p>
+<h1>Deprecation</h1>
+<p>Use <code>RING_BUFFER</code> or <code>DAI_INTERCONNECT</code> instead.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
 </td>
         </tr>
@@ -587,8 +600,10 @@ This is the second of two types of elements that can start/end processing pipeli
 ### EndpointType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EndpointType data-text="EndpointType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl;l=35)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl;l=39)*
 <p>Endpoint types.</p>
+<h1>Deprecation</h1>
+<p>Use <code>ElementType</code> <code>RING_BUFFER</code> or <code>DAI_INTERCONNECT</code> instead.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
 
 <table>
@@ -778,8 +793,8 @@ Type: <code>uint8</code>
 ### DaiInterconnect  {#DaiInterconnect data-text="DaiInterconnect"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl;l=70)*
-<p>Parameters for an <code>Element</code> with <code>type</code> equal to <code>DAI_INTERCONNECT</code>.</p>
+*Defined in [fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl;l=82)*
+<p>Parameters for an <code>Element</code> with <code>ElementType</code> <code>DAI_INTERCONNECT</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 <table>
@@ -799,8 +814,8 @@ Type: <code>uint8</code>
 ### DaiInterconnectElementState  {#DaiInterconnectElementState data-text="DaiInterconnectElementState"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl;l=79)*
-<p>State for an <code>Element</code> with <code>type</code> equal to <code>DAI_INTERCONNECT</code>.</p>
+*Defined in [fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl;l=91)*
+<p>State for an <code>Element</code> with <code>ElementType</code> <code>DAI_INTERCONNECT</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 <table>
@@ -827,7 +842,7 @@ is currently configured.</p>
 for minimum lead time (during playback) and minimum capture delay (during capture).</p>
 <p>If not included, <code>external_delay</code> is unknown; the client may treat it however it chooses
 (e.g. consider it zero or some other duration, autodetect it, etc).</p>
-<p>Optional.</p>
+<p>Optional. If specified, must be non-negative.</p>
 </td>
         </tr>
 </table>
@@ -846,10 +861,9 @@ for minimum lead time (during playback) and minimum capture delay (during captur
             <td>
                 <code>vector&lt;<a class='link' href='#DynamicsBand'>DynamicsBand</a>&gt;:64</code>
             </td>
-            <td><p><code>Dynamics</code> elements in this protocol may support multiple bands, each
-specifying a number of parameters in <code>DynamicsElementState</code> that can be changed
-with <code>SetElementState</code>.
-The number of elements of the <code>bands</code> vector determines the number of bands supported by
+            <td><p><code>Dynamics</code> elements in this protocol may support multiple bands. Each band specifies a
+number of parameters in <code>DynamicsElementState</code> that can be changed with <code>SetElementState</code>.
+The number of elements in the <code>bands</code> vector determines the number of bands supported by
 this processing element.</p>
 <p>Required. Must contain at least one entry.</p>
 </td>
@@ -860,7 +874,8 @@ this processing element.</p>
             <td>
                 <code><a class='link' href='#DynamicsSupportedControls'>DynamicsSupportedControls</a></code>
             </td>
-            <td><p>The controls supported by this processing element.</p>
+            <td><p>The controls supported by this processing element (i.e. that can be changed by a call to
+<code>SetElementState</code>).</p>
 <p>Optional.</p>
 </td>
         </tr>
@@ -893,7 +908,7 @@ protocol is closed.</p>
 
 *Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=95)*
 <p>State for a single band within an <code>Element</code> with <code>type</code> equal to <code>DYNAMICS</code>.
-Servers may include control band fields even if the values are not able to be changed by the
+<code>WatchElementState</code> may return control band fields, even if the values cannot be changed by the
 client (i.e. the bits are not set in <code>supported_controls</code>).</p>
 
 <table>
@@ -940,7 +955,7 @@ processing to specify (together with min_frequency) that the band is full range.
             <td><p>The value beyond which the dynamics main processing starts (subject to the
 <code>knee_width_db</code>), in input dB.
 Some signal processing like <code>input_gain</code> and <code>output_gain</code> are not affected by this value.</p>
-<p>Required.</p>
+<p>Required. Must be finite.</p>
 </td>
         </tr>
         <tr id="DynamicsBandState.threshold_type">
@@ -950,9 +965,9 @@ Some signal processing like <code>input_gain</code> and <code>output_gain</code>
                 <code><a class='link' href='#ThresholdType'>ThresholdType</a></code>
             </td>
             <td><p>Dynamics processing is applied <code>ABOVE</code> or <code>BELOW</code> the threshold.</p>
-<p>Required for a server.
-A client must not include this field in a <code>SetElementState</code> if
-<code>DynamicsSupportedControls.THRESHOLD_TYPE</code> is not set in <code>supported_controls</code>.</p>
+<p>Required for <code>WatchElementState</code>.
+Disallowed in <code>SetElementState</code> if <code>DynamicsSupportedControls.THRESHOLD_TYPE</code> is not set
+in <code>supported_controls</code>.</p>
 </td>
         </tr>
         <tr id="DynamicsBandState.ratio">
@@ -962,7 +977,7 @@ A client must not include this field in a <code>SetElementState</code> if
                 <code>float32</code>
             </td>
             <td><p>The input-to-output dB ratio above or below (see <code>threshold_type</code>) the knee region.</p>
-<p>Required.</p>
+<p>Required. Must be finite.</p>
 </td>
         </tr>
         <tr id="DynamicsBandState.knee_width_db">
@@ -975,9 +990,9 @@ A client must not include this field in a <code>SetElementState</code> if
 If not included, the width of the knee region is unspecified.
 A value of zero is a &quot;hard&quot; knee; larger values lead to &quot;softer&quot; knees.
 This knee is centered on <code>threshold_db</code>.</p>
-<p>Optional.
-A client must not include this field in a <code>SetElementState</code> if
-<code>DynamicsSupportedControls.KNEE_WIDTH</code> is not set in <code>supported_controls</code>.</p>
+<p>Optional. If specified, must be finite.
+Disallowed in <code>SetElementState</code> if <code>DynamicsSupportedControls.KNEE_WIDTH</code> is not set
+in <code>supported_controls</code>.</p>
 </td>
         </tr>
         <tr id="DynamicsBandState.attack">
@@ -988,9 +1003,9 @@ A client must not include this field in a <code>SetElementState</code> if
             </td>
             <td><p>Attack time.
 If not included, the attack time is unspecified.</p>
-<p>Optional.
-A client must not include this field in a <code>SetElementState</code> if
-<code>DynamicsSupportedControls.ATTACK</code> is not set in <code>supported_controls</code>.</p>
+<p>Optional. If specified, must be non-negative.
+Disallowed in <code>SetElementState</code> if <code>DynamicsSupportedControls.ATTACK</code> is not set
+in <code>supported_controls</code>.</p>
 </td>
         </tr>
         <tr id="DynamicsBandState.release">
@@ -1001,9 +1016,9 @@ A client must not include this field in a <code>SetElementState</code> if
             </td>
             <td><p>Release time.
 If not included, the release time is unspecified.</p>
-<p>Optional.
-A client must not include this field in a <code>SetElementState</code> if
-<code>DynamicsSupportedControls.RELEASE</code> is not set in <code>supported_controls</code>.</p>
+<p>Optional. If specified, must be non-negative.
+Disallowed in <code>SetElementState</code> if <code>DynamicsSupportedControls.RELEASE</code> is not set
+in <code>supported_controls</code>.</p>
 </td>
         </tr>
         <tr id="DynamicsBandState.output_gain_db">
@@ -1014,9 +1029,9 @@ A client must not include this field in a <code>SetElementState</code> if
             </td>
             <td><p>Output (a.k.a. make up or post) gain value in dB.
 If not included, the output gain is unspecified.</p>
-<p>Optional.
-A client must not include this field in a <code>SetElementState</code> if
-<code>DynamicsSupportedControls.OUTPUT_GAIN</code> is not set in <code>supported_controls</code>.</p>
+<p>Optional. If specified, must be finite.
+Disallowed in <code>SetElementState</code> if <code>DynamicsSupportedControls.OUTPUT_GAIN</code> is not set
+in <code>supported_controls</code>.</p>
 </td>
         </tr>
         <tr id="DynamicsBandState.input_gain_db">
@@ -1025,11 +1040,11 @@ A client must not include this field in a <code>SetElementState</code> if
             <td>
                 <code>float32</code>
             </td>
-            <td><p>input (a.k.a. pre) gain value in dB.
+            <td><p>Input (a.k.a. pre) gain value in dB.
 If not included, the input gain is unspecified.</p>
-<p>Optional.
-A client must not include this field in a <code>SetElementState</code> if
-<code>DynamicsSupportedControls.INPUT_GAIN</code> is not set in <code>supported_controls</code>.</p>
+<p>Optional. If specified, must be finite.
+Disallowed in <code>SetElementState</code> if <code>DynamicsSupportedControls.INPUT_GAIN</code> is not set
+in <code>supported_controls</code>.</p>
 </td>
         </tr>
         <tr id="DynamicsBandState.level_type">
@@ -1041,8 +1056,8 @@ A client must not include this field in a <code>SetElementState</code> if
             <td><p>Level type (peak or RMS).
 If not included, the level type is unspecified.</p>
 <p>Optional.
-A client must not include this field in a <code>SetElementState</code> if
-<code>DynamicsSupportedControls.LEVEL_TYPE</code> is not set in <code>supported_controls</code>.</p>
+Disallowed in <code>SetElementState</code> if <code>DynamicsSupportedControls.LEVEL_TYPE</code> is not set
+in <code>supported_controls</code>.</p>
 </td>
         </tr>
         <tr id="DynamicsBandState.lookahead">
@@ -1053,9 +1068,9 @@ A client must not include this field in a <code>SetElementState</code> if
             </td>
             <td><p>Look-ahead time.
 If not included, the look-ahead time is unspecified.</p>
-<p>Optional.
-A client must not include this field in a <code>SetElementState</code> if
-<code>DynamicsSupportedControls.LOOKAHEAD</code> is not set in <code>supported_controls</code>.</p>
+<p>Optional. If specified, must be non-negative.
+Disallowed in <code>SetElementState</code> if <code>DynamicsSupportedControls.LOOKAHEAD</code> is not set
+in <code>supported_controls</code>.</p>
 </td>
         </tr>
         <tr id="DynamicsBandState.linked_channels">
@@ -1069,8 +1084,8 @@ If not included, the linked channels option is unspecified.
 If true, the dynamics response is applied to all channels.
 If false, each channel has its own dynamics response.</p>
 <p>Optional.
-A client must not include this field in a <code>SetElementState</code> if
-<code>DynamicsSupportedControls.LINKED_CHANNELS</code> is not set in <code>supported_controls</code>.</p>
+Disallowed in <code>SetElementState</code> if <code>DynamicsSupportedControls.LINKED_CHANNELS</code> is not set
+in <code>supported_controls</code>.</p>
 </td>
         </tr>
 </table>
@@ -1092,6 +1107,7 @@ A client must not include this field in a <code>SetElementState</code> if
             <td><p>Each id must match an id from <code>Dynamics.bands</code> and ids cannot be repeated.
 <code>band_states</code> must have at least one element.
 The bands controlled by <code>band_states</code> are determined by each <code>band.id</code>.</p>
+<p>Required. Must contain at least one entry.</p>
 </td>
         </tr>
 </table>
@@ -1099,7 +1115,7 @@ The bands controlled by <code>band_states</code> are determined by each <code>ba
 ### Element  {#Element data-text="Element"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=101)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=113)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1130,8 +1146,10 @@ protocol lifespan, i.e. until the channel associated with the protocol is closed
             <td>
                 <code><a class='link' href='#TypeSpecificElement'>TypeSpecificElement</a></code>
             </td>
-            <td><p>If included, type-specific parameters for the processing element.</p>
-<p>Optional.</p>
+            <td><p>Type-specific parameters for the processing element.</p>
+<p>Required for <code>ElementType</code>s DAI_INTERCONNECT, DYNAMICS, EQUALIZER, GAIN, VENDOR_SPECIFIC.
+Invalid if specified for elements of type AUTOMATIC_GAIN_CONTROL, AUTOMATIC_GAIN_LIMITER,
+CONNECTION_POINT, DELAY, MUTE, RING_BUFFER or SAMPLE_RATE_CONVERSION.</p>
 </td>
         </tr>
         <tr id="Element.can_disable">
@@ -1140,10 +1158,7 @@ protocol lifespan, i.e. until the channel associated with the protocol is closed
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If included and true, the processing element can be disabled via
-<code>ElementSetState</code>.
-If not included or false, the processing element is always enabled.</p>
-<p>Optional.</p>
+            <td><p>Can the processing element be disabled via <code>SetElementState</code>.</p>
 <h1>Deprecation</h1>
 <p>Use <code>can_bypass</code> instead.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
@@ -1156,7 +1171,7 @@ If not included or false, the processing element is always enabled.</p>
                 <code>string:256</code>
             </td>
             <td><p>If included, a textual description of the processing element.</p>
-<p>Optional.</p>
+<p>Optional. If present, must not be empty.</p>
 </td>
         </tr>
         <tr id="Element.can_stop">
@@ -1165,7 +1180,7 @@ If not included or false, the processing element is always enabled.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If included and true, the processing element can be stopped via <code>ElementSetState</code>.
+            <td><p>If true, the processing element can be stopped via <code>SetElementState</code>.
 If not included or false, the processing element is always started.</p>
 <p>Optional.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
@@ -1177,7 +1192,7 @@ If not included or false, the processing element is always started.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If included and true, the processing element can be bypassed via <code>ElementSetState</code>.
+            <td><p>If true, the processing element can be bypassed via <code>SetElementState</code>.
 If not included or false, the processing element cannot be bypassed.</p>
 <p>Optional.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
@@ -1188,9 +1203,9 @@ If not included or false, the processing element cannot be bypassed.</p>
 ### ElementState  {#ElementState data-text="ElementState"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=178)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=192)*
 <p>The current state of an element, as returned from the driver. Note that this table contains
-fields that are not present in <code>SettableElementState</code>, since they cannot be set by clients.</p>
+fields that are not present in <code>SettableElementState</code>, since they cannot be changed by clients.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1200,11 +1215,13 @@ fields that are not present in <code>SettableElementState</code>, since they can
             <td>
                 <code><a class='link' href='#TypeSpecificElementState'>TypeSpecificElementState</a></code>
             </td>
-            <td><p>If included, type-specific state parameters for the processing element.</p>
+            <td><p>Type-specific state parameters for the processing element.</p>
 <p>If this processing element is disabled and its type-specific state is provided, then the
 type-specific state is only informational (e.g. the state of a stopped element, if it were
 to be re-started without also providing additional superceding state information).</p>
-<p>Optional.</p>
+<p>Required for DAI_INTERCONNECT, DYNAMICS, EQUALIZER, GAIN and VENDOR_SPECIFIC elements.
+Invalid if specified for elements of type AUTOMATIC_GAIN_CONTROL, AUTOMATIC_GAIN_LIMITER,
+CONNECTION_POINT, DELAY, MUTE, RING_BUFFER or SAMPLE_RATE_CONVERSION.</p>
 </td>
         </tr>
         <tr id="ElementState.enabled">
@@ -1213,12 +1230,7 @@ to be re-started without also providing additional superceding state information
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Process element enable/disable state. By default processing elements are enabled.
-If the corresponding <code>Element</code> returned <code>can_disable</code> equals to <code>false</code>, then
-this field can't be set to <code>false</code>.
-If <code>enabled</code> is not included, then <code>state</code> must be included if and only if the processing
-element is currently enabled.</p>
-<p>Optional.</p>
+            <td><p>Enable/disable state for the processing element.</p>
 <h1>Deprecation</h1>
 <p>Use <code>bypassed</code> instead.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
@@ -1230,11 +1242,9 @@ element is currently enabled.</p>
             <td>
                 <code><a class='link' href='#Latency'>Latency</a></code>
             </td>
-            <td><p>If included, how much latency is added to the pipeline if this processing element is
-enabled. This field must not be present in a <code>SetElementState</code> <code>state</code> since
-the latency can't be set by a client, it can only provided by the server in a
-<code>WatchElementState</code> reply.</p>
-<p>Optional.</p>
+            <td><p>How much latency this element adds, if enabled.</p>
+<h1>Deprecation</h1>
+<p>Use <code>processing_delay</code> instead.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
 </td>
         </tr>
@@ -1244,8 +1254,9 @@ the latency can't be set by a client, it can only provided by the server in a
             <td>
                 <code>vector&lt;uint8&gt;:4096</code>
             </td>
-            <td><p>If included, an opaque object of octets for exchanging vendor specific information.</p>
-<p>Optional.</p>
+            <td><p>If included, an opaque object of octets for conveying vendor-specific information from the
+driver to <code>SignalProcessing</code> clients.</p>
+<p>Optional (permitted even if the element's type is not VENDOR_SPECIFIC).</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
@@ -1255,11 +1266,12 @@ the latency can't be set by a client, it can only provided by the server in a
             <td>
                 <code>bool</code>
             </td>
-            <td><p>The started/stopped state for this processing element.
-If true, the hardware associated with the element is started. If false, stopped.</p>
-<p>By default processing elements are started.</p>
+            <td><p>The start/stop state for this processing element.
+If true, the hardware associated with the element is started. If false, it is stopped.</p>
+<p>If the corresponding <code>Element</code> omitted <code>can_stop</code> or set it to <code>false</code>, then this field
+can never be <code>false</code>.</p>
 <p>A stopped processing element does not provide its abstracted functionality.
-Specifically, no audio data flows through a stopped element.</p>
+No audio data flows through stopped elements.</p>
 <p>Required.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
@@ -1270,12 +1282,14 @@ Specifically, no audio data flows through a stopped element.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>The bypassed state for this processing element.
-If true, the hardware associated with the element is bypassed. If false, not bypassed.</p>
-<p>By default processing elements are not bypassed.
-If the corresponding <code>Element</code> returned <code>can_bypass</code> equals to <code>false</code>, then
-this field can't be set to <code>true</code>.</p>
-<p>A bypassed element does not affect the flow of audio through the topology.</p>
+            <td><p>The bypass state for this processing element.
+If true, the hardware associated with the element is bypassed. If false or missing, the
+associated hardware is not bypassed.</p>
+<p>By default, processing elements are not bypassed.
+If the corresponding <code>Element</code> omitted <code>can_bypass</code> or set it to <code>false</code>, then this field
+can never be set to <code>true</code>.</p>
+<p>A bypassed element does not affect the flow of audio through the topology.
+Audio flows through a bypassed element, unchanged.</p>
 <p>Optional.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
@@ -1288,12 +1302,12 @@ this field can't be set to <code>true</code>.</p>
             </td>
             <td><p>If included, the driver's best estimate of the amount of time it takes the element's
 hardware to enter a fully operational mode after <code>started</code> has changed from false to true.
-Hardware may require some duration to get into a fully operational mode after a change in
+Hardware may require some duration to reach a fully operational mode after changing its
 power state, for example.</p>
-<p>If this delay is not taken into account, then the initial frames of an audio stream may be
-lost while an audio element is powering up.
+<p>If <code>turn_on_delay</code> is not taken into account, then an audio stream's initial frames might
+be lost while audio elements are powering up.
 If not included, <code>turn_on_delay</code> is unknown.</p>
-<p>Optional.</p>
+<p>Optional. If specified, must be non-negative.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
         </tr>
@@ -1304,13 +1318,13 @@ If not included, <code>turn_on_delay</code> is unknown.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>If included, the driver's best estimate of the amount of time it takes the element's
-hardware to enter a fully disabled mode after  <code>started</code> has changed from true to false.
+hardware to enter a fully disabled mode after <code>started</code> has changed from true to false.
 Hardware may require some duration to get into a fully stopped state after a change in
 power state, for example.</p>
-<p>If this delay is not taken into account, more frames will be emitted/captured than a
-client may realize, specifically when elements are powering down.
+<p>If <code>turn_off_delay</code> is not taken into account, more frames will be emitted/captured than a
+client might expect, while audio elements are powering down.
 If not included, <code>turn_off_delay</code> is unknown.</p>
-<p>Optional.</p>
+<p>Optional. If specified, must be non-negative.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
         </tr>
@@ -1320,14 +1334,14 @@ If not included, <code>turn_off_delay</code> is unknown.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
-            <td><p>If included, the driver's best estimate (as currently configured, including <code>bypassed</code>) of
-the delay added by this processing element.</p>
-<p>This value must be taken into account by clients when determining the requirements for
-minimum lead time (during playback) and minimum capture delay (during capture).</p>
+            <td><p>If included, the driver's best estimate of the delay added by this processing element,
+as it is currently configured  (including <code>bypassed</code> state).</p>
+<p>This value should be taken into account by timing-sensitive clients, when determining the
+requirements for (playback) minimum lead time and minimum capture delay.</p>
 <p>For an element of type <code>RING_BUFFER</code>, this delay should not include the inherent delay
 added by the temporary buffering needed to copy data in and out of a ring buffer, which
 is contained in the <code>RingBufferProperties</code> field <code>driver_transfer_bytes</code>.</p>
-<p>Optional.</p>
+<p>Optional. If specified, must be non-negative.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
         </tr>
@@ -1336,8 +1350,10 @@ is contained in the <code>RingBufferProperties</code> field <code>driver_transfe
 ### Endpoint  {#Endpoint data-text="Endpoint"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl;l=48)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl;l=56)*
 <p>Parameters for an <code>Element</code> with <code>type</code> equal to <code>ENDPOINT</code>.</p>
+<h1>Deprecation</h1>
+<p>Use <code>DaiInterconnect</code> and <code>ElementType</code> <code>DAI_INTERCONNECT</code> instead.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
 
 <table>
@@ -1367,8 +1383,10 @@ Required.</p>
 ### EndpointElementState  {#EndpointElementState data-text="EndpointElementState"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl;l=61)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl;l=73)*
 <p>State for an <code>Element</code> with <code>type</code> equal to <code>ENDPOINT</code>.</p>
+<h1>Deprecation</h1>
+<p>Use <code>DaiInterconnectElementState</code> and <code>ElementType</code> <code>DAI_INTERCONNECT</code> instead.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
 
 <table>
@@ -1388,7 +1406,7 @@ Required.</p>
 ### Equalizer  {#Equalizer data-text="Equalizer"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/equalizer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/equalizer.fidl;l=73)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/equalizer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/equalizer.fidl;l=66)*
 <p>Parameters for a <code>Element</code> with <code>type</code> equal to <code>EQUALIZER</code>.</p>
 
 <table>
@@ -1400,10 +1418,10 @@ Required.</p>
                 <code>vector&lt;<a class='link' href='#EqualizerBand'>EqualizerBand</a>&gt;:64</code>
             </td>
             <td><p>Equalizers in this protocol are built by a number of bands, each specifying a number of
-parameters here and <code>EqualizerElementState</code> that can be changed with <code>SetElementState</code>.
+parameters here and in <code>EqualizerElementState</code> that can be changed with <code>SetElementState</code>.
 The number of elements of the <code>bands</code> vector determines the number of bands
 supported by this processing element.</p>
-<p>Required.</p>
+<p>Required. Must contain at least one entry.</p>
 </td>
         </tr>
         <tr id="Equalizer.supported_controls">
@@ -1412,7 +1430,7 @@ supported by this processing element.</p>
             <td>
                 <code><a class='link' href='#EqualizerSupportedControls'>EqualizerSupportedControls</a></code>
             </td>
-            <td><p>The controls supported by this equalizer.</p>
+            <td><p>The controls supported by this equalizer (i.e. that can be changed via <code>SetElementState</code>).</p>
 <p>Optional.</p>
 </td>
         </tr>
@@ -1423,8 +1441,9 @@ supported by this processing element.</p>
                 <code>bool</code>
             </td>
             <td><p>If included and true, individual bands can be disabled via <code>SetElementState</code>.
-If not included or false, the bands are always enabled.
-For a band to be functional its enclosing equalizer processing element has to be enabled.</p>
+If not included or false, bands are always enabled.
+For EQ bands to be functional, the enclosing equalizer processing element must also be
+started and not bypassed.</p>
 <p>Optional.</p>
 </td>
         </tr>
@@ -1434,7 +1453,7 @@ For a band to be functional its enclosing equalizer processing element has to be
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Minimum frequency for the bands in Hz.</p>
+            <td><p>Minimum frequency for all bands, in Hz.</p>
 <p>Required.</p>
 </td>
         </tr>
@@ -1444,7 +1463,7 @@ For a band to be functional its enclosing equalizer processing element has to be
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Maximum frequency for the bands in Hz.</p>
+            <td><p>Maximum frequency for all bands, in Hz.</p>
 <p>Required.</p>
 </td>
         </tr>
@@ -1454,10 +1473,10 @@ For a band to be functional its enclosing equalizer processing element has to be
             <td>
                 <code>float32</code>
             </td>
-            <td><p>Maximum quality factor, usually denoted by &quot;Q&quot;, for the bands.
-Indicates how narrow the frequency transition is. Higher Q values imply narrower
+            <td><p>Maximum quality factor, usually denoted by &quot;Q&quot;, for all bands.
+This indicates how narrow the frequency transition is. Higher Q values imply narrower
 notches/peaks and steeper cuts/shelves. Must be positive.</p>
-<p>Optional.</p>
+<p>Optional. If specified, must be finite.</p>
 </td>
         </tr>
         <tr id="Equalizer.min_gain_db">
@@ -1467,8 +1486,9 @@ notches/peaks and steeper cuts/shelves. Must be positive.</p>
                 <code>float32</code>
             </td>
             <td><p>Minimum gain in dB.</p>
-<p>Optional, but required if <code>supported_controls</code> is present and includes <code>SUPPORTS_TYPE_PEAK</code>,
-<code>SUPPORTS_TYPE_LOW_SHELF</code> or <code>SUPPORTS_TYPE_HIGH_SHELF</code>.</p>
+<p>Required, if <code>supported_controls</code> is present and includes <code>SUPPORTS_TYPE_PEAK</code>,
+<code>SUPPORTS_TYPE_LOW_SHELF</code> or <code>SUPPORTS_TYPE_HIGH_SHELF</code>. Must be finite.
+Disallowed, otherwise.</p>
 </td>
         </tr>
         <tr id="Equalizer.max_gain_db">
@@ -1478,8 +1498,9 @@ notches/peaks and steeper cuts/shelves. Must be positive.</p>
                 <code>float32</code>
             </td>
             <td><p>Maximum gain in dB.</p>
-<p>Optional, but required if <code>supported_controls</code> is present and includes <code>SUPPORTS_TYPE_PEAK</code>,
-<code>SUPPORTS_TYPE_LOW_SHELF</code> or <code>SUPPORTS_TYPE_HIGH_SHELF</code>.</p>
+<p>Required, if <code>supported_controls</code> is present and includes <code>SUPPORTS_TYPE_PEAK</code>,
+<code>SUPPORTS_TYPE_LOW_SHELF</code> or <code>SUPPORTS_TYPE_HIGH_SHELF</code>. Must be finite.
+Disallowed, otherwise.</p>
 </td>
         </tr>
 </table>
@@ -1498,9 +1519,8 @@ notches/peaks and steeper cuts/shelves. Must be positive.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>Unique ID for this band, only required to be unique within the corresponding
-<code>Element</code>, and valid until the channel associated with the <code>SignalProcessing</code>
-protocol is closed.</p>
+            <td><p>Unique ID for this band. Must only be unique within the corresponding <code>Element</code>.
+Only valid until the channel associated with the <code>SignalProcessing</code> protocol is closed.</p>
 <p>Required.</p>
 </td>
         </tr>
@@ -1509,7 +1529,7 @@ protocol is closed.</p>
 ### EqualizerBandState  {#EqualizerBandState data-text="EqualizerBandState"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/equalizer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/equalizer.fidl;l=125)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/equalizer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/equalizer.fidl;l=121)*
 <p>State for a single band within a <code>Element</code> with <code>type</code> equal to <code>EQUALIZER</code>.</p>
 
 <table>
@@ -1531,7 +1551,9 @@ protocol is closed.</p>
                 <code><a class='link' href='#EqualizerBandType'>EqualizerBandType</a></code>
             </td>
             <td><p>Type of band.</p>
-<p>Optional.</p>
+<p>Required.
+If this is a call to <code>SetElementState</code>, then the corresponding <code>SUPPORTS_TYPE_...</code>
+<code>EqualizerSupportedControls</code> bit for <code>type</code> must be set in <code>Element.supported_controls</code>.</p>
 </td>
         </tr>
         <tr id="EqualizerBandState.frequency">
@@ -1541,7 +1563,9 @@ protocol is closed.</p>
                 <code>uint32</code>
             </td>
             <td><p>Center frequency for the band.</p>
-<p>Optional.</p>
+<p>Required.
+If this is a call to <code>SetElementState</code> and represents a change in this band's frequency,
+then <code>CAN_CONTROL_FREQUENCY</code> must be set in <code>Element.supported_controls</code>.</p>
 </td>
         </tr>
         <tr id="EqualizerBandState.q">
@@ -1553,7 +1577,9 @@ protocol is closed.</p>
             <td><p>Quality factor, usually denoted as &quot;Q&quot;.
 Indicates how narrow the frequency transition is. Higher Q values imply narrower
 notches/peaks and steeper cuts/shelves. Must be positive.</p>
-<p>Optional.</p>
+<p>Optional.
+If used in <code>SetElementState</code> and represents a change in this band's q, then <code>CAN_CONTROL_Q</code>
+must be set in  <code>Element.supported_controls</code>. Must be finite.</p>
 </td>
         </tr>
         <tr id="EqualizerBandState.gain_db">
@@ -1563,8 +1589,8 @@ notches/peaks and steeper cuts/shelves. Must be positive.</p>
                 <code>float32</code>
             </td>
             <td><p>Gain in dB.</p>
-<p>Optional, but required for <code>EqualizerBandType</code> <code>PEAK</code>, <code>LOW_SHELF</code> and <code>HIGH_SHELF</code>.
-May not be included for <code>EqualizerBandType</code> <code>NOTCH</code>, <code>LOW_CUT</code> or <code>HIGH_CUT</code>.</p>
+<p>Required, for <code>EqualizerBandType</code> of <code>PEAK</code>, <code>LOW_SHELF</code> and <code>HIGH_SHELF</code>. Must be finite.
+Disallowed, for <code>EqualizerBandType</code> of <code>NOTCH</code>, <code>LOW_CUT</code> and <code>HIGH_CUT</code>.</p>
 </td>
         </tr>
         <tr id="EqualizerBandState.enabled">
@@ -1573,10 +1599,13 @@ May not be included for <code>EqualizerBandType</code> <code>NOTCH</code>, <code
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Enable/disable the band. By default all bands are enabled.
-Disabling the enclosing processing element by setting <code>ElementState.enabled</code> to
-false disables the whole equalizer and it does not change this field. For a band to be
-functional its enclosing equalizer processing element has to be enabled.</p>
+            <td><p>Enable/disable the band.
+If disabled, audio still flows through the equalizer but this band has no effect.</p>
+<p>If absent in the return value from <code>WatchElementState</code>, the band is enabled.
+If omitted in a <code>SetElementState</code> call, the band's enable/disable state is unchanged.</p>
+<p>Bypassing the entire enclosing processing element (by setting <code>ElementState.bypassed</code> to
+true) does not change this field's value, although for an equalizer band to be functional,
+its enclosing equalizer processing element must be both started and not bypassed.</p>
 <p>Optional.</p>
 </td>
         </tr>
@@ -1585,7 +1614,7 @@ functional its enclosing equalizer processing element has to be enabled.</p>
 ### EqualizerElementState  {#EqualizerElementState data-text="EqualizerElementState"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/equalizer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/equalizer.fidl;l=164)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/equalizer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/equalizer.fidl;l=171)*
 <p>State for a <code>Element</code> with <code>type</code> equal to <code>EQUALIZER</code>.</p>
 
 <table>
@@ -1596,11 +1625,9 @@ functional its enclosing equalizer processing element has to be enabled.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#EqualizerBandState'>EqualizerBandState</a>&gt;:64</code>
             </td>
-            <td><p>The number of elements of the <code>bands_state</code> vector must be equal or smaller than the
-number of elements of the <code>bands</code> returned in returned in the corresponding
-<code>Equalizer</code>. <code>bands_state</code> must have at least one element.
-The bands controlled by <code>bands_state</code> are determined by each <code>band.id</code>.</p>
-<p>Required.</p>
+            <td><p>The states of the bands in this equalizer processing element.</p>
+<h1>Deprecation</h1>
+<p>Use <code>band_states</code> instead.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
 </td>
         </tr>
@@ -1610,11 +1637,12 @@ The bands controlled by <code>bands_state</code> are determined by each <code>ba
             <td>
                 <code>vector&lt;<a class='link' href='#EqualizerBandState'>EqualizerBandState</a>&gt;:64</code>
             </td>
-            <td><p>The number of elements of the <code>band_states</code> vector must be equal or smaller than the
+            <td><p>The states of the bands in this equalizer processing element.</p>
+<p>The number of elements of the <code>band_states</code> vector must be equal or smaller than the
 number of elements of the <code>bands</code> returned in returned in the corresponding
 <code>Equalizer</code>. <code>band_states</code> must have at least one element.
 The bands controlled by <code>band_states</code> are determined by each <code>band.id</code>.</p>
-<p>Required.</p>
+<p>Required. Must contain at least one entry.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
         </tr>
@@ -1656,7 +1684,7 @@ If not included, the gain domain is unspecified.</p>
                 <code>float32</code>
             </td>
             <td><p>Minimum gain in <code>GainType</code> format.</p>
-<p>Required.</p>
+<p>Required. Must be finite.</p>
 </td>
         </tr>
         <tr id="Gain.max_gain">
@@ -1666,7 +1694,7 @@ If not included, the gain domain is unspecified.</p>
                 <code>float32</code>
             </td>
             <td><p>Maximum gain in <code>GainType</code> format.</p>
-<p>Required.</p>
+<p>Required. Must be finite.</p>
 </td>
         </tr>
         <tr id="Gain.min_gain_step">
@@ -1678,7 +1706,7 @@ If not included, the gain domain is unspecified.</p>
             <td><p>Minimum gain step in <code>GainType</code> format, this value must not be negative, but may be zero to
 convey an effectively continuous range of values. Must not exceed <code>max_gain</code> - <code>min_gain</code>.
 The actual gain set may be queried by the client with a <code>WatchElementState</code> call.</p>
-<p>Required.</p>
+<p>Required. Must be finite.</p>
 </td>
         </tr>
 </table>
@@ -1698,7 +1726,7 @@ The actual gain set may be queried by the client with a <code>WatchElementState<
                 <code>float32</code>
             </td>
             <td><p>Current gain in <code>GainType</code> format.</p>
-<p>Required.</p>
+<p>Required. Must be finite.</p>
 </td>
         </tr>
 </table>
@@ -1740,7 +1768,7 @@ Cannot be negative.</p>
 ### SettableElementState  {#SettableElementState data-text="SettableElementState"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=304)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=317)*
 <p>Processing element state that can be set by clients.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
@@ -1752,14 +1780,13 @@ Cannot be negative.</p>
             <td>
                 <code><a class='link' href='#SettableTypeSpecificElementState'>SettableTypeSpecificElementState</a></code>
             </td>
-            <td><p>Type-specific state parameters for the processing element.</p>
-<p>If this processing element is disabled and its type-specific state is provided, then the
-type-specific state is only informational, for instance if a <code>SetElementState</code> enables a
-disabled processing element providing a <code>SettableTypeSpecificElementState</code>, then any
-previous informational <code>SettableTypeSpecificElementState</code> is superceded.</p>
-<p>If not set, then the element's previous <code>type_specific</code> state will be unchanged.</p>
-<p>Optional for Dynamics, Equalizer, Gain and VendorSpecific types.
-Invalid if included for any other element type.</p>
+            <td><p>Type-specific element-state parameters that can be set by clients.</p>
+<p>If an element is disabled, changes in this field (and all others in SettableElementState)
+are purely informational and take no effect until the element is enabled.</p>
+<p>If not set, then the element's previous <code>type_specific</code> state is preserved.</p>
+<p>Optional for DYNAMICS, EQUALIZER, GAIN and VENDOR_SPECIFIC types.
+Invalid if specified for AUTOMATIC_GAIN_CONTROL, AUTOMATIC_GAIN_LIMITER, CONNECTION_POINT,
+DAI_INTERCONNECT, DELAY, MUTE, RING_BUFFER or SAMPLE_RATE_CONVERSION elements.</p>
 </td>
         </tr>
         <tr id="SettableElementState.vendor_specific_data">
@@ -1768,8 +1795,9 @@ Invalid if included for any other element type.</p>
             <td>
                 <code>vector&lt;uint8&gt;:4096</code>
             </td>
-            <td><p>If included, an opaque object of octets for exchanging vendor specific information.
-This can send vendor-specific data to any element, not just the VendorSpecific type.</p>
+            <td><p>If included, an opaque object of octets for conveying vendor-specific information from
+a client to the audio driver.
+This can be used with any element type, not just VENDOR_SPECIFIC elements.</p>
 <p>Optional.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
@@ -1780,11 +1808,11 @@ This can send vendor-specific data to any element, not just the VendorSpecific t
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Whether to start this processing element (or to stop it, if false).
+            <td><p>Whether to start or stop this processing element.
 A stopped processing element does not provide its abstracted functionality.
 Specifically, no audio data flows through a stopped element.</p>
-<p>If the corresponding <code>Element</code> returned <code>can_stop</code> equals to <code>false</code>, then this field
-must not be set to <code>false</code>.
+<p>If the corresponding <code>Element</code> returned <code>can_stop</code> equals to <code>false</code>, then this field must
+not be set to <code>false</code> -- <code>SetElementState</code> will return ZX_ERR_INVALID_ARGS in that case.
 If not set, then the element's previous <code>started</code> state will be unchanged.</p>
 <p>Optional.</p>
 </td>
@@ -1795,11 +1823,12 @@ If not set, then the element's previous <code>started</code> state will be uncha
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Whether to bypass this processing element (or to enable/&quot;unbypass&quot; it, if false).
+            <td><p>Whether to bypass this processing element.
 A bypassed element does not affect the flow of audio through the topology.
-Specifically, audio flows through the element without any change.</p>
-<p>If the corresponding <code>Element</code> contains a <code>can_bypass</code> of <code>false</code>, then this field
-must not be set to <code>true</code>.
+Specifically, audio flows through a bypassed element, without change.</p>
+<p>If the corresponding <code>Element</code> omits <code>can_bypass</code> or sets it to <code>false</code>, then this field
+must not be set to <code>true</code>. If this occurs, <code>SetElementState</code> will fail and return error
+<code>ZX_ERR_INVALID_ARGS</code>.
 If not set, then the element's previous <code>bypassed</code> state will be unchanged.</p>
 <p>Optional.</p>
 </td>
@@ -1809,8 +1838,8 @@ If not set, then the element's previous <code>bypassed</code> state will be unch
 ### Topology  {#Topology data-text="Topology"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=357)*
-<p>A <code>Topology</code> specifies one way processing elements are arranged within the hardware.</p>
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=371)*
+<p>A <code>Topology</code> specifies how processing elements are arranged within the hardware.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1831,10 +1860,23 @@ protocol lifespan, i.e. until the channel associated with the protocol is closed
             <td>
                 <code>vector&lt;<a class='link' href='#EdgePair'>EdgePair</a>&gt;:64</code>
             </td>
-            <td><p>Vector of processing elements edge pairs in this order.
-The ordering of processing elements with edge pairs form pipelines.
-To define multiple possible pipelines, return more <code>Topology</code> entries in <code>GetTopologies</code>.</p>
-<p>Required.</p>
+            <td><p>Vector of processing elements edge pairs that specify connections between elements.
+Processing elements are connected by edge pairs, to form multi-element pipelines.
+A Topology can contain more than one distinct pipeline: the Topology need not be a single
+interconnected sequence (e.g. Topology  A-&gt;B-&gt;C  D-&gt;E-&gt;F  is valid).</p>
+<p>To define multiple possible configurations where one possibility can be selected by the
+client, return multiple <code>Topology</code> entries in <code>GetTopologies</code>.</p>
+<p>If a device does support multiple Topology entries, then each specific Topology is not
+required to include every Element. However, every element must be included in at least one
+Topology.</p>
+<p>Within each Topology, every sequence of connected elements must begin with an element
+of type DAI_INTERCONNECT or RING_BUFFER, and must end with an element of type
+DAI_INTERCONNECT or RING_BUFFER.</p>
+<p>An DAI_INTERCONNECT element is permitted to be the endpoint for an element sequence, but a
+RING_BUFFER is required to be one. If a certain RING_BUFFER element is listed in an EdgeList
+entry as a <code>processing_element_id_from</code>, then within that Topology it must not be listed in
+any EdgeList entry as a <code>processing_element_id_to</code> (and vice versa).</p>
+<p>Required. Must contain at least one entry.</p>
 </td>
         </tr>
 </table>
@@ -1863,7 +1905,9 @@ To define multiple possible pipelines, return more <code>Topology</code> entries
 ## **UNIONS**
 
 ### Latency [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Latency data-text="Latency"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=93)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=105)*
+<h1>Deprecation</h1>
+<p>Use <code>processing_delay</code> instead.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -1888,7 +1932,7 @@ To define multiple possible pipelines, return more <code>Topology</code> entries
 </table>
 
 ### Reader_GetElements_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reader_GetElements_Result data-text="Reader_GetElements_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=440)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=485)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Reader_GetElements_Result.response">
@@ -1910,7 +1954,7 @@ To define multiple possible pipelines, return more <code>Topology</code> entries
 </table>
 
 ### Reader_GetTopologies_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reader_GetTopologies_Result data-text="Reader_GetTopologies_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=468)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=515)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Reader_GetTopologies_Result.response">
@@ -1932,7 +1976,7 @@ To define multiple possible pipelines, return more <code>Topology</code> entries
 </table>
 
 ### Reader_WatchTopology_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reader_WatchTopology_Result data-text="Reader_WatchTopology_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=479)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=527)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Reader_WatchTopology_Result.response">
@@ -1954,11 +1998,11 @@ To define multiple possible pipelines, return more <code>Topology</code> entries
 </table>
 
 ### SettableTypeSpecificElementState [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SettableTypeSpecificElementState data-text="SettableTypeSpecificElementState"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=288)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=301)*
 <p>Type-specific processing element state that can be set by clients.
 The type of processing element control is defined by the type of parameters provided in this
-union. Must match the type returned in the corresponding <code>ElementType</code> entry in the
-corresponding <code>Element</code>.</p>
+union. This type-specific variant must match the <code>ElementType</code> entry in the corresponding
+<code>Element</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -1997,7 +2041,7 @@ corresponding <code>Element</code>.</p>
 </table>
 
 ### SignalProcessing_SetElementState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_SetElementState_Result data-text="SignalProcessing_SetElementState_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=414)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=474)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SignalProcessing_SetElementState_Result.response">
@@ -2019,7 +2063,7 @@ corresponding <code>Element</code>.</p>
 </table>
 
 ### SignalProcessing_SetTopology_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_SetTopology_Result data-text="SignalProcessing_SetTopology_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=429)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=428)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SignalProcessing_SetTopology_Result.response">
@@ -2041,7 +2085,7 @@ corresponding <code>Element</code>.</p>
 </table>
 
 ### TypeSpecificElement [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TypeSpecificElement data-text="TypeSpecificElement"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=70)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=74)*
 <p>Type-specific Parameters for an <code>Element</code>.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -2098,11 +2142,11 @@ corresponding <code>Element</code>.</p>
 </table>
 
 ### TypeSpecificElementState [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TypeSpecificElementState data-text="TypeSpecificElementState"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=154)*
-<p>Type-specific processing element state.
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=164)*
+<p>Type-specific processing element state, as returned from the driver.
 The type of processing element control is defined by the type of parameters provided in this
-union. Must match the type returned in the corresponding <code>ElementType</code> entry in the
-corresponding <code>Element</code>.</p>
+union. This type-specific variant must match the <code>ElementType</code> entry in the corresponding
+<code>Element</code>.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="TypeSpecificElementState.vendor_specific">
@@ -2173,55 +2217,55 @@ with <code>SetElementState</code>.</p>
         <tr id="DynamicsSupportedControls.KNEE_WIDTH">
 <td><h3 id="DynamicsSupportedControls.KNEE_WIDTH" class="add-link hide-from-toc">KNEE_WIDTH</h3></td>
             <td>1</td>
-            <td><p>If included, the <code>knee_width_db</code> parameter can be changed.</p>
+            <td><p>If set, <code>SetElementState</code> can change a dynamics band's <code>knee_width_db</code> parameter.</p>
 </td>
         </tr>
         <tr id="DynamicsSupportedControls.ATTACK">
 <td><h3 id="DynamicsSupportedControls.ATTACK" class="add-link hide-from-toc">ATTACK</h3></td>
             <td>2</td>
-            <td><p>If included, the <code>attack</code> parameter can be changed.</p>
+            <td><p>If set, <code>SetElementState</code> can change a dynamics band's <code>attack</code> parameter.</p>
 </td>
         </tr>
         <tr id="DynamicsSupportedControls.RELEASE">
 <td><h3 id="DynamicsSupportedControls.RELEASE" class="add-link hide-from-toc">RELEASE</h3></td>
             <td>4</td>
-            <td><p>If included, the <code>release</code> parameter can be changed.</p>
+            <td><p>If set, <code>SetElementState</code> can change a dynamics band's <code>release</code> parameter.</p>
 </td>
         </tr>
         <tr id="DynamicsSupportedControls.OUTPUT_GAIN">
 <td><h3 id="DynamicsSupportedControls.OUTPUT_GAIN" class="add-link hide-from-toc">OUTPUT_GAIN</h3></td>
             <td>8</td>
-            <td><p>If included, the <code>output_gain_db</code> parameter can be changed.</p>
+            <td><p>If set, <code>SetElementState</code> can change a dynamics band's <code>output_gain_db</code> parameter.</p>
 </td>
         </tr>
         <tr id="DynamicsSupportedControls.INPUT_GAIN">
 <td><h3 id="DynamicsSupportedControls.INPUT_GAIN" class="add-link hide-from-toc">INPUT_GAIN</h3></td>
             <td>16</td>
-            <td><p>If included, the <code>input_gain_db</code> parameter can be changed.</p>
+            <td><p>If set, <code>SetElementState</code> can change a dynamics band's <code>input_gain_db</code> parameter.</p>
 </td>
         </tr>
         <tr id="DynamicsSupportedControls.LOOKAHEAD">
 <td><h3 id="DynamicsSupportedControls.LOOKAHEAD" class="add-link hide-from-toc">LOOKAHEAD</h3></td>
             <td>32</td>
-            <td><p>If included, the <code>lookahead</code> parameter can be changed.</p>
+            <td><p>If set, <code>SetElementState</code> can change a dynamics band's <code>lookahead</code> parameter.</p>
 </td>
         </tr>
         <tr id="DynamicsSupportedControls.LEVEL_TYPE">
 <td><h3 id="DynamicsSupportedControls.LEVEL_TYPE" class="add-link hide-from-toc">LEVEL_TYPE</h3></td>
             <td>64</td>
-            <td><p>If included, the <code>level_type</code> parameter can be changed.</p>
+            <td><p>If set, <code>SetElementState</code> can change a dynamics band's <code>level_type</code> parameter.</p>
 </td>
         </tr>
         <tr id="DynamicsSupportedControls.LINKED_CHANNELS">
 <td><h3 id="DynamicsSupportedControls.LINKED_CHANNELS" class="add-link hide-from-toc">LINKED_CHANNELS</h3></td>
             <td>128</td>
-            <td><p>If included, the <code>linked_channels</code> parameter can be changed.</p>
+            <td><p>If set, <code>SetElementState</code> can change a dynamics band's <code>linked_channels</code> parameter.</p>
 </td>
         </tr>
         <tr id="DynamicsSupportedControls.THRESHOLD_TYPE">
 <td><h3 id="DynamicsSupportedControls.THRESHOLD_TYPE" class="add-link hide-from-toc">THRESHOLD_TYPE</h3></td>
             <td>256</td>
-            <td><p>If included, the <code>threshold_type</code> parameter can be changed.</p>
+            <td><p>If set, <code>SetElementState</code> can change a dynamics band's <code>threshold_type</code> parameter.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
         </tr>
@@ -2230,7 +2274,7 @@ with <code>SetElementState</code>.</p>
 ### EqualizerSupportedControls [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EqualizerSupportedControls data-text="EqualizerSupportedControls"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/equalizer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/equalizer.fidl;l=40)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/equalizer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/equalizer.fidl;l=39)*
 <p>Equalizer supported controls specified in <code>Equalizer</code>.</p>
 
 <table>
@@ -2238,55 +2282,49 @@ Type: <code>uint64</code>
         <tr id="EqualizerSupportedControls.CAN_CONTROL_FREQUENCY">
 <td><h3 id="EqualizerSupportedControls.CAN_CONTROL_FREQUENCY" class="add-link hide-from-toc">CAN_CONTROL_FREQUENCY</h3></td>
             <td>1</td>
-            <td><p>If included, the <code>frequency</code> of the equalizer bands can be changed with <code>SetElementState</code>.</p>
+            <td><p>If set, <code>SetElementState</code> can change an equalizer band's <code>frequency</code>.</p>
 </td>
         </tr>
         <tr id="EqualizerSupportedControls.CAN_CONTROL_Q">
 <td><h3 id="EqualizerSupportedControls.CAN_CONTROL_Q" class="add-link hide-from-toc">CAN_CONTROL_Q</h3></td>
             <td>2</td>
-            <td><p>If included, the <code>q</code> of the equalizer bands can be changed with <code>SetElementState</code>.</p>
+            <td><p>If set, <code>SetElementState</code> can change an equalizer band's <code>q</code>.</p>
 </td>
         </tr>
         <tr id="EqualizerSupportedControls.SUPPORTS_TYPE_PEAK">
 <td><h3 id="EqualizerSupportedControls.SUPPORTS_TYPE_PEAK" class="add-link hide-from-toc">SUPPORTS_TYPE_PEAK</h3></td>
             <td>4</td>
-            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetElementState</code>
-to <code>EqualizerBandType</code> <code>PEAK</code>.</p>
+            <td><p>If set, <code>SetElementState</code> can change a band's <code>type</code> to <code>EqualizerBandType.PEAK</code>.</p>
 </td>
         </tr>
         <tr id="EqualizerSupportedControls.SUPPORTS_TYPE_NOTCH">
 <td><h3 id="EqualizerSupportedControls.SUPPORTS_TYPE_NOTCH" class="add-link hide-from-toc">SUPPORTS_TYPE_NOTCH</h3></td>
             <td>8</td>
-            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetElementState</code>
-to <code>EqualizerBandType</code> <code>NOTCH</code>.</p>
+            <td><p>If set, <code>SetElementState</code> can change a band's <code>type</code> to <code>EqualizerBandType.NOTCH</code>.</p>
 </td>
         </tr>
         <tr id="EqualizerSupportedControls.SUPPORTS_TYPE_LOW_CUT">
 <td><h3 id="EqualizerSupportedControls.SUPPORTS_TYPE_LOW_CUT" class="add-link hide-from-toc">SUPPORTS_TYPE_LOW_CUT</h3></td>
             <td>16</td>
-            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetElementState</code>
-to <code>EqualizerBandType</code> <code>LOW_CUT</code>.</p>
+            <td><p>If set, <code>SetElementState</code> can change a band's <code>type</code> to <code>EqualizerBandType.LOW_CUT</code>.</p>
 </td>
         </tr>
         <tr id="EqualizerSupportedControls.SUPPORTS_TYPE_HIGH_CUT">
 <td><h3 id="EqualizerSupportedControls.SUPPORTS_TYPE_HIGH_CUT" class="add-link hide-from-toc">SUPPORTS_TYPE_HIGH_CUT</h3></td>
             <td>32</td>
-            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetElementState</code>
-to <code>EqualizerBandType</code> <code>HIGH_CUT</code>.</p>
+            <td><p>If set, <code>SetElementState</code> can change a band's <code>type</code> to <code>EqualizerBandType.HIGH_CUT</code>.</p>
 </td>
         </tr>
         <tr id="EqualizerSupportedControls.SUPPORTS_TYPE_LOW_SHELF">
 <td><h3 id="EqualizerSupportedControls.SUPPORTS_TYPE_LOW_SHELF" class="add-link hide-from-toc">SUPPORTS_TYPE_LOW_SHELF</h3></td>
             <td>64</td>
-            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetElementState</code>
-to <code>EqualizerBandType</code> <code>LOW_SHELF</code>.</p>
+            <td><p>If set, <code>SetElementState</code> can change a band's <code>type</code> <code>EqualizerBandType.LOW_SHELF</code>.</p>
 </td>
         </tr>
         <tr id="EqualizerSupportedControls.SUPPORTS_TYPE_HIGH_SHELF">
 <td><h3 id="EqualizerSupportedControls.SUPPORTS_TYPE_HIGH_SHELF" class="add-link hide-from-toc">SUPPORTS_TYPE_HIGH_SHELF</h3></td>
             <td>128</td>
-            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetElementState</code>
-to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
+            <td><p>If set, <code>SetElementState</code> can change a band's <code>type</code> to <code>EqualizerBandType.HIGH_SHELF</code>.</p>
 </td>
         </tr>
 </table>
