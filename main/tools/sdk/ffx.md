@@ -250,7 +250,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--image-assembly-config</nobr> | the configuration file that specifies the packages, binaries, and settings specific to the product being assembled.
 | <nobr>--include-account</nobr> | whether to include an account partition in the FVMs.
-| <nobr>--outdir</nobr> | the directory to write assembled outputs to.
+| <nobr>--outdir</nobr> | the directory to write the assembled system to.
 | <nobr>--gendir</nobr> | the directory to write generated intermediate files to.
 | <nobr>--base-package-name</nobr> | name to give the Base Package. This is useful if you must publish multiple base packages to the same TUF repository.
 
