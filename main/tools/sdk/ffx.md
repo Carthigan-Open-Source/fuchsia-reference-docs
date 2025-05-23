@@ -3822,7 +3822,6 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [device](#ffx_driver_device) | Performs specified subcommand on device
 | [disable](#ffx_driver_disable) | Disables the given driver, and restart its nodes with rematching.
 | [dump](#ffx_driver_dump) | Dump device tree
 | [list](#ffx_driver_list) | List drivers
@@ -3834,114 +3833,6 @@ __Subcommands__ | &nbsp;
 | [restart](#ffx_driver_restart) | Restart all driver hosts containing the driver specified by driver_path.
 | [static-checks](#ffx_driver_static-checks) | Run static checks against a driver file.
 | [test-node](#ffx_driver_test-node) | Commands to interact with test nodes.
-
-
-
-
-
-
-
-
-### device {#ffx_driver_device}
-
-Performs specified subcommand on device
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx driver device [-s] [subcommand...]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-| <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
-
-
-__Subcommands__ | &nbsp;
------------ | ------
-| [bind](#ffx_driver_device_bind) | Binds the driver specified to the specified device.
-| [rebind](#ffx_driver_device_rebind) | Unbinds the driver bound to a device and then attempts to bind a new driver.
-| [unbind](#ffx_driver_device_unbind) | Unbinds the driver bound to the specified device.
-
-
-__Examples__
-
-
-<pre>To unbind a driver
-
-    $ driver device unbind 'sys/platform/pci:00:01.6'</pre>
-
-
-
-
-
-__Errors__ | &nbsp;
------------ | ------
-| 1 | Failed to open device
-
-
-#### bind {#ffx_driver_device_bind}
-
-Binds the driver specified to the specified device.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx driver device bind driver_url_suffix device_path
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-
-
-
-
-
-
-
-
-#### rebind {#ffx_driver_device_rebind}
-
-Unbinds the driver bound to a device and then attempts to bind a new driver.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx driver device rebind driver_url_suffix device_path
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-
-
-
-
-
-
-
-
-#### unbind {#ffx_driver_device_unbind}
-
-Unbinds the driver bound to the specified device.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx driver device unbind device_path
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
 
 
 
