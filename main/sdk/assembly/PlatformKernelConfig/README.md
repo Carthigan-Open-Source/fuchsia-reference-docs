@@ -10,12 +10,6 @@ Platform configuration options for the kernel area.
             <td>Configurations related to page scanner behavior.</td>
             <td></td>
         </tr>
-        <tr id="oom_behavior">
-            <td><code>oom_behavior</code></td>
-            <td><code><a class='link' href="../OOMBehavior">OOMBehavior</code></td>
-            <td>What should happen if the device runs out-of-memory.</td>
-            <td></td>
-        </tr>
         <tr id="oom">
             <td><code>oom</code></td>
             <td><code><a class='link' href="../OomConfig">OomConfig</code></td>
@@ -56,12 +50,6 @@ Platform configuration options for the kernel area.
             <td><code>cprng</code></td>
             <td><code><a class='link' href="../CprngConfig">CprngConfig</code></td>
             <td>Configures cprng related behaviors</td>
-            <td></td>
-        </tr>
-        <tr id="continuous_eviction">
-            <td><code>continuous_eviction</code></td>
-            <td><code>bool</code></td>
-            <td>Configures kernel eviction to run continually in the background to try and keep the system out of memory pressure, as opposed to triggering one-shot eviction only at memory pressure level transitions. Enables the `kernel_evict_continuous` assembly input bundle.</td>
             <td></td>
         </tr>
         <tr id="aslr_entropy_bits">
