@@ -3822,7 +3822,6 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [conformance](#ffx_driver_conformance) | Download or run driver conformance tests.
 | [device](#ffx_driver_device) | Performs specified subcommand on device
 | [disable](#ffx_driver_disable) | Disables the given driver, and restart its nodes with rematching.
 | [dump](#ffx_driver_dump) | Dump device tree
@@ -3831,100 +3830,10 @@ __Subcommands__ | &nbsp;
 | [list-composites](#ffx_driver_list-composites) | List composites
 | [list-devices](#ffx_driver_list-devices) | List devices
 | [list-hosts](#ffx_driver_list-hosts) | List driver hosts and drivers loaded within them
-| [lspci](#ffx_driver_lspci) | Prints out pci device info
-| [lsusb](#ffx_driver_lsusb) | Print the device tree of the target to stdout
 | [register](#ffx_driver_register) | Informs the driver manager that a new driver package is available. The driver manager will cache a copy of the driver
 | [restart](#ffx_driver_restart) | Restart all driver hosts containing the driver specified by driver_path.
-| [run-tool](#ffx_driver_run-tool) | Runs a driver tool executable in the driver_playground.
 | [static-checks](#ffx_driver_static-checks) | Run static checks against a driver file.
 | [test-node](#ffx_driver_test-node) | Commands to interact with test nodes.
-
-
-
-
-
-
-
-
-### conformance {#ffx_driver_conformance}
-
-Download or run driver conformance tests.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx driver conformance [subcommand...]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-__Subcommands__ | &nbsp;
------------ | ------
-| [test](#ffx_driver_conformance_test) | Runs driver conformance tests.
-
-
-__Examples__
-
-
-<pre>To run all tests for a given driver:
-
-$ ffx driver conformance test --driver fuchsia-boot:///#driver/my-driver.cm
-
-To run all tests for a given device:
-
-$ ffx driver conformance test --device sys/platform/pt/PCI0/bus/00:05.0/pt/my-device
-
-To run all tests of a given type(s) for a given driver:
-
-$ ffx driver conformance test --driver fuchsia-boot:///#driver/my-driver.cm --types functional,performance
-
-To run an arbitrary test(s) against a given driver:
-
-$ ffx driver conformance test --driver fuchsia-boot:///#driver/my-driver.cm --tests fuchsia-pkg://fuchsia.com/my-test#meta/my-test.cm</pre>
-
-
-
-
-
-
-
-#### test {#ffx_driver_conformance_test}
-
-Runs driver conformance tests.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx driver conformance test [--device <device>] [--driver <driver>] [--metadata-path <metadata-path>] [--types <types>] [--categories <categories>] [--tests <tests>] [--cache <cache>] [--x64-package <x64-package>] [--arm64-package <arm64-package>] [--driver-source <driver-source>] [--source-host-type <source-host-type>] [--submission-name <submission-name>] [--version <version>] [--automated-only] [--manual-only] [--preview] [--licenses <licenses>] [--generate-submission] [--package-output-dir <package-output-dir>]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-| <nobr>--device</nobr> | device topological path. e.g. pci-00:05.0-fidl/my-device
-| <nobr>--driver</nobr> | driver libname. e.g. fuchsia-boot:///#driver/my-driver.so
-| <nobr>--metadata-path</nobr> | path to FHCP metadata file.
-| <nobr>--types</nobr> | WIP. comma-separated list of test types. e.g. performance,functional
-| <nobr>--categories</nobr> | comma-separated list of test categories. e.g. imaging::camera,usb
-| <nobr>--tests</nobr> | comma-separated list of test components. e.g. fuchsia-pkg://fuchsia.dev/sometest#meta/sometest.cm,fuchsia-pkg://fuchsia.dev/test2#meta/othertest.cm
-| <nobr>--cache</nobr> | WIP. local directory storing the resources required for offline testing.
-| <nobr>--x64-package</nobr> | path to the x64 driver binary package.
-| <nobr>--arm64-package</nobr> | path to the ARM64 driver binary package.
-| <nobr>--driver-source</nobr> | driver source URL. (ex. Gerrit link).
-| <nobr>--source-host-type</nobr> | host type of the driver source. e.g. gerrit
-| <nobr>--submission-name</nobr> | name of the driver submission. Defaults to driver package URL.
-| <nobr>--version</nobr> | version number of the driver. Must be a URL-safe format.
-| <nobr>--automated-only</nobr> | run only the automated tests.
-| <nobr>--manual-only</nobr> | run only the manual tests.
-| <nobr>--preview</nobr> | only list the tests that would have been run, but do not run the tests.
-| <nobr>--licenses</nobr> | path to the license directory.
-| <nobr>--generate-submission</nobr> | generate submission package. To be used for uploading to the Fuchsia Hardware Portal. Defaults to current working directory. Use `--package-output-dir` to override.
-| <nobr>--package-output-dir</nobr> | save submission package  `package.tar.gz` into the given directory. This will implicitly activate `--generate-submission`.
-
-
 
 
 
@@ -4321,83 +4230,6 @@ __Errors__ | &nbsp;
 | 1 | Failed to connect to the driver development service
 
 
-### lspci {#ffx_driver_lspci}
-
-Prints out pci device info
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx driver lspci [-v] [-q] [-x] [-n] [-N] [-s <filter>] [--select] [service]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-| <nobr>-v, --verbose</nobr> | print verbose device configuration
-| <nobr>-q, --quiet</nobr> | don't print errors found trying to parse the database
-| <nobr>-x, --print-config</nobr> | dump raw configuration space
-| <nobr>-n, --print-numeric</nobr> | print numeric IDs.
-| <nobr>-N, --only-print-numeric</nobr> | only print numeric IDs.
-| <nobr>-s, --filter</nobr> | \[\[<bus>]:]\[slot]\[.\[<func>]]    Show only devices in selected slots
-| <nobr>--select</nobr> | if this exists, the user will be prompted for a component to select.
-
-
-
-
-__Examples__
-
-
-<pre>To show the device tree:
-
-    $ driver lspci</pre>
-
-
-
-
-
-__Errors__ | &nbsp;
------------ | ------
-| 1 | Failed to connect to the device manager service
-
-
-### lsusb {#ffx_driver_lsusb}
-
-Print the device tree of the target to stdout
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx driver lsusb [-t] [-v] [-c <configuration>] [-d <device>]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-| <nobr>-t, --tree</nobr> | prints USB device tree
-| <nobr>-v, --verbose</nobr> | verbose output (prints descriptors)
-| <nobr>-c, --configuration</nobr> | prints configuration descriptor for specified configuration (rather than current configuration)
-| <nobr>-d, --device</nobr> | shows only devices with the specified vendor and product ID numbers (in hexadecimal) UsbDevice must be in format vendor\[:product]
-
-
-
-
-__Examples__
-
-
-<pre>To show the device tree:
-
-    $ driver lsusb</pre>
-
-
-
-
-
-__Errors__ | &nbsp;
------------ | ------
-| 1 | Failed to connect to the device manager service
-
-
 ### register {#ffx_driver_register}
 
 Informs the driver manager that a new driver package is available. The driver manager will cache a copy of the driver
@@ -4464,39 +4296,6 @@ __Examples__
 __Errors__ | &nbsp;
 ----------- | ------
 | 1 | Failed to connect to the driver manager service
-
-
-### run-tool {#ffx_driver_run-tool}
-
-Runs a driver tool executable in the driver_playground.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx driver run-tool tool [args...]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-
-
-__Examples__
-
-
-<pre>To run a tool:
-
-    $ driver run-tool fuchsia-pkg://fuchsiasamples.com/eductl#bin/eductl -- fact 5</pre>
-
-
-
-
-
-__Errors__ | &nbsp;
------------ | ------
-| 1 | Failed to connect to the driver playground service
 
 
 ### static-checks {#ffx_driver_static-checks}
