@@ -71,7 +71,6 @@ __Subcommands__ | &nbsp;
 | [starnix](#ffx_starnix) | Control starnix containers
 | [storage](#ffx_storage) | Manage Fuchsia Filesystems.
 | [target](#ffx_target) | Interact with a target device or emulator
-| [target-package](#ffx_target-package) | Interact with the target's packaging system
 | [test](#ffx_test) | Run test suite
 | [trace](#ffx_trace) | Tracing is a tool that allows you to collect, aggregate, and visualize diagnostic tracing information from both userspace processes and the Zircon kernel on a Fuchsia device.
 | [triage](#ffx_triage) | Analyze Logs and Inspect in snapshots to find problems.
@@ -17123,6 +17122,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [explore](#ffx_target_package_explore) | Resolves a package and then spawns a shell with said package loaded into the namespace at /pkg.
 | [resolve](#ffx_target_package_resolve) | Resolve packages from configured repositories on a target
 
 
@@ -17133,6 +17133,66 @@ __Notes__
 * <pre>The `package` subcommand contains various commands for package management on-target.
 
     Most of the commands depend on the RCS (Remote Control Service) on the target.</pre>
+
+
+
+
+#### explore {#ffx_target_package_explore}
+
+Resolves a package and then spawns a shell with said package loaded into the namespace at /pkg.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target package explore [--subpackage <subpackage...>] [--tools <tools...>] [-c <command>] [--fuchsia-pkg-resolver <fuchsia-pkg-resolver>] url
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--subpackage</nobr> | the chain of subpackages, if any, of `url` to resolve, in resolution order. If `subpackages` is not empty, the package directory of the final subpackage will be loaded into the shell's namespace at `/pkg`.
+| <nobr>--tools</nobr> | list of URLs of tools packages to include in the shell environment. the PATH variable will be updated to include binaries from these tools packages. repeat `--tools url` for each package to be included. The path preference is given by command line order.
+| <nobr>-c, --command</nobr> | execute a command instead of reading from stdin. the exit code of the command will be forwarded to the host.
+| <nobr>--fuchsia-pkg-resolver</nobr> | the resolver to use when resolving package URLs with scheme "fuchsia-pkg". Possible values are "base" and "full". Defaults to "full".
+
+
+
+
+__Examples__
+
+
+<pre>To explore the update package interactively:
+
+> ffx target-package explore 'fuchsia-pkg://fuchsia.com/update'
+$ ls
+svc
+pkg
+$ exit
+Connection to terminal closed
+
+To run a command directly from the command line:
+> ffx target package explore 'fuchsia-pkg://fuchsia.com/update' -c 'printenv'
+PATH=/.dash/tools/debug-dash-launcher
+PWD=/
+</pre>
+
+
+
+__Notes__
+
+* <pre>The environment contains the following directories:
+* /.dash    User-added and built-in dash tools
+* /pkg      The package directory of the resolved package
+* /svc      Protocols required by the dash shell
+
+If additional binaries are provided via --tools, they will be loaded into .dash/tools/<pkg>/<binary>
+The path is set so that they can be run by name. The path preference is in the command line order
+of the --tools arguments, ending with the built-in dash tools (/.dash/tools/debug-dash-launcher).
+
+--tools URLs may be package or binary URLs. Note that collisions can occur if different URLs have
+the same package and binary names. An error, `NonUniqueBinaryName`, is returned if a binary name
+collision occurs.
+</pre>
 
 
 
@@ -17901,92 +17961,6 @@ __Options__ | &nbsp;
 __Errors__ | &nbsp;
 ----------- | ------
 | 1 | Timeout while getting ssh address
-
-
-## target-package {#ffx_target-package}
-
-Interact with the target's packaging system
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx target-package [subcommand...]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-__Subcommands__ | &nbsp;
------------ | ------
-| [explore](#ffx_target-package_explore) | Resolves a package and then spawns a shell with said package loaded into the namespace at /pkg.
-
-
-
-
-
-
-
-
-### explore {#ffx_target-package_explore}
-
-Resolves a package and then spawns a shell with said package loaded into the namespace at /pkg.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx target-package explore [--subpackage <subpackage...>] [--tools <tools...>] [-c <command>] [--fuchsia-pkg-resolver <fuchsia-pkg-resolver>] url
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-| <nobr>--subpackage</nobr> | the chain of subpackages, if any, of `url` to resolve, in resolution order. If `subpackages` is not empty, the package directory of the final subpackage will be loaded into the shell's namespace at `/pkg`.
-| <nobr>--tools</nobr> | list of URLs of tools packages to include in the shell environment. the PATH variable will be updated to include binaries from these tools packages. repeat `--tools url` for each package to be included. The path preference is given by command line order.
-| <nobr>-c, --command</nobr> | execute a command instead of reading from stdin. the exit code of the command will be forwarded to the host.
-| <nobr>--fuchsia-pkg-resolver</nobr> | the resolver to use when resolving package URLs with scheme "fuchsia-pkg". Possible values are "base" and "full". Defaults to "full".
-
-
-
-
-__Examples__
-
-
-<pre>To explore the update package interactively:
-
-> ffx target-package explore 'fuchsia-pkg://fuchsia.com/update'
-$ ls
-svc
-pkg
-$ exit
-Connection to terminal closed
-
-To run a command directly from the command line:
-> ffx target package explore 'fuchsia-pkg://fuchsia.com/update' -c 'printenv'
-PATH=/.dash/tools/debug-dash-launcher
-PWD=/
-</pre>
-
-
-
-__Notes__
-
-* <pre>The environment contains the following directories:
-* /.dash    User-added and built-in dash tools
-* /pkg      The package directory of the resolved package
-* /svc      Protocols required by the dash shell
-
-If additional binaries are provided via --tools, they will be loaded into .dash/tools/<pkg>/<binary>
-The path is set so that they can be run by name. The path preference is in the command line order
-of the --tools arguments, ending with the built-in dash tools (/.dash/tools/debug-dash-launcher).
-
---tools URLs may be package or binary URLs. Note that collisions can occur if different URLs have
-the same package and binary names. An error, `NonUniqueBinaryName`, is returned if a binary name
-collision occurs.
-</pre>
-
-
 
 
 ## test {#ffx_test}
