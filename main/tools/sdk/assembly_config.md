@@ -139,7 +139,7 @@ __SUBCOMMANDS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_config generate board --config <config> [--board-input-bundles <board-input-bundles...>] [--board-input-bundle-sets <board-input-bundle-sets...>] --output <output> [--version <version>] [--version-file <version-file>] [--repo <repo>] [--repo-file <repo-file>] [--depfile <depfile>]
+Usage: assembly_config generate board --config <config> [--partitions-config <partitions-config>] [--board-input-bundles <board-input-bundles...>] [--board-input-bundle-sets <board-input-bundle-sets...>] --output <output> [--version <version>] [--version-file <version-file>] [--repo <repo>] [--repo-file <repo-file>] [--depfile <depfile>]
 
 Arguments to generate a board config.
 
@@ -152,6 +152,8 @@ __OPTIONS:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --config          the input board config with absolute paths.
+  --partitions-config
+                    the partitions config to add to the board.
   --board-input-bundles
                     paths to board input bundles to include.
   --board-input-bundle-sets
@@ -264,7 +266,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_config generate hybrid-board --config <config> --output <output> [--replace-bibs-from-board <replace-bibs-from-board>] [--replace-bib-sets <replace-bib-sets...>] [--depfile <depfile>]
+Usage: assembly_config generate hybrid-board --config <config> --output <output> [--replace-bibs-from-board <replace-bibs-from-board>] [--replace-bib-sets <replace-bib-sets...>] [--replace-partitions-config <replace-partitions-config>] [--depfile <depfile>]
 
 Arguments to generate a hybrid board config.
 
@@ -281,6 +283,8 @@ __OPTIONS:__
   --replace-bib-sets
                     replace all the bibs from these sets that are found in
                     `config`.
+  --replace-partitions-config
+                    a partitions config to insert into `config`.
   --depfile         a depfile to write.
   --help            display usage information
 
