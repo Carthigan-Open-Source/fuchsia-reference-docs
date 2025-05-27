@@ -426,8 +426,9 @@ The client may retry the operation after a NACK was sent for instance due to a p
 ### ControllerInfo  {#ControllerInfo data-text="ControllerInfo"}
 
 
-*Defined in [fuchsia.hardware.spmi/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/metadata.fidl;l=32)*
-<p>'SPMI'</p>
+*Defined in [fuchsia.hardware.spmi/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/metadata.fidl;l=35)*
+<p>'SPMI'
+<code>ControllerInfo</code> is passed to SPMI controller drivers via metadata.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -750,13 +751,12 @@ If included, this string must be non-empty.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="CONTROLLER_INFO_METADATA_TYPE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/metadata.fidl;l=31">CONTROLLER_INFO_METADATA_TYPE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/metadata.fidl;l=32">CONTROLLER_INFO_METADATA_TYPE</a></td>
                 <td>
                     <code>1229803603</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p><code>ControllerInfo</code> is passed to SPMI controller drivers via metadata.</p>
-</td>
+            <td></td>
         </tr>
         <tr id="MAX_CONTROLLER_WRITE_COMMANDS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=14">MAX_CONTROLLER_WRITE_COMMANDS</a></td>
