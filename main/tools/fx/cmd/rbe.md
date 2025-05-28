@@ -37,6 +37,9 @@ usage:
  fx rbe preflight
      Ensure credentials for using remote build services is valid,
      and prompt the user to re-auth if deemed necessary.
+
+ fx rbe version
+     Reports re-client version.
 ```
 
 [rbe source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/rbe)
