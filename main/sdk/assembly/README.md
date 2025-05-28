@@ -22,7 +22,7 @@
     <td><a href="/reference/assembly/AssemblyConfig">AssemblyConfig</a></td>
     <td>Configuration for a Product Assembly operation.
 
-This is a high-level operation that takes a more abstract description of what is desired in the assembled product images, and then generates the complete Image Assembly configuration (`crate::config::ImageAssemblyConfig`) from that.</td>
+This is a high-level operation that takes a more abstract description of what is desired in the assembled product images, and then generates the complete Image Assembly configuration (`ImageAssemblyConfig`) from that.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/AudioConfig">AudioConfig</a></td>
