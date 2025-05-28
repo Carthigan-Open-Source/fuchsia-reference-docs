@@ -16865,7 +16865,7 @@ Flash an image to a target device
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target flash [-p <product>] [-b <product-bundle>] [-m <manifest>] [--oem-stage <oem-stage...>] [--authorized-keys <authorized-keys>] [--no-bootloader-reboot] [--skip-verify] [--timeout-rate <timeout-rate>] [--min-timeout-secs <min-timeout-secs>] [product_bundle_path]
+Usage:  ffx target flash [-p <product>] [-b <product-bundle>] [-m <manifest>] [--oem-stage <oem-stage...>] [--authorized-keys <authorized-keys>] [--no-bootloader-reboot] [--skip-verify] [--timeout-rate <timeout-rate>] [--min-timeout-secs <min-timeout-secs>] [manifest_path]
 
 ```
 
@@ -16890,19 +16890,12 @@ __Examples__
 
 <pre>To flash a specific image:
 
-    With a Product Bundle
-
-    $ ffx target flash /path/to/product_bundle
-
-    With a flash manifest:
-
     $ ffx target flash --manifest $(fx get-build-dir)/flash.json --product fuchsia
 
 To include SSH keys as well:
 
     $ ffx target flash
     --authorized-keys ~/fuchsia/.ssh/authorized_keys
-    -- manifest
     $(fx get-build-dir)/flash.json
     --product fuchsia</pre>
 
