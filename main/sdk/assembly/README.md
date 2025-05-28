@@ -525,6 +525,10 @@ no description</td>
     <td>Specifies the configuration for the Bluetooth Snoop component (`bt-snoop`).</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/SocketMarkTreatment">SocketMarkTreatment</a></td>
+    <td>How starnix treats socket marks.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/StarnixVolumeConfig">StarnixVolumeConfig</a></td>
     <td>Platform configuration options for the main Starnix volume.
 
