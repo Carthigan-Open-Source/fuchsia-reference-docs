@@ -2,6 +2,7 @@
 
 Command | Description
 ------- | -----------
+[atomic-commit](../cmd/atomic-commit.md) | Create a pair of changes that will be submitted atomically. It will modify
 [build-metrics](../cmd/build-metrics.md) | manage build metrics configuration
 [build-profile](../cmd/build-profile.md) | manage build profile configuration
 [create-pb-zip](../cmd/create-pb-zip.md) | Create pb.zip suitable for flashing based on product\_bundles.json file.

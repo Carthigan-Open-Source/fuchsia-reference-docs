@@ -1,4 +1,6 @@
 toc:
+- title: "atomic-commit"
+  path: /reference/tools/fx/cmd/atomic-commit.md
 - title: "build-metrics"
   path: /reference/tools/fx/cmd/build-metrics.md
 - title: "build-profile"
