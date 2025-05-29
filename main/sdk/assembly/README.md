@@ -505,6 +505,10 @@ This also includes configuration for those packages:
 no description</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/RtnetlinkTreatmentOfIfb0Interface">RtnetlinkTreatmentOfIfb0Interface</a></td>
+    <td>How the rtnetlink worker in starnix treats the ifb0 interface.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/SamplerConfig">SamplerConfig</a></td>
     <td>Diagnostics configuration options for the sampler configuration area.</td>
 </tr>

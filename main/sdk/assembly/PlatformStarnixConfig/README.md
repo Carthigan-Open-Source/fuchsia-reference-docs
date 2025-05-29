@@ -10,6 +10,12 @@ Platform configuration options for the starnix area.
             <td></td>
             <td></td>
         </tr>
+        <tr id="rtnetlink_ifb0">
+            <td><code>rtnetlink_ifb0</code></td>
+            <td><code><a class='link' href="../RtnetlinkTreatmentOfIfb0Interface">RtnetlinkTreatmentOfIfb0Interface</code></td>
+            <td></td>
+            <td></td>
+        </tr>
         <tr id="enabled">
             <td><code>enabled</code></td>
             <td><code>bool</code></td>
