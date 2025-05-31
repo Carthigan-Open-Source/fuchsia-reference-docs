@@ -76,6 +76,7 @@ __Subcommands__ | &nbsp;
 | [triage](#ffx_triage) | Analyze Logs and Inspect in snapshots to find problems.
 | [version](#ffx_version) | Print out ffx tool and daemon versions
 | [wlan](#ffx_wlan) | Developer tool for manipulating WLAN state.
+| [wm](#ffx_wm) | Control views presented by the window manager.
 
 
 
@@ -19186,6 +19187,59 @@ __Examples__
 <pre>To suggest an AP MAC address
 
     $ ffx wlan deprecated suggest-mac 01:02:03:04:05:06</pre>
+
+
+
+
+
+
+
+## wm {#ffx_wm}
+
+Control views presented by the window manager.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wm [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [cycle](#ffx_wm_cycle) | Shift all views forward by one position, view at position 0 is moved to the end.
+
+
+
+
+__Notes__
+
+* <pre>The `wm` subcommand contains various commands that allow us to manipulate and inspect
+    views being presented by the window manager component.</pre>
+
+
+
+
+### cycle {#ffx_wm_cycle}
+
+Shift all views forward by one position, view at position 0 is moved to the end.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wm cycle
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
 
 
 
