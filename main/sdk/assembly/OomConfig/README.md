@@ -16,6 +16,18 @@ no description
             <td>This option specifies the free-memory threshold at which the out-of-memory (OOM) thread will trigger an out-of-memory event and begin killing processes, or rebooting the system.</td>
             <td></td>
         </tr>
+        <tr id="imminent_oom_delta_mb">
+            <td><code>imminent_oom_delta_mb</code></td>
+            <td><code>uint32</code></td>
+            <td>Delta (in MiB) above OOM level at which the Imminent-OOM event is signaled.</td>
+            <td></td>
+        </tr>
+        <tr id="hysteresis_seconds">
+            <td><code>hysteresis_seconds</code></td>
+            <td><code>uint32</code></td>
+            <td>Hysteresis interval (in seconds) between memory pressure state transitions.</td>
+            <td></td>
+        </tr>
         <tr id="eviction_delta_at_oom_mb">
             <td><code>eviction_delta_at_oom_mb</code></td>
             <td><code>uint32</code></td>
@@ -44,6 +56,12 @@ no description
             <td><code>evict_at_warning</code></td>
             <td><code>bool</code></td>
             <td>Triggers kernel eviction when free memory falls below warning_mb, as opposed to the default of triggering eviction when free memory falls below critical_mb.</td>
+            <td></td>
+        </tr>
+        <tr id="debounce_mb">
+            <td><code>debounce_mb</code></td>
+            <td><code>uint32</code></td>
+            <td>Memory pressure state is changed only if free memory is debounce_mb outside of that state.</td>
             <td></td>
         </tr>
         <tr id="critical_mb">
