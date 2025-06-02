@@ -51,6 +51,7 @@ __Subcommands__ | &nbsp;
 | [echo](#ffx_echo) | run echo test against the daemon
 | [efi](#ffx_efi) | Manipulate efi partition
 | [emu](#ffx_emu) | Start and manage Fuchsia emulators.
+| [forward](#ffx_forward) | Forward connections between host and target device.
 | [fuzz](#ffx_fuzz) | Start and manage fuzzers.
 | [inspect](#ffx_inspect) | Query data exposed by components via the Inspect API.
 | [log](#ffx_log) | Display logs from a target device
@@ -4619,6 +4620,37 @@ shutting down the emulator, for debugging or troubleshooting purposes. The
 working directory will be left in place, and the emulator will be marked
 \[Inactive] in `ffx emu list` results until stop is called for that instance
 without the --persist flag.</pre>
+
+
+
+
+## forward {#ffx_forward}
+
+Forward connections between host and target device.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx forward [-q] [-i <ui-interval>] [spec...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-q, --quiet</nobr> | omits all interactive terminal output
+| <nobr>-i, --ui-interval</nobr> | UI refresh interval in ms
+
+
+
+
+__Examples__
+
+
+<pre>forward '8080=>8081' # forward TCP host port 8080 to target port 8081
+forward 'tcp:\[::1]:8080<=80' # forward TCP target port 80 to host port 8080 over IPv6</pre>
+
+
+
 
 
 
@@ -19214,6 +19246,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [cycle](#ffx_wm_cycle) | Shift all views forward by one position, view at position 0 is moved to the end.
+| [set-order](#ffx_wm_set-order) | Re-order the window currently at `old_position` to be placed at `new_position`.
 
 
 
@@ -19233,6 +19266,29 @@ Shift all views forward by one position, view at position 0 is moved to the end.
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 Usage:  ffx wm cycle
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### set-order {#ffx_wm_set-order}
+
+Re-order the window currently at `old_position` to be placed at `new_position`.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wm set-order old-position new-position
 
 ```
 
