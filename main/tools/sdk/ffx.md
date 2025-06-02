@@ -19246,6 +19246,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [cycle](#ffx_wm_cycle) | Shift all views forward by one position, view at position 0 is moved to the end.
+| [list](#ffx_wm_list) | List the position and viewId of all windows currently presented in the session.
 | [set-order](#ffx_wm_set-order) | Re-order the window currently at `old_position` to be placed at `new_position`.
 
 
@@ -19266,6 +19267,29 @@ Shift all views forward by one position, view at position 0 is moved to the end.
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 Usage:  ffx wm cycle
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### list {#ffx_wm_list}
+
+List the position and viewId of all windows currently presented in the session.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wm list
 
 ```
 
