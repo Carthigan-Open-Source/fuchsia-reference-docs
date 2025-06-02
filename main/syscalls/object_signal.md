@@ -30,6 +30,9 @@ zx_status_t zx_object_signal(zx_handle_t handle,
 `zx_object_signal()` asserts and deasserts the userspace-accessible signal
 bits on an object.
 
+The effects of this call on an object's signal bits are guaranteed to become
+visible before the call has completed.
+
 Most of the 32 signals are reserved for system use and are assigned to
 per-object functions, like `ZX_CHANNEL_READABLE` or `ZX_TASK_TERMINATED`. There
 are 8 signal bits available for userspace processes to use as they see fit:
