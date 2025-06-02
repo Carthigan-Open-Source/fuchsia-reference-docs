@@ -14168,7 +14168,7 @@ Starts the package repository server.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx repository server start [--address <address>] [--background] [--foreground] [-r <repository>] [--trusted-root <trusted-root>] [--repo-path <repo-path>] [--product-bundle <product-bundle>] [--alias <alias...>] [--storage-type <storage-type>] [--alias-conflict-mode <alias-conflict-mode>] [--port-path <port-path>] [--no-device] [--refresh-metadata] [--auto-publish <auto-publish>]
+Usage:  ffx repository server start [--address <address>] [--background] [--foreground] [-r <repository>] [--trusted-root <trusted-root>] [--repo-path <repo-path>] [--product-bundle <product-bundle>] [--alias <alias...>] [--storage-type <storage-type>] [--alias-conflict-mode <alias-conflict-mode>] [--port-path <port-path>] [--tunnel-addr <tunnel-addr>] [--no-device] [--refresh-metadata] [--auto-publish <auto-publish>]
 
 ```
 
@@ -14186,6 +14186,7 @@ __Options__ | &nbsp;
 | <nobr>--storage-type</nobr> | enable persisting this repository across reboots. Default is `Ephemeral`.
 | <nobr>--alias-conflict-mode</nobr> | resolution mechanism when alias registrations conflict. Must be either `error-out` or `replace`. Default is `replace`.
 | <nobr>--port-path</nobr> | location to write server port information to, in case port dynamically instantiated.
+| <nobr>--tunnel-addr</nobr> | the address used to listen on target-side when tunneling is used.
 | <nobr>--no-device</nobr> | if true, will not register repositories to device. Default is `false`.
 | <nobr>--refresh-metadata</nobr> | refresh repository metadata during startup. Note that this is not necessary if package-tool runs in the background taking care of it, e.g. as part of `fx serve`. Default is `false`.
 | <nobr>--auto-publish</nobr> | auto publish packages listed in the given manifest. This uses time based versioning when publishing and ignores missing packages. The manifest is a json file a single member "content", which contains a list named "manifest". The list is a list of package manifests, relative paths are relative to the directory of the auto-publish manifest.
@@ -17388,7 +17389,7 @@ Make the target aware of a specific repository
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target repository register [-r <repository>] [-p <port>] [--storage-type <storage-type>] [--alias <alias...>] [--alias-conflict-mode <alias-conflict-mode>]
+Usage:  ffx target repository register [-r <repository>] [-p <port>] [--address-override <address-override>] [--storage-type <storage-type>] [--alias <alias...>] [--alias-conflict-mode <alias-conflict-mode>]
 
 ```
 
@@ -17397,6 +17398,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-r, --repository</nobr> | register this repository, rather than the default.
 | <nobr>-p, --port</nobr> | repository server port number. Required to disambiguate multiple repositories with the same name.
+| <nobr>--address-override</nobr> | repository server address override. When provided, overrides the server address registered on the target. Required when the server's listening address is not directly reachable by the target.
 | <nobr>--storage-type</nobr> | enable persisting this repository across reboots.
 | <nobr>--alias</nobr> | set up a rewrite rule mapping each `alias` host to to the repository identified by `name`.
 | <nobr>--alias-conflict-mode</nobr> | resolution mechanism when alias registrations conflict. Must be either `error-out` or `replace`. Default is `replace`.
