@@ -17197,7 +17197,7 @@ __Examples__
 
 <pre>To explore the update package interactively:
 
-> ffx target-package explore 'fuchsia-pkg://fuchsia.com/update'
+> ffx target package explore 'fuchsia-pkg://fuchsia.com/update'
 $ ls
 svc
 pkg
