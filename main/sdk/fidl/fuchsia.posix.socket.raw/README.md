@@ -480,6 +480,30 @@ status.</p>
         </tr>
 </table>
 
+### GetCookie {#Socket.GetCookie}
+
+<p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_COOKIE</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Socket.GetCookie_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.GetCookie_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_GetCookie_Result'>BaseSocket_GetCookie_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetError {#Socket.GetError}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_ERROR</code>.
