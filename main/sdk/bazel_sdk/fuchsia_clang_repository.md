@@ -22,7 +22,7 @@ archive file.
 | cipd_tag | CIPD tag for the version to load. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `""` |
 | sha256 | Optional SHA-256 hash of the clang archive. Valid keys are mac and linux | <a href="https://bazel.build/rules/lib/toplevel/attr#string_dict">String Dict</a> | optional | `{}` |
 | local_archive | local clang archive file. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `""` |
-| local_path | local clang installation directory, relative to workspace root. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `""` |
+| local_path | local clang installation path, a full label, or relative to workspace dir | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `""` |
 | from_workspace | Any label to a bazel external workspace containing a clang installation. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | local_version_file | Optional path to a workspace-relative path to a version file for this clang installation. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | sdk_root_label | DEPRECATED - The fuchsia sdk root label. eg: @fuchsia_sdk | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `"@fuchsia_sdk"` |
