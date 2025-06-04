@@ -13248,7 +13248,7 @@ Components.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx profile memory components [--stdin-input] [--debug-json] [--csv]
+Usage:  ffx profile memory components [--stdin-input] [--debug-json] [--csv] [--buckets]
 
 ```
 
@@ -13258,6 +13258,7 @@ __Options__ | &nbsp;
 | <nobr>--stdin-input</nobr> | loads the unprocessed memory information as json from stdin.
 | <nobr>--debug-json</nobr> | outputs the unprocessed memory information from the device as json.
 | <nobr>--csv</nobr> | outputs data in csv format.
+| <nobr>--buckets</nobr> | prints a bucketized digest of the memory usage.
 
 
 
