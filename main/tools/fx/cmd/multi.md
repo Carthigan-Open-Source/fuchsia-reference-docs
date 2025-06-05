@@ -41,7 +41,7 @@ The third form resets the multi list to empty and then runs several `fx set`
 commands, adding each new build dir to the multi list (if it succeeded).
 It's like running `fx multi clear` and then a series of:
 
-  fx set PRODUCT.BOARD --auto-dir SWITCHES... && fx multi add
+  fx set PRODUCT.BOARD SWITCHES... && fx multi add
 
 Arguments before SWITCHES... can be explicit PRODUCT.BOARD or can be
 one of a fixed set of SPEC strings.  Run `fx multi set` alone to see
