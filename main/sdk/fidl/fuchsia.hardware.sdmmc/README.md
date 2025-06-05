@@ -861,6 +861,17 @@ String identifier for the port instance. The default value is an empty string if
 is specified.</p>
 </td>
         </tr>
+        <tr id="SdmmcMetadata.vccq_off_with_controller_off">
+<td><h3 id="SdmmcMetadata.vccq_off_with_controller_off" class="add-link hide-from-toc">8</h3></td>
+            <td><code>vccq_off_with_controller_off</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, the controller driver turns off VCC and VCCQ when in the OFF state. In this case
+the card must be re-initialized after leaving the OFF state. If not set (or if no metadata
+is provided), the default value is false.</p>
+</td>
+        </tr>
 </table>
 
 
