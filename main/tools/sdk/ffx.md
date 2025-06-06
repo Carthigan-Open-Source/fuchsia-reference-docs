@@ -16291,6 +16291,7 @@ __Subcommands__ | &nbsp;
 | [show](#ffx_target_show) | Display relevant information for the target
 | [snapshot](#ffx_target_snapshot) | Takes a snapshot of the target's state
 | [ssh](#ffx_target_ssh) | SSH to a target device
+| [status](#ffx_target_status) | Run status checks step by step to determine a device's state
 | [update](#ffx_target_update) | Update base system software on target
 | [wait](#ffx_target_wait) | Wait until able to establish a remote control connection to the target.
 
@@ -17643,6 +17644,29 @@ To ssh and run a command:
 
     $ ffx target ssh 'echo $USER'
 </pre>
+
+
+
+
+
+
+
+### status {#ffx_target_status}
+
+Run status checks step by step to determine a device's state
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target status [proxy_connect_timeout]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
 
 
 
