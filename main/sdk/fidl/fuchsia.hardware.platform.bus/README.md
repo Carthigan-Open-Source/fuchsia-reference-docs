@@ -58,9 +58,9 @@ devices.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>interrupt_vector</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#InterruptAttributorGetInterruptInfoRequest'>InterruptAttributorGetInterruptInfoRequest</a></code>
             </td>
         </tr>
 </table>
@@ -404,7 +404,7 @@ bus to receive callbacks on why the platform bus is suspending.</p>
 </table>
 
 ### InterruptAttributor_GetInterruptInfo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InterruptAttributor_GetInterruptInfo_Response data-text="InterruptAttributor_GetInterruptInfo_Response"}
-*Defined in [fuchsia.hardware.platform.bus/observability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/observability.fidl;l=16)*
+*Defined in [fuchsia.hardware.platform.bus/observability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/observability.fidl;l=18)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1044,8 +1044,32 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
         </tr>
 </table>
 
+### InterruptAttributorGetInterruptInfoRequest [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InterruptAttributorGetInterruptInfoRequest data-text="InterruptAttributorGetInterruptInfoRequest"}
+*Defined in [fuchsia.hardware.platform.bus/observability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/observability.fidl;l=13)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="InterruptAttributorGetInterruptInfoRequest.interrupt_vector">
+<td><h3 id="InterruptAttributorGetInterruptInfoRequest.interrupt_vector" class="add-link hide-from-toc">1</h3></td>
+            <td><code>interrupt_vector</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The vector the interrupt controller uses to refer to this interrupt.</p>
+</td>
+        </tr>
+        <tr id="InterruptAttributorGetInterruptInfoRequest.interrupt_koid">
+<td><h3 id="InterruptAttributorGetInterruptInfoRequest.interrupt_koid" class="add-link hide-from-toc">2</h3></td>
+            <td><code>interrupt_koid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
+            </td>
+            <td><p>The koid of the interrupt object that triggered the interrupt.</p>
+</td>
+        </tr>
+</table>
+
 ### InterruptAttributor_GetInterruptInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InterruptAttributor_GetInterruptInfo_Result data-text="InterruptAttributor_GetInterruptInfo_Result"}
-*Defined in [fuchsia.hardware.platform.bus/observability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/observability.fidl;l=16)*
+*Defined in [fuchsia.hardware.platform.bus/observability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/observability.fidl;l=18)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="InterruptAttributor_GetInterruptInfo_Result.response">
@@ -1280,11 +1304,11 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 
 ### ObservabilityService {#ObservabilityService data-text="ObservabilityService"}
 
-*Defined in [fuchsia.hardware.platform.bus/observability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/observability.fidl;l=31)*
+*Defined in [fuchsia.hardware.platform.bus/observability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/observability.fidl;l=33)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="interrupt">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/observability.fidl;l=32">interrupt</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/observability.fidl;l=34">interrupt</a></td>
             <td>
                 <code>fuchsia.hardware.platform.bus/InterruptAttributor</code>
             </td>
