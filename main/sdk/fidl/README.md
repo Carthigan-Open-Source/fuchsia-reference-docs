@@ -208,6 +208,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.diagnostics.system/index">fuchsia.diagnostics.system</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.diagnostics.types/index">fuchsia.diagnostics.types</a></td>
     <td></td>
 </tr>

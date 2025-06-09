@@ -155,6 +155,9 @@ toc:
   - title: fuchsia.diagnostics.host
     path: /reference/fidl/fuchsia.diagnostics.host
     version_added: "15"
+  - title: fuchsia.diagnostics.system
+    path: /reference/fidl/fuchsia.diagnostics.system
+    version_added: "HEAD"
   - title: fuchsia.diagnostics.types
     path: /reference/fidl/fuchsia.diagnostics.types
     version_added: "7"
