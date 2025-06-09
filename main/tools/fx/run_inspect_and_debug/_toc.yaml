@@ -25,6 +25,8 @@ toc:
   path: /reference/tools/fx/cmd/cpu-stats.md
 - title: "crosvm"
   path: /reference/tools/fx/cmd/crosvm.md
+- title: "dupefinder"
+  path: /reference/tools/fx/cmd/dupefinder.md
 - title: "extract-pprof"
   path: /reference/tools/fx/cmd/extract-pprof.md
 - title: "fidlcat"

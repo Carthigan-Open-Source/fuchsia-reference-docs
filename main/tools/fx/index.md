@@ -147,6 +147,7 @@ Command | Category | Description
 [cpu-stats](cmd/cpu-stats.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | generate a report of CPU stats from a snapshot
 [crosvm](cmd/crosvm.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Run crosvm
 [dis](cmd/dis.md) | [Diagnostic](diagnostic/README.md) | Dumps disassembly for binaries from the build.
+[dupefinder](cmd/dupefinder.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Report on duplicate allocations from a heap dump.
 [exec-host-tests](cmd/exec-host-tests.md) | [Test](test/README.md) | 
 [extract-pprof](cmd/extract-pprof.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Extract pprof data from inspect.json
 [extract-zbi](cmd/extract-zbi.md) | [Other](other/README.md) | 
