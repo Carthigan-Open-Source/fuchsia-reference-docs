@@ -15,7 +15,6 @@ created.
 fuchsia_product_bundle(
     name = "product_bundle",
     product_bundle_name = "<your_product_name>",
-    partitions_config = ":your_partitions_config",
     main = ":your_image",
 )
 ```
@@ -31,7 +30,6 @@ fuchsia_product_bundle(
 | :------------- | :------------- | :------------- |
 | name | - | - |
 | product_bundle_name | - | `None` |
-| partitions_config | - | `None` |
 | main | - | `None` |
 | testonly | - | `None` |
 | visibility | - | `None` |
