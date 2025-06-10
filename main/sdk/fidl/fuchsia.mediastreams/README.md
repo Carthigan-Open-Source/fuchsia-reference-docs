@@ -76,7 +76,7 @@ type should be combined with a <code>Compression</code> struct.</p>
             <td>
                 <code>vector&lt;uint8&gt;?</code>
             </td>
-            <td><p>Opaque ‘out-of-band’ parameters describing the compression
+            <td><p>Opaque 'out-of-band' parameters describing the compression
 of the stream.</p>
 </td>
             <td>No default</td>
