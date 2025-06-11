@@ -3812,13 +3812,14 @@ Support driver development workflows
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx driver [subcommand...]
+Usage:  ffx driver [-s] [subcommand...]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+| <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
 
 
 __Subcommands__ | &nbsp;
@@ -3830,6 +3831,7 @@ __Subcommands__ | &nbsp;
 | [list-composites](#ffx_driver_list-composites) | List composites
 | [list-devices](#ffx_driver_list-devices) | List devices
 | [list-hosts](#ffx_driver_list-hosts) | List driver hosts and drivers loaded within them
+| [node](#ffx_driver_node) | Commands to interact with driver framework nodes.
 | [register](#ffx_driver_register) | Informs the driver manager that a new driver package is available. The driver manager will cache a copy of the driver
 | [restart](#ffx_driver_restart) | Restart all driver hosts containing the driver specified by driver_path.
 | [static-checks](#ffx_driver_static-checks) | Run static checks against a driver file.
@@ -4115,6 +4117,218 @@ __Examples__
 
 
 
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
+
+
+### node {#ffx_driver_node}
+
+Commands to interact with driver framework nodes.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver node [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [add](#ffx_driver_node_add) | Add a node with a given bind property
+| [graph](#ffx_driver_node_graph) | Outputs a Graphviz dot graph for the nodes in the node topology.
+| [list](#ffx_driver_node_list) | List nodes in the driver framework
+| [remove](#ffx_driver_node_remove) | Remove a node that was previously added using driver node add.
+| [show](#ffx_driver_node_show) | Show a specific node in the driver framework
+
+
+
+
+
+
+
+
+#### add {#ffx_driver_node_add}
+
+Add a node with a given bind property
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver node add name property
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To add a node to the driver framework:
+
+    $ driver node add my-node my-key-string=my-value-string</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
+
+
+#### graph {#ffx_driver_node_graph}
+
+Outputs a Graphviz dot graph for the nodes in the node topology.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver node graph [-o <only>] [-r <orientation>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-o, --only</nobr> | filter the nodes by a criteria: bound, unbound, ancestors:<node_name>, primary_ancestors:<node_name>, descendants:<node_name>, relatives:<node_name>, primary_relatives:<node_name>, siblings:<node_name>, or primary_siblings:<node_name>. the primary variants indicate to only traverse primary parents when encountering composites
+| <nobr>-r, --orientation</nobr> | changes the visual orientation of the graph's nodes. Allowed values are "lefttoright"/"lr" and "toptobottom"/"tb".
+
+
+
+
+__Examples__
+
+
+<pre>To graph all nodes:
+
+    $ driver node graph
+    </pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
+
+
+#### list {#ffx_driver_node_list}
+
+List nodes in the driver framework
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver node list [-v] [-f] [-o <only>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-v, --verbose</nobr> | shows the node's state and bound driver url if one exists.
+| <nobr>-f, --fail-on-missing</nobr> | return a non-zero exit code if no matching devices are found.
+| <nobr>-o, --only</nobr> | filter the instance list by a criteria: bound, unbound, ancestors:<node_name>, primary_ancestors:<node_name>, descendants:<node_name>, relatives:<node_name>, primary_relatives:<node_name>, siblings:<node_name>, or primary_siblings:<node_name>. the primary variants indicate to only traverse primary parents when encountering composites
+
+
+
+
+__Examples__
+
+
+<pre>To list all nodes:
+
+    $ driver node list
+
+To list nodes that match a name or driver:
+
+    $ driver node list my_node
+    </pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
+
+
+#### remove {#ffx_driver_node_remove}
+
+Remove a node that was previously added using driver node add.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver node remove name
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To remove a node to the driver framework:
+
+    $ driver node remove my-node</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
+
+
+#### show {#ffx_driver_node_show}
+
+Show a specific node in the driver framework
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver node show query
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To show a node:
+
+    $ driver node show dev.sys.my_node
+    </pre>
+
+
+
+__Notes__
+
+* <pre>This command supports partial matches over the node moniker and driver URL.
+    If the query matches more than one node, the user will be prompted to be more specific.
+    </pre>
 
 
 __Errors__ | &nbsp;
