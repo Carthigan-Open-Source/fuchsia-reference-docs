@@ -405,6 +405,10 @@
  by calling `OpenClient`.</td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.qualcomm.fastrpc/index">fuchsia.hardware.qualcomm.fastrpc</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.qualcomm.router/index">fuchsia.hardware.qualcomm.router</a></td>
     <td> QRTR related APIs for QRTR clients and servers.</td>
 </tr>
