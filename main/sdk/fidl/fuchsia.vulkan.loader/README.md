@@ -9,15 +9,17 @@
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
-*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=36)*
-<p>Service to provide Vulkan libraries to the loader.</p>
+*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=38)*
+<p>Provides Vulkan ICD (installable client driver) libraries.
+Regular clients should access this protocol directly.
+Trusted clients should access this protocol using the <a class='link' href='#TrustedService'>TrustedService</a>.</p>
 
 
 ### ConnectToDeviceFs {#Loader.ConnectToDeviceFs}
 
 <p>Connects to a FS serving fuchsia.io containing all device nodes
-potentially relevant to ICDs.  /dev/<devname> will be served under
-<devname> in this directory.</p>
+potentially relevant to ICDs.  Trusted devices are exposed only to trusted
+loader clients (see <a class='link' href='#TrustedService'>TrustedService</a>).</p>
 
 
 
@@ -149,7 +151,7 @@ process, or an error.</p>
 ## **STRUCTS**
 
 ### Loader_GetVmexResource_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Loader_GetVmexResource_Response data-text="Loader_GetVmexResource_Response"}
-*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=72)*
+*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=74)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -194,7 +196,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Loader_GetVmexResource_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Loader_GetVmexResource_Result data-text="Loader_GetVmexResource_Result"}
-*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=72)*
+*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=74)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Loader_GetVmexResource_Result.response">
@@ -262,3 +264,19 @@ Type: <code>uint32</code>
 </table>
 
 
+
+## **SERVICES**
+
+### TrustedService {#TrustedService data-text="TrustedService"}
+
+*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=81)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="loader">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=82">loader</a></td>
+            <td>
+                <code>fuchsia.vulkan.loader/Loader</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
