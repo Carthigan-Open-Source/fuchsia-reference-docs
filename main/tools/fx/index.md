@@ -137,7 +137,7 @@ Command | Category | Description
 [check-deps](cmd/check-deps.md) | [Build](build/README.md) | checks dependency graph in areas
 [check-goldens](cmd/check-goldens.md) | [Source tree](source_tree/README.md) | Checks all golden file comparisons in the GN build graph.
 [check-licenses](cmd/check-licenses.md) | [Documentation](documentation/README.md) | analyze the license state of a given package or directory
-[cl](cmd/cl.md) | [Code submission and review](code_submission_and_review/README.md) | Open in a new browser window the gerrit review URL.
+[cl](cmd/cl.md) | [Code submission and review](code_submission_and_review/README.md) | Print the gerrit review URL and attempts to open it in the user's default browser.
 [clang-tidy](cmd/clang-tidy.md) | [Source tree](source_tree/README.md) | runs clang-tidy on specified files
 [clippy](cmd/clippy.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment under the lock
 [clippy](cmd/clippy.md) | [Diagnostic](diagnostic/README.md) | 

@@ -1,6 +1,6 @@
 # fx cl
 
-Open in a new browser window the gerrit review URL.
+Print the gerrit review URL and attempts to open it in the user's default browser.
 
 ```none
 Usage: fx cl
