@@ -257,6 +257,10 @@ Configuration options for the Bluetooth HFP Hands Free component ('bt-hfp-hands-
 `verify_components` are capable of blocking an update if they do not report a healthy status.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/HeapdumpConfig">HeapdumpConfig</a></td>
+    <td>no description</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/HfpCodecId">HfpCodecId</a></td>
     <td>Codec IDs defined by the Bluetooth HFP Specification See HFP v1.9 Appendix B</td>
 </tr>

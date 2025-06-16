@@ -48,6 +48,12 @@ Follows the same resolution as `enabled` if absent.</td>
             <td>Include the bin/clock program on the target to get the monotonic time from the device. TODO(b/309452964): Remove once e2e tests use: `ffx target get-time`</td>
             <td></td>
         </tr>
+        <tr id="heapdump">
+            <td><code>heapdump</code></td>
+            <td><code><a class='link' href="../HeapdumpConfig">HeapdumpConfig</code></td>
+            <td>Configure Heapdump memory profiling.</td>
+            <td></td>
+        </tr>
         <tr id="enabled">
             <td><code>enabled</code></td>
             <td><code>\[bool]</code></td>
