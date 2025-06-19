@@ -1518,7 +1518,8 @@ of data within <code>bits_per_slot</code> arranged in <code>frame_format</code>.
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Number of channels.</p>
+            <td><p>Number of channels.
+Must be 2, if <code>frame_format</code> is DaiFrameFormatStandard::I2S, STEREO_LEFT or STEREO_RIGHT.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -1528,7 +1529,8 @@ of data within <code>bits_per_slot</code> arranged in <code>frame_format</code>.
                 <code>uint64</code>
             </td>
             <td><p>Sets which channels are active via a bitmask.
-The least significant bit corresponds to channel index 0.</p>
+The least significant bit corresponds to channel index 0.
+Must not set bits beyond the least-significant <code>number_of_channels</code> bits.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -1573,8 +1575,8 @@ The least significant bit corresponds to channel index 0.</p>
             <td>
                 <code>uint8</code>
             </td>
-            <td><p>The bits per sample for all samples.  Must be smaller than bits per channel for samples to
-fit.</p>
+            <td><p>The bits per sample for each channel.
+Must be smaller than <code>bits_per_slot</code> for all samples to fit.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -1630,7 +1632,7 @@ For example, for I2S with 32 bits slots set to 32, for TDM usually set to 1.</p>
 </table>
 
 ### DaiSupportedFormats  {#DaiSupportedFormats data-text="DaiSupportedFormats"}
-*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=111)*
+*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=113)*
 <p>Formats supported by the DAI. Frames are made up of <code>number_of_channels</code> samples which have
 <code>bits_per_sample</code> bits of data within <code>bits_per_slot</code> bits arranged in <code>frame_formats</code>.
 All values listed in each vector are supported. When not all combinations supported by the driver
@@ -1889,7 +1891,7 @@ Type: <code>uint8</code>
 <td><h3 id="DaiFrameFormatStandard.I2S" class="add-link hide-from-toc">I2S</h3></td>
             <td><code>2</code></td>
             <td><p>Format as specified in the I2S specification (left justified, 2 channels, 32 bits per
-channel, frame sync stays low for the left channel and high for the right channel, data
+sample, frame sync stays low for the left channel and high for the right channel, data
 starts one clock cycle after frame sync changes clocked out at the falling edge of sclk).</p>
 </td>
         </tr>
@@ -1897,15 +1899,15 @@ starts one clock cycle after frame sync changes clocked out at the falling edge 
 <td><h3 id="DaiFrameFormatStandard.STEREO_LEFT" class="add-link hide-from-toc">STEREO_LEFT</h3></td>
             <td><code>3</code></td>
             <td><p>Left justified, 2 channels. Data starts at frame sync changes from low to high clocked out
-at the falling edge of sclk. The frame sync must stay high for bits_per_channel bits for the
-first channel and low for bits_per_channel bits for the second channel.</p>
+at the falling edge of sclk. The frame sync must stay high for <code>bits_per_sample</code> bits for
+the first channel and low for <code>bits_per_sample</code> bits for the second channel.</p>
 </td>
         </tr>
         <tr id="DaiFrameFormatStandard.STEREO_RIGHT">
 <td><h3 id="DaiFrameFormatStandard.STEREO_RIGHT" class="add-link hide-from-toc">STEREO_RIGHT</h3></td>
             <td><code>4</code></td>
-            <td><p>Right justified, 2 channels. The frame sync must stay high for bits_per_channel bits for the
-first channel and low for bits_per_channel bits for the second channel.</p>
+            <td><p>Right justified, 2 channels. The frame sync must stay high for <code>bits_per_sample</code> bits for
+the first channel and low for <code>bits_per_sample</code> bits for the second channel.</p>
 </td>
         </tr>
         <tr id="DaiFrameFormatStandard.TDM1">
