@@ -540,6 +540,17 @@ drivers_documentation:
   short_description: FreeBSD Intel ethernet driver(NUC 11 and later)
   supported_system_configurations: []
 - areas:
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-adb-function
+  path: //src/developer/adb/drivers/usb-adb-function
+  short_description: USB ADB function driver
+  supported_system_configurations: []
+- areas:
   - Connectivity
   families:
   - generic
@@ -547,7 +558,7 @@ drivers_documentation:
   models:
   - generic
   name: overnet-usb
-  path: //src/connectivity/overnet/usb/overnet-usb
+  path: //src/developer/remote-control/usb/overnet-usb
   short_description: USB function device for host communication
   supported_system_configurations: []
 - areas:
@@ -558,19 +569,8 @@ drivers_documentation:
   models:
   - generic
   name: usb-vsock-service
-  path: //src/connectivity/overnet/usb/usb-vsock-service
+  path: //src/developer/remote-control/usb/usb-vsock-service
   short_description: Provides a vsock implementation over a USB device
-  supported_system_configurations: []
-- areas:
-  - USB
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: usb-adb-function
-  path: //src/developer/adb/drivers/usb-adb-function
-  short_description: USB ADB function driver
   supported_system_configurations: []
 - areas:
   - ACPI
