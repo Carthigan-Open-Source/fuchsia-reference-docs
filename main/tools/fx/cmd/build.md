@@ -41,6 +41,8 @@ optional arguments:
   -j <count>               Specify an explicit max job count for both Ninja
                            and Bazel.
 
+  -q, --quiet              Tell Ninja and Bazel to be quiet.
+
   --skip-auth-check        Bypass pre-flight build service authentication
                            checks.
 
