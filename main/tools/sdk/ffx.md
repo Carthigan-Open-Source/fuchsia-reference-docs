@@ -12705,7 +12705,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [create](#ffx_product_create) | Create a Product Bundle using the outputs of Product Assembly.
+| [create-old](#ffx_product_create-old) | Create a Product Bundle using the outputs of Product Assembly.
 | [download](#ffx_product_download) | Download Product Bundle from GCS.
 | [get-artifacts](#ffx_product_get-artifacts) | Get the paths of a group of artifacts inside a Product Bundle.
 | [get-image-path](#ffx_product_get-image-path) | Get the path of an image inside a Product Bundle based on type and slot.
@@ -12722,13 +12722,13 @@ __Subcommands__ | &nbsp;
 
 
 
-### create {#ffx_product_create}
+### create-old {#ffx_product_create-old}
 
 Create a Product Bundle using the outputs of Product Assembly.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product create --product-name <product-name> --product-version <product-version> [--partitions <partitions>] [--system-a <system-a>] [--system-b <system-b>] [--system-r <system-r>] [--tuf-keys <tuf-keys>] [--update-package-version-file <update-package-version-file>] [--update-package-epoch <update-package-epoch>] [--virtual-device <virtual-device...>] [--recommended-device <recommended-device>] --out-dir <out-dir> [--delivery-blob-type <delivery-blob-type>] [--with-deprecated-flash-manifest] [--gerrit-size-report <gerrit-size-report>]
+Usage:  ffx product create-old --product-name <product-name> --product-version <product-version> [--partitions <partitions>] [--system-a <system-a>] [--system-b <system-b>] [--system-r <system-r>] [--tuf-keys <tuf-keys>] [--update-package-version-file <update-package-version-file>] [--update-package-epoch <update-package-epoch>] [--virtual-device <virtual-device...>] [--recommended-device <recommended-device>] --out-dir <out-dir> [--delivery-blob-type <delivery-blob-type>] [--with-deprecated-flash-manifest] [--gerrit-size-report <gerrit-size-report>]
 
 ```
 
