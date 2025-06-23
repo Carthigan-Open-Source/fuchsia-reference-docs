@@ -257,7 +257,7 @@ Type: <code>uint32</code>
 ### VregMetadata  {#VregMetadata data-text="VregMetadata"}
 
 
-*Defined in [fuchsia.hardware.vreg/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/metadata.fidl;l=6)*
+*Defined in [fuchsia.hardware.vreg/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/metadata.fidl;l=7)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
