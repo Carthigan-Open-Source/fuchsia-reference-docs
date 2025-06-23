@@ -17792,7 +17792,7 @@ Takes a snapshot of the target's state
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target snapshot [-d <dir>] [--dump-annotations]
+Usage:  ffx target snapshot [-d <dir>] [--dump-annotations] [--upload]
 
 ```
 
@@ -17800,7 +17800,8 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-d, --dir</nobr> | valid directory where the snapshot will be stored
-| <nobr>--dump-annotations</nobr> | print annotations without capturing the snapshot, ignores `dir` flag
+| <nobr>--dump-annotations</nobr> | print annotations without capturing the snapshot, ignores `dir` and `upload` flags
+| <nobr>--upload</nobr> | whether to upload the generated snapshot to a predefined GCS bucket
 
 
 
