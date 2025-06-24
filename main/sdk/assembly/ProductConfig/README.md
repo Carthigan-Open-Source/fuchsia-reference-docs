@@ -67,7 +67,7 @@ Default to None which creates a "paused" config that launches nothing to start.<
             <td><code>Option<Utf8PathBuf></code></td>
             <td>A package that includes files to include in bootfs.
 
-This is only usable in the empty, embeddable, and bootstrap feature set levels.</td>
+This is only usable in the empty, embeddable, bootstrap, and utility feature set levels.</td>
             <td></td>
         </tr>
         <tr id="base_drivers">
