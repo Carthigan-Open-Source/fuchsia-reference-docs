@@ -12446,6 +12446,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [restart](#ffx_power_system-activity_application-activity_restart) | Stop application activity on the target and start it again.
 | [start](#ffx_power_system-activity_application-activity_start) | Start application activity on the target
 | [stop](#ffx_power_system-activity_application-activity_stop) | Stop application activity on the target
 
@@ -12467,6 +12468,30 @@ __Notes__
 
 * <pre>If the topology-test-daemon component is not available to the target, then this command will not
 work properly.</pre>
+
+
+
+
+##### restart {#ffx_power_system-activity_application-activity_restart}
+
+Stop application activity on the target and start it again.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx power system-activity application-activity restart [--wait-time-ns <wait-time-ns>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--wait-time-ns</nobr> | the time the system waits before starting application activity again (in nanoseconds). The system is not guaranteed to start again after this time, but on the next wakeup this command will take a lease on application activity. Defaults to 100ms.
+
+
+
+
+
+
 
 
 
