@@ -12420,7 +12420,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [application-activity](#ffx_power_system-activity_application-activity) | Controls the topology-test-daemon component to manipulate application_activity power element power levels in system_activity_governor.
+| [application-activity](#ffx_power_system-activity_application-activity) | Takes and drops leases on activity governor elements.
 
 
 
@@ -12431,7 +12431,7 @@ __Subcommands__ | &nbsp;
 
 #### application-activity {#ffx_power_system-activity_application-activity}
 
-Controls the topology-test-daemon component to manipulate application_activity power element power levels in system_activity_governor.
+Takes and drops leases on activity governor elements.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -12466,7 +12466,7 @@ __Examples__
 
 __Notes__
 
-* <pre>If the topology-test-daemon component is not available to the target, then this command will not
+* <pre>If the system-activity-governor-controller component is not available to the target, then this command will not
 work properly.</pre>
 
 
