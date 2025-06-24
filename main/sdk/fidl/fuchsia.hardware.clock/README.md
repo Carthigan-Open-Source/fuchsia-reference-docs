@@ -175,7 +175,8 @@ Returns <code>ZX_ERR_NOT_SUPPORTED</code> if this clock type does not support <c
 <p>Query the hardware for the highest supported rate that does not
 exceed hz_in.
 <code>QuerySupportedRate</code> shall not alter the state of the clock tree in any way.
-Returns <code>ZX_ERR_NOT_SUPPORTED</code> if this clock type does not support <code>QuerySupportedRate</code>.</p>
+Returns <code>ZX_ERR_NOT_SUPPORTED</code> if this clock type does not support <code>QuerySupportedRate</code>.
+Returns <code>ZX_ERR_OUT_OF_RANGE</code> if a suitable rate could not be found.</p>
 
 
 
@@ -289,7 +290,7 @@ Returns <code>ZX_ERR_INTERNAL</code> if the operation failed for any other reaso
 &lt;EMPTY&gt;
 
 ### Clock_GetInput_Response  {#Clock_GetInput_Response data-text="Clock_GetInput_Response"}
-*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=83)*
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=84)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -304,7 +305,7 @@ Returns <code>ZX_ERR_INTERNAL</code> if the operation failed for any other reaso
 </table>
 
 ### Clock_GetNumInputs_Response  {#Clock_GetNumInputs_Response data-text="Clock_GetNumInputs_Response"}
-*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=76)*
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=77)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -319,7 +320,7 @@ Returns <code>ZX_ERR_INTERNAL</code> if the operation failed for any other reaso
 </table>
 
 ### Clock_GetRate_Response  {#Clock_GetRate_Response data-text="Clock_GetRate_Response"}
-*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=57)*
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=58)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -349,7 +350,7 @@ Returns <code>ZX_ERR_INTERNAL</code> if the operation failed for any other reaso
 </table>
 
 ### Clock_QuerySupportedRate_Response  {#Clock_QuerySupportedRate_Response data-text="Clock_QuerySupportedRate_Response"}
-*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=50)*
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=51)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -364,7 +365,7 @@ Returns <code>ZX_ERR_INTERNAL</code> if the operation failed for any other reaso
 </table>
 
 ### Clock_SetInput_Response  {#Clock_SetInput_Response data-text="Clock_SetInput_Response"}
-*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=69)*
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=70)*
 
 &lt;EMPTY&gt;
 
@@ -439,7 +440,7 @@ Returns <code>ZX_ERR_INTERNAL</code> if the operation failed for any other reaso
 </table>
 
 ### Clock_GetInput_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Clock_GetInput_Result data-text="Clock_GetInput_Result"}
-*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=83)*
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=84)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Clock_GetInput_Result.response">
@@ -469,7 +470,7 @@ Returns <code>ZX_ERR_INTERNAL</code> if the operation failed for any other reaso
 </table>
 
 ### Clock_GetNumInputs_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Clock_GetNumInputs_Result data-text="Clock_GetNumInputs_Result"}
-*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=76)*
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=77)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Clock_GetNumInputs_Result.response">
@@ -499,7 +500,7 @@ Returns <code>ZX_ERR_INTERNAL</code> if the operation failed for any other reaso
 </table>
 
 ### Clock_GetRate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Clock_GetRate_Result data-text="Clock_GetRate_Result"}
-*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=57)*
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=58)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Clock_GetRate_Result.response">
@@ -559,7 +560,7 @@ Returns <code>ZX_ERR_INTERNAL</code> if the operation failed for any other reaso
 </table>
 
 ### Clock_QuerySupportedRate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Clock_QuerySupportedRate_Result data-text="Clock_QuerySupportedRate_Result"}
-*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=50)*
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=51)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Clock_QuerySupportedRate_Result.response">
@@ -589,7 +590,7 @@ Returns <code>ZX_ERR_INTERNAL</code> if the operation failed for any other reaso
 </table>
 
 ### Clock_SetInput_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Clock_SetInput_Result data-text="Clock_SetInput_Result"}
-*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=69)*
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=70)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Clock_SetInput_Result.response">
@@ -655,11 +656,11 @@ Returns <code>ZX_ERR_INTERNAL</code> if the operation failed for any other reaso
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=88)*
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=89)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="clock">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=89">clock</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=90">clock</a></td>
             <td>
                 <code>fuchsia.hardware.clock/Clock</code>
             </td>
