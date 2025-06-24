@@ -111,22 +111,26 @@ EventPairs will observe the <code>ZX_EVENTPAIR_PEER_CLOSED</code> signal.</li>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
-### WaitForFirstUpdateCheckToComplete {#Listener.WaitForFirstUpdateCheckToComplete}
+### NotifyOnFirstUpdateCheck {#Listener.NotifyOnFirstUpdateCheck}
 
-<p>This is a hanging get. It may be called at any time. It will only
-return if the software update checker has completed its post-boot check
-(with or without error) and is not trying to reboot.</p>
-
-
-
-#### Request {#Listener.WaitForFirstUpdateCheckToComplete_Request}
-
-&lt;EMPTY&gt;
+<p>Subscribe for a notification when the software update checker has
+completed its post-boot check (with or without error) and is not trying
+to reboot.</p>
 
 
-#### Response {#Listener.WaitForFirstUpdateCheckToComplete_Response}
 
-&lt;EMPTY&gt;
+#### Request {#Listener.NotifyOnFirstUpdateCheck_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ListenerNotifyOnFirstUpdateCheckRequest'>ListenerNotifyOnFirstUpdateCheckRequest</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## Manager {#Manager}
 *Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=12)*
@@ -309,6 +313,24 @@ the <code>OnState()</code> requests in a timely manner.</p>
 #### Response {#Monitor.OnState_Response}
 
 &lt;EMPTY&gt;
+
+## Notifier {#Notifier}
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=355)*
+<p>Notifier for <a class='link' href='#Listener'>Listener</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### Notify {#Notifier.Notify}
+
+<p>Notify is called when the software update checker has completed its
+post-boot check (with or without error) and is not trying to reboot.</p>
+
+
+
+#### Request {#Notifier.Notify_Request}
+
+&lt;EMPTY&gt;
+
 
 
 ## **STRUCTS**
@@ -594,6 +616,24 @@ an update:</p>
                 <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
             </td>
             <td></td>
+        </tr>
+</table>
+
+### ListenerNotifyOnFirstUpdateCheckRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ListenerNotifyOnFirstUpdateCheckRequest data-text="ListenerNotifyOnFirstUpdateCheckRequest"}
+
+
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=347)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ListenerNotifyOnFirstUpdateCheckRequest.notifier">
+<td><h3 id="ListenerNotifyOnFirstUpdateCheckRequest.notifier" class="add-link hide-from-toc">1</h3></td>
+            <td><code>notifier</code></td>
+            <td>
+                <code>client_end:<a class='link' href='#Notifier'>Notifier</a></code>
+            </td>
+            <td><p>Entity notified after post-boot check. This is a required field.</p>
+</td>
         </tr>
 </table>
 
