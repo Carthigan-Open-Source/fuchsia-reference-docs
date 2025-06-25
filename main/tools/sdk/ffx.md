@@ -12478,14 +12478,14 @@ Stop application activity on the target and start it again.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx power system-activity application-activity restart [--wait-time-ns <wait-time-ns>]
+Usage:  ffx power system-activity application-activity restart [--wait-time <wait-time>]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--wait-time-ns</nobr> | the time the system waits before starting application activity again (in nanoseconds). The system is not guaranteed to start again after this time, but on the next wakeup this command will take a lease on application activity. Defaults to 100ms.
+| <nobr>--wait-time</nobr> | the time the system waits before starting application activity again (in nanoseconds). The system is not guaranteed to start again after this time, but on the next wakeup this command will take a lease on application activity. Defaults to 100ms.
 
 
 
