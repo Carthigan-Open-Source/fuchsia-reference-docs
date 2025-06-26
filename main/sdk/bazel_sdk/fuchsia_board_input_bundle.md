@@ -22,6 +22,7 @@ Generates a board input bundle.
 | thermal_config | Path to thermal configuration | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | thread_roles | Path to thread role configuration files | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 | sysmem_format_costs_config | Path to sysmem format costs files | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
+| include_in | Which build types to include this BIB | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `"all"` |
 | version | Release version string | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `"__unset"` |
 | version_file | Path to a file containing the current release version. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | repo | Name of the release repository. Overrides _release_repository_flag when set. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `""` |
