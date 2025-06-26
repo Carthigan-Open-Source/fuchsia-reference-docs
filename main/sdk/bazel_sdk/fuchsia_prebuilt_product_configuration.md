@@ -13,6 +13,7 @@
 | name | - | - |
 | product_config_dir | - | - |
 | build_type | - | - |
+| allow_empty | - | `True` |
 | kwargs | - | - |
 
 
