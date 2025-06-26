@@ -847,6 +847,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.time.alarms/index">fuchsia.time.alarms</a></td>
+    <td> APIs for handling wake alarms.</td>
+</tr>
+<tr>
     <td><a href="fuchsia.tracing/index">fuchsia.tracing</a></td>
     <td></td>
 </tr>

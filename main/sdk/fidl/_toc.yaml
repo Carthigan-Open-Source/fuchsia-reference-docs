@@ -608,6 +608,9 @@ toc:
   - title: fuchsia.thermal
     path: /reference/fidl/fuchsia.thermal
     version_added: "7"
+  - title: fuchsia.time.alarms
+    path: /reference/fidl/fuchsia.time.alarms
+    version_added: "NEXT"
   - title: fuchsia.tracing
     path: /reference/fidl/fuchsia.tracing
     version_added: "11"
