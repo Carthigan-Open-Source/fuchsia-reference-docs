@@ -685,10 +685,26 @@ value is measuring in the world.</p>
         </tr>
 </table>
 
+### TouchButton [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchButton data-text="TouchButton"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=121)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="TouchButton.PALM">
+<td><h3 id="TouchButton.PALM" class="add-link hide-from-toc">PALM</h3></td>
+            <td><code>1</code></td>
+            <td><p>Represents palm on touchscreen.</p>
+</td>
+        </tr>
+</table>
+
 ### TouchConfigurationInputMode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchConfigurationInputMode data-text="TouchConfigurationInputMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=56)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=59)*
 <p>Input mode indicating which top-level collection should be used for input reporting.
 These values must correspond to the input modes defined in 16.7 of the HID Usage Tables
 for Universal Serial Bus (USB) Spec (https://usb.org/sites/default/files/hut1_22.pdf).</p>
@@ -1049,7 +1065,7 @@ ConsumerControl device to the host.</p>
 ### ContactInputReport  {#ContactInputReport data-text="ContactInputReport"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=84)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=87)*
 <p><code>ContactInputReport</code> describes one touch on a touch device.</p>
 
 <table>
@@ -1689,7 +1705,7 @@ Output information typically represents device output to the user
 ### SelectiveReportingFeatureReport  {#SelectiveReportingFeatureReport data-text="SelectiveReportingFeatureReport"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=127)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=139)*
 <p>Selective Reporting Feature Report indicating which types of input are reported.</p>
 
 <table>
@@ -1941,7 +1957,7 @@ the values in <code>SensorDescriptor</code>.</p>
 ### TouchDescriptor  {#TouchDescriptor data-text="TouchDescriptor"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=77)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=80)*
 <p>The capabilities of a touch device.</p>
 
 <table>
@@ -1967,7 +1983,7 @@ the values in <code>SensorDescriptor</code>.</p>
 ### TouchFeatureDescriptor  {#TouchFeatureDescriptor data-text="TouchFeatureDescriptor"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=68)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=71)*
 <p>Describes the format of the touchpad configuration's feature report. Feature reports
 can be requested from the touchpad, or sent to the touchpad.</p>
 
@@ -1996,7 +2012,7 @@ can be requested from the touchpad, or sent to the touchpad.</p>
 ### TouchFeatureReport  {#TouchFeatureReport data-text="TouchFeatureReport"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=139)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=151)*
 <p>A TouchFeatureReport describes the features of a given touch device. If a
 FeatureReport is sent to the Input Device it sets the configuration of the device.
 If a FeatureReport is requested from the Input Device it shows the device's
@@ -2064,9 +2080,9 @@ to the device.</p>
 <td><h3 id="TouchInputDescriptor.buttons" class="add-link hide-from-toc">4</h3></td>
             <td><code>buttons</code></td>
             <td>
-                <code>vector&lt;uint8&gt;:10</code>
+                <code>vector&lt;<a class='link' href='#TouchButton'>TouchButton</a>&gt;:10</code>
             </td>
-            <td><p>Identifiers for the physical buttons on a touch device.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -2074,7 +2090,7 @@ to the device.</p>
 ### TouchInputReport  {#TouchInputReport data-text="TouchInputReport"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=118)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=127)*
 <p><code>TouchInputReport</code> describes the current contacts recorded by the touchscreen.</p>
 
 <table>
@@ -2092,9 +2108,9 @@ to the device.</p>
 <td><h3 id="TouchInputReport.pressed_buttons" class="add-link hide-from-toc">2</h3></td>
             <td><code>pressed_buttons</code></td>
             <td>
-                <code>vector&lt;uint8&gt;:10</code>
+                <code>vector&lt;<a class='link' href='#TouchButton'>TouchButton</a>&gt;:10</code>
             </td>
-            <td><p>Identifiers for currently pressed buttons.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
