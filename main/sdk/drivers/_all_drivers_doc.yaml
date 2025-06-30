@@ -3461,6 +3461,16 @@ drivers_documentation:
   short_description: Fake battery driver
   supported_system_configurations: []
 - areas:
+  - Power
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: fake_trippoint
+  path: //src/power/testing/fake-trippoint
+  short_description: Test driver for fuchsia.hardware.trippoint
+  supported_system_configurations: []
+- areas:
   - DriverFramework
   - Test
   families: []
