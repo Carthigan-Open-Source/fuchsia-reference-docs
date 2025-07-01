@@ -12730,6 +12730,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [create](#ffx_product_create) | Construct a product bundle using a platform, product, and board.
 | [create-old](#ffx_product_create-old) | Create a Product Bundle using the outputs of Product Assembly.
 | [download](#ffx_product_download) | Download Product Bundle from GCS.
 | [get-artifacts](#ffx_product_get-artifacts) | Get the paths of a group of artifacts inside a Product Bundle.
@@ -12739,6 +12740,43 @@ __Subcommands__ | &nbsp;
 | [list](#ffx_product_list) | List all available products for a specific SDK version.
 | [lookup](#ffx_product_lookup) | Retrieve image data.
 | [show](#ffx_product_show) | Display a list of details from within a product bundle.
+
+
+
+
+
+
+
+
+### create {#ffx_product_create}
+
+Construct a product bundle using a platform, product, and board.
+The inputs can be local paths or CIPD references.
+
+Artifact formats:
+  path/to/artifacts: Use local artifact with specified path
+  cipd://path/to/artifact@1.2.3.4: Use artifact from CIPD with specified url
+
+Additional formats for the platform:
+  <omitted>: Use default local platform
+  1.2.3.4: Use platform from CIPD with specified version
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx product create [--platform <platform>] [--product <product>] [--board <board>] [--stage] [--out <out>] [product_board_combo]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--platform</nobr> | the platform artifacts to use.
+| <nobr>--product</nobr> | the product config to use.
+| <nobr>--board</nobr> | the board config to use.
+| <nobr>--stage</nobr> | prepare the assembly inputs, but do not run assembly yet.
+| <nobr>--out</nobr> | the location to write the product bundle to.
+
+
 
 
 
