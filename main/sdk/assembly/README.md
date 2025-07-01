@@ -91,6 +91,10 @@ Platform configuration options for Bluetooth. The default platform configuration
     <td>Platform configuration to enable Bluetooth profiles.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/BootfsRecoveryConfig">BootfsRecoveryConfig</a></td>
+    <td>Details of bootfs recovery if it is selected</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/BrightnessManager">BrightnessManager</a></td>
     <td>no description</td>
 </tr>
@@ -552,7 +556,9 @@ If set, this field specifies the name of the volume which the main Starnix compo
 </tr>
 <tr>
     <td><a href="/reference/assembly/SystemRecovery">SystemRecovery</a></td>
-    <td>Which system recovery implementation to include in the image</td>
+    <td>Failed to generate docs for complex SystemRecovery enum: b/332348955
+
+Which system recovery implementation to include in the image</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/SystemSoundsConfig">SystemSoundsConfig</a></td>
