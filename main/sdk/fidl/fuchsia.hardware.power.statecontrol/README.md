@@ -607,6 +607,13 @@ Type: <code>uint32</code>
             <td><p>The Netstack component is changing versions.</p>
 </td>
         </tr>
+        <tr id="RebootReason2.ANDROID_UNEXPECTED_REASON">
+<td><h3 id="RebootReason2.ANDROID_UNEXPECTED_REASON" class="add-link hide-from-toc">ANDROID_UNEXPECTED_REASON</h3></td>
+            <td><code>12</code></td>
+            <td><p>An Android-initiated reboot reason that Starnix doesn't recognize</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 

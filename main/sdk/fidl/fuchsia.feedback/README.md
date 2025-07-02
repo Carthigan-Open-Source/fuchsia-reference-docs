@@ -668,6 +668,13 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
             <td><p>The device rebooted to apply the swap of Zircon boot images.</p>
 </td>
         </tr>
+        <tr id="RebootReason.ANDROID_UNEXPECTED_REASON">
+<td><h3 id="RebootReason.ANDROID_UNEXPECTED_REASON" class="add-link hide-from-toc">ANDROID_UNEXPECTED_REASON</h3></td>
+            <td><code>21</code></td>
+            <td><p>An Android-initiated reboot reason that Starnix doesn't recognize.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
         <tr id="RebootReason.SYSTEM_UPDATE">
 <td><h3 id="RebootReason.SYSTEM_UPDATE" class="add-link hide-from-toc">SYSTEM_UPDATE</h3></td>
             <td><code>10</code></td>
