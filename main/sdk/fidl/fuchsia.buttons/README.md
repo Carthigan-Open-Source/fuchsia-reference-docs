@@ -79,7 +79,7 @@ the combination of fuchsia.input.report.ConsumerControlButton.MIC_MUTE and CAMER
 ### Metadata  {#Metadata data-text="Metadata"}
 
 
-*Defined in [fuchsia.buttons/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/metadata.fidl;l=34)*
+*Defined in [fuchsia.buttons/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/metadata.fidl;l=35)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
