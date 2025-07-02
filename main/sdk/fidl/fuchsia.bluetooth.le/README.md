@@ -522,6 +522,27 @@ should generally filter results by at least one of <code>filter.service_uuids</c
 &lt;EMPTY&gt;
 
 
+### SyncToPeriodicAdvertising {#Central.SyncToPeriodicAdvertising}
+
+<p>Synchronize to a periodic advertising train. Reports will be delivered via the
+<code>PeriodicAdvertisingSync</code> protocol.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Central.SyncToPeriodicAdvertising_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#CentralSyncToPeriodicAdvertisingRequest'>CentralSyncToPeriodicAdvertisingRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ## ChannelListener {#ChannelListener}
 *Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=33)*
 <p>Represents a service or protocol that accepts incoming channel requests.
@@ -651,7 +672,7 @@ Returns ZX_ERR_INTERNAL for all other failures.</p>
 </table>
 
 ## ConnectedIsochronousGroup {#ConnectedIsochronousGroup}
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=272)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=287)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
@@ -704,7 +725,7 @@ all of the associated streams have closed and the group has been removed.</p>
 
 
 ## Connection {#Connection}
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=104)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=117)*
 <p>Protocol that represents the connection to a peer. This can be used to interact with GATT
 services and establish L2CAP channels.</p>
 <p>This lifetime of this capability is tied to that of the LE connection it represents. Closing the
@@ -739,6 +760,39 @@ values, connection_stream will be closed with a ZX_ERR_INVALID_ARGS epitaph.</p>
         </tr>
 </table>
 
+
+### AcceptPeriodicAdvertisingSyncTransfer {#Connection.AcceptPeriodicAdvertisingSyncTransfer}
+
+<p>Accept the next Periodic Advertising Sync Transfer from the peer. A response will be sent
+when the host is ready to accept the transfer. Only one request can be pending at a time.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Connection.AcceptPeriodicAdvertisingSyncTransfer_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ConnectionAcceptPeriodicAdvertisingSyncTransferRequest'>ConnectionAcceptPeriodicAdvertisingSyncTransferRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Connection.AcceptPeriodicAdvertisingSyncTransfer_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Connection_AcceptPeriodicAdvertisingSyncTransfer_Result'>Connection_AcceptPeriodicAdvertisingSyncTransfer_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ### ConnectL2cap {#Connection.ConnectL2cap}
 
@@ -818,6 +872,39 @@ protocol. The existing Client should be used.</li>
         </tr>
 </table>
 
+
+### TransferPeriodicAdvertisingSync {#Connection.TransferPeriodicAdvertisingSync}
+
+<p>Send synchronization information for a periodic advertising train identified by <code>sync_id</code> to
+the connected peer.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Connection.TransferPeriodicAdvertisingSync_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ConnectionTransferPeriodicAdvertisingSyncRequest'>ConnectionTransferPeriodicAdvertisingSyncRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Connection.TransferPeriodicAdvertisingSync_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Connection_TransferPeriodicAdvertisingSync_Result'>Connection_TransferPeriodicAdvertisingSync_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ## IsochronousStream {#IsochronousStream}
 *Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=199)*
@@ -937,6 +1024,123 @@ controller's supported range.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#IsochronousStream_Write_Result'>IsochronousStream_Write_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+## PeriodicAdvertisingSync {#PeriodicAdvertisingSync}
+*Defined in [fuchsia.bluetooth.le/periodic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=65)*
+<p>Closed by the server when the sync fails to be established or is lost.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+### Cancel {#PeriodicAdvertisingSync.Cancel}
+
+<p>The server will end the synchronization and then close the protocol.
+Synchronization will not be cancelled if other clients are synchronized to the same Periodic
+Advertisement.
+Synchronization can also be cancelled by closing the protocol on the client end.</p>
+
+
+
+#### Request {#PeriodicAdvertisingSync.Cancel_Request}
+
+&lt;EMPTY&gt;
+
+
+### OnError {#PeriodicAdvertisingSync.OnError}
+
+<p>Sent either when synchronization fails to be established or when synchronization is lost (after <code>OnEstablished</code>).
+The protocol will close after sending this event.</p>
+
+
+
+
+#### Response {#PeriodicAdvertisingSync.OnError_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#PeriodicAdvertisingSyncError'>PeriodicAdvertisingSyncError</a></code>
+            </td>
+        </tr>
+</table>
+
+### OnEstablished {#PeriodicAdvertisingSync.OnEstablished}
+
+<p>Sent once when the sync is established.</p>
+
+
+
+
+#### Response {#PeriodicAdvertisingSync.OnEstablished_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PeriodicAdvertisingSyncOnEstablishedRequest'>PeriodicAdvertisingSyncOnEstablishedRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+### SyncToSubevents {#PeriodicAdvertisingSync.SyncToSubevents}
+
+<p>Synchronize to subevents of this periodic advertisement.</p>
+<ul>
+<li>error FAILED: The synchronization failed.</li>
+</ul>
+
+
+
+#### Request {#PeriodicAdvertisingSync.SyncToSubevents_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PeriodicAdvertisingSyncSyncToSubeventsRequest'>PeriodicAdvertisingSyncSyncToSubeventsRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#PeriodicAdvertisingSync.SyncToSubevents_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PeriodicAdvertisingSync_SyncToSubevents_Result'>PeriodicAdvertisingSync_SyncToSubevents_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### WatchAdvertisingReport {#PeriodicAdvertisingSync.WatchAdvertisingReport}
+
+<p>Returns the next advertising report(s). Hangs until the next advertisement is received.
+Only one call may be pending at a time.</p>
+
+
+
+#### Request {#PeriodicAdvertisingSync.WatchAdvertisingReport_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#PeriodicAdvertisingSync.WatchAdvertisingReport_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PeriodicAdvertisingSync_WatchAdvertisingReport_Result'>PeriodicAdvertisingSync_WatchAdvertisingReport_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1478,7 +1682,17 @@ These are full URIs (they are encoded/decoded automatically)</p>
 &lt;EMPTY&gt;
 
 ### ConnectedIsochronousGroup_EstablishStreams_Response  {#ConnectedIsochronousGroup_EstablishStreams_Response data-text="ConnectedIsochronousGroup_EstablishStreams_Response"}
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=284)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=299)*
+
+&lt;EMPTY&gt;
+
+### Connection_AcceptPeriodicAdvertisingSyncTransfer_Response  {#Connection_AcceptPeriodicAdvertisingSyncTransfer_Response data-text="Connection_AcceptPeriodicAdvertisingSyncTransfer_Response"}
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=193)*
+
+&lt;EMPTY&gt;
+
+### Connection_TransferPeriodicAdvertisingSync_Response  {#Connection_TransferPeriodicAdvertisingSync_Response data-text="Connection_TransferPeriodicAdvertisingSync_Response"}
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=182)*
 
 &lt;EMPTY&gt;
 
@@ -1538,6 +1752,28 @@ These are full URIs (they are encoded/decoded automatically)</p>
             <td>No default</td>
         </tr>
 </table>
+
+### PeriodicAdvertisingSyncId  {#PeriodicAdvertisingSyncId data-text="PeriodicAdvertisingSyncId"}
+*Defined in [fuchsia.bluetooth.le/periodic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=14)*
+<p>64-bit unique value used by the system to identify a PeriodicAdvertisingSync.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="PeriodicAdvertisingSyncId.value">
+            <td><code>value</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PeriodicAdvertisingSync_SyncToSubevents_Response  {#PeriodicAdvertisingSync_SyncToSubevents_Response data-text="PeriodicAdvertisingSync_SyncToSubevents_Response"}
+*Defined in [fuchsia.bluetooth.le/periodic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=101)*
+
+&lt;EMPTY&gt;
 
 ### Peripheral_Advertise_Response  {#Peripheral_Advertise_Response data-text="Peripheral_Advertise_Response"}
 *Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=191)*
@@ -1924,6 +2160,72 @@ the packet may be missing.</p>
         </tr>
 </table>
 
+### PeriodicAdvertisingSyncError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PeriodicAdvertisingSyncError data-text="PeriodicAdvertisingSyncError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.le/periodic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=56)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="PeriodicAdvertisingSyncError.INITIAL_SYNCHRONIZATION_FAILED">
+<td><h3 id="PeriodicAdvertisingSyncError.INITIAL_SYNCHRONIZATION_FAILED" class="add-link hide-from-toc">INITIAL_SYNCHRONIZATION_FAILED</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="PeriodicAdvertisingSyncError.SYNCHRONIZATION_LOST">
+<td><h3 id="PeriodicAdvertisingSyncError.SYNCHRONIZATION_LOST" class="add-link hide-from-toc">SYNCHRONIZATION_LOST</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="PeriodicAdvertisingSyncError.NOT_SUPPORTED_LOCAL">
+<td><h3 id="PeriodicAdvertisingSyncError.NOT_SUPPORTED_LOCAL" class="add-link hide-from-toc">NOT_SUPPORTED_LOCAL</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="PeriodicAdvertisingSyncError.NOT_SUPPORTED_REMOTE">
+<td><h3 id="PeriodicAdvertisingSyncError.NOT_SUPPORTED_REMOTE" class="add-link hide-from-toc">NOT_SUPPORTED_REMOTE</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+</table>
+
+### PeriodicAdvertisingSyncTransferError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PeriodicAdvertisingSyncTransferError data-text="PeriodicAdvertisingSyncTransferError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=103)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="PeriodicAdvertisingSyncTransferError.FAILED">
+<td><h3 id="PeriodicAdvertisingSyncTransferError.FAILED" class="add-link hide-from-toc">FAILED</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="PeriodicAdvertisingSyncTransferError.INVALID_SYNC_ID">
+<td><h3 id="PeriodicAdvertisingSyncTransferError.INVALID_SYNC_ID" class="add-link hide-from-toc">INVALID_SYNC_ID</h3></td>
+            <td><code>1</code></td>
+            <td><p>The <code>PeriodicAdvertisingSyncId</code> does not correspond to an active <code>PeriodicAdvertisingSync</code>.</p>
+</td>
+        </tr>
+        <tr id="PeriodicAdvertisingSyncTransferError.TRANSFER_ALREADY_PENDING">
+<td><h3 id="PeriodicAdvertisingSyncTransferError.TRANSFER_ALREADY_PENDING" class="add-link hide-from-toc">TRANSFER_ALREADY_PENDING</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="PeriodicAdvertisingSyncTransferError.NOT_SUPPORTED_LOCAL">
+<td><h3 id="PeriodicAdvertisingSyncTransferError.NOT_SUPPORTED_LOCAL" class="add-link hide-from-toc">NOT_SUPPORTED_LOCAL</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="PeriodicAdvertisingSyncTransferError.NOT_SUPPORTED_REMOTE">
+<td><h3 id="PeriodicAdvertisingSyncTransferError.NOT_SUPPORTED_REMOTE" class="add-link hide-from-toc">NOT_SUPPORTED_REMOTE</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+</table>
+
 ### PeripheralError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PeripheralError data-text="PeripheralError"}
 Type: <code>uint32</code>
 
@@ -1966,6 +2268,37 @@ parameters.</p>
 <td><h3 id="PeripheralError.FAILED" class="add-link hide-from-toc">FAILED</h3></td>
             <td><code>6</code></td>
             <td><p>Advertising could not be initiated due to a hardware or system error.</p>
+</td>
+        </tr>
+</table>
+
+### PhysicalLayer [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PhysicalLayer data-text="PhysicalLayer"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.bluetooth.le/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/phy.fidl;l=8)*
+<p>The physical layer configuration for LE radio transmissions.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="PhysicalLayer.LE_1M">
+<td><h3 id="PhysicalLayer.LE_1M" class="add-link hide-from-toc">LE_1M</h3></td>
+            <td><code>1</code></td>
+            <td><p>The 1 Megabit PHY is the original and default PHY with balanced throughput and range.</p>
+</td>
+        </tr>
+        <tr id="PhysicalLayer.LE_2M">
+<td><h3 id="PhysicalLayer.LE_2M" class="add-link hide-from-toc">LE_2M</h3></td>
+            <td><code>2</code></td>
+            <td><p>The 2 Megabit PHY supports increased throughput at
+the cost of a reduced range.</p>
+</td>
+        </tr>
+        <tr id="PhysicalLayer.LE_CODED">
+<td><h3 id="PhysicalLayer.LE_CODED" class="add-link hide-from-toc">LE_CODED</h3></td>
+            <td><code>3</code></td>
+            <td><p>The Coded PHY increases the maximum range by using enhanced error
+detection and correction at the cost of reduced throughput.</p>
 </td>
         </tr>
 </table>
@@ -2219,10 +2552,86 @@ is enabled in the system.</p>
         </tr>
 </table>
 
+### BroadcastIsochronousGroupInfo  {#BroadcastIsochronousGroupInfo data-text="BroadcastIsochronousGroupInfo"}
+
+
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=275)*
+<p>The &quot;BIGInfo&quot; parameters describing an LE Audio Broadcast Isochronous Group (BIG).
+Missing fields to be added as part of fxbug.dev/429213165.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="BroadcastIsochronousGroupInfo.streams_count">
+<td><h3 id="BroadcastIsochronousGroupInfo.streams_count" class="add-link hide-from-toc">1</h3></td>
+            <td><code>streams_count</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>The number of Broadcast Isochronous Streams in this group.</p>
+</td>
+        </tr>
+        <tr id="BroadcastIsochronousGroupInfo.max_sdu_size">
+<td><h3 id="BroadcastIsochronousGroupInfo.max_sdu_size" class="add-link hide-from-toc">2</h3></td>
+            <td><code>max_sdu_size</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>The maximum size of an isochronous SDU.</p>
+</td>
+        </tr>
+        <tr id="BroadcastIsochronousGroupInfo.phy">
+<td><h3 id="BroadcastIsochronousGroupInfo.phy" class="add-link hide-from-toc">3</h3></td>
+            <td><code>phy</code></td>
+            <td>
+                <code><a class='link' href='#PhysicalLayer'>PhysicalLayer</a></code>
+            </td>
+            <td><p>The PHY used for transmission of data.</p>
+</td>
+        </tr>
+        <tr id="BroadcastIsochronousGroupInfo.encryption">
+<td><h3 id="BroadcastIsochronousGroupInfo.encryption" class="add-link hide-from-toc">4</h3></td>
+            <td><code>encryption</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Indicates whether the BIG is encrypted.</p>
+</td>
+        </tr>
+</table>
+
+### BroadcastIsochronousGroupInfoReport  {#BroadcastIsochronousGroupInfoReport data-text="BroadcastIsochronousGroupInfoReport"}
+
+
+*Defined in [fuchsia.bluetooth.le/periodic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=35)*
+<p>A BIGInfo report that was received with a periodic advertisement.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="BroadcastIsochronousGroupInfoReport.info">
+<td><h3 id="BroadcastIsochronousGroupInfoReport.info" class="add-link hide-from-toc">1</h3></td>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#BroadcastIsochronousGroupInfo'>BroadcastIsochronousGroupInfo</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="BroadcastIsochronousGroupInfoReport.timestamp">
+<td><h3 id="BroadcastIsochronousGroupInfoReport.timestamp" class="add-link hide-from-toc">2</h3></td>
+            <td><code>timestamp</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
+            </td>
+            <td><p>The timestamp when the report was received by the host.</p>
+</td>
+        </tr>
+</table>
+
 ### CentralCreateConnectedIsochronousGroupRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CentralCreateConnectedIsochronousGroupRequest data-text="CentralCreateConnectedIsochronousGroupRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=173)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=193)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2255,10 +2664,60 @@ is enabled in the system.</p>
         </tr>
 </table>
 
+### CentralSyncToPeriodicAdvertisingRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CentralSyncToPeriodicAdvertisingRequest data-text="CentralSyncToPeriodicAdvertisingRequest"}
+
+
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=167)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="CentralSyncToPeriodicAdvertisingRequest.peer_id">
+<td><h3 id="CentralSyncToPeriodicAdvertisingRequest.peer_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>peer_id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+            <td><p>Identifier of the peer transmitting the periodic advertisement, as indicated via
+<code>Peer.periodic_advertising_interval</code>.
+Required.</p>
+</td>
+        </tr>
+        <tr id="CentralSyncToPeriodicAdvertisingRequest.advertising_sid">
+<td><h3 id="CentralSyncToPeriodicAdvertisingRequest.advertising_sid" class="add-link hide-from-toc">2</h3></td>
+            <td><code>advertising_sid</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>The Advertising SID of the advertisement used to synchronize. This is found in a
+standard scan result (<code>Peer.advertising_sid</code>).
+Required.</p>
+</td>
+        </tr>
+        <tr id="CentralSyncToPeriodicAdvertisingRequest.sync">
+<td><h3 id="CentralSyncToPeriodicAdvertisingRequest.sync" class="add-link hide-from-toc">3</h3></td>
+            <td><code>sync</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#PeriodicAdvertisingSync'>PeriodicAdvertisingSync</a></code>
+            </td>
+            <td><p>Upon successful synchronization, the <code>PeriodicAdvertisingSync.OnEstablished</code> event will
+be sent. See <code>PeriodicAdvertisingSync</code> for failure epitaphs.
+Required.</p>
+</td>
+        </tr>
+        <tr id="CentralSyncToPeriodicAdvertisingRequest.config">
+<td><h3 id="CentralSyncToPeriodicAdvertisingRequest.config" class="add-link hide-from-toc">4</h3></td>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#PeriodicAdvertisingSyncConfiguration'>PeriodicAdvertisingSyncConfiguration</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Central_CreateConnectedIsochronousGroup_Response  {#Central_CreateConnectedIsochronousGroup_Response data-text="Central_CreateConnectedIsochronousGroup_Response"}
 
 
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=180)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=200)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2664,7 +3123,7 @@ Always provided on success.</p>
 ### ConnectedIsochronousGroupEstablishStreamsRequest  {#ConnectedIsochronousGroupEstablishStreamsRequest data-text="ConnectedIsochronousGroupEstablishStreamsRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=281)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=296)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2682,7 +3141,7 @@ Always provided on success.</p>
 ### ConnectionAcceptCisRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ConnectionAcceptCisRequest data-text="ConnectionAcceptCisRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=132)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=145)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2719,10 +3178,38 @@ the same CIG/CIS parameters.</p>
         </tr>
 </table>
 
+### ConnectionAcceptPeriodicAdvertisingSyncTransferRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ConnectionAcceptPeriodicAdvertisingSyncTransferRequest data-text="ConnectionAcceptPeriodicAdvertisingSyncTransferRequest"}
+
+
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=187)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ConnectionAcceptPeriodicAdvertisingSyncTransferRequest.sync">
+<td><h3 id="ConnectionAcceptPeriodicAdvertisingSyncTransferRequest.sync" class="add-link hide-from-toc">1</h3></td>
+            <td><code>sync</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#PeriodicAdvertisingSync'>PeriodicAdvertisingSync</a></code>
+            </td>
+            <td><p>When the sync is established, the <code>PeriodicAdvertisingSync.OnEstablished</code> event will be
+sent containing the service data received with the transfer. Closing the client end will
+cancel the transfer.</p>
+</td>
+        </tr>
+        <tr id="ConnectionAcceptPeriodicAdvertisingSyncTransferRequest.config">
+<td><h3 id="ConnectionAcceptPeriodicAdvertisingSyncTransferRequest.config" class="add-link hide-from-toc">2</h3></td>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#PeriodicAdvertisingSyncConfiguration'>PeriodicAdvertisingSyncConfiguration</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### ConnectionConnectL2capRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ConnectionConnectL2capRequest data-text="ConnectionConnectL2capRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=150)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=163)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2784,6 +3271,35 @@ bondable mode, which means the local device only allows pairing that does not fo
             </td>
             <td><p>When present, service discovery performed following the connection is restricted to primary
 services that match this field. Otherwise, by default all available services are discovered.</p>
+</td>
+        </tr>
+</table>
+
+### ConnectionTransferPeriodicAdvertisingSyncRequest  {#ConnectionTransferPeriodicAdvertisingSyncRequest data-text="ConnectionTransferPeriodicAdvertisingSyncRequest"}
+
+
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=175)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ConnectionTransferPeriodicAdvertisingSyncRequest.sync_id">
+<td><h3 id="ConnectionTransferPeriodicAdvertisingSyncRequest.sync_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>sync_id</code></td>
+            <td>
+                <code><a class='link' href='#PeriodicAdvertisingSyncId'>PeriodicAdvertisingSyncId</a></code>
+            </td>
+            <td><p>Required.</p>
+</td>
+        </tr>
+        <tr id="ConnectionTransferPeriodicAdvertisingSyncRequest.service_data">
+<td><h3 id="ConnectionTransferPeriodicAdvertisingSyncRequest.service_data" class="add-link hide-from-toc">2</h3></td>
+            <td><code>service_data</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Application specific data to send with the sync.
+Optional.
+Default: 0</p>
 </td>
         </tr>
 </table>
@@ -3146,10 +3662,197 @@ was last updated (e.g. due to reception of an advertisement).</p>
             <td>
                 <code>uint16</code>
             </td>
-            <td><p>Interval of the periodic advertising.</p>
-<p>Range: 0x0006 to 0xFFFF</p>
+            <td><p>Interval of the periodic advertising.
+The presence of this field indicates that a periodic advertising train
+is associated with this advertisement.</p>
+<p>Range: 0x0006 to 0xFFFF
+Time: N × 1.25 ms</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
+        </tr>
+</table>
+
+### PeriodicAdvertisingReport  {#PeriodicAdvertisingReport data-text="PeriodicAdvertisingReport"}
+
+
+*Defined in [fuchsia.bluetooth.le/periodic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=19)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="PeriodicAdvertisingReport.rssi">
+<td><h3 id="PeriodicAdvertisingReport.rssi" class="add-link hide-from-toc">1</h3></td>
+            <td><code>rssi</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td><p>The signal strength of the advertising report.</p>
+</td>
+        </tr>
+        <tr id="PeriodicAdvertisingReport.data">
+<td><h3 id="PeriodicAdvertisingReport.data" class="add-link hide-from-toc">2</h3></td>
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='#ScanData'>ScanData</a></code>
+            </td>
+            <td><p>The advertising data payload sent with this report.</p>
+</td>
+        </tr>
+        <tr id="PeriodicAdvertisingReport.event_counter">
+<td><h3 id="PeriodicAdvertisingReport.event_counter" class="add-link hide-from-toc">3</h3></td>
+            <td><code>event_counter</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>The event counter of the event that the advertising packet was received
+in. This can be used to reply to the report.</p>
+</td>
+        </tr>
+        <tr id="PeriodicAdvertisingReport.subevent">
+<td><h3 id="PeriodicAdvertisingReport.subevent" class="add-link hide-from-toc">4</h3></td>
+            <td><code>subevent</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>The subevent number of the report. Only present if the packet was received in a subevent.</p>
+</td>
+        </tr>
+        <tr id="PeriodicAdvertisingReport.timestamp">
+<td><h3 id="PeriodicAdvertisingReport.timestamp" class="add-link hide-from-toc">5</h3></td>
+            <td><code>timestamp</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
+            </td>
+            <td><p>The timestamp when the report was received by the host.</p>
+</td>
+        </tr>
+</table>
+
+### PeriodicAdvertisingSyncConfiguration  {#PeriodicAdvertisingSyncConfiguration data-text="PeriodicAdvertisingSyncConfiguration"}
+
+
+*Defined in [fuchsia.bluetooth.le/periodic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=42)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="PeriodicAdvertisingSyncConfiguration.filter_duplicates">
+<td><h3 id="PeriodicAdvertisingSyncConfiguration.filter_duplicates" class="add-link hide-from-toc">1</h3></td>
+            <td><code>filter_duplicates</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Filter out duplicate advertising reports.
+Optional.
+Default: true</p>
+</td>
+        </tr>
+</table>
+
+### PeriodicAdvertisingSyncOnEstablishedRequest  {#PeriodicAdvertisingSyncOnEstablishedRequest data-text="PeriodicAdvertisingSyncOnEstablishedRequest"}
+
+
+*Defined in [fuchsia.bluetooth.le/periodic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=67)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="PeriodicAdvertisingSyncOnEstablishedRequest.id">
+<td><h3 id="PeriodicAdvertisingSyncOnEstablishedRequest.id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#PeriodicAdvertisingSyncId'>PeriodicAdvertisingSyncId</a></code>
+            </td>
+            <td><p>Used in Connection.TransferPeriodicAdvertisingSync.</p>
+</td>
+        </tr>
+        <tr id="PeriodicAdvertisingSyncOnEstablishedRequest.subevents_count">
+<td><h3 id="PeriodicAdvertisingSyncOnEstablishedRequest.subevents_count" class="add-link hide-from-toc">2</h3></td>
+            <td><code>subevents_count</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>The number of subevents this periodic advertisement has.</p>
+</td>
+        </tr>
+        <tr id="PeriodicAdvertisingSyncOnEstablishedRequest.peer_id">
+<td><h3 id="PeriodicAdvertisingSyncOnEstablishedRequest.peer_id" class="add-link hide-from-toc">3</h3></td>
+            <td><code>peer_id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PeriodicAdvertisingSyncOnEstablishedRequest.service_data">
+<td><h3 id="PeriodicAdvertisingSyncOnEstablishedRequest.service_data" class="add-link hide-from-toc">4</h3></td>
+            <td><code>service_data</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Present for Sync transfers only. Application specific data received
+with the transfer.</p>
+</td>
+        </tr>
+        <tr id="PeriodicAdvertisingSyncOnEstablishedRequest.advertising_sid">
+<td><h3 id="PeriodicAdvertisingSyncOnEstablishedRequest.advertising_sid" class="add-link hide-from-toc">5</h3></td>
+            <td><code>advertising_sid</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PeriodicAdvertisingSyncOnEstablishedRequest.phy">
+<td><h3 id="PeriodicAdvertisingSyncOnEstablishedRequest.phy" class="add-link hide-from-toc">6</h3></td>
+            <td><code>phy</code></td>
+            <td>
+                <code><a class='link' href='#PhysicalLayer'>PhysicalLayer</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PeriodicAdvertisingSyncOnEstablishedRequest.periodic_advertising_interval">
+<td><h3 id="PeriodicAdvertisingSyncOnEstablishedRequest.periodic_advertising_interval" class="add-link hide-from-toc">7</h3></td>
+            <td><code>periodic_advertising_interval</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Kept in interval units as profiles use this field unchanged.
+Range: 0x0006 to 0xFFFF
+Time: N × 1.25 ms</p>
+</td>
+        </tr>
+</table>
+
+### PeriodicAdvertisingSyncSyncToSubeventsRequest  {#PeriodicAdvertisingSyncSyncToSubeventsRequest data-text="PeriodicAdvertisingSyncSyncToSubeventsRequest"}
+
+
+*Defined in [fuchsia.bluetooth.le/periodic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=98)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="PeriodicAdvertisingSyncSyncToSubeventsRequest.subevents">
+<td><h3 id="PeriodicAdvertisingSyncSyncToSubeventsRequest.subevents" class="add-link hide-from-toc">1</h3></td>
+            <td><code>subevents</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;:128</code>
+            </td>
+            <td><p>A list of subevent numbers to sync to.</p>
+</td>
+        </tr>
+</table>
+
+### PeriodicAdvertisingSync_WatchAdvertisingReport_Response  {#PeriodicAdvertisingSync_WatchAdvertisingReport_Response data-text="PeriodicAdvertisingSync_WatchAdvertisingReport_Response"}
+
+
+*Defined in [fuchsia.bluetooth.le/periodic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=92)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="PeriodicAdvertisingSync_WatchAdvertisingReport_Response.reports">
+<td><h3 id="PeriodicAdvertisingSync_WatchAdvertisingReport_Response.reports" class="add-link hide-from-toc">1</h3></td>
+            <td><code>reports</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SyncReport'>SyncReport</a>&gt;</code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
@@ -3291,7 +3994,7 @@ and not supported.</p>
 </table>
 
 ### Central_CreateConnectedIsochronousGroup_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Central_CreateConnectedIsochronousGroup_Result data-text="Central_CreateConnectedIsochronousGroup_Result"}
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=180)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=200)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Central_CreateConnectedIsochronousGroup_Result.response">
@@ -3379,7 +4082,7 @@ and not supported.</p>
 </table>
 
 ### ConnectedIsochronousGroup_EstablishStreams_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConnectedIsochronousGroup_EstablishStreams_Result data-text="ConnectedIsochronousGroup_EstablishStreams_Result"}
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=284)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=299)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ConnectedIsochronousGroup_EstablishStreams_Result.response">
@@ -3403,6 +4106,50 @@ and not supported.</p>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Connection_AcceptPeriodicAdvertisingSyncTransfer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Connection_AcceptPeriodicAdvertisingSyncTransfer_Result data-text="Connection_AcceptPeriodicAdvertisingSyncTransfer_Result"}
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=193)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Connection_AcceptPeriodicAdvertisingSyncTransfer_Result.response">
+<td><h3 id="Connection_AcceptPeriodicAdvertisingSyncTransfer_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Connection_AcceptPeriodicAdvertisingSyncTransfer_Response'>Connection_AcceptPeriodicAdvertisingSyncTransfer_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Connection_AcceptPeriodicAdvertisingSyncTransfer_Result.err">
+<td><h3 id="Connection_AcceptPeriodicAdvertisingSyncTransfer_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#PeriodicAdvertisingSyncTransferError'>PeriodicAdvertisingSyncTransferError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Connection_TransferPeriodicAdvertisingSync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Connection_TransferPeriodicAdvertisingSync_Result data-text="Connection_TransferPeriodicAdvertisingSync_Result"}
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=182)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Connection_TransferPeriodicAdvertisingSync_Result.response">
+<td><h3 id="Connection_TransferPeriodicAdvertisingSync_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Connection_TransferPeriodicAdvertisingSync_Response'>Connection_TransferPeriodicAdvertisingSync_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Connection_TransferPeriodicAdvertisingSync_Result.err">
+<td><h3 id="Connection_TransferPeriodicAdvertisingSync_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#PeriodicAdvertisingSyncTransferError'>PeriodicAdvertisingSyncTransferError</a></code>
             </td>
             <td></td>
         </tr>
@@ -3490,6 +4237,58 @@ and not supported.</p>
         </tr>
 </table>
 
+### PeriodicAdvertisingSync_SyncToSubevents_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PeriodicAdvertisingSync_SyncToSubevents_Result data-text="PeriodicAdvertisingSync_SyncToSubevents_Result"}
+*Defined in [fuchsia.bluetooth.le/periodic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=101)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="PeriodicAdvertisingSync_SyncToSubevents_Result.response">
+<td><h3 id="PeriodicAdvertisingSync_SyncToSubevents_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#PeriodicAdvertisingSync_SyncToSubevents_Response'>PeriodicAdvertisingSync_SyncToSubevents_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PeriodicAdvertisingSync_SyncToSubevents_Result.err">
+<td><h3 id="PeriodicAdvertisingSync_SyncToSubevents_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PeriodicAdvertisingSync_SyncToSubevents_Result.framework_err">
+<td><h3 id="PeriodicAdvertisingSync_SyncToSubevents_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### PeriodicAdvertisingSync_WatchAdvertisingReport_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PeriodicAdvertisingSync_WatchAdvertisingReport_Result data-text="PeriodicAdvertisingSync_WatchAdvertisingReport_Result"}
+*Defined in [fuchsia.bluetooth.le/periodic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=92)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="PeriodicAdvertisingSync_WatchAdvertisingReport_Result.response">
+<td><h3 id="PeriodicAdvertisingSync_WatchAdvertisingReport_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#PeriodicAdvertisingSync_WatchAdvertisingReport_Response'>PeriodicAdvertisingSync_WatchAdvertisingReport_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PeriodicAdvertisingSync_WatchAdvertisingReport_Result.framework_err">
+<td><h3 id="PeriodicAdvertisingSync_WatchAdvertisingReport_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Peripheral_Advertise_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Peripheral_Advertise_Result data-text="Peripheral_Advertise_Result"}
 *Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=191)*
 <table>
@@ -3529,6 +4328,29 @@ and not supported.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PeripheralError'>PeripheralError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### SyncReport [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SyncReport data-text="SyncReport"}
+*Defined in [fuchsia.bluetooth.le/periodic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=50)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="SyncReport.periodic_advertising_report">
+<td><h3 id="SyncReport.periodic_advertising_report" class="add-link hide-from-toc">1</h3></td>
+            <td><code>periodic_advertising_report</code></td>
+            <td>
+                <code><a class='link' href='#PeriodicAdvertisingReport'>PeriodicAdvertisingReport</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SyncReport.broadcast_isochronous_group_info_report">
+<td><h3 id="SyncReport.broadcast_isochronous_group_info_report" class="add-link hide-from-toc">2</h3></td>
+            <td><code>broadcast_isochronous_group_info_report</code></td>
+            <td>
+                <code><a class='link' href='#BroadcastIsochronousGroupInfoReport'>BroadcastIsochronousGroupInfoReport</a></code>
             </td>
             <td></td>
         </tr>
@@ -3585,6 +4407,15 @@ See Bluetooth Core Spec Version 6.0 | Vol 4, Part E, Section 5.4.5</p>
             <td><p>The maximum number of connected isochronous streams that can be added to
 a connected isochronous group.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
+</td>
+        </tr>
+        <tr id="MAX_SUBEVENTS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=10">MAX_SUBEVENTS</a></td>
+                <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
         <tr id="MAX_URI_LENGTH">
