@@ -347,6 +347,10 @@ Amount of memory.</td>
     <td>Network stack version to use.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/NetworkManagerTreatment">NetworkManagerTreatment</a></td>
+    <td>Whether the network manager feature should be included in the Starnix container.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/NetworkingConfig">NetworkingConfig</a></td>
     <td>Which networking type to use (standard or basic).</td>
 </tr>

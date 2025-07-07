@@ -16,6 +16,12 @@ Platform configuration options for the starnix area.
             <td></td>
             <td></td>
         </tr>
+        <tr id="network_manager">
+            <td><code>network_manager</code></td>
+            <td><code><a class='link' href="../NetworkManagerTreatment">NetworkManagerTreatment</code></td>
+            <td></td>
+            <td></td>
+        </tr>
         <tr id="enabled">
             <td><code>enabled</code></td>
             <td><code>bool</code></td>
