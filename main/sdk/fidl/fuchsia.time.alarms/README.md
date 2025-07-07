@@ -19,6 +19,66 @@ must be supported by the platform to obtain the wake behavior.</li>
 
 ## **PROTOCOLS**
 
+## Notifier {#Notifier}
+*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=150)*
+<p>[Notifier] is used to notify when a wake alarm fires.</p>
+<p>A client-end channel of this protocol will be provided to the implementor of
+[WakeAlarms.Set].</p>
+<p>Dropping the server-end will cancel all alarms scheduled with [WakeAlarms.Set]
+associated with this server instance.</p>
+
+
+### Notify {#Notifier.Notify}
+
+<p>Notifies when an alarm previously set by [WakeAlarms.Set] fires.</p>
+
+
+
+#### Request {#Notifier.Notify_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>alarm_id</code></td>
+            <td>
+                <code><a class='link' href='#AlarmId'>AlarmId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>keep_alive</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#LeaseToken'>LeaseToken</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### NotifyError {#Notifier.NotifyError}
+
+<p>Notifies when an alarm previously set by [WakeAlarms.Set] is unable to
+fire due to an error.</p>
+
+
+
+#### Request {#Notifier.NotifyError_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>alarm_id</code></td>
+            <td>
+                <code><a class='link' href='#AlarmId'>AlarmId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#WakeAlarmsError'>WakeAlarmsError</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ## WakeAlarms {#WakeAlarms}
 *Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=33)*
 <p>[WakeAlarms] provides setting up platform-wide wake alarms.</p>
@@ -58,6 +118,72 @@ succeeds.</p>
         </tr>
 </table>
 
+
+### Set {#WakeAlarms.Set}
+
+<p>Sets a wake alarm with the provided parameters.</p>
+<p>The caller may request multiple alarms concurrently. Re-requesting
+an alarm that has the same <code>alarm_id</code> as an already scheduled alarm
+causes that scheduled alarm to be canceled before the same alarm
+is scheduled again.</p>
+<h2>Return value</h2>
+<p>This method will return when the alarm is scheduled.</p>
+<h2>Protocol Errors</h2>
+<ul>
+<li>[UNSPECIFIED] you are observing a new failure mode which has not
+been assigned an error code yet. Expect this failure mode to be
+assigned a more specific error code in future versions of this API.
+This is not a bug, but an indication that you may need to update the
+API version.</li>
+<li>[INTERNAL] is a bug: an internal fallible call (which is expected
+to be unlikely to fail) has failed somehow. Please report this for
+investigation.</li>
+</ul>
+
+
+
+#### Request {#WakeAlarms.Set_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>notifier</code></td>
+            <td>
+                <code>client_end:<a class='link' href='#Notifier'>Notifier</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>deadline</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#InstantBoot'>InstantBoot</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#SetMode'>SetMode</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>alarm_id</code></td>
+            <td>
+                <code><a class='link' href='#AlarmId'>AlarmId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WakeAlarms.Set_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WakeAlarms_Set_Result'>WakeAlarms_Set_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ### SetAndWait {#WakeAlarms.SetAndWait}
 
@@ -131,7 +257,7 @@ investigation.</li>
 ## **STRUCTS**
 
 ### WakeAlarms_SetAndWait_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WakeAlarms_SetAndWait_Response data-text="WakeAlarms_SetAndWait_Response"}
-*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=86)*
+*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=77)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -147,13 +273,18 @@ before the system may suspend again.</p>
         </tr>
 </table>
 
+### WakeAlarms_Set_Response  {#WakeAlarms_Set_Response data-text="WakeAlarms_Set_Response"}
+*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=140)*
+
+&lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
 ### WakeAlarmsError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WakeAlarmsError data-text="WakeAlarmsError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=112)*
+*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=187)*
 <p>WakeAlarmsError describes the error code that can be returned from wake
 alarm API calls.</p>
 
@@ -189,7 +320,8 @@ server end of the connection has a bug that must be fixed.</p>
 ## **UNIONS**
 
 ### SetMode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SetMode data-text="SetMode"}
-*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=68)*
+*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=173)*
+<p>A mode of notification for when an alarm has been scheduled.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SetMode.keep_alive">
@@ -217,7 +349,7 @@ leases related to this call.</p>
 </table>
 
 ### WakeAlarms_SetAndWait_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WakeAlarms_SetAndWait_Result data-text="WakeAlarms_SetAndWait_Result"}
-*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=86)*
+*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=77)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WakeAlarms_SetAndWait_Result.response">
@@ -238,6 +370,36 @@ leases related to this call.</p>
         </tr>
         <tr id="WakeAlarms_SetAndWait_Result.framework_err">
 <td><h3 id="WakeAlarms_SetAndWait_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### WakeAlarms_Set_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WakeAlarms_Set_Result data-text="WakeAlarms_Set_Result"}
+*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=140)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WakeAlarms_Set_Result.response">
+<td><h3 id="WakeAlarms_Set_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WakeAlarms_Set_Response'>WakeAlarms_Set_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WakeAlarms_Set_Result.err">
+<td><h3 id="WakeAlarms_Set_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#WakeAlarmsError'>WakeAlarmsError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WakeAlarms_Set_Result.framework_err">
+<td><h3 id="WakeAlarms_Set_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
