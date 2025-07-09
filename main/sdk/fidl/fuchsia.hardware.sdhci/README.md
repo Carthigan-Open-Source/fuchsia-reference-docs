@@ -155,6 +155,40 @@ receives ownership of the handle.</p>
 
 &lt;EMPTY&gt;
 
+### VendorPerformTuning {#Device.VendorPerformTuning}
+
+<p>Perform a vendor-specific tuning sequence. <code>cmd_idx</code> is the command that should used to
+receive the tuning pattern from the device. If no vendor-specific tuning sequence is needed,
+<code>ZX_ERR_STOP</code> should be returned, after which the SDHCI driver will perform tuning using the
+sequence prescribed by the SDHCI specification.</p>
+
+
+
+#### Request {#Device.VendorPerformTuning_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>cmd_idx</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Device.VendorPerformTuning_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_VendorPerformTuning_Result'>Device_VendorPerformTuning_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### VendorSetBusClock {#Device.VendorSetBusClock}
 
 <p>SDHCI defines two clocks: the clock delivered to the external card (&quot;SD clock&quot;) and the
@@ -249,6 +283,11 @@ as recommended by the SDHCI specification.</p>
         </tr>
 </table>
 
+### Device_VendorPerformTuning_Response  {#Device_VendorPerformTuning_Response data-text="Device_VendorPerformTuning_Response"}
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=91)*
+
+&lt;EMPTY&gt;
+
 ### Device_VendorSetBusClock_Response  {#Device_VendorSetBusClock_Response data-text="Device_VendorSetBusClock_Response"}
 *Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=83)*
 
@@ -317,6 +356,28 @@ as recommended by the SDHCI specification.</p>
         </tr>
         <tr id="Device_GetMmio_Result.err">
 <td><h3 id="Device_GetMmio_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Device_VendorPerformTuning_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_VendorPerformTuning_Result data-text="Device_VendorPerformTuning_Result"}
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=91)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_VendorPerformTuning_Result.response">
+<td><h3 id="Device_VendorPerformTuning_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_VendorPerformTuning_Response'>Device_VendorPerformTuning_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_VendorPerformTuning_Result.err">
+<td><h3 id="Device_VendorPerformTuning_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
@@ -414,11 +475,11 @@ split across multiple descriptors.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=86)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=94)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=87">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=95">device</a></td>
             <td>
                 <code>fuchsia.hardware.sdhci/Device</code>
             </td>
