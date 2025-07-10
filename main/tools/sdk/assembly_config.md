@@ -123,6 +123,8 @@ __SUBCOMMANDS:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   product           Arguments to generate a product config.
+  product-input-bundle
+                    Arguments to generate a product input bundle.
   hybrid-product    Arguments to generate a hybrid product config.
   board-input-bundle
                     Arguments to generate a board input bundle.
@@ -293,7 +295,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_config generate hybrid-product --input <input> [--replace-package <replace-package...>] --output <output> [--depfile <depfile>]
+Usage: assembly_config generate hybrid-product --input <input> [--replace-package <replace-package...>] [--product-input-bundles <product-input-bundles...>] --output <output> [--depfile <depfile>]
 
 Arguments to generate a hybrid product config.
 
@@ -307,6 +309,8 @@ __OPTIONS:__
 
   --input           the input product config directory.
   --replace-package a package to replace in the input.
+  --product-input-bundles
+                    a product input bundle to replace in the input.
   --output          the directory to write the product config to.
   --depfile         a depfile to write.
   --help            display usage information
@@ -342,7 +346,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_config generate product --config <config> [--repo <repo>] [--repo-file <repo-file>] --output <output> [--depfile <depfile>]
+Usage: assembly_config generate product --config <config> [--repo <repo>] [--repo-file <repo-file>] [--product-input-bundles <product-input-bundles...>] --output <output> [--depfile <depfile>]
 
 Arguments to generate a product config.
 
@@ -357,7 +361,46 @@ __OPTIONS:__
   --config          the input product config with absolute paths.
   --repo            name of repository where this product is released.
   --repo-file       path to a file containing the repository information.
+  --product-input-bundles
+                    paths to product input bundles to include.
   --output          the directory to write the product config to.
+  --depfile         a depfile to write.
+  --help            display usage information
+
+
+```
+
+### product-input-bundle
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: assembly_config generate product-input-bundle --name <name> [--base-packages <base-packages...>] [--cache-packages <cache-packages...>] [--flexible-packages <flexible-packages...>] [--packages-for-product-config <packages-for-product-config...>] --output <output> [--version <version>] [--version-file <version-file>] [--repo <repo>] [--repo-file <repo-file>] [--depfile <depfile>]
+
+Arguments to generate a product input bundle.
+
+
+```
+
+__OPTIONS:__
+
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --name            the name of the product input bundle.
+  --base-packages   a set of base package manifests to include.
+  --cache-packages  a set of cache package manifests to include.
+  --flexible-packages
+                    a set of flexible package manifests to include.
+  --packages-for-product-config
+                    a set of package manifests to include that will only be
+                    included in the final images if a product config references
+                    it.
+  --output          the directory to write the product input bundle to.
+  --version         release version that this BIB corresponds to.
+  --version-file    path to a file containing the release version that this BIB
+                    matches.
+  --repo            name of repository where this board is released.
+  --repo-file       path to a file containing the repository information.
   --depfile         a depfile to write.
   --help            display usage information
 
