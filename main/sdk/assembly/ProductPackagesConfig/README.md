@@ -17,7 +17,9 @@ This also includes configuration for those packages:
         <tr id="bootfs">
             <td><code>bootfs</code></td>
             <td><code>object</code></td>
-            <td>Paths to package manifests, or more detailed json entries for packages to add to the 'bootfs' package set, which are keyed by package name.</td>
+            <td>Paths to package manifests, or more detailed json entries for packages to add to the 'bootfs' package set, which are keyed by package name.
+
+This is only usable in the empty, embeddable, bootstrap, and utility feature set levels.</td>
             <td></td>
         </tr>
         <tr id="base">
