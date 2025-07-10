@@ -127,6 +127,8 @@ toc:
       path: /reference/bazel_sdk/fuchsia_prebuilt_product_configuration.md
     - title: fuchsia_prebuilt_product_configuration_extract_package
       path: /reference/bazel_sdk/fuchsia_prebuilt_product_configuration_extract_package.md
+    - title: fuchsia_prebuilt_product_input_bundle
+      path: /reference/bazel_sdk/fuchsia_prebuilt_product_input_bundle.md
     - title: fuchsia_prebuilt_test_package
       path: /reference/bazel_sdk/fuchsia_prebuilt_test_package.md
     - title: fuchsia_product
@@ -135,6 +137,8 @@ toc:
       path: /reference/bazel_sdk/fuchsia_product_bundle.md
     - title: fuchsia_product_configuration
       path: /reference/bazel_sdk/fuchsia_product_configuration.md
+    - title: fuchsia_product_input_bundle
+      path: /reference/bazel_sdk/fuchsia_product_input_bundle.md
     - title: fuchsia_product_size_check
       path: /reference/bazel_sdk/fuchsia_product_size_check.md
     - title: fuchsia_remote_product_bundle
