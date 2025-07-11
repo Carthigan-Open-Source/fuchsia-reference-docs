@@ -753,6 +753,10 @@
 </td>
 </tr>
 <tr>
+    <td><a href="fuchsia.power.observability/index">fuchsia.power.observability</a></td>
+    <td> Cross-language shared constants for tracking observability in inspect.</td>
+</tr>
+<tr>
     <td><a href="fuchsia.power.profile/index">fuchsia.power.profile</a></td>
     <td></td>
 </tr>

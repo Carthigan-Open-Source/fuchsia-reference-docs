@@ -542,6 +542,9 @@ toc:
   - title: fuchsia.power.metrics
     path: /reference/fidl/fuchsia.power.metrics
     version_added: "17"
+  - title: fuchsia.power.observability
+    path: /reference/fidl/fuchsia.power.observability
+    version_added: "HEAD"
   - title: fuchsia.power.profile
     path: /reference/fidl/fuchsia.power.profile
     version_added: "7"
