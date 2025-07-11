@@ -252,7 +252,7 @@ coordinates.</li>
 </table>
 
 ### TouchInteractionId  {#TouchInteractionId data-text="TouchInteractionId"}
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=155)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=159)*
 <p>A unique identifier for a &quot;interaction&quot; of touch events in an event stream.
 Touch events are observed as a succession of interactions, as fingers engage
 and disengage with the display.</p>
@@ -306,7 +306,7 @@ most one open interaction at a time.</p>
 </table>
 
 ### TouchInteractionResult  {#TouchInteractionResult data-text="TouchInteractionResult"}
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=185)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=189)*
 <p>The result of gesture disambiguation for a interaction of touch events, sent
 from server to client.</p>
 
@@ -465,7 +465,7 @@ Type: <code>uint32</code>
 ### TouchInteractionStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchInteractionStatus data-text="TouchInteractionStatus"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=194)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=198)*
 <p>A description of the interaction's relationship to this client.</p>
 
 <table>
@@ -487,7 +487,7 @@ Type: <code>uint32</code>
 ### TouchResponseType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchResponseType data-text="TouchResponseType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=222)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=226)*
 <p>The possible interaction dispositions that a client can respond with to a
 given |TouchPointerSample|. Used as part of a gesture disambiguation scheme.</p>
 <p>The responses are based on the idea of an ownership claim on a interaction.
@@ -830,7 +830,7 @@ on non precision scroll device for smooth scrolling.</p>
 ### TouchDeviceInfo  {#TouchDeviceInfo data-text="TouchDeviceInfo"}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=127)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=131)*
 <p>Information about a device that issues touch event streams.</p>
 
 <table>
@@ -935,7 +935,7 @@ component boundaries or abstraction layers.</p>
 ### TouchPointerSample  {#TouchPointerSample data-text="TouchPointerSample"}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=172)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=176)*
 <p>A description of each sampled data point in a touch event stream.
 All fields are required.</p>
 
@@ -973,7 +973,7 @@ All fields are required.</p>
 ### TouchResponse  {#TouchResponse data-text="TouchResponse"}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=206)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=210)*
 <p>A feedback event per |Event|, sent from client to server.</p>
 <p>Only |TouchPointerSample| requires a |TouchResponseType|; for other events,
 the server expects an empty |TouchResponse| table.</p>

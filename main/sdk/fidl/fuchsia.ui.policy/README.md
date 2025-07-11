@@ -59,6 +59,32 @@ changes from volume buttons and mute switches.</p>
 </table>
 
 
+### RegisterTouchButtonsListener {#DeviceListenerRegistry.RegisterTouchButtonsListener}
+
+<p>Registers a listener to receive touch button related events.
+On registration, the <code>listener</code> receives the last touch button event that
+occurred, if one exists, and all touch button events going forward.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#DeviceListenerRegistry.RegisterTouchButtonsListener_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>listener</code></td>
+            <td>
+                <code>client_end:<a class='link' href='#TouchButtonsListener'>TouchButtonsListener</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#DeviceListenerRegistry.RegisterTouchButtonsListener_Response}
+
+&lt;EMPTY&gt;
+
 ## DisplayBacklight {#DisplayBacklight}
 *Defined in [fuchsia.ui.policy/display_backlight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/display_backlight.fidl;l=21)*
 <p>Manipulates global policy for display backlight. Serves as the main &quot;front
@@ -102,8 +128,9 @@ acknowledgment returns. Non-compliance results in channel closure.</p>
 &lt;EMPTY&gt;
 
 ## MediaButtonsListener {#MediaButtonsListener}
-*Defined in [fuchsia.ui.policy/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/device_listener.fidl;l=31)*
-<p>A listener for media buttons events. <code>DeviceListenerRegistry.RegisterMediaButtonsListener</code>
+*Defined in [fuchsia.ui.policy/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/device_listener.fidl;l=40)*
+<p>A listener for media buttons events.
+<a class='link' href='../fuchsia.ui.policy/'>fuchsia.ui.policy</a>/<a class='link' href='../fuchsia.ui.policy/#DeviceListenerRegistry.RegisterMediaButtonsListener'>DeviceListenerRegistry.RegisterMediaButtonsListener</a>
 will consume this listener interface and call <code>OnMediaButtonsEvent</code> when the
 registered media buttons event occurs.</p>
 
@@ -147,6 +174,37 @@ registered media buttons event occurs.</p>
         </tr>
 </table>
 
+
+## TouchButtonsListener {#TouchButtonsListener}
+*Defined in [fuchsia.ui.policy/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/device_listener.fidl;l=57)*
+<p>A listener for touch buttons events.
+<a class='link' href='../fuchsia.ui.policy/'>fuchsia.ui.policy</a>/<a class='link' href='../fuchsia.ui.policy/#DeviceListenerRegistry.RegisterTouchButtonsListener'>DeviceListenerRegistry.RegisterTouchButtonsListener</a>
+will consume this listener interface and call <code>OnEvent</code> when the
+registered touch buttons event occurs.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+### OnEvent {#TouchButtonsListener.OnEvent}
+
+
+
+
+#### Request {#TouchButtonsListener.OnEvent_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>event</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#TouchButtonsEvent'>TouchButtonsEvent</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#TouchButtonsListener.OnEvent_Response}
+
+&lt;EMPTY&gt;
 
 
 
