@@ -224,7 +224,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [create-system](#ffx_assembly_create-system) | create the system images.
+| [create-system](#ffx_assembly_create-system) | Create the system images.
 | [create-update](#ffx_assembly_create-update) | construct an UpdatePackage using images and package.
 | [product](#ffx_assembly_product) | Arguments for performing a high-level product assembly operation.
 | [size-check](#ffx_assembly_size-check) | Perform size checks (on packages or product based on the sub-command).
@@ -238,22 +238,23 @@ __Subcommands__ | &nbsp;
 
 ### create-system {#ffx_assembly_create-system}
 
-create the system images.
+Create the system images.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx assembly create-system --image-assembly-config <image-assembly-config> [--include-account] --outdir <outdir> --gendir <gendir> [--base-package-name <base-package-name>]
+Usage:  ffx assembly create-system --platform <platform> --image-assembly-config <image-assembly-config> --outdir <outdir> --gendir <gendir> [--include-account] [--base-package-name <base-package-name>]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+| <nobr>--platform</nobr> | the platform artifacts directory. this is needed in order to retrieve the assembly binary.
 | <nobr>--image-assembly-config</nobr> | the configuration file that specifies the packages, binaries, and settings specific to the product being assembled.
-| <nobr>--include-account</nobr> | whether to include an account partition in the FVMs.
 | <nobr>--outdir</nobr> | the directory to write the assembled system to.
 | <nobr>--gendir</nobr> | the directory to write generated intermediate files to.
-| <nobr>--base-package-name</nobr> | name to give the Base Package. This is useful if you must publish multiple base packages to the same TUF repository.
+| <nobr>--include-account</nobr> | whether to include an account partition in the FVMs.
+| <nobr>--base-package-name</nobr> | name to give the Base Package. this is useful if you must publish multiple base packages to the same TUF repository.
 
 
 
@@ -304,7 +305,7 @@ Arguments for performing a high-level product assembly operation.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx assembly product --product <product> --board-info <board-info> --outdir <outdir> [--gendir <gendir>] --input-bundles-dir <input-bundles-dir> [--package-validation <package-validation>] [--custom-kernel-aib <custom-kernel-aib>] [--custom-boot-shim-aib <custom-boot-shim-aib>] [--suppress-overrides-warning] [--developer-overrides <developer-overrides>]
+Usage:  ffx assembly product --product <product> --board-info <board-info> --outdir <outdir> --gendir <gendir> --input-bundles-dir <input-bundles-dir> [--package-validation <package-validation>] [--custom-kernel-aib <custom-kernel-aib>] [--custom-boot-shim-aib <custom-boot-shim-aib>] [--suppress-overrides-warning] [--developer-overrides <developer-overrides>] [--include-example-aib-for-tests <include-example-aib-for-tests>]
 
 ```
 
@@ -321,6 +322,7 @@ __Options__ | &nbsp;
 | <nobr>--custom-boot-shim-aib</nobr> | path to an AIB containing a customized qemu_kernel boot shim to use instead of the in the platform AIBs.
 | <nobr>--suppress-overrides-warning</nobr> | whether to hide the warning that shows the overrides that are enabled. This can be helpful to disable for test assemblies.
 | <nobr>--developer-overrides</nobr> | path to a file specifying developer-level overrides for assembly.
+| <nobr>--include-example-aib-for-tests</nobr> | flag stating whether the example AIB should be included.
 
 
 
