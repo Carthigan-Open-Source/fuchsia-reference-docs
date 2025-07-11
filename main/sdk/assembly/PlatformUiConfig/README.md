@@ -13,7 +13,7 @@ Platform configuration options for the UI area.
         <tr id="visual_debugging_level">
             <td><code>visual_debugging_level</code></td>
             <td><code><a class='link' href="../VisualDebuggingLevel">VisualDebuggingLevel</code></td>
-            <td>Set visual_debugging_level to enable visual debugging features.</td>
+            <td>Set visual_debugging_level to enable visual debugging features. See "Config for Fuchsia Visual Debugging": go/config-fuchsia-visual-debugging</td>
             <td></td>
         </tr>
         <tr id="viewing_distance">
@@ -32,6 +32,12 @@ Platform configuration options for the UI area.
             <td><code>sensor_config</code></td>
             <td><code>Option<Utf8PathBuf></code></td>
             <td>The sensor config to provide to the input pipeline.</td>
+            <td></td>
+        </tr>
+        <tr id="scenic_frame_counter_overlay">
+            <td><code>scenic_frame_counter_overlay</code></td>
+            <td><code>bool</code></td>
+            <td>Enables a frame counter overlay in Scenic.</td>
             <td></td>
         </tr>
         <tr id="renderer">
