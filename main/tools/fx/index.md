@@ -171,7 +171,6 @@ Command | Category | Description
 [gnu](cmd/gnu.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Provides a shortcut to the prebuilt GNU diagnostic tools
 [grep](cmd/grep.md) | [Source tree](source_tree/README.md) | print lines in the Fuchsia sources matching the given pattern
 [gum](cmd/gum.md) | [Other](other/README.md) | gum is a utility for adding interactivity to scripts
-[init-partition-tables](cmd/init-partition-tables.md) | [Other](other/README.md) | run bootserver for initializing partition tables
 [iquery](cmd/iquery.md) | [Other](other/README.md) | 
 [lint](cmd/lint.md) | [Source tree](source_tree/README.md) | runs source linters on modified files
 [list-owners](cmd/list-owners.md) | [Source tree](source_tree/README.md) | Finds the nearest OWNERS file corresponding to the provided path, or the
@@ -226,7 +225,6 @@ Command | Category | Description
 [update-bazel-vendor-dir](cmd/update-bazel-vendor-dir.md) | [Build](build/README.md) | Update the Bazel vendor directory to include all necessary Bazel deps.
 [update-rust-3p-outdated](cmd/update-rust-3p-outdated.md) | [Source tree](source_tree/README.md) | updates external Rust dependencies with latest from crates.io
 [update-rustc-third-party](cmd/update-rustc-third-party.md) | [Source tree](source_tree/README.md) | updates rustc\_library and rustc\_binary third\_party dependencies
-[wipe-partition-tables](cmd/wipe-partition-tables.md) | [Other](other/README.md) | run bootserver for wiping partition tables
 [zbi_json_to_d3js.py](cmd/zbi_json_to_d3js.py.md) | [Other](other/README.md) | 
 [zedmon](cmd/zedmon.md) | [Other](other/README.md) | run zedmon client
 [zxdb](cmd/zxdb.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Deprecated, please use "ffx debug connect"

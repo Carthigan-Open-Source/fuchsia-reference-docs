@@ -61,8 +61,6 @@ toc:
   path: /reference/tools/fx/cmd/gen-cargo.md
 - title: "gum"
   path: /reference/tools/fx/cmd/gum.md
-- title: "init-partition-tables"
-  path: /reference/tools/fx/cmd/init-partition-tables.md
 - title: "iquery"
   path: /reference/tools/fx/cmd/iquery.md
 - title: "make-fuchsia-vol"
@@ -97,8 +95,6 @@ toc:
   path: /reference/tools/fx/cmd/smoke-test.md
 - title: "sniff.py"
   path: /reference/tools/fx/cmd/sniff.py.md
-- title: "wipe-partition-tables"
-  path: /reference/tools/fx/cmd/wipe-partition-tables.md
 - title: "zbi_json_to_d3js.py"
   path: /reference/tools/fx/cmd/zbi_json_to_d3js.py.md
 - title: "zedmon"

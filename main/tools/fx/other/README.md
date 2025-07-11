@@ -33,7 +33,6 @@ Command | Description
 [gce](../cmd/gce.md) | Google Compute Engine commands
 [gen-cargo](../cmd/gen-cargo.md) | Runs a Rust helper script inside the fx environment
 [gum](../cmd/gum.md) | gum is a utility for adding interactivity to scripts
-[init-partition-tables](../cmd/init-partition-tables.md) | run bootserver for initializing partition tables
 [iquery](../cmd/iquery.md) | 
 [make-fuchsia-vol](../cmd/make-fuchsia-vol.md) | build a fuchsia persistent disk
 [qemu-cipd-ensure](../cmd/qemu-cipd-ensure.md) | Generate CIPD files to download the current QEMU package.
@@ -51,6 +50,5 @@ Command | Description
 [size-check](../cmd/size-check.md) | Convenience wrapper for running the product size checker.
 [smoke-test](../cmd/smoke-test.md) | Runs a Python helper script inside the fx environment
 [sniff.py](../cmd/sniff.py.md) | 
-[wipe-partition-tables](../cmd/wipe-partition-tables.md) | run bootserver for wiping partition tables
 [zbi_json_to_d3js.py](../cmd/zbi_json_to_d3js.py.md) | 
 [zedmon](../cmd/zedmon.md) | run zedmon client
