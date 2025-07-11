@@ -56,8 +56,6 @@ bytes written from *buffer* is undefined.
                           or [*buffer*, *buffer* + *buffer_size*) is
                           not readable.
 
-`ZX_ERR_INVALID_ARGS`  *buffer* is an invalid pointer or NULL.
-
 `ZX_ERR_NOT_FOUND` *buffer* address does not map to address in address space.
 
 `ZX_ERR_NO_MEMORY`  Failure to allocate system memory to complete write.
