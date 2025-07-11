@@ -166,6 +166,48 @@ BatchIterator hasn't been connected, this method will hang until it is.</p>
         </tr>
 </table>
 
+## LogFlusher {#LogFlusher}
+*Defined in [fuchsia.diagnostics/log_flush.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_flush.fidl;l=9)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### WaitUntilFlushed {#LogFlusher.WaitUntilFlushed}
+
+<p>Flushes all pending logs through the logging pipeline
+to the serial port. Logs written to sockets prior to
+the call to Flush are guaranteed to be fully written
+to serial when this returns. Logs written to sockets
+after this call has been received by Archivist are
+not guaranteed to be flushed.
+Additionally, sockets must actually be connected to the Archivist
+before this call is made. If a socket hasn't been
+received by Archivist yet, those logs may be dropped.
+To ensure that logs are properly flushed, make sure
+to wait for the initial interest when logging.
+Important note: This may be called from the host,
+but host sockets will NOT be flushed by this method.
+If you write data from the host (not on the device,
+there is no guarantee that such logs will ever be printed).</p>
+
+
+
+#### Request {#LogFlusher.WaitUntilFlushed_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#LogFlusher.WaitUntilFlushed_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#LogFlusher_WaitUntilFlushed_Result'>LogFlusher_WaitUntilFlushed_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## LogSettings {#LogSettings}
 *Defined in [fuchsia.diagnostics/log_settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_settings.fidl;l=34)*
 <p>This protocol allows clients to modify the logging behavior of components
@@ -328,6 +370,11 @@ passed:</p>
 
 ### BatchIterator_WaitForReady_Response  {#BatchIterator_WaitForReady_Response data-text="BatchIterator_WaitForReady_Response"}
 *Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=227)*
+
+&lt;EMPTY&gt;
+
+### LogFlusher_WaitUntilFlushed_Response  {#LogFlusher_WaitUntilFlushed_Response data-text="LogFlusher_WaitUntilFlushed_Response"}
+*Defined in [fuchsia.diagnostics/log_flush.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_flush.fidl;l=25)*
 
 &lt;EMPTY&gt;
 
@@ -1059,6 +1106,28 @@ of diagnostics data, or 1mb if not specified.
 The size will be in ZX_PROP_VMO_CONTENT_SIZE.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
+        </tr>
+</table>
+
+### LogFlusher_WaitUntilFlushed_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LogFlusher_WaitUntilFlushed_Result data-text="LogFlusher_WaitUntilFlushed_Result"}
+*Defined in [fuchsia.diagnostics/log_flush.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_flush.fidl;l=25)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="LogFlusher_WaitUntilFlushed_Result.response">
+<td><h3 id="LogFlusher_WaitUntilFlushed_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#LogFlusher_WaitUntilFlushed_Response'>LogFlusher_WaitUntilFlushed_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="LogFlusher_WaitUntilFlushed_Result.framework_err">
+<td><h3 id="LogFlusher_WaitUntilFlushed_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
