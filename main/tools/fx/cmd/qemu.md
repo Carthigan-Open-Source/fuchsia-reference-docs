@@ -7,12 +7,14 @@ start fuchsia in qemu with a FVM disk
 
 usage: fx qemu [-z <zbi_image>] [--uefi <image>] [--archive <tgt>]
 
-     -z <zbi_image>   use <zbi_image> instead of the default (- for none)
-     -t <boot_shim>   use <boot_shim> instead of the default
-     --uefi <image>   Boot through UEFI and do so with the supplied UEFI filesystem or disk
-                      image. Mutually exclusive with '-z' and '-t'.
-     --archive <tgt>  Don't actually run QEMU.  Instead, create a compressed tarball archive
-                      named "<tgt>.tgz" which contains all of the images needed to run QEMU.
+     -z <zbi_image>        use <zbi_image> instead of the default (- for none)
+     -t <boot_shim>        use <boot_shim> instead of the default
+     --uefi <image>        Boot through UEFI and do so with the supplied UEFI filesystem or disk
+                           image. Mutually exclusive with '-z' and '-t'.
+     --archive <tgt>       Don't actually run QEMU.  Instead, create a compressed tarball archive
+                           named "<tgt>.tgz" which contains all of the images needed to run QEMU.
+     --no-authorized-keys  Don't patch the ZBI to add ~/.ssh/fuchsia_authorized_keys into the
+                           BOOTFS for SSH access (the default behavior).
 
 
 When generating an archive, either two or three files are typically included in the
