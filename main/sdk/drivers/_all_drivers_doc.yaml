@@ -2858,7 +2858,7 @@ drivers_documentation:
   manufacturer: ''
   models: []
   name: virtual-bus-tester
-  path: //src/devices/usb/drivers/usb-virtual-bus
+  path: //src/devices/usb/drivers/usb-virtual-bus/tests
   short_description: USB virtual test driver
   supported_system_configurations: []
 - areas:
@@ -2868,7 +2868,7 @@ drivers_documentation:
   manufacturer: ''
   models: []
   name: virtual-bus-tester-function
-  path: //src/devices/usb/drivers/usb-virtual-bus
+  path: //src/devices/usb/drivers/usb-virtual-bus/tests
   short_description: USB virtual test driver
   supported_system_configurations: []
 - areas:
