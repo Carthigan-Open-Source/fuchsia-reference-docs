@@ -92,8 +92,89 @@
         </tr>
 </table>
 
+### WlanChannel  {#WlanChannel data-text="WlanChannel"}
+*Defined in [fuchsia.wlan.ieee80211/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/channel.fidl;l=28)*
+<p>Channel information derived from the DSSS parameter set, HT operation,
+and VHT operation IEs, as well as the primary channel on which a frame
+is received.</p>
+<p>IEEE Std 802.11-2016, 9.4.2.4 - DSSS Parameter Set element
+IEEE Std 802.11-2016, 9.4.2.57 - HT Operation element
+IEEE Std 802.11-2016, 9.4.2.159 - VHT Operation element</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanChannel.primary">
+            <td><code>primary</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanChannel.cbw">
+            <td><code>cbw</code></td>
+            <td>
+                <code><a class='link' href='#ChannelBandwidth'>ChannelBandwidth</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="WlanChannel.secondary80">
+            <td><code>secondary80</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 ## **ENUMS**
+
+### ChannelBandwidth [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ChannelBandwidth data-text="ChannelBandwidth"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.wlan.ieee80211/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/channel.fidl;l=11)*
+<p>Channel width is derived from the HT operation and VHT operation IEs,
+or defaults to 20 MHz if not specified explicitly</p>
+<p>IEEE Std 802.11-2016, Table 9-153 - HT/VHT Operation Information subfields</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="ChannelBandwidth.CBW20">
+<td><h3 id="ChannelBandwidth.CBW20" class="add-link hide-from-toc">CBW20</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="ChannelBandwidth.CBW40">
+<td><h3 id="ChannelBandwidth.CBW40" class="add-link hide-from-toc">CBW40</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="ChannelBandwidth.CBW40BELOW">
+<td><h3 id="ChannelBandwidth.CBW40BELOW" class="add-link hide-from-toc">CBW40BELOW</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="ChannelBandwidth.CBW80">
+<td><h3 id="ChannelBandwidth.CBW80" class="add-link hide-from-toc">CBW80</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+        <tr id="ChannelBandwidth.CBW160">
+<td><h3 id="ChannelBandwidth.CBW160" class="add-link hide-from-toc">CBW160</h3></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr>
+        <tr id="ChannelBandwidth.CBW80P80">
+<td><h3 id="ChannelBandwidth.CBW80P80" class="add-link hide-from-toc">CBW80P80</h3></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr>
+</table>
 
 ### CipherSuiteType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CipherSuiteType data-text="CipherSuiteType"}
 Type: <code>uint32</code>
