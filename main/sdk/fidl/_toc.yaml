@@ -667,7 +667,7 @@ toc:
     version_added: "7"
   - title: fuchsia.ui.scenic
     path: /reference/fidl/fuchsia.ui.scenic
-    version_added: "7"
+    version_added: "HEAD"
   - title: fuchsia.ui.test.input
     path: /reference/fidl/fuchsia.ui.test.input
     version_added: "9"

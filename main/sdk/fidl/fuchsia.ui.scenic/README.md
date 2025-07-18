@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.ui.scenic
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 17</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 ## **PROTOCOLS**
@@ -569,6 +569,11 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </table>
 
 
+## Snapshot {#Snapshot}
+*Defined in [fuchsia.ui.scenic/snapshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/snapshot.fidl;l=10)*
+<p>Defines an interface to take view snapshots.</p>
+
+
 
 ## **STRUCTS**
 
@@ -761,8 +766,7 @@ Optional.</p>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#Command'>Command</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
-</td>
+            <td></td>
         </tr>
         <tr id="Command.input">
 <td><h3 id="Command.input" class="add-link hide-from-toc">4</h3></td>
@@ -770,8 +774,7 @@ Optional.</p>
             <td>
                 <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#Command'>Command</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
-</td>
+            <td></td>
         </tr>
 </table>
 
@@ -793,8 +796,7 @@ Optional.</p>
             <td>
                 <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#InputEvent'>InputEvent</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
-</td>
+            <td></td>
         </tr>
         <tr id="Event.unhandled">
 <td><h3 id="Event.unhandled" class="add-link hide-from-toc">3</h3></td>
