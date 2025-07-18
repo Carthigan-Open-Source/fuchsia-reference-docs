@@ -1999,16 +1999,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: ddk-metadata-test-driver
-  path: //src/devices/tests/ddk-metadata-test
-  short_description: Driver Framework metadata test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: ddk-topology-test-driver
   path: //src/devices/tests/ddk-topology-test
   short_description: Driver Framework topology test driver
