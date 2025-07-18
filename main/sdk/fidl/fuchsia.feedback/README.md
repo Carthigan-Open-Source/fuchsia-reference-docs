@@ -619,8 +619,17 @@ of its critical processes crashed.</p>
         <tr id="RebootReason.USER_REQUEST">
 <td><h3 id="RebootReason.USER_REQUEST" class="add-link hide-from-toc">USER_REQUEST</h3></td>
             <td><code>9</code></td>
-            <td><p>The device rebooted because a user of the device initiated the reboot. A user can be a
-human or a program that interacts with the device on behalf of a human, such as SL4F or RCS.</p>
+            <td><p>The device rebooted because the end user of the device initiated the reboot.</p>
+<p>DO NOT USE for any code path not directly related to an end user explicit reboot action.
+Use DEVELOPER_REQUEST below instead.</p>
+</td>
+        </tr>
+        <tr id="RebootReason.DEVELOPER_REQUEST">
+<td><h3 id="RebootReason.DEVELOPER_REQUEST" class="add-link hide-from-toc">DEVELOPER_REQUEST</h3></td>
+            <td><code>22</code></td>
+            <td><p>The device rebooted because a developer initiated the reboot, typically via a shell command
+or similar interface, including within an automated test.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
         <tr id="RebootReason.RETRY_SYSTEM_UPDATE">
