@@ -12644,7 +12644,7 @@ Additional formats for the platform:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product create [--platform <platform>] [--product <product>] [--board <board>] [--stage] [--out <out>] [product_board_combo]
+Usage:  ffx product create [--platform <platform>] [--product <product>] [--board <board>] [--version <version>] [--tuf-keys <tuf-keys>] [--stage] [--out <out>] [product_board_combo]
 
 ```
 
@@ -12654,6 +12654,8 @@ __Options__ | &nbsp;
 | <nobr>--platform</nobr> | the platform artifacts to use.
 | <nobr>--product</nobr> | the product config to use.
 | <nobr>--board</nobr> | the board config to use.
+| <nobr>--version</nobr> | the version of the product to use.
+| <nobr>--tuf-keys</nobr> | the tuf keys to use.
 | <nobr>--stage</nobr> | prepare the assembly inputs, but do not run assembly yet.
 | <nobr>--out</nobr> | the location to write the product bundle to.
 
