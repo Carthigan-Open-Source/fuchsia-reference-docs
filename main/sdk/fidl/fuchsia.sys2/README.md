@@ -620,38 +620,6 @@ children of unresolved children will not be.</p>
         </tr>
 </table>
 
-### GetManifest {#RealmQuery.GetManifest}
-
-<p>Prefer <code>GetResolvedDeclaration</code> if available for your target API level.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 22</span> <span class="fidl-attribute fidl-version">Deprecated: 12</span> <span class="fidl-attribute fidl-version">Added: 11</span></div>
-
-
-
-#### Request {#RealmQuery.GetManifest_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>moniker</code></td>
-            <td>
-                <code>string:4096</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#RealmQuery.GetManifest_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#RealmQuery_GetManifest_Result'>RealmQuery_GetManifest_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### GetResolvedDeclaration {#RealmQuery.GetResolvedDeclaration}
 
 <p>Gets the manifest of an instance identified by its moniker.</p>
@@ -1380,21 +1348,6 @@ is exited we expect the system will reboot.</p>
         </tr>
 </table>
 
-### RealmQuery_GetManifest_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RealmQuery_GetManifest_Response data-text="RealmQuery_GetManifest_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=258)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="RealmQuery_GetManifest_Response.iterator">
-            <td><code>iterator</code></td>
-            <td>
-                <code>client_end:<a class='link' href='#ManifestBytesIterator'>ManifestBytesIterator</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### RealmQuery_GetResolvedDeclaration_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RealmQuery_GetResolvedDeclaration_Response data-text="RealmQuery_GetResolvedDeclaration_Response"}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=249)*
 
@@ -1693,12 +1646,6 @@ Type: <code>uint32</code>
 <td><h3 id="CreateError.DYNAMIC_OFFERS_FORBIDDEN" class="add-link hide-from-toc">DYNAMIC_OFFERS_FORBIDDEN</h3></td>
             <td><code>8</code></td>
             <td></td>
-        </tr>
-        <tr id="CreateError.EAGER_STARTUP_FORBIDDEN">
-<td><h3 id="CreateError.EAGER_STARTUP_FORBIDDEN" class="add-link hide-from-toc">EAGER_STARTUP_FORBIDDEN</h3></td>
-            <td><code>9</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 19</span></div>
-</td>
         </tr>
         <tr id="CreateError.NUMBERED_HANDLES_FORBIDDEN">
 <td><h3 id="CreateError.NUMBERED_HANDLES_FORBIDDEN" class="add-link hide-from-toc">NUMBERED_HANDLES_FORBIDDEN</h3></td>
@@ -2975,28 +2922,6 @@ including the collection name if the component is a child.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#GetInstanceError'>GetInstanceError</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### RealmQuery_GetManifest_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RealmQuery_GetManifest_Result data-text="RealmQuery_GetManifest_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=258)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="RealmQuery_GetManifest_Result.response">
-<td><h3 id="RealmQuery_GetManifest_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#RealmQuery_GetManifest_Response'>RealmQuery_GetManifest_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="RealmQuery_GetManifest_Result.err">
-<td><h3 id="RealmQuery_GetManifest_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#GetDeclarationError'>GetDeclarationError</a></code>
             </td>
             <td></td>
         </tr>

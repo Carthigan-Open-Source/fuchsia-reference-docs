@@ -214,25 +214,6 @@ there is no guarantee that such logs will ever be printed).</p>
 in the system.</p>
 
 
-### RegisterInterest {#LogSettings.RegisterInterest}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 18</span> <span class="fidl-attribute fidl-version">Deprecated: 12</span></div>
-
-
-
-#### Request {#LogSettings.RegisterInterest_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>selectors</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#LogInterestSelector'>LogInterestSelector</a>&gt;:64</code>
-            </td>
-        </tr>
-</table>
-
-
 ### SetComponentInterest {#LogSettings.SetComponentInterest}
 
 <p>Requests a change in interest for the matched components.</p>

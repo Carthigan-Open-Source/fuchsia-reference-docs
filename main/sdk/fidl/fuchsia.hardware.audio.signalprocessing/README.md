@@ -570,15 +570,6 @@ Input below the level is unaffected, and peaks above the level are attenuated.</
             <td><p>Sample Rate Conversion.</p>
 </td>
         </tr>
-        <tr id="ElementType.ENDPOINT">
-<td><h3 id="ElementType.ENDPOINT" class="add-link hide-from-toc">ENDPOINT</h3></td>
-            <td><code>12</code></td>
-            <td><p>The start/end of a pipeline.</p>
-<h1>Deprecation</h1>
-<p>Use <code>RING_BUFFER</code> or <code>DAI_INTERCONNECT</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
-</td>
-        </tr>
         <tr id="ElementType.RING_BUFFER">
 <td><h3 id="ElementType.RING_BUFFER" class="add-link hide-from-toc">RING_BUFFER</h3></td>
             <td><code>13</code></td>
@@ -593,34 +584,6 @@ This is the first of two types of elements that can start/end processing pipelin
             <td><p>Digital Audio Interface Interconnect.
 This is the second of two types of elements that can start/end processing pipelines.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
-</td>
-        </tr>
-</table>
-
-### EndpointType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EndpointType data-text="EndpointType"}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl;l=39)*
-<p>Endpoint types.</p>
-<h1>Deprecation</h1>
-<p>Use <code>ElementType</code> <code>RING_BUFFER</code> or <code>DAI_INTERCONNECT</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="EndpointType.RING_BUFFER">
-<td><h3 id="EndpointType.RING_BUFFER" class="add-link hide-from-toc">RING_BUFFER</h3></td>
-            <td><code>1</code></td>
-            <td><p>The endpoint represents a ring buffer.
-A ring buffer processing element's id allows for multi-ring buffer topologies to
-be supported by a driver providing the fuchsia.hardware.audio/Composite API.</p>
-</td>
-        </tr>
-        <tr id="EndpointType.DAI_INTERCONNECT">
-<td><h3 id="EndpointType.DAI_INTERCONNECT" class="add-link hide-from-toc">DAI_INTERCONNECT</h3></td>
-            <td><code>2</code></td>
-            <td><p>The endpoint represents a Digital Audio Interface Interconnect,
-e.g. connecting an SoC audio subsystem to a DAC + amplifier hardware codec.</p>
 </td>
         </tr>
 </table>
@@ -1152,18 +1115,6 @@ Invalid if specified for elements of type AUTOMATIC_GAIN_CONTROL, AUTOMATIC_GAIN
 CONNECTION_POINT, DELAY, MUTE, RING_BUFFER or SAMPLE_RATE_CONVERSION.</p>
 </td>
         </tr>
-        <tr id="Element.can_disable">
-<td><h3 id="Element.can_disable" class="add-link hide-from-toc">4</h3></td>
-            <td><code>can_disable</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Can the processing element be disabled via <code>SetElementState</code>.</p>
-<h1>Deprecation</h1>
-<p>Use <code>can_bypass</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
-</td>
-        </tr>
         <tr id="Element.description">
 <td><h3 id="Element.description" class="add-link hide-from-toc">5</h3></td>
             <td><code>description</code></td>
@@ -1224,30 +1175,6 @@ to be re-started without also providing additional superceding state information
 <p>Required for DAI_INTERCONNECT, DYNAMICS, EQUALIZER, GAIN and VENDOR_SPECIFIC elements.
 Invalid if specified for elements of type AUTOMATIC_GAIN_CONTROL, AUTOMATIC_GAIN_LIMITER,
 CONNECTION_POINT, DELAY, MUTE, RING_BUFFER or SAMPLE_RATE_CONVERSION.</p>
-</td>
-        </tr>
-        <tr id="ElementState.enabled">
-<td><h3 id="ElementState.enabled" class="add-link hide-from-toc">2</h3></td>
-            <td><code>enabled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Enable/disable state for the processing element.</p>
-<h1>Deprecation</h1>
-<p>Use <code>bypassed</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
-</td>
-        </tr>
-        <tr id="ElementState.latency">
-<td><h3 id="ElementState.latency" class="add-link hide-from-toc">3</h3></td>
-            <td><code>latency</code></td>
-            <td>
-                <code><a class='link' href='#Latency'>Latency</a></code>
-            </td>
-            <td><p>How much latency this element adds, if enabled.</p>
-<h1>Deprecation</h1>
-<p>Use <code>processing_delay</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
 </td>
         </tr>
         <tr id="ElementState.vendor_specific_data">
@@ -1345,62 +1272,6 @@ added by the temporary buffering needed to copy data in and out of a ring buffer
 is contained in the <code>RingBufferProperties</code> field <code>driver_transfer_bytes</code>.</p>
 <p>Optional. If specified, must be non-negative.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
-</td>
-        </tr>
-</table>
-
-### Endpoint  {#Endpoint data-text="Endpoint"}
-
-
-*Defined in [fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl;l=56)*
-<p>Parameters for an <code>Element</code> with <code>type</code> equal to <code>ENDPOINT</code>.</p>
-<h1>Deprecation</h1>
-<p>Use <code>DaiInterconnect</code> and <code>ElementType</code> <code>DAI_INTERCONNECT</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="Endpoint.type">
-<td><h3 id="Endpoint.type" class="add-link hide-from-toc">1</h3></td>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#EndpointType'>EndpointType</a></code>
-            </td>
-            <td><p>Specifies what the endpoint represents.</p>
-<p>Required.</p>
-</td>
-        </tr>
-        <tr id="Endpoint.plug_detect_capabilities">
-<td><h3 id="Endpoint.plug_detect_capabilities" class="add-link hide-from-toc">2</h3></td>
-            <td><code>plug_detect_capabilities</code></td>
-            <td>
-                <code><a class='link' href='#PlugDetectCapabilities'>PlugDetectCapabilities</a></code>
-            </td>
-            <td><p>Plug Detect Capabilities.
-Required.</p>
-</td>
-        </tr>
-</table>
-
-### EndpointElementState  {#EndpointElementState data-text="EndpointElementState"}
-
-
-*Defined in [fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dai_interconnect.fidl;l=73)*
-<p>State for an <code>Element</code> with <code>type</code> equal to <code>ENDPOINT</code>.</p>
-<h1>Deprecation</h1>
-<p>Use <code>DaiInterconnectElementState</code> and <code>ElementType</code> <code>DAI_INTERCONNECT</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="EndpointElementState.plug_state">
-<td><h3 id="EndpointElementState.plug_state" class="add-link hide-from-toc">1</h3></td>
-            <td><code>plug_state</code></td>
-            <td>
-                <code><a class='link' href='#PlugState'>PlugState</a></code>
-            </td>
-            <td><p>If included the plug detect state for this endpoint.</p>
-<p>Required for servers.</p>
 </td>
         </tr>
 </table>
@@ -1621,18 +1492,6 @@ its enclosing equalizer processing element must be both started and not bypassed
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="EqualizerElementState.bands_state">
-<td><h3 id="EqualizerElementState.bands_state" class="add-link hide-from-toc">1</h3></td>
-            <td><code>bands_state</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#EqualizerBandState'>EqualizerBandState</a>&gt;:64</code>
-            </td>
-            <td><p>The states of the bands in this equalizer processing element.</p>
-<h1>Deprecation</h1>
-<p>Use <code>band_states</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
-</td>
-        </tr>
         <tr id="EqualizerElementState.band_states">
 <td><h3 id="EqualizerElementState.band_states" class="add-link hide-from-toc">2</h3></td>
             <td><code>band_states</code></td>
@@ -1906,33 +1765,6 @@ any EdgeList entry as a <code>processing_element_id_to</code> (and vice versa).<
 
 ## **UNIONS**
 
-### Latency [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Latency data-text="Latency"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=105)*
-<h1>Deprecation</h1>
-<p>Use <code>processing_delay</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Latency.latency_time">
-<td><h3 id="Latency.latency_time" class="add-link hide-from-toc">1</h3></td>
-            <td><code>latency_time</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
-            </td>
-            <td><p>Latency added to the pipeline as a zx.Duration.</p>
-</td>
-        </tr>
-        <tr id="Latency.latency_frames">
-<td><h3 id="Latency.latency_frames" class="add-link hide-from-toc">2</h3></td>
-            <td><code>latency_frames</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Latency added to the pipeline as a number of frames.</p>
-</td>
-        </tr>
-</table>
-
 ### Reader_GetElements_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reader_GetElements_Result data-text="Reader_GetElements_Result"}
 *Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=487)*
 <table>
@@ -2123,15 +1955,6 @@ union. This type-specific variant must match the <code>ElementType</code> entry 
             </td>
             <td></td>
         </tr>
-        <tr id="TypeSpecificElement.endpoint">
-<td><h3 id="TypeSpecificElement.endpoint" class="add-link hide-from-toc">5</h3></td>
-            <td><code>endpoint</code></td>
-            <td>
-                <code><a class='link' href='#Endpoint'>Endpoint</a></code>
-            </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
-</td>
-        </tr>
         <tr id="TypeSpecificElement.dai_interconnect">
 <td><h3 id="TypeSpecificElement.dai_interconnect" class="add-link hide-from-toc">6</h3></td>
             <td><code>dai_interconnect</code></td>
@@ -2182,15 +2005,6 @@ union. This type-specific variant must match the <code>ElementType</code> entry 
                 <code><a class='link' href='#DynamicsElementState'>DynamicsElementState</a></code>
             </td>
             <td></td>
-        </tr>
-        <tr id="TypeSpecificElementState.endpoint">
-<td><h3 id="TypeSpecificElementState.endpoint" class="add-link hide-from-toc">5</h3></td>
-            <td><code>endpoint</code></td>
-            <td>
-                <code><a class='link' href='#EndpointElementState'>EndpointElementState</a></code>
-            </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 20</span></div>
-</td>
         </tr>
         <tr id="TypeSpecificElementState.dai_interconnect">
 <td><h3 id="TypeSpecificElementState.dai_interconnect" class="add-link hide-from-toc">6</h3></td>

@@ -989,49 +989,6 @@ every instantiation of the identified port.</p>
 
 ## **ENUMS**
 
-### DeviceClass [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceClass data-text="DeviceClass"}
-Type: <code>uint16</code>
-
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=39)*
-<p>Network device class.</p>
-<h1>Deprecation</h1>
-<p>Replaced by <code>PortClass</code>. Scheduled for removal in 2025.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 23</span> <span class="fidl-attribute fidl-version">Deprecated: 22</span></div>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="DeviceClass.VIRTUAL">
-<td><h3 id="DeviceClass.VIRTUAL" class="add-link hide-from-toc">VIRTUAL</h3></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr>
-        <tr id="DeviceClass.ETHERNET">
-<td><h3 id="DeviceClass.ETHERNET" class="add-link hide-from-toc">ETHERNET</h3></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr>
-        <tr id="DeviceClass.WLAN">
-<td><h3 id="DeviceClass.WLAN" class="add-link hide-from-toc">WLAN</h3></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr>
-        <tr id="DeviceClass.PPP">
-<td><h3 id="DeviceClass.PPP" class="add-link hide-from-toc">PPP</h3></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr>
-        <tr id="DeviceClass.BRIDGE">
-<td><h3 id="DeviceClass.BRIDGE" class="add-link hide-from-toc">BRIDGE</h3></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr>
-        <tr id="DeviceClass.WLAN_AP">
-<td><h3 id="DeviceClass.WLAN_AP" class="add-link hide-from-toc">WLAN_AP</h3></td>
-            <td><code>5</code></td>
-            <td></td>
-        </tr>
-</table>
-
 ### FrameType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FrameType data-text="FrameType"}
 Type: <code>uint8</code>
 

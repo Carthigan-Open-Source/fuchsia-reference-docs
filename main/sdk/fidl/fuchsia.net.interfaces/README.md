@@ -237,18 +237,6 @@ the same <code>Address.addr</code> value.</p>
             <td><p>The device is enabled and its physical state is online.</p>
 </td>
         </tr>
-        <tr id="Properties.device_class">
-<td><h3 id="Properties.device_class" class="add-link hide-from-toc">4</h3></td>
-            <td><code>device_class</code></td>
-            <td>
-                <code><a class='link' href='#DeviceClass'>DeviceClass</a></code>
-            </td>
-            <td><p>The device class of the interface. Immutable.</p>
-<h1>Deprecation</h1>
-<p>Replaced by <code>port_class</code>. Scheduled for removal in 2025.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 23</span> <span class="fidl-attribute fidl-version">Deprecated: 22</span></div>
-</td>
-        </tr>
         <tr id="Properties.has_default_ipv4_route">
 <td><h3 id="Properties.has_default_ipv4_route" class="add-link hide-from-toc">5</h3></td>
             <td><code>has_default_ipv4_route</code></td>
@@ -323,29 +311,6 @@ all addresses are returned.</p>
 
 
 ## **UNIONS**
-
-### DeviceClass [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DeviceClass data-text="DeviceClass"}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=135)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="DeviceClass.loopback">
-<td><h3 id="DeviceClass.loopback" class="add-link hide-from-toc">1</h3></td>
-            <td><code>loopback</code></td>
-            <td>
-                <code><a class='link' href='#Empty'>Empty</a></code>
-            </td>
-            <td><p>The interface is loopback.</p>
-</td>
-        </tr>
-        <tr id="DeviceClass.device">
-<td><h3 id="DeviceClass.device" class="add-link hide-from-toc">2</h3></td>
-            <td><code>device</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#DeviceClass'>DeviceClass</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
 
 ### Event [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Event data-text="Event"}
 *Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=223)*

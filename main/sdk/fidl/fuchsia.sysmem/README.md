@@ -491,35 +491,6 @@ doesn't trigger or propagate failure.</p>
 &lt;EMPTY&gt;
 
 
-### GetAuxBuffers {#BufferCollection.GetAuxBuffers}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 23</span> <span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-
-
-
-#### Request {#BufferCollection.GetAuxBuffers_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#BufferCollection.GetAuxBuffers_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>buffer_collection_info_aux_buffers</code></td>
-            <td>
-                <code><a class='link' href='#BufferCollectionInfo_2'>BufferCollectionInfo_2</a></code>
-            </td>
-        </tr>
-</table>
-
 ### GetNodeRef {#BufferCollection.GetNodeRef}
 
 <p>This gets an event handle that can be used as a parameter to
@@ -693,25 +664,6 @@ buffer_index.</p>
             <td><code>constraints</code></td>
             <td>
                 <code><a class='link' href='#BufferCollectionConstraints'>BufferCollectionConstraints</a></code>
-            </td>
-        </tr>
-</table>
-
-
-### SetConstraintsAuxBuffers {#BufferCollection.SetConstraintsAuxBuffers}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 23</span> <span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-
-
-
-#### Request {#BufferCollection.SetConstraintsAuxBuffers_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>constraints</code></td>
-            <td>
-                <code><a class='link' href='#BufferCollectionConstraintsAuxBuffers'>BufferCollectionConstraintsAuxBuffers</a></code>
             </td>
         </tr>
 </table>
@@ -2843,47 +2795,6 @@ BufferCollectionConstraints) are retained.</p>
                 <code>array&lt;<a class='link' href='#ImageFormatConstraints'>ImageFormatConstraints</a>,&nbsp;32&gt;</code>
             </td>
             <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### BufferCollectionConstraintsAuxBuffers  {#BufferCollectionConstraintsAuxBuffers data-text="BufferCollectionConstraintsAuxBuffers"}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=119)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 23</span> <span class="fidl-attribute fidl-version">Deprecated: 9</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="BufferCollectionConstraintsAuxBuffers.need_clear_aux_buffers_for_secure">
-            <td><code>need_clear_aux_buffers_for_secure</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>If true, a secure heap may only be selected if all participants with
-BufferMemoryConstraints specify allow_clear_aux_buffers_for_secure.  If
-&quot;need&quot; is true, &quot;allow&quot; must also be true.</p>
-<p>If false, the participant can still work, potentially even with secure
-memory (depending on supported heaps), without clear aux buffers.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="BufferCollectionConstraintsAuxBuffers.allow_clear_aux_buffers_for_secure">
-            <td><code>allow_clear_aux_buffers_for_secure</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>If true, the participant will use clear aux buffers, if they are
-allocated, as appropriate to the participant's role.  If the participant
-is a producer, then the participant producer will populate the clear aux
-buffers with the clear (not-encrypted, not-DRM-protected) bytes, and
-fill protected bytes with data that does not emulate start codes, such
-as 0xFF.</p>
-<p>If BufferCollectionConstraintsAuxBuffers is never sent by a
-participant, then &quot;allow&quot; is true iff the participant specifies usage
-which is read only.</p>
-<p>If unspecified by a participant with write usage, or false, the
-buffer collection won't be able to allocate if any participant specifies
-need_clear_aux_buffers_for_secure true.</p>
-</td>
             <td>No default</td>
         </tr>
 </table>
