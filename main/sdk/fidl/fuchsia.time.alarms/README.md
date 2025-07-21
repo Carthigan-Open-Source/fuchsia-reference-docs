@@ -20,7 +20,7 @@ must be supported by the platform to obtain the wake behavior.</li>
 ## **PROTOCOLS**
 
 ## Notifier {#Notifier}
-*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=150)*
+*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=151)*
 <p>[Notifier] is used to notify when a wake alarm fires.</p>
 <p>A client-end channel of this protocol will be provided to the implementor of
 [WakeAlarms.Set].</p>
@@ -284,7 +284,7 @@ before the system may suspend again.</p>
 ### WakeAlarmsError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WakeAlarmsError data-text="WakeAlarmsError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=187)*
+*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=188)*
 <p>WakeAlarmsError describes the error code that can be returned from wake
 alarm API calls.</p>
 
@@ -320,7 +320,7 @@ server end of the connection has a bug that must be fixed.</p>
 ## **UNIONS**
 
 ### SetMode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SetMode data-text="SetMode"}
-*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=173)*
+*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=174)*
 <p>A mode of notification for when an alarm has been scheduled.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
