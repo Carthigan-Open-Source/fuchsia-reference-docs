@@ -27,7 +27,7 @@ in Inspect output associate well with their meaning.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="ACTIVE_EPOLLS_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=185">ACTIVE_EPOLLS_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=188">ACTIVE_EPOLLS_COUNT</a></td>
                     <td><code>active_epolls_count</code></td>
                     <td><code>String</code></td>
             <td><p>The number of current active epolls, recorded when epolls become
@@ -36,7 +36,7 @@ because there were active epolls.</p>
 </td>
         </tr>
         <tr id="ACTIVE_WAKE_LOCK_NAMES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=175">ACTIVE_WAKE_LOCK_NAMES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=178">ACTIVE_WAKE_LOCK_NAMES</a></td>
                     <td><code>active_wake_lock_names</code></td>
                     <td><code>String</code></td>
             <td><p>The name of current active wake locks, recorded when wake locks
@@ -44,8 +44,31 @@ become active and if we attempted to suspend, but failed because
 there were active wake locks.</p>
 </td>
         </tr>
+        <tr id="BOOT_MONO_DIFF">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=198">BOOT_MONO_DIFF</a></td>
+                    <td><code>boot_monotonic_difference_ns</code></td>
+                    <td><code>String</code></td>
+            <td><p>The delta between the boot and monotonic clocks after resuming from
+suspend, in nanoseconds.
+Formula: mono_time_ns = boot_time_ns - boot_monotonic_difference_ns</p>
+</td>
+        </tr>
+        <tr id="BOOT_TIME">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=193">BOOT_TIME</a></td>
+                    <td><code>boot_time_ns</code></td>
+                    <td><code>String</code></td>
+            <td><p>The boot time captured after resuming from suspend, in nanoseconds.</p>
+</td>
+        </tr>
+        <tr id="BOOT_TO_MONO_NODE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=27">BOOT_TO_MONO_NODE</a></td>
+                    <td><code>boot_to_monotonic_timeline</code></td>
+                    <td><code>String</code></td>
+            <td><p>Label of an inspect node tracking boot vs monotonic timestamps.</p>
+</td>
+        </tr>
         <tr id="INACTIVE_WAKE_LOCK_NAMES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=180">INACTIVE_WAKE_LOCK_NAMES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=183">INACTIVE_WAKE_LOCK_NAMES</a></td>
                     <td><code>inactive_wake_lock_names</code></td>
                     <td><code>String</code></td>
             <td><p>The name of current inactive wake locks, recorded when wake locks
@@ -54,7 +77,7 @@ because there were active wake locks.</p>
 </td>
         </tr>
         <tr id="RESUME_CALLBACK_PHASE_END_AT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=168">RESUME_CALLBACK_PHASE_END_AT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=171">RESUME_CALLBACK_PHASE_END_AT</a></td>
                     <td><code>resume_callbacks_ended_at_ns</code></td>
                     <td><code>String</code></td>
             <td><p>Timestamp in nanos, for the end of resume callback processing.
@@ -63,7 +86,7 @@ Event is recorded in SUSPEND_EVENTS_NODE.</p>
 </td>
         </tr>
         <tr id="RESUME_CALLBACK_PHASE_START_AT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=163">RESUME_CALLBACK_PHASE_START_AT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=166">RESUME_CALLBACK_PHASE_START_AT</a></td>
                     <td><code>resume_callbacks_started_at_ns</code></td>
                     <td><code>String</code></td>
             <td><p>Timestamp in nanos, for the start of resume callback processing.
@@ -72,14 +95,14 @@ Event is recorded in SUSPEND_EVENTS_NODE.</p>
 </td>
         </tr>
         <tr id="SUSPEND_ATTEMPTED_AT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=61">SUSPEND_ATTEMPTED_AT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=64">SUSPEND_ATTEMPTED_AT</a></td>
                     <td><code>attempted_at_ns</code></td>
                     <td><code>String</code></td>
             <td><p>Timestamp in nanos at which suspend was attempted.</p>
 </td>
         </tr>
         <tr id="SUSPEND_ATTEMPT_BLOCKED_AT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=72">SUSPEND_ATTEMPT_BLOCKED_AT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=75">SUSPEND_ATTEMPT_BLOCKED_AT</a></td>
                     <td><code>attempt_blocked_at_ns</code></td>
                     <td><code>String</code></td>
             <td><p>Timestamp in nanos for when a suspend attempt was blocked internally.
@@ -88,7 +111,7 @@ blockers have been dropped.</p>
 </td>
         </tr>
         <tr id="SUSPEND_BLOCKER_ACQUIRED_AT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=34">SUSPEND_BLOCKER_ACQUIRED_AT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=37">SUSPEND_BLOCKER_ACQUIRED_AT</a></td>
                     <td><code>suspend_blocker_acquired_at_ns</code></td>
                     <td><code>String</code></td>
             <td><p>Timestamp in nanos for when at least one suspend blocker is acquired.
@@ -100,14 +123,14 @@ pending.</p>
 </td>
         </tr>
         <tr id="SUSPEND_BLOCKER_DROPPED_AT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=37">SUSPEND_BLOCKER_DROPPED_AT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=40">SUSPEND_BLOCKER_DROPPED_AT</a></td>
                     <td><code>suspend_blocker_dropped_at_ns</code></td>
                     <td><code>String</code></td>
             <td><p>Timestamp in nanos for when the last suspend blocker is dropped.</p>
 </td>
         </tr>
         <tr id="SUSPEND_CALLBACK_PHASE_END_AT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=158">SUSPEND_CALLBACK_PHASE_END_AT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=161">SUSPEND_CALLBACK_PHASE_END_AT</a></td>
                     <td><code>suspend_callbacks_ended_at_ns</code></td>
                     <td><code>String</code></td>
             <td><p>Timestamp in nanos, for the end of suspend callback processing.
@@ -116,7 +139,7 @@ Event is recorded in SUSPEND_EVENTS_NODE.</p>
 </td>
         </tr>
         <tr id="SUSPEND_CALLBACK_PHASE_START_AT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=153">SUSPEND_CALLBACK_PHASE_START_AT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=156">SUSPEND_CALLBACK_PHASE_START_AT</a></td>
                     <td><code>suspend_callbacks_started_at_ns</code></td>
                     <td><code>String</code></td>
             <td><p>Timestamp in nanos, for the start of suspend callback processing.
@@ -125,7 +148,7 @@ Event is recorded in SUSPEND_EVENTS_NODE.</p>
 </td>
         </tr>
         <tr id="SUSPEND_CUMULATIVE_DURATION">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=78">SUSPEND_CUMULATIVE_DURATION</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=81">SUSPEND_CUMULATIVE_DURATION</a></td>
                     <td><code>total_time_in_suspend_ns</code></td>
                     <td><code>String</code></td>
             <td><p>The total cumulative duration of time spent in suspend since boot.</p>
@@ -139,21 +162,21 @@ Event is recorded in SUSPEND_EVENTS_NODE.</p>
 </td>
         </tr>
         <tr id="SUSPEND_FAILED_AT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=67">SUSPEND_FAILED_AT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=70">SUSPEND_FAILED_AT</a></td>
                     <td><code>failed_at_ns</code></td>
                     <td><code>String</code></td>
             <td><p>Timestamp in nanos for resume, after an unsuccessful suspend.</p>
 </td>
         </tr>
         <tr id="SUSPEND_FAIL_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=101">SUSPEND_FAIL_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=104">SUSPEND_FAIL_COUNT</a></td>
                     <td><code>fail_count</code></td>
                     <td><code>String</code></td>
             <td><p>The number of failed suspends.</p>
 </td>
         </tr>
         <tr id="SUSPEND_LAST_DURATION">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=85">SUSPEND_LAST_DURATION</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=88">SUSPEND_LAST_DURATION</a></td>
                     <td><code>last_time_in_suspend_operations</code></td>
                     <td><code>String</code></td>
             <td><p>The duration of time last spent in operations leading to suspend,
@@ -163,21 +186,21 @@ with the conventions above.</p>
 </td>
         </tr>
         <tr id="SUSPEND_LAST_FAILED_ERROR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=93">SUSPEND_LAST_FAILED_ERROR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=96">SUSPEND_LAST_FAILED_ERROR</a></td>
                     <td><code>last_failed_error</code></td>
                     <td><code>String</code></td>
             <td><p>The error code related to the last suspend operation.</p>
 </td>
         </tr>
         <tr id="SUSPEND_LAST_TIMESTAMP">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=75">SUSPEND_LAST_TIMESTAMP</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=78">SUSPEND_LAST_TIMESTAMP</a></td>
                     <td><code>last_time_in_suspend_ns</code></td>
                     <td><code>String</code></td>
             <td><p>The duration of time last spent in suspend.</p>
 </td>
         </tr>
         <tr id="SUSPEND_LOCK_ACQUIRED_AT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=54">SUSPEND_LOCK_ACQUIRED_AT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=57">SUSPEND_LOCK_ACQUIRED_AT</a></td>
                     <td><code>suspend_lock_acquired_at_ns</code></td>
                     <td><code>String</code></td>
             <td><p>Timestamp in nanos for when suspend requests will be blocked because a
@@ -186,7 +209,7 @@ suspend HAL is made.</p>
 </td>
         </tr>
         <tr id="SUSPEND_LOCK_DROPPED_AT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=58">SUSPEND_LOCK_DROPPED_AT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=61">SUSPEND_LOCK_DROPPED_AT</a></td>
                     <td><code>suspend_lock_dropped_at_ns</code></td>
                     <td><code>String</code></td>
             <td><p>Timestamp in nanos for when a suspend lock is dropped. This event occurs
@@ -194,14 +217,14 @@ after a response from the suspend HAL is received and handled by SAG.</p>
 </td>
         </tr>
         <tr id="SUSPEND_REQUESTED_STATE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=88">SUSPEND_REQUESTED_STATE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=91">SUSPEND_REQUESTED_STATE</a></td>
                     <td><code>requested_power_state</code></td>
                     <td><code>String</code></td>
             <td><p>The requested future system state.</p>
 </td>
         </tr>
         <tr id="SUSPEND_RESUMED_AT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=64">SUSPEND_RESUMED_AT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=67">SUSPEND_RESUMED_AT</a></td>
                     <td><code>resumed_at_ns</code></td>
                     <td><code>String</code></td>
             <td><p>Timestamp in nanos for resume, after a successful suspend.</p>
@@ -215,14 +238,14 @@ after a response from the suspend HAL is received and handled by SAG.</p>
 </td>
         </tr>
         <tr id="SUSPEND_SUCCESS_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=98">SUSPEND_SUCCESS_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=101">SUSPEND_SUCCESS_COUNT</a></td>
                     <td><code>success_count</code></td>
                     <td><code>String</code></td>
             <td><p>The number of successful suspends.</p>
 </td>
         </tr>
         <tr id="WAKE_LEASES_NODE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=109">WAKE_LEASES_NODE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=112">WAKE_LEASES_NODE</a></td>
                     <td><code>wake_leases</code></td>
                     <td><code>String</code></td>
             <td><p>The current state of wake leases, as tracked by SAG.
@@ -230,28 +253,28 @@ The wake lease event history is tracked separately in SUSPEND_EVENTS_NODE.</p>
 </td>
         </tr>
         <tr id="WAKE_LEASE_CREATED_AT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=40">WAKE_LEASE_CREATED_AT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=43">WAKE_LEASE_CREATED_AT</a></td>
                     <td><code>wake_lease_created_at_ns</code></td>
                     <td><code>String</code></td>
             <td><p>Timestamp in nanos for when a wake lease was created.</p>
 </td>
         </tr>
         <tr id="WAKE_LEASE_DROPPED_AT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=49">WAKE_LEASE_DROPPED_AT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=52">WAKE_LEASE_DROPPED_AT</a></td>
                     <td><code>wake_lease_dropped_at_ns</code></td>
                     <td><code>String</code></td>
             <td><p>Timestamp in nanos for a wake lease is dropped.</p>
 </td>
         </tr>
         <tr id="WAKE_LEASE_ITEM_CLIENT_TOKEN_KOID">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=128">WAKE_LEASE_ITEM_CLIENT_TOKEN_KOID</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=131">WAKE_LEASE_ITEM_CLIENT_TOKEN_KOID</a></td>
                     <td><code>wake_lease_client_token_koid</code></td>
                     <td><code>String</code></td>
             <td><p>The kernel object ID of the token vended to the client.</p>
 </td>
         </tr>
         <tr id="WAKE_LEASE_ITEM_ERROR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=146">WAKE_LEASE_ITEM_ERROR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=149">WAKE_LEASE_ITEM_ERROR</a></td>
                     <td><code>error</code></td>
                     <td><code>String</code></td>
             <td><p>The error message. For example, if the underlying power broker lease failed
@@ -259,28 +282,28 @@ to be satisfied.</p>
 </td>
         </tr>
         <tr id="WAKE_LEASE_ITEM_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=112">WAKE_LEASE_ITEM_NAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=115">WAKE_LEASE_ITEM_NAME</a></td>
                     <td><code>wake_lease_name</code></td>
                     <td><code>String</code></td>
             <td><p>The name of the wake lease as requested by the client.</p>
 </td>
         </tr>
         <tr id="WAKE_LEASE_ITEM_NODE_CREATED_AT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=115">WAKE_LEASE_ITEM_NODE_CREATED_AT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=118">WAKE_LEASE_ITEM_NODE_CREATED_AT</a></td>
                     <td><code>wake_lease_created_at</code></td>
                     <td><code>String</code></td>
             <td><p>The time since boot when the wake lease was created in nanoseconds.</p>
 </td>
         </tr>
         <tr id="WAKE_LEASE_ITEM_STATUS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=131">WAKE_LEASE_ITEM_STATUS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=134">WAKE_LEASE_ITEM_STATUS</a></td>
                     <td><code>wake_lease_status</code></td>
                     <td><code>String</code></td>
             <td><p>The status of the wake lease.</p>
 </td>
         </tr>
         <tr id="WAKE_LEASE_ITEM_STATUS_AWAITING_SATISFACTION">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=135">WAKE_LEASE_ITEM_STATUS_AWAITING_SATISFACTION</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=138">WAKE_LEASE_ITEM_STATUS_AWAITING_SATISFACTION</a></td>
                     <td><code>pending</code></td>
                     <td><code>String</code></td>
             <td><p>Lease requested in power broker is awaiting satisfaction in the power
@@ -288,14 +311,14 @@ topology.</p>
 </td>
         </tr>
         <tr id="WAKE_LEASE_ITEM_STATUS_FAILED_SATISFACTION">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=142">WAKE_LEASE_ITEM_STATUS_FAILED_SATISFACTION</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=145">WAKE_LEASE_ITEM_STATUS_FAILED_SATISFACTION</a></td>
                     <td><code>failed</code></td>
                     <td><code>String</code></td>
             <td><p>Lease requested in power broker failed to be satisfied.</p>
 </td>
         </tr>
         <tr id="WAKE_LEASE_ITEM_STATUS_SATISFIED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=139">WAKE_LEASE_ITEM_STATUS_SATISFIED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=142">WAKE_LEASE_ITEM_STATUS_SATISFIED</a></td>
                     <td><code>satisfied</code></td>
                     <td><code>String</code></td>
             <td><p>Lease requested in power broker is satisfied by the current state of the
@@ -303,14 +326,14 @@ power topology.</p>
 </td>
         </tr>
         <tr id="WAKE_LEASE_ITEM_TYPE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=118">WAKE_LEASE_ITEM_TYPE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=121">WAKE_LEASE_ITEM_TYPE</a></td>
                     <td><code>wake_lease_type</code></td>
                     <td><code>String</code></td>
             <td><p>The type of wake lease.</p>
 </td>
         </tr>
         <tr id="WAKE_LEASE_ITEM_TYPE_APPLICATION_ACTIVITY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=125">WAKE_LEASE_ITEM_TYPE_APPLICATION_ACTIVITY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=128">WAKE_LEASE_ITEM_TYPE_APPLICATION_ACTIVITY</a></td>
                     <td><code>application_activity</code></td>
                     <td><code>String</code></td>
             <td><p>Lease that blocks the system from dropping below the Application Activity
@@ -318,21 +341,21 @@ power topology.</p>
 </td>
         </tr>
         <tr id="WAKE_LEASE_ITEM_TYPE_WAKE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=121">WAKE_LEASE_ITEM_TYPE_WAKE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=124">WAKE_LEASE_ITEM_TYPE_WAKE</a></td>
                     <td><code>wake</code></td>
                     <td><code>String</code></td>
             <td><p>Lease that blocks suspension of the hardware platform.</p>
 </td>
         </tr>
         <tr id="WAKE_LEASE_SATISFACTION_FAILED_AT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=43">WAKE_LEASE_SATISFACTION_FAILED_AT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=46">WAKE_LEASE_SATISFACTION_FAILED_AT</a></td>
                     <td><code>wake_lease_satisfaction_failed_at_ns</code></td>
                     <td><code>String</code></td>
             <td><p>Timestamp in nanos for when a wake lease failed to be satisfied by power broker.</p>
 </td>
         </tr>
         <tr id="WAKE_LEASE_SATISFIED_AT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=46">WAKE_LEASE_SATISFIED_AT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=49">WAKE_LEASE_SATISFIED_AT</a></td>
                     <td><code>wake_lease_satisfied_at_ns</code></td>
                     <td><code>String</code></td>
             <td><p>Timestamp in nanos for when a wake lease is satisfaction with power broker.</p>
