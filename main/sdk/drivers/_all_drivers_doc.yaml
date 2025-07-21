@@ -3496,10 +3496,10 @@ drivers_documentation:
   families: []
   manufacturer: Texas Instruments
   models:
-  - Lp8556
+  - TiLp8556
   name: ti-lp8556
   path: //src/ui/backlight/drivers/ti-lp8556
-  short_description: Texas Instruments Lp8556 backlight driver
+  short_description: Texas Instruments TiLp8556 backlight driver
   supported_system_configurations: []
 - areas:
   - Display
