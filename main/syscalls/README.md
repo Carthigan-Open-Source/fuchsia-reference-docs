@@ -5,6 +5,7 @@
 
 ## Handles
 
+* [handle_check_valid](handle_check_valid.md) - Checks a handle's validity.
 * [handle_close](handle_close.md) - Close a handle.
 * [handle_close_many](handle_close_many.md) - Close a number of handles.
 * [handle_duplicate](handle_duplicate.md) - Duplicate a handle.

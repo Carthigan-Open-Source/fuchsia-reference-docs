@@ -11,6 +11,8 @@ toc:
   path: /reference/syscalls/README.md
 - title: "Handles"
   section:
+  - title: "zx_handle_check_valid"
+    path: /reference/syscalls/handle_check_valid.md
   - title: "zx_handle_close"
     path: /reference/syscalls/handle_close.md
   - title: "zx_handle_close_many"
