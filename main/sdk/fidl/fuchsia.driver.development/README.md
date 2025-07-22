@@ -160,7 +160,7 @@ This interface should only be used for development and disabled in release build
 
 <p>Attempts to bind all unbound nodes in the topology.
 Returns new successful binds.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 28</span></div>
 
 
 
@@ -185,7 +185,7 @@ Returns new successful binds.</p>
 
 <p>Attempts to bind all unbound nodes in the topology.
 Returns new successful binds.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 
 
@@ -1384,7 +1384,7 @@ it is a colocated parent.</p>
                     <code>10</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 28</span></div>
 </td>
         </tr>
         <tr id="BINDING_RESULT_MAX_2">
@@ -1393,7 +1393,7 @@ it is a colocated parent.</p>
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 </td>
         </tr>
         <tr id="HASH_LENGTH">

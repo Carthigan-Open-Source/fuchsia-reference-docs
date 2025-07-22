@@ -526,7 +526,7 @@ should generally filter results by at least one of <code>filter.service_uuids</c
 
 <p>Synchronize to a periodic advertising train. Reports will be delivered via the
 <code>PeriodicAdvertisingSync</code> protocol.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 
 
@@ -765,7 +765,7 @@ values, connection_stream will be closed with a ZX_ERR_INVALID_ARGS epitaph.</p>
 
 <p>Accept the next Periodic Advertising Sync Transfer from the peer. A response will be sent
 when the host is ready to accept the transfer. Only one request can be pending at a time.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 
 
@@ -877,7 +877,7 @@ protocol. The existing Client should be used.</li>
 
 <p>Send synchronization information for a periodic advertising train identified by <code>sync_id</code> to
 the connected peer.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 
 
@@ -1031,7 +1031,7 @@ controller's supported range.</p>
 ## PeriodicAdvertisingSync {#PeriodicAdvertisingSync}
 *Defined in [fuchsia.bluetooth.le/periodic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=65)*
 <p>Closed by the server when the sync fails to be established or is lost.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 
 ### Cancel {#PeriodicAdvertisingSync.Cancel}
@@ -1756,7 +1756,7 @@ These are full URIs (they are encoded/decoded automatically)</p>
 ### PeriodicAdvertisingSyncId  {#PeriodicAdvertisingSyncId data-text="PeriodicAdvertisingSyncId"}
 *Defined in [fuchsia.bluetooth.le/periodic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=14)*
 <p>64-bit unique value used by the system to identify a PeriodicAdvertisingSync.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2164,7 +2164,7 @@ the packet may be missing.</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.le/periodic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=56)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -2194,7 +2194,7 @@ Type: <code>uint32</code>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=103)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -2277,7 +2277,7 @@ Type: <code>uint8</code>
 
 *Defined in [fuchsia.bluetooth.le/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/phy.fidl;l=8)*
 <p>The physical layer configuration for LE radio transmissions.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -2558,7 +2558,7 @@ is enabled in the system.</p>
 *Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=275)*
 <p>The &quot;BIGInfo&quot; parameters describing an LE Audio Broadcast Isochronous Group (BIG).
 Missing fields to be added as part of fxbug.dev/429213165.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2605,7 +2605,7 @@ Missing fields to be added as part of fxbug.dev/429213165.</p>
 
 *Defined in [fuchsia.bluetooth.le/periodic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=35)*
 <p>A BIGInfo report that was received with a periodic advertisement.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3676,7 +3676,7 @@ Time: N × 1.25 ms</p>
 
 
 *Defined in [fuchsia.bluetooth.le/periodic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=19)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3732,7 +3732,7 @@ in. This can be used to reply to the report.</p>
 
 
 *Defined in [fuchsia.bluetooth.le/periodic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=42)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4335,7 +4335,7 @@ and not supported.</p>
 
 ### SyncReport [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SyncReport data-text="SyncReport"}
 *Defined in [fuchsia.bluetooth.le/periodic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/periodic.fidl;l=50)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SyncReport.periodic_advertising_report">
@@ -4415,7 +4415,7 @@ a connected isochronous group.</p>
                     <code>128</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 </td>
         </tr>
         <tr id="MAX_URI_LENGTH">

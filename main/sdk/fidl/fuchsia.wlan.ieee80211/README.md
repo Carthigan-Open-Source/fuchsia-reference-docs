@@ -100,7 +100,7 @@ is received.</p>
 <p>IEEE Std 802.11-2016, 9.4.2.4 - DSSS Parameter Set element
 IEEE Std 802.11-2016, 9.4.2.57 - HT Operation element
 IEEE Std 802.11-2016, 9.4.2.159 - VHT Operation element</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -140,7 +140,7 @@ Type: <code>uint32</code>
 <p>Channel width is derived from the HT operation and VHT operation IEs,
 or defaults to 20 MHz if not specified explicitly</p>
 <p>IEEE Std 802.11-2016, Table 9-153 - HT/VHT Operation Information subfields</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

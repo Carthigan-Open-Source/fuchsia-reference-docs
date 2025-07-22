@@ -802,7 +802,7 @@ in its name.</p>
 <td><h3 id="NodeError.DUPLICATE_PROPERTY_KEYS" class="add-link hide-from-toc">DUPLICATE_PROPERTY_KEYS</h3></td>
             <td><code>13</code></td>
             <td><p>The Node contains multiple properties with the same key.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 </td>
         </tr>
 </table>
@@ -1459,7 +1459,7 @@ adding the node will return an error.</p>
             </td>
             <td><p>Provides a token representing this node which can be exchanged with the
 driver framework to discern additional information about this node.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 </td>
         </tr>
 </table>

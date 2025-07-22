@@ -271,7 +271,7 @@ on the successfully created node.</p>
 ### DeprecatedGetAttr {#Directory.DeprecatedGetAttr}
 
 <p>DEPRECATED - Use <code>Node.GetAttributes</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 
 
@@ -369,7 +369,7 @@ on the successfully created node.</p>
 ### DeprecatedSetAttr {#Directory.DeprecatedSetAttr}
 
 <p>DEPRECATED - Use <code>Node.UpdateAttributes</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 
 
@@ -1471,7 +1471,7 @@ status.</p>
 ### DeprecatedGetAttr {#File.DeprecatedGetAttr}
 
 <p>DEPRECATED - Use <code>Node.GetAttributes</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 
 
@@ -1531,7 +1531,7 @@ status.</p>
 ### DeprecatedSetAttr {#File.DeprecatedSetAttr}
 
 <p>DEPRECATED - Use <code>Node.UpdateAttributes</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 
 
@@ -2624,7 +2624,7 @@ status.</p>
 ### DeprecatedGetAttr {#Node.DeprecatedGetAttr}
 
 <p>DEPRECATED - Use <code>Node.GetAttributes</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 
 
@@ -2684,7 +2684,7 @@ status.</p>
 ### DeprecatedSetAttr {#Node.DeprecatedSetAttr}
 
 <p>DEPRECATED - Use <code>Node.UpdateAttributes</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 
 
@@ -3309,7 +3309,7 @@ status.</p>
 ### DeprecatedGetAttr {#Symlink.DeprecatedGetAttr}
 
 <p>DEPRECATED - Use <code>Node.GetAttributes</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 
 
@@ -3369,7 +3369,7 @@ status.</p>
 ### DeprecatedSetAttr {#Symlink.DeprecatedSetAttr}
 
 <p>DEPRECATED - Use <code>Node.UpdateAttributes</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 
 

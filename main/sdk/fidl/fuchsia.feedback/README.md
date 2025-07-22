@@ -629,7 +629,7 @@ Use DEVELOPER_REQUEST below instead.</p>
             <td><code>22</code></td>
             <td><p>The device rebooted because a developer initiated the reboot, typically via a shell command
 or similar interface, including within an automated test.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 </td>
         </tr>
         <tr id="RebootReason.RETRY_SYSTEM_UPDATE">
@@ -681,7 +681,7 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
 <td><h3 id="RebootReason.ANDROID_UNEXPECTED_REASON" class="add-link hide-from-toc">ANDROID_UNEXPECTED_REASON</h3></td>
             <td><code>21</code></td>
             <td><p>An Android-initiated reboot reason that Starnix doesn't recognize.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 </td>
         </tr>
         <tr id="RebootReason.SYSTEM_UPDATE">
@@ -917,7 +917,7 @@ crash. For example, this field should be set to 10 if choosing to only file 1 ou
 10 instances of this crash type.</p>
 <p>A weight of 1 is used if the field is not set. An explicitly set value of 0 is invalid and
 will be rejected.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 </td>
         </tr>
 </table>

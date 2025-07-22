@@ -2287,7 +2287,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=93)*
 <p>Metadata about a dictionary entry.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2298,7 +2298,7 @@ Type: <code>uint32</code>
                 <code>string</code>
             </td>
             <td><p>The name (key) of the capability in this dictionary.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 </td>
         </tr>
 </table>
@@ -2515,7 +2515,7 @@ This field is not present if routing succeeded.</p>
                 <code>vector&lt;<a class='link' href='#DictionaryEntry'>DictionaryEntry</a>&gt;</code>
             </td>
             <td><p>Metadata about the entries in a dictionary. Populated only for dictionaries.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 </td>
         </tr>
 </table>

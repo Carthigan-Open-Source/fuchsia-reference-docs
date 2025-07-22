@@ -651,7 +651,7 @@ value is measuring in the world.</p>
 Type: <code>uint8</code>
 
 *Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=121)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -2034,7 +2034,7 @@ to the device.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#TouchButton'>TouchButton</a>&gt;:10</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 </td>
         </tr>
 </table>
@@ -2062,7 +2062,7 @@ to the device.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#TouchButton'>TouchButton</a>&gt;:10</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 </td>
         </tr>
 </table>

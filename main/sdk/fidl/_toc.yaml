@@ -1,9 +1,9 @@
 toc:
 - versioning:
     library_name: fidl
-    versions: ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "20", "22", "23", "25", "26", "27", "HEAD"]
+    versions: ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "20", "22", "23", "25", "26", "27", "28", "HEAD"]
     selector_label: API Level
-    default_version: "27"
+    default_version: "28"
 - title: Overview
   path: /reference/fidl/README.md
 - title: API
@@ -613,7 +613,7 @@ toc:
     version_added: "7"
   - title: fuchsia.time.alarms
     path: /reference/fidl/fuchsia.time.alarms
-    version_added: "NEXT"
+    version_added: "28"
   - title: fuchsia.tracing
     path: /reference/fidl/fuchsia.tracing
     version_added: "11"

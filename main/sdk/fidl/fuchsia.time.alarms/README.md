@@ -14,7 +14,7 @@ a suspend intervenes.</p>
 can wake a suspended system if needed.  The ability to wake the system
 must be supported by the platform to obtain the wake behavior.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 
 ## **PROTOCOLS**

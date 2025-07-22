@@ -436,7 +436,7 @@ Must not be set if system suspend / resume is disabled.</p>
             <td>2</td>
             <td><p>The interrupt returns a monotonic timestamp from synchronous and
 asynchronous waits. Otherwise, it returns a boot timestamp from waits.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 </td>
         </tr>
 </table>
@@ -452,7 +452,7 @@ asynchronous waits. Otherwise, it returns a boot timestamp from waits.</p>
                     <code>16777216</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 27</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 28</span>  <span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
 </table>

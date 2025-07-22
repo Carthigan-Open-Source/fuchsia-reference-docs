@@ -390,7 +390,7 @@ See IEEE 802.11-2016 4.5.5, 11.8, and 11.9.</p>
 
 ### WlanChannel  {#WlanChannel data-text="WlanChannel"}
 *Defined in [fuchsia.wlan.common/history.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/history.fidl;l=70)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 28</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -633,7 +633,7 @@ Type: <code>uint32</code>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.wlan.common/history.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/history.fidl;l=60)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 28</span>  <span class="fidl-attribute fidl-version">Added: 13</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

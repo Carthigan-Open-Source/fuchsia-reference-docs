@@ -1986,7 +1986,7 @@ The version should be detected using the LE Get Vendor Capabilities Command.</p>
 *Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=23)*
 <p>Various settings for audio offload data paths, which vary by controller
 manufacturer and firmware version.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2448,7 +2448,7 @@ If missing, Android Vendor Extensions are not supported.</p>
             </td>
             <td><p>Specify some alternative settings for audio offload paths.
 If missing, use the reasonable defaults or configured settings.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 </td>
         </tr>
 </table>

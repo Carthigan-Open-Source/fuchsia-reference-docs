@@ -734,7 +734,7 @@ writing cost is preferrable to the cost of sending to the client.</p>
 <p>NOTE: defer_transfer only has effect during BufferingMode.STREAMING as
 other modes don't otherwise send trace data to the client during a
 trace.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 </td>
         </tr>
 </table>

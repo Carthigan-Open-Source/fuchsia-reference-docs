@@ -219,7 +219,7 @@ for what is expected to be received over the socket.</p>
 
 <p>This event is sent whenever Archivist accepts a new connection. Clients may use
 the returned IOBuffer to write logs.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 
 

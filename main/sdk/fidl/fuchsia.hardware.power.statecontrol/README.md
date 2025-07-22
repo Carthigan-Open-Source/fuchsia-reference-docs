@@ -557,7 +557,7 @@ Use DEVELOPER_REQUEST below instead.</p>
             <td><code>13</code></td>
             <td><p>The device rebooted because a developer initiated the reboot, typically via a shell command
 or similar interface, including within an automated test.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 </td>
         </tr>
         <tr id="RebootReason2.SYSTEM_UPDATE">
@@ -622,7 +622,7 @@ or similar interface, including within an automated test.</p>
 <td><h3 id="RebootReason2.ANDROID_UNEXPECTED_REASON" class="add-link hide-from-toc">ANDROID_UNEXPECTED_REASON</h3></td>
             <td><code>12</code></td>
             <td><p>An Android-initiated reboot reason that Starnix doesn't recognize</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 </td>
         </tr>
 </table>

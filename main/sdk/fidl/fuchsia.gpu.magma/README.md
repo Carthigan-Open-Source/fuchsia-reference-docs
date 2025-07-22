@@ -580,7 +580,7 @@ TODO(https://fxbug.dev/413030654): Fully deprecate this API.</p>
 
 <p>Creates context <code>context_id</code> for use in command execution.  A context may be associated
 with hardware state.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 
 
@@ -1400,7 +1400,7 @@ Type: <code>uint64</code>
 of higher priority tasks.
 Requesting a priority above MEDIUM is only allowed for trusted clients.
 MEDIUM is considered to be the default priority.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

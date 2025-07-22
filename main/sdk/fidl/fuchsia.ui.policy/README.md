@@ -64,7 +64,7 @@ changes from volume buttons and mute switches.</p>
 <p>Registers a listener to receive touch button related events.
 On registration, the <code>listener</code> receives the last touch button event that
 occurred, if one exists, and all touch button events going forward.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 
 
@@ -181,7 +181,7 @@ registered media buttons event occurs.</p>
 <a class='link' href='../fuchsia.ui.policy/'>fuchsia.ui.policy</a>/<a class='link' href='../fuchsia.ui.policy/#DeviceListenerRegistry.RegisterTouchButtonsListener'>DeviceListenerRegistry.RegisterTouchButtonsListener</a>
 will consume this listener interface and call <code>OnEvent</code> when the
 registered touch buttons event occurs.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 
 ### OnEvent {#TouchButtonsListener.OnEvent}
