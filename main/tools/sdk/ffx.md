@@ -16434,7 +16434,7 @@ __Subcommands__ | &nbsp;
 | [add](#ffx_target_add) | Make the daemon aware of a specific target
 | [bootloader](#ffx_target_bootloader) | Communicates with the bootloader
 | [clear-preferred-ssh-address](#ffx_target_clear-preferred-ssh-address) | Clears a previously configured SSH address
-| [default](#ffx_target_default) | Manage the default target
+| [default](#ffx_target_default) | View the default target
 | [echo](#ffx_target_echo) | run echo test against the target
 | [fastboot](#ffx_target_fastboot) | Perform fastboot operations on a target device
 | [flash](#ffx_target_flash) | Flash an image to a target device
@@ -16689,7 +16689,7 @@ logic.</pre>
 
 ### default {#ffx_target_default}
 
-Manage the default target
+View the default target
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -16705,23 +16705,35 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [get](#ffx_target_default_get) | Get the default configured target
-| [set](#ffx_target_default_set) | Set the default target
-| [unset](#ffx_target_default_unset) | Clears the configured default target
 
 
 __Examples__
 
 
 <pre>For one-off overrides for the default use `--target` option:
+    $ ffx --target <target name> <subcommand>
 
-    $ ffx --target <target name> <subcommand></pre>
+Set the default target in-tree with `fx set-device`:
+    $ fx set-device <target name>
+
+Set the default target out-of-tree with the `$FUCHSIA_NODENAME` environment variable:
+    $ export FUCHSIA_NODENAME=<target name>
+
+Unset the default target in-tree with `fx unset-device`:
+    $ fx unset-device
+
+Unset the default target out-of-tree with the `$FUCHSIA_NODENAME` environment variable:
+    $ unset FUCHSIA_NODENAME
+
+Verify the correct default target setting with `ffx target default get`:
+    $ ffx target default get</pre>
 
 
 
 __Notes__
 
-* <pre>Manages the default configured target for all operations. In
-`ffx target list` the default target is designated by a `*` next to the name.</pre>
+* <pre>Views the default configured target used for all operations.
+In `ffx target list` the default target is designated by a `*` next to the name.</pre>
 
 
 
@@ -16750,77 +16762,6 @@ __Notes__
 * <pre>Returns the effective default configured target from configuration,
 $FUCHSIA_NODENAME, and $FUCHSIA_DEVICE_ADDR.
 Returns an empty string if no default is configured.</pre>
-
-
-
-
-#### set {#ffx_target_default_set}
-
-Set the default target
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx target default set nodename
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-
-
-__Examples__
-
-
-<pre>To set the default target:
-
-   $ ffx target default set <target name></pre>
-
-
-
-__Notes__
-
-* <pre>Sets the default target in 'User Configuration' scope.
-
-After setting the default target, `ffx target list` will mark the default
-with a `*` in the output list.</pre>
-
-
-
-
-#### unset {#ffx_target_default_unset}
-
-Clears the configured default target
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx target default unset
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-
-
-__Examples__
-
-
-<pre>To clear the default target:
-
-    $ ffx target default unset</pre>
-
-
-
-__Notes__
-
-* <pre>Unsets the default target on all configuration levels. Returns a
-warning if it's already unset. Returns an error if it's not possible to clear
-it.</pre>
 
 
 
