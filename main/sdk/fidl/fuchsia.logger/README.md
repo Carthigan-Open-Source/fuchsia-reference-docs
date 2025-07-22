@@ -101,7 +101,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ## LogListenerSafe {#LogListenerSafe}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=174)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=182)*
 <p>A listener who will notify the <code>Log</code> of the receipt of each message.</p>
 
 
@@ -214,6 +214,27 @@ for what is expected to be received over the socket.</p>
         </tr>
 </table>
 
+
+### OnInit {#LogSink.OnInit}
+
+<p>This event is sent whenever Archivist accepts a new connection. Clients may use
+the returned IOBuffer to write logs.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+
+#### Response {#LogSink.OnInit_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#LogSinkOnInitRequest'>LogSinkOnInitRequest</a></code>
+            </td>
+        </tr>
+</table>
 
 ### WaitForInterestChange {#LogSink.WaitForInterestChange}
 
@@ -388,7 +409,7 @@ last count.</p>
 </table>
 
 ### LogSink_WaitForInterestChange_Response  {#LogSink_WaitForInterestChange_Response data-text="LogSink_WaitForInterestChange_Response"}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=157)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=165)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -471,11 +492,38 @@ printable logs.</p>
 </table>
 
 
+## **TABLES**
+
+### LogSinkOnInitRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#LogSinkOnInitRequest data-text="LogSinkOnInitRequest"}
+
+
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=138)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="LogSinkOnInitRequest.buffer">
+<td><h3 id="LogSinkOnInitRequest.buffer" class="add-link hide-from-toc">1</h3></td>
+            <td><code>buffer</code></td>
+            <td>
+                <code>handle&lt;iob&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="LogSinkOnInitRequest.interest">
+<td><h3 id="LogSinkOnInitRequest.interest" class="add-link hide-from-toc">2</h3></td>
+            <td><code>interest</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.diagnostics.types/'>fuchsia.diagnostics.types</a>/<a class='link' href='../fuchsia.diagnostics.types/#Interest'>Interest</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 
 ## **UNIONS**
 
 ### LogSink_WaitForInterestChange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LogSink_WaitForInterestChange_Result data-text="LogSink_WaitForInterestChange_Result"}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=157)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=165)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="LogSink_WaitForInterestChange_Result.response">
@@ -544,7 +592,7 @@ printable logs.</p>
 </td>
         </tr>
         <tr id="MAX_LOG_MANY_SIZE_BYTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=171">MAX_LOG_MANY_SIZE_BYTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=179">MAX_LOG_MANY_SIZE_BYTES</a></td>
                 <td>
                     <code>16384</code>
                 </td>
