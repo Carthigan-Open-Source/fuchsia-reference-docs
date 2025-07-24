@@ -108,7 +108,7 @@ path to its containing subpackage (for example,
 ## **STRUCTS**
 
 ### Context  {#Context data-text="Context"}
-*Defined in [fuchsia.component.resolution/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=78)*
+*Defined in [fuchsia.component.resolution/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=79)*
 <p>A component resolution context, used when resolving component URLs relative
 to another component. The context is stored in a byte array that persists a
 value used by the target <code>Resolver</code> to locate and resolve a component by
@@ -265,6 +265,7 @@ content, and relevant metadata as resolved <code>fuchsia.component.resolution.Re
             <td><p>The resolved URL of the component.
 This is the canonical URL obtained by the component resolver after
 following redirects and resolving relative paths.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
 </td>
         </tr>
         <tr id="Component.decl">
@@ -289,7 +290,7 @@ By convention, the component's package is mapped to &quot;/pkg&quot; in its
 namespace at runtime.</p>
 <p>This is null if the component is not represented as a package.
 In that case, it is the runner's responsibility to load the component's
-resource from the <code>resolved_url</code>.  This mechanism is used for web
+resource from the <code>url</code>.  This mechanism is used for web
 applications.</p>
 <p>Most runners, including but not limited to the builtin ELF runner,
 require the package's directory connection to have OPEN_RIGHT_EXECUTABLE
@@ -429,7 +430,7 @@ resolution <code>Context</code>.</p>
 </td>
         </tr>
         <tr id="MAX_RESOLUTION_CONTEXT_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=72">MAX_RESOLUTION_CONTEXT_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=73">MAX_RESOLUTION_CONTEXT_SIZE</a></td>
                 <td>
                     <code>8192</code>
                 </td>
