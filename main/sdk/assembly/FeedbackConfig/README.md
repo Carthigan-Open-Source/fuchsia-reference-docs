@@ -31,7 +31,15 @@ Configuration options for the feedback configuration area.
         <tr id="flash_ts_feedback_id_component_url">
             <td><code>flash_ts_feedback_id_component_url</code></td>
             <td><code>\[string]</code></td>
-            <td>The URL of the component, if any, that satisfies the requirements found at //src/developer/forensics/flash_ts_feedback_id/meta/README.md. Namely, the component that implements the fuchsia.feedback.DeviceIdProvider and google.flashts.Reader protocols.</td>
+            <td>The URL of the component, if any, that connects the fuchsia.feedback.DeviceIdProvider and google.flashts.Reader protocols and should be added to the core realm. This cannot be used in conjunction with sysinfo_feedback_id_component_url.
+
+TODO(https://fxbug.dev/427264599): remove once all products have migrated to feedback_id_component_url.</td>
+            <td></td>
+        </tr>
+        <tr id="feedback_id_component_url">
+            <td><code>feedback_id_component_url</code></td>
+            <td><code><a class='link' href="../FeedbackIdComponentUrl">FeedbackIdComponentUrl</code></td>
+            <td>The URL of the component, if any, that exposes the fuchsia.feedback.DeviceIdProvider protocol and should be added to the core realm.</td>
             <td></td>
         </tr>
 </table>

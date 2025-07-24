@@ -209,6 +209,12 @@ The standard (default) level is `Minimal`. It is the level that should be used b
     <td>Configuration options for the feedback configuration area.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/FeedbackIdComponentUrl">FeedbackIdComponentUrl</a></td>
+    <td>Failed to generate docs for complex FeedbackIdComponentUrl enum: b/332348955
+
+no description</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/FilesystemImageMode">FilesystemImageMode</a></td>
     <td>Whether the filesystem should be placed in a separate partition, in a ramdisk, or nonexistent.</td>
 </tr>
