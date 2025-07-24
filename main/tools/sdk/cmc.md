@@ -48,7 +48,6 @@ __SUBCOMMANDS:__
     include                recursively process contents from includes, and optionally validate the result
     merge                  merge the listed manifest files. Does NOT validate the resulting manifest
     print-cml-reference    print generated .cml reference documentation
-    validate               validate that one or more cml files are valid
     validate-references    validate a component manifest against package manifest
 
 ```
@@ -351,44 +350,6 @@ __OPTIONS:__
                                 path provided
 
 ```
-
-## validate
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-cmc-validate
-validate that one or more cml files are valid
-
-USAGE:
-    cmc validate [OPTIONS] [--] [FILE]...
-
-
-```
-
-__OPTIONS:__
-
-
-    -h, --help
-            Prints help information
-
-    -V, --version
-            Prints version information
-
-        --must-offer-protocol <must-offer-protocol>...
-            verifies that all children and collections are offered the given protocols
-
-            If specified, for each protocol named, cmc will require that all children or collections in `files` have
-            been offered the given protocol. This can be used to help find missing offers of capabilities like
-            `fuchsia.logger.LogSink`
-        --must-use-protocol <must-use-protocol>...
-            verifies that components use the given protocols
-
-            If specified, for each protocol named, cmc will require that each component in `files` uses the given
-            protocol. This can be used to help find missing usages of capabilities like `fuchsia.logger.LogSink`
-
-ARGS:
-    <FILE>...
-            files to process
 
 ## validate-references
 
