@@ -259,7 +259,7 @@ fixture).</p>
 
 
 ## Registry {#Registry}
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=39)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=56)*
 <p>*** This protocol must not be used in production. ***</p>
 <p>Enables clients to register fake input devices, which can be used to
 inject input events directly into Input Pipeline.</p>
@@ -729,6 +729,52 @@ previous reports received.</p>
 &lt;EMPTY&gt;
 
 
+## **STRUCTS**
+
+### DisplayDimensions  {#DisplayDimensions data-text="DisplayDimensions"}
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=40)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="DisplayDimensions.min_x">
+            <td><code>min_x</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>min_x of the display.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="DisplayDimensions.min_y">
+            <td><code>min_y</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>min_y of the display.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="DisplayDimensions.max_x">
+            <td><code>max_x</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>max_x of the display. max_x should be larger than min_x.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="DisplayDimensions.max_y">
+            <td><code>max_y</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>max_y of the display. max_y should be larger than min_y.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 ## **ENUMS**
 
@@ -764,6 +810,14 @@ the physical dimensions of the display.</p>
 display, so it will NOT mirror any rotations applied to the scene graph.</p>
 <p>In general, test writers should NOT assume that a particular view's logical
 coordinate space matches the physical coordinate space.</p>
+</td>
+        </tr>
+        <tr id="CoordinateUnit.REGISTERED_DIMENSIONS">
+<td><h3 id="CoordinateUnit.REGISTERED_DIMENSIONS" class="add-link hide-from-toc">REGISTERED_DIMENSIONS</h3></td>
+            <td><code>2</code></td>
+            <td><p>The physical display is mapped to a coordinate space from argument of
+RegisterTouchScreen.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -1180,7 +1234,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterKeyboardAndGetDeviceInfoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterKeyboardAndGetDeviceInfoRequest data-text="RegistryRegisterKeyboardAndGetDeviceInfoRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=129)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=156)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1197,7 +1251,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterKeyboardAndGetDeviceInfoResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterKeyboardAndGetDeviceInfoResponse data-text="RegistryRegisterKeyboardAndGetDeviceInfoResponse"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=131)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=158)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1214,7 +1268,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterKeyboardRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterKeyboardRequest data-text="RegistryRegisterKeyboardRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=115)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=142)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1231,7 +1285,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoRequest data-text="RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=100)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=127)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1248,7 +1302,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoResponse data-text="RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoResponse"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=102)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=129)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1265,7 +1319,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterMediaButtonsDeviceRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMediaButtonsDeviceRequest data-text="RegistryRegisterMediaButtonsDeviceRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=86)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=113)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1282,7 +1336,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterMouseAndGetDeviceInfoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMouseAndGetDeviceInfoRequest data-text="RegistryRegisterMouseAndGetDeviceInfoRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=158)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=185)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1299,7 +1353,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterMouseAndGetDeviceInfoResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMouseAndGetDeviceInfoResponse data-text="RegistryRegisterMouseAndGetDeviceInfoResponse"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=160)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=187)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1316,7 +1370,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterMouseRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMouseRequest data-text="RegistryRegisterMouseRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=144)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=171)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1333,7 +1387,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterTouchScreenAndGetDeviceInfoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterTouchScreenAndGetDeviceInfoRequest data-text="RegistryRegisterTouchScreenAndGetDeviceInfoRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=68)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=90)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1354,12 +1408,23 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
             <td><p>Indicates the coordinate space in which to describe touch events.</p>
 </td>
         </tr>
+        <tr id="RegistryRegisterTouchScreenAndGetDeviceInfoRequest.display_dimensions">
+<td><h3 id="RegistryRegisterTouchScreenAndGetDeviceInfoRequest.display_dimensions" class="add-link hide-from-toc">3</h3></td>
+            <td><code>display_dimensions</code></td>
+            <td>
+                <code><a class='link' href='#DisplayDimensions'>DisplayDimensions</a></code>
+            </td>
+            <td><p>the dimensions of the display, only used when coordinate_unit is
+<code>REGISTERED_DIMENSIONS</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### RegistryRegisterTouchScreenAndGetDeviceInfoResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterTouchScreenAndGetDeviceInfoResponse data-text="RegistryRegisterTouchScreenAndGetDeviceInfoResponse"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=73)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=100)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1376,7 +1441,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterTouchScreenRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterTouchScreenRequest data-text="RegistryRegisterTouchScreenRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=50)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=67)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1396,6 +1461,17 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
             </td>
             <td><p>Indicates the coordinate space in which to describe touch events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+</td>
+        </tr>
+        <tr id="RegistryRegisterTouchScreenRequest.display_dimensions">
+<td><h3 id="RegistryRegisterTouchScreenRequest.display_dimensions" class="add-link hide-from-toc">3</h3></td>
+            <td><code>display_dimensions</code></td>
+            <td>
+                <code><a class='link' href='#DisplayDimensions'>DisplayDimensions</a></code>
+            </td>
+            <td><p>the dimensions of the display, only used when coordinate_unit is
+<code>REGISTERED_DIMENSIONS</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
