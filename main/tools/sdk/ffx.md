@@ -2196,7 +2196,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-r, --recreate</nobr> | destroy and recreate the component instance if it already exists
 | <nobr>-f, --follow-logs</nobr> | start printing logs from the started component after it has started
-| <nobr>--connect-stdio</nobr> | connect stdin, stdout, and stderr to the component (requires component to be in a collection with single_run durability)
+| <nobr>--connect-stdio</nobr> | connect stdin, stdout, and stderr to the component
 | <nobr>--config</nobr> | provide a configuration override to the component being run. Requires `mutability: \[ "parent" ]` on the configuration field. Specified in the format `KEY=VALUE` where `VALUE` is a JSON string which can be resolved as the correct type of configuration value.
 
 
