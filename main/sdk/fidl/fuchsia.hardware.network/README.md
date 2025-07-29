@@ -1197,7 +1197,7 @@ place.</p>
 
 
 *Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=180)*
-<p>An aqcuired lease that is propagated up to applications.</p>
+<p>An acquired lease that is propagated up to applications.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>

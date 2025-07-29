@@ -143,7 +143,7 @@ FormattedDataHierarchies.</li>
 
 ### WaitForReady {#BatchIterator.WaitForReady}
 
-<p>Indiciates that the BatchIterator has been connected. If the
+<p>Indicates that the BatchIterator has been connected. If the
 BatchIterator hasn't been connected, this method will hang until it is.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 

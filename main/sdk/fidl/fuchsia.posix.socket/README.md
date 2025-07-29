@@ -7783,7 +7783,7 @@ TODO(https://fxbug.dev/42165881): Remove this method once no more callers rely o
 
 ### DatagramSocketWithOptions {#Provider.DatagramSocketWithOptions}
 
-<p>Requests a datagram socket with the specifed parameters and the creation
+<p>Requests a datagram socket with the specified parameters and the creation
 options.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -7985,7 +7985,7 @@ describing the network interfaces on the system.</p>
 
 ### StreamSocketWithOptions {#Provider.StreamSocketWithOptions}
 
-<p>Requests a stream socket with the specifed parameters and the creation
+<p>Requests a stream socket with the specified parameters and the creation
 options.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
