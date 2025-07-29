@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## BaseDatagramSocket {#BaseDatagramSocket}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=644)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=645)*
 <p>Base protocol shared by all datagram sockets.</p>
 <p>Complete implementations of a datagram socket should compose this protocol.</p>
 
@@ -2260,7 +2260,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ## BaseNetworkSocket {#BaseNetworkSocket}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=217)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=218)*
 <p>A network socket.</p>
 
 
@@ -4483,7 +4483,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ## BaseSocket {#BaseSocket}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=50)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=51)*
 <p>A socket.</p>
 
 
@@ -5360,7 +5360,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ## DatagramSocket {#DatagramSocket}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=700)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=701)*
 <p>A datagram socket.</p>
 
 
@@ -7698,7 +7698,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ## Provider {#Provider}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1214)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1219)*
 <p>Provider implements the POSIX sockets API.</p>
 <p><em>Warning:</em> This protocol is not yet ready for direct use by clients.
 Instead, clients should use the BSD sockets API to interact with sockets.
@@ -8029,7 +8029,7 @@ options.</p>
 </table>
 
 ## StreamSocket {#StreamSocket}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=874)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=875)*
 <p>A stream socket.</p>
 <p>All methods on this type are nonblocking; their exact behaviors match their
 Linux counterparts.</p>
@@ -11091,7 +11091,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ## SynchronousDatagramSocket {#SynchronousDatagramSocket}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=807)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=808)*
 <p>A synchronous datagram socket.</p>
 <p>This protocol defines synchronous methods for sending and receiving datagram
 payloads over a channel. All methods are nonblocking; their behavior roughly
@@ -13497,7 +13497,7 @@ mark can be set independently in each domain.</p>
 ## **STRUCTS**
 
 ### BaseDatagramSocket_GetInfo_Response  {#BaseDatagramSocket_GetInfo_Response data-text="BaseDatagramSocket_GetInfo_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=651)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=652)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13520,42 +13520,42 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_AddIpMembership_Response  {#BaseNetworkSocket_AddIpMembership_Response data-text="BaseNetworkSocket_AddIpMembership_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=323)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=324)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_AddIpv6Membership_Response  {#BaseNetworkSocket_AddIpv6Membership_Response data-text="BaseNetworkSocket_AddIpv6Membership_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=354)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=355)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_Bind_Response  {#BaseNetworkSocket_Bind_Response data-text="BaseNetworkSocket_Bind_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=223)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=224)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_Connect_Response  {#BaseNetworkSocket_Connect_Response data-text="BaseNetworkSocket_Connect_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=227)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=228)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_Disconnect_Response  {#BaseNetworkSocket_Disconnect_Response data-text="BaseNetworkSocket_Disconnect_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=229)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=230)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_DropIpMembership_Response  {#BaseNetworkSocket_DropIpMembership_Response data-text="BaseNetworkSocket_DropIpMembership_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=327)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=328)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_DropIpv6Membership_Response  {#BaseNetworkSocket_DropIpv6Membership_Response data-text="BaseNetworkSocket_DropIpv6Membership_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=358)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=359)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_GetIpMulticastInterface_Response  {#BaseNetworkSocket_GetIpMulticastInterface_Response data-text="BaseNetworkSocket_GetIpMulticastInterface_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=296)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=297)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13570,7 +13570,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpMulticastLoopback_Response  {#BaseNetworkSocket_GetIpMulticastLoopback_Response data-text="BaseNetworkSocket_GetIpMulticastLoopback_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=316)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=317)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13585,7 +13585,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpMulticastTtl_Response  {#BaseNetworkSocket_GetIpMulticastTtl_Response data-text="BaseNetworkSocket_GetIpMulticastTtl_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=307)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=308)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13600,7 +13600,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpPacketInfo_Response  {#BaseNetworkSocket_GetIpPacketInfo_Response data-text="BaseNetworkSocket_GetIpPacketInfo_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=268)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=269)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13615,7 +13615,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpReceiveOriginalDestinationAddress_Response  {#BaseNetworkSocket_GetIpReceiveOriginalDestinationAddress_Response data-text="BaseNetworkSocket_GetIpReceiveOriginalDestinationAddress_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=347)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=348)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13630,7 +13630,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpReceiveTtl_Response  {#BaseNetworkSocket_GetIpReceiveTtl_Response data-text="BaseNetworkSocket_GetIpReceiveTtl_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=286)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=287)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13645,7 +13645,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpReceiveTypeOfService_Response  {#BaseNetworkSocket_GetIpReceiveTypeOfService_Response data-text="BaseNetworkSocket_GetIpReceiveTypeOfService_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=277)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=278)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13660,7 +13660,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpTransparent_Response  {#BaseNetworkSocket_GetIpTransparent_Response data-text="BaseNetworkSocket_GetIpTransparent_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=336)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=337)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13675,7 +13675,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpTtl_Response  {#BaseNetworkSocket_GetIpTtl_Response data-text="BaseNetworkSocket_GetIpTtl_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=259)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=260)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13690,7 +13690,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpTypeOfService_Response  {#BaseNetworkSocket_GetIpTypeOfService_Response data-text="BaseNetworkSocket_GetIpTypeOfService_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=248)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=249)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13705,7 +13705,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpv6MulticastHops_Response  {#BaseNetworkSocket_GetIpv6MulticastHops_Response data-text="BaseNetworkSocket_GetIpv6MulticastHops_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=397)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=398)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13720,7 +13720,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpv6MulticastInterface_Response  {#BaseNetworkSocket_GetIpv6MulticastInterface_Response data-text="BaseNetworkSocket_GetIpv6MulticastInterface_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=365)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=366)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13735,7 +13735,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpv6MulticastLoopback_Response  {#BaseNetworkSocket_GetIpv6MulticastLoopback_Response data-text="BaseNetworkSocket_GetIpv6MulticastLoopback_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=406)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=407)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13750,7 +13750,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpv6Only_Response  {#BaseNetworkSocket_GetIpv6Only_Response data-text="BaseNetworkSocket_GetIpv6Only_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=415)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=416)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13765,7 +13765,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpv6ReceiveHopLimit_Response  {#BaseNetworkSocket_GetIpv6ReceiveHopLimit_Response data-text="BaseNetworkSocket_GetIpv6ReceiveHopLimit_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=386)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=387)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13780,7 +13780,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpv6ReceivePacketInfo_Response  {#BaseNetworkSocket_GetIpv6ReceivePacketInfo_Response data-text="BaseNetworkSocket_GetIpv6ReceivePacketInfo_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=448)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=449)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13795,7 +13795,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpv6ReceiveTrafficClass_Response  {#BaseNetworkSocket_GetIpv6ReceiveTrafficClass_Response data-text="BaseNetworkSocket_GetIpv6ReceiveTrafficClass_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=426)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=427)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13810,7 +13810,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpv6TrafficClass_Response  {#BaseNetworkSocket_GetIpv6TrafficClass_Response data-text="BaseNetworkSocket_GetIpv6TrafficClass_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=439)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=440)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13825,7 +13825,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpv6UnicastHops_Response  {#BaseNetworkSocket_GetIpv6UnicastHops_Response data-text="BaseNetworkSocket_GetIpv6UnicastHops_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=377)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=378)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13840,7 +13840,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetOriginalDestination_Response  {#BaseNetworkSocket_GetOriginalDestination_Response data-text="BaseNetworkSocket_GetOriginalDestination_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=455)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=456)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13855,7 +13855,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetPeerName_Response  {#BaseNetworkSocket_GetPeerName_Response data-text="BaseNetworkSocket_GetPeerName_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=235)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=236)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13870,7 +13870,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_GetSockName_Response  {#BaseNetworkSocket_GetSockName_Response data-text="BaseNetworkSocket_GetSockName_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=231)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=232)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -13885,107 +13885,107 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseNetworkSocket_SetIpMulticastInterface_Response  {#BaseNetworkSocket_SetIpMulticastInterface_Response data-text="BaseNetworkSocket_SetIpMulticastInterface_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=294)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=295)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_SetIpMulticastLoopback_Response  {#BaseNetworkSocket_SetIpMulticastLoopback_Response data-text="BaseNetworkSocket_SetIpMulticastLoopback_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=314)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=315)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_SetIpMulticastTtl_Response  {#BaseNetworkSocket_SetIpMulticastTtl_Response data-text="BaseNetworkSocket_SetIpMulticastTtl_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=305)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=306)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_SetIpPacketInfo_Response  {#BaseNetworkSocket_SetIpPacketInfo_Response data-text="BaseNetworkSocket_SetIpPacketInfo_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=266)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=267)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_SetIpReceiveOriginalDestinationAddress_Response  {#BaseNetworkSocket_SetIpReceiveOriginalDestinationAddress_Response data-text="BaseNetworkSocket_SetIpReceiveOriginalDestinationAddress_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=344)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=345)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_SetIpReceiveTtl_Response  {#BaseNetworkSocket_SetIpReceiveTtl_Response data-text="BaseNetworkSocket_SetIpReceiveTtl_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=284)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=285)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_SetIpReceiveTypeOfService_Response  {#BaseNetworkSocket_SetIpReceiveTypeOfService_Response data-text="BaseNetworkSocket_SetIpReceiveTypeOfService_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=275)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=276)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_SetIpTransparent_Response  {#BaseNetworkSocket_SetIpTransparent_Response data-text="BaseNetworkSocket_SetIpTransparent_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=333)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=334)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_SetIpTtl_Response  {#BaseNetworkSocket_SetIpTtl_Response data-text="BaseNetworkSocket_SetIpTtl_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=257)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=258)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_SetIpTypeOfService_Response  {#BaseNetworkSocket_SetIpTypeOfService_Response data-text="BaseNetworkSocket_SetIpTypeOfService_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=246)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=247)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_SetIpv6MulticastHops_Response  {#BaseNetworkSocket_SetIpv6MulticastHops_Response data-text="BaseNetworkSocket_SetIpv6MulticastHops_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=395)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=396)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_SetIpv6MulticastInterface_Response  {#BaseNetworkSocket_SetIpv6MulticastInterface_Response data-text="BaseNetworkSocket_SetIpv6MulticastInterface_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=363)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=364)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_SetIpv6MulticastLoopback_Response  {#BaseNetworkSocket_SetIpv6MulticastLoopback_Response data-text="BaseNetworkSocket_SetIpv6MulticastLoopback_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=404)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=405)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_SetIpv6Only_Response  {#BaseNetworkSocket_SetIpv6Only_Response data-text="BaseNetworkSocket_SetIpv6Only_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=413)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=414)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_SetIpv6ReceiveHopLimit_Response  {#BaseNetworkSocket_SetIpv6ReceiveHopLimit_Response data-text="BaseNetworkSocket_SetIpv6ReceiveHopLimit_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=384)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=385)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_SetIpv6ReceivePacketInfo_Response  {#BaseNetworkSocket_SetIpv6ReceivePacketInfo_Response data-text="BaseNetworkSocket_SetIpv6ReceivePacketInfo_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=446)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=447)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_SetIpv6ReceiveTrafficClass_Response  {#BaseNetworkSocket_SetIpv6ReceiveTrafficClass_Response data-text="BaseNetworkSocket_SetIpv6ReceiveTrafficClass_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=424)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=425)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_SetIpv6TrafficClass_Response  {#BaseNetworkSocket_SetIpv6TrafficClass_Response data-text="BaseNetworkSocket_SetIpv6TrafficClass_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=437)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=438)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_SetIpv6UnicastHops_Response  {#BaseNetworkSocket_SetIpv6UnicastHops_Response data-text="BaseNetworkSocket_SetIpv6UnicastHops_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=375)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=376)*
 
 &lt;EMPTY&gt;
 
 ### BaseNetworkSocket_Shutdown_Response  {#BaseNetworkSocket_Shutdown_Response data-text="BaseNetworkSocket_Shutdown_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=241)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=242)*
 
 &lt;EMPTY&gt;
 
 ### BaseSocket_GetAcceptConn_Response  {#BaseSocket_GetAcceptConn_Response data-text="BaseSocket_GetAcceptConn_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=153)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=154)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14000,7 +14000,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseSocket_GetBindToDevice_Response  {#BaseSocket_GetBindToDevice_Response data-text="BaseSocket_GetBindToDevice_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=162)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=163)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14015,7 +14015,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseSocket_GetBindToInterfaceIndex_Response  {#BaseSocket_GetBindToInterfaceIndex_Response data-text="BaseSocket_GetBindToInterfaceIndex_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=174)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=175)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14030,7 +14030,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseSocket_GetBroadcast_Response  {#BaseSocket_GetBroadcast_Response data-text="BaseSocket_GetBroadcast_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=76)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=77)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14045,7 +14045,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseSocket_GetCookie_Response  {#BaseSocket_GetCookie_Response data-text="BaseSocket_GetCookie_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=211)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=212)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14060,12 +14060,12 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseSocket_GetError_Response  {#BaseSocket_GetError_Response data-text="BaseSocket_GetError_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=69)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=70)*
 
 &lt;EMPTY&gt;
 
 ### BaseSocket_GetKeepAlive_Response  {#BaseSocket_GetKeepAlive_Response data-text="BaseSocket_GetKeepAlive_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=103)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=104)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14080,7 +14080,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseSocket_GetLinger_Response  {#BaseSocket_GetLinger_Response data-text="BaseSocket_GetLinger_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=131)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=132)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14103,7 +14103,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseSocket_GetMark_Response  {#BaseSocket_GetMark_Response data-text="BaseSocket_GetMark_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=205)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=206)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14118,7 +14118,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseSocket_GetNoCheck_Response  {#BaseSocket_GetNoCheck_Response data-text="BaseSocket_GetNoCheck_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=121)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=122)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14133,7 +14133,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseSocket_GetOutOfBandInline_Response  {#BaseSocket_GetOutOfBandInline_Response data-text="BaseSocket_GetOutOfBandInline_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=112)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=113)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14148,7 +14148,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseSocket_GetReceiveBuffer_Response  {#BaseSocket_GetReceiveBuffer_Response data-text="BaseSocket_GetReceiveBuffer_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=94)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=95)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14163,7 +14163,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseSocket_GetReuseAddress_Response  {#BaseSocket_GetReuseAddress_Response data-text="BaseSocket_GetReuseAddress_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=60)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=61)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14178,7 +14178,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseSocket_GetReusePort_Response  {#BaseSocket_GetReusePort_Response data-text="BaseSocket_GetReusePort_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=141)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=142)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14193,7 +14193,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseSocket_GetSendBuffer_Response  {#BaseSocket_GetSendBuffer_Response data-text="BaseSocket_GetSendBuffer_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=85)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=86)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14208,7 +14208,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseSocket_GetTimestamp_Response  {#BaseSocket_GetTimestamp_Response data-text="BaseSocket_GetTimestamp_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=186)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=187)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14223,77 +14223,77 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### BaseSocket_SetBindToDevice_Response  {#BaseSocket_SetBindToDevice_Response data-text="BaseSocket_SetBindToDevice_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=160)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=161)*
 
 &lt;EMPTY&gt;
 
 ### BaseSocket_SetBindToInterfaceIndex_Response  {#BaseSocket_SetBindToInterfaceIndex_Response data-text="BaseSocket_SetBindToInterfaceIndex_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=171)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=172)*
 
 &lt;EMPTY&gt;
 
 ### BaseSocket_SetBroadcast_Response  {#BaseSocket_SetBroadcast_Response data-text="BaseSocket_SetBroadcast_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=74)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=75)*
 
 &lt;EMPTY&gt;
 
 ### BaseSocket_SetKeepAlive_Response  {#BaseSocket_SetKeepAlive_Response data-text="BaseSocket_SetKeepAlive_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=101)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=102)*
 
 &lt;EMPTY&gt;
 
 ### BaseSocket_SetLinger_Response  {#BaseSocket_SetLinger_Response data-text="BaseSocket_SetLinger_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=129)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=130)*
 
 &lt;EMPTY&gt;
 
 ### BaseSocket_SetMark_Response  {#BaseSocket_SetMark_Response data-text="BaseSocket_SetMark_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=197)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=198)*
 
 &lt;EMPTY&gt;
 
 ### BaseSocket_SetNoCheck_Response  {#BaseSocket_SetNoCheck_Response data-text="BaseSocket_SetNoCheck_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=119)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=120)*
 
 &lt;EMPTY&gt;
 
 ### BaseSocket_SetOutOfBandInline_Response  {#BaseSocket_SetOutOfBandInline_Response data-text="BaseSocket_SetOutOfBandInline_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=110)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=111)*
 
 &lt;EMPTY&gt;
 
 ### BaseSocket_SetReceiveBuffer_Response  {#BaseSocket_SetReceiveBuffer_Response data-text="BaseSocket_SetReceiveBuffer_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=92)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=93)*
 
 &lt;EMPTY&gt;
 
 ### BaseSocket_SetReuseAddress_Response  {#BaseSocket_SetReuseAddress_Response data-text="BaseSocket_SetReuseAddress_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=58)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=59)*
 
 &lt;EMPTY&gt;
 
 ### BaseSocket_SetReusePort_Response  {#BaseSocket_SetReusePort_Response data-text="BaseSocket_SetReusePort_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=139)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=140)*
 
 &lt;EMPTY&gt;
 
 ### BaseSocket_SetSendBuffer_Response  {#BaseSocket_SetSendBuffer_Response data-text="BaseSocket_SetSendBuffer_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=83)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=84)*
 
 &lt;EMPTY&gt;
 
 ### BaseSocket_SetTimestamp_Response  {#BaseSocket_SetTimestamp_Response data-text="BaseSocket_SetTimestamp_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=184)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=185)*
 
 &lt;EMPTY&gt;
 
 ### Empty  {#Empty data-text="Empty"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=493)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=494)*
 
 &lt;EMPTY&gt;
 
 ### IpMulticastMembership  {#IpMulticastMembership data-text="IpMulticastMembership"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=461)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=462)*
 <p>IPv4 multicast membership options.</p>
 
 <table>
@@ -14328,7 +14328,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### Ipv6MulticastMembership  {#Ipv6MulticastMembership data-text="Ipv6MulticastMembership"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=471)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=472)*
 <p>IPv6 multicast membership options.</p>
 
 <table>
@@ -14354,7 +14354,7 @@ mark can be set independently in each domain.</p>
 </table>
 
 ### Ipv6PktInfoRecvControlData  {#Ipv6PktInfoRecvControlData data-text="Ipv6PktInfoRecvControlData"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=553)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=554)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14380,7 +14380,7 @@ header.</p>
 </table>
 
 ### Ipv6PktInfoSendControlData  {#Ipv6PktInfoSendControlData data-text="Ipv6PktInfoSendControlData"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=575)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=576)*
 <p>IPv6-specific disposition of sent data.</p>
 <p>This is currently a struct instead of a table as it is meant to match
 <code>in6_pktinfo</code> which is not expected to grow.</p>
@@ -14413,7 +14413,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### Provider_DatagramSocketDeprecated_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_DatagramSocketDeprecated_Response data-text="Provider_DatagramSocketDeprecated_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1239)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1244)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14428,7 +14428,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### Provider_InterfaceIndexToName_Response  {#Provider_InterfaceIndexToName_Response data-text="Provider_InterfaceIndexToName_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1268)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1273)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14443,7 +14443,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### Provider_InterfaceNameToFlags_Response  {#Provider_InterfaceNameToFlags_Response data-text="Provider_InterfaceNameToFlags_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1282)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1287)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14458,7 +14458,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### Provider_InterfaceNameToIndex_Response  {#Provider_InterfaceNameToIndex_Response data-text="Provider_InterfaceNameToIndex_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1275)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1280)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14473,7 +14473,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### Provider_StreamSocketWithOptions_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_StreamSocketWithOptions_Response data-text="Provider_StreamSocketWithOptions_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1222)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1227)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14488,7 +14488,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### Provider_StreamSocket_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_StreamSocket_Response data-text="Provider_StreamSocket_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1230)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1235)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14503,7 +14503,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### StreamSocket_Accept_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StreamSocket_Accept_Response data-text="StreamSocket_Accept_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=890)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=891)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14526,7 +14526,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### StreamSocket_GetInfo_Response  {#StreamSocket_GetInfo_Response data-text="StreamSocket_GetInfo_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=896)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=897)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14549,7 +14549,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### StreamSocket_GetTcpCongestion_Response  {#StreamSocket_GetTcpCongestion_Response data-text="StreamSocket_GetTcpCongestion_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1010)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1011)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14564,7 +14564,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### StreamSocket_GetTcpCork_Response  {#StreamSocket_GetTcpCork_Response data-text="StreamSocket_GetTcpCork_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=924)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=925)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14579,7 +14579,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### StreamSocket_GetTcpDeferAccept_Response  {#StreamSocket_GetTcpDeferAccept_Response data-text="StreamSocket_GetTcpDeferAccept_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=978)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=979)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14594,7 +14594,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### StreamSocket_GetTcpInfo_Response  {#StreamSocket_GetTcpInfo_Response data-text="StreamSocket_GetTcpInfo_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=992)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=993)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14609,7 +14609,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### StreamSocket_GetTcpKeepAliveCount_Response  {#StreamSocket_GetTcpKeepAliveCount_Response data-text="StreamSocket_GetTcpKeepAliveCount_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=951)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=952)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14624,7 +14624,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### StreamSocket_GetTcpKeepAliveIdle_Response  {#StreamSocket_GetTcpKeepAliveIdle_Response data-text="StreamSocket_GetTcpKeepAliveIdle_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=933)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=934)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14639,7 +14639,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### StreamSocket_GetTcpKeepAliveInterval_Response  {#StreamSocket_GetTcpKeepAliveInterval_Response data-text="StreamSocket_GetTcpKeepAliveInterval_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=942)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=943)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14654,7 +14654,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### StreamSocket_GetTcpLinger_Response  {#StreamSocket_GetTcpLinger_Response data-text="StreamSocket_GetTcpLinger_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=969)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=970)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14669,7 +14669,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### StreamSocket_GetTcpMaxSegment_Response  {#StreamSocket_GetTcpMaxSegment_Response data-text="StreamSocket_GetTcpMaxSegment_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=915)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=916)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14684,7 +14684,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### StreamSocket_GetTcpNoDelay_Response  {#StreamSocket_GetTcpNoDelay_Response data-text="StreamSocket_GetTcpNoDelay_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=906)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=907)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14699,7 +14699,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### StreamSocket_GetTcpQuickAck_Response  {#StreamSocket_GetTcpQuickAck_Response data-text="StreamSocket_GetTcpQuickAck_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1001)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1002)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14714,7 +14714,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### StreamSocket_GetTcpSynCount_Response  {#StreamSocket_GetTcpSynCount_Response data-text="StreamSocket_GetTcpSynCount_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=960)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=961)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14729,7 +14729,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### StreamSocket_GetTcpUserTimeout_Response  {#StreamSocket_GetTcpUserTimeout_Response data-text="StreamSocket_GetTcpUserTimeout_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1019)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1020)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14744,7 +14744,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### StreamSocket_GetTcpWindowClamp_Response  {#StreamSocket_GetTcpWindowClamp_Response data-text="StreamSocket_GetTcpWindowClamp_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=987)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=988)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14759,77 +14759,77 @@ address to which the socket is bound).</p>
 </table>
 
 ### StreamSocket_Listen_Response  {#StreamSocket_Listen_Response data-text="StreamSocket_Listen_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=886)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=887)*
 
 &lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpCongestion_Response  {#StreamSocket_SetTcpCongestion_Response data-text="StreamSocket_SetTcpCongestion_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1008)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1009)*
 
 &lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpCork_Response  {#StreamSocket_SetTcpCork_Response data-text="StreamSocket_SetTcpCork_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=922)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=923)*
 
 &lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpDeferAccept_Response  {#StreamSocket_SetTcpDeferAccept_Response data-text="StreamSocket_SetTcpDeferAccept_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=976)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=977)*
 
 &lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpKeepAliveCount_Response  {#StreamSocket_SetTcpKeepAliveCount_Response data-text="StreamSocket_SetTcpKeepAliveCount_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=949)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=950)*
 
 &lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpKeepAliveIdle_Response  {#StreamSocket_SetTcpKeepAliveIdle_Response data-text="StreamSocket_SetTcpKeepAliveIdle_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=931)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=932)*
 
 &lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpKeepAliveInterval_Response  {#StreamSocket_SetTcpKeepAliveInterval_Response data-text="StreamSocket_SetTcpKeepAliveInterval_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=940)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=941)*
 
 &lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpLinger_Response  {#StreamSocket_SetTcpLinger_Response data-text="StreamSocket_SetTcpLinger_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=967)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=968)*
 
 &lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpMaxSegment_Response  {#StreamSocket_SetTcpMaxSegment_Response data-text="StreamSocket_SetTcpMaxSegment_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=913)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=914)*
 
 &lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpNoDelay_Response  {#StreamSocket_SetTcpNoDelay_Response data-text="StreamSocket_SetTcpNoDelay_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=904)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=905)*
 
 &lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpQuickAck_Response  {#StreamSocket_SetTcpQuickAck_Response data-text="StreamSocket_SetTcpQuickAck_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=999)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1000)*
 
 &lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpSynCount_Response  {#StreamSocket_SetTcpSynCount_Response data-text="StreamSocket_SetTcpSynCount_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=958)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=959)*
 
 &lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpUserTimeout_Response  {#StreamSocket_SetTcpUserTimeout_Response data-text="StreamSocket_SetTcpUserTimeout_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1017)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1018)*
 
 &lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpWindowClamp_Response  {#StreamSocket_SetTcpWindowClamp_Response data-text="StreamSocket_SetTcpWindowClamp_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=985)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=986)*
 
 &lt;EMPTY&gt;
 
 ### SynchronousDatagramSocket_RecvMsg_Response  {#SynchronousDatagramSocket_RecvMsg_Response data-text="SynchronousDatagramSocket_RecvMsg_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=835)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=836)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14868,7 +14868,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### SynchronousDatagramSocket_SendMsg_Response  {#SynchronousDatagramSocket_SendMsg_Response data-text="SynchronousDatagramSocket_SendMsg_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=855)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=856)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14883,7 +14883,7 @@ address to which the socket is bound).</p>
 </table>
 
 ### Timestamp  {#Timestamp data-text="Timestamp"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=500)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=501)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -14914,7 +14914,7 @@ Ignored in the DatagramSocket protocol.</p>
 ### DatagramSocketProtocol [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DatagramSocketProtocol data-text="DatagramSocketProtocol"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1148)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1153)*
 <p>Protocols supported by <a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#DatagramSocket'>DatagramSocket</a>.</p>
 <p><code>DatagramSocketProtocol</code> enumerates the protocols supported by the network
 stack over datagram sockets.</p>
@@ -14945,7 +14945,7 @@ ICMPv6 echo header.</p>
 ### Domain [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Domain data-text="Domain"}
 Type: <code>int16</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1134)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1139)*
 <p>A socket's domain.</p>
 <p>Determines the addressing domain for a socket.</p>
 
@@ -14968,7 +14968,7 @@ Type: <code>int16</code>
 ### StreamSocketProtocol [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StreamSocketProtocol data-text="StreamSocketProtocol"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1169)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1174)*
 <p>Protocols supported by <a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#StreamSocket'>StreamSocket</a>.</p>
 <p><code>StreamSocketProtocol</code> enumerates the protocols supported by the network
 stack over stream sockets.</p>
@@ -14988,7 +14988,7 @@ protocol of 0 or <code>IPPROTO_TCP</code>.</p>
 ### TcpCongestionControl [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TcpCongestionControl data-text="TcpCongestionControl"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1029)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1030)*
 <p>TCP congestion control modes.</p>
 
 <table>
@@ -15008,7 +15008,7 @@ Type: <code>uint32</code>
 ### TcpCongestionControlState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TcpCongestionControlState data-text="TcpCongestionControlState"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1050)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1055)*
 <p>TCP congestion control state machine state.</p>
 
 <table>
@@ -15040,75 +15040,10 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### TcpState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TcpState data-text="TcpState"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1035)*
-<p>TCP state machine state.</p>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="TcpState.ESTABLISHED">
-<td><h3 id="TcpState.ESTABLISHED" class="add-link hide-from-toc">ESTABLISHED</h3></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr>
-        <tr id="TcpState.SYN_SENT">
-<td><h3 id="TcpState.SYN_SENT" class="add-link hide-from-toc">SYN_SENT</h3></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr>
-        <tr id="TcpState.SYN_RECV">
-<td><h3 id="TcpState.SYN_RECV" class="add-link hide-from-toc">SYN_RECV</h3></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr>
-        <tr id="TcpState.FIN_WAIT1">
-<td><h3 id="TcpState.FIN_WAIT1" class="add-link hide-from-toc">FIN_WAIT1</h3></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr>
-        <tr id="TcpState.FIN_WAIT2">
-<td><h3 id="TcpState.FIN_WAIT2" class="add-link hide-from-toc">FIN_WAIT2</h3></td>
-            <td><code>5</code></td>
-            <td></td>
-        </tr>
-        <tr id="TcpState.TIME_WAIT">
-<td><h3 id="TcpState.TIME_WAIT" class="add-link hide-from-toc">TIME_WAIT</h3></td>
-            <td><code>6</code></td>
-            <td></td>
-        </tr>
-        <tr id="TcpState.CLOSE">
-<td><h3 id="TcpState.CLOSE" class="add-link hide-from-toc">CLOSE</h3></td>
-            <td><code>7</code></td>
-            <td></td>
-        </tr>
-        <tr id="TcpState.CLOSE_WAIT">
-<td><h3 id="TcpState.CLOSE_WAIT" class="add-link hide-from-toc">CLOSE_WAIT</h3></td>
-            <td><code>8</code></td>
-            <td></td>
-        </tr>
-        <tr id="TcpState.LAST_ACK">
-<td><h3 id="TcpState.LAST_ACK" class="add-link hide-from-toc">LAST_ACK</h3></td>
-            <td><code>9</code></td>
-            <td></td>
-        </tr>
-        <tr id="TcpState.LISTEN">
-<td><h3 id="TcpState.LISTEN" class="add-link hide-from-toc">LISTEN</h3></td>
-            <td><code>10</code></td>
-            <td></td>
-        </tr>
-        <tr id="TcpState.CLOSING">
-<td><h3 id="TcpState.CLOSING" class="add-link hide-from-toc">CLOSING</h3></td>
-            <td><code>11</code></td>
-            <td></td>
-        </tr>
-</table>
-
 ### TimestampOption [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TimestampOption data-text="TimestampOption"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=40)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=41)*
 <p>Packet timestamp reporting precision options.</p>
 
 <table>
@@ -15136,7 +15071,7 @@ Type: <code>uint32</code>
 ### UdpMetadataEncodingProtocolVersion [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UdpMetadataEncodingProtocolVersion data-text="UdpMetadataEncodingProtocolVersion"}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=714)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=715)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -15153,7 +15088,7 @@ Type: <code>uint16</code>
 ### DatagramSocketDescribeResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DatagramSocketDescribeResponse data-text="DatagramSocketDescribeResponse"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=703)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=704)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -15199,7 +15134,7 @@ metadata sent alongside payloads over the socket.</p>
 ### DatagramSocketRecvControlData  {#DatagramSocketRecvControlData data-text="DatagramSocketRecvControlData"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=662)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=663)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -15217,7 +15152,7 @@ metadata sent alongside payloads over the socket.</p>
 ### DatagramSocketSendControlData  {#DatagramSocketSendControlData data-text="DatagramSocketSendControlData"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=657)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=658)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -15235,7 +15170,7 @@ metadata sent alongside payloads over the socket.</p>
 ### DatagramSocketSendMsgPreflightRequest  {#DatagramSocketSendMsgPreflightRequest data-text="DatagramSocketSendMsgPreflightRequest"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=724)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=725)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -15268,7 +15203,7 @@ outgoing route.</p>
 ### DatagramSocket_RecvMsgPostflight_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DatagramSocket_RecvMsgPostflight_Response data-text="DatagramSocket_RecvMsgPostflight_Response"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=761)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=762)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -15309,7 +15244,7 @@ additional bits fields.</p>
 ### DatagramSocket_SendMsgPreflight_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DatagramSocket_SendMsgPreflight_Response data-text="DatagramSocket_SendMsgPreflight_Response"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=741)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=742)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -15350,7 +15285,7 @@ silently dropped.</p>
 ### InterfaceAddresses  {#InterfaceAddresses data-text="InterfaceAddresses"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1119)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1124)*
 <p>Holds information about an interface and its addresses.</p>
 
 <table>
@@ -15397,7 +15332,7 @@ operation.</p>
 ### IpRecvControlData  {#IpRecvControlData data-text="IpRecvControlData"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=518)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=519)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -15437,7 +15372,7 @@ operation.</p>
 ### IpSendControlData  {#IpSendControlData data-text="IpSendControlData"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=597)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=598)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -15456,7 +15391,7 @@ packet.</p>
 ### Ipv6RecvControlData  {#Ipv6RecvControlData data-text="Ipv6RecvControlData"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=539)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=540)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -15495,7 +15430,7 @@ packet.</p>
 ### Ipv6SendControlData  {#Ipv6SendControlData data-text="Ipv6SendControlData"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=611)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=612)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -15524,7 +15459,7 @@ sending an IPv6 packet.</p>
 ### NetworkSocketRecvControlData  {#NetworkSocketRecvControlData data-text="NetworkSocketRecvControlData"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=511)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=512)*
 <p>Network socket (L3) ancillary data that can be received.</p>
 
 <table>
@@ -15563,7 +15498,7 @@ sending an IPv6 packet.</p>
 ### NetworkSocketSendControlData  {#NetworkSocketSendControlData data-text="NetworkSocketSendControlData"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=590)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=591)*
 <p>Network socket (L3) ancillary data that can be sent.</p>
 
 <table>
@@ -15602,7 +15537,7 @@ sending an IPv6 packet.</p>
 ### RecvMsgMeta  {#RecvMsgMeta data-text="RecvMsgMeta"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=668)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=669)*
 <p>Metadata of a received datagram.</p>
 
 <table>
@@ -15639,7 +15574,7 @@ sending an IPv6 packet.</p>
 ### SendMsgMeta  {#SendMsgMeta data-text="SendMsgMeta"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=678)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=679)*
 <p>Metadata of a sent datagram.</p>
 
 <table>
@@ -15667,7 +15602,7 @@ sending an IPv6 packet.</p>
 ### SocketCreationOptions  {#SocketCreationOptions data-text="SocketCreationOptions"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1201)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1206)*
 <p>Options that can be provided at socket creation.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -15688,7 +15623,7 @@ it will remain unset for the created socket.</p>
 ### SocketRecvControlData  {#SocketRecvControlData data-text="SocketRecvControlData"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=498)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=499)*
 <p>Socket level ancillary data that can be received.</p>
 <p>These match control messages with a <code>SOL_SOCKET</code> level.</p>
 
@@ -15708,7 +15643,7 @@ it will remain unset for the created socket.</p>
 ### SocketSendControlData  {#SocketSendControlData data-text="SocketSendControlData"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=566)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=567)*
 <p>Socket level ancillary data that can be sent.</p>
 <p>These match the POSIX <code>SOL_SOCKET</code> control messages.</p>
 
@@ -15719,7 +15654,7 @@ it will remain unset for the created socket.</p>
 ### StreamSocketDescribeResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StreamSocketDescribeResponse data-text="StreamSocketDescribeResponse"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=877)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=878)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -15737,7 +15672,7 @@ it will remain unset for the created socket.</p>
 ### SynchronousDatagramSocketDescribeResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SynchronousDatagramSocketDescribeResponse data-text="SynchronousDatagramSocketDescribeResponse"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=810)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=811)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -15756,7 +15691,7 @@ readiness or shutdown-ness.</p>
 ### TcpInfo  {#TcpInfo data-text="TcpInfo"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1059)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1064)*
 <p>TCP protocol state.</p>
 
 <table>
@@ -15831,7 +15766,7 @@ readiness or shutdown-ness.</p>
 ## **UNIONS**
 
 ### BaseDatagramSocket_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseDatagramSocket_GetInfo_Result data-text="BaseDatagramSocket_GetInfo_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=651)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=652)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseDatagramSocket_GetInfo_Result.response">
@@ -15853,7 +15788,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_AddIpMembership_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_AddIpMembership_Result data-text="BaseNetworkSocket_AddIpMembership_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=323)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=324)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_AddIpMembership_Result.response">
@@ -15875,7 +15810,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_AddIpv6Membership_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_AddIpv6Membership_Result data-text="BaseNetworkSocket_AddIpv6Membership_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=354)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=355)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_AddIpv6Membership_Result.response">
@@ -15897,7 +15832,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_Bind_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_Bind_Result data-text="BaseNetworkSocket_Bind_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=223)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=224)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_Bind_Result.response">
@@ -15919,7 +15854,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_Connect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_Connect_Result data-text="BaseNetworkSocket_Connect_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=227)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=228)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_Connect_Result.response">
@@ -15941,7 +15876,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_Disconnect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_Disconnect_Result data-text="BaseNetworkSocket_Disconnect_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=229)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=230)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_Disconnect_Result.response">
@@ -15963,7 +15898,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_DropIpMembership_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_DropIpMembership_Result data-text="BaseNetworkSocket_DropIpMembership_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=327)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=328)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_DropIpMembership_Result.response">
@@ -15985,7 +15920,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_DropIpv6Membership_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_DropIpv6Membership_Result data-text="BaseNetworkSocket_DropIpv6Membership_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=358)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=359)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_DropIpv6Membership_Result.response">
@@ -16007,7 +15942,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpMulticastInterface_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetIpMulticastInterface_Result data-text="BaseNetworkSocket_GetIpMulticastInterface_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=296)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=297)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetIpMulticastInterface_Result.response">
@@ -16029,7 +15964,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpMulticastLoopback_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetIpMulticastLoopback_Result data-text="BaseNetworkSocket_GetIpMulticastLoopback_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=316)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=317)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetIpMulticastLoopback_Result.response">
@@ -16051,7 +15986,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpMulticastTtl_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetIpMulticastTtl_Result data-text="BaseNetworkSocket_GetIpMulticastTtl_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=307)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=308)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetIpMulticastTtl_Result.response">
@@ -16073,7 +16008,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpPacketInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetIpPacketInfo_Result data-text="BaseNetworkSocket_GetIpPacketInfo_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=268)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=269)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetIpPacketInfo_Result.response">
@@ -16095,7 +16030,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpReceiveOriginalDestinationAddress_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetIpReceiveOriginalDestinationAddress_Result data-text="BaseNetworkSocket_GetIpReceiveOriginalDestinationAddress_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=347)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=348)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetIpReceiveOriginalDestinationAddress_Result.response">
@@ -16117,7 +16052,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpReceiveTtl_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetIpReceiveTtl_Result data-text="BaseNetworkSocket_GetIpReceiveTtl_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=286)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=287)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetIpReceiveTtl_Result.response">
@@ -16139,7 +16074,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpReceiveTypeOfService_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetIpReceiveTypeOfService_Result data-text="BaseNetworkSocket_GetIpReceiveTypeOfService_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=277)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=278)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetIpReceiveTypeOfService_Result.response">
@@ -16161,7 +16096,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpTransparent_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetIpTransparent_Result data-text="BaseNetworkSocket_GetIpTransparent_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=336)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=337)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetIpTransparent_Result.response">
@@ -16183,7 +16118,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpTtl_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetIpTtl_Result data-text="BaseNetworkSocket_GetIpTtl_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=259)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=260)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetIpTtl_Result.response">
@@ -16205,7 +16140,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpTypeOfService_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetIpTypeOfService_Result data-text="BaseNetworkSocket_GetIpTypeOfService_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=248)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=249)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetIpTypeOfService_Result.response">
@@ -16227,7 +16162,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpv6MulticastHops_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetIpv6MulticastHops_Result data-text="BaseNetworkSocket_GetIpv6MulticastHops_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=397)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=398)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetIpv6MulticastHops_Result.response">
@@ -16249,7 +16184,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpv6MulticastInterface_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetIpv6MulticastInterface_Result data-text="BaseNetworkSocket_GetIpv6MulticastInterface_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=365)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=366)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetIpv6MulticastInterface_Result.response">
@@ -16271,7 +16206,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpv6MulticastLoopback_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetIpv6MulticastLoopback_Result data-text="BaseNetworkSocket_GetIpv6MulticastLoopback_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=406)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=407)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetIpv6MulticastLoopback_Result.response">
@@ -16293,7 +16228,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpv6Only_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetIpv6Only_Result data-text="BaseNetworkSocket_GetIpv6Only_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=415)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=416)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetIpv6Only_Result.response">
@@ -16315,7 +16250,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpv6ReceiveHopLimit_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetIpv6ReceiveHopLimit_Result data-text="BaseNetworkSocket_GetIpv6ReceiveHopLimit_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=386)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=387)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetIpv6ReceiveHopLimit_Result.response">
@@ -16337,7 +16272,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpv6ReceivePacketInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetIpv6ReceivePacketInfo_Result data-text="BaseNetworkSocket_GetIpv6ReceivePacketInfo_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=448)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=449)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetIpv6ReceivePacketInfo_Result.response">
@@ -16359,7 +16294,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpv6ReceiveTrafficClass_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetIpv6ReceiveTrafficClass_Result data-text="BaseNetworkSocket_GetIpv6ReceiveTrafficClass_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=426)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=427)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetIpv6ReceiveTrafficClass_Result.response">
@@ -16381,7 +16316,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpv6TrafficClass_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetIpv6TrafficClass_Result data-text="BaseNetworkSocket_GetIpv6TrafficClass_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=439)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=440)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetIpv6TrafficClass_Result.response">
@@ -16403,7 +16338,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetIpv6UnicastHops_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetIpv6UnicastHops_Result data-text="BaseNetworkSocket_GetIpv6UnicastHops_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=377)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=378)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetIpv6UnicastHops_Result.response">
@@ -16425,7 +16360,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetOriginalDestination_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetOriginalDestination_Result data-text="BaseNetworkSocket_GetOriginalDestination_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=455)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=456)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetOriginalDestination_Result.response">
@@ -16447,7 +16382,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetPeerName_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetPeerName_Result data-text="BaseNetworkSocket_GetPeerName_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=235)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=236)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetPeerName_Result.response">
@@ -16469,7 +16404,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_GetSockName_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_GetSockName_Result data-text="BaseNetworkSocket_GetSockName_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=231)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=232)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_GetSockName_Result.response">
@@ -16491,7 +16426,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_SetIpMulticastInterface_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_SetIpMulticastInterface_Result data-text="BaseNetworkSocket_SetIpMulticastInterface_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=294)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=295)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_SetIpMulticastInterface_Result.response">
@@ -16513,7 +16448,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_SetIpMulticastLoopback_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_SetIpMulticastLoopback_Result data-text="BaseNetworkSocket_SetIpMulticastLoopback_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=314)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=315)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_SetIpMulticastLoopback_Result.response">
@@ -16535,7 +16470,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_SetIpMulticastTtl_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_SetIpMulticastTtl_Result data-text="BaseNetworkSocket_SetIpMulticastTtl_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=305)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=306)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_SetIpMulticastTtl_Result.response">
@@ -16557,7 +16492,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_SetIpPacketInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_SetIpPacketInfo_Result data-text="BaseNetworkSocket_SetIpPacketInfo_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=266)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=267)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_SetIpPacketInfo_Result.response">
@@ -16579,7 +16514,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_SetIpReceiveOriginalDestinationAddress_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_SetIpReceiveOriginalDestinationAddress_Result data-text="BaseNetworkSocket_SetIpReceiveOriginalDestinationAddress_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=344)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=345)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_SetIpReceiveOriginalDestinationAddress_Result.response">
@@ -16601,7 +16536,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_SetIpReceiveTtl_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_SetIpReceiveTtl_Result data-text="BaseNetworkSocket_SetIpReceiveTtl_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=284)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=285)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_SetIpReceiveTtl_Result.response">
@@ -16623,7 +16558,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_SetIpReceiveTypeOfService_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_SetIpReceiveTypeOfService_Result data-text="BaseNetworkSocket_SetIpReceiveTypeOfService_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=275)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=276)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_SetIpReceiveTypeOfService_Result.response">
@@ -16645,7 +16580,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_SetIpTransparent_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_SetIpTransparent_Result data-text="BaseNetworkSocket_SetIpTransparent_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=333)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=334)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_SetIpTransparent_Result.response">
@@ -16667,7 +16602,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_SetIpTtl_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_SetIpTtl_Result data-text="BaseNetworkSocket_SetIpTtl_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=257)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=258)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_SetIpTtl_Result.response">
@@ -16689,7 +16624,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_SetIpTypeOfService_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_SetIpTypeOfService_Result data-text="BaseNetworkSocket_SetIpTypeOfService_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=246)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=247)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_SetIpTypeOfService_Result.response">
@@ -16711,7 +16646,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_SetIpv6MulticastHops_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_SetIpv6MulticastHops_Result data-text="BaseNetworkSocket_SetIpv6MulticastHops_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=395)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=396)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_SetIpv6MulticastHops_Result.response">
@@ -16733,7 +16668,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_SetIpv6MulticastInterface_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_SetIpv6MulticastInterface_Result data-text="BaseNetworkSocket_SetIpv6MulticastInterface_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=363)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=364)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_SetIpv6MulticastInterface_Result.response">
@@ -16755,7 +16690,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_SetIpv6MulticastLoopback_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_SetIpv6MulticastLoopback_Result data-text="BaseNetworkSocket_SetIpv6MulticastLoopback_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=404)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=405)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_SetIpv6MulticastLoopback_Result.response">
@@ -16777,7 +16712,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_SetIpv6Only_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_SetIpv6Only_Result data-text="BaseNetworkSocket_SetIpv6Only_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=413)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=414)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_SetIpv6Only_Result.response">
@@ -16799,7 +16734,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_SetIpv6ReceiveHopLimit_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_SetIpv6ReceiveHopLimit_Result data-text="BaseNetworkSocket_SetIpv6ReceiveHopLimit_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=384)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=385)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_SetIpv6ReceiveHopLimit_Result.response">
@@ -16821,7 +16756,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_SetIpv6ReceivePacketInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_SetIpv6ReceivePacketInfo_Result data-text="BaseNetworkSocket_SetIpv6ReceivePacketInfo_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=446)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=447)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_SetIpv6ReceivePacketInfo_Result.response">
@@ -16843,7 +16778,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_SetIpv6ReceiveTrafficClass_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_SetIpv6ReceiveTrafficClass_Result data-text="BaseNetworkSocket_SetIpv6ReceiveTrafficClass_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=424)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=425)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_SetIpv6ReceiveTrafficClass_Result.response">
@@ -16865,7 +16800,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_SetIpv6TrafficClass_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_SetIpv6TrafficClass_Result data-text="BaseNetworkSocket_SetIpv6TrafficClass_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=437)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=438)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_SetIpv6TrafficClass_Result.response">
@@ -16887,7 +16822,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_SetIpv6UnicastHops_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_SetIpv6UnicastHops_Result data-text="BaseNetworkSocket_SetIpv6UnicastHops_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=375)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=376)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_SetIpv6UnicastHops_Result.response">
@@ -16909,7 +16844,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseNetworkSocket_Shutdown_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseNetworkSocket_Shutdown_Result data-text="BaseNetworkSocket_Shutdown_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=241)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=242)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseNetworkSocket_Shutdown_Result.response">
@@ -16931,7 +16866,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_GetAcceptConn_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetAcceptConn_Result data-text="BaseSocket_GetAcceptConn_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=153)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=154)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_GetAcceptConn_Result.response">
@@ -16953,7 +16888,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_GetBindToDevice_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetBindToDevice_Result data-text="BaseSocket_GetBindToDevice_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=162)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=163)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_GetBindToDevice_Result.response">
@@ -16975,7 +16910,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_GetBindToInterfaceIndex_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetBindToInterfaceIndex_Result data-text="BaseSocket_GetBindToInterfaceIndex_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=174)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=175)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_GetBindToInterfaceIndex_Result.response">
@@ -16997,7 +16932,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_GetBroadcast_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetBroadcast_Result data-text="BaseSocket_GetBroadcast_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=76)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=77)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_GetBroadcast_Result.response">
@@ -17019,7 +16954,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_GetCookie_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetCookie_Result data-text="BaseSocket_GetCookie_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=211)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=212)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_GetCookie_Result.response">
@@ -17041,7 +16976,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_GetError_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetError_Result data-text="BaseSocket_GetError_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=69)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=70)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_GetError_Result.response">
@@ -17063,7 +16998,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_GetKeepAlive_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetKeepAlive_Result data-text="BaseSocket_GetKeepAlive_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=103)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=104)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_GetKeepAlive_Result.response">
@@ -17085,7 +17020,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_GetLinger_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetLinger_Result data-text="BaseSocket_GetLinger_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=131)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=132)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_GetLinger_Result.response">
@@ -17107,7 +17042,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_GetMark_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetMark_Result data-text="BaseSocket_GetMark_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=205)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=206)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_GetMark_Result.response">
@@ -17129,7 +17064,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_GetNoCheck_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetNoCheck_Result data-text="BaseSocket_GetNoCheck_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=121)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=122)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_GetNoCheck_Result.response">
@@ -17151,7 +17086,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_GetOutOfBandInline_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetOutOfBandInline_Result data-text="BaseSocket_GetOutOfBandInline_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=112)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=113)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_GetOutOfBandInline_Result.response">
@@ -17173,7 +17108,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_GetReceiveBuffer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetReceiveBuffer_Result data-text="BaseSocket_GetReceiveBuffer_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=94)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=95)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_GetReceiveBuffer_Result.response">
@@ -17195,7 +17130,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_GetReuseAddress_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetReuseAddress_Result data-text="BaseSocket_GetReuseAddress_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=60)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=61)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_GetReuseAddress_Result.response">
@@ -17217,7 +17152,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_GetReusePort_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetReusePort_Result data-text="BaseSocket_GetReusePort_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=141)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=142)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_GetReusePort_Result.response">
@@ -17239,7 +17174,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_GetSendBuffer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetSendBuffer_Result data-text="BaseSocket_GetSendBuffer_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=85)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=86)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_GetSendBuffer_Result.response">
@@ -17261,7 +17196,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_GetTimestamp_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetTimestamp_Result data-text="BaseSocket_GetTimestamp_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=186)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=187)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_GetTimestamp_Result.response">
@@ -17283,7 +17218,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_SetBindToDevice_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetBindToDevice_Result data-text="BaseSocket_SetBindToDevice_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=160)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=161)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_SetBindToDevice_Result.response">
@@ -17305,7 +17240,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_SetBindToInterfaceIndex_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetBindToInterfaceIndex_Result data-text="BaseSocket_SetBindToInterfaceIndex_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=171)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=172)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_SetBindToInterfaceIndex_Result.response">
@@ -17327,7 +17262,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_SetBroadcast_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetBroadcast_Result data-text="BaseSocket_SetBroadcast_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=74)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=75)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_SetBroadcast_Result.response">
@@ -17349,7 +17284,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_SetKeepAlive_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetKeepAlive_Result data-text="BaseSocket_SetKeepAlive_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=101)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=102)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_SetKeepAlive_Result.response">
@@ -17371,7 +17306,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_SetLinger_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetLinger_Result data-text="BaseSocket_SetLinger_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=129)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=130)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_SetLinger_Result.response">
@@ -17393,7 +17328,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_SetMark_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetMark_Result data-text="BaseSocket_SetMark_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=197)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=198)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_SetMark_Result.response">
@@ -17415,7 +17350,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_SetNoCheck_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetNoCheck_Result data-text="BaseSocket_SetNoCheck_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=119)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=120)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_SetNoCheck_Result.response">
@@ -17437,7 +17372,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_SetOutOfBandInline_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetOutOfBandInline_Result data-text="BaseSocket_SetOutOfBandInline_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=110)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=111)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_SetOutOfBandInline_Result.response">
@@ -17459,7 +17394,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_SetReceiveBuffer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetReceiveBuffer_Result data-text="BaseSocket_SetReceiveBuffer_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=92)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=93)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_SetReceiveBuffer_Result.response">
@@ -17481,7 +17416,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_SetReuseAddress_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetReuseAddress_Result data-text="BaseSocket_SetReuseAddress_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=58)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=59)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_SetReuseAddress_Result.response">
@@ -17503,7 +17438,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_SetReusePort_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetReusePort_Result data-text="BaseSocket_SetReusePort_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=139)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=140)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_SetReusePort_Result.response">
@@ -17525,7 +17460,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_SetSendBuffer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetSendBuffer_Result data-text="BaseSocket_SetSendBuffer_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=83)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=84)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_SetSendBuffer_Result.response">
@@ -17547,7 +17482,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### BaseSocket_SetTimestamp_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetTimestamp_Result data-text="BaseSocket_SetTimestamp_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=184)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=185)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BaseSocket_SetTimestamp_Result.response">
@@ -17569,7 +17504,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### DatagramSocket_RecvMsgPostflight_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DatagramSocket_RecvMsgPostflight_Result data-text="DatagramSocket_RecvMsgPostflight_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=761)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=762)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DatagramSocket_RecvMsgPostflight_Result.response">
@@ -17591,7 +17526,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### DatagramSocket_SendMsgPreflight_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DatagramSocket_SendMsgPreflight_Result data-text="DatagramSocket_SendMsgPreflight_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=741)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=742)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DatagramSocket_SendMsgPreflight_Result.response">
@@ -17613,7 +17548,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### OptionalUint32 [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#OptionalUint32 data-text="OptionalUint32"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=487)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=488)*
 <p>An optional uint32 value.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -17636,7 +17571,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### OptionalUint8 [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#OptionalUint8 data-text="OptionalUint8"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=480)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=481)*
 <p>An optional byte value.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -17659,7 +17594,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### Provider_DatagramSocketDeprecated_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_DatagramSocketDeprecated_Result data-text="Provider_DatagramSocketDeprecated_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1239)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1244)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Provider_DatagramSocketDeprecated_Result.response">
@@ -17681,7 +17616,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### Provider_DatagramSocketWithOptions_Response [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_DatagramSocketWithOptions_Response data-text="Provider_DatagramSocketWithOptions_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1259)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1264)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Provider_DatagramSocketWithOptions_Response.datagram_socket">
@@ -17703,7 +17638,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### Provider_DatagramSocketWithOptions_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_DatagramSocketWithOptions_Result data-text="Provider_DatagramSocketWithOptions_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1259)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1264)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Provider_DatagramSocketWithOptions_Result.response">
@@ -17725,7 +17660,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### Provider_DatagramSocket_Response [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_DatagramSocket_Response data-text="Provider_DatagramSocket_Response"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1247)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1252)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Provider_DatagramSocket_Response.datagram_socket">
@@ -17747,7 +17682,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### Provider_DatagramSocket_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_DatagramSocket_Result data-text="Provider_DatagramSocket_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1247)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1252)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Provider_DatagramSocket_Result.response">
@@ -17769,7 +17704,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### Provider_InterfaceIndexToName_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Provider_InterfaceIndexToName_Result data-text="Provider_InterfaceIndexToName_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1268)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1273)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Provider_InterfaceIndexToName_Result.response">
@@ -17791,7 +17726,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### Provider_InterfaceNameToFlags_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Provider_InterfaceNameToFlags_Result data-text="Provider_InterfaceNameToFlags_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1282)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1287)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Provider_InterfaceNameToFlags_Result.response">
@@ -17813,7 +17748,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### Provider_InterfaceNameToIndex_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Provider_InterfaceNameToIndex_Result data-text="Provider_InterfaceNameToIndex_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1275)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1280)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Provider_InterfaceNameToIndex_Result.response">
@@ -17835,7 +17770,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### Provider_StreamSocketWithOptions_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_StreamSocketWithOptions_Result data-text="Provider_StreamSocketWithOptions_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1222)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1227)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Provider_StreamSocketWithOptions_Result.response">
@@ -17857,7 +17792,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### Provider_StreamSocket_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_StreamSocket_Result data-text="Provider_StreamSocket_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1230)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1235)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Provider_StreamSocket_Result.response">
@@ -17879,7 +17814,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_Accept_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StreamSocket_Accept_Result data-text="StreamSocket_Accept_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=890)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=891)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_Accept_Result.response">
@@ -17901,7 +17836,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetInfo_Result data-text="StreamSocket_GetInfo_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=896)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=897)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_GetInfo_Result.response">
@@ -17923,7 +17858,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_GetTcpCongestion_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpCongestion_Result data-text="StreamSocket_GetTcpCongestion_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1010)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1011)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_GetTcpCongestion_Result.response">
@@ -17945,7 +17880,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_GetTcpCork_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpCork_Result data-text="StreamSocket_GetTcpCork_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=924)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=925)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_GetTcpCork_Result.response">
@@ -17967,7 +17902,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_GetTcpDeferAccept_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpDeferAccept_Result data-text="StreamSocket_GetTcpDeferAccept_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=978)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=979)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_GetTcpDeferAccept_Result.response">
@@ -17989,7 +17924,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_GetTcpInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpInfo_Result data-text="StreamSocket_GetTcpInfo_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=992)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=993)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_GetTcpInfo_Result.response">
@@ -18011,7 +17946,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_GetTcpKeepAliveCount_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpKeepAliveCount_Result data-text="StreamSocket_GetTcpKeepAliveCount_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=951)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=952)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_GetTcpKeepAliveCount_Result.response">
@@ -18033,7 +17968,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_GetTcpKeepAliveIdle_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpKeepAliveIdle_Result data-text="StreamSocket_GetTcpKeepAliveIdle_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=933)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=934)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_GetTcpKeepAliveIdle_Result.response">
@@ -18055,7 +17990,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_GetTcpKeepAliveInterval_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpKeepAliveInterval_Result data-text="StreamSocket_GetTcpKeepAliveInterval_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=942)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=943)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_GetTcpKeepAliveInterval_Result.response">
@@ -18077,7 +18012,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_GetTcpLinger_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpLinger_Result data-text="StreamSocket_GetTcpLinger_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=969)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=970)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_GetTcpLinger_Result.response">
@@ -18099,7 +18034,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_GetTcpMaxSegment_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpMaxSegment_Result data-text="StreamSocket_GetTcpMaxSegment_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=915)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=916)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_GetTcpMaxSegment_Result.response">
@@ -18121,7 +18056,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_GetTcpNoDelay_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpNoDelay_Result data-text="StreamSocket_GetTcpNoDelay_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=906)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=907)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_GetTcpNoDelay_Result.response">
@@ -18143,7 +18078,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_GetTcpQuickAck_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpQuickAck_Result data-text="StreamSocket_GetTcpQuickAck_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1001)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1002)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_GetTcpQuickAck_Result.response">
@@ -18165,7 +18100,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_GetTcpSynCount_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpSynCount_Result data-text="StreamSocket_GetTcpSynCount_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=960)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=961)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_GetTcpSynCount_Result.response">
@@ -18187,7 +18122,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_GetTcpUserTimeout_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpUserTimeout_Result data-text="StreamSocket_GetTcpUserTimeout_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1019)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1020)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_GetTcpUserTimeout_Result.response">
@@ -18209,7 +18144,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_GetTcpWindowClamp_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpWindowClamp_Result data-text="StreamSocket_GetTcpWindowClamp_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=987)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=988)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_GetTcpWindowClamp_Result.response">
@@ -18231,7 +18166,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_Listen_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_Listen_Result data-text="StreamSocket_Listen_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=886)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=887)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_Listen_Result.response">
@@ -18253,7 +18188,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_SetTcpCongestion_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpCongestion_Result data-text="StreamSocket_SetTcpCongestion_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1008)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1009)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_SetTcpCongestion_Result.response">
@@ -18275,7 +18210,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_SetTcpCork_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpCork_Result data-text="StreamSocket_SetTcpCork_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=922)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=923)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_SetTcpCork_Result.response">
@@ -18297,7 +18232,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_SetTcpDeferAccept_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpDeferAccept_Result data-text="StreamSocket_SetTcpDeferAccept_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=976)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=977)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_SetTcpDeferAccept_Result.response">
@@ -18319,7 +18254,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_SetTcpKeepAliveCount_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpKeepAliveCount_Result data-text="StreamSocket_SetTcpKeepAliveCount_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=949)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=950)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_SetTcpKeepAliveCount_Result.response">
@@ -18341,7 +18276,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_SetTcpKeepAliveIdle_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpKeepAliveIdle_Result data-text="StreamSocket_SetTcpKeepAliveIdle_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=931)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=932)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_SetTcpKeepAliveIdle_Result.response">
@@ -18363,7 +18298,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_SetTcpKeepAliveInterval_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpKeepAliveInterval_Result data-text="StreamSocket_SetTcpKeepAliveInterval_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=940)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=941)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_SetTcpKeepAliveInterval_Result.response">
@@ -18385,7 +18320,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_SetTcpLinger_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpLinger_Result data-text="StreamSocket_SetTcpLinger_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=967)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=968)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_SetTcpLinger_Result.response">
@@ -18407,7 +18342,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_SetTcpMaxSegment_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpMaxSegment_Result data-text="StreamSocket_SetTcpMaxSegment_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=913)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=914)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_SetTcpMaxSegment_Result.response">
@@ -18429,7 +18364,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_SetTcpNoDelay_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpNoDelay_Result data-text="StreamSocket_SetTcpNoDelay_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=904)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=905)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_SetTcpNoDelay_Result.response">
@@ -18451,7 +18386,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_SetTcpQuickAck_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpQuickAck_Result data-text="StreamSocket_SetTcpQuickAck_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=999)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1000)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_SetTcpQuickAck_Result.response">
@@ -18473,7 +18408,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_SetTcpSynCount_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpSynCount_Result data-text="StreamSocket_SetTcpSynCount_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=958)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=959)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_SetTcpSynCount_Result.response">
@@ -18495,7 +18430,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_SetTcpUserTimeout_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpUserTimeout_Result data-text="StreamSocket_SetTcpUserTimeout_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1017)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1018)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_SetTcpUserTimeout_Result.response">
@@ -18517,7 +18452,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### StreamSocket_SetTcpWindowClamp_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpWindowClamp_Result data-text="StreamSocket_SetTcpWindowClamp_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=985)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=986)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamSocket_SetTcpWindowClamp_Result.response">
@@ -18539,7 +18474,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### SynchronousDatagramSocket_RecvMsg_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SynchronousDatagramSocket_RecvMsg_Result data-text="SynchronousDatagramSocket_RecvMsg_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=835)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=836)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SynchronousDatagramSocket_RecvMsg_Result.response">
@@ -18561,7 +18496,7 @@ readiness or shutdown-ness.</p>
 </table>
 
 ### SynchronousDatagramSocket_SendMsg_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SynchronousDatagramSocket_SendMsg_Result data-text="SynchronousDatagramSocket_SendMsg_Result"}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=855)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=856)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SynchronousDatagramSocket_SendMsg_Result.response">
@@ -18588,7 +18523,7 @@ readiness or shutdown-ness.</p>
 ### CmsgRequests [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CmsgRequests data-text="CmsgRequests"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=773)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=774)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -18634,7 +18569,7 @@ Type: <code>uint32</code>
 ### InterfaceFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InterfaceFlags data-text="InterfaceFlags"}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1180)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1185)*
 <p>Bits representing the interface flags as returned by the SIOCGIFFLAGS ioctl
 operation. These bitmasks are intended to track the C API definition. For
 example, <code>InterfaceFlags.UP</code> corresponds to <code>IFF_UP</code>, etc.</p>
@@ -18726,7 +18661,7 @@ example, <code>InterfaceFlags.UP</code> corresponds to <code>IFF_UP</code>, etc.
 ### RecvMsgFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RecvMsgFlags data-text="RecvMsgFlags"}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=627)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=628)*
 <p>Flags controlling RecvMsg behavior.</p>
 
 <table>
@@ -18743,7 +18678,7 @@ Type: <code>uint16</code>
 ### SendMsgFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SendMsgFlags data-text="SendMsgFlags"}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=635)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=636)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -18757,7 +18692,7 @@ Type: <code>uint16</code>
 ### ShutdownMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ShutdownMode data-text="ShutdownMode"}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=32)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=33)*
 <p>Socket shutdown mode.</p>
 
 <table>
@@ -18782,13 +18717,13 @@ Type: <code>uint16</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="DATAGRAM_SOCKET_PROTOCOL_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=696">DATAGRAM_SOCKET_PROTOCOL_NAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=697">DATAGRAM_SOCKET_PROTOCOL_NAME</a></td>
                     <td><code>fuchsia.posix.socket/DatagramSocket</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
         <tr id="FAST_UDP_WAIT_MANY_MAXIMUM_ITEMS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=692">FAST_UDP_WAIT_MANY_MAXIMUM_ITEMS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=693">FAST_UDP_WAIT_MANY_MAXIMUM_ITEMS</a></td>
                 <td>
                     <code>63</code>
                 </td>
@@ -18802,7 +18737,7 @@ for errors on the zircon socket in the same call.</p>
 </td>
         </tr>
         <tr id="SIGNAL_DATAGRAM_ERROR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=24">SIGNAL_DATAGRAM_ERROR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=25">SIGNAL_DATAGRAM_ERROR</a></td>
                 <td>
                     <code><a class='link' href='#USER_SIGNAL_2'>USER_SIGNAL_2</a></code>
                 </td>
@@ -18810,7 +18745,7 @@ for errors on the zircon socket in the same call.</p>
             <td></td>
         </tr>
         <tr id="SIGNAL_DATAGRAM_INCOMING">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=22">SIGNAL_DATAGRAM_INCOMING</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=23">SIGNAL_DATAGRAM_INCOMING</a></td>
                 <td>
                     <code><a class='link' href='#USER_SIGNAL_0'>USER_SIGNAL_0</a></code>
                 </td>
@@ -18818,7 +18753,7 @@ for errors on the zircon socket in the same call.</p>
             <td></td>
         </tr>
         <tr id="SIGNAL_DATAGRAM_OUTGOING">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=23">SIGNAL_DATAGRAM_OUTGOING</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=24">SIGNAL_DATAGRAM_OUTGOING</a></td>
                 <td>
                     <code><a class='link' href='#USER_SIGNAL_1'>USER_SIGNAL_1</a></code>
                 </td>
@@ -18826,7 +18761,7 @@ for errors on the zircon socket in the same call.</p>
             <td></td>
         </tr>
         <tr id="SIGNAL_DATAGRAM_SHUTDOWN_READ">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=25">SIGNAL_DATAGRAM_SHUTDOWN_READ</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=26">SIGNAL_DATAGRAM_SHUTDOWN_READ</a></td>
                 <td>
                     <code><a class='link' href='#USER_SIGNAL_4'>USER_SIGNAL_4</a></code>
                 </td>
@@ -18834,7 +18769,7 @@ for errors on the zircon socket in the same call.</p>
             <td></td>
         </tr>
         <tr id="SIGNAL_DATAGRAM_SHUTDOWN_WRITE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=26">SIGNAL_DATAGRAM_SHUTDOWN_WRITE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=27">SIGNAL_DATAGRAM_SHUTDOWN_WRITE</a></td>
                 <td>
                     <code><a class='link' href='#USER_SIGNAL_5'>USER_SIGNAL_5</a></code>
                 </td>
@@ -18842,7 +18777,7 @@ for errors on the zircon socket in the same call.</p>
             <td></td>
         </tr>
         <tr id="SIGNAL_STREAM_CONNECTED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=29">SIGNAL_STREAM_CONNECTED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=30">SIGNAL_STREAM_CONNECTED</a></td>
                 <td>
                     <code><a class='link' href='#USER_SIGNAL_3'>USER_SIGNAL_3</a></code>
                 </td>
@@ -18850,7 +18785,7 @@ for errors on the zircon socket in the same call.</p>
             <td></td>
         </tr>
         <tr id="SIGNAL_STREAM_INCOMING">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=28">SIGNAL_STREAM_INCOMING</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=29">SIGNAL_STREAM_INCOMING</a></td>
                 <td>
                     <code><a class='link' href='#USER_SIGNAL_0'>USER_SIGNAL_0</a></code>
                 </td>
@@ -18858,19 +18793,19 @@ for errors on the zircon socket in the same call.</p>
             <td></td>
         </tr>
         <tr id="STREAM_SOCKET_PROTOCOL_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=862">STREAM_SOCKET_PROTOCOL_NAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=863">STREAM_SOCKET_PROTOCOL_NAME</a></td>
                     <td><code>fuchsia.posix.socket/StreamSocket</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
         <tr id="SYNCHRONOUS_DATAGRAM_SOCKET_PROTOCOL_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=793">SYNCHRONOUS_DATAGRAM_SOCKET_PROTOCOL_NAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=794">SYNCHRONOUS_DATAGRAM_SOCKET_PROTOCOL_NAME</a></td>
                     <td><code>fuchsia.posix.socket/SynchronousDatagramSocket</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
         <tr id="USER_SIGNAL_0">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=15">USER_SIGNAL_0</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=16">USER_SIGNAL_0</a></td>
                 <td>
                     <code>16777216</code>
                 </td>
@@ -18878,7 +18813,7 @@ for errors on the zircon socket in the same call.</p>
             <td></td>
         </tr>
         <tr id="USER_SIGNAL_1">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=16">USER_SIGNAL_1</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=17">USER_SIGNAL_1</a></td>
                 <td>
                     <code>33554432</code>
                 </td>
@@ -18886,7 +18821,7 @@ for errors on the zircon socket in the same call.</p>
             <td></td>
         </tr>
         <tr id="USER_SIGNAL_2">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=17">USER_SIGNAL_2</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=18">USER_SIGNAL_2</a></td>
                 <td>
                     <code>67108864</code>
                 </td>
@@ -18894,7 +18829,7 @@ for errors on the zircon socket in the same call.</p>
             <td></td>
         </tr>
         <tr id="USER_SIGNAL_3">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=18">USER_SIGNAL_3</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=19">USER_SIGNAL_3</a></td>
                 <td>
                     <code>134217728</code>
                 </td>
@@ -18902,7 +18837,7 @@ for errors on the zircon socket in the same call.</p>
             <td></td>
         </tr>
         <tr id="USER_SIGNAL_4">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=19">USER_SIGNAL_4</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=20">USER_SIGNAL_4</a></td>
                 <td>
                     <code>268435456</code>
                 </td>
@@ -18910,11 +18845,24 @@ for errors on the zircon socket in the same call.</p>
             <td></td>
         </tr>
         <tr id="USER_SIGNAL_5">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=20">USER_SIGNAL_5</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=21">USER_SIGNAL_5</a></td>
                 <td>
                     <code>536870912</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
+        </tr>
+</table>
+
+## **ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="TcpState">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1052">TcpState</a></td>
+            <td>
+                <code>fuchsia.net.tcp/State</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
         </tr>
 </table>

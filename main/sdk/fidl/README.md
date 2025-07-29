@@ -706,6 +706,11 @@
     <td> Provides facilities for migrating from Netstack2 to Netstack3.</td>
 </tr>
 <tr>
+    <td><a href="fuchsia.net.tcp/index">fuchsia.net.tcp</a></td>
+    <td> TCP types used across multiple FIDL endpoints.
+</td>
+</tr>
+<tr>
     <td><a href="fuchsia.overnet.protocol/index">fuchsia.overnet.protocol</a></td>
     <td></td>
 </tr>

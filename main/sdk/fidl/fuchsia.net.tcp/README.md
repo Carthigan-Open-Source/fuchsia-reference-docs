@@ -1,0 +1,193 @@
+<link rel="stylesheet" href="../style.css" />
+
+[TOC]
+# fuchsia.net.tcp
+
+<p>TCP types used across multiple FIDL endpoints.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+
+## **ENUMS**
+
+### CongestionControlState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CongestionControlState data-text="CongestionControlState"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.net.tcp/tcp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tcp/tcp.fidl;l=10)*
+<p>TCP congestion control state machine state.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="CongestionControlState.OPEN">
+<td><h3 id="CongestionControlState.OPEN" class="add-link hide-from-toc">OPEN</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="CongestionControlState.DISORDER">
+<td><h3 id="CongestionControlState.DISORDER" class="add-link hide-from-toc">DISORDER</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="CongestionControlState.CONGESTION_WINDOW_REDUCED">
+<td><h3 id="CongestionControlState.CONGESTION_WINDOW_REDUCED" class="add-link hide-from-toc">CONGESTION_WINDOW_REDUCED</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="CongestionControlState.RECOVERY">
+<td><h3 id="CongestionControlState.RECOVERY" class="add-link hide-from-toc">RECOVERY</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="CongestionControlState.LOSS">
+<td><h3 id="CongestionControlState.LOSS" class="add-link hide-from-toc">LOSS</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+</table>
+
+### State [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#State data-text="State"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.net.tcp/tcp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tcp/tcp.fidl;l=19)*
+<p>TCP state machine state.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="State.ESTABLISHED">
+<td><h3 id="State.ESTABLISHED" class="add-link hide-from-toc">ESTABLISHED</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="State.SYN_SENT">
+<td><h3 id="State.SYN_SENT" class="add-link hide-from-toc">SYN_SENT</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="State.SYN_RECV">
+<td><h3 id="State.SYN_RECV" class="add-link hide-from-toc">SYN_RECV</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="State.FIN_WAIT1">
+<td><h3 id="State.FIN_WAIT1" class="add-link hide-from-toc">FIN_WAIT1</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+        <tr id="State.FIN_WAIT2">
+<td><h3 id="State.FIN_WAIT2" class="add-link hide-from-toc">FIN_WAIT2</h3></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr>
+        <tr id="State.TIME_WAIT">
+<td><h3 id="State.TIME_WAIT" class="add-link hide-from-toc">TIME_WAIT</h3></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr>
+        <tr id="State.CLOSE">
+<td><h3 id="State.CLOSE" class="add-link hide-from-toc">CLOSE</h3></td>
+            <td><code>7</code></td>
+            <td></td>
+        </tr>
+        <tr id="State.CLOSE_WAIT">
+<td><h3 id="State.CLOSE_WAIT" class="add-link hide-from-toc">CLOSE_WAIT</h3></td>
+            <td><code>8</code></td>
+            <td></td>
+        </tr>
+        <tr id="State.LAST_ACK">
+<td><h3 id="State.LAST_ACK" class="add-link hide-from-toc">LAST_ACK</h3></td>
+            <td><code>9</code></td>
+            <td></td>
+        </tr>
+        <tr id="State.LISTEN">
+<td><h3 id="State.LISTEN" class="add-link hide-from-toc">LISTEN</h3></td>
+            <td><code>10</code></td>
+            <td></td>
+        </tr>
+        <tr id="State.CLOSING">
+<td><h3 id="State.CLOSING" class="add-link hide-from-toc">CLOSING</h3></td>
+            <td><code>11</code></td>
+            <td></td>
+        </tr>
+</table>
+
+
+## **TABLES**
+
+### Info  {#Info data-text="Info"}
+
+
+*Defined in [fuchsia.net.tcp/tcp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tcp/tcp.fidl;l=34)*
+<p>TCP protocol state.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Info.state">
+<td><h3 id="Info.state" class="add-link hide-from-toc">1</h3></td>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#State'>State</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Info.ca_state">
+<td><h3 id="Info.ca_state" class="add-link hide-from-toc">2</h3></td>
+            <td><code>ca_state</code></td>
+            <td>
+                <code><a class='link' href='#CongestionControlState'>CongestionControlState</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Info.rto_usec">
+<td><h3 id="Info.rto_usec" class="add-link hide-from-toc">11</h3></td>
+            <td><code>rto_usec</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Info.rtt_usec">
+<td><h3 id="Info.rtt_usec" class="add-link hide-from-toc">26</h3></td>
+            <td><code>rtt_usec</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Info.rtt_var_usec">
+<td><h3 id="Info.rtt_var_usec" class="add-link hide-from-toc">27</h3></td>
+            <td><code>rtt_var_usec</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Info.snd_ssthresh">
+<td><h3 id="Info.snd_ssthresh" class="add-link hide-from-toc">28</h3></td>
+            <td><code>snd_ssthresh</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Info.snd_cwnd">
+<td><h3 id="Info.snd_cwnd" class="add-link hide-from-toc">29</h3></td>
+            <td><code>snd_cwnd</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Info.reorder_seen">
+<td><h3 id="Info.reorder_seen" class="add-link hide-from-toc">54</h3></td>
+            <td><code>reorder_seen</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+
+
+
