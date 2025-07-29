@@ -9,55 +9,62 @@
 
 ## **STRUCTS**
 
-### PartitionMapEntry  {#PartitionMapEntry data-text="PartitionMapEntry"}
-*Defined in [fuchsia.boot.metadata/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot.metadata/metadata.fidl;l=21)*
-<p>This is a direct copy of <a class='link' href='#zbi.PartitionMap'>zbi.PartitionMap</a>.</p>
+### Partition  {#Partition data-text="Partition"}
+*Defined in [fuchsia.boot.metadata/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot.metadata/metadata.fidl;l=20)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="PartitionMapEntry.block_count">
-            <td><code>block_count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Total blocks used on the device.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="PartitionMapEntry.block_size">
-            <td><code>block_size</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Size of each block in bytes.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="PartitionMapEntry.partition_count">
-            <td><code>partition_count</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Number of partitions in the map.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="PartitionMapEntry.reserved">
-            <td><code>reserved</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Reserved for future use.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="PartitionMapEntry.guid">
-            <td><code>guid</code></td>
+        <tr id="Partition.type_guid">
+            <td><code>type_guid</code></td>
             <td>
                 <code><a class='link' href='#PartitionGuid'>PartitionGuid</a></code>
             </td>
-            <td><p>Device GUID.</p>
+            <td><p>GUID specifying the format and use of data stored in the partition.</p>
 </td>
+            <td>No default</td>
+        </tr>
+        <tr id="Partition.unique_guid">
+            <td><code>unique_guid</code></td>
+            <td>
+                <code><a class='link' href='#PartitionGuid'>PartitionGuid</a></code>
+            </td>
+            <td><p>GUID unique to this partition.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="Partition.first_block">
+            <td><code>first_block</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>First block occupied by this partition.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="Partition.last_block">
+            <td><code>last_block</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Last block occupied by this partition.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="Partition.flags">
+            <td><code>flags</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Reserved for future use. Set to 0.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="Partition.name">
+            <td><code>name</code></td>
+            <td>
+                <code>string:32</code>
+            </td>
+            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -85,29 +92,64 @@
         </tr>
 </table>
 
-### PartitionMapMetadata  {#PartitionMapMetadata data-text="PartitionMapMetadata"}
+### PartitionMap  {#PartitionMap data-text="PartitionMap"}
 
 
-*Defined in [fuchsia.boot.metadata/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot.metadata/metadata.fidl;l=40)*
-<p>Metadata containing the partition map for raw block device.</p>
+*Defined in [fuchsia.boot.metadata/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot.metadata/metadata.fidl;l=41)*
+<p>The partition map as described in the Zircon Boot Image.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="PartitionMapMetadata.partition_map">
-<td><h3 id="PartitionMapMetadata.partition_map" class="add-link hide-from-toc">1</h3></td>
-            <td><code>partition_map</code></td>
+        <tr id="PartitionMap.block_count">
+<td><h3 id="PartitionMap.block_count" class="add-link hide-from-toc">1</h3></td>
+            <td><code>block_count</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#PartitionMapEntry'>PartitionMapEntry</a>&gt;</code>
+                <code>uint64</code>
             </td>
-            <td><p>The partition map as described in the Zircon Boot Image.</p>
+            <td><p>Total blocks used on the device.</p>
 </td>
+        </tr>
+        <tr id="PartitionMap.block_size">
+<td><h3 id="PartitionMap.block_size" class="add-link hide-from-toc">2</h3></td>
+            <td><code>block_size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Size of each block in bytes.</p>
+</td>
+        </tr>
+        <tr id="PartitionMap.reserved">
+<td><h3 id="PartitionMap.reserved" class="add-link hide-from-toc">4</h3></td>
+            <td><code>reserved</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Reserved for future use.</p>
+</td>
+        </tr>
+        <tr id="PartitionMap.guid">
+<td><h3 id="PartitionMap.guid" class="add-link hide-from-toc">5</h3></td>
+            <td><code>guid</code></td>
+            <td>
+                <code><a class='link' href='#PartitionGuid'>PartitionGuid</a></code>
+            </td>
+            <td><p>Device GUID.</p>
+</td>
+        </tr>
+        <tr id="PartitionMap.partitions">
+<td><h3 id="PartitionMap.partitions" class="add-link hide-from-toc">6</h3></td>
+            <td><code>partitions</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Partition'>Partition</a>&gt;</code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
 ### SerialNumberMetadata  {#SerialNumberMetadata data-text="SerialNumberMetadata"}
 
 
-*Defined in [fuchsia.boot.metadata/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot.metadata/metadata.fidl;l=50)*
+*Defined in [fuchsia.boot.metadata/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot.metadata/metadata.fidl;l=61)*
 <p>Metadata containing the device's serial number.</p>
 
 <table>
@@ -133,13 +175,13 @@
         <tr id="PARTITION_GUID_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot.metadata/metadata.fidl;l=16">PARTITION_GUID_LEN</a></td>
                 <td>
-                    <code>32</code>
+                    <code>16</code>
                 </td>
                 <td><code>uint64</code></td>
             <td></td>
         </tr>
         <tr id="SERIAL_NUMBER_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot.metadata/metadata.fidl;l=46">SERIAL_NUMBER_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot.metadata/metadata.fidl;l=57">SERIAL_NUMBER_LEN</a></td>
                 <td>
                     <code>32</code>
                 </td>
