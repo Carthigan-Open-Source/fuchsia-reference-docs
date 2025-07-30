@@ -22,34 +22,43 @@ Type: <code>uint32</code>
         <tr id="CongestionControlState.OPEN">
 <td><h3 id="CongestionControlState.OPEN" class="add-link hide-from-toc">OPEN</h3></td>
             <td><code>0</code></td>
-            <td></td>
+            <td><p>No indication of duplicate ACKs or loss. Everything is fine.</p>
+</td>
         </tr>
         <tr id="CongestionControlState.DISORDER">
 <td><h3 id="CongestionControlState.DISORDER" class="add-link hide-from-toc">DISORDER</h3></td>
             <td><code>1</code></td>
-            <td></td>
+            <td><p>Received SACK blocks duplicate ACKs, assumed to be due to packet loss
+or reordering.</p>
+</td>
         </tr>
         <tr id="CongestionControlState.CONGESTION_WINDOW_REDUCED">
 <td><h3 id="CongestionControlState.CONGESTION_WINDOW_REDUCED" class="add-link hide-from-toc">CONGESTION_WINDOW_REDUCED</h3></td>
             <td><code>2</code></td>
-            <td></td>
+            <td><p>Sending rate reduced due to congestion signal. This is either an ECN or
+local queue overrun.</p>
+</td>
         </tr>
         <tr id="CongestionControlState.RECOVERY">
 <td><h3 id="CongestionControlState.RECOVERY" class="add-link hide-from-toc">RECOVERY</h3></td>
             <td><code>3</code></td>
-            <td></td>
+            <td><p>Sender has entered either fast recovery (after seeing enough duplicate
+ACKs) or SACK-based recovery</p>
+</td>
         </tr>
         <tr id="CongestionControlState.LOSS">
 <td><h3 id="CongestionControlState.LOSS" class="add-link hide-from-toc">LOSS</h3></td>
             <td><code>4</code></td>
-            <td></td>
+            <td><p>Sender hit RTO and entered slow start. Exits when all retransmitted
+packets have been ACKed.</p>
+</td>
         </tr>
 </table>
 
 ### State [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#State data-text="State"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.tcp/tcp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tcp/tcp.fidl;l=19)*
+*Defined in [fuchsia.net.tcp/tcp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tcp/tcp.fidl;l=28)*
 <p>TCP state machine state.</p>
 
 <table>
@@ -117,7 +126,7 @@ Type: <code>uint32</code>
 ### Info  {#Info data-text="Info"}
 
 
-*Defined in [fuchsia.net.tcp/tcp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tcp/tcp.fidl;l=34)*
+*Defined in [fuchsia.net.tcp/tcp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tcp/tcp.fidl;l=43)*
 <p>TCP protocol state.</p>
 
 <table>
@@ -128,7 +137,8 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#State'>State</a></code>
             </td>
-            <td></td>
+            <td><p>The current state of the TCP state machine.</p>
+</td>
         </tr>
         <tr id="Info.ca_state">
 <td><h3 id="Info.ca_state" class="add-link hide-from-toc">2</h3></td>
@@ -136,7 +146,8 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#CongestionControlState'>CongestionControlState</a></code>
             </td>
-            <td></td>
+            <td><p>The current state of the TCP congention avoidance state machine.</p>
+</td>
         </tr>
         <tr id="Info.rto_usec">
 <td><h3 id="Info.rto_usec" class="add-link hide-from-toc">11</h3></td>
@@ -144,7 +155,8 @@ Type: <code>uint32</code>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>The current RTO value in microseconds.</p>
+</td>
         </tr>
         <tr id="Info.rtt_usec">
 <td><h3 id="Info.rtt_usec" class="add-link hide-from-toc">26</h3></td>
@@ -152,7 +164,8 @@ Type: <code>uint32</code>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>The estimated smoothed roundtrip time in microseconds.</p>
+</td>
         </tr>
         <tr id="Info.rtt_var_usec">
 <td><h3 id="Info.rtt_var_usec" class="add-link hide-from-toc">27</h3></td>
@@ -160,7 +173,8 @@ Type: <code>uint32</code>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>The smoothed mean deviation of the roundtrip time in microseconds.</p>
+</td>
         </tr>
         <tr id="Info.snd_ssthresh">
 <td><h3 id="Info.snd_ssthresh" class="add-link hide-from-toc">28</h3></td>
@@ -168,7 +182,8 @@ Type: <code>uint32</code>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>The sending slow start threshold in segments.</p>
+</td>
         </tr>
         <tr id="Info.snd_cwnd">
 <td><h3 id="Info.snd_cwnd" class="add-link hide-from-toc">29</h3></td>
@@ -176,7 +191,8 @@ Type: <code>uint32</code>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>The current sending congestion window in segments.</p>
+</td>
         </tr>
         <tr id="Info.reorder_seen">
 <td><h3 id="Info.reorder_seen" class="add-link hide-from-toc">54</h3></td>
@@ -184,7 +200,8 @@ Type: <code>uint32</code>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td><p>Whether the connection thinks it has ever seen reordering.</p>
+</td>
         </tr>
 </table>
 
