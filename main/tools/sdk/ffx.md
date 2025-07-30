@@ -75,6 +75,7 @@ __Subcommands__ | &nbsp;
 | [test](#ffx_test) | Run test suite
 | [trace](#ffx_trace) | Tracing is a tool that allows you to collect, aggregate, and visualize diagnostic tracing information from both userspace processes and the Zircon kernel on a Fuchsia device.
 | [triage](#ffx_triage) | Analyze Logs and Inspect in snapshots to find problems.
+| [usb-driver](#ffx_usb-driver) | Start a long-running process to drive USB-connected Fuchsia devices and allow them to be connected to from FFX.
 | [version](#ffx_version) | Print out ffx tool and daemon versions
 | [wlan](#ffx_wlan) | Developer tool for manipulating WLAN state.
 | [wm](#ffx_wm) | Control views presented by the window manager.
@@ -18542,6 +18543,30 @@ __Options__ | &nbsp;
 | <nobr>--data</nobr> | path to snapshot.zip or uncompressed dir
 | <nobr>--tag</nobr> | adds an action tags to include
 | <nobr>--exclude-tag</nobr> | adds an action tags to exclude
+
+
+
+
+
+
+
+
+
+
+## usb-driver {#ffx_usb-driver}
+
+Start a long-running process to drive USB-connected Fuchsia devices and allow them to be connected to from FFX.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx usb-driver [--background]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--background</nobr> | whether to fork the driver process into the background rather than run
 
 
 
