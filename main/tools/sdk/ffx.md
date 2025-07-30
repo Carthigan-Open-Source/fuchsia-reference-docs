@@ -12840,13 +12840,14 @@ Get the product version of a Product Bundle.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product get-version product_bundle
+Usage:  ffx product get-version [--include-dependencies] artifact
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+| <nobr>--include-dependencies</nobr> | when true, return version info for all included assembly artifacts.
 
 
 
