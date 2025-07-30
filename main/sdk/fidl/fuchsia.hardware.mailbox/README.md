@@ -81,7 +81,7 @@ waits for the destination core to ack the message.</p>
 
 
 *Defined in [fuchsia.hardware.mailbox/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/metadata.fidl;l=14)*
-<p>'MBOX'</p>
+<p><code>ControllerInfo</code> is passed to mailbox controller drivers via metadata.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -132,20 +132,6 @@ waits for the destination core to ack the message.</p>
 
 
 
-## **CONSTANTS**
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
-        <tr id="CONTROLLER_INFO_METADATA_TYPE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/metadata.fidl;l=13">CONTROLLER_INFO_METADATA_TYPE</a></td>
-                <td>
-                    <code>1481589325</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p><code>ControllerInfo</code> is passed to mailbox controller drivers via metadata.</p>
-</td>
-        </tr>
-</table>
 
 ## **SERVICES**
 
