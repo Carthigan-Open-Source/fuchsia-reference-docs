@@ -204,6 +204,151 @@ does not support this protocol.</li>
 </table>
 
 
+## Epskc {#Epskc}
+*Defined in [fuchsia.lowpan.thread/epskc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/epskc.fidl;l=45)*
+<p>ePSKc configuration protocol</p>
+<p>This allows callers to interact with the Thread stack's ePSKc functionality
+to produce or invalidate ephemeral keys.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+### StartEphemeralKey {#Epskc.StartEphemeralKey}
+
+<p>Starts the ephemeral key handler.</p>
+<p>The ePSKc functionality must first be enabled via
+fuchsia.lowpan.thread/FeatureConnector.</p>
+<p>The lifetime is in units of milliseconds.</p>
+<p>From OpenThread:</p>
+<p>When successfully set, the ephemeral key can be used only once by an
+external commissioner candidate to establish a secure session. After the
+commissioner candidate disconnects, the use of the ephemeral key is
+stopped.</p>
+<p>The maximum ephemeral key lifetime is 10 minutes.</p>
+<p>If a lifetime of 0 is provided, OpenThread will use its default lifetime
+of 2 minutes.</p>
+<p>If the lifetime expires, the use of the ephemeral key is stopped, and
+any connected session using the key is immediately disconnected.</p>
+<p>The Ephemeral Key Manager limits the number of failed DTLS connections
+to 10 attempts. After the 10th failed attempt, the use of the ephemeral
+key is automatically stopped (even if the lifetime has not yet expired).</p>
+<ul>
+<li><code>ZX_ERR_INVALID_ARGS</code>: The specified lifetime is greater than allowed.</li>
+<li><code>ZX_ERR_BAD_STATE</code>: The ePSKc functionality has not been enabled.</li>
+<li><code>ZX_ERR_INTERNAL</code>: There was a failure in generating the ephemeral key.`</li>
+</ul>
+
+
+
+#### Request {#Epskc.StartEphemeralKey_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>lifetime</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Epskc.StartEphemeralKey_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Epskc_StartEphemeralKey_Result'>Epskc_StartEphemeralKey_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### StopEphemeralKey {#Epskc.StopEphemeralKey}
+
+<p>Stops the ephemeral key use.</p>
+<p>Existing sessions are terminated if retain_active_session is false.
+If retain_active_session is true and there is an ongoing session, the
+ephemeral key is not stopped.</p>
+<p>The ePSKc functionality must first be enabled via
+fuchsia.lowpan.thread/FeatureConnector.</p>
+<ul>
+<li><code>ZX_ERR_BAD_STATE</code>: The ePSKc functionality has not been enabled or
+<code>retain_active_session</code> is true and there is an active session.</li>
+</ul>
+
+
+
+#### Request {#Epskc.StopEphemeralKey_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>retain_active_session</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Epskc.StopEphemeralKey_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Epskc_StopEphemeralKey_Result'>Epskc_StopEphemeralKey_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+## EpskcConnector {#EpskcConnector}
+*Defined in [fuchsia.lowpan.thread/epskc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/epskc.fidl;l=17)*
+<p>Protocol for connecting to <a class='link' href='#Epskc'>Epskc</a> on a LoWPAN device.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+### Connect {#EpskcConnector.Connect}
+
+<p>Connects to the <a class='link' href='#Epskc'>Epskc</a> protocol on the
+named LoWPAN device.</p>
+<p>The name of the interface can be learned by calling
+<a class='link' href='../fuchsia.lowpan/'>fuchsia.lowpan</a>/<a class='link' href='../fuchsia.lowpan/#Lookup.GetDevices'>Lookup.GetDevices</a>.</p>
+<p>If there is an error in processing this request
+the given channel is closed and an epitaph code used
+to describe the reason for the failure:</p>
+<ul>
+<li><code>ZX_ERR_INVALID_ARGUMENT</code>: The given interface name
+was not formatted correctly or otherwise invalid.</li>
+<li><code>ZX_ERR_NOT_FOUND</code>: No interface was found with the
+given name.</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code>: The interface exists but
+does not support this protocol.</li>
+</ul>
+
+
+
+#### Request {#EpskcConnector.Connect_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.lowpan/'>fuchsia.lowpan</a>/<a class='link' href='../fuchsia.lowpan/#InterfaceName'>InterfaceName</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>server_end</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#Epskc'>Epskc</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ## Feature {#Feature}
 *Defined in [fuchsia.lowpan.thread/feature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/feature.fidl;l=93)*
 <p>Protocol for fetching and updating the OpenThread feature configuration
@@ -429,6 +574,26 @@ interface.</p>
 
 
 ## **STRUCTS**
+
+### Epskc_StartEphemeralKey_Response  {#Epskc_StartEphemeralKey_Response data-text="Epskc_StartEphemeralKey_Response"}
+*Defined in [fuchsia.lowpan.thread/epskc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/epskc.fidl;l=77)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Epskc_StartEphemeralKey_Response.key">
+            <td><code>key</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;:32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Epskc_StopEphemeralKey_Response  {#Epskc_StopEphemeralKey_Response data-text="Epskc_StopEphemeralKey_Response"}
+*Defined in [fuchsia.lowpan.thread/epskc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/epskc.fidl;l=94)*
+
+&lt;EMPTY&gt;
 
 ### TxtEntries  {#TxtEntries data-text="TxtEntries"}
 *Defined in [fuchsia.lowpan.thread/meshcop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/meshcop.fidl;l=59)*
@@ -674,6 +839,68 @@ be used in lowpan-ot-driver.</p>
 </table>
 
 
+## **UNIONS**
+
+### Epskc_StartEphemeralKey_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Epskc_StartEphemeralKey_Result data-text="Epskc_StartEphemeralKey_Result"}
+*Defined in [fuchsia.lowpan.thread/epskc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/epskc.fidl;l=77)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Epskc_StartEphemeralKey_Result.response">
+<td><h3 id="Epskc_StartEphemeralKey_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Epskc_StartEphemeralKey_Response'>Epskc_StartEphemeralKey_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Epskc_StartEphemeralKey_Result.err">
+<td><h3 id="Epskc_StartEphemeralKey_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Epskc_StartEphemeralKey_Result.framework_err">
+<td><h3 id="Epskc_StartEphemeralKey_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Epskc_StopEphemeralKey_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Epskc_StopEphemeralKey_Result data-text="Epskc_StopEphemeralKey_Result"}
+*Defined in [fuchsia.lowpan.thread/epskc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/epskc.fidl;l=94)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Epskc_StopEphemeralKey_Result.response">
+<td><h3 id="Epskc_StopEphemeralKey_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Epskc_StopEphemeralKey_Response'>Epskc_StopEphemeralKey_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Epskc_StopEphemeralKey_Result.err">
+<td><h3 id="Epskc_StopEphemeralKey_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Epskc_StopEphemeralKey_Result.framework_err">
+<td><h3 id="Epskc_StopEphemeralKey_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 
 
 ## **CONSTANTS**
@@ -687,6 +914,17 @@ be used in lowpan-ot-driver.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td></td>
+        </tr>
+        <tr id="OT_BORDER_AGENT_MAX_EPHEMERAL_KEY_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/epskc.fidl;l=12">OT_BORDER_AGENT_MAX_EPHEMERAL_KEY_LENGTH</a></td>
+                <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Maximum length of the ephemeral key used by OpenThread Border Agent.
+See https://openthread.io/reference/group/api-border-agent for more details.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
         </tr>
 </table>
 
