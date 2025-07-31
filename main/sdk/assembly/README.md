@@ -19,12 +19,6 @@
     <td>A single archivist pipeline config.</td>
 </tr>
 <tr>
-    <td><a href="/reference/assembly/AssemblyConfig">AssemblyConfig</a></td>
-    <td>Configuration for a Product Assembly operation.
-
-This is a high-level operation that takes a more abstract description of what is desired in the assembled product images, and then generates the complete Image Assembly configuration (`ImageAssemblyConfig`) from that.</td>
-</tr>
-<tr>
     <td><a href="/reference/assembly/AudioConfig">AudioConfig</a></td>
     <td>Failed to generate docs for complex AudioConfig enum: b/332348955
 
@@ -393,10 +387,6 @@ What should happen if the device runs out-of-memory.</td>
 no description</td>
 </tr>
 <tr>
-    <td><a href="/reference/assembly/PlatformConfig">PlatformConfig</a></td>
-    <td>Platform configuration options.  These are the options that pertain to the platform itself, not anything provided by the product.</td>
-</tr>
-<tr>
     <td><a href="/reference/assembly/PlatformConnectivityConfig">PlatformConnectivityConfig</a></td>
     <td>Platform configuration options for the connectivity area.</td>
 </tr>
@@ -423,6 +413,10 @@ no description</td>
 <tr>
     <td><a href="/reference/assembly/PlatformSessionConfig">PlatformSessionConfig</a></td>
     <td>Platform configuration options for the session.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/PlatformSettings">PlatformSettings</a></td>
+    <td>Platform configuration options.  These are the options that pertain to the platform itself, not anything provided by the product.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/PlatformStarnixConfig">PlatformStarnixConfig</a></td>
@@ -460,7 +454,9 @@ This config exists in both board and platform configs, to allow board config to 
 </tr>
 <tr>
     <td><a href="/reference/assembly/ProductConfig">ProductConfig</a></td>
-    <td>The Product-provided configuration details.</td>
+    <td>Configuration for a Product Assembly operation.
+
+This is a high-level operation that takes a more abstract description of what is desired in the assembled product images, and then generates the complete Image Assembly configuration (`ImageProductConfig`) from that.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/ProductConfigData">ProductConfigData</a></td>
@@ -495,6 +491,10 @@ This also includes configuration for those packages:
     <td>Product configuration options for the session:
 
 <code>json5 session: &#123; url: "fuchsia-pkg://fuchsia.com/my_session#meta/my_session.cm", initial_element: &#123; collection: "elements", url: "fuchsia-pkg://fuchsia.com/my_component#meta/my_component.cm" view_id_annotation: "my_component" &#125; &#125; <code></td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ProductSettings">ProductSettings</a></td>
+    <td>The Product-provided configuration details.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/ProprietaryTee">ProprietaryTee</a></td>

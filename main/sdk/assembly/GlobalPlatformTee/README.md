@@ -9,7 +9,7 @@ Configuration of platform-provided TEE stack.
             <td><code>vector</code></td>
             <td>Components which depend on trusted applications running in the TEE.
 
-*NOTE*: This configuration parameter replaces `ProductConfig::tee_clients`.</td>
+*NOTE*: This configuration parameter replaces `ProductSettings::tee_clients`.</td>
             <td></td>
         </tr>
 </table>

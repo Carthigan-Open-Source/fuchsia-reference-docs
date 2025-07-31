@@ -19,9 +19,9 @@ This config exists in both board and platform configs, to allow board config to 
 
 Normally json\[5] would be preferable for config, but we generate this config in rust using FIDL types (to avoid repetition and to take advantage of FIDL rust codegen), and there's no json schema for FIDL types.
 
-In board_config::PlatformConfig.sysmem_defaults, this field must be None (see BoardProvidedConfig.sysmem_format_costs instead). In platform_config::PlatformConfig.sysmem, this field can be Some.
+In board_config::PlatformSettings.sysmem_defaults, this field must be None (see BoardProvidedConfig.sysmem_format_costs instead). In platform_settings::PlatformSettings.sysmem, this field can be Some.
 
-A later entry with equal FormatCostKey will override an earlier entry (both within a single file and across files). Entries in platform_config::PlatformConfig.sysmem field are logically after entries in BoardProvidedConfig.sysmem_format_costs field.</td>
+A later entry with equal FormatCostKey will override an earlier entry (both within a single file and across files). Entries in platform_settings::PlatformSettings.sysmem field are logically after entries in BoardProvidedConfig.sysmem_format_costs field.</td>
             <td></td>
         </tr>
         <tr id="contiguous_memory_size">

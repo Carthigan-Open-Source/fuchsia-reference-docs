@@ -1,4 +1,4 @@
-# PlatformConfig
+# PlatformSettings
 
 Platform configuration options.  These are the options that pertain to the platform itself, not anything provided by the product.
 
