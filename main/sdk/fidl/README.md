@@ -656,6 +656,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.memory.sampler/index">fuchsia.memory.sampler</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.memorypressure/index">fuchsia.memorypressure</a></td>
     <td></td>
 </tr>
