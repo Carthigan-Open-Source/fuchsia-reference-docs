@@ -10,7 +10,7 @@
 ## **STRUCTS**
 
 ### AntennaId  {#AntennaId data-text="AntennaId"}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=37)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=39)*
 <p>Identifier for antenna.</p>
 
 <table>
@@ -35,7 +35,7 @@
 </table>
 
 ### HistBucket  {#HistBucket data-text="HistBucket"}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=8)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=10)*
 <p>Histogram bucket.</p>
 
 <table>
@@ -62,7 +62,7 @@ described below in the comments for each type.</p>
 </table>
 
 ### NoiseFloorHistogram  {#NoiseFloorHistogram data-text="NoiseFloorHistogram"}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=51)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=53)*
 <p>Histogram for noise floor samples.</p>
 
 <table>
@@ -108,7 +108,7 @@ means there were 50 frames counted that had a noise floor of -90 dBm.</p>
 </table>
 
 ### RssiHistogram  {#RssiHistogram data-text="RssiHistogram"}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=99)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=101)*
 <p>Histogram for received signal strength indicator (RSSI).</p>
 
 <table>
@@ -154,7 +154,7 @@ there were 50 frames counted that had a signal level of -30 dBm.</p>
 </table>
 
 ### RxRateIndexHistogram  {#RxRateIndexHistogram data-text="RxRateIndexHistogram"}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=65)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=67)*
 <p>Histogram for received data rate.</p>
 
 <table>
@@ -219,7 +219,7 @@ to N-MCS 15 (BW40:SGI).</p>
 </table>
 
 ### SnrHistogram  {#SnrHistogram data-text="SnrHistogram"}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=113)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=115)*
 <p>Histogram for signal to noise ratio (SNR).</p>
 
 <table>
@@ -265,7 +265,7 @@ counted that had a SNR of 60 dB.</p>
 </table>
 
 ### UnnamedCounter  {#UnnamedCounter data-text="UnnamedCounter"}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=131)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=133)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -288,7 +288,7 @@ counted that had a SNR of 60 dB.</p>
 </table>
 
 ### UnnamedGauge  {#UnnamedGauge data-text="UnnamedGauge"}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=136)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=138)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -316,7 +316,7 @@ counted that had a SNR of 60 dB.</p>
 ### AntennaFreq [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AntennaFreq data-text="AntennaFreq"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=29)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=31)*
 <p>Antenna frequency.</p>
 
 <table>
@@ -338,7 +338,7 @@ Type: <code>uint8</code>
 ### GaugeStatistic [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GaugeStatistic data-text="GaugeStatistic"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=176)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=178)*
 <p>Statistics supported by the Gauge type.</p>
 
 <table>
@@ -373,7 +373,7 @@ Type: <code>uint8</code>
 ### HistScope [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HistScope data-text="HistScope"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=45)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=47)*
 <p>The scope of the histogram, e.g. if the histogram contains data for the entire station, or has
 data for just a single antenna.</p>
 
@@ -394,10 +394,51 @@ data for just a single antenna.</p>
 
 ## **TABLES**
 
+### ConnectionSignalReport  {#ConnectionSignalReport data-text="ConnectionSignalReport"}
+
+
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=224)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ConnectionSignalReport.channel">
+<td><h3 id="ConnectionSignalReport.channel" class="add-link hide-from-toc">1</h3></td>
+            <td><code>channel</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#WlanChannel'>WlanChannel</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConnectionSignalReport.tx_rate_500kbps">
+<td><h3 id="ConnectionSignalReport.tx_rate_500kbps" class="add-link hide-from-toc">2</h3></td>
+            <td><code>tx_rate_500kbps</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConnectionSignalReport.rssi_dbm">
+<td><h3 id="ConnectionSignalReport.rssi_dbm" class="add-link hide-from-toc">3</h3></td>
+            <td><code>rssi_dbm</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConnectionSignalReport.snr_db">
+<td><h3 id="ConnectionSignalReport.snr_db" class="add-link hide-from-toc">4</h3></td>
+            <td><code>snr_db</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### ConnectionStats  {#ConnectionStats data-text="ConnectionStats"}
 
 
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=148)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=150)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -478,7 +519,7 @@ related counters would reset on a new connection.</p>
 ### IfaceHistogramStats  {#IfaceHistogramStats data-text="IfaceHistogramStats"}
 
 
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=205)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=207)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -523,7 +564,7 @@ related counters would reset on a new connection.</p>
 ### IfaceStats  {#IfaceStats data-text="IfaceStats"}
 
 
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=141)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=143)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -557,7 +598,7 @@ related counters would reset on a new connection.</p>
 ### InspectCounterConfig  {#InspectCounterConfig data-text="InspectCounterConfig"}
 
 
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=170)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=172)*
 <p>Config to associate a driver-specific counter ID with a counter name that is
 to be used in Inspect.</p>
 
@@ -584,7 +625,7 @@ to be used in Inspect.</p>
 ### InspectGaugeConfig  {#InspectGaugeConfig data-text="InspectGaugeConfig"}
 
 
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=186)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=188)*
 <p>Config to associate a driver-specific gauge ID with a gauge name that is
 to be used in Inspect.</p>
 
@@ -617,10 +658,29 @@ to be used in Inspect.</p>
         </tr>
 </table>
 
+### SignalReport  {#SignalReport data-text="SignalReport"}
+
+
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=218)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SignalReport.connection_signal_report">
+<td><h3 id="SignalReport.connection_signal_report" class="add-link hide-from-toc">1</h3></td>
+            <td><code>connection_signal_report</code></td>
+            <td>
+                <code><a class='link' href='#ConnectionSignalReport'>ConnectionSignalReport</a></code>
+            </td>
+            <td><p>Signal report related to the current connection.
+May not be set if the client is not connected.</p>
+</td>
+        </tr>
+</table>
+
 ### TelemetrySupport  {#TelemetrySupport data-text="TelemetrySupport"}
 
 
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=193)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=195)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -652,7 +712,7 @@ to be used in Inspect.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="GAUGE_STATISTIC_MAX_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=129">GAUGE_STATISTIC_MAX_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=131">GAUGE_STATISTIC_MAX_LENGTH</a></td>
                 <td>
                     <code>5</code>
                 </td>
@@ -660,7 +720,7 @@ to be used in Inspect.</p>
             <td></td>
         </tr>
         <tr id="MAX_DRIVER_SPECIFIC_COUNTERS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=126">MAX_DRIVER_SPECIFIC_COUNTERS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=128">MAX_DRIVER_SPECIFIC_COUNTERS</a></td>
                 <td>
                     <code>127</code>
                 </td>
@@ -668,7 +728,7 @@ to be used in Inspect.</p>
             <td></td>
         </tr>
         <tr id="MAX_DRIVER_SPECIFIC_GAUGES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=127">MAX_DRIVER_SPECIFIC_GAUGES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=129">MAX_DRIVER_SPECIFIC_GAUGES</a></td>
                 <td>
                     <code>127</code>
                 </td>
@@ -676,7 +736,7 @@ to be used in Inspect.</p>
             <td></td>
         </tr>
         <tr id="MAX_HISTOGRAMS_PER_TYPE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=203">MAX_HISTOGRAMS_PER_TYPE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=205">MAX_HISTOGRAMS_PER_TYPE</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -687,7 +747,7 @@ antennas used by the interface.</p>
 </td>
         </tr>
         <tr id="MAX_NOISE_FLOOR_SAMPLES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=20">MAX_NOISE_FLOOR_SAMPLES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=22">MAX_NOISE_FLOOR_SAMPLES</a></td>
                 <td>
                     <code>255</code>
                 </td>
@@ -699,7 +759,7 @@ Noise floor values range from -255 to -1 dBm.</p>
 </td>
         </tr>
         <tr id="MAX_RSSI_SAMPLES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=24">MAX_RSSI_SAMPLES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=26">MAX_RSSI_SAMPLES</a></td>
                 <td>
                     <code>255</code>
                 </td>
@@ -708,7 +768,7 @@ Noise floor values range from -255 to -1 dBm.</p>
 </td>
         </tr>
         <tr id="MAX_RX_RATE_INDEX_SAMPLES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=22">MAX_RX_RATE_INDEX_SAMPLES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=24">MAX_RX_RATE_INDEX_SAMPLES</a></td>
                 <td>
                     <code>196</code>
                 </td>
@@ -717,7 +777,7 @@ Noise floor values range from -255 to -1 dBm.</p>
 </td>
         </tr>
         <tr id="MAX_SNR_SAMPLES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=26">MAX_SNR_SAMPLES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=28">MAX_SNR_SAMPLES</a></td>
                 <td>
                     <code>256</code>
                 </td>
@@ -726,7 +786,7 @@ Noise floor values range from -255 to -1 dBm.</p>
 </td>
         </tr>
         <tr id="STAT_NAME_MAX_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=128">STAT_NAME_MAX_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=130">STAT_NAME_MAX_LENGTH</a></td>
                 <td>
                     <code>127</code>
                 </td>
