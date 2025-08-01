@@ -185,7 +185,7 @@ Arguments for performing a high-level product assembly operation.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx assembly product --product <product> --board-info <board-info> --outdir <outdir> --gendir <gendir> --input-bundles-dir <input-bundles-dir> [--package-validation <package-validation>] [--custom-kernel-aib <custom-kernel-aib>] [--custom-boot-shim-aib <custom-boot-shim-aib>] [--suppress-overrides-warning] [--developer-overrides <developer-overrides>] [--include-example-aib-for-tests <include-example-aib-for-tests>]
+Usage:  ffx assembly product --product <product> --board-config <board-config> --outdir <outdir> --gendir <gendir> --input-bundles-dir <input-bundles-dir> [--package-validation <package-validation>] [--custom-kernel-aib <custom-kernel-aib>] [--custom-boot-shim-aib <custom-boot-shim-aib>] [--suppress-overrides-warning] [--developer-overrides <developer-overrides>] [--include-example-aib-for-tests <include-example-aib-for-tests>]
 
 ```
 
@@ -193,7 +193,7 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--product</nobr> | the product configuration directory.
-| <nobr>--board-info</nobr> | the board configuration directory.
+| <nobr>--board-config</nobr> | the board configuration directory.
 | <nobr>--outdir</nobr> | the directory to write assembled outputs to.
 | <nobr>--gendir</nobr> | the directory to write generated intermediate files to.
 | <nobr>--input-bundles-dir</nobr> | the directory in which to find the platform assembly input bundles
@@ -12612,7 +12612,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [create](#ffx_product_create) | Construct a product bundle using a platform, product, and board.
+| [create](#ffx_product_create) | Construct a product bundle using a platform, product config, and board config.
 | [create-old](#ffx_product_create-old) | Create a Product Bundle using the outputs of Product Assembly.
 | [download](#ffx_product_download) | Download Product Bundle from GCS.
 | [get-artifacts](#ffx_product_get-artifacts) | Get the paths of a group of artifacts inside a Product Bundle.
@@ -12632,7 +12632,7 @@ __Subcommands__ | &nbsp;
 
 ### create {#ffx_product_create}
 
-Construct a product bundle using a platform, product, and board.
+Construct a product bundle using a platform, product config, and board config.
 The inputs can be local paths or CIPD references.
 
 Artifact formats:
@@ -12645,7 +12645,7 @@ Additional formats for the platform:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product create [--platform <platform>] [--product <product>] [--board <board>] [--version <version>] [--tuf-keys <tuf-keys>] [--stage] [--out <out>] [product_board_combo]
+Usage:  ffx product create [--platform <platform>] [--product-config <product-config>] [--board-config <board-config>] [--version <version>] [--tuf-keys <tuf-keys>] [--stage] [--out <out>] [product_config_board_config_combo]
 
 ```
 
@@ -12653,8 +12653,8 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--platform</nobr> | the platform artifacts to use.
-| <nobr>--product</nobr> | the product config to use.
-| <nobr>--board</nobr> | the board config to use.
+| <nobr>--product-config</nobr> | the product config to use.
+| <nobr>--board-config</nobr> | the board config to use.
 | <nobr>--version</nobr> | the version of the product to use.
 | <nobr>--tuf-keys</nobr> | the tuf keys to use.
 | <nobr>--stage</nobr> | prepare the assembly inputs, but do not run assembly yet.
