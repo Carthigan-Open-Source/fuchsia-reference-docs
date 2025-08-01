@@ -12646,7 +12646,7 @@ Additional formats for the platform:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product create [--platform <platform>] [--product-config <product-config>] [--board-config <board-config>] [--version <version>] [--tuf-keys <tuf-keys>] [--stage] [--out <out>] [product_config_board_config_combo]
+Usage:  ffx product create [--platform <platform>] [--product-config <product-config>] [--board-config <board-config>] [--name <name>] [--version <version>] [--tuf-keys <tuf-keys>] [--stage] [--out <out>] [product_config_board_config_combo]
 
 ```
 
@@ -12656,6 +12656,7 @@ __Options__ | &nbsp;
 | <nobr>--platform</nobr> | the platform artifacts to use.
 | <nobr>--product-config</nobr> | the product config to use.
 | <nobr>--board-config</nobr> | the board config to use.
+| <nobr>--name</nobr> | the name to give the product bundle. Defaults to product_config.board_config.
 | <nobr>--version</nobr> | the version of the product to use.
 | <nobr>--tuf-keys</nobr> | the tuf keys to use.
 | <nobr>--stage</nobr> | prepare the assembly inputs, but do not run assembly yet.
@@ -13021,7 +13022,7 @@ Additional formats for the platform:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product-bundle create [--platform <platform>] [--product-config <product-config>] [--board-config <board-config>] [--version <version>] [--tuf-keys <tuf-keys>] [--stage] [--out <out>] [product_config_board_config_combo]
+Usage:  ffx product-bundle create [--platform <platform>] [--product-config <product-config>] [--board-config <board-config>] [--name <name>] [--version <version>] [--tuf-keys <tuf-keys>] [--stage] [--out <out>] [product_config_board_config_combo]
 
 ```
 
@@ -13031,6 +13032,7 @@ __Options__ | &nbsp;
 | <nobr>--platform</nobr> | the platform artifacts to use.
 | <nobr>--product-config</nobr> | the product config to use.
 | <nobr>--board-config</nobr> | the board config to use.
+| <nobr>--name</nobr> | the name to give the product bundle. Defaults to product_config.board_config.
 | <nobr>--version</nobr> | the version of the product to use.
 | <nobr>--tuf-keys</nobr> | the tuf keys to use.
 | <nobr>--stage</nobr> | prepare the assembly inputs, but do not run assembly yet.
