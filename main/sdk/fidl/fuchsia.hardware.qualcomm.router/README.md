@@ -728,3 +728,32 @@ can accept data.</p>
             <td></td>
         </tr>
 </table>
+
+## **SERVICES**
+
+### ClientService {#ClientService data-text="ClientService"}
+
+*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=156)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="qrtr_connector">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=157">qrtr_connector</a></td>
+            <td>
+                <code>fuchsia.hardware.qualcomm.router/QrtrConnector</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
+### TransportService {#TransportService data-text="TransportService"}
+
+*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=160)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="qrtr_transport_connector">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=161">qrtr_transport_connector</a></td>
+            <td>
+                <code>fuchsia.hardware.qualcomm.router/QrtrTransportConnector</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
