@@ -61,6 +61,7 @@ __Subcommands__ | &nbsp;
 | [power](#ffx_power) | Control system power features
 | [process](#ffx_process) | Processes related commands
 | [product](#ffx_product) | Discover and access product bundle metadata and image data.
+| [product-bundle](#ffx_product-bundle) | Manage the construction and usage of a product bundle.
 | [profile](#ffx_profile) | Profile run-time information from various subsystems
 | [profiler](#ffx_profiler) | Interact with the profiling subsystem.
 | [repository](#ffx_repository) | Inspect and manage package repositories
@@ -12952,6 +12953,381 @@ Display a list of details from within a product bundle.
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 Usage:  ffx product show [--devices] [--device <device>] product_bundle_path
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--devices</nobr> | list the virtual devices linked to this product bundle.
+| <nobr>--device</nobr> | print the details of a virtual device linked to this product bundle.
+
+
+
+
+
+
+
+
+
+
+## product-bundle {#ffx_product-bundle}
+
+Manage the construction and usage of a product bundle.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx product-bundle [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [create](#ffx_product-bundle_create) | Construct a product bundle using a platform, product config, and board config.
+| [create-old](#ffx_product-bundle_create-old) | Create a Product Bundle using the outputs of Product Assembly.
+| [download](#ffx_product-bundle_download) | Download Product Bundle from GCS.
+| [get-artifacts](#ffx_product-bundle_get-artifacts) | Get the paths of a group of artifacts inside a Product Bundle.
+| [get-image-path](#ffx_product-bundle_get-image-path) | Get the path of an image inside a Product Bundle based on type and slot.
+| [get-repository](#ffx_product-bundle_get-repository) | Get the info of repository inside a Product Bundle.
+| [get-version](#ffx_product-bundle_get-version) | Get the product version of a Product Bundle.
+| [list](#ffx_product-bundle_list) | List all available products for a specific SDK version.
+| [lookup](#ffx_product-bundle_lookup) | Retrieve image data.
+| [show](#ffx_product-bundle_show) | Display a list of details from within a product bundle.
+
+
+
+
+
+
+
+
+### create {#ffx_product-bundle_create}
+
+Construct a product bundle using a platform, product config, and board config.
+The inputs can be local paths or CIPD references.
+
+Artifact formats:
+  path/to/artifacts: Use local artifact with specified path
+  cipd://path/to/artifact@1.2.3.4: Use artifact from CIPD with specified url
+
+Additional formats for the platform:
+  <omitted>: Use default local platform
+  1.2.3.4: Use platform from CIPD with specified version
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx product-bundle create [--platform <platform>] [--product-config <product-config>] [--board-config <board-config>] [--version <version>] [--tuf-keys <tuf-keys>] [--stage] [--out <out>] [product_config_board_config_combo]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--platform</nobr> | the platform artifacts to use.
+| <nobr>--product-config</nobr> | the product config to use.
+| <nobr>--board-config</nobr> | the board config to use.
+| <nobr>--version</nobr> | the version of the product to use.
+| <nobr>--tuf-keys</nobr> | the tuf keys to use.
+| <nobr>--stage</nobr> | prepare the assembly inputs, but do not run assembly yet.
+| <nobr>--out</nobr> | the location to write the product bundle to.
+
+
+
+
+
+
+
+
+
+
+### create-old {#ffx_product-bundle_create-old}
+
+Create a Product Bundle using the outputs of Product Assembly.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx product-bundle create-old --product-name <product-name> --product-version <product-version> [--partitions <partitions>] [--system-a <system-a>] [--system-b <system-b>] [--system-r <system-r>] [--tuf-keys <tuf-keys>] [--update-package-version-file <update-package-version-file>] [--update-package-epoch <update-package-epoch>] [--virtual-device <virtual-device...>] [--recommended-device <recommended-device>] --out-dir <out-dir> [--delivery-blob-type <delivery-blob-type>] [--with-deprecated-flash-manifest] [--gerrit-size-report <gerrit-size-report>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--product-name</nobr> | product.board label. e.g. "workstation_eng.x64".
+| <nobr>--product-version</nobr> | unique version of this product.board.
+| <nobr>--partitions</nobr> | path to a partitions config, which lists the physical partitions of the target.
+| <nobr>--system-a</nobr> | path to an assembly manifest, which specifies images to put in slot A.
+| <nobr>--system-b</nobr> | path to an assembly manifest, which specifies images to put in slot B.
+| <nobr>--system-r</nobr> | path to an assembly manifest, which specifies images to put in slot R.
+| <nobr>--tuf-keys</nobr> | path to the directory of TUF keys, which should include root.json, snapshot.json, targets.json, and timestamp.json. If provided, then a TUF repository will be created inside the product bundle and filled with the product blobs.
+| <nobr>--update-package-version-file</nobr> | file containing the version of the Product to put in the update package.
+| <nobr>--update-package-epoch</nobr> | backstop OTA version. Fuchsia will reject updates with a lower epoch.
+| <nobr>--virtual-device</nobr> | path to a Virtual Device Specification file to include in the product bundle. May be repeated to include multiple Virtual Devices.
+| <nobr>--recommended-device</nobr> | name of a Virtual Device Specification file to mark as the "recommended" device for emulation.
+| <nobr>--out-dir</nobr> | directory to write the product bundle.
+| <nobr>--delivery-blob-type</nobr> | the type of delivery blob the product needs.
+| <nobr>--with-deprecated-flash-manifest</nobr> | create a deprecated flash manifest for backward compatibility.
+| <nobr>--gerrit-size-report</nobr> | an optional image size report to generate that indicates the sizes of the images when mapped to partitions.
+
+
+
+
+
+
+
+
+
+
+### download {#ffx_product-bundle_download}
+
+Download Product Bundle from GCS.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx product-bundle download [--force] [--auth <auth>] [--base-url <base-url>] [--version <version>] [--branch <branch>] manifest_url product_dir
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--force</nobr> | get the data again, even if it's already present locally.
+| <nobr>--auth</nobr> | use specific auth flow for oauth2 (see examples; default: pkce).
+| <nobr>--base-url</nobr> | location to look for product bundles manifest inside GCS.
+| <nobr>--version</nobr> | filter on products of <version>. The version number is in the format of `a.b.c.d`. e.g. 19.20240302.2.1. If this value is not passed in, the version will be defaulted to version of ffx tool itself.
+| <nobr>--branch</nobr> | filter on products of <branch>. The branch is either in the form of f<N> (e.g. f18) or `LATEST`. This option is exclusive with version option.
+
+
+
+
+__Examples__
+
+
+<pre>Sample invocations:
+
+    // Download core.vim3 based on current ffx version. Note it will download
+    // the latest version of the date section.
+    ffx product download core.vim3 ~/local_pb
+
+    // Download core.vim3 with version 19.20240302.2.1
+    ffx product download core.vim3 ~/local_pb --version 19.20240302.2.1
+
+    // Download core.vim3 for latest version of f18
+    ffx product download core.vim3 ~/local_pb --branch f18 --force
+
+    Auth flow choices for --auth include:
+
+      `--auth no-auth` do not use auth.
+      `--auth pkce` to use PKCE auth flow (requires GUI browser).
+      `--auth device-experimental` to use device flow.
+      `--auth <path/to/exe>` run tool at given path which will print an access
+        token to stdout and exit 0.
+      `--auth default` let the tool decide which auth flow to use.
+    </pre>
+
+
+
+
+
+
+
+### get-artifacts {#ffx_product-bundle_get-artifacts}
+
+Get the paths of a group of artifacts inside a Product Bundle.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx product-bundle get-artifacts -g <artifacts-group> [-r] [product_bundle]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-g, --artifacts-group</nobr> | select what group of artifacts to list. One of flash, emu, update, bootloader
+| <nobr>-r, --relative-path</nobr> | return relative path or not
+
+
+
+
+
+
+
+
+
+
+### get-image-path {#ffx_product-bundle_get-image-path}
+
+Get the path of an image inside a Product Bundle based on type and slot.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx product-bundle get-image-path [--slot <slot>] [--image-type <image-type>] [-b <bootloader>] [-r] [product_bundle]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--slot</nobr> | the slot where image will be located in. Valid slots are A,B,R.
+| <nobr>--image-type</nobr> | the type of image. Supported types are zbi, vbmeta, fvm, fxfs, fxfs.fastboot, qemu-kernel, or dtbo.
+| <nobr>-b, --bootloader</nobr> | the type of bootloader.
+| <nobr>-r, --relative-path</nobr> | return relative path or not
+
+
+
+
+
+
+
+
+
+
+### get-repository {#ffx_product-bundle_get-repository}
+
+Get the info of repository inside a Product Bundle.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx product-bundle get-repository product_bundle
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### get-version {#ffx_product-bundle_get-version}
+
+Get the product version of a Product Bundle.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx product-bundle get-version [--include-dependencies] artifact
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--include-dependencies</nobr> | when true, return version info for all included assembly artifacts.
+
+
+
+
+
+
+
+
+
+
+### list {#ffx_product-bundle_list}
+
+List all available products for a specific SDK version.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx product-bundle list [--auth <auth>] [--base-url <base-url>] [--version <version>] [--branch <branch>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--auth</nobr> | use specific auth flow for oauth2 (see examples; default: pkce).
+| <nobr>--base-url</nobr> | location to look for product bundles manifest inside GCS.
+| <nobr>--version</nobr> | filter on products of <version>. The version number is in the format of `a.b.c.d`. e.g. 19.20240302.2.1. If this value is not passed in, the version will be defaulted to version of ffx tool itself.
+| <nobr>--branch</nobr> | filter on products of <branch>. The branch is either in the form of f<N> (e.g. f18) or `LATEST`. This option is exclusive with version option.
+
+
+
+
+__Examples__
+
+
+<pre>Sample invocations:
+
+    // List all product names based on current ffx version. Note it will list
+    // the latest version of the date section.
+    ffx product list
+
+    // List all product names with version 19.20240302.2.1
+    ffx product list --version 19.20240302.2.1
+
+    // List all product names for latest version of f18
+    ffx product list --branch f18
+
+    Auth flow choices for --auth include:
+
+      `--auth no-auth` do not use auth.
+      `--auth pkce` to use PKCE auth flow (requires GUI browser).
+      `--auth device-experimental` to use device flow.
+      `--auth <path/to/exe>` run tool at given path which will print an access
+        token to stdout and exit 0.
+      `--auth default` let the tool decide which auth flow to use.
+    </pre>
+
+
+
+
+
+
+
+### lookup {#ffx_product-bundle_lookup}
+
+Retrieve image data.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx product-bundle lookup [--auth <auth>] [--base-url <base-url>] name version
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--auth</nobr> | use specific auth flow for oauth2 (see examples; default: pkce).
+| <nobr>--base-url</nobr> | where to look for product bundles manifest.
+
+
+
+
+__Examples__
+
+
+<pre>Auth flow choices for --auth include:
+  `--auth oob` to use Out-of-Band auth (deprecated).
+  `--auth pkce` to use PKCE auth flow (requires GUI browser).
+  `--auth <path/to/exe>` run tool at given path which will print an access token to stdout and exit 0.
+    </pre>
+
+
+
+
+
+
+
+### show {#ffx_product-bundle_show}
+
+Display a list of details from within a product bundle.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx product-bundle show [--devices] [--device <device>] product_bundle_path
 
 ```
 
