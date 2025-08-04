@@ -5,8 +5,8 @@ toc:
   path: "/reference/tools/sdk/bindc.md"
 - title: blobfs-compression
   path: "/reference/tools/sdk/blobfs-compression.md"
-- title: blobfs
-  path: "/reference/tools/sdk/blobfs.md"
+- title: blobfs_do_not_depend
+  path: "/reference/tools/sdk/blobfs_do_not_depend.md"
 - title: bootserver
   path: "/reference/tools/sdk/bootserver.md"
 - title: cmc
