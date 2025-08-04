@@ -28,14 +28,6 @@ Configuration options for the feedback configuration area.
             <td>Whether to include the last few kernel logs in the last reboot info.</td>
             <td></td>
         </tr>
-        <tr id="flash_ts_feedback_id_component_url">
-            <td><code>flash_ts_feedback_id_component_url</code></td>
-            <td><code>\[string]</code></td>
-            <td>The URL of the component, if any, that connects the fuchsia.feedback.DeviceIdProvider and google.flashts.Reader protocols and should be added to the core realm. This cannot be used in conjunction with sysinfo_feedback_id_component_url.
-
-TODO(https://fxbug.dev/427264599): remove once all products have migrated to feedback_id_component_url.</td>
-            <td></td>
-        </tr>
         <tr id="feedback_id_component_url">
             <td><code>feedback_id_component_url</code></td>
             <td><code><a class='link' href="../FeedbackIdComponentUrl">FeedbackIdComponentUrl</code></td>
