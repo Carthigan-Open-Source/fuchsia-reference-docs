@@ -5,6 +5,8 @@ toc:
   path: /reference/tools/fx/cmd/mdlint.md
 - title: "cl"
   path: /reference/tools/fx/cmd/cl.md
+- title: "g-review"
+  path: /reference/tools/fx/cmd/g-review.md
 - title: "gerrit-split-cl"
   path: /reference/tools/fx/cmd/gerrit-split-cl.md
 - title: "gerrit-submit"
