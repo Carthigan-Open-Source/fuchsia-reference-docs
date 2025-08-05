@@ -20,7 +20,7 @@
 </tr>
 <tr>
     <td><a href="/reference/assembly/AudioConfig">AudioConfig</a></td>
-    <td>Failed to generate docs for complex AudioConfig enum: b/332348955
+    <td>Failed to generate docs for complex AudioConfig enum: b/332348955 or b/436293725
 
 The audio stack to use in the platform.</td>
 </tr>
@@ -34,7 +34,7 @@ The audio stack to use in the platform.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/AudioGatewayConfig">AudioGatewayConfig</a></td>
-    <td>Failed to generate docs for complex AudioGatewayConfig enum: b/332348955
+    <td>Failed to generate docs for complex AudioGatewayConfig enum: b/332348955 or b/436293725
 
 Configuration options for the Bluetooth HFP Audio Gateway component ('bt-hfp-audio-gateway').</td>
 </tr>
@@ -60,19 +60,25 @@ Configuration options for the Bluetooth HFP Audio Gateway component ('bt-hfp-aud
 </tr>
 <tr>
     <td><a href="/reference/assembly/BlobfsCacheEvictionPolicy">BlobfsCacheEvictionPolicy</a></td>
-    <td>Eviction policies for blob cache management.</td>
+    <td>Failed to generate docs for complex BlobfsCacheEvictionPolicy enum: b/332348955 or b/436293725
+
+Eviction policies for blob cache management.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/BlobfsLayout">BlobfsLayout</a></td>
-    <td>The internal layout of blobfs.</td>
+    <td>Failed to generate docs for complex BlobfsLayout enum: b/332348955 or b/436293725
+
+The internal layout of blobfs.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/BlobfsWriteCompressionAlgorithm">BlobfsWriteCompressionAlgorithm</a></td>
-    <td>Compression algorithms</td>
+    <td>Failed to generate docs for complex BlobfsWriteCompressionAlgorithm enum: b/332348955 or b/436293725
+
+Compression algorithms</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/BluetoothConfig">BluetoothConfig</a></td>
-    <td>Failed to generate docs for complex BluetoothConfig enum: b/332348955
+    <td>Failed to generate docs for complex BluetoothConfig enum: b/332348955 or b/436293725
 
 Platform configuration options for Bluetooth. The default platform configuration does not include any Bluetooth packages.</td>
 </tr>
@@ -134,7 +140,9 @@ Platform configuration options for the component id index which describes consis
 </tr>
 <tr>
     <td><a href="/reference/assembly/DataFilesystemFormat">DataFilesystemFormat</a></td>
-    <td>The data format to use inside the fvm.</td>
+    <td>Failed to generate docs for complex DataFilesystemFormat enum: b/332348955 or b/436293725
+
+The data format to use inside the fvm.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/DataFvmVolumeConfig">DataFvmVolumeConfig</a></td>
@@ -186,7 +194,9 @@ Platform configuration options for the component id index which describes consis
 </tr>
 <tr>
     <td><a href="/reference/assembly/FeatureSetLevel">FeatureSetLevel</a></td>
-    <td>The platform's base service level.
+    <td>Failed to generate docs for complex FeatureSetLevel enum: b/332348955 or b/436293725
+
+The platform's base service level.
 
 This is the basis for the contract with the product as to what the minimal set of services that are available in the platform will be.  Features can be enabled on top of this most-basic level, but some features will require a higher basic level of support.
 
@@ -204,13 +214,15 @@ The standard (default) level is `Minimal`. It is the level that should be used b
 </tr>
 <tr>
     <td><a href="/reference/assembly/FeedbackIdComponentUrl">FeedbackIdComponentUrl</a></td>
-    <td>Failed to generate docs for complex FeedbackIdComponentUrl enum: b/332348955
+    <td>Failed to generate docs for complex FeedbackIdComponentUrl enum: b/332348955 or b/436293725
 
 no description</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/FilesystemImageMode">FilesystemImageMode</a></td>
-    <td>Whether the filesystem should be placed in a separate partition, in a ramdisk, or nonexistent.</td>
+    <td>Failed to generate docs for complex FilesystemImageMode enum: b/332348955 or b/436293725
+
+Whether the filesystem should be placed in a separate partition, in a ramdisk, or nonexistent.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/FireConfig">FireConfig</a></td>
@@ -246,7 +258,7 @@ no description</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/HandsFreeConfig">HandsFreeConfig</a></td>
-    <td>Failed to generate docs for complex HandsFreeConfig enum: b/332348955
+    <td>Failed to generate docs for complex HandsFreeConfig enum: b/332348955 or b/436293725
 
 Configuration options for the Bluetooth HFP Hands Free component ('bt-hfp-hands-free').</td>
 </tr>
@@ -278,7 +290,9 @@ Configuration options for the Bluetooth HFP Hands Free component ('bt-hfp-hands-
 </tr>
 <tr>
     <td><a href="/reference/assembly/ICUType">ICUType</a></td>
-    <td>no description</td>
+    <td>Failed to generate docs for complex ICUType enum: b/332348955 or b/436293725
+
+no description</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/ImageName">ImageName</a></td>
@@ -318,15 +332,19 @@ Configuration options for the Bluetooth HFP Hands Free component ('bt-hfp-hands-
 </tr>
 <tr>
     <td><a href="/reference/assembly/MemoryMonitorVersion">MemoryMonitorVersion</a></td>
-    <td>Available versions of Memory Monitor</td>
+    <td>Failed to generate docs for complex MemoryMonitorVersion enum: b/332348955 or b/436293725
+
+Available versions of Memory Monitor</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/MemoryReclamationStrategy">MemoryReclamationStrategy</a></td>
-    <td>Sets the memory reclamation strategy of the device's kernel.</td>
+    <td>Failed to generate docs for complex MemoryReclamationStrategy enum: b/332348955 or b/436293725
+
+Sets the memory reclamation strategy of the device's kernel.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/MemorySize">MemorySize</a></td>
-    <td>Failed to generate docs for complex MemorySize enum: b/332348955
+    <td>Failed to generate docs for complex MemorySize enum: b/332348955 or b/436293725
 
 Amount of memory.</td>
 </tr>
@@ -348,15 +366,19 @@ Amount of memory.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/NetworkManagerTreatment">NetworkManagerTreatment</a></td>
-    <td>Whether the network manager feature should be included in the Starnix container.</td>
+    <td>Failed to generate docs for complex NetworkManagerTreatment enum: b/332348955 or b/436293725
+
+Whether the network manager feature should be included in the Starnix container.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/NetworkingConfig">NetworkingConfig</a></td>
-    <td>Which networking type to use (standard or basic).</td>
+    <td>Failed to generate docs for complex NetworkingConfig enum: b/332348955 or b/436293725
+
+Which networking type to use (standard or basic).</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/OOMBehavior">OOMBehavior</a></td>
-    <td>Failed to generate docs for complex OOMBehavior enum: b/332348955
+    <td>Failed to generate docs for complex OOMBehavior enum: b/332348955 or b/436293725
 
 What should happen if the device runs out-of-memory.</td>
 </tr>
@@ -378,11 +400,13 @@ What should happen if the device runs out-of-memory.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/PagetableEvictionPolicy">PagetableEvictionPolicy</a></td>
-    <td>Options for user page tables the reclamation policy.</td>
+    <td>Failed to generate docs for complex PagetableEvictionPolicy enum: b/332348955 or b/436293725
+
+Options for user page tables the reclamation policy.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/PipelineType">PipelineType</a></td>
-    <td>Failed to generate docs for complex PipelineType enum: b/332348955
+    <td>Failed to generate docs for complex PipelineType enum: b/332348955 or b/436293725
 
 no description</td>
 </tr>
@@ -518,7 +542,7 @@ This also includes configuration for those packages:
 </tr>
 <tr>
     <td><a href="/reference/assembly/Revision">Revision</a></td>
-    <td>Failed to generate docs for complex Revision enum: b/332348955
+    <td>Failed to generate docs for complex Revision enum: b/332348955 or b/436293725
 
 no description</td>
 </tr>
@@ -532,7 +556,9 @@ no description</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/Severity">Severity</a></td>
-    <td>Severities a log message can have, often called the log's "level".</td>
+    <td>Failed to generate docs for complex Severity enum: b/332348955 or b/436293725
+
+Severities a log message can have, often called the log's "level".</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/SnapshotExclusionConfig">SnapshotExclusionConfig</a></td>
@@ -540,11 +566,15 @@ no description</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/Snoop">Snoop</a></td>
-    <td>Specifies the configuration for the Bluetooth Snoop component (`bt-snoop`).</td>
+    <td>Failed to generate docs for complex Snoop enum: b/332348955 or b/436293725
+
+Specifies the configuration for the Bluetooth Snoop component (`bt-snoop`).</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/SocketMarkTreatment">SocketMarkTreatment</a></td>
-    <td>How starnix treats socket marks.</td>
+    <td>Failed to generate docs for complex SocketMarkTreatment enum: b/332348955 or b/436293725
+
+How starnix treats socket marks.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/StarnixVolumeConfig">StarnixVolumeConfig</a></td>
@@ -562,7 +592,7 @@ If set, this field specifies the name of the volume which the main Starnix compo
 </tr>
 <tr>
     <td><a href="/reference/assembly/SystemRecovery">SystemRecovery</a></td>
-    <td>Failed to generate docs for complex SystemRecovery enum: b/332348955
+    <td>Failed to generate docs for complex SystemRecovery enum: b/332348955 or b/436293725
 
 Which system recovery implementation to include in the image</td>
 </tr>
@@ -572,7 +602,7 @@ Which system recovery implementation to include in the image</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/Tee">Tee</a></td>
-    <td>Failed to generate docs for complex Tee enum: b/332348955
+    <td>Failed to generate docs for complex Tee enum: b/332348955 or b/436293725
 
 Configuration strategy for TEE.</td>
 </tr>
@@ -610,7 +640,9 @@ Configuration strategy for TEE.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/Type">Type</a></td>
-    <td>The type if intl configuration to be used.</td>
+    <td>Failed to generate docs for complex Type enum: b/332348955 or b/436293725
+
+The type if intl configuration to be used.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/UnsignedIntegerRangeInclusive">UnsignedIntegerRangeInclusive</a></td>
@@ -618,13 +650,13 @@ Configuration strategy for TEE.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/UpdateChecker">UpdateChecker</a></td>
-    <td>Failed to generate docs for complex UpdateChecker enum: b/332348955
+    <td>Failed to generate docs for complex UpdateChecker enum: b/332348955 or b/436293725
 
 The UpdateChecker enum represents the particular implementation of the update-checker tool on the target that the `update` package depends on</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/UrlOrMoniker">UrlOrMoniker</a></td>
-    <td>Failed to generate docs for complex UrlOrMoniker enum: b/332348955
+    <td>Failed to generate docs for complex UrlOrMoniker enum: b/332348955 or b/436293725
 
 no description</td>
 </tr>
@@ -662,11 +694,13 @@ no description</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/VisualDebuggingLevel">VisualDebuggingLevel</a></td>
-    <td>VisualDebuggingLevel used to enable visualized debug features. It has 3 level for now:</td>
+    <td>Failed to generate docs for complex VisualDebuggingLevel enum: b/332348955 or b/436293725
+
+VisualDebuggingLevel used to enable visualized debug features. It has 3 level for now:</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/VolumeConfig">VolumeConfig</a></td>
-    <td>Failed to generate docs for complex VolumeConfig enum: b/332348955
+    <td>Failed to generate docs for complex VolumeConfig enum: b/332348955 or b/436293725
 
 How to configure the filesystem volume. Some systems may configure this without actually generating filesystem images in order to configure fshost without needing an actual filesystem.</td>
 </tr>
@@ -676,7 +710,9 @@ How to configure the filesystem volume. Some systems may configure this without 
 </tr>
 <tr>
     <td><a href="/reference/assembly/WlanPolicyLayer">WlanPolicyLayer</a></td>
-    <td>no description</td>
+    <td>Failed to generate docs for complex WlanPolicyLayer enum: b/332348955 or b/436293725
+
+no description</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/WlanRecoveryProfile">WlanRecoveryProfile</a></td>
@@ -688,7 +724,7 @@ How to configure the filesystem volume. Some systems may configure this without 
 </tr>
 <tr>
     <td><a href="/reference/assembly/WlanRoamingPolicy">WlanRoamingPolicy</a></td>
-    <td>Failed to generate docs for complex WlanRoamingPolicy enum: b/332348955
+    <td>Failed to generate docs for complex WlanRoamingPolicy enum: b/332348955 or b/436293725
 
 no description</td>
 </tr>
@@ -698,7 +734,7 @@ no description</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/ZeroPageScanCount">ZeroPageScanCount</a></td>
-    <td>Failed to generate docs for complex ZeroPageScanCount enum: b/332348955
+    <td>Failed to generate docs for complex ZeroPageScanCount enum: b/332348955 or b/436293725
 
 Options for zero page scanner configuration.</td>
 </tr>
