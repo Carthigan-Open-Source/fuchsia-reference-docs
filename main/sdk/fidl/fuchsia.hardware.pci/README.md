@@ -121,7 +121,7 @@ are invalid for the given BAR's size.
 </table>
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=322)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=323)*
 
 
 ### AckInterrupt {#Device.AckInterrupt}
@@ -784,7 +784,7 @@ ranges of |offset| for writes are [0x40, 0xFF] if PCI, or [0x40,
 </table>
 
 ### Bar [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Bar data-text="Bar"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=306)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=307)*
 <p>Describes and provides access to a given Base Address Register for the device.</p>
 
 <table>
@@ -910,7 +910,7 @@ ranges of |offset| for writes are [0x40, 0xFF] if PCI, or [0x40,
 </table>
 
 ### DeviceInfo  {#DeviceInfo data-text="DeviceInfo"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=277)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=278)*
 <p>Device specific information from a device's configuration header.
 PCI Local Bus Specification v3, chapter 6.1.</p>
 
@@ -1001,12 +1001,12 @@ PCI Local Bus Specification v3, chapter 6.1.</p>
 </table>
 
 ### Device_AckInterrupt_Response  {#Device_AckInterrupt_Response data-text="Device_AckInterrupt_Response"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=376)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=377)*
 
 &lt;EMPTY&gt;
 
 ### Device_GetBar_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetBar_Response data-text="Device_GetBar_Response"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=343)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=344)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1021,7 +1021,7 @@ PCI Local Bus Specification v3, chapter 6.1.</p>
 </table>
 
 ### Device_GetBti_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetBti_Response data-text="Device_GetBti_Response"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=555)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=556)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1036,7 +1036,7 @@ PCI Local Bus Specification v3, chapter 6.1.</p>
 </table>
 
 ### Device_MapInterrupt_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_MapInterrupt_Response data-text="Device_MapInterrupt_Response"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=398)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=399)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1051,7 +1051,7 @@ PCI Local Bus Specification v3, chapter 6.1.</p>
 </table>
 
 ### Device_ReadConfig16_Response  {#Device_ReadConfig16_Response data-text="Device_ReadConfig16_Response"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=451)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=452)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1066,7 +1066,7 @@ PCI Local Bus Specification v3, chapter 6.1.</p>
 </table>
 
 ### Device_ReadConfig32_Response  {#Device_ReadConfig32_Response data-text="Device_ReadConfig32_Response"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=466)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=467)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1081,7 +1081,7 @@ PCI Local Bus Specification v3, chapter 6.1.</p>
 </table>
 
 ### Device_ReadConfig8_Response  {#Device_ReadConfig8_Response data-text="Device_ReadConfig8_Response"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=436)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=437)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1096,32 +1096,32 @@ PCI Local Bus Specification v3, chapter 6.1.</p>
 </table>
 
 ### Device_ResetDevice_Response  {#Device_ResetDevice_Response data-text="Device_ResetDevice_Response"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=368)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=369)*
 
 &lt;EMPTY&gt;
 
 ### Device_SetBusMastering_Response  {#Device_SetBusMastering_Response data-text="Device_SetBusMastering_Response"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=356)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=357)*
 
 &lt;EMPTY&gt;
 
 ### Device_SetInterruptMode_Response  {#Device_SetInterruptMode_Response data-text="Device_SetInterruptMode_Response"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=423)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=424)*
 
 &lt;EMPTY&gt;
 
 ### Device_WriteConfig16_Response  {#Device_WriteConfig16_Response data-text="Device_WriteConfig16_Response"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=502)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=503)*
 
 &lt;EMPTY&gt;
 
 ### Device_WriteConfig32_Response  {#Device_WriteConfig32_Response data-text="Device_WriteConfig32_Response"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=519)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=520)*
 
 &lt;EMPTY&gt;
 
 ### Device_WriteConfig8_Response  {#Device_WriteConfig8_Response data-text="Device_WriteConfig8_Response"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=485)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=486)*
 
 &lt;EMPTY&gt;
 
@@ -1188,7 +1188,7 @@ PCI Local Bus Specification v3, chapter 6.1.</p>
 </table>
 
 ### InterruptModes  {#InterruptModes data-text="InterruptModes"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=264)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=265)*
 <p>Returned by |GetInterruptModes|. Contains the number of interrupts supported
 by a given PCI device interrupt mode. 0 is returned for a mode if
 unsupported.</p>
@@ -1227,7 +1227,7 @@ range of [0, 0x8) depending on device support.</p>
 </table>
 
 ### IoBar [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#IoBar data-text="IoBar"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=295)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=296)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1250,7 +1250,7 @@ range of [0, 0x8) depending on device support.</p>
 </table>
 
 ### Padding  {#Padding data-text="Padding"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=292)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=293)*
 
 &lt;EMPTY&gt;
 
@@ -1865,6 +1865,7 @@ Driver if it sees excessive interrupt triggers in a given period.</p>
 <td><h3 id="InterruptMode.LEGACY_NOACK" class="add-link hide-from-toc">LEGACY_NOACK</h3></td>
             <td><code>2</code></td>
             <td><p>Legacy interrupt mode (without ACKing, see |AckInterrupt|).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span></div>
 </td>
         </tr>
         <tr id="InterruptMode.MSI">
@@ -1910,7 +1911,7 @@ a legacy interrupt even if their InterruptStatus bit is not set.</p>
 ## **UNIONS**
 
 ### BarResult [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BarResult data-text="BarResult"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=300)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=301)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BarResult.io">
@@ -1954,7 +1955,7 @@ a legacy interrupt even if their InterruptStatus bit is not set.</p>
 </table>
 
 ### Device_AckInterrupt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_AckInterrupt_Result data-text="Device_AckInterrupt_Result"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=376)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=377)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_AckInterrupt_Result.response">
@@ -1976,7 +1977,7 @@ a legacy interrupt even if their InterruptStatus bit is not set.</p>
 </table>
 
 ### Device_GetBar_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetBar_Result data-text="Device_GetBar_Result"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=343)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=344)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetBar_Result.response">
@@ -1998,7 +1999,7 @@ a legacy interrupt even if their InterruptStatus bit is not set.</p>
 </table>
 
 ### Device_GetBti_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetBti_Result data-text="Device_GetBti_Result"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=555)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=556)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetBti_Result.response">
@@ -2020,7 +2021,7 @@ a legacy interrupt even if their InterruptStatus bit is not set.</p>
 </table>
 
 ### Device_MapInterrupt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_MapInterrupt_Result data-text="Device_MapInterrupt_Result"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=398)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=399)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_MapInterrupt_Result.response">
@@ -2042,7 +2043,7 @@ a legacy interrupt even if their InterruptStatus bit is not set.</p>
 </table>
 
 ### Device_ReadConfig16_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_ReadConfig16_Result data-text="Device_ReadConfig16_Result"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=451)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=452)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_ReadConfig16_Result.response">
@@ -2064,7 +2065,7 @@ a legacy interrupt even if their InterruptStatus bit is not set.</p>
 </table>
 
 ### Device_ReadConfig32_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_ReadConfig32_Result data-text="Device_ReadConfig32_Result"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=466)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=467)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_ReadConfig32_Result.response">
@@ -2086,7 +2087,7 @@ a legacy interrupt even if their InterruptStatus bit is not set.</p>
 </table>
 
 ### Device_ReadConfig8_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_ReadConfig8_Result data-text="Device_ReadConfig8_Result"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=436)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=437)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_ReadConfig8_Result.response">
@@ -2108,7 +2109,7 @@ a legacy interrupt even if their InterruptStatus bit is not set.</p>
 </table>
 
 ### Device_ResetDevice_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_ResetDevice_Result data-text="Device_ResetDevice_Result"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=368)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=369)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_ResetDevice_Result.response">
@@ -2130,7 +2131,7 @@ a legacy interrupt even if their InterruptStatus bit is not set.</p>
 </table>
 
 ### Device_SetBusMastering_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_SetBusMastering_Result data-text="Device_SetBusMastering_Result"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=356)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=357)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_SetBusMastering_Result.response">
@@ -2152,7 +2153,7 @@ a legacy interrupt even if their InterruptStatus bit is not set.</p>
 </table>
 
 ### Device_SetInterruptMode_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_SetInterruptMode_Result data-text="Device_SetInterruptMode_Result"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=423)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=424)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_SetInterruptMode_Result.response">
@@ -2174,7 +2175,7 @@ a legacy interrupt even if their InterruptStatus bit is not set.</p>
 </table>
 
 ### Device_WriteConfig16_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_WriteConfig16_Result data-text="Device_WriteConfig16_Result"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=502)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=503)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_WriteConfig16_Result.response">
@@ -2196,7 +2197,7 @@ a legacy interrupt even if their InterruptStatus bit is not set.</p>
 </table>
 
 ### Device_WriteConfig32_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_WriteConfig32_Result data-text="Device_WriteConfig32_Result"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=519)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=520)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_WriteConfig32_Result.response">
@@ -2218,7 +2219,7 @@ a legacy interrupt even if their InterruptStatus bit is not set.</p>
 </table>
 
 ### Device_WriteConfig8_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_WriteConfig8_Result data-text="Device_WriteConfig8_Result"}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=485)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=486)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_WriteConfig8_Result.response">
@@ -2400,7 +2401,7 @@ Type: <code>uint16</code>
             <td></td>
         </tr>
         <tr id="MAX_BAR_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=313">MAX_BAR_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=314">MAX_BAR_COUNT</a></td>
                 <td>
                     <code>6</code>
                 </td>
@@ -2458,14 +2459,14 @@ Type: <code>uint16</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="ConfigOffset">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=316">ConfigOffset</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=317">ConfigOffset</a></td>
             <td>
                 <code>uint8</code></td>
             <td><p>An offset from the beginning of a device's PCI configuration space. [0, 0x100) is valid.</p>
 </td>
         </tr>
         <tr id="ExtendedConfigOffset">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=318">ExtendedConfigOffset</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=319">ExtendedConfigOffset</a></td>
             <td>
                 <code>uint16</code></td>
             <td><p>An offset from the beginning of a device's PCIe configuration space. [0, 0x800) is valid.</p>
@@ -2477,11 +2478,11 @@ Type: <code>uint16</code>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=560)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=561)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=561">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=562">device</a></td>
             <td>
                 <code>fuchsia.hardware.pci/Device</code>
             </td>
