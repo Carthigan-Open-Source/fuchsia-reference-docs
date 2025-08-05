@@ -688,69 +688,6 @@ compatible with overnet.</p>
         </tr>
 </table>
 
-### Open {#RealmQuery.Open}
-
-<p>[DEPRECATED - Use OpenDirectory instead.]</p>
-<p>Makes an fuchsia.io.Directory/Open call on a directory in an instance.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 25</span>  <span class="fidl-attribute fidl-version">Added: 11</span></div>
-
-
-
-#### Request {#RealmQuery.Open_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>moniker</code></td>
-            <td>
-                <code>string:4096</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>dir_type</code></td>
-            <td>
-                <code><a class='link' href='#OpenDirType'>OpenDirType</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>mode</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#ModeType'>ModeType</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>path</code></td>
-            <td>
-                <code>string:4095</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>object</code></td>
-            <td>
-                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#RealmQuery.Open_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#RealmQuery_Open_Result'>RealmQuery_Open_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### OpenDirectory {#RealmQuery.OpenDirectory}
 
 <p>Opens the specified directory in an instance.</p>
@@ -1063,46 +1000,6 @@ Returns INSTANCE_NOT_FOUND if the realm does not exist, and INVALID_ARGS if
         </tr>
 </table>
 
-### OpenComponentStorage {#StorageAdmin.OpenComponentStorage}
-
-<p>[DEPRECATED - Use OpenStorage instead.]</p>
-<p>Opens the isolated directory for the given component. The open request will provision
-the storage if it hasn't been already.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 25</span></div>
-
-
-
-#### Request {#StorageAdmin.OpenComponentStorage_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>relative_moniker</code></td>
-            <td>
-                <code>string:4096</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>mode</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#ModeType'>ModeType</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>object</code></td>
-            <td>
-                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ### OpenComponentStorageById {#StorageAdmin.OpenComponentStorageById}
 
 <p>Opens the isolated directory for the given storage ID. The open request will provision
@@ -1380,11 +1277,6 @@ is exited we expect the system will reboot.</p>
 
 ### RealmQuery_OpenDirectory_Response  {#RealmQuery_OpenDirectory_Response data-text="RealmQuery_OpenDirectory_Response"}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=312)*
-
-&lt;EMPTY&gt;
-
-### RealmQuery_Open_Response  {#RealmQuery_Open_Response data-text="RealmQuery_Open_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=333)*
 
 &lt;EMPTY&gt;
 
@@ -1965,21 +1857,6 @@ The component will always be started if not already.</p>
 <td><h3 id="OpenError.BAD_DIR_TYPE" class="add-link hide-from-toc">BAD_DIR_TYPE</h3></td>
             <td><code>7</code></td>
             <td><p>The given directory type could not be parsed.</p>
-</td>
-        </tr>
-        <tr id="OpenError.BAD_PATH">
-<td><h3 id="OpenError.BAD_PATH" class="add-link hide-from-toc">BAD_PATH</h3></td>
-            <td><code>8</code></td>
-            <td><p>The given path could not be parsed by component manager.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 25</span></div>
-</td>
-        </tr>
-        <tr id="OpenError.INSTANCE_FAILED_TO_START">
-<td><h3 id="OpenError.INSTANCE_FAILED_TO_START" class="add-link hide-from-toc">INSTANCE_FAILED_TO_START</h3></td>
-            <td><code>9</code></td>
-            <td><p>Serving the requested directory requires starting the instance, but the
-instance failed to start.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 25</span>  <span class="fidl-attribute fidl-version">Added: 19</span></div>
 </td>
         </tr>
         <tr id="OpenError.INSTANCE_DESTROYED">
@@ -2985,28 +2862,6 @@ including the collection name if the component is a child.</p>
         </tr>
         <tr id="RealmQuery_OpenDirectory_Result.err">
 <td><h3 id="RealmQuery_OpenDirectory_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#OpenError'>OpenError</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### RealmQuery_Open_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RealmQuery_Open_Result data-text="RealmQuery_Open_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=333)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="RealmQuery_Open_Result.response">
-<td><h3 id="RealmQuery_Open_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#RealmQuery_Open_Response'>RealmQuery_Open_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="RealmQuery_Open_Result.err">
-<td><h3 id="RealmQuery_Open_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#OpenError'>OpenError</a></code>

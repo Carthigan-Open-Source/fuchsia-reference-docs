@@ -172,28 +172,6 @@ each batch in order to continue receiving future messages.</p>
 <p>Drains a program's logs.</p>
 
 
-### Connect {#LogSink.Connect}
-
-<p>Send this socket to be drained.</p>
-<p>See <a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/system/ulib/syslog/include/lib/syslog/wire_format.h">wire_format.h</a>
-for what is expected to be received over the socket.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 26</span></div>
-
-
-
-#### Request {#LogSink.Connect_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>socket</code></td>
-            <td>
-                <code>handle&lt;socket&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
 ### ConnectStructured {#LogSink.ConnectStructured}
 
 <p>Send this socket to be drained, using the structured logs format.</p>

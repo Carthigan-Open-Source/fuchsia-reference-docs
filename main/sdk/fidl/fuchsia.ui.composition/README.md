@@ -2410,26 +2410,6 @@ it.</p>
 <p>If absent, <code>unsquashable</code> is false.</p>
 </td>
         </tr>
-        <tr id="PresentArgs.server_wait_fences">
-<td><h3 id="PresentArgs.server_wait_fences" class="add-link hide-from-toc">5</h3></td>
-            <td><code>server_wait_fences</code></td>
-            <td>
-                <code>vector&lt;handle&lt;event&gt;&gt;:16</code>
-            </td>
-            <td><p>Unused.  Originally intended to be a renaming of <code>acquire_fences</code>, but was never hooked up.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 24</span></div>
-</td>
-        </tr>
-        <tr id="PresentArgs.server_signal_fences">
-<td><h3 id="PresentArgs.server_signal_fences" class="add-link hide-from-toc">6</h3></td>
-            <td><code>server_signal_fences</code></td>
-            <td>
-                <code>vector&lt;handle&lt;event&gt;&gt;:16</code>
-            </td>
-            <td><p>Unused.  Originally intended to be a renaming of <code>release_fences</code>, but was never hooked up.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 24</span></div>
-</td>
-        </tr>
 </table>
 
 ### RegisterBufferCollectionArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegisterBufferCollectionArgs data-text="RegisterBufferCollectionArgs"}

@@ -68,6 +68,38 @@
         </tr>
 </table>
 
+### SendSignal {#Controller.SendSignal}
+
+<p>Sends the provided signal to the process with the given pid.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Controller.SendSignal_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ControllerSendSignalRequest'>ControllerSendSignalRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Controller.SendSignal_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Controller_SendSignal_Result'>Controller_SendSignal_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### SpawnConsole {#Controller.SpawnConsole}
 
 <p>Spawn a console for debugging in the container. For testing, prefer launching Linux programs
@@ -162,6 +194,11 @@ as components with the <code>starnix_container</code> runner.</p>
         </tr>
 </table>
 
+### Controller_SendSignal_Response  {#Controller_SendSignal_Response data-text="Controller_SendSignal_Response"}
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=73)*
+
+&lt;EMPTY&gt;
+
 ### Controller_SpawnConsole_Response  {#Controller_SpawnConsole_Response data-text="Controller_SpawnConsole_Response"}
 *Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=50)*
 
@@ -180,10 +217,32 @@ as components with the <code>starnix_container</code> runner.</p>
 
 ## **ENUMS**
 
+### SignalError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SignalError data-text="SignalError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=77)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="SignalError.INVALID_TARGET">
+<td><h3 id="SignalError.INVALID_TARGET" class="add-link hide-from-toc">INVALID_TARGET</h3></td>
+            <td><code>1</code></td>
+            <td><p>Invalid target process.</p>
+</td>
+        </tr>
+        <tr id="SignalError.INVALID_SIGNAL">
+<td><h3 id="SignalError.INVALID_SIGNAL" class="add-link hide-from-toc">INVALID_SIGNAL</h3></td>
+            <td><code>2</code></td>
+            <td><p>Invalid signal.</p>
+</td>
+        </tr>
+</table>
+
 ### SpawnConsoleError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SpawnConsoleError data-text="SpawnConsoleError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=69)*
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=85)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -214,6 +273,31 @@ Type: <code>uint32</code>
         <tr id="ControllerGetVmoReferencesRequest.koid">
 <td><h3 id="ControllerGetVmoReferencesRequest.koid" class="add-link hide-from-toc">1</h3></td>
             <td><code>koid</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### ControllerSendSignalRequest  {#ControllerSendSignalRequest data-text="ControllerSendSignalRequest"}
+
+
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=70)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ControllerSendSignalRequest.pid">
+<td><h3 id="ControllerSendSignalRequest.pid" class="add-link hide-from-toc">1</h3></td>
+            <td><code>pid</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ControllerSendSignalRequest.signal">
+<td><h3 id="ControllerSendSignalRequest.signal" class="add-link hide-from-toc">2</h3></td>
+            <td><code>signal</code></td>
             <td>
                 <code>uint64</code>
             </td>
@@ -422,6 +506,36 @@ Type: <code>uint32</code>
         </tr>
         <tr id="Controller_GetVmoReferences_Result.framework_err">
 <td><h3 id="Controller_GetVmoReferences_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Controller_SendSignal_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_SendSignal_Result data-text="Controller_SendSignal_Result"}
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=73)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Controller_SendSignal_Result.response">
+<td><h3 id="Controller_SendSignal_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_SendSignal_Response'>Controller_SendSignal_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Controller_SendSignal_Result.err">
+<td><h3 id="Controller_SendSignal_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#SignalError'>SignalError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Controller_SendSignal_Result.framework_err">
+<td><h3 id="Controller_SendSignal_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>

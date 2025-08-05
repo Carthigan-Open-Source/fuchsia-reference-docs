@@ -759,41 +759,6 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### RequestStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RequestStatus data-text="RequestStatus"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=9)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 25</span></div>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="RequestStatus.ACKNOWLEDGED">
-<td><h3 id="RequestStatus.ACKNOWLEDGED" class="add-link hide-from-toc">ACKNOWLEDGED</h3></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr>
-        <tr id="RequestStatus.REJECTED_NOT_SUPPORTED">
-<td><h3 id="RequestStatus.REJECTED_NOT_SUPPORTED" class="add-link hide-from-toc">REJECTED_NOT_SUPPORTED</h3></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr>
-        <tr id="RequestStatus.REJECTED_INCOMPATIBLE_MODE">
-<td><h3 id="RequestStatus.REJECTED_INCOMPATIBLE_MODE" class="add-link hide-from-toc">REJECTED_INCOMPATIBLE_MODE</h3></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr>
-        <tr id="RequestStatus.REJECTED_ALREADY_IN_USE">
-<td><h3 id="RequestStatus.REJECTED_ALREADY_IN_USE" class="add-link hide-from-toc">REJECTED_ALREADY_IN_USE</h3></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr>
-        <tr id="RequestStatus.REJECTED_DUPLICATE_REQUEST">
-<td><h3 id="RequestStatus.REJECTED_DUPLICATE_REQUEST" class="add-link hide-from-toc">REJECTED_DUPLICATE_REQUEST</h3></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr>
-</table>
-
 ### ScanType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ScanType data-text="ScanType"}
 Type: <code>uint32</code>
 
@@ -809,26 +774,6 @@ Type: <code>uint32</code>
         <tr id="ScanType.PASSIVE">
 <td><h3 id="ScanType.PASSIVE" class="add-link hide-from-toc">PASSIVE</h3></td>
             <td><code>2</code></td>
-            <td></td>
-        </tr>
-</table>
-
-### WlanBand [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanBand data-text="WlanBand"}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.wlan.common/history.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/history.fidl;l=54)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 26</span></div>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="WlanBand.TWO_GHZ">
-<td><h3 id="WlanBand.TWO_GHZ" class="add-link hide-from-toc">TWO_GHZ</h3></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr>
-        <tr id="WlanBand.FIVE_GHZ">
-<td><h3 id="WlanBand.FIVE_GHZ" class="add-link hide-from-toc">FIVE_GHZ</h3></td>
-            <td><code>1</code></td>
             <td></td>
         </tr>
 </table>

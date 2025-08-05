@@ -233,43 +233,6 @@ only part of the snapshot and not part of the annotations and can take some time
         </tr>
 </table>
 
-### GetScreenshot {#DataProvider.GetScreenshot}
-
-<p>Returns an image of the current view encoded in the provided <code>encoding</code>.</p>
-<p><code>screenshot</code> may be null if the encoding is not supported, the device does not have a
-display, or there is not enough memory to allocate the screenshot image.</p>
-<p>The screenshot is provided separately from the snapshot as callers might want to block on
-this call before changing the view while collecting a snapshot in the background is fine.
-There are also a lot of clients that are not interested in the screenshot.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 26</span></div>
-
-
-
-#### Request {#DataProvider.GetScreenshot_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>encoding</code></td>
-            <td>
-                <code><a class='link' href='#ImageEncoding'>ImageEncoding</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#DataProvider.GetScreenshot_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>screenshot</code></td>
-            <td>
-                <code><a class='link' href='#Screenshot'>Screenshot</a>?</code>
-            </td>
-        </tr>
-</table>
-
 ### GetSnapshot {#DataProvider.GetSnapshot}
 
 <p>Returns a snapshot of the device's state.</p>
@@ -433,31 +396,6 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
         </tr>
 </table>
 
-### Screenshot [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Screenshot data-text="Screenshot"}
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=163)*
-<p>An encoded image of the screen.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 26</span></div>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Screenshot.image">
-            <td><code>image</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="Screenshot.dimensions_in_px">
-            <td><code>dimensions_in_px</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Size'>Size</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 
 ## **ENUMS**
 
@@ -529,24 +467,6 @@ filesystem.</p>
         <tr id="FilingSuccess.REPORT_NOT_FILED_USER_OPTED_OUT">
 <td><h3 id="FilingSuccess.REPORT_NOT_FILED_USER_OPTED_OUT" class="add-link hide-from-toc">REPORT_NOT_FILED_USER_OPTED_OUT</h3></td>
             <td><code>4</code></td>
-            <td></td>
-        </tr>
-</table>
-
-### ImageEncoding [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ImageEncoding data-text="ImageEncoding"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=157)*
-<p>The encoding used for the image.</p>
-<p>Today, only PNG is supported, but in the future the screenshot could be
-returned in other encodings if need arises.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 26</span></div>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="ImageEncoding.PNG">
-<td><h3 id="ImageEncoding.PNG" class="add-link hide-from-toc">PNG</h3></td>
-            <td><code>0</code></td>
             <td></td>
         </tr>
 </table>
@@ -712,20 +632,6 @@ arbitrary key-value pairs that clients can directly forward to the servers.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="Annotations.annotations">
-<td><h3 id="Annotations.annotations" class="add-link hide-from-toc">1</h3></td>
-            <td><code>annotations</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;:64</code>
-            </td>
-            <td><p>A vector of key-value string pairs. Keys are guaranteed to be unique.</p>
-<h1>Deprecation</h1>
-<p>Feedback is getting close to the limit defined by MAX_NUM_ANNOTATIONS_PROVIDED. Clients
-should migrate to |annotations2|, which will include all annotations included in
-|annotations| but has a higher limit for future growth.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 26</span> <span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
-</td>
-        </tr>
         <tr id="Annotations.annotations2">
 <td><h3 id="Annotations.annotations2" class="add-link hide-from-toc">2</h3></td>
             <td><code>annotations2</code></td>
@@ -1245,22 +1151,6 @@ version, etc.) and one file per attachment (logs, Inspect data, etc.).</p>
 <p>Not set if |response_channel| was set in the request.</p>
 </td>
         </tr>
-        <tr id="Snapshot.annotations">
-<td><h3 id="Snapshot.annotations" class="add-link hide-from-toc">2</h3></td>
-            <td><code>annotations</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;:64</code>
-            </td>
-            <td><p>A vector of key-value string pairs. Keys are guaranteed to be unique.</p>
-<p>While the annotations are included in the ZIP archive itself, some clients also want them
-separately to index or augment them so we provide them separately as well.</p>
-<h1>Deprecation</h1>
-<p>Feedback is getting close to the limit defined by MAX_NUM_ANNOTATIONS_PROVIDED. Clients
-should migrate to |annotations2|, which will include all annotations included in
-|annotations| but has a higher limit for future growth.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 26</span> <span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
-</td>
-        </tr>
         <tr id="Snapshot.annotations2">
 <td><h3 id="Snapshot.annotations2" class="add-link hide-from-toc">3</h3></td>
             <td><code>annotations2</code></td>
@@ -1418,19 +1308,6 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
-        </tr>
-        <tr id="MAX_NUM_ANNOTATIONS_PROVIDED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=60">MAX_NUM_ANNOTATIONS_PROVIDED</a></td>
-                <td>
-                    <code>64</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><h1>Deprecation</h1>
-<p>Feedback is getting close to the limit defined by MAX_NUM_ANNOTATIONS_PROVIDED. Clients
-should migrate to using MAX_NUM_ANNOTATIONS2_PROVIDED with |annotations2|, which will include
-all annotations included in |annotations| but has a higher limit for future growth.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 26</span> <span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
-</td>
         </tr>
         <tr id="MAX_NUM_ATTACHMENTS_PER_CRASH_REPORT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=30">MAX_NUM_ATTACHMENTS_PER_CRASH_REPORT</a></td>

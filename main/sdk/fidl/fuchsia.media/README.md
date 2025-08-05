@@ -1060,25 +1060,6 @@ can be created.</p>
 </table>
 
 
-### EnableDeviceSettings {#AudioCore.EnableDeviceSettings}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 26</span> <span class="fidl-attribute fidl-version">Deprecated: 15</span></div>
-
-
-
-#### Request {#AudioCore.EnableDeviceSettings_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>enabled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr>
-</table>
-
-
 ### GetDbFromVolume {#AudioCore.GetDbFromVolume}
 
 <p>Queries the decibel value that maps to a volume percentage [0, 1] for a particular <code>usage</code>.
