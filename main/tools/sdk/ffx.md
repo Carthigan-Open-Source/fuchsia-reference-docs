@@ -16507,6 +16507,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [adb](#ffx_starnix_adb) | Bridge from host adb to adbd running inside starnix
+| [kill](#ffx_starnix_kill) | Sends <signal> to the task with <pid>, inside the container
 | [vmo](#ffx_starnix_vmo) | Return all processes that have references to a file backed by a vmo with koid
 
 
@@ -16591,6 +16592,36 @@ __Options__ | &nbsp;
 
 
 
+
+
+
+
+
+
+
+### kill {#ffx_starnix_kill}
+
+Sends <signal> to the task with <pid>, inside the container
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx starnix kill -p <pid> -s <signal>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-p, --pid</nobr> | the linux pid to send the signal to
+| <nobr>-s, --signal</nobr> | the signal to send
+
+
+
+
+__Examples__
+
+
+<pre>ffx starnix kill <pid> <signal></pre>
 
 
 
