@@ -13789,7 +13789,7 @@ Components.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx profile memory components [--stdin-input] [--debug-json] [--csv] [--buckets] [--detailed]
+Usage:  ffx profile memory components [--stdin-input] [--debug-json] [--csv] [--buckets] [--detailed] [--stats-only <stats-only>]
 
 ```
 
@@ -13801,6 +13801,7 @@ __Options__ | &nbsp;
 | <nobr>--csv</nobr> | outputs data in csv format.
 | <nobr>--buckets</nobr> | prints a bucketized digest of the memory usage.
 | <nobr>--detailed</nobr> | outputs a detailed output, machine only.
+| <nobr>--stats-only</nobr> | outputs system-wide statistics at regular intervals (in seconds)
 
 
 
