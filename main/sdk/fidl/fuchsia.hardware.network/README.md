@@ -239,6 +239,8 @@ addresses is ignored.</p>
 <ul>
 <li>response <code>status</code> <code>ZX_ERR_INVALID_ARGS</code> if <code>address</code> is not a
 multicast address.</li>
+<li>response <code>status</code> <code>ZX_ERR_NO_RESOURCES</code> if there are more than
+<code>MAX_MAC_FILTER</code> addresses installed.</li>
 </ul>
 
 
