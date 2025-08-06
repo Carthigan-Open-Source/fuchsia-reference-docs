@@ -4,12 +4,6 @@ Platform configuration options for the starnix area.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="testing_sag_enabled">
-            <td><code>testing_sag_enabled</code></td>
-            <td><code>bool</code></td>
-            <td>Whether the testing SAG with testing based controls should be used. This will only work when |suspend_enabled| is also true, as there is no SAG when suspend support is disabled. TODO(https://fxbug.dev/335526423): Remove when no longer needed.</td>
-            <td></td>
-        </tr>
         <tr id="suspend_enabled">
             <td><code>suspend_enabled</code></td>
             <td><code>bool</code></td>
