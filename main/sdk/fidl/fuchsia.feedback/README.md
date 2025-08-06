@@ -192,7 +192,7 @@ attributed to the wrong product, leading to potentially incorrect crash data.</p
 &lt;EMPTY&gt;
 
 ## DataProvider {#DataProvider}
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=14)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=11)*
 <p>Provides data useful to attach to feedback reports, e.g., a crash report filed by the system, a
 user feedback report filed by a user or a bug report filed by a developer.</p>
 
@@ -625,7 +625,7 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
 ### Annotations  {#Annotations data-text="Annotations"}
 
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=101)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=83)*
 <p>Annotations about the device's state.</p>
 <p>Clients typically upload the data straight to servers. So the data comes in the form of
 arbitrary key-value pairs that clients can directly forward to the servers.</p>
@@ -909,7 +909,7 @@ characters will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
 ### GetAnnotationsParameters  {#GetAnnotationsParameters data-text="GetAnnotationsParameters"}
 
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=67)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=49)*
 <p>Parameters for the DataProvider::GetAnnotations() method.</p>
 
 <table>
@@ -932,7 +932,7 @@ certain time.</p>
 ### GetSnapshotParameters [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#GetSnapshotParameters data-text="GetSnapshotParameters"}
 
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=78)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=60)*
 <p>Parameters for the DataProvider::GetSnapshot() method.</p>
 
 <table>
@@ -1131,7 +1131,7 @@ excluding any time spent in suspend-to-idle.</p>
 ### Snapshot [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Snapshot data-text="Snapshot"}
 
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=121)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=103)*
 <p>Snapshot about the device's state.</p>
 <p>Clients typically upload the data straight to servers. So the data comes in the form of
 arbitrary key-value pairs that clients can directly forward to the servers.</p>
@@ -1285,7 +1285,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
         <tr id="MAX_NUM_ANNOTATIONS2_PROVIDED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=63">MAX_NUM_ANNOTATIONS2_PROVIDED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=45">MAX_NUM_ANNOTATIONS2_PROVIDED</a></td>
                 <td>
                     <code>512</code>
                 </td>
