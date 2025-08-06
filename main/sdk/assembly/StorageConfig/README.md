@@ -16,6 +16,12 @@ Platform configuration options for storage support.
             <td></td>
             <td></td>
         </tr>
+        <tr id="provision_fxfs">
+            <td><code>provision_fxfs</code></td>
+            <td><code>bool</code></td>
+            <td>Enable provisioning of the fxfs partition.</td>
+            <td></td>
+        </tr>
         <tr id="mutable_storage_garbage_collection">
             <td><code>mutable_storage_garbage_collection</code></td>
             <td><code>bool</code></td>
