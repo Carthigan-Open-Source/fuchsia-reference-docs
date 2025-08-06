@@ -4076,7 +4076,7 @@ Outputs a Graphviz dot graph for the nodes in the node topology.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx driver node graph [-o <only>] [-r <orientation>]
+Usage:  ffx driver node graph [-o <only>] [-r <orientation>] [--services] [--html] [-s <svg>]
 
 ```
 
@@ -4085,6 +4085,9 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-o, --only</nobr> | filter the nodes by a criteria: bound, unbound, ancestors:<node_name>, primary_ancestors:<node_name>, descendants:<node_name>, relatives:<node_name>, primary_relatives:<node_name>, siblings:<node_name>, or primary_siblings:<node_name>. the primary variants indicate to only traverse primary parents when encountering composites
 | <nobr>-r, --orientation</nobr> | changes the visual orientation of the graph's nodes. Allowed values are "lefttoright"/"lr" and "toptobottom"/"tb".
+| <nobr>--services</nobr> | whether to show an edge for service routes between nodes. It is highly recommended to narrow down the graph by using filters to just the nodes you need, otherwise the graph is extremely crowded and can cause timeouts on render engines.
+| <nobr>--html</nobr> | generate an html to display a generated svg with interactivity like highlighting. Reads from stdin or from the given svg file.
+| <nobr>-s, --svg</nobr> | the svg file to read for processing with the html generation.
 
 
 
