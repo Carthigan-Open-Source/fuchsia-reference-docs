@@ -1653,6 +1653,54 @@ as is the case for ffx tools.</p>
         </tr>
 </table>
 
+## TrustedFlatlandFactory {#TrustedFlatlandFactory}
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=39)*
+<p>A privileged factory for creating Flatland instances with special configurations.</p>
+<p>This protocol is intended for trusted clients that require fine-grained control over
+Flatland's behavior for performance-critical applications. It is not intended for
+general use. Misuse of this API can negatively impact system performance and stability.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+### CreateFlatland {#TrustedFlatlandFactory.CreateFlatland}
+
+<p>Creates a new Flatland instance with the specified configuration.</p>
+<h2>Error</h2>
+<p>Returns a <code>TrustedFlatlandFactoryError</code> error if the operation fails.</p>
+
+
+
+#### Request {#TrustedFlatlandFactory.CreateFlatland_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>server_end</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#Flatland'>Flatland</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#TrustedFlatlandConfig'>TrustedFlatlandConfig</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#TrustedFlatlandFactory.CreateFlatland_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#TrustedFlatlandFactory_CreateFlatland_Result'>TrustedFlatlandFactory_CreateFlatland_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
@@ -1807,6 +1855,11 @@ To specify &quot;no interaction at all&quot;, remove this hit region from the ow
             <td>No default</td>
         </tr>
 </table>
+
+### TrustedFlatlandFactory_CreateFlatland_Response  {#TrustedFlatlandFactory_CreateFlatland_Response data-text="TrustedFlatlandFactory_CreateFlatland_Response"}
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=51)*
+
+&lt;EMPTY&gt;
 
 
 ## **ENUMS**
@@ -2174,6 +2227,24 @@ Type: <code>uint8</code>
             <td><code>1</code></td>
             <td><p>Requests tightly packed pixel data which is compressed into PNG format.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 23</span></div>
+</td>
+        </tr>
+</table>
+
+### TrustedFlatlandFactoryError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TrustedFlatlandFactoryError data-text="TrustedFlatlandFactoryError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=26)*
+<p>An error that can occur when using the <code>TrustedFlatlandFactory</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="TrustedFlatlandFactoryError.BAD_OPERATION">
+<td><h3 id="TrustedFlatlandFactoryError.BAD_OPERATION" class="add-link hide-from-toc">BAD_OPERATION</h3></td>
+            <td><code>1</code></td>
+            <td><p>A general error occurred during the method call. This may happen if the configuration
+is invalid or if the system is unable to create a new Flatland instance.</p>
 </td>
         </tr>
 </table>
@@ -2647,6 +2718,42 @@ client should copy the data to a private VMO.</p>
         </tr>
 </table>
 
+### TrustedFlatlandConfig [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TrustedFlatlandConfig data-text="TrustedFlatlandConfig"}
+
+
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=10)*
+<p>All arguments are optional; default values will be provided if they are absent.
+By default, the resulting Flatland will behave identically to connecting
+to the <code>fuchsia.ui.composition.Flatland</code> service instead of connecting via the factory.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="TrustedFlatlandConfig.schedule_asap">
+<td><h3 id="TrustedFlatlandConfig.schedule_asap" class="add-link hide-from-toc">1</h3></td>
+            <td><code>schedule_asap</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, a frame will be scheduled to be presented as soon as all acquire fences are
+signaled, instead of waiting for other clients to present in the same vsync. This can reduce
+latency for this client, but may increase power consumption.</p>
+<p>If absent, <code>schedule_asap</code> is false.</p>
+</td>
+        </tr>
+        <tr id="TrustedFlatlandConfig.pass_acquire_fences">
+<td><h3 id="TrustedFlatlandConfig.pass_acquire_fences" class="add-link hide-from-toc">2</h3></td>
+            <td><code>pass_acquire_fences</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, Scenic should pass acquire fences to the drivers for composition HW, instead of
+waiting for them on CPU. This can improve performance by reducing CPU overhead.</p>
+<p>If absent, <code>pass_acquire_fences</code> is false.</p>
+</td>
+        </tr>
+</table>
+
 ### ViewBoundProtocols [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ViewBoundProtocols data-text="ViewBoundProtocols"}
 
 
@@ -2821,6 +2928,28 @@ equal to 0.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ScreenCaptureError'>ScreenCaptureError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### TrustedFlatlandFactory_CreateFlatland_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TrustedFlatlandFactory_CreateFlatland_Result data-text="TrustedFlatlandFactory_CreateFlatland_Result"}
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=51)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="TrustedFlatlandFactory_CreateFlatland_Result.response">
+<td><h3 id="TrustedFlatlandFactory_CreateFlatland_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TrustedFlatlandFactory_CreateFlatland_Response'>TrustedFlatlandFactory_CreateFlatland_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="TrustedFlatlandFactory_CreateFlatland_Result.err">
+<td><h3 id="TrustedFlatlandFactory_CreateFlatland_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#TrustedFlatlandFactoryError'>TrustedFlatlandFactoryError</a></code>
             </td>
             <td></td>
         </tr>
