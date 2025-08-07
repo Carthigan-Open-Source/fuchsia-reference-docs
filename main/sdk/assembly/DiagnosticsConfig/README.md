@@ -46,4 +46,12 @@ Diagnostics configuration options for the diagnostics area.
             <td></td>
             <td></td>
         </tr>
+        <tr id="additional_denied_serial_log_components">
+            <td><code>additional_denied_serial_log_components</code></td>
+            <td><code>vector</code></td>
+            <td>Additional set of entries to be incorporated into a deny list for logs being forwarded to the serial port.
+
+Entries in this list take precedence over those in `additional_serial_log_components`.</td>
+            <td></td>
+        </tr>
 </table>
