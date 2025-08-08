@@ -3,16 +3,43 @@
 [TOC]
 # fuchsia.time.alarms
 
-<p>APIs for handling wake alarms.</p>
-<p>Wake alarms are alarms that can also wake the system in case it is in a low
-power state. They are used to ensure that a task is performed regardless if
-a suspend intervenes.</p>
+<p>APIs for scheduling tasks that are robust to suspend.</p>
+<h1>Introduction</h1>
+<p>This library provides APIs for scheduling alarms that are able to wake the
+system from a suspended state. Wake alarms are alarms that can also wake the
+system in case it is in a low power state.</p>
 <p>Scheduled alarms do not persist across reboots.</p>
+<p>The primary protocol in this library is <code>fuchsia.time.alarms.WakeAlarms</code>,
+which allows clients to set, cancel, and wait for wake alarms.</p>
+<h2>Concepts</h2>
+<ul>
+<li><strong>Wake Alarm</strong>: An alarm that can wake the system from a low-power state
+in order to fire.</li>
+<li><strong>Alarm ID</strong>: A unique identifier for an alarm within a single FIDL
+connection.</li>
+<li><strong>Deadline</strong>: The time at which the alarm is scheduled to fire, expressed
+as a <code>zx.InstantBoot</code>.</li>
+<li><strong>Keep-alive</strong>: A token that prevents the system from suspending while it
+is held. This is used to ensure that the system remains awake while the
+client is processing the alarm.</li>
+</ul>
+<h1>Usage</h1>
+<p>To use the <code>WakeAlarms</code> protocol, a client must first connect to the
+service. Once connected, the client can use the <code>SetAndWait</code> method to
+schedule an alarm.</p>
+<p>The <code>SetAndWait</code> method will return when the alarm fires. If the alarm is
+canceled before it fires, the method will return a <code>DROPPED</code> error.</p>
+<p>To cancel an alarm, the client can use the <code>Cancel</code> method. This method
+takes an alarm ID and will cause the corresponding <code>SetAndWait</code> call to
+return with a <code>DROPPED</code> error.</p>
 <h1>Summary</h1>
 <ul>
 <li>[WakeAlarms]: Provides scheduling platform-wide wake alarms.  These alarms
 can wake a suspended system if needed.  The ability to wake the system
 must be supported by the platform to obtain the wake behavior.</li>
+<li>[Notifier]: Used to notify when a wake alarm fires, when a separate API
+is more convenient to the end user than the hanging-get approach used in
+<code>SetAndWait</code>.</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
@@ -80,12 +107,12 @@ fire due to an error.</p>
 
 
 ## WakeAlarms {#WakeAlarms}
-*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=33)*
-<p>[WakeAlarms] provides setting up platform-wide wake alarms.</p>
+*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=36)*
+<p>Provides a mechanism for scheduling platform-wide wake alarms.</p>
 <p>An alarm is a promise made by the system to the caller of the API to notify
-the caller that AT LEAST a certain amount of time has expired. The alarm
-may fire later than the requested amount of time at the discretion of the
-server implementing this API.</p>
+the caller that <em>at least</em> the requested amount of time has expired. The
+alarm may fire later than the requested amount of time at the discretion of
+the server implementing this API.</p>
 <p>When this notification happens, we say that the wake alarm has &quot;fired&quot;.</p>
 <p>A &quot;wake&quot; alarm firing also ensures that the system comes back from a reduced
 power state if needed, so that it can notify the caller.</p>
@@ -101,8 +128,7 @@ completed work associated with the alarm.</li>
 ### Cancel {#WakeAlarms.Cancel}
 
 <p>Cancels the alarm specified by <code>alarm_id</code>.</p>
-<p>Providing an <code>alarm_id</code> of an alarm that is not scheduled quietly
-succeeds.</p>
+<p>Providing an <code>alarm_id</code> for an alarm that is not scheduled is a no-op.</p>
 
 
 
@@ -191,27 +217,24 @@ investigation.</li>
 to fire.</p>
 <p>The caller may request multiple alarms concurrently. Re-requesting
 an alarm that has the same <code>alarm_id</code> as an already scheduled alarm
-causes that scheduled alarm to be canceled before the same alarm
-is scheduled again.</p>
-<p>The call to <code>SetAndWait</code> returns when the alarm fires, or an error
+causes that scheduled alarm to be canceled before the new alarm is
+scheduled.</p>
+<p>The call to <code>SetAndWait</code> returns when the alarm fires, an error
 occurs, or the alarm is canceled.</p>
 <h2>Return value</h2>
 <ul>
-<li><code>keep_alive</code>: a handle which prevents system suspend so long as
-it is held alive.</li>
+<li><code>keep_alive</code>: A handle that prevents the system from suspending as
+long as it is held.</li>
 </ul>
 <h2>Protocol Errors</h2>
 <ul>
-<li>[DROPPED] if the alarm has been canceled by using
-[Cancel].</li>
-<li>[UNSPECIFIED] you are observing a new failure mode which has not
-been assigned an error code yet. Expect this failure mode to be
-assigned a more specific error code in future versions of this API.
-This is not a bug, but an indication that you may need to update the
-API version.</li>
-<li>[INTERNAL] is a bug: an internal fallible call (which is expected
-to be unlikely to fail) has failed somehow. Please report this for
-investigation.</li>
+<li><code>DROPPED</code>: The alarm was canceled by a call to <code>Cancel</code>.</li>
+<li><code>UNSPECIFIED</code>: A new failure mode has been observed that has not
+yet been assigned an error code. This indicates that the API
+version may need to be updated.</li>
+<li><code>INTERNAL</code> is a server-side bug: an internal fallible call (which is
+expected to be unlikely to fail) has failed somehow. Please report this
+for investigation.</li>
 </ul>
 
 
@@ -257,7 +280,7 @@ investigation.</li>
 ## **STRUCTS**
 
 ### WakeAlarms_SetAndWait_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WakeAlarms_SetAndWait_Response data-text="WakeAlarms_SetAndWait_Response"}
-*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=77)*
+*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=78)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -284,25 +307,23 @@ before the system may suspend again.</p>
 ### WakeAlarmsError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WakeAlarmsError data-text="WakeAlarmsError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=188)*
-<p>WakeAlarmsError describes the error code that can be returned from wake
-alarm API calls.</p>
+*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=187)*
+<p>Describes the error codes that can be returned from <code>WakeAlarms</code> API calls.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="WakeAlarmsError.UNSPECIFIED">
 <td><h3 id="WakeAlarmsError.UNSPECIFIED" class="add-link hide-from-toc">UNSPECIFIED</h3></td>
             <td><code>1</code></td>
-            <td><p>Denotes new failure mode which has not been assigned an error code yet.</p>
-<p>Expect this failure mode to be assigned a more specific error code in
-the future versions of this API. This is not a bug, but an indication
-that you may need to update the API version.</p>
+            <td><p>A new failure mode has been observed that has not yet been assigned an
+error code.</p>
+<p>This indicates that the API version may need to be updated.</p>
 </td>
         </tr>
         <tr id="WakeAlarmsError.DROPPED">
 <td><h3 id="WakeAlarmsError.DROPPED" class="add-link hide-from-toc">DROPPED</h3></td>
             <td><code>2</code></td>
-            <td><p>This alarm was canceled, or rescheduled by the API user.</p>
+            <td><p>The alarm was canceled or rescheduled by the API user.</p>
 </td>
         </tr>
         <tr id="WakeAlarmsError.INTERNAL">
@@ -349,7 +370,7 @@ leases related to this call.</p>
 </table>
 
 ### WakeAlarms_SetAndWait_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WakeAlarms_SetAndWait_Result data-text="WakeAlarms_SetAndWait_Result"}
-*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=77)*
+*Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=78)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WakeAlarms_SetAndWait_Result.response">
@@ -416,9 +437,13 @@ leases related to this call.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="AlarmId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=13">AlarmId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=16">AlarmId</a></td>
             <td>
                 <code>string</code>[<code>128</code>]</td>
-            <td></td>
+            <td><p>A unique identifier for an alarm.</p>
+<p>This alias is used to identify alarms within a single <code>WakeAlarms</code>
+connection. It is the client's responsibility to ensure that the IDs are
+unique for all active alarms.</p>
+</td>
         </tr>
 </table>
