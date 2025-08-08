@@ -891,12 +891,177 @@ considered as a synonym to Role::ROUTER.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
 </td>
         </tr>
+        <tr id="AllCounters.border_agent">
+<td><h3 id="AllCounters.border_agent" class="add-link hide-from-toc">8</h3></td>
+            <td><code>border_agent</code></td>
+            <td>
+                <code><a class='link' href='#BorderAgentCounters'>BorderAgentCounters</a></code>
+            </td>
+            <td><p>Border agent related counters.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+</table>
+
+### BorderAgentCounters  {#BorderAgentCounters data-text="BorderAgentCounters"}
+
+
+*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=228)*
+<p>Counters associated with border agent functionality.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="BorderAgentCounters.epskc_activations">
+<td><h3 id="BorderAgentCounters.epskc_activations" class="add-link hide-from-toc">1</h3></td>
+            <td><code>epskc_activations</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of ePSKc activations.</p>
+</td>
+        </tr>
+        <tr id="BorderAgentCounters.epskc_deactivation_clears">
+<td><h3 id="BorderAgentCounters.epskc_deactivation_clears" class="add-link hide-from-toc">2</h3></td>
+            <td><code>epskc_deactivation_clears</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of ePSKc deactivations via API.</p>
+</td>
+        </tr>
+        <tr id="BorderAgentCounters.epskc_deactivation_timeouts">
+<td><h3 id="BorderAgentCounters.epskc_deactivation_timeouts" class="add-link hide-from-toc">3</h3></td>
+            <td><code>epskc_deactivation_timeouts</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of ePSKc deactivations due to timeout.</p>
+</td>
+        </tr>
+        <tr id="BorderAgentCounters.epskc_deactivation_max_attempts">
+<td><h3 id="BorderAgentCounters.epskc_deactivation_max_attempts" class="add-link hide-from-toc">4</h3></td>
+            <td><code>epskc_deactivation_max_attempts</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of ePSKc deactivations due to reached max attempts.</p>
+</td>
+        </tr>
+        <tr id="BorderAgentCounters.epskc_deactivation_disconnects">
+<td><h3 id="BorderAgentCounters.epskc_deactivation_disconnects" class="add-link hide-from-toc">5</h3></td>
+            <td><code>epskc_deactivation_disconnects</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of ePSKc deactivations due to commissioner disconnected.</p>
+</td>
+        </tr>
+        <tr id="BorderAgentCounters.epskc_invalid_ba_state_errors">
+<td><h3 id="BorderAgentCounters.epskc_invalid_ba_state_errors" class="add-link hide-from-toc">6</h3></td>
+            <td><code>epskc_invalid_ba_state_errors</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of invalid border agent state errors at ePSKc activation.</p>
+</td>
+        </tr>
+        <tr id="BorderAgentCounters.epskc_invalid_args_errors">
+<td><h3 id="BorderAgentCounters.epskc_invalid_args_errors" class="add-link hide-from-toc">7</h3></td>
+            <td><code>epskc_invalid_args_errors</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of invalid args errors at ePSKc activation.</p>
+</td>
+        </tr>
+        <tr id="BorderAgentCounters.epskc_start_secure_session_errors">
+<td><h3 id="BorderAgentCounters.epskc_start_secure_session_errors" class="add-link hide-from-toc">8</h3></td>
+            <td><code>epskc_start_secure_session_errors</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of start secure session errors at ePSKc activation.</p>
+</td>
+        </tr>
+        <tr id="BorderAgentCounters.epskc_secure_session_successes">
+<td><h3 id="BorderAgentCounters.epskc_secure_session_successes" class="add-link hide-from-toc">9</h3></td>
+            <td><code>epskc_secure_session_successes</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of established secure sessions with ePSKc.</p>
+</td>
+        </tr>
+        <tr id="BorderAgentCounters.epskc_secure_session_failures">
+<td><h3 id="BorderAgentCounters.epskc_secure_session_failures" class="add-link hide-from-toc">10</h3></td>
+            <td><code>epskc_secure_session_failures</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of failed secure sessions with ePSKc.</p>
+</td>
+        </tr>
+        <tr id="BorderAgentCounters.epskc_commissioner_petitions">
+<td><h3 id="BorderAgentCounters.epskc_commissioner_petitions" class="add-link hide-from-toc">11</h3></td>
+            <td><code>epskc_commissioner_petitions</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of successful commissioner petitions with ePSKc.</p>
+</td>
+        </tr>
+        <tr id="BorderAgentCounters.pskc_secure_session_successes">
+<td><h3 id="BorderAgentCounters.pskc_secure_session_successes" class="add-link hide-from-toc">12</h3></td>
+            <td><code>pskc_secure_session_successes</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of established secure sessions with PSKc.</p>
+</td>
+        </tr>
+        <tr id="BorderAgentCounters.pskc_secure_session_failures">
+<td><h3 id="BorderAgentCounters.pskc_secure_session_failures" class="add-link hide-from-toc">13</h3></td>
+            <td><code>pskc_secure_session_failures</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of failed secure sessions with PSKc.</p>
+</td>
+        </tr>
+        <tr id="BorderAgentCounters.pskc_commissioner_petitions">
+<td><h3 id="BorderAgentCounters.pskc_commissioner_petitions" class="add-link hide-from-toc">14</h3></td>
+            <td><code>pskc_commissioner_petitions</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of successful commissioner petitions with PSKc.</p>
+</td>
+        </tr>
+        <tr id="BorderAgentCounters.mgmt_active_gets">
+<td><h3 id="BorderAgentCounters.mgmt_active_gets" class="add-link hide-from-toc">15</h3></td>
+            <td><code>mgmt_active_gets</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of MGMT_ACTIVE_GET.req sent over secure sessions.</p>
+</td>
+        </tr>
+        <tr id="BorderAgentCounters.mgmt_pending_gets">
+<td><h3 id="BorderAgentCounters.mgmt_pending_gets" class="add-link hide-from-toc">16</h3></td>
+            <td><code>mgmt_pending_gets</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of MGMT_PENDING_GET.req sent over secure sessions.</p>
+</td>
+        </tr>
 </table>
 
 ### CoexCounters  {#CoexCounters data-text="CoexCounters"}
 
 
-*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=179)*
+*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=183)*
 <p>Counters associated with RF Coexistance.</p>
 <p>Some counters are only valid for RX or TX. See <a href="https://github.com/openthread/wpantund/blob/4ae4619/third_party/openthread/src/ncp/spinel.h#L1738-L1775">this</a> for more info.</p>
 
@@ -1191,7 +1356,7 @@ must be ignored when read and zero when set.</p>
 ### IpCounters  {#IpCounters data-text="IpCounters"}
 
 
-*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=214)*
+*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=218)*
 <p>Counters associated with the IP layer.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
 
@@ -1220,7 +1385,7 @@ must be ignored when read and zero when set.</p>
 ### MacCounters  {#MacCounters data-text="MacCounters"}
 
 
-*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=80)*
+*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=84)*
 <p>Counters associated with the MAC layer.</p>
 <p>Some counters are only valid for RX or TX.</p>
 
