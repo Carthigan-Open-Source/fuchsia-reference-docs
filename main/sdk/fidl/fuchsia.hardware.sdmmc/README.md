@@ -203,7 +203,7 @@ registered for different clients).</p>
         <tr>
             <td><code>vmo_rights</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#SdmmcVmoRight'>SdmmcVmoRight</a></code>
             </td>
         </tr>
 </table>
@@ -477,7 +477,7 @@ RegisterVmo if type is VMO_ID.</p>
         <tr id="SdmmcHostInfo.caps">
             <td><code>caps</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='#SdmmcHostCap'>SdmmcHostCap</a></code>
             </td>
             <td><p>Controller capabilities</p>
 </td>
