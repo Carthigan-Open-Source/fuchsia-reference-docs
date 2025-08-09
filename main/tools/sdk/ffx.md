@@ -14242,7 +14242,7 @@ __Options__ | &nbsp;
 | <nobr>--job-ids</nobr> | jobs to profile
 | <nobr>--system-wide</nobr> | profile everything running on the system. Equivalent to profiling the root job and everything running under it.
 | <nobr>--duration</nobr> | how long to profiler for. If unspecified, will interactively wait until <ENTER> is pressed.
-| <nobr>--output</nobr> | name of output trace file. Defaults to profile.pb.
+| <nobr>--output</nobr> | name of output trace file. Defaults to "profile.pb".
 | <nobr>--print-stats</nobr> | print stats about how the profiling session went
 | <nobr>--symbolize</nobr> | if false, output the raw sample file instead of attempting to symbolize it
 | <nobr>--pprof-conversion</nobr> | if false, output the raw symbolized sample file instead of attempting to convert to the pprof format. Ignored if --symbolize is false.
@@ -14275,7 +14275,7 @@ __Options__ | &nbsp;
 | <nobr>--buffer-size-mb</nobr> | buffer size in MiB to profile. Specifies the amount of memory allocated for storing profiling information.
 | <nobr>--moniker</nobr> | moniker of a component to attach to and profile. If specified in combination with `--url`, will attempt to launch the component at the given moniker.
 | <nobr>--duration</nobr> | how long in seconds to profile for. If unspecified, will interactively wait until <ENTER> is pressed.
-| <nobr>--output</nobr> | name of output trace file. Defaults to profile.pb.
+| <nobr>--output</nobr> | name of output trace file. Defaults to "profile.pb".
 | <nobr>--print-stats</nobr> | print stats about how the profiling session went
 | <nobr>--symbolize</nobr> | if false, output the raw sample file instead of attempting to symbolize it
 | <nobr>--pprof-conversion</nobr> | if false, output the raw symbolized sample file instead of attempting to convert to the pprof format. Ignored if --symbolize is false.
