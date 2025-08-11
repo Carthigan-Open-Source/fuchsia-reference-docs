@@ -1989,6 +1989,14 @@ Type: <code>uint32</code>
 the caller waits for a prerequisite to be satisfied.</p>
 </td>
         </tr>
+        <tr id="DriverError.FATAL_ERROR">
+<td><h3 id="DriverError.FATAL_ERROR" class="add-link hide-from-toc">FATAL_ERROR</h3></td>
+            <td><code>6</code></td>
+            <td><p>A fatal error has occurred in the driver. The connection is no longer
+usable and the client should close it.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### GetVmoError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GetVmoError data-text="GetVmoError"}
