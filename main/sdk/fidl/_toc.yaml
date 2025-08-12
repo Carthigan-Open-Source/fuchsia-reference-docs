@@ -308,6 +308,9 @@ toc:
   - title: fuchsia.hardware.registers
     path: /reference/fidl/fuchsia.hardware.registers
     version_added: "HEAD"
+  - title: fuchsia.hardware.reset
+    path: /reference/fidl/fuchsia.hardware.reset
+    version_added: "HEAD"
   - title: fuchsia.hardware.rtc
     path: /reference/fidl/fuchsia.hardware.rtc
     version_added: "15"

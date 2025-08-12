@@ -421,6 +421,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.reset/index">fuchsia.hardware.reset</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.rtc/index">fuchsia.hardware.rtc</a></td>
     <td></td>
 </tr>
