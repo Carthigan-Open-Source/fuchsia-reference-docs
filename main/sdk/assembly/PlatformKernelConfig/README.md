@@ -4,6 +4,12 @@ Platform configuration options for the kernel area.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="scheduler_enable_new_wakeup_accounting">
+            <td><code>scheduler_enable_new_wakeup_accounting</code></td>
+            <td><code>bool</code></td>
+            <td>Disable emulation of the previous thread wakeup accounting behavior when unified bookkeeping is enabled. The previous wakeup behavior makes it less likely that a newly woken thread will preempt a currently running thread. This behavior is less fair to newly woken threads than the new behavior implemented by unified bookkeeping, but is desirable because it makes latent race conditions less likely to cause problems.</td>
+            <td></td>
+        </tr>
         <tr id="page_scanner">
             <td><code>page_scanner</code></td>
             <td><code><a class='link' href="../PageScannerConfig">PageScannerConfig</code></td>
