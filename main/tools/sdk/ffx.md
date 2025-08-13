@@ -12637,15 +12637,6 @@ __Subcommands__ | &nbsp;
 ### create {#ffx_product_create}
 
 Construct a product bundle using a platform, product config, and board config.
-The inputs can be local paths or CIPD references.
-
-Artifact formats:
-  path/to/artifacts: Use local artifact with specified path
-  cipd://path/to/artifact@1.2.3.4: Use artifact from CIPD with specified url
-
-Additional formats for the platform:
-  <omitted>: Use default local platform
-  1.2.3.4: Use platform from CIPD with specified version
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -12656,9 +12647,9 @@ Usage:  ffx product create [--platform <platform>] [--product-config <product-co
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--platform</nobr> | the platform artifacts to use.
-| <nobr>--product-config</nobr> | the product config to use.
-| <nobr>--board-config</nobr> | the board config to use.
+| <nobr>--platform</nobr> | the platform artifacts to use. See PLATFORM_ARTIFACT below.
+| <nobr>--product-config</nobr> | the product config to use. See ARTIFACT below.
+| <nobr>--board-config</nobr> | the board config to use. See ARTIFACT below.
 | <nobr>--name</nobr> | the name to give the product bundle. Defaults to product_config.board_config.
 | <nobr>--version</nobr> | the version of the product to use.
 | <nobr>--tuf-keys</nobr> | the tuf keys to use.
@@ -12668,8 +12659,46 @@ __Options__ | &nbsp;
 
 
 
+__Examples__
 
 
+<pre>// Create a minimal.arm64 product bundle in a local fuchsia checkout.
+ffx product-bundle create --product-config minimal --board-config arm64
+
+// This is shorthand for the above command.
+ffx product-bundle create minimal.arm64
+    </pre>
+
+
+<pre>// Create a minimal.arm64 product bundle using prebuilts in CIPD.
+ffx product-bundle create
+    --platform 29.20250812.5.1
+    --product-config cipd://fuchsia/assembly/products/minimal@version:29.20250812.5.1
+    --board-config cipd://fuchsia/assembly/boards/arm64@latest
+    </pre>
+
+
+
+__Notes__
+
+* <pre>PLATFORM_ARTIFACT formats:
+  <omitted>: in a fuchsia checkout, use locally built platform
+
+  latest: use latest prebuilt platform from CIPD
+
+  29.20250812.4.1: version of a prebuilt platform in
+    https://chrome-infra-packages.appspot.com/p/fuchsia/assembly/platform/
+
+  path/to/platform: local path to a platform
+    </pre>
+* <pre>ARTIFACT formats:
+  <name>: in a fuchsia checkout, use locally built artifact by its name
+
+  cipd://<cipd-package>@<cipd-tag>: cipd url for a prebuilt artifact.
+    `latest` can be used as <cipd-tag> to fetch the newest artifact.
+
+  path/to/artifact: a path to a locally built artifact
+    </pre>
 
 
 
@@ -13013,15 +13042,6 @@ __Subcommands__ | &nbsp;
 ### create {#ffx_product-bundle_create}
 
 Construct a product bundle using a platform, product config, and board config.
-The inputs can be local paths or CIPD references.
-
-Artifact formats:
-  path/to/artifacts: Use local artifact with specified path
-  cipd://path/to/artifact@1.2.3.4: Use artifact from CIPD with specified url
-
-Additional formats for the platform:
-  <omitted>: Use default local platform
-  1.2.3.4: Use platform from CIPD with specified version
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -13032,9 +13052,9 @@ Usage:  ffx product-bundle create [--platform <platform>] [--product-config <pro
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--platform</nobr> | the platform artifacts to use.
-| <nobr>--product-config</nobr> | the product config to use.
-| <nobr>--board-config</nobr> | the board config to use.
+| <nobr>--platform</nobr> | the platform artifacts to use. See PLATFORM_ARTIFACT below.
+| <nobr>--product-config</nobr> | the product config to use. See ARTIFACT below.
+| <nobr>--board-config</nobr> | the board config to use. See ARTIFACT below.
 | <nobr>--name</nobr> | the name to give the product bundle. Defaults to product_config.board_config.
 | <nobr>--version</nobr> | the version of the product to use.
 | <nobr>--tuf-keys</nobr> | the tuf keys to use.
@@ -13044,8 +13064,46 @@ __Options__ | &nbsp;
 
 
 
+__Examples__
 
 
+<pre>// Create a minimal.arm64 product bundle in a local fuchsia checkout.
+ffx product-bundle create --product-config minimal --board-config arm64
+
+// This is shorthand for the above command.
+ffx product-bundle create minimal.arm64
+    </pre>
+
+
+<pre>// Create a minimal.arm64 product bundle using prebuilts in CIPD.
+ffx product-bundle create
+    --platform 29.20250812.5.1
+    --product-config cipd://fuchsia/assembly/products/minimal@version:29.20250812.5.1
+    --board-config cipd://fuchsia/assembly/boards/arm64@latest
+    </pre>
+
+
+
+__Notes__
+
+* <pre>PLATFORM_ARTIFACT formats:
+  <omitted>: in a fuchsia checkout, use locally built platform
+
+  latest: use latest prebuilt platform from CIPD
+
+  29.20250812.4.1: version of a prebuilt platform in
+    https://chrome-infra-packages.appspot.com/p/fuchsia/assembly/platform/
+
+  path/to/platform: local path to a platform
+    </pre>
+* <pre>ARTIFACT formats:
+  <name>: in a fuchsia checkout, use locally built artifact by its name
+
+  cipd://<cipd-package>@<cipd-tag>: cipd url for a prebuilt artifact.
+    `latest` can be used as <cipd-tag> to fetch the newest artifact.
+
+  path/to/artifact: a path to a locally built artifact
+    </pre>
 
 
 
