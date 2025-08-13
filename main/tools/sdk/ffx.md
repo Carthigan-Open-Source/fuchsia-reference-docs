@@ -12640,7 +12640,7 @@ Construct a product bundle using a platform, product config, and board config.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product create [--platform <platform>] [--product-config <product-config>] [--board-config <board-config>] [--name <name>] [--version <version>] [--tuf-keys <tuf-keys>] [--stage] [--out <out>] [product_config_board_config_combo]
+Usage:  ffx product create [--platform <platform>] [--product-config <product-config>] [--board-config <board-config>] [--output-name <output-name>] [--output-version <output-version>] [--tuf-keys <tuf-keys>] [--stage] [--out <out>] [product_config_board_config_combo]
 
 ```
 
@@ -12650,8 +12650,8 @@ __Options__ | &nbsp;
 | <nobr>--platform</nobr> | the platform artifacts to use. See PLATFORM_ARTIFACT below.
 | <nobr>--product-config</nobr> | the product config to use. See ARTIFACT below.
 | <nobr>--board-config</nobr> | the board config to use. See ARTIFACT below.
-| <nobr>--name</nobr> | the name to give the product bundle. Defaults to product_config.board_config.
-| <nobr>--version</nobr> | the version of the product to use.
+| <nobr>--output-name</nobr> | the name to add to the output product bundle. Defaults to product_config.board_config.
+| <nobr>--output-version</nobr> | the version to add to the output product bundle.
 | <nobr>--tuf-keys</nobr> | the tuf keys to use.
 | <nobr>--stage</nobr> | prepare the assembly inputs, but do not run assembly yet.
 | <nobr>--out</nobr> | the location to write the product bundle to.
@@ -13045,7 +13045,7 @@ Construct a product bundle using a platform, product config, and board config.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product-bundle create [--platform <platform>] [--product-config <product-config>] [--board-config <board-config>] [--name <name>] [--version <version>] [--tuf-keys <tuf-keys>] [--stage] [--out <out>] [product_config_board_config_combo]
+Usage:  ffx product-bundle create [--platform <platform>] [--product-config <product-config>] [--board-config <board-config>] [--output-name <output-name>] [--output-version <output-version>] [--tuf-keys <tuf-keys>] [--stage] [--out <out>] [product_config_board_config_combo]
 
 ```
 
@@ -13055,8 +13055,8 @@ __Options__ | &nbsp;
 | <nobr>--platform</nobr> | the platform artifacts to use. See PLATFORM_ARTIFACT below.
 | <nobr>--product-config</nobr> | the product config to use. See ARTIFACT below.
 | <nobr>--board-config</nobr> | the board config to use. See ARTIFACT below.
-| <nobr>--name</nobr> | the name to give the product bundle. Defaults to product_config.board_config.
-| <nobr>--version</nobr> | the version of the product to use.
+| <nobr>--output-name</nobr> | the name to add to the output product bundle. Defaults to product_config.board_config.
+| <nobr>--output-version</nobr> | the version to add to the output product bundle.
 | <nobr>--tuf-keys</nobr> | the tuf keys to use.
 | <nobr>--stage</nobr> | prepare the assembly inputs, but do not run assembly yet.
 | <nobr>--out</nobr> | the location to write the product bundle to.
