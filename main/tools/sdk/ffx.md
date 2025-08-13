@@ -19032,7 +19032,7 @@ Start a long-running process to drive USB-connected Fuchsia devices and allow th
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx usb-driver [--background]
+Usage:  ffx usb-driver [--background] [--log-dir <log-dir>]
 
 ```
 
@@ -19040,6 +19040,7 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--background</nobr> | whether to fork the driver process into the background rather than run
+| <nobr>--log-dir</nobr> | directory where log file should be placed
 
 
 
