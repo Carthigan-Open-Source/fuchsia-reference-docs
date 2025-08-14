@@ -57,7 +57,7 @@ times on this channel.</li>
 </table>
 
 ## Realm {#Realm}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=489)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=490)*
 
 
 ### AddCapability {#Realm.AddCapability}
@@ -490,23 +490,10 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 
 ### AddRoute {#Realm.AddRoute}
 
-<p>Mutates component manifests in the realm such that every component in
-<code>to</code> will have a valid capability route for each item in <code>capabilities</code>
-provided by <code>from</code>.</p>
-<p>Errors:</p>
-<ul>
-<li><code>NO_SUCH_SOURCE</code>: <code>from</code> references a non-existent child.</li>
-<li><code>NO_SUCH_TARGET</code>: <code>to</code> references a non-existent child.</li>
-<li><code>CAPABILITIES_EMPTY</code>: <code>capabilities</code> is empty.</li>
-<li><code>TARGETS_EMPTY</code>: <code>to</code> is empty.</li>
-<li><code>SOURCE_AND_TARGET_MATCH</code>: <code>from</code> is equal to one of the elements in
-<code>to</code>.</li>
-<li><code>INVALID_COMPONENT_DECL</code>: The requested route caused one of the
-involved manifests to fail validation.</li>
-<li><code>BUILD_ALREADY_CALLED</code>: The <code>Builder.Build</code> function has been called
-for this realm, and thus this <code>Realm</code> channel can no longer be used.</li>
-</ul>
-
+<p>Identical to <code>AddRouteFromDictionary</code>, except it does not accept <code>from_dictionary</code> which
+it always sets to &quot;.&quot;.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<p><b>DEPRECATED </b>- use AddRouteFromDictionary instead</p>
 
 
 #### Request {#Realm.AddRoute_Request}
@@ -542,6 +529,71 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Realm_AddRoute_Result'>Realm_AddRoute_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### AddRouteFromDictionary {#Realm.AddRouteFromDictionary}
+
+<p>Mutates component manifests in the realm such that every component in
+<code>to</code> will have a valid capability route for each item in <code>capabilities</code>
+provided by <code>from</code>.</p>
+<p>Errors:</p>
+<ul>
+<li><code>NO_SUCH_SOURCE</code>: <code>from</code> references a non-existent child.</li>
+<li><code>NO_SUCH_TARGET</code>: <code>to</code> references a non-existent child.</li>
+<li><code>CAPABILITIES_EMPTY</code>: <code>capabilities</code> is empty.</li>
+<li><code>TARGETS_EMPTY</code>: <code>to</code> is empty.</li>
+<li><code>SOURCE_AND_TARGET_MATCH</code>: <code>from</code> is equal to one of the elements in
+<code>to</code>.</li>
+<li><code>INVALID_COMPONENT_DECL</code>: The requested route caused one of the
+involved manifests to fail validation.</li>
+<li><code>BUILD_ALREADY_CALLED</code>: The <code>Builder.Build</code> function has been called
+for this realm, and thus this <code>Realm</code> channel can no longer be used.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Realm.AddRouteFromDictionary_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>capabilities</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Capability'>Capability</a>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>from</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Ref'>Ref</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>from_dictionary</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#dictionary_path'>dictionary_path</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>to</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Ref'>Ref</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Realm.AddRouteFromDictionary_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Realm_AddRouteFromDictionary_Result'>Realm_AddRouteFromDictionary_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1060,7 +1112,7 @@ https://fuchsia.dev/fuchsia-src/reference/components/url#relative-fragment-only)
 </table>
 
 ### DirectoryContents [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DirectoryContents data-text="DirectoryContents"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=469)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=470)*
 <p>The contents of a directory that should be provided by the realm builder
 server.</p>
 
@@ -1077,7 +1129,7 @@ server.</p>
 </table>
 
 ### DirectoryEntry [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DirectoryEntry data-text="DirectoryEntry"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=474)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=475)*
 <p>An entry in a directory.</p>
 
 <table>
@@ -1114,57 +1166,62 @@ server.</p>
 &lt;EMPTY&gt;
 
 ### Realm_AddCapability_Response  {#Realm_AddCapability_Response data-text="Realm_AddCapability_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=789)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=811)*
 
 &lt;EMPTY&gt;
 
 ### Realm_AddChildFromDecl_Response  {#Realm_AddChildFromDecl_Response data-text="Realm_AddChildFromDecl_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=555)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=556)*
 
 &lt;EMPTY&gt;
 
 ### Realm_AddChildRealmFromDecl_Response  {#Realm_AddChildRealmFromDecl_Response data-text="Realm_AddChildRealmFromDecl_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=632)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=633)*
 
 &lt;EMPTY&gt;
 
 ### Realm_AddChildRealmFromRelativeUrl_Response  {#Realm_AddChildRealmFromRelativeUrl_Response data-text="Realm_AddChildRealmFromRelativeUrl_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=614)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=615)*
 
 &lt;EMPTY&gt;
 
 ### Realm_AddChildRealm_Response  {#Realm_AddChildRealm_Response data-text="Realm_AddChildRealm_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=595)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=596)*
 
 &lt;EMPTY&gt;
 
 ### Realm_AddChild_Response  {#Realm_AddChild_Response data-text="Realm_AddChild_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=534)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=535)*
 
 &lt;EMPTY&gt;
 
 ### Realm_AddCollection_Response  {#Realm_AddCollection_Response data-text="Realm_AddCollection_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=795)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=817)*
 
 &lt;EMPTY&gt;
 
 ### Realm_AddEnvironment_Response  {#Realm_AddEnvironment_Response data-text="Realm_AddEnvironment_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=801)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=823)*
 
 &lt;EMPTY&gt;
 
 ### Realm_AddLocalChild_Response  {#Realm_AddLocalChild_Response data-text="Realm_AddLocalChild_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=575)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=576)*
+
+&lt;EMPTY&gt;
+
+### Realm_AddRouteFromDictionary_Response  {#Realm_AddRouteFromDictionary_Response data-text="Realm_AddRouteFromDictionary_Response"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=769)*
 
 &lt;EMPTY&gt;
 
 ### Realm_AddRoute_Response  {#Realm_AddRoute_Response data-text="Realm_AddRoute_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=747)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=737)*
 
 &lt;EMPTY&gt;
 
 ### Realm_GetComponentDecl_Response  {#Realm_GetComponentDecl_Response data-text="Realm_GetComponentDecl_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=658)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=659)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1179,7 +1236,7 @@ server.</p>
 </table>
 
 ### Realm_GetRealmDecl_Response  {#Realm_GetRealmDecl_Response data-text="Realm_GetRealmDecl_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=698)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=699)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1194,37 +1251,37 @@ server.</p>
 </table>
 
 ### Realm_InitMutableConfigFromPackage_Response  {#Realm_InitMutableConfigFromPackage_Response data-text="Realm_InitMutableConfigFromPackage_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=775)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=797)*
 
 &lt;EMPTY&gt;
 
 ### Realm_InitMutableConfigToEmpty_Response  {#Realm_InitMutableConfigToEmpty_Response data-text="Realm_InitMutableConfigToEmpty_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=783)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=805)*
 
 &lt;EMPTY&gt;
 
 ### Realm_ReadOnlyDirectory_Response  {#Realm_ReadOnlyDirectory_Response data-text="Realm_ReadOnlyDirectory_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=766)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=788)*
 
 &lt;EMPTY&gt;
 
 ### Realm_ReplaceComponentDecl_Response  {#Realm_ReplaceComponentDecl_Response data-text="Realm_ReplaceComponentDecl_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=691)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=692)*
 
 &lt;EMPTY&gt;
 
 ### Realm_ReplaceRealmDecl_Response  {#Realm_ReplaceRealmDecl_Response data-text="Realm_ReplaceRealmDecl_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=711)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=712)*
 
 &lt;EMPTY&gt;
 
 ### Realm_SetConfigValue_Response  {#Realm_SetConfigValue_Response data-text="Realm_SetConfigValue_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=824)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=846)*
 
 &lt;EMPTY&gt;
 
 ### Realm_UseNestedComponentManager_Response  {#Realm_UseNestedComponentManager_Response data-text="Realm_UseNestedComponentManager_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=721)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=722)*
 
 &lt;EMPTY&gt;
 
@@ -1395,7 +1452,7 @@ policy.</p>
 ### ChildOptions  {#ChildOptions data-text="ChildOptions"}
 
 
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=442)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=443)*
 <p>Properties that may be set on a child when it is added to a realm.</p>
 
 <table>
@@ -1542,7 +1599,8 @@ component.</p>
                 <code>string</code>
             </td>
             <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
-the capability.</p>
+the capability. Superseded by <a class='link' href='#Realm.AddRouteFromDictionary'>Realm.AddRouteFromDictionary</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -1637,8 +1695,8 @@ component.</p>
                 <code>string</code>
             </td>
             <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
-the capability.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
+the capability. Superseded by <a class='link' href='#Realm.AddRouteFromDictionary'>Realm.AddRouteFromDictionary</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -1820,8 +1878,8 @@ component.</p>
                 <code>string</code>
             </td>
             <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
-the capability.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
+the capability. Superseded by <a class='link' href='#Realm.AddRouteFromDictionary'>Realm.AddRouteFromDictionary</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -1829,7 +1887,7 @@ the capability.</p>
 ### Resolver  {#Resolver data-text="Resolver"}
 
 
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=397)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=398)*
 <p>A resolver capability</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 
@@ -1873,8 +1931,8 @@ leading slash and omit a trailing slash, e.g.
                 <code>string</code>
             </td>
             <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
-the capability.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
+the capability. Superseded by <a class='link' href='#Realm.AddRouteFromDictionary'>Realm.AddRouteFromDictionary</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -1882,7 +1940,7 @@ the capability.</p>
 ### Runner  {#Runner data-text="Runner"}
 
 
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=419)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=420)*
 <p>A runner capability</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 
@@ -1926,8 +1984,8 @@ leading slash and omit a trailing slash, e.g.
                 <code>string</code>
             </td>
             <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
-the capability.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
+the capability. Superseded by <a class='link' href='#Realm.AddRouteFromDictionary'>Realm.AddRouteFromDictionary</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -1992,8 +2050,8 @@ component.</p>
                 <code>string</code>
             </td>
             <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
-the capability.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
+the capability. Superseded by <a class='link' href='#Realm.AddRouteFromDictionary'>Realm.AddRouteFromDictionary</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -2206,7 +2264,7 @@ earlier in this file is removed.</p>
 </table>
 
 ### Realm_AddCapability_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_AddCapability_Result data-text="Realm_AddCapability_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=789)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=811)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_AddCapability_Result.response">
@@ -2228,7 +2286,7 @@ earlier in this file is removed.</p>
 </table>
 
 ### Realm_AddChildFromDecl_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_AddChildFromDecl_Result data-text="Realm_AddChildFromDecl_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=555)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=556)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_AddChildFromDecl_Result.response">
@@ -2250,7 +2308,7 @@ earlier in this file is removed.</p>
 </table>
 
 ### Realm_AddChildRealmFromDecl_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_AddChildRealmFromDecl_Result data-text="Realm_AddChildRealmFromDecl_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=632)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=633)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_AddChildRealmFromDecl_Result.response">
@@ -2272,7 +2330,7 @@ earlier in this file is removed.</p>
 </table>
 
 ### Realm_AddChildRealmFromRelativeUrl_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_AddChildRealmFromRelativeUrl_Result data-text="Realm_AddChildRealmFromRelativeUrl_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=614)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=615)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_AddChildRealmFromRelativeUrl_Result.response">
@@ -2294,7 +2352,7 @@ earlier in this file is removed.</p>
 </table>
 
 ### Realm_AddChildRealm_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_AddChildRealm_Result data-text="Realm_AddChildRealm_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=595)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=596)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_AddChildRealm_Result.response">
@@ -2316,7 +2374,7 @@ earlier in this file is removed.</p>
 </table>
 
 ### Realm_AddChild_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_AddChild_Result data-text="Realm_AddChild_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=534)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=535)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_AddChild_Result.response">
@@ -2338,7 +2396,7 @@ earlier in this file is removed.</p>
 </table>
 
 ### Realm_AddCollection_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_AddCollection_Result data-text="Realm_AddCollection_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=795)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=817)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_AddCollection_Result.response">
@@ -2360,7 +2418,7 @@ earlier in this file is removed.</p>
 </table>
 
 ### Realm_AddEnvironment_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_AddEnvironment_Result data-text="Realm_AddEnvironment_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=801)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=823)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_AddEnvironment_Result.response">
@@ -2382,7 +2440,7 @@ earlier in this file is removed.</p>
 </table>
 
 ### Realm_AddLocalChild_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_AddLocalChild_Result data-text="Realm_AddLocalChild_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=575)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=576)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_AddLocalChild_Result.response">
@@ -2403,8 +2461,30 @@ earlier in this file is removed.</p>
         </tr>
 </table>
 
+### Realm_AddRouteFromDictionary_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_AddRouteFromDictionary_Result data-text="Realm_AddRouteFromDictionary_Result"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=769)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Realm_AddRouteFromDictionary_Result.response">
+<td><h3 id="Realm_AddRouteFromDictionary_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Realm_AddRouteFromDictionary_Response'>Realm_AddRouteFromDictionary_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Realm_AddRouteFromDictionary_Result.err">
+<td><h3 id="Realm_AddRouteFromDictionary_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RealmBuilderError'>RealmBuilderError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Realm_AddRoute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_AddRoute_Result data-text="Realm_AddRoute_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=747)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=737)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_AddRoute_Result.response">
@@ -2426,7 +2506,7 @@ earlier in this file is removed.</p>
 </table>
 
 ### Realm_GetComponentDecl_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_GetComponentDecl_Result data-text="Realm_GetComponentDecl_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=658)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=659)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_GetComponentDecl_Result.response">
@@ -2448,7 +2528,7 @@ earlier in this file is removed.</p>
 </table>
 
 ### Realm_GetRealmDecl_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_GetRealmDecl_Result data-text="Realm_GetRealmDecl_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=698)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=699)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_GetRealmDecl_Result.response">
@@ -2470,7 +2550,7 @@ earlier in this file is removed.</p>
 </table>
 
 ### Realm_InitMutableConfigFromPackage_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_InitMutableConfigFromPackage_Result data-text="Realm_InitMutableConfigFromPackage_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=775)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=797)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_InitMutableConfigFromPackage_Result.response">
@@ -2492,7 +2572,7 @@ earlier in this file is removed.</p>
 </table>
 
 ### Realm_InitMutableConfigToEmpty_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_InitMutableConfigToEmpty_Result data-text="Realm_InitMutableConfigToEmpty_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=783)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=805)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_InitMutableConfigToEmpty_Result.response">
@@ -2514,7 +2594,7 @@ earlier in this file is removed.</p>
 </table>
 
 ### Realm_ReadOnlyDirectory_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_ReadOnlyDirectory_Result data-text="Realm_ReadOnlyDirectory_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=766)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=788)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_ReadOnlyDirectory_Result.response">
@@ -2536,7 +2616,7 @@ earlier in this file is removed.</p>
 </table>
 
 ### Realm_ReplaceComponentDecl_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_ReplaceComponentDecl_Result data-text="Realm_ReplaceComponentDecl_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=691)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=692)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_ReplaceComponentDecl_Result.response">
@@ -2558,7 +2638,7 @@ earlier in this file is removed.</p>
 </table>
 
 ### Realm_ReplaceRealmDecl_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_ReplaceRealmDecl_Result data-text="Realm_ReplaceRealmDecl_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=711)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=712)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_ReplaceRealmDecl_Result.response">
@@ -2580,7 +2660,7 @@ earlier in this file is removed.</p>
 </table>
 
 ### Realm_SetConfigValue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_SetConfigValue_Result data-text="Realm_SetConfigValue_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=824)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=846)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_SetConfigValue_Result.response">
@@ -2602,7 +2682,7 @@ earlier in this file is removed.</p>
 </table>
 
 ### Realm_UseNestedComponentManager_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_UseNestedComponentManager_Result data-text="Realm_UseNestedComponentManager_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=721)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=722)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_UseNestedComponentManager_Result.response">
@@ -2636,7 +2716,7 @@ earlier in this file is removed.</p>
             <td></td>
         </tr>
         <tr id="MAX_DIRECTORY_ENTRIES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=465">MAX_DIRECTORY_ENTRIES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=466">MAX_DIRECTORY_ENTRIES</a></td>
                 <td>
                     <code>1024</code>
                 </td>
