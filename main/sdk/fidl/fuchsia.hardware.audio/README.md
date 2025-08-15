@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Codec {#Codec}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=81)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=80)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/codec">[Audio Codec Interface]</a>.</p>
 <h1>Deprecation</h1>
@@ -17,8 +17,7 @@
 <a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/composite">Audio Composite</a>
 with one DAI and no Ring Buffer, see
 <a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/architecture">Audio Drivers Architecture</a></p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
-
+<p><b>DEPRECATED </b></p>
 
 ### GetDaiFormats {#Codec.GetDaiFormats}
 
@@ -73,7 +72,6 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 ### GetProperties {#Codec.GetProperties}
 
 <p>Retrieves top level static properties.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 
 
@@ -267,8 +265,7 @@ protocol channel, in which case the client may obtain a new codec protocol chann
 <a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/composite">Audio Composite</a>
 with one DAI and no Ring Buffer, see
 <a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/architecture">Audio Drivers Architecture</a></p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
-
+<p><b>DEPRECATED </b></p>
 
 ### Connect {#CodecConnector.Connect}
 
@@ -612,7 +609,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 
 
 ## Dai {#Dai}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=70)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=68)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_dai">Digital Audio Interface</a>.</p>
 <h1>Deprecation</h1>
@@ -620,8 +617,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 <a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/composite">Audio Composite</a>
 with one DAI and one Ring Buffer, see
 <a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/architecture">Audio Drivers Architecture</a></p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
-
+<p><b>DEPRECATED </b></p>
 
 ### CreateRingBuffer {#Dai.CreateRingBuffer}
 
@@ -815,8 +811,7 @@ improved clarity.</p>
 <a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/composite">Audio Composite</a>
 with one DAI and one Ring Buffer, see
 <a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/architecture">Audio Drivers Architecture</a></p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
-
+<p><b>DEPRECATED </b></p>
 
 ### Connect {#DaiConnector.Connect}
 
@@ -866,7 +861,7 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 </table>
 
 ## RingBuffer {#RingBuffer}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=178)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=131)*
 <p>Ring buffers are used to convey audio between parties (usually in different processes), allowing
 concurrent, asynchronous data access without requiring locks. This pattern works because both
 parties share an understanding of which buffer areas are safe to access, and how those areas
@@ -1140,8 +1135,7 @@ channel must be closed with an error <code>ZX_ERR_BAD_STATE</code> returned.</p>
 <a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/composite">Audio Composite</a>
 with one Ring Buffer, see
 <a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/architecture">Audio Drivers Architecture</a></p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
-
+<p><b>DEPRECATED </b></p>
 
 ### CreateRingBuffer {#StreamConfig.CreateRingBuffer}
 
@@ -1363,8 +1357,7 @@ the protocol channel must be closed with the error <code>ZX_ERR_BAD_STATE</code>
 <a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/composite">Audio Composite</a>
 with one Ring Buffer, see
 <a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/architecture">Audio Drivers Architecture</a></p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
-
+<p><b>DEPRECATED </b></p>
 
 ### Connect {#StreamConfigConnector.Connect}
 
@@ -1390,7 +1383,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 ## **STRUCTS**
 
 ### Codec_GetDaiFormats_Response  {#Codec_GetDaiFormats_Response data-text="Codec_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=155)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=126)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1405,7 +1398,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### Codec_SetDaiFormat_Response  {#Codec_SetDaiFormat_Response data-text="Codec_SetDaiFormat_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=163)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=134)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1659,7 +1652,7 @@ For more detailed information see
 </table>
 
 ### Dai_GetDaiFormats_Response  {#Dai_GetDaiFormats_Response data-text="Dai_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=93)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=91)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1674,7 +1667,7 @@ For more detailed information see
 </table>
 
 ### Dai_GetRingBufferFormats_Response  {#Dai_GetRingBufferFormats_Response data-text="Dai_GetRingBufferFormats_Response"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=101)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=99)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1748,7 +1741,7 @@ receiver.</p>
 </table>
 
 ### RingBufferPositionInfo  {#RingBufferPositionInfo data-text="RingBufferPositionInfo"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=148)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=101)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1777,7 +1770,7 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
 </table>
 
 ### RingBuffer_GetVmo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Response data-text="RingBuffer_GetVmo_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=244)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=197)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1800,7 +1793,7 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Response  {#RingBuffer_SetActiveChannels_Response data-text="RingBuffer_SetActiveChannels_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=312)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=265)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1815,7 +1808,7 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
 </table>
 
 ### RingBuffer_WatchDelayInfo_Response  {#RingBuffer_WatchDelayInfo_Response data-text="RingBuffer_WatchDelayInfo_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=325)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=278)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2012,7 +2005,7 @@ usable and the client should close it.</p>
 ### GetVmoError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GetVmoError data-text="GetVmoError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=161)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=114)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -2140,7 +2133,7 @@ Each element of the <code>attributes</code> vector defines attributes of a singl
 ### CodecFormatInfo  {#CodecFormatInfo data-text="CodecFormatInfo"}
 
 
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=42)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=41)*
 <p>Codec format information.</p>
 
 <table>
@@ -2193,8 +2186,7 @@ If not included, the turn off delay is unknown.</p>
 ### CodecProperties  {#CodecProperties data-text="CodecProperties"}
 
 
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=10)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=9)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2378,7 +2370,6 @@ If included, this string must be non-empty.</p>
             <td><p>A unique identifier for the driver.
 If not included, there is no unique id for the driver.</p>
 <p>Optional.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
         </tr>
         <tr id="DaiProperties.clock_domain">
@@ -2408,7 +2399,6 @@ other clocks in domain <code>CLOCK_DOMAIN_EXTERNAL</code>.</p>
 <p>If the domain is not <code>CLOCK_DOMAIN_MONOTONIC</code>, client must use position
 notification updates to recover the hardware's clock.</p>
 <p>Required.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
         </tr>
 </table>
@@ -2893,7 +2883,7 @@ notification updates to recover the hardware's clock.</p>
 ## **UNIONS**
 
 ### Codec_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Codec_GetDaiFormats_Result data-text="Codec_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=155)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=126)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Codec_GetDaiFormats_Result.response">
@@ -2915,7 +2905,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Codec_SetDaiFormat_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Codec_SetDaiFormat_Result data-text="Codec_SetDaiFormat_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=163)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=134)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Codec_SetDaiFormat_Result.response">
@@ -3072,7 +3062,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Dai_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Dai_GetDaiFormats_Result data-text="Dai_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=93)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=91)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Dai_GetDaiFormats_Result.response">
@@ -3094,7 +3084,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Dai_GetRingBufferFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Dai_GetRingBufferFormats_Result data-text="Dai_GetRingBufferFormats_Result"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=101)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=99)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Dai_GetRingBufferFormats_Result.response">
@@ -3116,7 +3106,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### RingBuffer_GetVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Result data-text="RingBuffer_GetVmo_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=244)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=197)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_GetVmo_Result.response">
@@ -3138,7 +3128,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_SetActiveChannels_Result data-text="RingBuffer_SetActiveChannels_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=312)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=265)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_SetActiveChannels_Result.response">
@@ -3160,7 +3150,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### RingBuffer_WatchDelayInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_WatchDelayInfo_Result data-text="RingBuffer_WatchDelayInfo_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=325)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=278)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_WatchDelayInfo_Result.response">
@@ -3390,11 +3380,11 @@ notification updates to recover the hardware's clock.</p>
 </table>
 ### CodecService {#CodecService data-text="CodecService"}
 
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=182)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=153)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="codec">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=183">codec</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=154">codec</a></td>
             <td>
                 <code>fuchsia.hardware.audio/Codec</code>
             </td>
@@ -3429,11 +3419,11 @@ notification updates to recover the hardware's clock.</p>
 </table>
 ### DaiService {#DaiService data-text="DaiService"}
 
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=125)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=123)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="dai">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=126">dai</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=124">dai</a></td>
             <td>
                 <code>fuchsia.hardware.audio/Dai</code>
             </td>
