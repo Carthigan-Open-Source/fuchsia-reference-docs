@@ -2847,7 +2847,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: virtual-bus-tester
+  name: virtual-bus-tester-banjo
   path: //src/devices/usb/drivers/usb-virtual-bus/tests
   short_description: USB virtual test driver
   supported_system_configurations: []
@@ -2857,7 +2857,27 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: virtual-bus-tester-function
+  name: virtual-bus-tester-fidl
+  path: //src/devices/usb/drivers/usb-virtual-bus/tests
+  short_description: USB virtual test driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtual-bus-tester-function-banjo
+  path: //src/devices/usb/drivers/usb-virtual-bus/tests
+  short_description: USB virtual test driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtual-bus-tester-function-fidl
   path: //src/devices/usb/drivers/usb-virtual-bus/tests
   short_description: USB virtual test driver
   supported_system_configurations: []
