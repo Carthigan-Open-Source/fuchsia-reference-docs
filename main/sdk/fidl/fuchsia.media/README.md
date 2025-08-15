@@ -17,8 +17,7 @@
 
 <p>Notifies the client whenever there is a change in the set of active AudioCaptureUsages.
 It returns immediately the first time that it is called.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-
+<p><b>DEPRECATED </b>- Use WatchCaptureActivity2 and AudioCaptureUsage2</p>
 
 
 #### Request {#ActivityReporter.WatchCaptureActivity_Request}
@@ -42,7 +41,6 @@ It returns immediately the first time that it is called.</p>
 
 <p>Notifies the client whenever there is a change in the set of active AudioCaptureUsages.
 It returns immediately the first time that it is called.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -67,8 +65,7 @@ It returns immediately the first time that it is called.</p>
 
 <p>Notifies the client whenever there is a change in the set of active AudioRenderUsages.
 It returns immediately the first time that it is called.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-
+<p><b>DEPRECATED </b>- Use WatchRenderActivity2 and AudioRenderUsage2</p>
 
 
 #### Request {#ActivityReporter.WatchRenderActivity_Request}
@@ -92,7 +89,6 @@ It returns immediately the first time that it is called.</p>
 
 <p>Notifies the client whenever there is a change in the set of active AudioRenderUsages.
 It returns immediately the first time that it is called.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -163,7 +159,7 @@ device based on value passed for the loopback flag.</p>
 
 
 ## AudioCapturer {#AudioCapturer}
-*Defined in [fuchsia.media/audio_capturer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_capturer.fidl;l=240)*
+*Defined in [fuchsia.media/audio_capturer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_capturer.fidl;l=239)*
 <p>AudioCapturer</p>
 <p>An AudioCapturer is an interface returned from an fuchsia.media.Audio's
 CreateAudioCapturer method, which may be used by clients to capture audio
@@ -646,8 +642,7 @@ this as the stream's reference clock, then rate-adjust it subsequently as needed
 
 <p>Sets the usage of the capture stream. This may be changed on the fly, but packets in flight
 may be affected. By default, Capturers are created with the FOREGROUND usage.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-
+<p><b>DEPRECATED </b>- use SetUsage2 and AudioCaptureUsage2</p>
 
 
 #### Request {#AudioCapturer.SetUsage_Request}
@@ -667,7 +662,6 @@ may be affected. By default, Capturers are created with the FOREGROUND usage.</p
 
 <p>Sets the usage of the capture stream. This may be changed on the fly, but this may affect
 packets in flight. By default, Capturers are created with the FOREGROUND usage.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -733,7 +727,7 @@ that may be used by the client if explicit synchronization is needed.</p>
 
 
 ## AudioConsumer {#AudioConsumer}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=46)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=45)*
 <p>Interface for playing and controlling audio.</p>
 
 
@@ -921,14 +915,13 @@ and thereafter with respect to the previously-reported status value.</p>
 </table>
 
 ## AudioCore {#AudioCore}
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=169)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=151)*
 
 
 ### BindUsageVolumeControl {#AudioCore.BindUsageVolumeControl}
 
 <p>Binds to a volume control protocol for the given usage.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-
+<p><b>DEPRECATED </b>- Use BindUsageVolumeControl2 and AudioRenderUsage2</p>
 
 
 #### Request {#AudioCore.BindUsageVolumeControl_Request}
@@ -953,7 +946,6 @@ and thereafter with respect to the previously-reported status value.</p>
 ### BindUsageVolumeControl2 {#AudioCore.BindUsageVolumeControl2}
 
 <p>Binds to a volume control protocol for the given usage.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -1064,8 +1056,7 @@ can be created.</p>
 
 <p>Queries the decibel value that maps to a volume percentage [0, 1] for a particular <code>usage</code>.
 This is the same mapping as used by the VolumeControl from <code>BindUsageVolumeControl</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-
+<p><b>DEPRECATED </b>- Use GetDbFromVolume2 and AudioRenderUsage2</p>
 
 
 #### Request {#AudioCore.GetDbFromVolume_Request}
@@ -1103,7 +1094,6 @@ This is the same mapping as used by the VolumeControl from <code>BindUsageVolume
 
 <p>Queries the decibel value that maps to a volume percentage [0, 1] for a particular <code>usage</code>.
 This is the same mapping as used by the VolumeControl from <code>BindUsageVolumeControl</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -1143,8 +1133,7 @@ This is the same mapping as used by the VolumeControl from <code>BindUsageVolume
 <p>Queries the volume percentage [0, 1] that maps to a <code>gain_db</code> value for a particular
 <code>usage</code>. This is the same mapping as used by the VolumeControl from
 <code>BindUsageVolumeControl</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-
+<p><b>DEPRECATED </b>- Use GetVolumeFromDb2 and AudioRenderUsage2</p>
 
 
 #### Request {#AudioCore.GetVolumeFromDb_Request}
@@ -1183,7 +1172,6 @@ This is the same mapping as used by the VolumeControl from <code>BindUsageVolume
 <p>Queries the volume percentage [0, 1] that maps to a <code>gain_db</code> value for a particular
 <code>usage</code>. This is the same mapping as used by the VolumeControl from
 <code>BindUsageVolumeControl</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -1245,8 +1233,7 @@ audio_core. The default behavior is 'NONE'.</p>
 ### SetCaptureUsageGain {#AudioCore.SetCaptureUsageGain}
 
 <p>Sets gain for this capture usage. By default, all capture usages are set to Unity (0 db).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-
+<p><b>DEPRECATED </b>- Use SetCaptureUsageGain2 and AudioCaptureUsage2</p>
 
 
 #### Request {#AudioCore.SetCaptureUsageGain_Request}
@@ -1271,7 +1258,6 @@ audio_core. The default behavior is 'NONE'.</p>
 ### SetCaptureUsageGain2 {#AudioCore.SetCaptureUsageGain2}
 
 <p>Sets gain for this capture usage. By default, all capture usages are set to Unity (0 db).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -1299,8 +1285,7 @@ audio_core. The default behavior is 'NONE'.</p>
 <p>Sets how audio_core handles interactions of multiple active streams simultaneously. If
 streams of Usage <code>active</code> are processing audio, and streams of Usage <code>affected</code> are as well,
 the Behavior specified will be applied to the streams of Usage <code>affected</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-
+<p><b>DEPRECATED </b>- Use SetInteraction2 and AudioRenderUsage2</p>
 
 
 #### Request {#AudioCore.SetInteraction_Request}
@@ -1333,7 +1318,6 @@ the Behavior specified will be applied to the streams of Usage <code>affected</c
 <p>Sets how audio_core handles interactions of multiple active streams simultaneously. If
 streams of Usage <code>active</code> are processing audio, and streams of Usage <code>affected</code> are as well,
 the Behavior specified will be applied to the streams of Usage <code>affected</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -1365,8 +1349,7 @@ the Behavior specified will be applied to the streams of Usage <code>affected</c
 ### SetRenderUsageGain {#AudioCore.SetRenderUsageGain}
 
 <p>Sets the gain for this render usage. By default, all render usages are set to Unity (0 db).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-
+<p><b>DEPRECATED </b>- Use SetRenderUsageGain2 and AudioRenderUsage2</p>
 
 
 #### Request {#AudioCore.SetRenderUsageGain_Request}
@@ -1391,7 +1374,6 @@ the Behavior specified will be applied to the streams of Usage <code>affected</c
 ### SetRenderUsageGain2 {#AudioCore.SetRenderUsageGain2}
 
 <p>Sets the gain for this render usage. By default, all render usages are set to Unity (0 db).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -1425,8 +1407,7 @@ the Behavior specified will be applied to the streams of Usage <code>affected</c
 <a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/composite">Audio Composite</a>
 , see
 <a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/architecture">Audio Drivers Architecture</a></p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
-
+<p><b>DEPRECATED </b></p>
 
 
 #### Request {#AudioDeviceEnumerator.AddDeviceByChannel_Request}
@@ -1531,8 +1512,7 @@ status to be changed simultaneously.</p>
 
 ### OnDefaultDeviceChanged {#AudioDeviceEnumerator.OnDefaultDeviceChanged}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 15</span></div>
-
+<p><b>DEPRECATED </b></p>
 
 
 
@@ -2299,8 +2279,7 @@ this as the stream's reference clock, then rate-adjust it subsequently as needed
 
 <p>Sets the usage of the render stream. This method may not be called after
 <code>SetPcmStreamType</code> is called. The default usage is <code>MEDIA</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-
+<p><b>DEPRECATED </b>- Use SetUsage2 and AudioRenderUsage2</p>
 
 
 #### Request {#AudioRenderer.SetUsage_Request}
@@ -2320,7 +2299,6 @@ this as the stream's reference clock, then rate-adjust it subsequently as needed
 
 <p>Sets the usage of the render stream. This method may not be called after
 <code>SetPcmStreamType</code> is called. The default usage is <code>MEDIA</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -3820,9 +3798,8 @@ via <code>OnPacketProduced</code>.</p>
 
 
 ## Usage2AudioConsumerFactory {#Usage2AudioConsumerFactory}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=36)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=35)*
 <p>Interface for creating audio consumers for local rendering.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 ### CreateAudioConsumer {#Usage2AudioConsumerFactory.CreateAudioConsumer}
@@ -3854,8 +3831,7 @@ Audio submitted to such a consumer is always rendered locally.</p>
 ## UsageAudioConsumerFactory {#UsageAudioConsumerFactory}
 *Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=26)*
 <p>Interface for creating audio consumers for local rendering.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-
+<p><b>DEPRECATED </b></p>
 
 ### CreateAudioConsumer {#UsageAudioConsumerFactory.CreateAudioConsumer}
 
@@ -3882,7 +3858,7 @@ Audio submitted to such a consumer is always rendered locally.</p>
 
 
 ## UsageGainListener {#UsageGainListener}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=121)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=118)*
 <p>A protocol for watching changes to usage gain settings.</p>
 <p>The channel will close when the device is not present.</p>
 
@@ -3921,7 +3897,7 @@ events will eventually be disconnected.</p>
 &lt;EMPTY&gt;
 
 ## UsageGainReporter {#UsageGainReporter}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=77)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=75)*
 <p>A protocol for setting up watchers of usage gain.</p>
 
 
@@ -3937,8 +3913,7 @@ a <code>device_unique_id</code> is needed to identify the device.</p>
 <p><code>AudioDeviceEnumerator</code> provides programmatic access to devices
 and their unique ids if it is necessary for a client to select
 an id at runtime.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-
+<p><b>DEPRECATED </b>- Use RegisterListener2 and Usage2</p>
 
 
 #### Request {#UsageGainReporter.RegisterListener_Request}
@@ -3978,7 +3953,6 @@ a <code>device_unique_id</code> is needed to identify the device.</p>
 <p><code>AudioDeviceEnumerator</code> provides programmatic access to devices
 and their unique ids if it is necessary for a client to select
 an id at runtime.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -4014,8 +3988,7 @@ an id at runtime.</p>
 
 ### Watch {#UsageReporter.Watch}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-
+<p><b>DEPRECATED </b>- Use Watch2, Usage2 and UsageWatcher2</p>
 
 
 #### Request {#UsageReporter.Watch_Request}
@@ -4039,7 +4012,6 @@ an id at runtime.</p>
 
 ### Watch2 {#UsageReporter.Watch2}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -4063,11 +4035,10 @@ an id at runtime.</p>
 
 
 ## UsageWatcher {#UsageWatcher}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=47)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=46)*
 <p>A protocol for listening to changes to the policy state of an audio usage.</p>
 <p>User actions, such as lowering the volume or muting a stream, are not reflected in this API.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-
+<p><b>DEPRECATED </b>- Use Watch2, Usage2 and UsageWatcher2</p>
 
 ### OnStateChanged {#UsageWatcher.OnStateChanged}
 
@@ -4103,8 +4074,7 @@ events will eventually be disconnected.</p>
 &lt;EMPTY&gt;
 
 ## UsageWatcher2 {#UsageWatcher2}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=62)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=60)*
 
 
 ### OnStateChanged {#UsageWatcher2.OnStateChanged}
@@ -4228,7 +4198,7 @@ events will eventually be disconnected.</p>
 &lt;EMPTY&gt;
 
 ### ActivityReporter_WatchCaptureActivity2_Response  {#ActivityReporter_WatchCaptureActivity2_Response data-text="ActivityReporter_WatchCaptureActivity2_Response"}
-*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=36)*
+*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=34)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4243,7 +4213,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### ActivityReporter_WatchRenderActivity2_Response  {#ActivityReporter_WatchRenderActivity2_Response data-text="ActivityReporter_WatchRenderActivity2_Response"}
-*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=22)*
+*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=21)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4268,7 +4238,7 @@ events will eventually be disconnected.</p>
 &lt;EMPTY&gt;
 
 ### AudioCore_GetDbFromVolume2_Response  {#AudioCore_GetDbFromVolume2_Response data-text="AudioCore_GetDbFromVolume2_Response"}
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=294)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=263)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4283,7 +4253,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AudioCore_GetVolumeFromDb2_Response  {#AudioCore_GetVolumeFromDb2_Response data-text="AudioCore_GetVolumeFromDb2_Response"}
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=273)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=243)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5128,7 +5098,7 @@ displayed.</p>
 </table>
 
 ### Void  {#Void data-text="Void"}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=161)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=160)*
 
 &lt;EMPTY&gt;
 
@@ -5239,7 +5209,7 @@ Type: <code>uint32</code>
 ### AudioCaptureUsage [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioCaptureUsage data-text="AudioCaptureUsage"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=75)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=73)*
 <p>Usages annotating the purpose of the stream being used to capture audio. The
 AudioCaptureUsage is used by audio policy to dictate how audio streams
 interact with each other.</p>
@@ -5284,11 +5254,10 @@ communication. Voice/Video chat should use this.</p>
 ### AudioCaptureUsage2 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioCaptureUsage2 data-text="AudioCaptureUsage2"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=103)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=100)*
 <p>Usages annotating the purpose of the stream being used to capture audio. The
 AudioCaptureUsage is used by audio policy to dictate how audio streams
 interact with each other.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5405,9 +5374,8 @@ Type: <code>uint32</code>
 ### AudioOutputRoutingPolicy [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioOutputRoutingPolicy data-text="AudioOutputRoutingPolicy"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=330)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=298)*
+<p><b>DEPRECATED </b></p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="AudioOutputRoutingPolicy.ALL_PLUGGED_OUTPUTS">
@@ -5499,12 +5467,11 @@ communication. Voice/Video chat should use this.</p>
 ### AudioRenderUsage2 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioRenderUsage2 data-text="AudioRenderUsage2"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=42)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=41)*
 <p>Usage annotating the purpose of the stream being used to render audio. An AudioRenderer's
 usage cannot be changed after creation. The AudioRenderUsage2 value is used by audio policy
 to dictate how audio streams interact with each other. This enum expands the original (strict)
 enum |AudioRenderUsage| with additional stream types.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5590,8 +5557,8 @@ Type: <code>uint32</code>
 ### Behavior [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Behavior data-text="Behavior"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=145)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=128)*
+<p>The behaviors applied to streams when multiple are active.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5996,7 +5963,7 @@ for setting up the decoder would be embedded as Codec_Specific_Configuration
 ### AudioConsumerStatus  {#AudioConsumerStatus data-text="AudioConsumerStatus"}
 
 
-*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=135)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=134)*
 <p>Represents the status of the consumer. In the initial status, <code>error</code> and
 <code>presentation_timeline</code> are absent. The lead time fields are always present.</p>
 
@@ -6489,8 +6456,7 @@ input device.</p>
             <td>
                 <code><a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-</td>
+            <td><p><b>DEPRECATED </b>- Use usage2 and AudioCaptureUsage2</p></td>
         </tr>
         <tr id="InputAudioCapturerConfiguration.usage2">
 <td><h3 id="InputAudioCapturerConfiguration.usage2" class="add-link hide-from-toc">2</h3></td>
@@ -6498,8 +6464,7 @@ input device.</p>
             <td>
                 <code><a class='link' href='#AudioCaptureUsage2'>AudioCaptureUsage2</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
-</td>
+            <td></td>
         </tr>
 </table>
 
@@ -7331,7 +7296,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### ActivityReporter_WatchCaptureActivity2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ActivityReporter_WatchCaptureActivity2_Result data-text="ActivityReporter_WatchCaptureActivity2_Result"}
-*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=36)*
+*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=34)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ActivityReporter_WatchCaptureActivity2_Result.response">
@@ -7353,7 +7318,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### ActivityReporter_WatchRenderActivity2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ActivityReporter_WatchRenderActivity2_Result data-text="ActivityReporter_WatchRenderActivity2_Result"}
-*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=22)*
+*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=21)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ActivityReporter_WatchRenderActivity2_Result.response">
@@ -7375,7 +7340,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### AudioCapturerConfiguration [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioCapturerConfiguration data-text="AudioCapturerConfiguration"}
-*Defined in [fuchsia.media/audio_capturer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_capturer.fidl;l=24)*
+*Defined in [fuchsia.media/audio_capturer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_capturer.fidl;l=23)*
 <p>Configuration for an audio Capturer.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -7438,7 +7403,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### AudioConsumerError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioConsumerError data-text="AudioConsumerError"}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=164)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=163)*
 <p>Represents a <code>AudioConsumer</code> error condition.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -7453,7 +7418,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### AudioCore_GetDbFromVolume2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioCore_GetDbFromVolume2_Result data-text="AudioCore_GetDbFromVolume2_Result"}
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=294)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=263)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="AudioCore_GetDbFromVolume2_Result.response">
@@ -7475,7 +7440,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### AudioCore_GetVolumeFromDb2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioCore_GetVolumeFromDb2_Result data-text="AudioCore_GetVolumeFromDb2_Result"}
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=273)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=243)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="AudioCore_GetVolumeFromDb2_Result.response">
@@ -7696,7 +7661,7 @@ formats.</p>
 </table>
 
 ### Usage [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Usage data-text="Usage"}
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=157)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=140)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Usage.render_usage">
@@ -7718,8 +7683,7 @@ formats.</p>
 </table>
 
 ### Usage2 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Usage2 data-text="Usage2"}
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=163)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=145)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Usage2.render_usage">
@@ -7867,7 +7831,7 @@ permit fairly fast random access to image data.</p>
 ### AudioConsumerStartFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioConsumerStartFlags data-text="AudioConsumerStartFlags"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=122)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=121)*
 <p>Flags passed to <code>AudioConsumer.Start</code>.</p>
 
 <table>
@@ -8028,16 +7992,15 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="CAPTURE_USAGE2_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=124">CAPTURE_USAGE2_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=120">CAPTURE_USAGE2_COUNT</a></td>
                 <td>
                     <code>4</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
-</td>
+            <td></td>
         </tr>
         <tr id="CAPTURE_USAGE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=97">CAPTURE_USAGE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=95">CAPTURE_USAGE_COUNT</a></td>
                 <td>
                     <code>4</code>
                 </td>
@@ -8124,7 +8087,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="MAX_USAGE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=130">MAX_USAGE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=125">MAX_USAGE_COUNT</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -8132,7 +8095,6 @@ Type: <code>uint32</code>
             <td><p>A reasonable upper-bound for the maximum number of render or capture usages. Use this value in
 FIDL APIs (e.g. for max vector size), instead of RENDER_USAGE2_COUNT or CAPTURE_USAGE2_COUNT
 directly. This way, an increase in these consts will not cause an ABI-breaking change.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
         <tr id="METADATA_LABEL_ALBUM">
@@ -8244,13 +8206,12 @@ packet depends on the context in which the <code>StreamPacket</code> is used.</p
 </td>
         </tr>
         <tr id="RENDER_USAGE2_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=69">RENDER_USAGE2_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=67">RENDER_USAGE2_COUNT</a></td>
                 <td>
                     <code>6</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
-</td>
+            <td></td>
         </tr>
         <tr id="RENDER_USAGE_COUNT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=35">RENDER_USAGE_COUNT</a></td>

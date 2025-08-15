@@ -97,8 +97,7 @@ If <code>id</code> doesn't identify an existing sound in the collection, the met
 <code>PlaySoundError.NO_SUCH_SOUND</code>. The most recent <code>PlaySound</code> call for a given valid id can
 be stopped using <code>StopPlayingSound</code>, in which case, this method returns
 <code>PlaySoundError.STOPPED</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-
+<p><b>DEPRECATED </b>- Use PlaySound2 and AudioRenderUsage2</p>
 
 
 #### Request {#Player.PlaySound_Request}
@@ -134,7 +133,6 @@ be stopped using <code>StopPlayingSound</code>, in which case, this method retur
 
 ### PlaySound2 {#Player.PlaySound2}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -235,7 +233,7 @@ or if the sound is not currently playing, this method does nothing. If more than
 </table>
 
 ### Player_PlaySound2_Response  {#Player_PlaySound2_Response data-text="Player_PlaySound2_Response"}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=70)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=69)*
 
 &lt;EMPTY&gt;
 
@@ -250,7 +248,7 @@ or if the sound is not currently playing, this method does nothing. If more than
 ### PlaySoundError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PlaySoundError data-text="PlaySoundError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=82)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=81)*
 <p>Error type for <code>Player.PlaySound</code>.</p>
 
 <table>
@@ -302,7 +300,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Player_PlaySound2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Player_PlaySound2_Result data-text="Player_PlaySound2_Result"}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=70)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=69)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Player_PlaySound2_Result.response">
