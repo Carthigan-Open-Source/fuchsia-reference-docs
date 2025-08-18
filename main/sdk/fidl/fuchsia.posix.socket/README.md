@@ -18732,7 +18732,9 @@ Type: <code>uint16</code>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=697">DATAGRAM_SOCKET_PROTOCOL_NAME</a></td>
                     <td><code>fuchsia.posix.socket/DatagramSocket</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td><p>Legacy protocol name. Use the generated discoverable protocol name instead.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+</td>
         </tr>
         <tr id="FAST_UDP_WAIT_MANY_MAXIMUM_ITEMS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=693">FAST_UDP_WAIT_MANY_MAXIMUM_ITEMS</a></td>
@@ -18808,13 +18810,17 @@ for errors on the zircon socket in the same call.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=863">STREAM_SOCKET_PROTOCOL_NAME</a></td>
                     <td><code>fuchsia.posix.socket/StreamSocket</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td><p>Legacy protocol name. Use the generated discoverable protocol name instead.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+</td>
         </tr>
         <tr id="SYNCHRONOUS_DATAGRAM_SOCKET_PROTOCOL_NAME">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=794">SYNCHRONOUS_DATAGRAM_SOCKET_PROTOCOL_NAME</a></td>
                     <td><code>fuchsia.posix.socket/SynchronousDatagramSocket</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td><p>Legacy protocol name. Use the generated discoverable protocol name instead.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+</td>
         </tr>
         <tr id="USER_SIGNAL_0">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=16">USER_SIGNAL_0</a></td>

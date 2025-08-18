@@ -3182,7 +3182,9 @@ protocol.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=85">SOCKET_PROTOCOL_NAME</a></td>
                     <td><code>fuchsia.posix.socket.raw/Socket</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td><p>Legacy protocol name. Use the generated discoverable protocol name instead.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+</td>
         </tr>
 </table>
 
