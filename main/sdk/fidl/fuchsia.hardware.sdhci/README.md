@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=39)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=40)*
 
 
 ### GetBaseClock {#Device.GetBaseClock}
@@ -231,7 +231,7 @@ as recommended by the SDHCI specification.</p>
 ## **STRUCTS**
 
 ### Device_GetBti_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetBti_Response data-text="Device_GetBti_Response"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=54)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=55)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -246,7 +246,7 @@ as recommended by the SDHCI specification.</p>
 </table>
 
 ### Device_GetInterrupt_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetInterrupt_Response data-text="Device_GetInterrupt_Response"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=40)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=41)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -261,7 +261,7 @@ as recommended by the SDHCI specification.</p>
 </table>
 
 ### Device_GetMmio_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetMmio_Response data-text="Device_GetMmio_Response"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=45)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=46)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -284,12 +284,12 @@ as recommended by the SDHCI specification.</p>
 </table>
 
 ### Device_VendorPerformTuning_Response  {#Device_VendorPerformTuning_Response data-text="Device_VendorPerformTuning_Response"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=91)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=92)*
 
 &lt;EMPTY&gt;
 
 ### Device_VendorSetBusClock_Response  {#Device_VendorSetBusClock_Response data-text="Device_VendorSetBusClock_Response"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=83)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=84)*
 
 &lt;EMPTY&gt;
 
@@ -299,7 +299,7 @@ as recommended by the SDHCI specification.</p>
 ## **UNIONS**
 
 ### Device_GetBti_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetBti_Result data-text="Device_GetBti_Result"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=54)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=55)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetBti_Result.response">
@@ -321,7 +321,7 @@ as recommended by the SDHCI specification.</p>
 </table>
 
 ### Device_GetInterrupt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetInterrupt_Result data-text="Device_GetInterrupt_Result"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=40)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=41)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetInterrupt_Result.response">
@@ -343,7 +343,7 @@ as recommended by the SDHCI specification.</p>
 </table>
 
 ### Device_GetMmio_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetMmio_Result data-text="Device_GetMmio_Result"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=45)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=46)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetMmio_Result.response">
@@ -365,7 +365,7 @@ as recommended by the SDHCI specification.</p>
 </table>
 
 ### Device_VendorPerformTuning_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_VendorPerformTuning_Result data-text="Device_VendorPerformTuning_Result"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=91)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=92)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_VendorPerformTuning_Result.response">
@@ -387,7 +387,7 @@ as recommended by the SDHCI specification.</p>
 </table>
 
 ### Device_VendorSetBusClock_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_VendorSetBusClock_Result data-text="Device_VendorSetBusClock_Result"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=83)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=84)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_VendorSetBusClock_Result.response">
@@ -467,6 +467,11 @@ example, a boundary alignment of 0x10000 will cause buffers crossing 64K boundar
 split across multiple descriptors.</p>
 </td>
         </tr>
+        <tr id="Quirk.NO_HS400_ENHANCED_STROBE">
+<td><h3 id="Quirk.NO_HS400_ENHANCED_STROBE" class="add-link hide-from-toc">NO_HS400_ENHANCED_STROBE</h3></td>
+            <td>64</td>
+            <td></td>
+        </tr>
 </table>
 
 
@@ -475,11 +480,11 @@ split across multiple descriptors.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=94)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=95)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=95">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=96">device</a></td>
             <td>
                 <code>fuchsia.hardware.sdhci/Device</code>
             </td>
