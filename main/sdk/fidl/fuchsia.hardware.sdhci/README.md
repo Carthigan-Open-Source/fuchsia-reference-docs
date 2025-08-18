@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=40)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=57)*
 
 
 ### GetBaseClock {#Device.GetBaseClock}
@@ -155,12 +155,42 @@ receives ownership of the handle.</p>
 
 &lt;EMPTY&gt;
 
+### VendorConfigureBus {#Device.VendorConfigureBus}
+
+<p>This method should be used to handle bus configuration on behalf of the SDHCI driver in
+cases where the hardware deviates from the SDHCI specification. See the <code>Quirk</code> bits above.</p>
+
+
+
+#### Request {#Device.VendorConfigureBus_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#DeviceVendorConfigureBusRequest'>DeviceVendorConfigureBusRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Device.VendorConfigureBus_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_VendorConfigureBus_Result'>Device_VendorConfigureBus_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### VendorPerformTuning {#Device.VendorPerformTuning}
 
 <p>Perform a vendor-specific tuning sequence. <code>cmd_idx</code> is the command that should used to
-receive the tuning pattern from the device. If no vendor-specific tuning sequence is needed,
-<code>ZX_ERR_STOP</code> should be returned, after which the SDHCI driver will perform tuning using the
-sequence prescribed by the SDHCI specification.</p>
+receive the tuning pattern from the device.</p>
 
 
 
@@ -189,49 +219,11 @@ sequence prescribed by the SDHCI specification.</p>
         </tr>
 </table>
 
-### VendorSetBusClock {#Device.VendorSetBusClock}
-
-<p>SDHCI defines two clocks: the clock delivered to the external card (&quot;SD clock&quot;) and the
-internal clock (upstream of the SD clock).</p>
-<p><code>VendorSetBusClock()</code> always enables the internal clock, and if <code>frequency_hz</code> is nonzero,
-enables the SD clock with the given frequency (the SD clock is disabled if <code>frequency_hz</code> is
-zero). The driver must wait for all clocks to be stable before returning.</p>
-<p>This method is optional. If no vendor-specific clock configuration is needed, <code>ZX_ERR_STOP</code>
-should be returned, after which the SDHCI driver will configure the Clock Control register
-as recommended by the SDHCI specification.</p>
-
-
-
-#### Request {#Device.VendorSetBusClock_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>frequency_hz</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Device.VendorSetBusClock_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#Device_VendorSetBusClock_Result'>Device_VendorSetBusClock_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 
 ## **STRUCTS**
 
 ### Device_GetBti_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetBti_Response data-text="Device_GetBti_Response"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=55)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=72)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -246,7 +238,7 @@ as recommended by the SDHCI specification.</p>
 </table>
 
 ### Device_GetInterrupt_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetInterrupt_Response data-text="Device_GetInterrupt_Response"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=41)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=58)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -261,7 +253,7 @@ as recommended by the SDHCI specification.</p>
 </table>
 
 ### Device_GetMmio_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetMmio_Response data-text="Device_GetMmio_Response"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=46)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=63)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -283,13 +275,13 @@ as recommended by the SDHCI specification.</p>
         </tr>
 </table>
 
-### Device_VendorPerformTuning_Response  {#Device_VendorPerformTuning_Response data-text="Device_VendorPerformTuning_Response"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=92)*
+### Device_VendorConfigureBus_Response  {#Device_VendorConfigureBus_Response data-text="Device_VendorConfigureBus_Response"}
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=104)*
 
 &lt;EMPTY&gt;
 
-### Device_VendorSetBusClock_Response  {#Device_VendorSetBusClock_Response data-text="Device_VendorSetBusClock_Response"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=84)*
+### Device_VendorPerformTuning_Response  {#Device_VendorPerformTuning_Response data-text="Device_VendorPerformTuning_Response"}
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=110)*
 
 &lt;EMPTY&gt;
 
@@ -298,8 +290,52 @@ as recommended by the SDHCI specification.</p>
 
 ## **UNIONS**
 
+### DeviceVendorConfigureBusRequest [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DeviceVendorConfigureBusRequest data-text="DeviceVendorConfigureBusRequest"}
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=91)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="DeviceVendorConfigureBusRequest.voltage">
+<td><h3 id="DeviceVendorConfigureBusRequest.voltage" class="add-link hide-from-toc">1</h3></td>
+            <td><code>voltage</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.sdmmc/'>fuchsia.hardware.sdmmc</a>/<a class='link' href='../fuchsia.hardware.sdmmc/#SdmmcVoltage'>SdmmcVoltage</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DeviceVendorConfigureBusRequest.width">
+<td><h3 id="DeviceVendorConfigureBusRequest.width" class="add-link hide-from-toc">2</h3></td>
+            <td><code>width</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.sdmmc/'>fuchsia.hardware.sdmmc</a>/<a class='link' href='../fuchsia.hardware.sdmmc/#SdmmcBusWidth'>SdmmcBusWidth</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DeviceVendorConfigureBusRequest.frequency_hz">
+<td><h3 id="DeviceVendorConfigureBusRequest.frequency_hz" class="add-link hide-from-toc">3</h3></td>
+            <td><code>frequency_hz</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>SDHCI defines two clocks: the clock delivered to the external card (&quot;SD clock&quot;) and the
+internal clock (upstream of the SD clock).</p>
+<p><code>VendorConfigureBus()</code> with <code>frequency_hz</code> always enables the internal clock, and if
+<code>frequency_hz</code> is nonzero, enables the SD clock with the given frequency (the SD clock
+is disabled if <code>frequency_hz</code> is zero). The driver must wait for all clocks to be stable
+before returning.</p>
+</td>
+        </tr>
+        <tr id="DeviceVendorConfigureBusRequest.timing">
+<td><h3 id="DeviceVendorConfigureBusRequest.timing" class="add-link hide-from-toc">4</h3></td>
+            <td><code>timing</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.sdmmc/'>fuchsia.hardware.sdmmc</a>/<a class='link' href='../fuchsia.hardware.sdmmc/#SdmmcTiming'>SdmmcTiming</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Device_GetBti_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetBti_Result data-text="Device_GetBti_Result"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=55)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=72)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetBti_Result.response">
@@ -321,7 +357,7 @@ as recommended by the SDHCI specification.</p>
 </table>
 
 ### Device_GetInterrupt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetInterrupt_Result data-text="Device_GetInterrupt_Result"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=41)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=58)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetInterrupt_Result.response">
@@ -343,7 +379,7 @@ as recommended by the SDHCI specification.</p>
 </table>
 
 ### Device_GetMmio_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetMmio_Result data-text="Device_GetMmio_Result"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=46)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=63)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetMmio_Result.response">
@@ -364,8 +400,30 @@ as recommended by the SDHCI specification.</p>
         </tr>
 </table>
 
+### Device_VendorConfigureBus_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_VendorConfigureBus_Result data-text="Device_VendorConfigureBus_Result"}
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=104)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_VendorConfigureBus_Result.response">
+<td><h3 id="Device_VendorConfigureBus_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_VendorConfigureBus_Response'>Device_VendorConfigureBus_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_VendorConfigureBus_Result.err">
+<td><h3 id="Device_VendorConfigureBus_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Device_VendorPerformTuning_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_VendorPerformTuning_Result data-text="Device_VendorPerformTuning_Result"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=92)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=110)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_VendorPerformTuning_Result.response">
@@ -386,35 +444,13 @@ as recommended by the SDHCI specification.</p>
         </tr>
 </table>
 
-### Device_VendorSetBusClock_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_VendorSetBusClock_Result data-text="Device_VendorSetBusClock_Result"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=84)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Device_VendorSetBusClock_Result.response">
-<td><h3 id="Device_VendorSetBusClock_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Device_VendorSetBusClock_Response'>Device_VendorSetBusClock_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Device_VendorSetBusClock_Result.err">
-<td><h3 id="Device_VendorSetBusClock_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 
 ## **BITS**
 
 ### Quirk [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Quirk data-text="Quirk"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=9)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=10)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -472,6 +508,43 @@ split across multiple descriptors.</p>
             <td>64</td>
             <td></td>
         </tr>
+        <tr id="Quirk.VENDOR_SET_SIGNAL_VOLTAGE">
+<td><h3 id="Quirk.VENDOR_SET_SIGNAL_VOLTAGE" class="add-link hide-from-toc">VENDOR_SET_SIGNAL_VOLTAGE</h3></td>
+            <td>128</td>
+            <td><p>These bits correspond to the following fuchsia.hardware.sdmmc.Sdmmc methods:</p>
+<ul>
+<li><code>SetSignalVoltage()</code></li>
+<li><code>SetBusWidth()</code></li>
+<li><code>SetBusFreq()</code></li>
+<li><code>SetTiming()</code></li>
+<li><code>PerformTuning()</code></li>
+</ul>
+<p>If the bit for a method is set, it means that the hardware deviates from the SDHCI
+specification, and the SDHCI driver should call <code>VendorConfigureBus()</code> or
+<code>VendorPerformTuning()</code> to let the vendor driver handle the operation. If the bit is not
+set, the SDHCI will handle the operation as per the specification.</p>
+</td>
+        </tr>
+        <tr id="Quirk.VENDOR_SET_BUS_WIDTH">
+<td><h3 id="Quirk.VENDOR_SET_BUS_WIDTH" class="add-link hide-from-toc">VENDOR_SET_BUS_WIDTH</h3></td>
+            <td>256</td>
+            <td></td>
+        </tr>
+        <tr id="Quirk.VENDOR_SET_BUS_FREQ">
+<td><h3 id="Quirk.VENDOR_SET_BUS_FREQ" class="add-link hide-from-toc">VENDOR_SET_BUS_FREQ</h3></td>
+            <td>512</td>
+            <td></td>
+        </tr>
+        <tr id="Quirk.VENDOR_SET_TIMING">
+<td><h3 id="Quirk.VENDOR_SET_TIMING" class="add-link hide-from-toc">VENDOR_SET_TIMING</h3></td>
+            <td>1024</td>
+            <td></td>
+        </tr>
+        <tr id="Quirk.VENDOR_PERFORM_TUNING">
+<td><h3 id="Quirk.VENDOR_PERFORM_TUNING" class="add-link hide-from-toc">VENDOR_PERFORM_TUNING</h3></td>
+            <td>2048</td>
+            <td></td>
+        </tr>
 </table>
 
 
@@ -480,11 +553,11 @@ split across multiple descriptors.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=95)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=113)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=96">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=114">device</a></td>
             <td>
                 <code>fuchsia.hardware.sdhci/Device</code>
             </td>
