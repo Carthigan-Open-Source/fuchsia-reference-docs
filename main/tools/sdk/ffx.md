@@ -14813,8 +14813,8 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--address</nobr> | address on which to serve the repository. Note that this can be either IPV4 or IPV6. For example, \[::]:8083 or 127.0.0.1:8083 Default is `\[::]:8083`.
-| <nobr>--background</nobr> | run server as a background process. This is mutually exclusive with --daemon and --foreground.
-| <nobr>--foreground</nobr> | run server as a foreground process.  This is the default mode. This is mutually exclusive with --daemon and --background.
+| <nobr>--background</nobr> | run server as a background process. This is mutually exclusive with --foreground.
+| <nobr>--foreground</nobr> | run server as a foreground process.  This is the default mode. This is mutually exclusive with --background.
 | <nobr>-r, --repository</nobr> | register this repository. Default is `devhost`.
 | <nobr>--trusted-root</nobr> | path to the root metadata that was used to sign the repository TUF metadata. This establishes the root of trust for this repository. If the TUF metadata was not signed by this root metadata, running this command will result in an error. Default is to use 1.root.json from the repository.
 | <nobr>--repo-path</nobr> | location of the package repo. Default is given by the build directory obtained from the ffx context.
