@@ -315,7 +315,7 @@ the <code>OnState()</code> requests in a timely manner.</p>
 &lt;EMPTY&gt;
 
 ## Notifier {#Notifier}
-*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=355)*
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=356)*
 <p>Notifier for <a class='link' href='#Listener'>Listener</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
