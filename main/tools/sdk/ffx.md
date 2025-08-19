@@ -19032,7 +19032,7 @@ Start a long-running process to drive USB-connected Fuchsia devices and allow th
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx usb-driver [--background] [--log-dir <log-dir>]
+Usage:  ffx usb-driver [--background] [--log-dir <log-dir>] [--serial <serial>]
 
 ```
 
@@ -19041,6 +19041,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--background</nobr> | whether to fork the driver process into the background rather than run
 | <nobr>--log-dir</nobr> | directory where log file should be placed
+| <nobr>--serial</nobr> | only allow this driver daemon to see the device with the given serial number
 
 
 
