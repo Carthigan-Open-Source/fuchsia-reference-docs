@@ -68,6 +68,16 @@ Please tune to specific CPU prior to setting and provide validation data like en
 Please tune to specific CPU prior to setting and provide validation data like entropy rating to associated CL (similar process to go/fuchsia-jitterentropy-sorrel)</td>
             <td></td>
         </tr>
+        <tr id="jitterentropy_entropy_per_1000_bytes">
+            <td><code>jitterentropy_entropy_per_1000_bytes</code></td>
+            <td><code>uint32</code></td>
+            <td>Sets the "entropy per 1000 bytes" parameter for jitterentropy. This is an estimate of how many bits of entropy are collected for every 1000 bytes of output from the collector.
+
+The value is calculated as: 0.1 (safety factor) * <entropy bit per byte> * 1000
+
+Please tune to specific CPU prior to setting and provide validation data like entropy rating to associated CL (similar process to go/fuchsia-jitterentropy-sorrel)</td>
+            <td></td>
+        </tr>
         <tr id="jitterentropy_bs">
             <td><code>jitterentropy_bs</code></td>
             <td><code>uint32</code></td>
