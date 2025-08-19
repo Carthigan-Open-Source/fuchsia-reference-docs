@@ -100,6 +100,7 @@ Command | Category | Description
 [set-device](cmd/set-device.md) | [Device discovery](device_discovery/README.md) | set the default device to interact with
 [set-main-pb](cmd/set-main-pb.md) | [Build](build/README.md) | set which product bundle to build in a multi-product environment
 [setup-macos](cmd/setup-macos.md) | [Other](other/README.md) | register host tools at MacOS Application Firewall
+[setup-mcp-servers](cmd/setup-mcp-servers.md) | [Other](other/README.md) | 
 [setup-ufw](cmd/setup-ufw.md) | [Other](other/README.md) | setup Linux firewall rules to allow Fuchsia device and emulator traffic.
 [sftp](cmd/sftp.md) | [Device management](device_management/README.md) | invoke sftp with the build ssh config
 [shell](cmd/shell.md) | [Device management](device_management/README.md) | start a remote interactive shell in the target device

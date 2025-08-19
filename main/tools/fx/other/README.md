@@ -19,6 +19,7 @@ Command | Description
 [sdk-deps](../cmd/sdk-deps.md) | List the dependencies of a target, and if dependencies are in SDK
 [serve-remote](../cmd/serve-remote.md) | serve from a remote workstation
 [setup-macos](../cmd/setup-macos.md) | register host tools at MacOS Application Firewall
+[setup-mcp-servers](../cmd/setup-mcp-servers.md) | 
 [setup-ufw](../cmd/setup-ufw.md) | setup Linux firewall rules to allow Fuchsia device and emulator traffic.
 [status](../cmd/status.md) | print relevant information about the developer setup
 [vendor](../cmd/vendor.md) | forward commands to vendor/\*/scripts/devshell
