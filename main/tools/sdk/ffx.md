@@ -55,6 +55,7 @@ __Subcommands__ | &nbsp;
 | [fuzz](#ffx_fuzz) | Start and manage fuzzers.
 | [inspect](#ffx_inspect) | Query data exposed by components via the Inspect API.
 | [log](#ffx_log) | Display logs from a target device
+| [monitor](#ffx_monitor) | Start a local server to monitor status.
 | [net](#ffx_net) | View and manage target network configuration
 | [package](#ffx_package) | Create and publish Fuchsia packages
 | [platform](#ffx_platform) | Manage platform build prerequisites
@@ -5471,6 +5472,85 @@ Watches for and prints logs from a target. Default if no sub-command is specifie
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 Usage:  ffx log watch
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+## monitor {#ffx_monitor}
+
+Start a local server to monitor status.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx monitor [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [start](#ffx_monitor_start) | Start the monitor server
+| [stop](#ffx_monitor_stop) | Stop the monitor server
+
+
+__Examples__
+
+
+<pre>ffx monitor start --port 8080</pre>
+
+
+
+
+
+
+
+### start {#ffx_monitor_start}
+
+Start the monitor server
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx monitor start [-p <port>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-p, --port</nobr> | the port to listen on
+
+
+
+
+
+
+
+
+
+
+### stop {#ffx_monitor_stop}
+
+Stop the monitor server
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx monitor stop
 
 ```
 
