@@ -39,6 +39,21 @@
 
 <p>Configures the given serial port.
 Values of <code>flags</code> are defined in the constants above.</p>
+<ul>
+<li>error one of the following values:</li>
+<li>
+<pre><code>`ZX_ERR_IO_NOT_PRESENT`: The serial controller is in a low-power state or is
+</code></pre>
+</li>
+<li>
+<pre><code>                         transitioning to a low-power state.
+</code></pre>
+</li>
+<li>
+<pre><code>Other values may be returned for driver- or device-specific errors.
+</code></pre>
+</li>
+</ul>
 
 
 
@@ -85,6 +100,14 @@ If already disabled and <code>enable</code> is false, this is a no-op and return
 <li>error one of the following values:</li>
 <li>
 <pre><code>`ZX_ERR_BAD_STATE`: `enable` was false, and a `Read()` or `Write()` call was pending.
+</code></pre>
+</li>
+<li>
+<pre><code>`ZX_ERR_IO_NOT_PRESENT`: The serial controller is in a low-power state or is
+</code></pre>
+</li>
+<li>
+<pre><code>                         transitioning to a low-power state.
 </code></pre>
 </li>
 </ul>
@@ -161,6 +184,14 @@ hanging-get pattern to be notified of new data).</p>
 </code></pre>
 </li>
 <li>
+<pre><code>`ZX_ERR_IO_NOT_PRESENT`: The serial controller is in a low-power state or is
+</code></pre>
+</li>
+<li>
+<pre><code>                         transitioning to a low-power state.
+</code></pre>
+</li>
+<li>
 <pre><code>Other values may be returned for driver- or device-specific errors.
 </code></pre>
 </li>
@@ -207,6 +238,14 @@ encountered.</p>
 </code></pre>
 </li>
 <li>
+<pre><code>`ZX_ERR_IO_NOT_PRESENT`: The serial controller is in a low-power state or is
+</code></pre>
+</li>
+<li>
+<pre><code>                         transitioning to a low-power state.
+</code></pre>
+</li>
+<li>
 <pre><code>Other values may be returned for driver- or device-specific errors.
 </code></pre>
 </li>
@@ -243,17 +282,17 @@ encountered.</p>
 ## **STRUCTS**
 
 ### Device_CancelAll_Response  {#Device_CancelAll_Response data-text="Device_CancelAll_Response"}
-*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=91)*
+*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=102)*
 
 &lt;EMPTY&gt;
 
 ### Device_Config_Response  {#Device_Config_Response data-text="Device_Config_Response"}
-*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=50)*
+*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=55)*
 
 &lt;EMPTY&gt;
 
 ### Device_Enable_Response  {#Device_Enable_Response data-text="Device_Enable_Response"}
-*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=61)*
+*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=68)*
 
 &lt;EMPTY&gt;
 
@@ -273,7 +312,7 @@ encountered.</p>
 </table>
 
 ### Device_Read_Response  {#Device_Read_Response data-text="Device_Read_Response"}
-*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=73)*
+*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=82)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -288,7 +327,7 @@ encountered.</p>
 </table>
 
 ### Device_Write_Response  {#Device_Write_Response data-text="Device_Write_Response"}
-*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=88)*
+*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=99)*
 
 &lt;EMPTY&gt;
 
@@ -298,7 +337,7 @@ encountered.</p>
 ## **UNIONS**
 
 ### Device_CancelAll_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_CancelAll_Result data-text="Device_CancelAll_Result"}
-*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=91)*
+*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=102)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_CancelAll_Result.response">
@@ -320,7 +359,7 @@ encountered.</p>
 </table>
 
 ### Device_Config_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_Config_Result data-text="Device_Config_Result"}
-*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=50)*
+*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=55)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_Config_Result.response">
@@ -350,7 +389,7 @@ encountered.</p>
 </table>
 
 ### Device_Enable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_Enable_Result data-text="Device_Enable_Result"}
-*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=61)*
+*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=68)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_Enable_Result.response">
@@ -410,7 +449,7 @@ encountered.</p>
 </table>
 
 ### Device_Read_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_Read_Result data-text="Device_Read_Result"}
-*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=73)*
+*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=82)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_Read_Result.response">
@@ -440,7 +479,7 @@ encountered.</p>
 </table>
 
 ### Device_Write_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_Write_Result data-text="Device_Write_Result"}
-*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=88)*
+*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=99)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_Write_Result.response">
@@ -609,11 +648,11 @@ encountered.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=94)*
+*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=105)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=95">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serialimpl/serial-impl.fidl;l=106">device</a></td>
             <td>
                 <code>fuchsia.hardware.serialimpl/Device</code>
             </td>
