@@ -158,6 +158,24 @@ Type: <code>uint32</code>
             <td><p>The current RTO value in microseconds.</p>
 </td>
         </tr>
+        <tr id="Info.tcpi_last_data_sent_msec">
+<td><h3 id="Info.tcpi_last_data_sent_msec" class="add-link hide-from-toc">20</h3></td>
+            <td><code>tcpi_last_data_sent_msec</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Time since data was last sent on the connection in milliseconds.</p>
+</td>
+        </tr>
+        <tr id="Info.tcpi_last_ack_recv_msec">
+<td><h3 id="Info.tcpi_last_ack_recv_msec" class="add-link hide-from-toc">23</h3></td>
+            <td><code>tcpi_last_ack_recv_msec</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Time since the most recent ACK was received in milliseconds.</p>
+</td>
+        </tr>
         <tr id="Info.rtt_usec">
 <td><h3 id="Info.rtt_usec" class="add-link hide-from-toc">26</h3></td>
             <td><code>rtt_usec</code></td>
@@ -192,6 +210,33 @@ Type: <code>uint32</code>
                 <code>uint32</code>
             </td>
             <td><p>The current sending congestion window in segments.</p>
+</td>
+        </tr>
+        <tr id="Info.tcpi_total_retrans">
+<td><h3 id="Info.tcpi_total_retrans" class="add-link hide-from-toc">34</h3></td>
+            <td><code>tcpi_total_retrans</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The total number of retransmission events.</p>
+</td>
+        </tr>
+        <tr id="Info.tcpi_segs_out">
+<td><h3 id="Info.tcpi_segs_out" class="add-link hide-from-toc">39</h3></td>
+            <td><code>tcpi_segs_out</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The total number of segments transmitted.</p>
+</td>
+        </tr>
+        <tr id="Info.tcpi_segs_in">
+<td><h3 id="Info.tcpi_segs_in" class="add-link hide-from-toc">40</h3></td>
+            <td><code>tcpi_segs_in</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The total number of segments received.</p>
 </td>
         </tr>
         <tr id="Info.reorder_seen">
