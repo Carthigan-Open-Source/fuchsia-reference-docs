@@ -17,6 +17,31 @@ Provides APIs for QRTR transport layer driver to connect to QRTR driver.</p>
 <p>The connection used between a QRTR client and the QRTR driver.</p>
 
 
+### CloseConnection {#QrtrClientConnection.CloseConnection}
+
+<p>Close the connection.</p>
+<p>Server end drops its end of the channel after replying. This can be
+used for synchronous resource release.</p>
+
+
+
+#### Request {#QrtrClientConnection.CloseConnection_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#QrtrClientConnection.CloseConnection_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#QrtrClientConnection_CloseConnection_Result'>QrtrClientConnection_CloseConnection_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetNodeId {#QrtrClientConnection.GetNodeId}
 
 <p>Retrieves the node id of AP.</p>
@@ -184,7 +209,7 @@ read and write buffers are available, respectively.</li>
 </table>
 
 ## QrtrConnector {#QrtrConnector}
-*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=116)*
+*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=122)*
 <p>Vends client connections with no access constraints in QRTR.</p>
 
 
@@ -238,7 +263,7 @@ port. Otherwise, assigns a random port for the connection.</p>
 </table>
 
 ## QrtrTransportChannel {#QrtrTransportChannel}
-*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=137)*
+*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=143)*
 <p>The channel for a transport driver that communicates with the remote
 processor and the QRTR driver.</p>
 <p>Every message is preambled by a QRTR header, consult the appropriate
@@ -322,7 +347,7 @@ Only one read request can be performed at a time.</p>
 </table>
 
 ## QrtrTransportConnector {#QrtrTransportConnector}
-*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=164)*
+*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=170)*
 <p>Used by a transport driver that communicates with a remote processor
 to establish a new channel to the QRTR driver.</p>
 
@@ -361,6 +386,11 @@ to establish a new channel to the QRTR driver.</p>
 
 
 ## **STRUCTS**
+
+### QrtrClientConnection_CloseConnection_Response  {#QrtrClientConnection_CloseConnection_Response data-text="QrtrClientConnection_CloseConnection_Response"}
+*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=103)*
+
+&lt;EMPTY&gt;
 
 ### QrtrClientConnection_GetNodeId_Response  {#QrtrClientConnection_GetNodeId_Response data-text="QrtrClientConnection_GetNodeId_Response"}
 *Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=95)*
@@ -444,12 +474,12 @@ to establish a new channel to the QRTR driver.</p>
 &lt;EMPTY&gt;
 
 ### QrtrConnector_GetConnection_Response  {#QrtrConnector_GetConnection_Response data-text="QrtrConnector_GetConnection_Response"}
-*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=129)*
+*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=135)*
 
 &lt;EMPTY&gt;
 
 ### QrtrTransportChannel_Read_Response  {#QrtrTransportChannel_Read_Response data-text="QrtrTransportChannel_Read_Response"}
-*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=146)*
+*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=152)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -464,12 +494,12 @@ to establish a new channel to the QRTR driver.</p>
 </table>
 
 ### QrtrTransportChannel_Write_Response  {#QrtrTransportChannel_Write_Response data-text="QrtrTransportChannel_Write_Response"}
-*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=158)*
+*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=164)*
 
 &lt;EMPTY&gt;
 
 ### QrtrTransportConnector_EstablishConnection_Response  {#QrtrTransportConnector_EstablishConnection_Response data-text="QrtrTransportConnector_EstablishConnection_Response"}
-*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=170)*
+*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=176)*
 
 &lt;EMPTY&gt;
 
@@ -542,7 +572,7 @@ Type: <code>uint32</code>
 ### ConnectionOptions  {#ConnectionOptions data-text="ConnectionOptions"}
 
 
-*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=101)*
+*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=107)*
 <p>Connection Options used by QrtrConnector.</p>
 
 <table>
@@ -571,6 +601,28 @@ Type: <code>uint32</code>
 
 
 ## **UNIONS**
+
+### QrtrClientConnection_CloseConnection_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#QrtrClientConnection_CloseConnection_Result data-text="QrtrClientConnection_CloseConnection_Result"}
+*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=103)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="QrtrClientConnection_CloseConnection_Result.response">
+<td><h3 id="QrtrClientConnection_CloseConnection_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#QrtrClientConnection_CloseConnection_Response'>QrtrClientConnection_CloseConnection_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="QrtrClientConnection_CloseConnection_Result.framework_err">
+<td><h3 id="QrtrClientConnection_CloseConnection_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### QrtrClientConnection_GetNodeId_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#QrtrClientConnection_GetNodeId_Result data-text="QrtrClientConnection_GetNodeId_Result"}
 *Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=95)*
@@ -699,7 +751,7 @@ Type: <code>uint32</code>
 </table>
 
 ### QrtrConnector_GetConnection_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#QrtrConnector_GetConnection_Result data-text="QrtrConnector_GetConnection_Result"}
-*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=129)*
+*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=135)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="QrtrConnector_GetConnection_Result.response">
@@ -729,7 +781,7 @@ Type: <code>uint32</code>
 </table>
 
 ### QrtrTransportChannel_Read_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#QrtrTransportChannel_Read_Result data-text="QrtrTransportChannel_Read_Result"}
-*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=146)*
+*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=152)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="QrtrTransportChannel_Read_Result.response">
@@ -759,7 +811,7 @@ Type: <code>uint32</code>
 </table>
 
 ### QrtrTransportChannel_Write_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#QrtrTransportChannel_Write_Result data-text="QrtrTransportChannel_Write_Result"}
-*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=158)*
+*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=164)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="QrtrTransportChannel_Write_Result.response">
@@ -789,7 +841,7 @@ Type: <code>uint32</code>
 </table>
 
 ### QrtrTransportConnector_EstablishConnection_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#QrtrTransportConnector_EstablishConnection_Result data-text="QrtrTransportConnector_EstablishConnection_Result"}
-*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=170)*
+*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=176)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="QrtrTransportConnector_EstablishConnection_Result.response">
@@ -868,11 +920,11 @@ can accept data.</p>
 
 ### ClientService {#ClientService data-text="ClientService"}
 
-*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=173)*
+*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=179)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="qrtr_connector">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=174">qrtr_connector</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=180">qrtr_connector</a></td>
             <td>
                 <code>fuchsia.hardware.qualcomm.router/QrtrConnector</code>
             </td>
@@ -881,11 +933,11 @@ can accept data.</p>
 </table>
 ### TransportService {#TransportService data-text="TransportService"}
 
-*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=177)*
+*Defined in [fuchsia.hardware.qualcomm.router/qrtr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=183)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="qrtr_transport_connector">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=178">qrtr_transport_connector</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.qualcomm.router/qrtr.fidl;l=184">qrtr_transport_connector</a></td>
             <td>
                 <code>fuchsia.hardware.qualcomm.router/QrtrTransportConnector</code>
             </td>
