@@ -63,64 +63,6 @@ by the given moniker exposes a capability of the requested name.</p>
         </tr>
 </table>
 
-### DeprecatedOpenCapability {#RemoteControl.DeprecatedOpenCapability}
-
-<p>[DEPRECATED - Use ConnectCapability instead.]</p>
-<p>Connects a channel to a service, given a moniker and a channel iff the component identified
-by the given moniker exposes a capability of the requested name.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
-
-
-
-#### Request {#RemoteControl.DeprecatedOpenCapability_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>moniker</code></td>
-            <td>
-                <code>string:4096</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>capability_set</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.sys2/'>fuchsia.sys2</a>/<a class='link' href='../fuchsia.sys2/#OpenDirType'>OpenDirType</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>capability_name</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>server_channel</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#RemoteControl.DeprecatedOpenCapability_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#RemoteControl_DeprecatedOpenCapability_Result'>RemoteControl_DeprecatedOpenCapability_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### EchoString {#RemoteControl.EchoString}
 
 <p>Returns the input.</p>
@@ -295,11 +237,6 @@ by the given moniker exposes a capability of the requested name.</p>
 
 ### RemoteControl_ConnectCapability_Response  {#RemoteControl_ConnectCapability_Response data-text="RemoteControl_ConnectCapability_Response"}
 *Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=67)*
-
-&lt;EMPTY&gt;
-
-### RemoteControl_DeprecatedOpenCapability_Response  {#RemoteControl_DeprecatedOpenCapability_Response data-text="RemoteControl_DeprecatedOpenCapability_Response"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=122)*
 
 &lt;EMPTY&gt;
 
@@ -540,36 +477,6 @@ Type: <code>uint32</code>
         </tr>
         <tr id="RemoteControl_ConnectCapability_Result.framework_err">
 <td><h3 id="RemoteControl_ConnectCapability_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>framework_err</code></td>
-            <td>
-                <code>internal</code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### RemoteControl_DeprecatedOpenCapability_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RemoteControl_DeprecatedOpenCapability_Result data-text="RemoteControl_DeprecatedOpenCapability_Result"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=122)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="RemoteControl_DeprecatedOpenCapability_Result.response">
-<td><h3 id="RemoteControl_DeprecatedOpenCapability_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#RemoteControl_DeprecatedOpenCapability_Response'>RemoteControl_DeprecatedOpenCapability_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="RemoteControl_DeprecatedOpenCapability_Result.err">
-<td><h3 id="RemoteControl_DeprecatedOpenCapability_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#ConnectCapabilityError'>ConnectCapabilityError</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="RemoteControl_DeprecatedOpenCapability_Result.framework_err">
-<td><h3 id="RemoteControl_DeprecatedOpenCapability_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
