@@ -346,7 +346,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_config generate product --config <config> [--repo <repo>] [--repo-file <repo-file>] [--product-input-bundles <product-input-bundles...>] --output <output> [--depfile <depfile>]
+Usage: assembly_config generate product --config <config> [--version <version>] [--version-file <version-file>] [--repo <repo>] [--repo-file <repo-file>] [--product-input-bundles <product-input-bundles...>] --output <output> [--depfile <depfile>]
 
 Arguments to generate a product config.
 
@@ -359,6 +359,9 @@ __OPTIONS:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --config          the input product config with absolute paths.
+  --version         release version that this product config corresponds to.
+  --version-file    path to a file containing the release version that this
+                    product config matches.
   --repo            name of repository where this product is released.
   --repo-file       path to a file containing the repository information.
   --product-input-bundles
