@@ -16961,7 +16961,6 @@ __Subcommands__ | &nbsp;
 | [echo](#ffx_target_echo) | run echo test against the target
 | [fastboot](#ffx_target_fastboot) | Perform fastboot operations on a target device
 | [flash](#ffx_target_flash) | Flash an image to a target device
-| [get-ssh-address](#ffx_target_get-ssh-address) | Get the target's ssh address
 | [get-time](#ffx_target_get-time) | Returns the current time in the system monotonic clock.
 | [list](#ffx_target_list) | List all targets
 | [off](#ffx_target_off) | Powers off a target
@@ -17582,41 +17581,6 @@ The format for the `--oem-stage` parameter is a comma separated pair:
 '<OEM_COMMAND>,<FILE_TO_STAGE>'</pre>
 
 
-
-
-### get-ssh-address {#ffx_target_get-ssh-address}
-
-Get the target's ssh address
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx target get-ssh-address [-t <timeout>]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-| <nobr>-t, --timeout</nobr> | the timeout in seconds \[default = 1.0]
-
-
-
-
-
-
-__Notes__
-
-* <pre>Return the SSH address of the default target, which can be retrieved
-with `ffx target default get`.
-
-The command takes a <timeout> value in seconds with a default of `1.0`
-and overrides the value in the `target.interaction.timeout` key.</pre>
-
-
-__Errors__ | &nbsp;
------------ | ------
-| 1 | Timeout while getting ssh address
-| 2 | Unable to get ssh address from target
 
 
 ### get-time {#ffx_target_get-time}
