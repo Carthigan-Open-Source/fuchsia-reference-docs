@@ -353,13 +353,13 @@ Play a wav file directly to device hardware:
 
 __Notes__
 
-* <pre>Format parameters: Some commands take a --format=<format> argument for describing audio PCM format.
+* <pre>Format parameters: Some commands take a '--format <format>' argument for describing audio PCM format.
 The <format> argument has the pattern: <SampleRate>,<SampleType>,<Channels>
         SampleRate: Integer
         SampleType options: uint8, int16, int32, float32
         Channels: <uint>ch
 
-    example: --format=48000,float32,2ch</pre>
+    example: --format 48000,float32,2ch</pre>
 
 
 
