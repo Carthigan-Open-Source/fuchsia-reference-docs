@@ -611,6 +611,13 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
+        <tr id="RebootReason.ANDROID_CRITICAL_PROCESS_FAILURE">
+<td><h3 id="RebootReason.ANDROID_CRITICAL_PROCESS_FAILURE" class="add-link hide-from-toc">ANDROID_CRITICAL_PROCESS_FAILURE</h3></td>
+            <td><code>24</code></td>
+            <td><p>The device rebooted because one of Android critical processes failed.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
         <tr id="RebootReason.SYSTEM_UPDATE">
 <td><h3 id="RebootReason.SYSTEM_UPDATE" class="add-link hide-from-toc">SYSTEM_UPDATE</h3></td>
             <td><code>10</code></td>

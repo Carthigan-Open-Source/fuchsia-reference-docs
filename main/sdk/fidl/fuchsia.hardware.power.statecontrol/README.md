@@ -632,6 +632,13 @@ or similar interface, including within an automated test.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
+        <tr id="RebootReason2.ANDROID_CRITICAL_PROCESS_FAILURE">
+<td><h3 id="RebootReason2.ANDROID_CRITICAL_PROCESS_FAILURE" class="add-link hide-from-toc">ANDROID_CRITICAL_PROCESS_FAILURE</h3></td>
+            <td><code>15</code></td>
+            <td><p>A critical Android process failed.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 
