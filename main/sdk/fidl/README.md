@@ -706,6 +706,13 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.net.resources/index">fuchsia.net.resources</a></td>
+    <td> A library for common types used across netstack FIDL APIs, similar to
+ fuchsia.net, but specifically meant to house *resource* types, i.e. types
+ that contain handles to Zircon objects.
+</td>
+</tr>
+<tr>
     <td><a href="fuchsia.net.routes/index">fuchsia.net.routes</a></td>
     <td></td>
 </tr>

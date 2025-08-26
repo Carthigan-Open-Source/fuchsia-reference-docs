@@ -512,6 +512,9 @@ toc:
   - title: fuchsia.net.reachability
     path: /reference/fidl/fuchsia.net.reachability
     version_added: "8"
+  - title: fuchsia.net.resources
+    path: /reference/fidl/fuchsia.net.resources
+    version_added: "HEAD"
   - title: fuchsia.net.routes
     path: /reference/fidl/fuchsia.net.routes
     version_added: "7"
