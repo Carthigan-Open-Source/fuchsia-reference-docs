@@ -625,6 +625,13 @@ or similar interface, including within an automated test.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 </td>
         </tr>
+        <tr id="RebootReason2.ANDROID_RESCUE_PARTY">
+<td><h3 id="RebootReason2.ANDROID_RESCUE_PARTY" class="add-link hide-from-toc">ANDROID_RESCUE_PARTY</h3></td>
+            <td><code>14</code></td>
+            <td><p>Android called for the &quot;RescueParty&quot;.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 
