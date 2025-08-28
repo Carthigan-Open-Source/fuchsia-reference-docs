@@ -187,7 +187,7 @@ Arguments for performing a high-level product assembly operation.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx assembly product --product <product> --board-config <board-config> --outdir <outdir> --gendir <gendir> --input-bundles-dir <input-bundles-dir> [--package-validation <package-validation>] [--custom-kernel-aib <custom-kernel-aib>] [--custom-boot-shim-aib <custom-boot-shim-aib>] [--suppress-overrides-warning] [--developer-overrides <developer-overrides>] [--include-example-aib-for-tests <include-example-aib-for-tests>]
+Usage:  ffx assembly product --product <product> --board-config <board-config> --outdir <outdir> --gendir <gendir> --input-bundles-dir <input-bundles-dir> [--package-validation <package-validation>] [--custom-kernel-aib <custom-kernel-aib>] [--custom-boot-shim-aib <custom-boot-shim-aib>] [--suppress-overrides-warning] [--developer-overrides <developer-overrides>] [--include-example-aib-for-tests <include-example-aib-for-tests>] [--mode <mode>]
 
 ```
 
@@ -205,6 +205,7 @@ __Options__ | &nbsp;
 | <nobr>--suppress-overrides-warning</nobr> | whether to hide the warning that shows the overrides that are enabled. This can be helpful to disable for test assemblies.
 | <nobr>--developer-overrides</nobr> | path to a file specifying developer-level overrides for assembly.
 | <nobr>--include-example-aib-for-tests</nobr> | flag stating whether the example AIB should be included.
+| <nobr>--mode</nobr> | change the default mode assembly runs in to produce test images.
 
 
 
