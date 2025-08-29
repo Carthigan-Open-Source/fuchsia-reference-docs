@@ -124,7 +124,7 @@ Create the system images.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx assembly create-system --platform <platform> --image-assembly-config <image-assembly-config> --outdir <outdir> --gendir <gendir> [--include-account] [--base-package-name <base-package-name>]
+Usage:  ffx assembly create-system --platform <platform> --image-assembly-config <image-assembly-config> --outdir <outdir> --gendir <gendir> [--include-account] [--base-package-name <base-package-name>] [--mode <mode>]
 
 ```
 
@@ -137,6 +137,7 @@ __Options__ | &nbsp;
 | <nobr>--gendir</nobr> | the directory to write generated intermediate files to.
 | <nobr>--include-account</nobr> | whether to include an account partition in the FVMs.
 | <nobr>--base-package-name</nobr> | name to give the Base Package. this is useful if you must publish multiple base packages to the same TUF repository.
+| <nobr>--mode</nobr> | change the default mode assembly runs in to produce test images.
 
 
 
