@@ -8,6 +8,34 @@
 
 ## **PROTOCOLS**
 
+## BootController {#BootController}
+*Defined in [fuchsia.sys2/system_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/system_controller.fidl;l=18)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+### Notify {#BootController.Notify}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#BootController.Notify_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#BootController.Notify_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#BootController_Notify_Result'>BootController_Notify_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## ConfigOverride {#ConfigOverride}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=339)*
 <p>Manages structured configuration override values for components.</p>
@@ -1133,6 +1161,11 @@ is exited we expect the system will reboot.</p>
 
 
 ## **STRUCTS**
+
+### BootController_Notify_Response  {#BootController_Notify_Response data-text="BootController_Notify_Response"}
+*Defined in [fuchsia.sys2/system_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/system_controller.fidl;l=26)*
+
+&lt;EMPTY&gt;
 
 ### ConfigOverride_SetStructuredConfig_Response  {#ConfigOverride_SetStructuredConfig_Response data-text="ConfigOverride_SetStructuredConfig_Response"}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=349)*
@@ -2464,6 +2497,28 @@ including the collection name if the component is a child.</p>
 
 
 ## **UNIONS**
+
+### BootController_Notify_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BootController_Notify_Result data-text="BootController_Notify_Result"}
+*Defined in [fuchsia.sys2/system_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/system_controller.fidl;l=26)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="BootController_Notify_Result.response">
+<td><h3 id="BootController_Notify_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#BootController_Notify_Response'>BootController_Notify_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="BootController_Notify_Result.framework_err">
+<td><h3 id="BootController_Notify_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### ChildLocation [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ChildLocation data-text="ChildLocation"}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=223)*
