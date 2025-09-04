@@ -16,6 +16,7 @@ Command | Description
 [lint](../cmd/lint.md) | runs source linters on modified files
 [list-owners](../cmd/list-owners.md) | Finds the nearest OWNERS file corresponding to the provided path, or the
 [pending-commits](../cmd/pending-commits.md) | view commits not yet published to global integration
+[rustfmt](../cmd/rustfmt.md) | format Rust code
 [set-petal](../cmd/set-petal.md) | configure jiri to manage a specific petal
 [shush](../cmd/shush.md) | silence rust lints with allows or compiler suggested fixes
 [sync-from-stem](../cmd/sync-from-stem.md) | sync integration and deps to a state matching fuchsia.git state

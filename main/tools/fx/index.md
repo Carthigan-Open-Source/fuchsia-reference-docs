@@ -198,8 +198,12 @@ Command | Category | Description
 [run-zbi-test-remote](cmd/run-zbi-test-remote.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Remotely build a ZBI test, fetch and run it
 [rust-3p-outdated](cmd/rust-3p-outdated.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment under the lock
 [rust-3p-outdated](cmd/rust-3p-outdated.md) | [Diagnostic](diagnostic/README.md) | 
+[rustdoc](cmd/rustdoc.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment
 [rustdoc-link](cmd/rustdoc-link.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment
 [rustdoc-link](cmd/rustdoc-link.md) | [Documentation](documentation/README.md) | Link generated documentation for Rust code. Replaces `fx rustdoc`
+[rustdoc](cmd/rustdoc.md) | [Documentation](documentation/README.md) | generate documentation for Rust code
+[rustfmt](cmd/rustfmt.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment
+[rustfmt](cmd/rustfmt.md) | [Source tree](source_tree/README.md) | format Rust code
 [set-petal](cmd/set-petal.md) | [Source tree](source_tree/README.md) | configure jiri to manage a specific petal
 [set-relay](cmd/set-relay.md) | [Other](other/README.md) | Actuates the state of an external relay by writing a single byte to \|tty\|.
 [setup-go](cmd/setup-go.md) | [Other](other/README.md) | Set up the checkout for Go development.

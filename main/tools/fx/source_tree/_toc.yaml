@@ -27,6 +27,8 @@ toc:
   path: /reference/tools/fx/cmd/list-owners.md
 - title: "pending-commits"
   path: /reference/tools/fx/cmd/pending-commits.md
+- title: "rustfmt"
+  path: /reference/tools/fx/cmd/rustfmt.md
 - title: "set-petal"
   path: /reference/tools/fx/cmd/set-petal.md
 - title: "shush"
