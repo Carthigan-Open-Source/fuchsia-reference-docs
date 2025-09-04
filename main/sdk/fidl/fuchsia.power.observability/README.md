@@ -361,4 +361,28 @@ power topology.</p>
             <td><p>Timestamp in nanos for when a wake lease is satisfaction with power broker.</p>
 </td>
         </tr>
+        <tr id="WAKE_REASON_REPORT_TIME">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=202">WAKE_REASON_REPORT_TIME</a></td>
+                    <td><code>wake_reason_last_report_time_ns</code></td>
+                    <td><code>String</code></td>
+            <td><p>The boot timestamp in nanoseconds at which the wake reason report was
+generated.</p>
+</td>
+        </tr>
+        <tr id="WAKE_REASON_WAKE_SOURCES_COUNT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=206">WAKE_REASON_WAKE_SOURCES_COUNT</a></td>
+                    <td><code>wake_reason_last_wake_sources_count</code></td>
+                    <td><code>String</code></td>
+            <td><p>The last reported number of potential wake sources for the last successful
+wake.</p>
+</td>
+        </tr>
+        <tr id="WAKE_REASON_WAKE_SOURCES_UNREPORTED_COUNT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=210">WAKE_REASON_WAKE_SOURCES_UNREPORTED_COUNT</a></td>
+                    <td><code>wake_reason_last_wake_sources_unreported_count</code></td>
+                    <td><code>String</code></td>
+            <td><p>The last number of UNreported potential wake sources for the last successful
+wake.</p>
+</td>
+        </tr>
 </table>
