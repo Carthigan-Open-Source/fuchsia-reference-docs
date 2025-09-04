@@ -42,9 +42,7 @@ Command | Description
 [roll-compiler](../cmd/roll-compiler.md) | 
 [run-boot-test.py](../cmd/run-boot-test.py.md) | 
 [rust-3p-outdated](../cmd/rust-3p-outdated.md) | Runs a Rust helper script inside the fx environment under the lock
-[rustdoc](../cmd/rustdoc.md) | Runs a Rust helper script inside the fx environment
 [rustdoc-link](../cmd/rustdoc-link.md) | Runs a Rust helper script inside the fx environment
-[rustfmt](../cmd/rustfmt.md) | Runs a Rust helper script inside the fx environment
 [set-relay](../cmd/set-relay.md) | Actuates the state of an external relay by writing a single byte to \|tty\|.
 [setup-go](../cmd/setup-go.md) | Set up the checkout for Go development.
 [setup-usb-ethernet](../cmd/setup-usb-ethernet.md) | Setup udev rules for USB CDC ethernet
