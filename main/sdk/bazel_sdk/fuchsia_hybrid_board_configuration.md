@@ -13,4 +13,5 @@ Combine in-tree board input bundles with a board from out-of-tree for hybrid ass
 | board_configuration | Prebuilt board config | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | replacement_board_input_bundles | In-tree board containing input bundles to replace those in `board_configuration` | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | replacement_board_input_bundle_sets | Board input bundle sets to replace inside the board | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
+| replacement_devicetree | Devicetree binary (.dtb) file | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 
