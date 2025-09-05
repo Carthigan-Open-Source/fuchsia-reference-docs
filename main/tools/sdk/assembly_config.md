@@ -269,7 +269,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_config generate hybrid-board --config <config> --output <output> [--replace-bibs-from-board <replace-bibs-from-board>] [--replace-bib-sets <replace-bib-sets...>] [--replace-partitions-config <replace-partitions-config>] [--depfile <depfile>]
+Usage: assembly_config generate hybrid-board --config <config> --output <output> [--replace-bibs-from-board <replace-bibs-from-board>] [--replace-bib-sets <replace-bib-sets...>] [--replace-partitions-config <replace-partitions-config>] [--replace-devicetree <replace-devicetree>] [--depfile <depfile>]
 
 Arguments to generate a hybrid board config.
 
@@ -288,6 +288,8 @@ __OPTIONS:__
                     `config`.
   --replace-partitions-config
                     a partitions config to insert into `config`.
+  --replace-devicetree
+                    a new devicetree to add to the board.
   --depfile         a depfile to write.
   --help            display usage information
 
