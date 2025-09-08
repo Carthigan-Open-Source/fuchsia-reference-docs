@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Suspender {#Suspender}
-*Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=44)*
+*Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=45)*
 
 
 ### GetSuspendStates {#Suspender.GetSuspendStates}
@@ -123,7 +123,7 @@ suspend state.</p>
 ### SuspenderSuspendRequest  {#SuspenderSuspendRequest data-text="SuspenderSuspendRequest"}
 
 
-*Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=63)*
+*Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=64)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -144,7 +144,7 @@ ZX_ERR_INVALID_ARGS if this field is unset.</p>
 ### Suspender_GetSuspendStates_Response  {#Suspender_GetSuspendStates_Response data-text="Suspender_GetSuspendStates_Response"}
 
 
-*Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=53)*
+*Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=54)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -161,7 +161,7 @@ ZX_ERR_INVALID_ARGS if this field is unset.</p>
 ### Suspender_Suspend_Response  {#Suspender_Suspend_Response data-text="Suspender_Suspend_Response"}
 
 
-*Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=69)*
+*Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=70)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -242,7 +242,8 @@ a wake vector that is <em>not</em> backed by a hardware interrupt.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If set, we reported fewer than the actual number of wake vectors.</p>
+            <td><p>If set to true, we reported fewer than the actual number of wake
+vectors.</p>
 </td>
         </tr>
 </table>
@@ -251,7 +252,7 @@ a wake vector that is <em>not</em> backed by a hardware interrupt.</p>
 ## **UNIONS**
 
 ### Suspender_GetSuspendStates_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Suspender_GetSuspendStates_Result data-text="Suspender_GetSuspendStates_Result"}
-*Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=53)*
+*Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=54)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Suspender_GetSuspendStates_Result.response">
@@ -281,7 +282,7 @@ a wake vector that is <em>not</em> backed by a hardware interrupt.</p>
 </table>
 
 ### Suspender_Suspend_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Suspender_Suspend_Result data-text="Suspender_Suspend_Result"}
-*Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=69)*
+*Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=70)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Suspender_Suspend_Result.response">
@@ -331,11 +332,11 @@ a wake vector that is <em>not</em> backed by a hardware interrupt.</p>
 
 ### SuspendService {#SuspendService data-text="SuspendService"}
 
-*Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=85)*
+*Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=86)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="suspender">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=86">suspender</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=87">suspender</a></td>
             <td>
                 <code>fuchsia.hardware.power.suspend/Suspender</code>
             </td>
