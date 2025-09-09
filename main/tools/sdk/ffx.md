@@ -5508,6 +5508,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [start](#ffx_monitor_start) | Start the monitor server
+| [status](#ffx_monitor_status) | Check the statuses
 | [stop](#ffx_monitor_stop) | Stop the monitor server
 
 
@@ -5528,14 +5529,36 @@ Start the monitor server
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx monitor start [-p <port>]
+Usage:  ffx monitor start
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>-p, --port</nobr> | the port to listen on
+
+
+
+
+
+
+
+
+
+
+### status {#ffx_monitor_status}
+
+Check the statuses
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx monitor status
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
 
 
 
