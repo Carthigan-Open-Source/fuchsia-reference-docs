@@ -5529,13 +5529,17 @@ Start the monitor server
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx monitor start
+Usage:  ffx monitor start [--nodename <nodename>] [--no-probe] [--no-mdns] [--no-usb]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+| <nobr>--nodename</nobr> | specify the device nodename ffx going to monitor
+| <nobr>--no-probe</nobr> | do not connect to targets (local discovery only)
+| <nobr>--no-mdns</nobr> | do not do mDNS discovery (local discovery only)
+| <nobr>--no-usb</nobr> | do not do USB discovery (local discovery only)
 
 
 
