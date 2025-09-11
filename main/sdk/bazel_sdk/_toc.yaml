@@ -83,8 +83,6 @@ toc:
       path: /reference/bazel_sdk/fuchsia_licenses_collection.md
     - title: fuchsia_licenses_notice
       path: /reference/bazel_sdk/fuchsia_licenses_notice.md
-    - title: fuchsia_licenses_preprocess
-      path: /reference/bazel_sdk/fuchsia_licenses_preprocess.md
     - title: fuchsia_licenses_review
       path: /reference/bazel_sdk/fuchsia_licenses_review.md
     - title: fuchsia_licenses_spdx
