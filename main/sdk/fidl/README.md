@@ -335,6 +335,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.inlineencryption/index">fuchsia.hardware.inlineencryption</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.interconnect/index">fuchsia.hardware.interconnect</a></td>
     <td></td>
 </tr>

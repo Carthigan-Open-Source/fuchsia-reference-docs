@@ -248,6 +248,9 @@ toc:
   - title: fuchsia.hardware.i2cimpl
     path: /reference/fidl/fuchsia.hardware.i2cimpl
     version_added: "HEAD"
+  - title: fuchsia.hardware.inlineencryption
+    path: /reference/fidl/fuchsia.hardware.inlineencryption
+    version_added: "HEAD"
   - title: fuchsia.hardware.interconnect
     path: /reference/fidl/fuchsia.hardware.interconnect
     version_added: "HEAD"
