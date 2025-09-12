@@ -66,6 +66,33 @@ receives ownership of the handle.</p>
         </tr>
 </table>
 
+### GetCqhciMmio {#Device.GetCqhciMmio}
+
+<p>Mmio size minus offset must be at least 260 bytes as per the CQHCI specification.
+Returns</p>
+<ul>
+<li>ZX_ERR_NOT_SUPPORTED if the device does not support CQHCI</li>
+</ul>
+
+
+
+#### Request {#Device.GetCqhciMmio_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Device.GetCqhciMmio_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetCqhciMmio_Result'>Device_GetCqhciMmio_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetInterrupt {#Device.GetInterrupt}
 
 
@@ -84,29 +111,6 @@ receives ownership of the handle.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Device_GetInterrupt_Result'>Device_GetInterrupt_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetMmio {#Device.GetMmio}
-
-<p>Mmio size minus offset must be at least 512 bytes as per the SDHCI specification.</p>
-
-
-
-#### Request {#Device.GetMmio_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Device.GetMmio_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#Device_GetMmio_Result'>Device_GetMmio_Result</a></code>
             </td>
         </tr>
 </table>
@@ -136,6 +140,29 @@ receives ownership of the handle.</p>
             <td><code>dma_boundary_alignment</code></td>
             <td>
                 <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+### GetSdhciMmio {#Device.GetSdhciMmio}
+
+<p>Mmio size minus offset must be at least 512 bytes as per the SDHCI specification.</p>
+
+
+
+#### Request {#Device.GetSdhciMmio_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Device.GetSdhciMmio_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetSdhciMmio_Result'>Device_GetSdhciMmio_Result</a></code>
             </td>
         </tr>
 </table>
@@ -223,7 +250,7 @@ receive the tuning pattern from the device.</p>
 ## **STRUCTS**
 
 ### Device_GetBti_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetBti_Response data-text="Device_GetBti_Response"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=72)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=80)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -231,6 +258,29 @@ receive the tuning pattern from the device.</p>
             <td><code>bti</code></td>
             <td>
                 <code>handle&lt;bti&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Device_GetCqhciMmio_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetCqhciMmio_Response data-text="Device_GetCqhciMmio_Response"}
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=71)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Device_GetCqhciMmio_Response.mmio">
+            <td><code>mmio</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="Device_GetCqhciMmio_Response.offset">
+            <td><code>offset</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Off'>Off</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -252,12 +302,12 @@ receive the tuning pattern from the device.</p>
         </tr>
 </table>
 
-### Device_GetMmio_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetMmio_Response data-text="Device_GetMmio_Response"}
+### Device_GetSdhciMmio_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetSdhciMmio_Response data-text="Device_GetSdhciMmio_Response"}
 *Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=63)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Device_GetMmio_Response.mmio">
+        <tr id="Device_GetSdhciMmio_Response.mmio">
             <td><code>mmio</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -265,7 +315,7 @@ receive the tuning pattern from the device.</p>
             <td></td>
             <td>No default</td>
         </tr>
-        <tr id="Device_GetMmio_Response.offset">
+        <tr id="Device_GetSdhciMmio_Response.offset">
             <td><code>offset</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Off'>Off</a></code>
@@ -276,12 +326,12 @@ receive the tuning pattern from the device.</p>
 </table>
 
 ### Device_VendorConfigureBus_Response  {#Device_VendorConfigureBus_Response data-text="Device_VendorConfigureBus_Response"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=104)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=112)*
 
 &lt;EMPTY&gt;
 
 ### Device_VendorPerformTuning_Response  {#Device_VendorPerformTuning_Response data-text="Device_VendorPerformTuning_Response"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=110)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=118)*
 
 &lt;EMPTY&gt;
 
@@ -291,7 +341,7 @@ receive the tuning pattern from the device.</p>
 ## **UNIONS**
 
 ### DeviceVendorConfigureBusRequest [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DeviceVendorConfigureBusRequest data-text="DeviceVendorConfigureBusRequest"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=91)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=99)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DeviceVendorConfigureBusRequest.voltage">
@@ -335,7 +385,7 @@ before returning.</p>
 </table>
 
 ### Device_GetBti_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetBti_Result data-text="Device_GetBti_Result"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=72)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=80)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetBti_Result.response">
@@ -348,6 +398,28 @@ before returning.</p>
         </tr>
         <tr id="Device_GetBti_Result.err">
 <td><h3 id="Device_GetBti_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Device_GetCqhciMmio_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetCqhciMmio_Result data-text="Device_GetCqhciMmio_Result"}
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=71)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_GetCqhciMmio_Result.response">
+<td><h3 id="Device_GetCqhciMmio_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetCqhciMmio_Response'>Device_GetCqhciMmio_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_GetCqhciMmio_Result.err">
+<td><h3 id="Device_GetCqhciMmio_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
@@ -378,20 +450,20 @@ before returning.</p>
         </tr>
 </table>
 
-### Device_GetMmio_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetMmio_Result data-text="Device_GetMmio_Result"}
+### Device_GetSdhciMmio_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetSdhciMmio_Result data-text="Device_GetSdhciMmio_Result"}
 *Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=63)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Device_GetMmio_Result.response">
-<td><h3 id="Device_GetMmio_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="Device_GetSdhciMmio_Result.response">
+<td><h3 id="Device_GetSdhciMmio_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Device_GetMmio_Response'>Device_GetMmio_Response</a></code>
+                <code><a class='link' href='#Device_GetSdhciMmio_Response'>Device_GetSdhciMmio_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Device_GetMmio_Result.err">
-<td><h3 id="Device_GetMmio_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="Device_GetSdhciMmio_Result.err">
+<td><h3 id="Device_GetSdhciMmio_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
@@ -401,7 +473,7 @@ before returning.</p>
 </table>
 
 ### Device_VendorConfigureBus_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_VendorConfigureBus_Result data-text="Device_VendorConfigureBus_Result"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=104)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=112)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_VendorConfigureBus_Result.response">
@@ -423,7 +495,7 @@ before returning.</p>
 </table>
 
 ### Device_VendorPerformTuning_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_VendorPerformTuning_Result data-text="Device_VendorPerformTuning_Result"}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=110)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=118)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_VendorPerformTuning_Result.response">
@@ -553,11 +625,11 @@ set, the SDHCI will handle the operation as per the specification.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=113)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=121)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=114">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdhci/sdhci.fidl;l=122">device</a></td>
             <td>
                 <code>fuchsia.hardware.sdhci/Device</code>
             </td>
