@@ -2922,7 +2922,7 @@ strategy.</p>
 ### UseConfiguration  {#UseConfiguration data-text="UseConfiguration"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=225)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=235)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 <table>
@@ -3008,7 +3008,7 @@ dictionary.</p>
 ### UseDirectory  {#UseDirectory data-text="UseDirectory"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=109)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=119)*
 <p>Declares a directory used by a component, which was offered to it.</p>
 
 <table>
@@ -3108,7 +3108,7 @@ dictionary.</p>
 ### UseEventStream  {#UseEventStream data-text="UseEventStream"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=175)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=185)*
 <p>Declares an EventStream used by a component.</p>
 
 <table>
@@ -3261,12 +3261,26 @@ dictionary.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
+        <tr id="UseProtocol.numbered_handle">
+<td><h3 id="UseProtocol.numbered_handle" class="add-link hide-from-toc">7</h3></td>
+            <td><code>numbered_handle</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>(Optional) A processargs ordinal (zircon/processargs.h) by which a channel to this protocol
+will be delivered to the component's processargs.</p>
+<p>Must be a valid processargs ordinal defined in <code>zircon/processargs.h</code>.</p>
+<p>If this is set, we still require <code>target_path</code> to also be set, although we could relax this
+restriction in the future.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### UseRunner  {#UseRunner data-text="UseRunner"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=208)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=218)*
 <p>Declares runner used by a component.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -3392,7 +3406,7 @@ dictionary.</p>
 ### UseStorage  {#UseStorage data-text="UseStorage"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=156)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=166)*
 <p>Declares storage used by a component, which was offered to it.</p>
 
 <table>
