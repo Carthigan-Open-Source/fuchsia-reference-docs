@@ -5515,7 +5515,7 @@ __Subcommands__ | &nbsp;
 __Examples__
 
 
-<pre>ffx monitor start --port 8080</pre>
+<pre>ffx monitor start</pre>
 
 
 
