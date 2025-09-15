@@ -698,6 +698,11 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.net.matchers/index">fuchsia.net.matchers</a></td>
+    <td> A collection of fundamental matchers for network objects.
+</td>
+</tr>
+<tr>
     <td><a href="fuchsia.net.mdns/index">fuchsia.net.mdns</a></td>
     <td></td>
 </tr>

@@ -457,31 +457,6 @@ system.</p>
 
 &lt;EMPTY&gt;
 
-### Between  {#Between data-text="Between"}
-*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=51)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Between.start">
-            <td><code>start</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>start of the range, inclusive.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="Between.end">
-            <td><code>end</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>end of the range, inclusive.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Empty  {#Empty data-text="Empty"}
 *Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=26)*
 <p>A placeholder for empty values.</p>
@@ -591,31 +566,6 @@ matches the packet.</p>
 *Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=170)*
 
 &lt;EMPTY&gt;
-
-### Marked  {#Marked data-text="Marked"}
-*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=47)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Marked.mask">
-            <td><code>mask</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Mask to apply before comparing to the range in <code>between</code>.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="Marked.between">
-            <td><code>between</code></td>
-            <td>
-                <code><a class='link' href='#Between'>Between</a></code>
-            </td>
-            <td><p>The mark is between the given range.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### RouteTargetV4  {#RouteTargetV4 data-text="RouteTargetV4"}
 *Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=26)*
@@ -802,16 +752,6 @@ meaningful in the context of a requested destination.</p>
         </tr>
 </table>
 
-### Unbound  {#Unbound data-text="Unbound"}
-*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=69)*
-
-&lt;EMPTY&gt;
-
-### Unmarked  {#Unmarked data-text="Unmarked"}
-*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=46)*
-
-&lt;EMPTY&gt;
-
 ### Unreachable  {#Unreachable data-text="Unreachable"}
 *Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=39)*
 
@@ -854,7 +794,7 @@ Type: <code>uint32</code>
 ### BaseMatcher  {#BaseMatcher data-text="BaseMatcher"}
 
 
-*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=78)*
+*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=47)*
 <p>The common matcher that can be matched to both IPv4 and IPv6 packets.</p>
 <p>A matcher matches a packet if all of the present fields match the
 corresponding properties.</p>
@@ -875,16 +815,16 @@ corresponding properties.</p>
 <td><h3 id="BaseMatcher.bound_device" class="add-link hide-from-toc">2</h3></td>
             <td><code>bound_device</code></td>
             <td>
-                <code><a class='link' href='#InterfaceMatcher'>InterfaceMatcher</a></code>
+                <code><a class='link' href='../fuchsia.net.matchers/'>fuchsia.net.matchers</a>/<a class='link' href='../fuchsia.net.matchers/#BoundInterface'>BoundInterface</a></code>
             </td>
-            <td><p>Matches the packet iff the packet is sent with <code>SO_BINDTODEVICE</code>.</p>
+            <td><p>Matches on the originating interface of the outgoing packet.</p>
 </td>
         </tr>
         <tr id="BaseMatcher.mark_1">
 <td><h3 id="BaseMatcher.mark_1" class="add-link hide-from-toc">3</h3></td>
             <td><code>mark_1</code></td>
             <td>
-                <code><a class='link' href='#MarkMatcher'>MarkMatcher</a></code>
+                <code><a class='link' href='../fuchsia.net.matchers/'>fuchsia.net.matchers</a>/<a class='link' href='../fuchsia.net.matchers/#Mark'>Mark</a></code>
             </td>
             <td><p>Matches the MARK_1 domain.</p>
 </td>
@@ -893,7 +833,7 @@ corresponding properties.</p>
 <td><h3 id="BaseMatcher.mark_2" class="add-link hide-from-toc">4</h3></td>
             <td><code>mark_2</code></td>
             <td>
-                <code><a class='link' href='#MarkMatcher'>MarkMatcher</a></code>
+                <code><a class='link' href='../fuchsia.net.matchers/'>fuchsia.net.matchers</a>/<a class='link' href='../fuchsia.net.matchers/#Mark'>Mark</a></code>
             </td>
             <td><p>Matches for the MARK_2 domain.</p>
 </td>
@@ -1338,59 +1278,6 @@ received.</p>
             </td>
             <td><p>A route that was removed while watching.</p>
 </td>
-        </tr>
-</table>
-
-### InterfaceMatcher [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InterfaceMatcher data-text="InterfaceMatcher"}
-*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=62)*
-<p>Matches on the originating interface of the outgoing packet.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="InterfaceMatcher.device_name">
-<td><h3 id="InterfaceMatcher.device_name" class="add-link hide-from-toc">1</h3></td>
-            <td><code>device_name</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#Name'>Name</a></code>
-            </td>
-            <td><p>Matches the device iff the names match.</p>
-<p>The name is not a pattern or regex, it needs to be an exact match for
-the rule to be chosen.</p>
-</td>
-        </tr>
-        <tr id="InterfaceMatcher.unbound">
-<td><h3 id="InterfaceMatcher.unbound" class="add-link hide-from-toc">2</h3></td>
-            <td><code>unbound</code></td>
-            <td>
-                <code><a class='link' href='#Unbound'>Unbound</a></code>
-            </td>
-            <td><p>Matches iff the outgoing traffic is not bound to a device.</p>
-</td>
-        </tr>
-</table>
-
-### MarkMatcher [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MarkMatcher data-text="MarkMatcher"}
-*Defined in [fuchsia.net.routes/rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/rules.fidl;l=44)*
-<p>Matches the mark value of a packet.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="MarkMatcher.unmarked">
-<td><h3 id="MarkMatcher.unmarked" class="add-link hide-from-toc">1</h3></td>
-            <td><code>unmarked</code></td>
-            <td>
-                <code><a class='link' href='#Unmarked'>Unmarked</a></code>
-            </td>
-            <td><p>This mark domain does not have a mark.</p>
-</td>
-        </tr>
-        <tr id="MarkMatcher.marked">
-<td><h3 id="MarkMatcher.marked" class="add-link hide-from-toc">2</h3></td>
-            <td><code>marked</code></td>
-            <td>
-                <code><a class='link' href='#Marked'>Marked</a></code>
-            </td>
-            <td></td>
         </tr>
 </table>
 

@@ -506,6 +506,9 @@ toc:
   - title: fuchsia.net.interfaces
     path: /reference/fidl/fuchsia.net.interfaces
     version_added: "7"
+  - title: fuchsia.net.matchers
+    path: /reference/fidl/fuchsia.net.matchers
+    version_added: "HEAD"
   - title: fuchsia.net.mdns
     path: /reference/fidl/fuchsia.net.mdns
     version_added: "7"
