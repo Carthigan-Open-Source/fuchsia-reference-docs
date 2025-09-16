@@ -19,7 +19,7 @@ Platform configuration options for the UI area.
         <tr id="viewing_distance">
             <td><code>viewing_distance</code></td>
             <td><code><a class='link' href="../ViewingDistance">ViewingDistance</code></td>
-            <td></td>
+            <td>The expected viewing distance for the display.</td>
             <td></td>
         </tr>
         <tr id="supported_input_devices">
@@ -70,22 +70,40 @@ Platform configuration options for the UI area.
             <td>Whether UI should be enabled on the product.</td>
             <td></td>
         </tr>
+        <tr id="enable_touch_baton_passing">
+            <td><code>enable_touch_baton_passing</code></td>
+            <td><code>bool</code></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr id="enable_mouse_baton_passing">
+            <td><code>enable_mouse_baton_passing</code></td>
+            <td><code>bool</code></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr id="enable_button_baton_passing">
+            <td><code>enable_button_baton_passing</code></td>
+            <td><code>bool</code></td>
+            <td>Enables baton passing in different input drivers.</td>
+            <td></td>
+        </tr>
         <tr id="display_rotation">
             <td><code>display_rotation</code></td>
             <td><code>uint64</code></td>
-            <td></td>
+            <td>The rotation of the display, counter-clockwise, in 90-degree increments.</td>
             <td></td>
         </tr>
         <tr id="display_pixel_density">
             <td><code>display_pixel_density</code></td>
             <td><code>string</code></td>
-            <td></td>
+            <td>The density of the display, in pixels per mm.</td>
             <td></td>
         </tr>
         <tr id="display_mode">
             <td><code>display_mode</code></td>
             <td><code><a class='link' href="../DisplayModeConfig">DisplayModeConfig</code></td>
-            <td></td>
+            <td>The constraints on the display mode</td>
             <td></td>
         </tr>
         <tr id="display_composition">
@@ -103,7 +121,7 @@ Platform configuration options for the UI area.
         <tr id="attach_a11y_view">
             <td><code>attach_a11y_view</code></td>
             <td><code>bool</code></td>
-            <td></td>
+            <td>Attaches a11y view in SceneManager</td>
             <td>true</td>
         </tr>
 </table>
