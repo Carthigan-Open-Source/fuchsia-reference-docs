@@ -11,7 +11,7 @@
 ## **STRUCTS**
 
 ### Address  {#Address data-text="Address"}
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=37)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=33)*
 <p>A matcher for IP addresses.</p>
 
 <table>
@@ -38,7 +38,7 @@ vice versa).</p>
 </table>
 
 ### AddressRange  {#AddressRange data-text="AddressRange"}
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=48)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=44)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -63,7 +63,7 @@ vice versa).</p>
 </table>
 
 ### Between  {#Between data-text="Between"}
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=111)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=107)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -88,13 +88,13 @@ vice versa).</p>
 </table>
 
 ### Empty  {#Empty data-text="Empty"}
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=134)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=130)*
 <p>An empty type for use in unions.</p>
 
 &lt;EMPTY&gt;
 
 ### Marked  {#Marked data-text="Marked"}
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=107)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=103)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -130,7 +130,7 @@ inequality.</p>
 </table>
 
 ### Port  {#Port data-text="Port"}
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=64)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=60)*
 <p>A matcher for transport-layer port numbers.</p>
 <p><code>start</code> must &lt;= <code>end</code>.</p>
 
@@ -166,7 +166,7 @@ inequality.</p>
 </table>
 
 ### SocketCookie  {#SocketCookie data-text="SocketCookie"}
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=126)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=122)*
 <p>A matcher for a socket's cookie.</p>
 
 <table>
@@ -192,12 +192,12 @@ inequality.</p>
 </table>
 
 ### Unbound  {#Unbound data-text="Unbound"}
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=31)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=29)*
 
 &lt;EMPTY&gt;
 
 ### Unmarked  {#Unmarked data-text="Unmarked"}
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=106)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=102)*
 
 &lt;EMPTY&gt;
 
@@ -208,7 +208,7 @@ inequality.</p>
 ### IcmpPacket  {#IcmpPacket data-text="IcmpPacket"}
 
 
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=90)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=86)*
 <p>A matcher for ICMPv4 packets.</p>
 
 <table>
@@ -218,7 +218,7 @@ inequality.</p>
 ### Icmpv6Packet  {#Icmpv6Packet data-text="Icmpv6Packet"}
 
 
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=93)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=89)*
 <p>A matcher for ICMPv6 packets.</p>
 
 <table>
@@ -228,7 +228,7 @@ inequality.</p>
 ### TcpPacket  {#TcpPacket data-text="TcpPacket"}
 
 
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=74)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=70)*
 <p>A matcher for TCP packets.</p>
 
 <table>
@@ -256,7 +256,7 @@ inequality.</p>
 ### UdpPacket  {#UdpPacket data-text="UdpPacket"}
 
 
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=82)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=78)*
 <p>A matcher for UDP packets.</p>
 
 <table>
@@ -285,7 +285,7 @@ inequality.</p>
 ## **UNIONS**
 
 ### AddressMatcherType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AddressMatcherType data-text="AddressMatcherType"}
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=38)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=34)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="AddressMatcherType.subnet">
@@ -319,15 +319,14 @@ big-endian representation of the IP address.)</p>
 has not been called).</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="BoundInterface.device_name">
-<td><h3 id="BoundInterface.device_name" class="add-link hide-from-toc">1</h3></td>
-            <td><code>device_name</code></td>
+        <tr id="BoundInterface.bound">
+<td><h3 id="BoundInterface.bound" class="add-link hide-from-toc">1</h3></td>
+            <td><code>bound</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#Name'>Name</a></code>
+                <code><a class='link' href='#Interface'>Interface</a></code>
             </td>
-            <td><p>Matches the device iff the names match.</p>
-<p>The name is not a pattern or regex, it needs to be an exact match for
-the rule to be chosen.</p>
+            <td><p>Matches iff the socket is bound to a matching interface (see
+<a class='link' href='#Interface'>Interface</a> for matching criteria).</p>
 </td>
         </tr>
         <tr id="BoundInterface.unbound">
@@ -376,7 +375,7 @@ the rule to be chosen.</p>
 </table>
 
 ### Mark [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Mark data-text="Mark"}
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=104)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=100)*
 <p>Matches the mark value of a packet or socket.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -400,7 +399,7 @@ the rule to be chosen.</p>
 </table>
 
 ### PacketTransportProtocol [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PacketTransportProtocol data-text="PacketTransportProtocol"}
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=96)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=92)*
 <p>A matcher for transport-layer information in packets.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -439,7 +438,7 @@ the rule to be chosen.</p>
 </table>
 
 ### SocketTransportProtocol [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SocketTransportProtocol data-text="SocketTransportProtocol"}
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=185)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=181)*
 <p>A matcher for transport-layer fields of a socket.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -464,7 +463,7 @@ the rule to be chosen.</p>
 </table>
 
 ### TcpSocket [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TcpSocket data-text="TcpSocket"}
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=137)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=133)*
 <p>A matcher for TCP sockets.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -510,7 +509,7 @@ fuchsia.net.tcp.States.</p>
 </table>
 
 ### UdpSocket [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UdpSocket data-text="UdpSocket"}
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=165)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=161)*
 <p>A matcher for UDP sockets.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -559,7 +558,7 @@ fuchsia.net.tcp.States.</p>
 ### TcpState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TcpState data-text="TcpState"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=149)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=145)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -623,7 +622,7 @@ Type: <code>uint32</code>
 ### UdpState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UdpState data-text="UdpState"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=176)*
+*Defined in [fuchsia.net.matchers/matchers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.matchers/matchers.fidl;l=172)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
