@@ -16608,6 +16608,7 @@ __Subcommands__ | &nbsp;
 | [bootloader](#ffx_target_bootloader) | Communicates with the bootloader
 | [clear-preferred-ssh-address](#ffx_target_clear-preferred-ssh-address) | Clears a previously configured SSH address
 | [default](#ffx_target_default) | View the default target
+| [discover](#ffx_target_discover) | Discovers targets
 | [echo](#ffx_target_echo) | run echo test against the target
 | [fastboot](#ffx_target_fastboot) | Perform fastboot operations on a target device
 | [flash](#ffx_target_flash) | Flash an image to a target device
@@ -16934,6 +16935,36 @@ __Notes__
 * <pre>Returns the effective default configured target from configuration,
 $FUCHSIA_NODENAME, and $FUCHSIA_DEVICE_ADDR.
 Returns an empty string if no default is configured.</pre>
+
+
+
+
+### discover {#ffx_target_discover}
+
+Discovers targets
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target discover [-f] [-q] [-t <time>] [--stop]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-f, --foreground</nobr> | run in the foreground
+| <nobr>-q, --quiet</nobr> | do not write to stdout
+| <nobr>-t, --time</nobr> | time in seconds between updates (default: 60). 0 to run once (only valid in foreground)
+| <nobr>--stop</nobr> | stop the discover process (whether in foreground or background)
+
+
+
+
+
+
+__Notes__
+
+* <pre>Discovers targets, storing them in the discovery cache. By default, runs as a background process.</pre>
 
 
 
