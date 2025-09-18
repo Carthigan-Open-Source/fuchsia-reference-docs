@@ -84,7 +84,7 @@ Configuration options for the Bluetooth HFP Audio Gateway component ('bt-hfp-aud
 </tr>
 <tr>
     <td><a href="/reference/assembly/AvrcpConfig">AvrcpConfig</a></td>
-    <td>no description</td>
+    <td>Configuration options for Bluetooth media info and controls (bt-avrcp).</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/BatteryConfig">BatteryConfig</a></td>

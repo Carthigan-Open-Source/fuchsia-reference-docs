@@ -1,6 +1,6 @@
 # AvrcpConfig
 
-no description
+Configuration options for Bluetooth media info and controls (bt-avrcp).
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
