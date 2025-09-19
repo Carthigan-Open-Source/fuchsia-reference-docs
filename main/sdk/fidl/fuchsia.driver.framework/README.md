@@ -1405,6 +1405,17 @@ driver framework to discern additional information about this node.</p>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
+        <tr id="DriverStartArgs.vmar">
+<td><h3 id="DriverStartArgs.vmar" class="add-link hide-from-toc">13</h3></td>
+            <td><code>vmar</code></td>
+            <td>
+                <code>handle&lt;vmar&gt;</code>
+            </td>
+            <td><p>Root VMAR the driver is mapped into. All child mappings should be placed into this VMAR
+if they want to have the same scheduler profile applied to them.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### NodeAddArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodeAddArgs data-text="NodeAddArgs"}
