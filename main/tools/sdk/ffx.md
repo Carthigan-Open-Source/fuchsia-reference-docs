@@ -13076,7 +13076,7 @@ Construct a product bundle using a platform, product config, and board config.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product-bundle create [--platform <platform>] [--product-config <product-config>] [--board-config <board-config>] [--output-name <output-name>] [--output-version <output-version>] [--tuf-keys <tuf-keys>] [--stage] [--out <out>] [product_config_board_config_combo]
+Usage:  ffx product-bundle create [--platform <platform>] [--product-config <product-config>] [--board-config <board-config>] [--output-name <output-name>] [--output-version <output-version>] [--tuf-keys <tuf-keys>] [--stage] [--out <out>] [--auth <auth>] [product_config_board_config_combo]
 
 ```
 
@@ -13091,6 +13091,7 @@ __Options__ | &nbsp;
 | <nobr>--tuf-keys</nobr> | the tuf keys to use.
 | <nobr>--stage</nobr> | prepare the assembly inputs, but do not run assembly yet.
 | <nobr>--out</nobr> | the location to write the product bundle to.
+| <nobr>--auth</nobr> | authentication method to use.
 
 
 
@@ -13111,6 +13112,14 @@ ffx product-bundle create \
     --platform 29.20250826.6.1 \
     --product-config minimal \
     --board-config cipd://fuchsia/assembly/boards/arm64@29.20250826.6.1
+    </pre>
+
+
+<pre>// Create a minimal.vim3 product bundle using a board config from MOS.
+ffx product-bundle create \
+    --platform 29.20250826.6.1 \
+    --product-config minimal \
+    --board-config mos://fuchsia/boards/vim3@29.20250916.6.1
     </pre>
 
 
