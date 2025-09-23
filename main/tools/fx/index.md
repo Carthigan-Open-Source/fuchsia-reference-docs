@@ -83,6 +83,7 @@ Command | Category | Description
 [rbe](cmd/rbe.md) | [Build](build/README.md) | check remote build configuration
 [reboot](cmd/reboot.md) | [Device management](device_management/README.md) | reboot a target fuchsia system
 [repro](cmd/repro.md) | [Build](build/README.md) | Locally replicate the result of infra builds and tests
+[resultstore](cmd/resultstore.md) | [Build](build/README.md) | Manage build ResultStore configuration.  ResultStore is a service
 [rfc](cmd/rfc.md) | [Source tree](source_tree/README.md) | Scaffold new RFCs
 [run-host-tests](cmd/run-host-tests.md) | [Test](test/README.md) | DEPRECATED! build and run tests on host
 [run-in-build-dir](cmd/run-in-build-dir.md) | [Build](build/README.md) | Run the given command at the root of the current build directory
