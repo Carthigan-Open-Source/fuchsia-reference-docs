@@ -37,6 +37,8 @@ toc:
   path: "/reference/tools/sdk/gen-android-starnix-container.md"
 - title: minfs
   path: "/reference/tools/sdk/minfs.md"
+- title: orchestrate
+  path: "/reference/tools/sdk/orchestrate.md"
 - title: symbolizer
   path: "/reference/tools/sdk/symbolizer.md"
 - title: trace2json
