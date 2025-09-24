@@ -11,6 +11,10 @@ toc:
   path: /reference/tools/fx/code_submission_and_review/README.md
   section:
   - include: /reference/tools/fx/code_submission_and_review/_toc.yaml
+- title: "Developer tools commands"
+  path: /reference/tools/fx/developer_tools/README.md
+  section:
+  - include: /reference/tools/fx/developer_tools/_toc.yaml
 - title: "Device discovery commands"
   path: /reference/tools/fx/device_discovery/README.md
   section:
