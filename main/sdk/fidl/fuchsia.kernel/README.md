@@ -608,6 +608,37 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
         </tr>
 </table>
 
+## SamplingResource {#SamplingResource}
+*Defined in [fuchsia.kernel/sampling-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/sampling-resource.fidl;l=12)*
+<p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
+<code>ZX_RSRC_SYSTEM_SAMPLING_BASE</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### Get {#SamplingResource.Get}
+
+<p>Get a sampling resource handle.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#SamplingResource.Get_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#SamplingResource.Get_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr>
+</table>
+
 ## SmcResource {#SmcResource}
 *Defined in [fuchsia.kernel/smc-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/smc-resource.fidl;l=10)*
 <p>Protocol for providing an SMC resource with access to all valid ranges.</p>
