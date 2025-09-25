@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.power.systemmode
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
 ## **PROTOCOLS**
