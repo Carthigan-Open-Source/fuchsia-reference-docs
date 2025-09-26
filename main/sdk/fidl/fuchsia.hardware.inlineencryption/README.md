@@ -8,11 +8,11 @@
 
 ## **PROTOCOLS**
 
-## InlineEncryption {#InlineEncryption}
+## Device {#Device}
 *Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=10)*
 
 
-### DeriveRawSecret {#InlineEncryption.DeriveRawSecret}
+### DeriveRawSecret {#Device.DeriveRawSecret}
 
 <p>Derives a raw software secret from the ephemerally wrapped <code>wrapped_key</code>. <code>wrapped_key</code>
 must be a key wrapped by the inline encryption hardware (in the same session/boot) via a
@@ -29,7 +29,7 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
 
 
 
-#### Request {#InlineEncryption.DeriveRawSecret_Request}
+#### Request {#Device.DeriveRawSecret_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -42,19 +42,19 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
 </table>
 
 
-#### Response {#InlineEncryption.DeriveRawSecret_Response}
+#### Response {#Device.DeriveRawSecret_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#InlineEncryption_DeriveRawSecret_Result'>InlineEncryption_DeriveRawSecret_Result</a></code>
+                <code><a class='link' href='#Device_DeriveRawSecret_Result'>Device_DeriveRawSecret_Result</a></code>
             </td>
         </tr>
 </table>
 
-### ProgramKey {#InlineEncryption.ProgramKey}
+### ProgramKey {#Device.ProgramKey}
 
 <p>Programs the ephemerally wrapped <code>wrapped_key</code> into the inline encryption hardware in the
 next available <code>slot</code>. All slots programmed via the connection this method is called on
@@ -73,7 +73,7 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
 
 
 
-#### Request {#InlineEncryption.ProgramKey_Request}
+#### Request {#Device.ProgramKey_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -92,14 +92,14 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
 </table>
 
 
-#### Response {#InlineEncryption.ProgramKey_Response}
+#### Response {#Device.ProgramKey_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#InlineEncryption_ProgramKey_Result'>InlineEncryption_ProgramKey_Result</a></code>
+                <code><a class='link' href='#Device_ProgramKey_Result'>Device_ProgramKey_Result</a></code>
             </td>
         </tr>
 </table>
@@ -107,12 +107,12 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
 
 ## **STRUCTS**
 
-### InlineEncryption_DeriveRawSecret_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InlineEncryption_DeriveRawSecret_Response data-text="InlineEncryption_DeriveRawSecret_Response"}
+### Device_DeriveRawSecret_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_DeriveRawSecret_Response data-text="Device_DeriveRawSecret_Response"}
 *Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=43)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="InlineEncryption_DeriveRawSecret_Response.secret">
+        <tr id="Device_DeriveRawSecret_Response.secret">
             <td><code>secret</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -122,12 +122,12 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
         </tr>
 </table>
 
-### InlineEncryption_ProgramKey_Response  {#InlineEncryption_ProgramKey_Response data-text="InlineEncryption_ProgramKey_Response"}
+### Device_ProgramKey_Response  {#Device_ProgramKey_Response data-text="Device_ProgramKey_Response"}
 *Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=27)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="InlineEncryption_ProgramKey_Response.slot">
+        <tr id="Device_ProgramKey_Response.slot">
             <td><code>slot</code></td>
             <td>
                 <code>uint8</code>
@@ -142,20 +142,20 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
 
 ## **UNIONS**
 
-### InlineEncryption_DeriveRawSecret_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InlineEncryption_DeriveRawSecret_Result data-text="InlineEncryption_DeriveRawSecret_Result"}
+### Device_DeriveRawSecret_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_DeriveRawSecret_Result data-text="Device_DeriveRawSecret_Result"}
 *Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=43)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="InlineEncryption_DeriveRawSecret_Result.response">
-<td><h3 id="InlineEncryption_DeriveRawSecret_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="Device_DeriveRawSecret_Result.response">
+<td><h3 id="Device_DeriveRawSecret_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#InlineEncryption_DeriveRawSecret_Response'>InlineEncryption_DeriveRawSecret_Response</a></code>
+                <code><a class='link' href='#Device_DeriveRawSecret_Response'>Device_DeriveRawSecret_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="InlineEncryption_DeriveRawSecret_Result.err">
-<td><h3 id="InlineEncryption_DeriveRawSecret_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="Device_DeriveRawSecret_Result.err">
+<td><h3 id="Device_DeriveRawSecret_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
@@ -164,20 +164,20 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
         </tr>
 </table>
 
-### InlineEncryption_ProgramKey_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InlineEncryption_ProgramKey_Result data-text="InlineEncryption_ProgramKey_Result"}
+### Device_ProgramKey_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_ProgramKey_Result data-text="Device_ProgramKey_Result"}
 *Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=27)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="InlineEncryption_ProgramKey_Result.response">
-<td><h3 id="InlineEncryption_ProgramKey_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="Device_ProgramKey_Result.response">
+<td><h3 id="Device_ProgramKey_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#InlineEncryption_ProgramKey_Response'>InlineEncryption_ProgramKey_Response</a></code>
+                <code><a class='link' href='#Device_ProgramKey_Response'>Device_ProgramKey_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="InlineEncryption_ProgramKey_Result.err">
-<td><h3 id="InlineEncryption_ProgramKey_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="Device_ProgramKey_Result.err">
+<td><h3 id="Device_ProgramKey_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
@@ -191,7 +191,7 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
 
 ## **SERVICES**
 
-### InlineCryptoService {#InlineCryptoService data-text="InlineCryptoService"}
+### Service {#Service data-text="Service"}
 
 *Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=48)*
 <table>
@@ -199,7 +199,7 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
         <tr id="device">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=49">device</a></td>
             <td>
-                <code>fuchsia.hardware.inlineencryption/InlineEncryption</code>
+                <code>fuchsia.hardware.inlineencryption/Device</code>
             </td>
             <td>Channel</td>
         </tr>
