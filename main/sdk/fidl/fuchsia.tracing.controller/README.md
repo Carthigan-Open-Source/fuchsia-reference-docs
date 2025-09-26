@@ -101,7 +101,7 @@ are delimited by metadata records within the stream.</p>
 
 
 ## Session {#Session}
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=231)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=237)*
 <p>The session interface used by the trace tool to start/stop/terminate a trace Session.</p>
 <p>The trace Session may lightly validate the structure of
 trace records as it copies them from trace buffers into the output.
@@ -364,6 +364,43 @@ little value at this time.</p>
         </tr>
 </table>
 
+### StartTraceSessionOnBoot {#SessionManager.StartTraceSessionOnBoot}
+
+<p>Configure a Trace session to start when the component starts.</p>
+
+
+
+#### Request {#SessionManager.StartTraceSessionOnBoot_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#TraceConfig'>TraceConfig</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#TraceOptions'>TraceOptions</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#SessionManager.StartTraceSessionOnBoot_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#SessionManager_StartTraceSessionOnBoot_Result'>SessionManager_StartTraceSessionOnBoot_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### Status {#SessionManager.Status}
 
 <p>Returns the status of the current trace session.</p>
@@ -421,7 +458,7 @@ little value at this time.</p>
 </table>
 
 ### SessionManager_EndTraceSession_Response  {#SessionManager_EndTraceSession_Response data-text="SessionManager_EndTraceSession_Response"}
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=207)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=213)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -473,6 +510,11 @@ little value at this time.</p>
         </tr>
 </table>
 
+### SessionManager_StartTraceSessionOnBoot_Response  {#SessionManager_StartTraceSessionOnBoot_Response data-text="SessionManager_StartTraceSessionOnBoot_Response"}
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=204)*
+
+&lt;EMPTY&gt;
+
 ### SessionManager_StartTraceSession_Response  {#SessionManager_StartTraceSession_Response data-text="SessionManager_StartTraceSession_Response"}
 *Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=196)*
 
@@ -489,12 +531,12 @@ little value at this time.</p>
 </table>
 
 ### Session_StartTracing_Response  {#Session_StartTracing_Response data-text="Session_StartTracing_Response"}
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=243)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=249)*
 
 &lt;EMPTY&gt;
 
 ### Session_WatchAlert_Response  {#Session_WatchAlert_Response data-text="Session_WatchAlert_Response"}
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=260)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=266)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -653,7 +695,7 @@ to the READY state.</p>
 ### StartError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StartError data-text="StartError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=334)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=340)*
 <p>Error codes from Start operations.</p>
 
 <table>
@@ -687,7 +729,7 @@ Type: <code>uint32</code>
 ### StopError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StopError data-text="StopError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=346)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=352)*
 <p>Error codes from Stop operations.</p>
 
 <table>
@@ -718,7 +760,7 @@ Type: <code>uint32</code>
 ### FxtVersion  {#FxtVersion data-text="FxtVersion"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=399)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=405)*
 <p>Version of trace record format.</p>
 <p>Default to the latest available version, which is currently 0.1.</p>
 <p>More information about the format of trace records can be found here:
@@ -749,7 +791,7 @@ https://fuchsia.dev/fuchsia-src/reference/tracing/trace-format</p>
 ### ProviderInfo  {#ProviderInfo data-text="ProviderInfo"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=382)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=388)*
 <p>Result of <code>GetProviders</code>.</p>
 
 <table>
@@ -786,7 +828,7 @@ https://fuchsia.dev/fuchsia-src/reference/tracing/trace-format</p>
 ### ProviderSpec  {#ProviderSpec data-text="ProviderSpec"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=271)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=277)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -819,7 +861,7 @@ https://fuchsia.dev/fuchsia-src/reference/tracing/trace-format</p>
 ### ProviderStats  {#ProviderStats data-text="ProviderStats"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=318)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=324)*
 <p>Statistics data per provider collected over the course of the tracing session</p>
 
 <table>
@@ -885,7 +927,7 @@ https://fuchsia.dev/fuchsia-src/reference/tracing/trace-format</p>
 ### StartOptions  {#StartOptions data-text="StartOptions"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=356)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=362)*
 <p>Additional options to control trace data collection.</p>
 
 <table>
@@ -920,7 +962,7 @@ limit then the extra categories past the limit are discarded.</p>
 ### StopOptions  {#StopOptions data-text="StopOptions"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=373)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=379)*
 <p>Additional options to control stopping of a trace.</p>
 
 <table>
@@ -942,7 +984,7 @@ trace and start a new one.</p>
 ### StopResult  {#StopResult data-text="StopResult"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=329)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=335)*
 <p>Result of a terminate request.</p>
 
 <table>
@@ -960,7 +1002,7 @@ trace and start a new one.</p>
 ### TraceConfig  {#TraceConfig data-text="TraceConfig"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=278)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=284)*
 <p>Provides options for the trace.</p>
 
 <table>
@@ -1225,7 +1267,7 @@ See fuchsia.tracing.controller.Controller.WatchAlert for more info.</p>
 </table>
 
 ### SessionManager_EndTraceSession_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SessionManager_EndTraceSession_Result data-text="SessionManager_EndTraceSession_Result"}
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=207)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=213)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SessionManager_EndTraceSession_Result.response">
@@ -1298,6 +1340,36 @@ See fuchsia.tracing.controller.Controller.WatchAlert for more info.</p>
         </tr>
 </table>
 
+### SessionManager_StartTraceSessionOnBoot_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SessionManager_StartTraceSessionOnBoot_Result data-text="SessionManager_StartTraceSessionOnBoot_Result"}
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=204)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="SessionManager_StartTraceSessionOnBoot_Result.response">
+<td><h3 id="SessionManager_StartTraceSessionOnBoot_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#SessionManager_StartTraceSessionOnBoot_Response'>SessionManager_StartTraceSessionOnBoot_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SessionManager_StartTraceSessionOnBoot_Result.err">
+<td><h3 id="SessionManager_StartTraceSessionOnBoot_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RecordingError'>RecordingError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SessionManager_StartTraceSessionOnBoot_Result.framework_err">
+<td><h3 id="SessionManager_StartTraceSessionOnBoot_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### SessionManager_StartTraceSession_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SessionManager_StartTraceSession_Result data-text="SessionManager_StartTraceSession_Result"}
 *Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=196)*
 <table>
@@ -1329,7 +1401,7 @@ See fuchsia.tracing.controller.Controller.WatchAlert for more info.</p>
 </table>
 
 ### SessionManager_Status_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SessionManager_Status_Result data-text="SessionManager_Status_Result"}
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=213)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=219)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SessionManager_Status_Result.response">
@@ -1359,7 +1431,7 @@ See fuchsia.tracing.controller.Controller.WatchAlert for more info.</p>
 </table>
 
 ### Session_StartTracing_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Session_StartTracing_Result data-text="Session_StartTracing_Result"}
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=243)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=249)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Session_StartTracing_Result.response">
@@ -1389,7 +1461,7 @@ See fuchsia.tracing.controller.Controller.WatchAlert for more info.</p>
 </table>
 
 ### Session_StopTracing_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Session_StopTracing_Result data-text="Session_StopTracing_Result"}
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=250)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=256)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Session_StopTracing_Result.response">
@@ -1419,7 +1491,7 @@ See fuchsia.tracing.controller.Controller.WatchAlert for more info.</p>
 </table>
 
 ### Session_WatchAlert_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Session_WatchAlert_Result data-text="Session_WatchAlert_Result"}
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=260)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=266)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Session_WatchAlert_Result.response">
