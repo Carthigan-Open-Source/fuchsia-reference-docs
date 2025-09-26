@@ -306,7 +306,7 @@ returned. If the device successfully suspends, ZX_OK is returned when the device
 </table>
 
 ## RebootMethodsWatcher {#RebootMethodsWatcher}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=227)*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=226)*
 <p>Allows components to be notified when Reboot related methods are called.
 Watchers will be given 'MAX_REBOOT_WATCHER_RESPONSE_TIME_SECONDS' to return
 before the system power state is changed. The channel will be used once to
@@ -339,7 +339,7 @@ expires, the channel will be closed by the client of RebootMethodsWatcher.</p>
 &lt;EMPTY&gt;
 
 ## RebootMethodsWatcherRegister {#RebootMethodsWatcherRegister}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=157)*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=156)*
 <p>Allows components to register a callback that will be executed when a Reboot
 method is called. The main purpose of this protocol is to be able to track
 reboot reasons. Consider relying on Component Framework's orderly shutdown
@@ -440,7 +440,7 @@ watcher of an impending reboot and allow it the chance to respond.</p>
 &lt;EMPTY&gt;
 
 ## RebootWatcher {#RebootWatcher}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=242)*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=241)*
 <p>Allows components to be notified when Reboot related methods are called.
 Watchers will be given 'MAX_REBOOT_WATCHER_RESPONSE_TIME_SECONDS' to return
 before the system power state is changed. The channel will be used once to
@@ -727,6 +727,104 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### ShutdownReason [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ShutdownReason data-text="ShutdownReason"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.power.statecontrol/shutdown_reason.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/shutdown_reason.fidl;l=9)*
+<p>Why the system is shutting down.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="ShutdownReason.USER_REQUEST">
+<td><h3 id="ShutdownReason.USER_REQUEST" class="add-link hide-from-toc">USER_REQUEST</h3></td>
+            <td><code>1</code></td>
+            <td><p>The end user of the device initiated the shutdown.</p>
+<p>DO NOT USE for any code path not directly related to an end user explicit shutdown action.
+Use DEVELOPER_REQUEST below instead.</p>
+</td>
+        </tr>
+        <tr id="ShutdownReason.DEVELOPER_REQUEST">
+<td><h3 id="ShutdownReason.DEVELOPER_REQUEST" class="add-link hide-from-toc">DEVELOPER_REQUEST</h3></td>
+            <td><code>2</code></td>
+            <td><p>The developer initiated the shutdown, typically via a shell command or similar interface,
+including within an automated test.</p>
+</td>
+        </tr>
+        <tr id="ShutdownReason.SYSTEM_UPDATE">
+<td><h3 id="ShutdownReason.SYSTEM_UPDATE" class="add-link hide-from-toc">SYSTEM_UPDATE</h3></td>
+            <td><code>3</code></td>
+            <td><p>A new system update has been downloaded.</p>
+</td>
+        </tr>
+        <tr id="ShutdownReason.RETRY_SYSTEM_UPDATE">
+<td><h3 id="ShutdownReason.RETRY_SYSTEM_UPDATE" class="add-link hide-from-toc">RETRY_SYSTEM_UPDATE</h3></td>
+            <td><code>4</code></td>
+            <td><p>Applying the system update has failed.</p>
+</td>
+        </tr>
+        <tr id="ShutdownReason.HIGH_TEMPERATURE">
+<td><h3 id="ShutdownReason.HIGH_TEMPERATURE" class="add-link hide-from-toc">HIGH_TEMPERATURE</h3></td>
+            <td><code>5</code></td>
+            <td><p>The device has crossed the high temperature threshold.</p>
+</td>
+        </tr>
+        <tr id="ShutdownReason.FACTORY_DATA_RESET">
+<td><h3 id="ShutdownReason.FACTORY_DATA_RESET" class="add-link hide-from-toc">FACTORY_DATA_RESET</h3></td>
+            <td><code>6</code></td>
+            <td><p>The device is about to perform an FDR.</p>
+</td>
+        </tr>
+        <tr id="ShutdownReason.SESSION_FAILURE">
+<td><h3 id="ShutdownReason.SESSION_FAILURE" class="add-link hide-from-toc">SESSION_FAILURE</h3></td>
+            <td><code>7</code></td>
+            <td><p>Sessionmgr has failed.</p>
+</td>
+        </tr>
+        <tr id="ShutdownReason.CRITICAL_COMPONENT_FAILURE">
+<td><h3 id="ShutdownReason.CRITICAL_COMPONENT_FAILURE" class="add-link hide-from-toc">CRITICAL_COMPONENT_FAILURE</h3></td>
+            <td><code>8</code></td>
+            <td><p>A critical system component has failed.</p>
+</td>
+        </tr>
+        <tr id="ShutdownReason.ZBI_SWAP">
+<td><h3 id="ShutdownReason.ZBI_SWAP" class="add-link hide-from-toc">ZBI_SWAP</h3></td>
+            <td><code>9</code></td>
+            <td><p>A boot partition change was effected.</p>
+</td>
+        </tr>
+        <tr id="ShutdownReason.OUT_OF_MEMORY">
+<td><h3 id="ShutdownReason.OUT_OF_MEMORY" class="add-link hide-from-toc">OUT_OF_MEMORY</h3></td>
+            <td><code>10</code></td>
+            <td><p>The system hit a critical low threshold of available memory.</p>
+</td>
+        </tr>
+        <tr id="ShutdownReason.NETSTACK_MIGRATION">
+<td><h3 id="ShutdownReason.NETSTACK_MIGRATION" class="add-link hide-from-toc">NETSTACK_MIGRATION</h3></td>
+            <td><code>11</code></td>
+            <td><p>The Netstack component is changing versions.</p>
+</td>
+        </tr>
+        <tr id="ShutdownReason.ANDROID_UNEXPECTED_REASON">
+<td><h3 id="ShutdownReason.ANDROID_UNEXPECTED_REASON" class="add-link hide-from-toc">ANDROID_UNEXPECTED_REASON</h3></td>
+            <td><code>12</code></td>
+            <td><p>An Android-initiated shutdown reason that Starnix doesn't recognize.</p>
+</td>
+        </tr>
+        <tr id="ShutdownReason.ANDROID_RESCUE_PARTY">
+<td><h3 id="ShutdownReason.ANDROID_RESCUE_PARTY" class="add-link hide-from-toc">ANDROID_RESCUE_PARTY</h3></td>
+            <td><code>13</code></td>
+            <td><p>Android called for the &quot;RescueParty&quot;.</p>
+</td>
+        </tr>
+        <tr id="ShutdownReason.ANDROID_CRITICAL_PROCESS_FAILURE">
+<td><h3 id="ShutdownReason.ANDROID_CRITICAL_PROCESS_FAILURE" class="add-link hide-from-toc">ANDROID_CRITICAL_PROCESS_FAILURE</h3></td>
+            <td><code>14</code></td>
+            <td><p>A critical Android process failed.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **TABLES**
 
@@ -753,7 +851,7 @@ Type: <code>uint32</code>
 ### ShutdownOptions  {#ShutdownOptions data-text="ShutdownOptions"}
 
 
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=142)*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=141)*
 <p>The options specified when a shutdown is requested.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -771,7 +869,7 @@ Type: <code>uint32</code>
 <td><h3 id="ShutdownOptions.reasons" class="add-link hide-from-toc">2</h3></td>
             <td><code>reasons</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#RebootReason2'>RebootReason2</a>&gt;:100</code>
+                <code>vector&lt;<a class='link' href='#ShutdownReason'>ShutdownReason</a>&gt;:100</code>
             </td>
             <td><p>The set of shutdown reasons that are responsible for this shutdown request.</p>
 </td>
