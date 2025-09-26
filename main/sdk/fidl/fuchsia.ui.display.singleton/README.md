@@ -78,6 +78,53 @@ turned on again.</p>
         </tr>
 </table>
 
+## VsyncSource {#VsyncSource}
+*Defined in [fuchsia.ui.display.singleton/vsync_source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/vsync_source.fidl;l=10)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### OnVsync {#VsyncSource.OnVsync}
+
+<p>Notifies the client that a vsync event has occurred.</p>
+
+
+
+
+#### Response {#VsyncSource.OnVsync_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>timestamp</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
+            </td>
+        </tr>
+</table>
+
+### SetVsyncEnabled {#VsyncSource.SetVsyncEnabled}
+
+<p>Enables or disables receiving <code>OnVsync</code> for the given display.</p>
+<p>The client receives <code>OnVsync</code> callbacks iff this function is called with <code>enabled=true</code>.
+Calling this with <code>enabled=false</code> stops generating callbacks. Note that there may be a
+race with a server receiving this and extra <code>OnVsync</code> may be received.</p>
+<p>By default, the listener is assumed to have called <code>enabled=false</code>.</p>
+
+
+
+#### Request {#VsyncSource.SetVsyncEnabled_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr>
+</table>
+
+
 
 ## **STRUCTS**
 
