@@ -3272,7 +3272,7 @@ will be delivered to the component's processargs.</p>
 <p>Must be a valid processargs ordinal defined in <code>zircon/processargs.h</code>.</p>
 <p>If this is set, we still require <code>target_path</code> to also be set, although we could relax this
 restriction in the future.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
