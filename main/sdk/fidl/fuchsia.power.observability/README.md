@@ -26,13 +26,13 @@ in Inspect output associate well with their meaning.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
-        <tr id="ACTIVE_EPOLLS_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=188">ACTIVE_EPOLLS_COUNT</a></td>
-                    <td><code>active_epolls_count</code></td>
+        <tr id="ACTIVE_EPOLLS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=188">ACTIVE_EPOLLS</a></td>
+                    <td><code>active_epolls</code></td>
                     <td><code>String</code></td>
-            <td><p>The number of current active epolls, recorded when epolls become
-active / inactive and if we attempted to suspend, but failed
-because there were active epolls.</p>
+            <td><p>The name of current active epolls, recorded when epolls
+become active and if we attempted to suspend, but failed because
+there were active epolls.</p>
 </td>
         </tr>
         <tr id="ACTIVE_WAKE_LOCK_NAMES">
@@ -45,7 +45,7 @@ there were active wake locks.</p>
 </td>
         </tr>
         <tr id="BOOT_MONO_DIFF">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=198">BOOT_MONO_DIFF</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=203">BOOT_MONO_DIFF</a></td>
                     <td><code>boot_monotonic_difference_ns</code></td>
                     <td><code>String</code></td>
             <td><p>The delta between the boot and monotonic clocks after resuming from
@@ -54,7 +54,7 @@ Formula: mono_time_ns = boot_time_ns - boot_monotonic_difference_ns</p>
 </td>
         </tr>
         <tr id="BOOT_TIME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=193">BOOT_TIME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=198">BOOT_TIME</a></td>
                     <td><code>boot_time_ns</code></td>
                     <td><code>String</code></td>
             <td><p>The boot time captured after resuming from suspend, in nanoseconds.</p>
@@ -65,6 +65,15 @@ Formula: mono_time_ns = boot_time_ns - boot_monotonic_difference_ns</p>
                     <td><code>boot_to_monotonic_timeline</code></td>
                     <td><code>String</code></td>
             <td><p>Label of an inspect node tracking boot vs monotonic timestamps.</p>
+</td>
+        </tr>
+        <tr id="INACTIVE_EPOLLS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=193">INACTIVE_EPOLLS</a></td>
+                    <td><code>inactive_epolls</code></td>
+                    <td><code>String</code></td>
+            <td><p>The name of current inactive epolls, recorded when epolls
+become inactive and if we attempted to suspend, but failed
+because there were active epolls.</p>
 </td>
         </tr>
         <tr id="INACTIVE_WAKE_LOCK_NAMES">
@@ -362,7 +371,7 @@ power topology.</p>
 </td>
         </tr>
         <tr id="WAKE_REASON_REPORT_TIME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=202">WAKE_REASON_REPORT_TIME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=207">WAKE_REASON_REPORT_TIME</a></td>
                     <td><code>wake_reason_last_report_time_ns</code></td>
                     <td><code>String</code></td>
             <td><p>The boot timestamp in nanoseconds at which the wake reason report was
@@ -370,7 +379,7 @@ generated.</p>
 </td>
         </tr>
         <tr id="WAKE_REASON_WAKE_SOURCES_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=206">WAKE_REASON_WAKE_SOURCES_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=211">WAKE_REASON_WAKE_SOURCES_COUNT</a></td>
                     <td><code>wake_reason_last_wake_sources_count</code></td>
                     <td><code>String</code></td>
             <td><p>The last reported number of potential wake sources for the last successful
@@ -378,7 +387,7 @@ wake.</p>
 </td>
         </tr>
         <tr id="WAKE_REASON_WAKE_SOURCES_UNREPORTED_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=210">WAKE_REASON_WAKE_SOURCES_UNREPORTED_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=215">WAKE_REASON_WAKE_SOURCES_UNREPORTED_COUNT</a></td>
                     <td><code>wake_reason_last_wake_sources_unreported_count</code></td>
                     <td><code>String</code></td>
             <td><p>The last number of UNreported potential wake sources for the last successful
