@@ -1480,18 +1480,6 @@ drivers_documentation:
 - areas:
   - NAND
   - Storage
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: nand-broker
-  path: //src/devices/nand/drivers/broker
-  short_description: NAND broker serializer driver
-  supported_system_configurations: []
-- areas:
-  - NAND
-  - Storage
   families: []
   manufacturer: Intel
   models: []
