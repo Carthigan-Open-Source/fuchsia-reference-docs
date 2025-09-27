@@ -189,7 +189,6 @@ Command | Category | Description
 [publish](cmd/publish.md) | [Software delivery](software_delivery/README.md) | publish a set of packages
 [qemu-cipd-ensure](cmd/qemu-cipd-ensure.md) | [Other](other/README.md) | Generate CIPD files to download the current QEMU package.
 [refresh-bazel-compdb](cmd/refresh-bazel-compdb.md) | [Other](other/README.md) | 
-[refresh-bazel-compdb-bin.py](cmd/refresh-bazel-compdb-bin.py.md) | [Other](other/README.md) | 
 [remove-update-source](cmd/remove-update-source.md) | [Software delivery](software_delivery/README.md) | unregister a repository package server as a device's update source
 [roll-compiler](cmd/roll-compiler.md) | [Other](other/README.md) | 
 [run-boot-test](cmd/run-boot-test.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Run a ZBI test
