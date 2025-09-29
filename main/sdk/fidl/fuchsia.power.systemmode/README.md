@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## ClientConfigurator {#ClientConfigurator}
-*Defined in [fuchsia.power.systemmode/systemmode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.systemmode/systemmode.fidl;l=110)*
+*Defined in [fuchsia.power.systemmode/systemmode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.systemmode/systemmode.fidl;l=112)*
 <p>A protocol that can be used to update the power configuration for a given
 <a class='link' href='#ClientType'>ClientType</a>.</p>
 
@@ -177,7 +177,7 @@ rejected.</li>
 ## **STRUCTS**
 
 ### ClientConfig  {#ClientConfig data-text="ClientConfig"}
-*Defined in [fuchsia.power.systemmode/systemmode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.systemmode/systemmode.fidl;l=91)*
+*Defined in [fuchsia.power.systemmode/systemmode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.systemmode/systemmode.fidl;l=92)*
 <p>Defines the power configuration for a <a class='link' href='#ClientType'>ClientType</a>.</p>
 <p>For a client connected with a given <a class='link' href='#ClientType'>ClientType</a>, the PowerManager will
 use the configured <a class='link' href='#ClientConfig'>ClientConfig</a> for that <a class='link' href='#ClientType'>ClientType</a> to choose the
@@ -214,7 +214,7 @@ selected as the client's current power level.</li>
 </table>
 
 ### ModeMatch  {#ModeMatch data-text="ModeMatch"}
-*Defined in [fuchsia.power.systemmode/systemmode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.systemmode/systemmode.fidl;l=102)*
+*Defined in [fuchsia.power.systemmode/systemmode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.systemmode/systemmode.fidl;l=103)*
 <p>Defines the mode-based match criterion for selecting a power level.</p>
 <p>The power configuration for a given <a class='link' href='#ClientType'>ClientType</a> is made up of a
 collection of these <code>ModeMatch</code> entries. If an entry's specified <code>mode</code> is
