@@ -23,4 +23,5 @@ Generates a set of scrutiny configs.
 | pre_signing_policy | File describing the policy of checks required before signing. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | pre_signing_goldens_dir | Directory containing golden files for pre-signing checks. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | pre_signing_goldens | List of golden files for pre-signing checks to be used as build inputs. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
+| excluded_verifiers | List of scrutiny verifiers to temporarily disable during product bringup. | <a href="https://bazel.build/rules/lib/toplevel/attr#string_list">String List</a> | optional | `[]` |
 
