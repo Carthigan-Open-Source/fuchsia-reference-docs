@@ -161,6 +161,8 @@ toc:
       path: /reference/bazel_sdk/fuchsia_test_component.md
     - title: fuchsia_test_package
       path: /reference/bazel_sdk/fuchsia_test_package.md
+    - title: fuchsia_test_product_bundle
+      path: /reference/bazel_sdk/fuchsia_test_product_bundle.md
     - title: fuchsia_toolchain_info
       path: /reference/bazel_sdk/fuchsia_toolchain_info.md
     - title: fuchsia_unittest_package
