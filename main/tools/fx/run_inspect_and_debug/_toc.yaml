@@ -37,6 +37,8 @@ toc:
   path: /reference/tools/fx/cmd/gdb.md
 - title: "gnu"
   path: /reference/tools/fx/cmd/gnu.md
+- title: "llvm"
+  path: /reference/tools/fx/cmd/llvm.md
 - title: "pprof"
   path: /reference/tools/fx/cmd/pprof.md
 - title: "run-boot-test"

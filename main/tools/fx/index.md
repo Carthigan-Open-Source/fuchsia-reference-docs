@@ -172,13 +172,14 @@ Command | Category | Description
 [gerrit-split-cl](cmd/gerrit-split-cl.md) | [Code submission and review](code_submission_and_review/README.md) | Submits chains of CLs to Gerrit
 [gerrit-submit](cmd/gerrit-submit.md) | [Code submission and review](code_submission_and_review/README.md) | Submits chains of CLs to Gerrit
 [get-main-pb-path](cmd/get-main-pb-path.md) | [Build](build/README.md) | get the output path to the provided product bundle
-[gnu](cmd/gnu.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Provides a shortcut to the prebuilt GNU diagnostic tools
+[gnu](cmd/gnu.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Provides a shortcut to the prebuilt GNU (binutils / GCC) tools
 [grep](cmd/grep.md) | [Source tree](source_tree/README.md) | print lines in the Fuchsia sources matching the given pattern
 [gum](cmd/gum.md) | [Other](other/README.md) | gum is a utility for adding interactivity to scripts
 [iquery](cmd/iquery.md) | [Other](other/README.md) | 
 [lint](cmd/lint.md) | [Source tree](source_tree/README.md) | runs source linters on modified files
 [list-owners](cmd/list-owners.md) | [Source tree](source_tree/README.md) | Finds the nearest OWNERS file corresponding to the provided path, or the
 [list-packages](cmd/list-packages.md) | [Build](build/README.md) | List which packages are built.
+[llvm](cmd/llvm.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Provides a shortcut to the prebuilt Clang / LLVM tools
 [ls-buildid](cmd/ls-buildid.md) | [Build](build/README.md) | Find binaries among build directories, the checkout, and cloud storage
 [make-fuchsia-vol](cmd/make-fuchsia-vol.md) | [Other](other/README.md) | build a fuchsia persistent disk
 [mkinstaller](cmd/mkinstaller.md) | [Software delivery](software_delivery/README.md) | make a Fuchsia installer image
