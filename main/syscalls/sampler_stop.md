@@ -46,10 +46,8 @@ stopped
 
 ## See also
 
- - [`zx_sampler_attach()`]
  - [`zx_sampler_create()`]
  - [`zx_sampler_start()`]
 
-[`zx_sampler_attach()`]: sampler_attach.md
 [`zx_sampler_create()`]: sampler_create.md
 [`zx_sampler_start()`]: sampler_stop.md

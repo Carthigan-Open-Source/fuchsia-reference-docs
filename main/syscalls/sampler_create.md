@@ -108,14 +108,12 @@ build param is not set to true.
 
 ## See also
 
- - [`zx_sampler_attach()`]
  - [`zx_sampler_start()`]
  - [`zx_sampler_stop()`]
  - [FXT Format]
  - [`zx_vmar_map_iob()`]
 
 [FXT Large Blob with Metadata]: /docs/reference/tracing/trace-format.md#large-blob-record
-[`zx_sampler_attach()`]: sampler_attach.md
 [`zx_sampler_start()`]: sampler_start.md
 [`zx_sampler_stop()`]: sampler_stop.md
 [FXT Format]: /docs/reference/tracing/trace-format.md
