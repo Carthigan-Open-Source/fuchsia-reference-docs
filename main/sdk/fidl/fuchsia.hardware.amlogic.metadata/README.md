@@ -1,0 +1,144 @@
+<link rel="stylesheet" href="../style.css" />
+
+[TOC]
+# fuchsia.hardware.amlogic.metadata
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+## **STRUCTS**
+
+### SpiConfig  {#SpiConfig data-text="SpiConfig"}
+*Defined in [fuchsia.hardware.amlogic.metadata/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.amlogic.metadata/spi.fidl;l=11)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="SpiConfig.bus_id">
+            <td><code>bus_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="SpiConfig.cs">
+            <td><code>cs</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;:4</code>
+            </td>
+            <td><p>The index of the GPIO to use for each SPI device. GPIOs are expected to be fragments named
+&quot;gpio-cs-n&quot;, where n is the valued stored in <code>cs</code>.
+Alternatively, entries may be set to <code>CS_CLIENT_MANAGED</code> to indicate that the client driver
+will manage the cs GPIO for this chip (or that cs isn't needed).</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="SpiConfig.clock_divider_register_value">
+            <td><code>clock_divider_register_value</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The clock divider register value (NOT the actual clock divider) to use for SCLK.
+If <code>use_enhanced_clock_mode</code> is true:
+- <code>clock_divider_register_value</code> is written to ENHANCE_CNTL, and must be in [0, 255].
+- The bus clock frequency is: core clock / (2 * (<code>clock_divider_register_value</code> + 1))
+If <code>use_enhanced_clock_mode</code> is false:
+- <code>clock_divider_register_value</code> is written to CONREG, and must be in [0, 7].
+- The bus clock frequency is: core clock / (2 ^ (<code>clock_divider_register_value</code> + 2))</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="SpiConfig.use_enhanced_clock_mode">
+            <td><code>use_enhanced_clock_mode</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, the SPI driver uses the enhanced clock mode instead of the regular clock mode.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="SpiConfig.client_reverses_dma_transfers">
+            <td><code>client_reverses_dma_transfers</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, the client is responsible for reversing the endianness of transfers when using DMA.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="SpiConfig.delay_control">
+            <td><code>delay_control</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The value to use for the dlyctl field in TESTREG. The default value should work for
+low-speed peripherals.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+## **TABLES**
+
+### AmlI2cDelayValues  {#AmlI2cDelayValues data-text="AmlI2cDelayValues"}
+
+
+*Defined in [fuchsia.hardware.amlogic.metadata/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.amlogic.metadata/i2c.fidl;l=9)*
+<p>One struct must be present for each bus managed by this driver.
+Default register values are preserved if delay values are not set.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="AmlI2cDelayValues.quarter_clock_delay">
+<td><h3 id="AmlI2cDelayValues.quarter_clock_delay" class="add-link hide-from-toc">1</h3></td>
+            <td><code>quarter_clock_delay</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="AmlI2cDelayValues.clock_low_delay">
+<td><h3 id="AmlI2cDelayValues.clock_low_delay" class="add-link hide-from-toc">2</h3></td>
+            <td><code>clock_low_delay</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+
+
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="CS_CLIENT_MANAGED">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.amlogic.metadata/spi.fidl;l=6">CS_CLIENT_MANAGED</a></td>
+                <td>
+                    <code>4294967295</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+        <tr id="DEFAULT_DELAY_CONTROL">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.amlogic.metadata/spi.fidl;l=7">DEFAULT_DELAY_CONTROL</a></td>
+                <td>
+                    <code>21</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+        <tr id="MAX_CS_COUNT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.amlogic.metadata/spi.fidl;l=8">MAX_CS_COUNT</a></td>
+                <td>
+                    <code>4</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+</table>

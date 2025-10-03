@@ -209,6 +209,9 @@ toc:
   - title: fuchsia.hardware.adcimpl
     path: /reference/fidl/fuchsia.hardware.adcimpl
     version_added: "HEAD"
+  - title: fuchsia.hardware.amlogic.metadata
+    path: /reference/fidl/fuchsia.hardware.amlogic.metadata
+    version_added: "HEAD"
   - title: fuchsia.hardware.audio
     path: /reference/fidl/fuchsia.hardware.audio
     version_added: "7"

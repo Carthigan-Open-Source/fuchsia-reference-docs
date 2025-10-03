@@ -281,6 +281,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.amlogic.metadata/index">fuchsia.hardware.amlogic.metadata</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.audio/index">fuchsia.hardware.audio</a></td>
     <td></td>
 </tr>
