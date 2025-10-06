@@ -79,6 +79,29 @@ low-speed peripherals.</p>
         </tr>
 </table>
 
+### VoltageTableEntry  {#VoltageTableEntry data-text="VoltageTableEntry"}
+*Defined in [fuchsia.hardware.amlogic.metadata/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.amlogic.metadata/power.fidl;l=8)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="VoltageTableEntry.microvolt">
+            <td><code>microvolt</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="VoltageTableEntry.duty_cycle">
+            <td><code>duty_cycle</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **TABLES**
@@ -105,6 +128,31 @@ Default register values are preserved if delay values are not set.</p>
             <td><code>clock_low_delay</code></td>
             <td>
                 <code>uint16</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### PowerMetadata  {#PowerMetadata data-text="PowerMetadata"}
+
+
+*Defined in [fuchsia.hardware.amlogic.metadata/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.amlogic.metadata/power.fidl;l=14)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="PowerMetadata.voltage_table">
+<td><h3 id="PowerMetadata.voltage_table" class="add-link hide-from-toc">1</h3></td>
+            <td><code>voltage_table</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#VoltageTableEntry'>VoltageTableEntry</a>&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PowerMetadata.voltage_pwm_period">
+<td><h3 id="PowerMetadata.voltage_pwm_period" class="add-link hide-from-toc">2</h3></td>
+            <td><code>voltage_pwm_period</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td></td>
         </tr>
