@@ -9,6 +9,51 @@
 
 ## **STRUCTS**
 
+### PerformanceDomain  {#PerformanceDomain data-text="PerformanceDomain"}
+*Defined in [fuchsia.hardware.amlogic.metadata/cpu.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.amlogic.metadata/cpu.fidl;l=8)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="PerformanceDomain.id">
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>A unique identifier that maps this performance domain to its
+operating points.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="PerformanceDomain.core_count">
+            <td><code>core_count</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Number of logical processors in this performance domain.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="PerformanceDomain.relative_performance">
+            <td><code>relative_performance</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>An integer in the range [0-255] that defines the relative performance
+of this domain compared to others in the system.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="PerformanceDomain.name">
+            <td><code>name</code></td>
+            <td>
+                <code>string:32</code>
+            </td>
+            <td><p>A friendly name for this performance domain.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### SpiConfig  {#SpiConfig data-text="SpiConfig"}
 *Defined in [fuchsia.hardware.amlogic.metadata/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.amlogic.metadata/spi.fidl;l=11)*
 
@@ -133,6 +178,23 @@ Default register values are preserved if delay values are not set.</p>
         </tr>
 </table>
 
+### CpuMetadata  {#CpuMetadata data-text="CpuMetadata"}
+
+
+*Defined in [fuchsia.hardware.amlogic.metadata/cpu.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.amlogic.metadata/cpu.fidl;l=25)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="CpuMetadata.performance_domains">
+<td><h3 id="CpuMetadata.performance_domains" class="add-link hide-from-toc">1</h3></td>
+            <td><code>performance_domains</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#PerformanceDomain'>PerformanceDomain</a>&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### PowerMetadata  {#PowerMetadata data-text="PowerMetadata"}
 
 
@@ -185,6 +247,14 @@ Default register values are preserved if delay values are not set.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.amlogic.metadata/spi.fidl;l=8">MAX_CS_COUNT</a></td>
                 <td>
                     <code>4</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+        <tr id="MAX_PERFORMANCE_DOMAIN_NAME_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.amlogic.metadata/cpu.fidl;l=6">MAX_PERFORMANCE_DOMAIN_NAME_LENGTH</a></td>
+                <td>
+                    <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
