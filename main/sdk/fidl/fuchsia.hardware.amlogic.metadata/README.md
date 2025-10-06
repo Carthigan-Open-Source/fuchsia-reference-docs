@@ -9,6 +9,38 @@
 
 ## **STRUCTS**
 
+### OperatingPoint  {#OperatingPoint data-text="OperatingPoint"}
+*Defined in [fuchsia.hardware.amlogic.metadata/cpu.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.amlogic.metadata/cpu.fidl;l=24)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="OperatingPoint.freq_hz">
+            <td><code>freq_hz</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="OperatingPoint.volt_uv">
+            <td><code>volt_uv</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="OperatingPoint.pd_id">
+            <td><code>pd_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Performance domain ID.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### PerformanceDomain  {#PerformanceDomain data-text="PerformanceDomain"}
 *Defined in [fuchsia.hardware.amlogic.metadata/cpu.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.amlogic.metadata/cpu.fidl;l=8)*
 
@@ -181,7 +213,7 @@ Default register values are preserved if delay values are not set.</p>
 ### CpuMetadata  {#CpuMetadata data-text="CpuMetadata"}
 
 
-*Defined in [fuchsia.hardware.amlogic.metadata/cpu.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.amlogic.metadata/cpu.fidl;l=25)*
+*Defined in [fuchsia.hardware.amlogic.metadata/cpu.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.amlogic.metadata/cpu.fidl;l=34)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -190,6 +222,14 @@ Default register values are preserved if delay values are not set.</p>
             <td><code>performance_domains</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PerformanceDomain'>PerformanceDomain</a>&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CpuMetadata.operating_points">
+<td><h3 id="CpuMetadata.operating_points" class="add-link hide-from-toc">2</h3></td>
+            <td><code>operating_points</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#OperatingPoint'>OperatingPoint</a>&gt;</code>
             </td>
             <td></td>
         </tr>
