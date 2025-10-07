@@ -18,6 +18,7 @@ Command | Description
 [run-script](../cmd/run-script.md) | Run a custom combination of commands, able to take advantage of `fx -i` (iterative mode)
 [sdk-deps](../cmd/sdk-deps.md) | List the dependencies of a target, and if dependencies are in SDK
 [serve-remote](../cmd/serve-remote.md) | serve from a remote workstation
+[setup-firewall](../cmd/setup-firewall.md) | setup Linux firewall rules to allow Fuchsia device and emulator traffic.
 [setup-macos](../cmd/setup-macos.md) | register host tools at MacOS Application Firewall
 [setup-mcp-servers](../cmd/setup-mcp-servers.md) | 
 [setup-ufw](../cmd/setup-ufw.md) | setup Linux firewall rules to allow Fuchsia device and emulator traffic.
