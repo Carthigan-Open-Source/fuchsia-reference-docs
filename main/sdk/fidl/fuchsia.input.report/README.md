@@ -71,7 +71,7 @@ InputReports. For devices that don't send InputReports naturally, this
 method can be used to request a report from the device type indicated.
 Does not block, and returns ZX_ERR_NOT_SUPPORTED if <code>GetInputReport</code> or
 <code>device_type</code> are not supported.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 
@@ -199,7 +199,7 @@ InputReport FIFO. This will not reply until there is at least one
 report available.
 If there is already one outstanding Hanging-Get, calling this
 again will return ZX_ERR_ALREADY_BOUND.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 
@@ -1264,7 +1264,7 @@ state.</p>
 An <code>InputReport</code> can contain one of many different report types. The report
 types are not mutually exclusive. The <code>event_time</code> is the time in
 nanoseconds when the report was generated.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
