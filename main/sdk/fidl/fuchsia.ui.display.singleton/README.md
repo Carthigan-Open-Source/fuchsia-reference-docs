@@ -11,7 +11,7 @@
 ## DisplayPower {#DisplayPower}
 *Defined in [fuchsia.ui.display.singleton/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/power.fidl;l=11)*
 <p>Controls the power state of the default display device.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 ### SetDisplayPower {#DisplayPower.SetDisplayPower}
