@@ -321,6 +321,100 @@ passed:</p>
 </table>
 
 
+## Sample {#Sample}
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=129)*
+<p>Configure Archivist to alert you periodically about the state of data
+provided via <code>SampleParameters</code>.</p>
+<p>If the given configuration results in a hit, a <code>BatchIterator</code> is sent
+over the <code>sink</code> provided. That iterator may be drained, and then the
+<code>sink</code> will go quiet until the next hit.</p>
+<p>Archivist does not inform the client which data result in a success,
+because it has not inherent advantaged ability to do so. Clients who
+need to know which data was queried should cache their selectors and
+use <code>selectors::select_from_hierarchy</code> (or similar in C++).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### Commit {#Sample.Commit}
+
+<p><code>Commit</code> returns errors quickly, as all configuration is validated
+before the first sample is taken.</p>
+
+
+
+#### Request {#Sample.Commit_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>sink</code></td>
+            <td>
+                <code>client_end:<a class='link' href='#SampleSink'>SampleSink</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Sample.Commit_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Sample_Commit_Result'>Sample_Commit_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### Set {#Sample.Set}
+
+<p>Add sample parameters.</p>
+<p>Since this is limited by channel size, this API paginates at 300
+items. That should fit in a channel unless a selector is particularly
+gigantic.</p>
+<p>Use <code>Commit</code> to indicate that all samples are sent over.</p>
+
+
+
+#### Request {#Sample.Set_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>sample_parameters</code></td>
+            <td>
+                <code><a class='link' href='#SampleParameters'>SampleParameters</a></code>
+            </td>
+        </tr>
+</table>
+
+
+## SampleSink {#SampleSink}
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=40)*
+<p><code>SampleSink</code> is served by the client, in order to be notified when samples
+are ready.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### OnSampleReadied {#SampleSink.OnSampleReadied}
+
+
+
+
+#### Request {#SampleSink.OnSampleReadied_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>event</code></td>
+            <td>
+                <code><a class='link' href='#SampleSinkResult'>SampleSinkResult</a></code>
+            </td>
+        </tr>
+</table>
+
+
 
 ## **STRUCTS**
 
@@ -425,6 +519,11 @@ on any node matched by node_path.</p>
         </tr>
 </table>
 
+### Sample_Commit_Response  {#Sample_Commit_Response data-text="Sample_Commit_Response"}
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=147)*
+
+&lt;EMPTY&gt;
+
 ### SubtreeSelector  {#SubtreeSelector data-text="SubtreeSelector"}
 *Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=83)*
 <p>A selector defining a set of nodes to match, for which the entire subtree including
@@ -455,6 +554,39 @@ will match all nodes below b which start with the character &quot;c&quot;.</p>
 
 
 ## **ENUMS**
+
+### ConfigurationError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConfigurationError data-text="ConfigurationError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=102)*
+<p>ConfigurationError indicates a bad setting in <code>Sample::Set</code>. This value
+is returned before the first sample is taken.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="ConfigurationError.SAMPLE_PERIOD_TOO_SMALL">
+<td><h3 id="ConfigurationError.SAMPLE_PERIOD_TOO_SMALL" class="add-link hide-from-toc">SAMPLE_PERIOD_TOO_SMALL</h3></td>
+            <td><code>1</code></td>
+            <td><p>This indicates that when calculating the sample period, it was less than
+<code>MINIMUM_SAMPLE_PERIOD_SECONDS</code>.</p>
+</td>
+        </tr>
+        <tr id="ConfigurationError.SAMPLE_PARAMETERS_INVALID">
+<td><h3 id="ConfigurationError.SAMPLE_PARAMETERS_INVALID" class="add-link hide-from-toc">SAMPLE_PARAMETERS_INVALID</h3></td>
+            <td><code>2</code></td>
+            <td><p>This indicates that there was an invalid setting in <code>SampleParameters</code>.
+Check Archivist's logs for more information.</p>
+</td>
+        </tr>
+        <tr id="ConfigurationError.INVALID_SELECTORS">
+<td><h3 id="ConfigurationError.INVALID_SELECTORS" class="add-link hide-from-toc">INVALID_SELECTORS</h3></td>
+            <td><code>3</code></td>
+            <td><p>Indicates that an invalid selector was sent. Check Archivist's logs for more
+information.</p>
+</td>
+        </tr>
+</table>
 
 ### DataType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DataType data-text="DataType"}
 Type: <code>uint8</code>
@@ -531,6 +663,55 @@ to the client over the result iterator.</p>
 <td><h3 id="ReaderError.IO" class="add-link hide-from-toc">IO</h3></td>
             <td><code>1</code></td>
             <td></td>
+        </tr>
+</table>
+
+### RuntimeError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RuntimeError data-text="RuntimeError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=17)*
+<p><code>RuntimeError</code> indicates errors that manifest after the Sample server has
+begun periodically sampling data. Clients can ignore these errors, though
+they could potentially indicate that no <code>SampleReady</code> request will ever arrive,
+or that the batch iterator might behave in unexpected ways, such as hanging.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="RuntimeError.BATCH_ITERATOR_FAILED">
+<td><h3 id="RuntimeError.BATCH_ITERATOR_FAILED" class="add-link hide-from-toc">BATCH_ITERATOR_FAILED</h3></td>
+            <td><code>1</code></td>
+            <td><p>There was some error when starting a batch iterator server.
+Check Archivist's logs for more information.</p>
+</td>
+        </tr>
+</table>
+
+### SampleStrategy [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SampleStrategy data-text="SampleStrategy"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=49)*
+<p><code>SampleStrategy</code> instructs Archivist on the circumstances under which you
+want to receive data for the given <code>SampleDatum</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="SampleStrategy.ON_DIFF">
+<td><h3 id="SampleStrategy.ON_DIFF" class="add-link hide-from-toc">ON_DIFF</h3></td>
+            <td><code>1</code></td>
+            <td><p><code>ON_DIFF</code> causes the server to keep a cache of previous values.
+At each sample period, it compares the new value to the old one
+and only alerts if there is a change.</p>
+</td>
+        </tr>
+        <tr id="SampleStrategy.ALWAYS">
+<td><h3 id="SampleStrategy.ALWAYS" class="add-link hide-from-toc">ALWAYS</h3></td>
+            <td><code>2</code></td>
+            <td><p><code>ALWAYS</code> alerts at each sample period it finds data, whether it
+has changed or not.</p>
+<p>Note: it does NOT alert if there is no data at all.</p>
+</td>
         </tr>
 </table>
 
@@ -791,6 +972,76 @@ If not provided, then PER_COMPONENT_ASYNC_TIMEOUT_SECONDS as defined in
 https://fuchsia.googlesource.com/fuchsia/+/refs/heads/master/src/diagnostics/archivist/src/constants.rs
 will be used.
 NOTE: OPTIONAL</p>
+</td>
+        </tr>
+</table>
+
+### SampleDatum  {#SampleDatum data-text="SampleDatum"}
+
+
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=63)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SampleDatum.selector">
+<td><h3 id="SampleDatum.selector" class="add-link hide-from-toc">1</h3></td>
+            <td><code>selector</code></td>
+            <td>
+                <code><a class='link' href='#SelectorArgument'>SelectorArgument</a></code>
+            </td>
+            <td><p>The selector to check.</p>
+</td>
+        </tr>
+        <tr id="SampleDatum.strategy">
+<td><h3 id="SampleDatum.strategy" class="add-link hide-from-toc">2</h3></td>
+            <td><code>strategy</code></td>
+            <td>
+                <code><a class='link' href='#SampleStrategy'>SampleStrategy</a></code>
+            </td>
+            <td><p>The strategy by which the server decides to notify the client.</p>
+</td>
+        </tr>
+        <tr id="SampleDatum.interval_secs">
+<td><h3 id="SampleDatum.interval_secs" class="add-link hide-from-toc">3</h3></td>
+            <td><code>interval_secs</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#DurationMono'>DurationMono</a></code>
+            </td>
+            <td><p>The interval at which this datum should be sampled.</p>
+<p>Each <code>SampleDatum</code> has its own specified interval. It is preferred to send
+as many selectors on one <code>Sample</code> connection as possible, to allow
+Archivist to batch requests. However, Archivist will query at a period that
+is the greatest common divisor of all intervals. So, balance the desire for
+a small number of <code>Sample</code> connections with keeping the intervals compatible.</p>
+<p>Example: two data with intervals of 3 and 4 respectively would check for work
+every second. Archivist won't actually sample if neither batch is ready, but
+it will check.</p>
+<p>Example: two data with intervals of 10 and 5 respectively would only check for
+work every 5 seconds.</p>
+<p>(In practice, the calculated sample period must be valid. See
+MINIMUM_SAMPLE_PERIOD_SECONDS above.)</p>
+</td>
+        </tr>
+</table>
+
+### SampleParameters  {#SampleParameters data-text="SampleParameters"}
+
+
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=92)*
+<p>The data for one Sample server.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SampleParameters.data">
+<td><h3 id="SampleParameters.data" class="add-link hide-from-toc">1</h3></td>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SampleDatum'>SampleDatum</a>&gt;:300</code>
+            </td>
+            <td><p>The set of data to sample.</p>
+<p>These samples will be batched by the intervals in each SampleDatum.</p>
 </td>
         </tr>
 </table>
@@ -1112,6 +1363,65 @@ The size will be in ZX_PROP_VMO_CONTENT_SIZE.</p>
         </tr>
 </table>
 
+### SampleSinkResult [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SampleSinkResult data-text="SampleSinkResult"}
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=24)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="SampleSinkResult.sample_ready">
+<td><h3 id="SampleSinkResult.sample_ready" class="add-link hide-from-toc">1</h3></td>
+            <td><code>sample_ready</code></td>
+            <td>
+                <code>client_end:<a class='link' href='#BatchIterator'>BatchIterator</a></code>
+            </td>
+            <td><p><code>SampleReady</code> provides a <code>BatchIterator</code> for the client containing all
+ready samples.</p>
+<p>This will include all <code>SampleStrategy::ALWAYS</code> samples and all
+<code>SampleStrategy::ON_DIFF</code> for which there was a changed value.</p>
+</td>
+        </tr>
+        <tr id="SampleSinkResult.error">
+<td><h3 id="SampleSinkResult.error" class="add-link hide-from-toc">2</h3></td>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#RuntimeError'>RuntimeError</a></code>
+            </td>
+            <td><p><code>error</code> provides an interface for receiving runtime errors from the
+sample server.</p>
+</td>
+        </tr>
+</table>
+
+### Sample_Commit_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Sample_Commit_Result data-text="Sample_Commit_Result"}
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=147)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Sample_Commit_Result.response">
+<td><h3 id="Sample_Commit_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Sample_Commit_Response'>Sample_Commit_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Sample_Commit_Result.err">
+<td><h3 id="Sample_Commit_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#ConfigurationError'>ConfigurationError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Sample_Commit_Result.framework_err">
+<td><h3 id="Sample_Commit_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### SelectorArgument [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SelectorArgument data-text="SelectorArgument"}
 *Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=28)*
 <p>Argument used for Archive selectors, can be either the pre-parsed
@@ -1298,6 +1608,16 @@ canonical selectors we've ecountered.</p>
                 </td>
                 <td><code>uint16</code></td>
             <td></td>
+        </tr>
+        <tr id="MAX_SAMPLE_PARAMETERS_PER_SET">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=10">MAX_SAMPLE_PARAMETERS_PER_SET</a></td>
+                <td>
+                    <code>300</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>The maximum number of parameters that can be sent in one <code>Set</code> call.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
         <tr id="MAX_STRING_SELECTOR_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=16">MAX_STRING_SELECTOR_LENGTH</a></td>
