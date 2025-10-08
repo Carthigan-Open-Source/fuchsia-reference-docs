@@ -2922,7 +2922,7 @@ strategy.</p>
 ### UseConfiguration  {#UseConfiguration data-text="UseConfiguration"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=235)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=237)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 <table>
@@ -3005,10 +3005,90 @@ dictionary.</p>
         </tr>
 </table>
 
+### UseDictionary  {#UseDictionary data-text="UseDictionary"}
+
+
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=274)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="UseDictionary.source">
+<td><h3 id="UseDictionary.source" class="add-link hide-from-toc">1</h3></td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>(Required) The provider of the dictionary relative to the component
+itself.</p>
+</td>
+        </tr>
+        <tr id="UseDictionary.source_name">
+<td><h3 id="UseDictionary.source_name" class="add-link hide-from-toc">2</h3></td>
+            <td><code>source_name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>(Required) Name identifying the directory, by which it was presented to
+this component.</p>
+</td>
+        </tr>
+        <tr id="UseDictionary.target_path">
+<td><h3 id="UseDictionary.target_path" class="add-link hide-from-toc">3</h3></td>
+            <td><code>target_path</code></td>
+            <td>
+                <code>string:1024</code>
+            </td>
+            <td><p>(Required) The path where the capability should be installed in the
+component's namespace.</p>
+<p>Must be an absolute path starting with /.</p>
+</td>
+        </tr>
+        <tr id="UseDictionary.dependency_type">
+<td><h3 id="UseDictionary.dependency_type" class="add-link hide-from-toc">6</h3></td>
+            <td><code>dependency_type</code></td>
+            <td>
+                <code><a class='link' href='#DependencyType'>DependencyType</a></code>
+            </td>
+            <td><p>(Required) The dependency type this use represents.</p>
+<p>A component which offers a capability to a child from itself and uses a
+capability from the same child, must mark the dependency as <code>weak</code>.  A
+<code>weak</code> dependency implies that the capability may become unavailable at
+any point. Taking a strong dependency on a child's capability will
+cause this the child to shut down before its parent. When using a weak
+dependency, the parent shuts down before the child.</p>
+</td>
+        </tr>
+        <tr id="UseDictionary.availability">
+<td><h3 id="UseDictionary.availability" class="add-link hide-from-toc">7</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>(Optional, defaults to <code>REQUIRED</code>) The availability of this capability.
+If set to <code>required</code>, the component is likely to malfunction if this
+capability is not provided. If set to <code>optional</code>, the component can
+handle the capability's absence.</p>
+</td>
+        </tr>
+        <tr id="UseDictionary.source_dictionary">
+<td><h3 id="UseDictionary.source_dictionary" class="add-link hide-from-toc">8</h3></td>
+            <td><code>source_dictionary</code></td>
+            <td>
+                <code><a class='link' href='#dictionary_path'>dictionary_path</a></code>
+            </td>
+            <td><p>(Optional) Path in a dictionary provided by <code>source</code> which contains
+<code>source_name</code>. If this field is absent, <code>source_name</code> identifies a
+capability directly routed by <code>source</code>. If set, <code>source_name</code> identifies
+a capability nested inside this dictionary.</p>
+</td>
+        </tr>
+</table>
+
 ### UseDirectory  {#UseDirectory data-text="UseDirectory"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=119)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=121)*
 <p>Declares a directory used by a component, which was offered to it.</p>
 
 <table>
@@ -3108,7 +3188,7 @@ dictionary.</p>
 ### UseEventStream  {#UseEventStream data-text="UseEventStream"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=185)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=187)*
 <p>Declares an EventStream used by a component.</p>
 
 <table>
@@ -3183,7 +3263,7 @@ depends on the event stream type. Only supported for the
 ### UseProtocol  {#UseProtocol data-text="UseProtocol"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=69)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=71)*
 <p>Declares a protocol used by a component, which was offered to it.</p>
 <p>A protocol is a service with a single instance, provided by a single FIDL
 protocol.</p>
@@ -3280,7 +3360,7 @@ restriction in the future.</p>
 ### UseRunner  {#UseRunner data-text="UseRunner"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=218)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=220)*
 <p>Declares runner used by a component.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -3323,7 +3403,7 @@ dictionary.</p>
 ### UseService  {#UseService data-text="UseService"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=26)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=28)*
 <p>Declares a service used by a component, which was offered to it.</p>
 <p>To learn more about services, see:
 https://fuchsia.dev/fuchsia-src/glossary#service</p>
@@ -3372,7 +3452,7 @@ component's namespace.</p>
 capability from the same child, must mark the dependency as <code>weak</code>.  A
 <code>weak</code> dependency implies that the capability may become unavailable at
 any point. Taking a strong dependency on a child's capability will
-cause this the child to shut down before its parent. When using a weak
+cause the child to shut down before its parent. When using a weak
 dependency, the parent shuts down before the child.</p>
 </td>
         </tr>
@@ -3406,7 +3486,7 @@ dictionary.</p>
 ### UseStorage  {#UseStorage data-text="UseStorage"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=166)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=168)*
 <p>Declares storage used by a component, which was offered to it.</p>
 
 <table>
@@ -4107,6 +4187,15 @@ component.</p>
                 <code><a class='link' href='#UseConfiguration'>UseConfiguration</a></code>
             </td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
+</td>
+        </tr>
+        <tr id="Use.dictionary">
+<td><h3 id="Use.dictionary" class="add-link hide-from-toc">10</h3></td>
+            <td><code>dictionary</code></td>
+            <td>
+                <code><a class='link' href='#UseDictionary'>UseDictionary</a></code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
