@@ -8,55 +8,8 @@
 
 ## **PROTOCOLS**
 
-## CurrentLevel {#CurrentLevel}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=226)*
-<p>CurrentLevel and RequiredLevel must both be used by all managed
-Power Elements as part of the power level handshake with Power Broker:</p>
-<ul>
-<li>The element operator calls RequiredLevel.Watch to receive the next
-required level from Power Broker.</li>
-<li>The operator makes the changes necessary to transition to the new
-required level.</li>
-<li>The operator calls CurrentLevel.Update to inform Power Broker
-that it has completed the transition to the new level.
-Established via Topology.AddElement.</li>
-</ul>
-
-
-### Update {#CurrentLevel.Update}
-
-<p>Sent by the element on initial startup and whenever there is a change
-in power level.</p>
-
-
-
-#### Request {#CurrentLevel.Update_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>current_level</code></td>
-            <td>
-                <code><a class='link' href='#PowerLevel'>PowerLevel</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#CurrentLevel.Update_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#CurrentLevel_Update_Result'>CurrentLevel_Update_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ## ElementControl {#ElementControl}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=151)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=139)*
 <p>Provides element-scoped access to an element previously added via
 Topology.AddElement.</p>
 
@@ -155,7 +108,7 @@ the dependency_type specified.</p>
 </table>
 
 ## ElementInfoProvider {#ElementInfoProvider}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=359)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=308)*
 <p>Provides an interface to retrieve information about PowerElements managed by a component.</p>
 
 
@@ -209,7 +162,7 @@ returned (i.e. no elements were able to implement the Status channel).</p>
 </table>
 
 ## ElementRunner {#ElementRunner}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=181)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=169)*
 <p>The runner or operator of an element.
 This should be implemented by all element owners.
 The client end is passed to Power Broker via ElementSchema.element_runner.
@@ -253,7 +206,7 @@ it cannot retry, the channel will be closed.</p>
 </table>
 
 ## LeaseControl {#LeaseControl}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=298)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=247)*
 <p>Provides lease-scoped access to actions that can be taken on a lease
 previously acquired via Lessor.Lease. Closing this control channel drops
 the lease.
@@ -296,7 +249,7 @@ until the current status differs from last_status.</p>
 </table>
 
 ## Lessor {#Lessor}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=258)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=207)*
 <p>Provides element-scoped access to request leases to raise the levels of an
 element previously added via Topology.AddElement.</p>
 
@@ -338,40 +291,8 @@ the leased <code>PowerLevel</code> are at level required by the <code>PowerLevel
         </tr>
 </table>
 
-## RequiredLevel {#RequiredLevel}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=241)*
-<p>Part of the power level handshake with Power Broker used for receiving
-required levels from Power Broker. See above note on CurrentLevel.
-Established via Topology.AddElement.</p>
-
-
-### Watch {#RequiredLevel.Watch}
-
-<p>Returns the required power level for this element. The first call on
-this channel will return immediately. Subsequent calls will block until
-the required power level has changed.</p>
-
-
-
-#### Request {#RequiredLevel.Watch_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#RequiredLevel.Watch_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#RequiredLevel_Watch_Result'>RequiredLevel_Watch_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ## Status {#Status}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=317)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=266)*
 <p>Provides read-only access to the current PowerLevel of an element and the
 ability to watch changes to an element's power level. A new channel to
 this protocol can be obtained by calling OpenStatus on the element's
@@ -448,23 +369,18 @@ open control channels for that element.</p>
 
 ## **STRUCTS**
 
-### CurrentLevel_Update_Response  {#CurrentLevel_Update_Response data-text="CurrentLevel_Update_Response"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=231)*
-
-&lt;EMPTY&gt;
-
 ### ElementControl_RegisterDependencyToken_Response  {#ElementControl_RegisterDependencyToken_Response data-text="ElementControl_RegisterDependencyToken_Response"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=167)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=155)*
 
 &lt;EMPTY&gt;
 
 ### ElementControl_UnregisterDependencyToken_Response  {#ElementControl_UnregisterDependencyToken_Response data-text="ElementControl_UnregisterDependencyToken_Response"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=172)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=160)*
 
 &lt;EMPTY&gt;
 
 ### ElementInfoProvider_GetElementPowerLevelNames_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ElementInfoProvider_GetElementPowerLevelNames_Response data-text="ElementInfoProvider_GetElementPowerLevelNames_Response"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=362)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=311)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -479,7 +395,7 @@ open control channels for that element.</p>
 </table>
 
 ### ElementInfoProvider_GetStatusEndpoints_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ElementInfoProvider_GetStatusEndpoints_Response data-text="ElementInfoProvider_GetStatusEndpoints_Response"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=369)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=318)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -494,12 +410,12 @@ open control channels for that element.</p>
 </table>
 
 ### ElementRunner_SetLevel_Response  {#ElementRunner_SetLevel_Response data-text="ElementRunner_SetLevel_Response"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=190)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=178)*
 
 &lt;EMPTY&gt;
 
 ### LeaseControl_WatchStatus_Response  {#LeaseControl_WatchStatus_Response data-text="LeaseControl_WatchStatus_Response"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=307)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=256)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -514,7 +430,7 @@ open control channels for that element.</p>
 </table>
 
 ### Lessor_Lease_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Lessor_Lease_Response data-text="Lessor_Lease_Response"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=270)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=219)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -525,33 +441,6 @@ open control channels for that element.</p>
             </td>
             <td><p>Channel for actions to be taken on the lease.
 When this channel is closed, the lease will be dropped.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### LevelControlChannels [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#LevelControlChannels data-text="LevelControlChannels"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=130)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="LevelControlChannels.current">
-            <td><code>current</code></td>
-            <td>
-                <code>server_end:<a class='link' href='#CurrentLevel'>CurrentLevel</a></code>
-            </td>
-            <td><p>Channel on which Power Broker will receive current level updates
-for this element.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="LevelControlChannels.required">
-            <td><code>required</code></td>
-            <td>
-                <code>server_end:<a class='link' href='#RequiredLevel'>RequiredLevel</a></code>
-            </td>
-            <td><p>Channel on which Power Broker will send required power levels
-for this element.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -628,23 +517,8 @@ implemented in older API levels.</p>
         </tr>
 </table>
 
-### RequiredLevel_Watch_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RequiredLevel_Watch_Response data-text="RequiredLevel_Watch_Response"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=245)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="RequiredLevel_Watch_Response.required_level">
-            <td><code>required_level</code></td>
-            <td>
-                <code><a class='link' href='#PowerLevel'>PowerLevel</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Status_WatchPowerLevel_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Status_WatchPowerLevel_Response data-text="Status_WatchPowerLevel_Response"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=321)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=270)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -669,7 +543,7 @@ implemented in older API levels.</p>
 ### AddElementError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AddElementError data-text="AddElementError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=144)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=132)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -706,20 +580,6 @@ states: OFF and ON.</p>
         </tr>
 </table>
 
-### CurrentLevelError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CurrentLevelError data-text="CurrentLevelError"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=234)*
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="CurrentLevelError.NOT_AUTHORIZED">
-<td><h3 id="CurrentLevelError.NOT_AUTHORIZED" class="add-link hide-from-toc">NOT_AUTHORIZED</h3></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr>
-</table>
-
 ### DependencyType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DependencyType data-text="DependencyType"}
 Type: <code>uint32</code>
 
@@ -746,7 +606,7 @@ for more details on these definitions.</p>
 ### ElementInfoProviderError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ElementInfoProviderError data-text="ElementInfoProviderError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=374)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=323)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -765,7 +625,7 @@ Type: <code>uint32</code>
 ### LeaseError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LeaseError data-text="LeaseError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=277)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=226)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -789,7 +649,7 @@ Type: <code>uint32</code>
 ### LeaseStatus [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LeaseStatus data-text="LeaseStatus"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=283)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=232)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -818,7 +678,7 @@ their required <code>PowerLevel</code>s.</p>
 ### ModifyDependencyError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ModifyDependencyError data-text="ModifyDependencyError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=193)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=181)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -847,7 +707,7 @@ Type: <code>uint32</code>
 ### RegisterDependencyTokenError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RegisterDependencyTokenError data-text="RegisterDependencyTokenError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=200)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=188)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -863,34 +723,10 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### RequiredLevelError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RequiredLevelError data-text="RequiredLevelError"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=250)*
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="RequiredLevelError.INTERNAL">
-<td><h3 id="RequiredLevelError.INTERNAL" class="add-link hide-from-toc">INTERNAL</h3></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr>
-        <tr id="RequiredLevelError.NOT_AUTHORIZED">
-<td><h3 id="RequiredLevelError.NOT_AUTHORIZED" class="add-link hide-from-toc">NOT_AUTHORIZED</h3></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr>
-        <tr id="RequiredLevelError.UNKNOWN">
-<td><h3 id="RequiredLevelError.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr>
-</table>
-
 ### StatusError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StatusError data-text="StatusError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=326)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=275)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -904,7 +740,7 @@ Type: <code>uint32</code>
 ### UnregisterDependencyTokenError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UnregisterDependencyTokenError data-text="UnregisterDependencyTokenError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=205)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=193)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -926,7 +762,7 @@ Type: <code>uint32</code>
 ### ElementPowerLevelNames  {#ElementPowerLevelNames data-text="ElementPowerLevelNames"}
 
 
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=352)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=301)*
 <p>Mapping of a vector of <a class='link' href='../fuchsia.power.broker/'>fuchsia.power.broker</a>/<a class='link' href='../fuchsia.power.broker/#PowerLevelName'>PowerLevelName</a> to a Power Element via
 its plaintext name. Names are expected to be unique between elements and persistent
 across reboots of the same build, but consistency is not guaranteed between different builds.</p>
@@ -1001,24 +837,14 @@ two numbers. (But please use BinaryPowerLevel above!)</p>
 Note: dependencies UPON this element's levels cannot be added here.</p>
 </td>
         </tr>
-        <tr id="ElementSchema.level_control_channels">
-<td><h3 id="ElementSchema.level_control_channels" class="add-link hide-from-toc">7</h3></td>
-            <td><code>level_control_channels</code></td>
-            <td>
-                <code><a class='link' href='#LevelControlChannels'>LevelControlChannels</a></code>
-            </td>
-            <td><p>DEPRECATED. Channels on which Power Broker will send required power
-levels and receive current level updates.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div>
-</td>
-        </tr>
         <tr id="ElementSchema.lessor_channel">
 <td><h3 id="ElementSchema.lessor_channel" class="add-link hide-from-toc">8</h3></td>
             <td><code>lessor_channel</code></td>
             <td>
                 <code>server_end:<a class='link' href='#Lessor'>Lessor</a></code>
             </td>
-            <td><p>Optional. If passed, this will be treated as a consumer element and
+            <td><p>REMOVED: 7: level_control_channels, use <code>element_runner</code> instead (see below).</p>
+<p>Optional. If passed, this will be treated as a consumer element and
 Leases for this element can be requested via this channel.</p>
 </td>
         </tr>
@@ -1041,8 +867,7 @@ unregistered.</p>
             <td>
                 <code>client_end:<a class='link' href='#ElementRunner'>ElementRunner</a></code>
             </td>
-            <td><p>If passed, Power Broker will use this instead of
-<code>level_control_channels</code> for the required level control loop.
+            <td><p>The client-end that Power Broker should use to set the power level of this element.
 The server_end of this should be retained and the ElementRunner
 protocol implemented by the element's runner.</p>
 </td>
@@ -1052,7 +877,7 @@ protocol implemented by the element's runner.</p>
 ### ElementStatusEndpoint [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ElementStatusEndpoint data-text="ElementStatusEndpoint"}
 
 
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=336)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=285)*
 <p>Status client endpoint and a plaintext name for a specific Power Element. Names are
 expected to be unique between elements and persistent across reboots of the same build,
 but consistency is not guaranteed between different builds.</p>
@@ -1080,7 +905,7 @@ but consistency is not guaranteed between different builds.</p>
 ### PowerLevelName  {#PowerLevelName data-text="PowerLevelName"}
 
 
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=344)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=293)*
 <p>Mapping of a plaintext name to a PowerLevel. Names are expected to be unique between
 elements and persistent across reboots of the same build, but consistency is not
 guaranteed between different builds.</p>
@@ -1108,38 +933,8 @@ guaranteed between different builds.</p>
 
 ## **UNIONS**
 
-### CurrentLevel_Update_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CurrentLevel_Update_Result data-text="CurrentLevel_Update_Result"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=231)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="CurrentLevel_Update_Result.response">
-<td><h3 id="CurrentLevel_Update_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#CurrentLevel_Update_Response'>CurrentLevel_Update_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="CurrentLevel_Update_Result.err">
-<td><h3 id="CurrentLevel_Update_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#CurrentLevelError'>CurrentLevelError</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="CurrentLevel_Update_Result.framework_err">
-<td><h3 id="CurrentLevel_Update_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>framework_err</code></td>
-            <td>
-                <code>internal</code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### ElementControl_RegisterDependencyToken_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ElementControl_RegisterDependencyToken_Result data-text="ElementControl_RegisterDependencyToken_Result"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=167)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=155)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ElementControl_RegisterDependencyToken_Result.response">
@@ -1169,7 +964,7 @@ guaranteed between different builds.</p>
 </table>
 
 ### ElementControl_UnregisterDependencyToken_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ElementControl_UnregisterDependencyToken_Result data-text="ElementControl_UnregisterDependencyToken_Result"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=172)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=160)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ElementControl_UnregisterDependencyToken_Result.response">
@@ -1199,7 +994,7 @@ guaranteed between different builds.</p>
 </table>
 
 ### ElementInfoProvider_GetElementPowerLevelNames_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ElementInfoProvider_GetElementPowerLevelNames_Result data-text="ElementInfoProvider_GetElementPowerLevelNames_Result"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=362)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=311)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ElementInfoProvider_GetElementPowerLevelNames_Result.response">
@@ -1229,7 +1024,7 @@ guaranteed between different builds.</p>
 </table>
 
 ### ElementInfoProvider_GetStatusEndpoints_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ElementInfoProvider_GetStatusEndpoints_Result data-text="ElementInfoProvider_GetStatusEndpoints_Result"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=369)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=318)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ElementInfoProvider_GetStatusEndpoints_Result.response">
@@ -1259,7 +1054,7 @@ guaranteed between different builds.</p>
 </table>
 
 ### ElementRunner_SetLevel_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ElementRunner_SetLevel_Result data-text="ElementRunner_SetLevel_Result"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=190)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=178)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ElementRunner_SetLevel_Result.response">
@@ -1281,7 +1076,7 @@ guaranteed between different builds.</p>
 </table>
 
 ### LeaseControl_WatchStatus_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LeaseControl_WatchStatus_Result data-text="LeaseControl_WatchStatus_Result"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=307)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=256)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="LeaseControl_WatchStatus_Result.response">
@@ -1303,7 +1098,7 @@ guaranteed between different builds.</p>
 </table>
 
 ### Lessor_Lease_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Lessor_Lease_Result data-text="Lessor_Lease_Result"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=270)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=219)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Lessor_Lease_Result.response">
@@ -1332,38 +1127,8 @@ guaranteed between different builds.</p>
         </tr>
 </table>
 
-### RequiredLevel_Watch_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RequiredLevel_Watch_Result data-text="RequiredLevel_Watch_Result"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=245)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="RequiredLevel_Watch_Result.response">
-<td><h3 id="RequiredLevel_Watch_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#RequiredLevel_Watch_Response'>RequiredLevel_Watch_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="RequiredLevel_Watch_Result.err">
-<td><h3 id="RequiredLevel_Watch_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#RequiredLevelError'>RequiredLevelError</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="RequiredLevel_Watch_Result.framework_err">
-<td><h3 id="RequiredLevel_Watch_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>framework_err</code></td>
-            <td>
-                <code>internal</code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### Status_WatchPowerLevel_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Status_WatchPowerLevel_Result data-text="Status_WatchPowerLevel_Result"}
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=321)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=270)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Status_WatchPowerLevel_Result.response">
@@ -1428,7 +1193,7 @@ guaranteed between different builds.</p>
 ### Permissions [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Permissions data-text="Permissions"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=211)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=199)*
 <p>Element Permissions</p>
 
 <table>
@@ -1456,7 +1221,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_DEPENDENCIES_IN_ADD_ELEMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=140">MAX_DEPENDENCIES_IN_ADD_ELEMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=128">MAX_DEPENDENCIES_IN_ADD_ELEMENT</a></td>
                 <td>
                     <code>128</code>
                 </td>
@@ -1472,7 +1237,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="MAX_LEVEL_NAME_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=331">MAX_LEVEL_NAME_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=280">MAX_LEVEL_NAME_LEN</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -1481,7 +1246,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
         <tr id="MAX_TOKENS_IN_ADD_ELEMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=141">MAX_TOKENS_IN_ADD_ELEMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=129">MAX_TOKENS_IN_ADD_ELEMENT</a></td>
                 <td>
                     <code>128</code>
                 </td>
@@ -1489,7 +1254,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="MAX_VALID_POWER_LEVELS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=142">MAX_VALID_POWER_LEVELS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=130">MAX_VALID_POWER_LEVELS</a></td>
                 <td>
                     <code>256</code>
                 </td>
@@ -1526,11 +1291,11 @@ levels, such as ACPI.</p>
 
 ### ElementInfoProviderService {#ElementInfoProviderService data-text="ElementInfoProviderService"}
 
-*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=379)*
+*Defined in [fuchsia.power.broker/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=328)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="status_provider">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=380">status_provider</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.broker/broker.fidl;l=329">status_provider</a></td>
             <td>
                 <code>fuchsia.power.broker/ElementInfoProvider</code>
             </td>
