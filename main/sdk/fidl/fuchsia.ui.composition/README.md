@@ -1659,7 +1659,7 @@ as is the case for ffx tools.</p>
 <p>This protocol is intended for trusted clients that require fine-grained control over
 Flatland's behavior for performance-critical applications. It is not intended for
 general use. Misuse of this API can negatively impact system performance and stability.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 ### CreateFlatland {#TrustedFlatlandFactory.CreateFlatland}
@@ -2236,7 +2236,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=26)*
 <p>An error that can occur when using the <code>TrustedFlatlandFactory</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -2725,7 +2725,7 @@ client should copy the data to a private VMO.</p>
 <p>All arguments are optional; default values will be provided if they are absent.
 By default, the resulting Flatland will behave identically to connecting
 to the <code>fuchsia.ui.composition.Flatland</code> service instead of connecting via the factory.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
