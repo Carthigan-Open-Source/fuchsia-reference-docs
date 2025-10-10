@@ -10,6 +10,12 @@ Platform configuration for Bluetooth core features.
             <td>Which index should be used when we ask SCO traffic to be offloaded.</td>
             <td>6</td>
         </tr>
+        <tr id="override_vendor_capabilities_version">
+            <td><code>override_vendor_capabilities_version</code></td>
+            <td><code>uint16</code></td>
+            <td>What we should override the Vendor Capabilities version to, if necessary</td>
+            <td></td>
+        </tr>
         <tr id="legacy_pairing_enabled">
             <td><code>legacy_pairing_enabled</code></td>
             <td><code>bool</code></td>
