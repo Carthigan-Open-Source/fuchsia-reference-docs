@@ -1204,6 +1204,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [list](#ffx_bluetooth_controller_list) | List information about all Bluetooth controllers available to the system.
 | [show](#ffx_bluetooth_controller_show) | Show details about the active Bluetooth controller.
 
 
@@ -1211,6 +1212,34 @@ __Examples__
 
 
 <pre>ffx bluetooth controller</pre>
+
+
+
+
+
+
+
+#### list {#ffx_bluetooth_controller_list}
+
+List information about all Bluetooth controllers available to the system.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth controller list
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>ffx bluetooth controller list</pre>
 
 
 
