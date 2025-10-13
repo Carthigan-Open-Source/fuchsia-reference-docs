@@ -55,3 +55,7 @@ toc:
   path: /reference/tools/fx/test/README.md
   section:
   - include: /reference/tools/fx/test/_toc.yaml
+- title: "Toolchain commands"
+  path: /reference/tools/fx/toolchain/README.md
+  section:
+  - include: /reference/tools/fx/toolchain/_toc.yaml

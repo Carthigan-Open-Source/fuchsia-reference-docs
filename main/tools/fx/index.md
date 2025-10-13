@@ -150,6 +150,7 @@ Command | Category | Description
 [cpu-stats](cmd/cpu-stats.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | generate a report of CPU stats from a snapshot
 [crosvm](cmd/crosvm.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Run crosvm
 [dis](cmd/dis.md) | [Build](build/README.md) | Disassembles a given binary in the build.
+[download-rust-toolchain](cmd/download-rust-toolchain.md) | [Toolchain](toolchain/README.md) | Download the Rust toolchain to the latest green build from toolchain.ci
 [dupefinder](cmd/dupefinder.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Report on duplicate allocations from a heap dump.
 [exec-host-tests](cmd/exec-host-tests.md) | [Test](test/README.md) | 
 [extract-pprof](cmd/extract-pprof.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Extract pprof data from inspect.json
