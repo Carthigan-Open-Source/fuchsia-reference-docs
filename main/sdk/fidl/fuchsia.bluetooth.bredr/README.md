@@ -457,7 +457,7 @@ Spec v5.2, Vol 3, Part B, Section 5) and relevant profile specification document
 <p>A SCO connection. The connection is pending until the <code>OnConnectionComplete</code> event is sent,
 which will always arrive first. If the connection fails, the protocol will be closed after the
 error is delivered. If methods are called before the <code>OnConnectionComplete</code> event, they will
-and the protocol will be closed.</p>
+fail, the protocol will be closed, and any connection will be dropped.</p>
 
 
 ### OnConnectionComplete {#ScoConnection.OnConnectionComplete}
@@ -504,6 +504,21 @@ closure.</p>
             </td>
         </tr>
 </table>
+
+### RequestDisconnect {#ScoConnection.RequestDisconnect}
+
+<p>Request disconnect of the current connection. The server is expected to close the
+protocol once the underlying connection is disconnected. This can be used to order
+events to happen after the connection is dropped. If this is not necessary, the
+server will always disconnect the SCO when this protocol is closed by the client.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#ScoConnection.RequestDisconnect_Request}
+
+&lt;EMPTY&gt;
+
 
 ### Write {#ScoConnection.Write}
 
