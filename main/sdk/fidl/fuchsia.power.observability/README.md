@@ -377,6 +377,20 @@ power topology.</p>
             <td><p>Timestamp in nanos for when a wake lease is satisfaction with power broker.</p>
 </td>
         </tr>
+        <tr id="WAKE_REASONS_REPORTED_AT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=222">WAKE_REASONS_REPORTED_AT</a></td>
+                    <td><code>wake_reason_reported_at_ns</code></td>
+                    <td><code>String</code></td>
+            <td><p>The key for the timestamp when the wake reason was reported at.</p>
+</td>
+        </tr>
+        <tr id="WAKE_REASONS_WAKE_VECTOR_PREFIX">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=225">WAKE_REASONS_WAKE_VECTOR_PREFIX</a></td>
+                    <td><code>wake_reason</code></td>
+                    <td><code>String</code></td>
+            <td><p>A key prefix for a wake reason.</p>
+</td>
+        </tr>
         <tr id="WAKE_REASON_REPORT_TIME">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.observability/constants.fidl;l=210">WAKE_REASON_REPORT_TIME</a></td>
                     <td><code>wake_reason_last_report_time_ns</code></td>
