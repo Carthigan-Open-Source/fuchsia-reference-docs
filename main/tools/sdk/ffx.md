@@ -12542,17 +12542,17 @@ __Examples__
 
 <pre>To change application_activity power level to 1:
 
-    $ power system-activity application-activity start
+    $ ffx power system-activity application-activity start
 
     To change application_activity power level to 0:
 
-    $ power system-activity application-activity stop</pre>
+    $ ffx power system-activity application-activity stop</pre>
 
 
 
 __Notes__
 
-* <pre>If the system-activity-governor-controller component is not available, then this command will not
+* <pre>If the system-activity-governor-controller component is not available to the target, then this command will not
 work properly.</pre>
 
 
