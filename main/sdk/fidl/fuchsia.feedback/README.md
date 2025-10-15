@@ -474,7 +474,7 @@ filesystem.</p>
 ### RebootReason [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RebootReason data-text="RebootReason"}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=55)*
+*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=59)*
 <p>Reasons why a device last rebooted.</p>
 
 <table>
@@ -630,6 +630,37 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
             <td><p>The Netstack component is changing versions.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
+        </tr>
+</table>
+
+### ShutdownAction [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ShutdownAction data-text="ShutdownAction"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=161)*
+<p>How a device last shutdown.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="ShutdownAction.POWEROFF">
+<td><h3 id="ShutdownAction.POWEROFF" class="add-link hide-from-toc">POWEROFF</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="ShutdownAction.REBOOT">
+<td><h3 id="ShutdownAction.REBOOT" class="add-link hide-from-toc">REBOOT</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="ShutdownAction.REBOOT_TO_RECOVERY">
+<td><h3 id="ShutdownAction.REBOOT_TO_RECOVERY" class="add-link hide-from-toc">REBOOT_TO_RECOVERY</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="ShutdownAction.REBOOT_TO_BOOTLOADER">
+<td><h3 id="ShutdownAction.REBOOT_TO_BOOTLOADER" class="add-link hide-from-toc">REBOOT_TO_BOOTLOADER</h3></td>
+            <td><code>4</code></td>
+            <td></td>
         </tr>
 </table>
 
@@ -1046,6 +1077,16 @@ parse the |reason| field.</p>
             <td><p>The runtime of the device before it rebooted. This is the amount of time since boot
 excluding any time spent in suspend-to-idle.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
+</td>
+        </tr>
+        <tr id="LastReboot.action">
+<td><h3 id="LastReboot.action" class="add-link hide-from-toc">6</h3></td>
+            <td><code>action</code></td>
+            <td>
+                <code><a class='link' href='#ShutdownAction'>ShutdownAction</a></code>
+            </td>
+            <td><p>How a device last shutdown.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
