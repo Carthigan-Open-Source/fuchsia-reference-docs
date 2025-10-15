@@ -14,43 +14,6 @@
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
-### SetDisplayPower {#DisplayPower.SetDisplayPower}
-
-<p>Set the power state of the default connected display device to <code>power_on</code>.</p>
-<p>When successfull, the connected display is turned on or off. Once the
-display device is turned off, <a class='link' href='../fuchsia.hardware.display/'>fuchsia.hardware.display</a>/<a class='link' href='../fuchsia.hardware.display/#Coordinator'>Coordinator</a>
-clients will not receive <code>OnVsync</code> events anymore until the display device is
-turned on again.</p>
-<p>Fails with ZX_ERR_NOT_SUPPORTED if the connected display fails to turn on/off.</p>
-<p>All display devices are turned on by default.</p>
-
-
-
-#### Request {#DisplayPower.SetDisplayPower_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>power_on</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#DisplayPower.SetDisplayPower_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#DisplayPower_SetDisplayPower_Result'>DisplayPower_SetDisplayPower_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### SetPowerMode {#DisplayPower.SetPowerMode}
 
 <p>Set the power state of the default connected display device to <code>power_mode</code>.</p>
@@ -165,11 +128,6 @@ race with a server receiving this and extra <code>OnVsync</code> may be received
 
 
 ## **STRUCTS**
-
-### DisplayPower_SetDisplayPower_Response  {#DisplayPower_SetDisplayPower_Response data-text="DisplayPower_SetDisplayPower_Response"}
-*Defined in [fuchsia.ui.display.singleton/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/power.fidl;l=75)*
-
-&lt;EMPTY&gt;
 
 ### DisplayPower_SetPowerMode_Response  {#DisplayPower_SetPowerMode_Response data-text="DisplayPower_SetPowerMode_Response"}
 *Defined in [fuchsia.ui.display.singleton/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/power.fidl;l=61)*
@@ -289,28 +247,6 @@ This is the display's maximum vertical refresh rate, in millihertz (0.001 Hz).</
 
 
 ## **UNIONS**
-
-### DisplayPower_SetDisplayPower_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DisplayPower_SetDisplayPower_Result data-text="DisplayPower_SetDisplayPower_Result"}
-*Defined in [fuchsia.ui.display.singleton/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/power.fidl;l=75)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="DisplayPower_SetDisplayPower_Result.response">
-<td><h3 id="DisplayPower_SetDisplayPower_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#DisplayPower_SetDisplayPower_Response'>DisplayPower_SetDisplayPower_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="DisplayPower_SetDisplayPower_Result.err">
-<td><h3 id="DisplayPower_SetDisplayPower_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
 
 ### DisplayPower_SetPowerMode_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DisplayPower_SetPowerMode_Result data-text="DisplayPower_SetPowerMode_Result"}
 *Defined in [fuchsia.ui.display.singleton/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/power.fidl;l=61)*
