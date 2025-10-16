@@ -128,11 +128,8 @@ acknowledgment returns. Non-compliance results in channel closure.</p>
 &lt;EMPTY&gt;
 
 ## MediaButtonsListener {#MediaButtonsListener}
-*Defined in [fuchsia.ui.policy/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/device_listener.fidl;l=40)*
-<p>A listener for media buttons events.
-<a class='link' href='../fuchsia.ui.policy/'>fuchsia.ui.policy</a>/<a class='link' href='../fuchsia.ui.policy/#DeviceListenerRegistry.RegisterMediaButtonsListener'>DeviceListenerRegistry.RegisterMediaButtonsListener</a>
-will consume this listener interface and call <code>OnMediaButtonsEvent</code> when the
-registered media buttons event occurs.</p>
+*Defined in [fuchsia.ui.policy/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/device_listener.fidl;l=54)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 ### OnEvent {#MediaButtonsListener.OnEvent}
@@ -176,12 +173,8 @@ registered media buttons event occurs.</p>
 
 
 ## TouchButtonsListener {#TouchButtonsListener}
-*Defined in [fuchsia.ui.policy/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/device_listener.fidl;l=57)*
-<p>A listener for touch buttons events.
-<a class='link' href='../fuchsia.ui.policy/'>fuchsia.ui.policy</a>/<a class='link' href='../fuchsia.ui.policy/#DeviceListenerRegistry.RegisterTouchButtonsListener'>DeviceListenerRegistry.RegisterTouchButtonsListener</a>
-will consume this listener interface and call <code>OnEvent</code> when the
-registered touch buttons event occurs.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
+*Defined in [fuchsia.ui.policy/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/device_listener.fidl;l=78)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 ### OnEvent {#TouchButtonsListener.OnEvent}
