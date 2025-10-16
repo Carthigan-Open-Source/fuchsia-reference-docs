@@ -12870,7 +12870,7 @@ Create a Product Bundle using the outputs of Product Assembly.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product create-old --product-name <product-name> --product-version <product-version> [--partitions <partitions>] [--system-a <system-a>] [--system-b <system-b>] [--system-r <system-r>] [--tuf-keys <tuf-keys>] [--update-package-version-file <update-package-version-file>] [--update-package-epoch <update-package-epoch>] [--virtual-device <virtual-device...>] [--recommended-device <recommended-device>] --out-dir <out-dir> [--delivery-blob-type <delivery-blob-type>] [--with-deprecated-flash-manifest] [--gerrit-size-report <gerrit-size-report>]
+Usage:  ffx product create-old --product-name <product-name> --product-version <product-version> [--partitions <partitions>] [--system-a <system-a>] [--system-b <system-b>] [--system-r <system-r>] [--tuf-keys <tuf-keys>] [--ota-manifest-key <ota-manifest-key>] [--update-package-version-file <update-package-version-file>] [--update-package-epoch <update-package-epoch>] [--virtual-device <virtual-device...>] [--recommended-device <recommended-device>] --out-dir <out-dir> [--delivery-blob-type <delivery-blob-type>] [--with-deprecated-flash-manifest] [--gerrit-size-report <gerrit-size-report>]
 
 ```
 
@@ -12884,6 +12884,7 @@ __Options__ | &nbsp;
 | <nobr>--system-b</nobr> | path to an assembly manifest, which specifies images to put in slot B.
 | <nobr>--system-r</nobr> | path to an assembly manifest, which specifies images to put in slot R.
 | <nobr>--tuf-keys</nobr> | path to the directory of TUF keys, which should include root.json, snapshot.json, targets.json, and timestamp.json. If provided, then a TUF repository will be created inside the product bundle and filled with the product blobs.
+| <nobr>--ota-manifest-key</nobr> | path to the Ed25519 private key in PEM format to sign the ota manifest.
 | <nobr>--update-package-version-file</nobr> | file containing the version of the Product to put in the update package.
 | <nobr>--update-package-epoch</nobr> | backstop OTA version. Fuchsia will reject updates with a lower epoch.
 | <nobr>--virtual-device</nobr> | path to a Virtual Device Specification file to include in the product bundle. May be repeated to include multiple Virtual Devices.
@@ -13197,7 +13198,7 @@ Construct a product bundle using a platform, product config, and board config.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product-bundle create [--platform <platform>] [--product-config <product-config>] [--board-config <board-config>] [--output-name <output-name>] [--output-version <output-version>] [--tuf-keys <tuf-keys>] [--stage] [--out <out>] [--auth <auth>] [product_config_board_config_combo]
+Usage:  ffx product-bundle create [--platform <platform>] [--product-config <product-config>] [--board-config <board-config>] [--output-name <output-name>] [--output-version <output-version>] [--tuf-keys <tuf-keys>] [--ota-manifest-key <ota-manifest-key>] [--stage] [--out <out>] [--auth <auth>] [product_config_board_config_combo]
 
 ```
 
@@ -13210,6 +13211,7 @@ __Options__ | &nbsp;
 | <nobr>--output-name</nobr> | the name to add to the output product bundle. Defaults to product_config.board_config.
 | <nobr>--output-version</nobr> | the version to add to the output product bundle.
 | <nobr>--tuf-keys</nobr> | the tuf keys to use.
+| <nobr>--ota-manifest-key</nobr> | path to the Ed25519 private key in PEM format to sign the ota manifest.
 | <nobr>--stage</nobr> | prepare the assembly inputs, but do not run assembly yet.
 | <nobr>--out</nobr> | the location to write the product bundle to.
 | <nobr>--auth</nobr> | authentication method to use.
