@@ -40,8 +40,8 @@ given data, filling any new, unwritten content with zero bytes.
 
 If the resize operation fails after some amount of data was written to the
 stream, the function will return successfully.  If no bytes were written to
-stream, the operation will return `ZX_ERR_FILE_BIG` or `ZX_ERR_NO_SPACE`,
-as appropriate.
+stream, the operation will return `ZX_ERR_FILE_BIG`, `ZX_ERR_OUT_OF_RANGE`, or
+`ZX_ERR_NO_SPACE`, as appropriate.
 
 If a NULL *actual* is passed in, it will be ignored.
 
@@ -80,6 +80,9 @@ unsupported bit set to 1.
 `ZX_ERR_FILE_BIG`  the stream has exceeded a predefined maximum size limit.
 
 `ZX_ERR_NO_SPACE`  the underlying storage medium does not have sufficient space.
+
+`ZX_ERR_OUT_OF_RANGE`  attempt to write to a position that cannot be accommodated
+by the underlying VMO.
 
 ## See also
 
