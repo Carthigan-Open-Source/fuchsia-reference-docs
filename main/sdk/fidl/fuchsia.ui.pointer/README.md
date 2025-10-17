@@ -189,7 +189,7 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
 ## **STRUCTS**
 
 ### MouseEventStreamInfo  {#MouseEventStreamInfo data-text="MouseEventStreamInfo"}
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=168)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=216)*
 <p>The status of a mouse event stream, sent from server to client.</p>
 <p>Invariant: a client's mouse events are bracketed by
 <a class='link' href='#MouseViewStatus.ENTERED'>MouseViewStatus.ENTERED</a> and <a class='link' href='#MouseViewStatus.EXITED'>MouseViewStatus.EXITED</a>.</p>
@@ -212,6 +212,22 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
             </td>
             <td><p>The mouse event stream's enter/exit status, sent from server to client.</p>
 </td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### MouseSourceWatchResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MouseSourceWatchResponse data-text="MouseSourceWatchResponse"}
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=59)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="MouseSourceWatchResponse.events">
+            <td><code>events</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#MouseEvent'>MouseEvent</a>&gt;:128</code>
+            </td>
+            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -252,7 +268,7 @@ coordinates.</li>
 </table>
 
 ### TouchInteractionId  {#TouchInteractionId data-text="TouchInteractionId"}
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=159)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=204)*
 <p>A unique identifier for a &quot;interaction&quot; of touch events in an event stream.
 Touch events are observed as a succession of interactions, as fingers engage
 and disengage with the display.</p>
@@ -306,7 +322,7 @@ most one open interaction at a time.</p>
 </table>
 
 ### TouchInteractionResult  {#TouchInteractionResult data-text="TouchInteractionResult"}
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=189)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=234)*
 <p>The result of gesture disambiguation for a interaction of touch events, sent
 from server to client.</p>
 
@@ -328,6 +344,22 @@ from server to client.</p>
             </td>
             <td><p>The interaction's disposition, sent from server to client.</p>
 </td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TouchSourceWatchResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TouchSourceWatchResponse data-text="TouchSourceWatchResponse"}
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=98)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="TouchSourceWatchResponse.events">
+            <td><code>events</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#TouchEvent'>TouchEvent</a>&gt;:128</code>
+            </td>
+            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -443,7 +475,7 @@ interactions, as fingers engage and disengage with the display.</p>
 ### MouseViewStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MouseViewStatus data-text="MouseViewStatus"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=177)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=225)*
 <p>A description of mouse event stream's relationship to this view.</p>
 
 <table>
@@ -465,7 +497,7 @@ Type: <code>uint32</code>
 ### TouchInteractionStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchInteractionStatus data-text="TouchInteractionStatus"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=198)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=243)*
 <p>A description of the interaction's relationship to this client.</p>
 
 <table>
@@ -487,7 +519,7 @@ Type: <code>uint32</code>
 ### TouchResponseType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchResponseType data-text="TouchResponseType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=226)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=271)*
 <p>The possible interaction dispositions that a client can respond with to a
 given |TouchPointerSample|. Used as part of a gesture disambiguation scheme.</p>
 <p>The responses are based on the idea of an ownership claim on a interaction.
@@ -586,7 +618,7 @@ priority over lower-priority &quot;yes&quot; claims.</p>
 ### MouseDeviceInfo  {#MouseDeviceInfo data-text="MouseDeviceInfo"}
 
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=97)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=145)*
 <p>Information about a device that issues a mouse event stream.</p>
 
 <table>
@@ -639,12 +671,11 @@ Required.</p>
         </tr>
 </table>
 
-### MouseEvent  {#MouseEvent data-text="MouseEvent"}
+### MouseEvent [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MouseEvent data-text="MouseEvent"}
 
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=57)*
-<p>The self-sufficient, self-consistent collection of pointer-related data,
-sent from server to client.</p>
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=102)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -722,12 +753,21 @@ primary mouse button, but is ultimately a product-specific policy.</p>
 component boundaries or abstraction layers.</p>
 </td>
         </tr>
+        <tr id="MouseEvent.wake_lease">
+<td><h3 id="MouseEvent.wake_lease" class="add-link hide-from-toc">7</h3></td>
+            <td><code>wake_lease</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td><p>Optional wake lease for power baton passing.</p>
+</td>
+        </tr>
 </table>
 
 ### MousePointerSample  {#MousePointerSample data-text="MousePointerSample"}
 
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=127)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=175)*
 <p>A description of each sampled data point in a mouse event stream.</p>
 <p><code>MousePointerSample</code> may bundle multiple state changes into one event.
 For example, if user scrolls mouse wheel and presses the left buttton
@@ -830,7 +870,7 @@ on non precision scroll device for smooth scrolling.</p>
 ### TouchDeviceInfo  {#TouchDeviceInfo data-text="TouchDeviceInfo"}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=131)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=176)*
 <p>Information about a device that issues touch event streams.</p>
 
 <table>
@@ -849,12 +889,11 @@ Required.</p>
         </tr>
 </table>
 
-### TouchEvent  {#TouchEvent data-text="TouchEvent"}
+### TouchEvent [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TouchEvent data-text="TouchEvent"}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=96)*
-<p>The self-sufficient, self-consistent collection of pointer-related data,
-sent from server to client.</p>
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=138)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -930,12 +969,21 @@ events.</p>
 component boundaries or abstraction layers.</p>
 </td>
         </tr>
+        <tr id="TouchEvent.wake_lease">
+<td><h3 id="TouchEvent.wake_lease" class="add-link hide-from-toc">7</h3></td>
+            <td><code>wake_lease</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td><p>Optional wake lease for power baton passing.</p>
+</td>
+        </tr>
 </table>
 
 ### TouchPointerSample  {#TouchPointerSample data-text="TouchPointerSample"}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=176)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=221)*
 <p>A description of each sampled data point in a touch event stream.
 All fields are required.</p>
 
@@ -973,7 +1021,7 @@ All fields are required.</p>
 ### TouchResponse  {#TouchResponse data-text="TouchResponse"}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=210)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=255)*
 <p>A feedback event per |Event|, sent from client to server.</p>
 <p>Only |TouchPointerSample| requires a |TouchResponseType|; for other events,
 the server expects an empty |TouchResponse| table.</p>
@@ -1052,7 +1100,7 @@ component boundaries or abstraction layers.</p>
 </td>
         </tr>
         <tr id="RelativeMotion">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=118">RelativeMotion</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=166">RelativeMotion</a></td>
             <td>
                 <code>array</code>[<code>2</code>]</td>
             <td><p>The relative motion performed by a mouse device.</p>
@@ -1063,7 +1111,7 @@ component boundaries or abstraction layers.</p>
 </td>
         </tr>
         <tr id="RelativeMotionRange">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=94">RelativeMotionRange</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=142">RelativeMotionRange</a></td>
             <td>
                 <code>array</code>[<code>2</code>]</td>
             <td><p>The valid values of relative motion for a mouse device.</p>

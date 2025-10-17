@@ -128,6 +128,24 @@ call, and (2) the |Device| is connected.</p>
 &lt;EMPTY&gt;
 
 
+## **STRUCTS**
+
+### DeviceInjectRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceInjectRequest data-text="DeviceInjectRequest"}
+*Defined in [fuchsia.ui.pointerinjector/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/device.fidl;l=98)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="DeviceInjectRequest.events">
+            <td><code>events</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Event'>Event</a>&gt;:128</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 ## **ENUMS**
 
@@ -391,10 +409,11 @@ the current system).</p>
         </tr>
 </table>
 
-### Event  {#Event data-text="Event"}
+### Event [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Event data-text="Event"}
 
 
-*Defined in [fuchsia.ui.pointerinjector/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/event.fidl;l=85)*
+*Defined in [fuchsia.ui.pointerinjector/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/event.fidl;l=103)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -426,6 +445,15 @@ the current system).</p>
             </td>
             <td><p>An identifier to correlate this event's send/receive occurrence across
 component boundaries or abstraction layers.</p>
+</td>
+        </tr>
+        <tr id="Event.wake_lease">
+<td><h3 id="Event.wake_lease" class="add-link hide-from-toc">4</h3></td>
+            <td><code>wake_lease</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td><p>Optional wake lease for power baton passing.</p>
 </td>
         </tr>
 </table>
