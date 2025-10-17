@@ -2337,6 +2337,26 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: child
+  path: //src/devices/tests/v2/dictionary-offers
+  short_description: Driver Framework dictionary integration test child driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/dictionary-offers
+  short_description: Driver Framework dictionary integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: leaf
   path: //src/devices/tests/v2/dynamic_offers
   short_description: Driver Framework dynamic offers integration test leaf driver
