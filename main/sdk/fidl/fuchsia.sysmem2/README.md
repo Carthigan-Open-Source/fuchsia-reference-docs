@@ -3849,7 +3849,7 @@ server propagation of failures.</li>
 &lt;EMPTY&gt;
 
 ### PixelFormatAndModifier  {#PixelFormatAndModifier data-text="PixelFormatAndModifier"}
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=320)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=323)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3907,7 +3907,7 @@ needs to specify <code>ImageFormatConstraints</code> without constraining the
 ### CoherencyDomain [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CoherencyDomain data-text="CoherencyDomain"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=314)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=317)*
 <p><code>INACCESSIBLE</code> is only for cases where there is no CPU access to the
 buffers.</p>
 <p>Device-local memory that isn't reachable from the CPU is <code>CoherencyDomain</code>
@@ -4281,7 +4281,7 @@ duplicate via this field.</p>
 ### BufferCollectionConstraints  {#BufferCollectionConstraints data-text="BufferCollectionConstraints"}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=31)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=34)*
 <p>Constraints on allocated buffers and, optionally, constraints on images
 stored in the buffers. These constraints can be specified per-participant.
 The sysmem service implements aggregation of constraints from multiple
@@ -4693,7 +4693,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferMemoryConstraints  {#BufferMemoryConstraints data-text="BufferMemoryConstraints"}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=205)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=208)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
 
 <table>
@@ -4841,6 +4841,41 @@ that the secure heap is acceptable via <code>heap_permitted</code>, or specify
                 <code>uint64</code>
             </td>
             <td><p>This field will always be set by sysmem.</p>
+<p>Rule for producers: For <code>BufferCollectionInfo</code> with
+<code>ImageFormatConstraints</code>, storing an image of a given <code>ImageFormat</code> in a
+buffer of that <code>BufferCollection</code> is only allowed if the result of
+calling <code>ImageFormatImageSize</code> or a strictly equivalent computation is
+less than or equal to <code>size_bytes</code>.</p>
+<p>Producer participants <em>must</em> stay within <code>size_bytes</code> when determining
+whether an image will fit in a buffer, even if the VMO's size is larger
+than this.</p>
+<p>Note: The VMO's zx_vmo_get_stream_size / ZX_PROP_VMO_CONTENT_SIZE are
+not usable for this purpose, as that can't be set (and get returns
+0) for all VMO types that sysmem actually allocates (at least so far).
+In any case zx_vmo_get_stream_size is about current content size not max
+permitted content size.</p>
+<p>Any future padding-only constraint which is irrelevant to a non-padding
+participant when locating each valid pixel's valid data will be
+accounted for by checking ImageFormatImageSize() against <code>size_bytes</code>
+instead of the VMO size.</p>
+<p>Following this rule allows producers to not need to worry about
+arbitrary padding requirements of other participants, including
+future-added padding-only constraints.</p>
+<p>The <code>bytes_per_row</code> and rounding up to a tile size boundary are included
+in ImageFormatImageSize and accounted for in <code>size_bytes</code>, even though
+these two aspects are partially about padding. These two aspects are
+included in the <code>ImageFormatImageSize</code> calculation because these two
+aspects are also relevant to all participants that need to locate pixel
+data.</p>
+<p>With the exception of <code>bytes_per_row</code> and rounding up to a tile size
+boundary when not PixelFormatModifier.Linear (and no other exceptions),
+this field does not include any extra VMO size padding that is added
+because of participant-specific padding constraint(s).</p>
+<p>The same <code>size_bytes</code> value is sent to all participants.</p>
+<p>This field is not page aligned. This value rounded up to
+zx_system_page_size() boundary is guaranteed to be less than or equal
+the buffer VMO size. In other words, the VMO is allowed to have more
+pages than implied by this value.</p>
 </td>
         </tr>
         <tr id="BufferMemorySettings.is_physically_contiguous">
@@ -5185,7 +5220,7 @@ during aggregation by the assembly tool).</p>
 ### Heap  {#Heap data-text="Heap"}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=174)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=177)*
 <p>A reference to a heap instance.</p>
 <p>A given heap instance can have more than one <code>Heap</code> which can be used to
 refer to the heap instance. Comparing <code>Heap</code> tables without knowledge of
@@ -5227,7 +5262,7 @@ specifying the singleton heap in
 <a class='link' href='#fuchsia.sysmem2.BufferMemoryConstraints.permitted_heaps'>fuchsia.sysmem2.BufferMemoryConstraints.permitted_heaps</a> can leave
 this field un-set, or set it to zero. Sysmem will always fill out this
 field for the heap indicated in
-<a class='link' href='#fuchsia.sysmem2.BufferMemmorySettings.heap'>fuchsia.sysmem2.BufferMemmorySettings.heap</a> (for a singleton heap the
+<a class='link' href='#fuchsia.sysmem2.BufferMemorySettings.heap'>fuchsia.sysmem2.BufferMemorySettings.heap</a> (for a singleton heap the
 <code>id</code> field will be set to 0 by sysmem).</p>
 </td>
         </tr>
@@ -5236,7 +5271,7 @@ field for the heap indicated in
 ### ImageFormatConstraints  {#ImageFormatConstraints data-text="ImageFormatConstraints"}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=337)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=340)*
 <p>Describes constraints on layout of image data in buffers.</p>
 
 <table>
@@ -5515,7 +5550,9 @@ than for a consumer to set these fields.</p>
 intersection, the <code>required_min_size</code> and <code>required_max_size</code> aggregate
 by effectively taking the union.</p>
 <p>This field aggregates by taking the min per component, and
-required_max_size aggregates by taking the max per component.</p>
+required_max_size aggregates by taking the max per component. In
+addition the aggregated required_max_size is included in the aggregated
+required_max_size_list.</p>
 <p>Un-set is treated as 0xFFFFFFFF, 0xFFFFFFFF.</p>
 </td>
         </tr>
@@ -5525,7 +5562,30 @@ required_max_size aggregates by taking the max per component.</p>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
             </td>
-            <td><p>See also <code>required_min_size</code>. Un-set is treated as 0, 0.</p>
+            <td><p>This field is deprecated. The replacement is required_max_size_list.</p>
+<p>See also <code>required_min_size</code> and <code>required_max_size_list</code>. Un-set is
+treated as 0, 0.</p>
+<p>In the BufferCollectionInfo returned from sysmem, this field has the max
+across all participants' required_max_size fields, for width and height
+separately. In addition, the allocated buffer is large enough to store
+an image that is this max-of-all-widths by max-of-all-heights. This has
+the potential to allocate buffers that are larger than necessary, for
+example if the participant is trying to make sure the buffer can store
+both landscape and portrait images. In contrast, required_max_size_list
+allows listing those separately so they can be handled better by the
+server. See required_max_size_list and please switch to that field.</p>
+<p>When this field is set, the provided size is aggregated by taking max of
+across all participants' required_max_size fields, and that aggregated
+result is put in this field in the BufferCollectionInfo from the server,
+and is also treated as an additional item in the aggregated
+required_max_size_list (even if that field is not set by any client).
+See required_max_size_list. This behavior is for maintaining backward
+compatibility for clients using required_max_size before it was
+deprecated, and for overall compatibility with required_max_size_list,
+but this behavior is itself deprecated as well. Please switch to only
+using required_max_size_list.</p>
+<p>Please don't add additional usages of this field.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 </td>
         </tr>
         <tr id="ImageFormatConstraints.bytes_per_row_divisor">
@@ -5686,6 +5746,61 @@ informational / debugging purposes.</p>
 <p>If the format chosen for allocation doesn't have an A channel, this
 field will be un-set in the allocation result.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
+</td>
+        </tr>
+        <tr id="ImageFormatConstraints.required_max_size_list">
+<td><h3 id="ImageFormatConstraints.required_max_size_list" class="add-link hide-from-toc">18</h3></td>
+            <td><code>required_max_size_list</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a>&gt;:64</code>
+            </td>
+            <td><p>If an entry in this list has width or height greater than max_size width
+or height respectively (evaluated both before and again after
+aggregation), allocation will fail.</p>
+<p>This field aggregates by appending the entries to an overall list, or in
+other words, this field does not aggregate; all entries from all
+participants must be satisfied by the allocated buffer(s) or the
+allocation will fail. This lack of aggregation is to avoid
+larger-than-necessary buffers if one participant specifies a large width
+and small height and another participant specifies a small width and
+large height, or more likely, if a single participant specifies those
+two entries (for example). In that case, the buffer's
+<code>BufferMemorySettings.size_bytes</code> needs to be large enough to store the
+larger (in bytes) of the specified sizes (given available ranges of
+other ImageFormatConstraints), but not the max width and max height
+across all specified sizes used as the width and height of a single
+image.</p>
+<p>Under the resulting <code>BufferCollectionInfo</code>, <code>max_size</code> is the max
+allowed value for each dimension separately, but this does not imply
+that an image of max_size can fit in the buffer (typically won't). In
+contrast, any image that's no bigger than an entry in the returned
+<code>required_max_size_list</code> will fit in the buffer. The returned list will
+have redundant entries removed, so a client's entry may not be present
+if another entry covers the client's entry; this also removes any
+duplicates. The correct way to check if an image will fit is to check
+that <code>ImageFormatImageSize()</code> is less than or equal to
+<code>BufferMemorySettings.size_bytes</code>.</p>
+<p>Until <code>required_max_size</code> is removed, the returned
+<code>required_max_size_list</code> will, if any participants specified
+<code>required_max_size</code>, ensure that the aggregated (using max width and max
+height) <code>required_max_size</code> will fit in the allocated buffer. This does
+not imply that there will necessarily be an entry that indicates this
+specific aggregated <code>required_max_size</code>, as that entry can be removed if
+it's covered by another entry.</p>
+<p>In contrast to <code>max_size</code>, an entry can be added to
+<code>required_max_size_list</code> to ensure the buffer actually has the capacity
+to store an image that has both width and height less than or equal to
+the entry's width and height respectively. See
+<code>BufferMemorySettings.size_bytes</code> for more on what &quot;capacity&quot; means
+here.</p>
+<p>A typical usage of more than one entry in this list would be specifying
+that each buffer needs to be able to store up to a given portrait size
+and also up to a given landscape size. In general, more than one entry
+makes sense if the participant needs to ensure that the buffer can be
+used to store images of a few different aspect ratios at up to the
+listed size per aspect ratio. In the response from the server, redundant
+entries are removed.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -6898,6 +7013,15 @@ is limited to a separate maximum that is not settable via these protocols.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum size of <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#ImageFormatConstraints.color_spaces'>ImageFormatConstraints.color_spaces</a>.</p>
+</td>
+        </tr>
+        <tr id="MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_REQUIRED_MAX_SIZE_LIST">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=27">MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_REQUIRED_MAX_SIZE_LIST</a></td>
+                <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
         <tr id="MAX_COUNT_PIXEL_FORMAT_AND_MODIFIERS">
