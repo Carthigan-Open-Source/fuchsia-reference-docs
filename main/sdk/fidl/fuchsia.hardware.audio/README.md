@@ -1997,7 +1997,7 @@ the caller waits for a prerequisite to be satisfied.</p>
             <td><code>6</code></td>
             <td><p>A fatal error has occurred in the driver. The connection is no longer
 usable and the client should close it.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>

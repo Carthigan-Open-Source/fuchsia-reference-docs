@@ -10,12 +10,12 @@
 
 ## BootController {#BootController}
 *Defined in [fuchsia.sys2/system_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/system_controller.fidl;l=18)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 
 ### Notify {#BootController.Notify}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 
 

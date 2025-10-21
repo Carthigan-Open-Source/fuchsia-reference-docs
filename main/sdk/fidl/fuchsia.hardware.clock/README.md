@@ -122,7 +122,7 @@ Returns <code>ZX_ERR_NOT_SUPPORTED</code> if this clock type does not support <c
 ### GetProperties {#Clock.GetProperties}
 
 <p>Returns the static properties of a clock.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 
 
@@ -734,7 +734,7 @@ device tree.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum length of the clock name.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>

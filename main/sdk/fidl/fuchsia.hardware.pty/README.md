@@ -485,7 +485,7 @@ in append mode.</li>
                     <td><code>fuchsia.hardware.pty/Device</code></td>
                     <td><code>String</code></td>
             <td><p>Legacy protocol name. Use the generated discoverable protocol name instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span></div>
 </td>
         </tr>
         <tr id="EVENT_HANGUP">

@@ -294,7 +294,7 @@ timeline.</p>
 <p>Refer to [SetAndWait] documentation for the functionality details, and
 especially see the section &quot;Return value&quot; for the return value
 subtleties.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 
 
@@ -341,7 +341,7 @@ subtleties.</p>
 ### InstantUtc  {#InstantUtc data-text="InstantUtc"}
 *Defined in [fuchsia.time.alarms/wake_alarms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.alarms/wake_alarms.fidl;l=20)*
 <p>A timestamp denoting an instant on the UTC timeline.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -446,7 +446,7 @@ server end of the connection has a bug that must be fixed.</p>
             <td><code>4</code></td>
             <td><p>A parameter provided by the user is incorrect. For example, providing
 an empty value for <code>alarm_id</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>

@@ -854,7 +854,7 @@ the parent View, the user expects to interact with the child's Content.</p>
 a call to |CreateImage| or |CreateFilledRect|. For details on the different blend functions
 that are available, please refer to the BlendMode2 enum. If this function is not called,
 the default blendmode is BlendMode2::REPLACE.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 
 
@@ -1895,7 +1895,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=50)*
 <p>The set of possible blending functions to choose from when determining how an image should
 be composited on top of other images.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

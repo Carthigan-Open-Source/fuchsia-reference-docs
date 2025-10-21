@@ -18735,7 +18735,7 @@ Type: <code>uint16</code>
                     <td><code>fuchsia.posix.socket/DatagramSocket</code></td>
                     <td><code>String</code></td>
             <td><p>Legacy protocol name. Use the generated discoverable protocol name instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span></div>
 </td>
         </tr>
         <tr id="FAST_UDP_WAIT_MANY_MAXIMUM_ITEMS">
@@ -18813,7 +18813,7 @@ for errors on the zircon socket in the same call.</p>
                     <td><code>fuchsia.posix.socket/StreamSocket</code></td>
                     <td><code>String</code></td>
             <td><p>Legacy protocol name. Use the generated discoverable protocol name instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span></div>
 </td>
         </tr>
         <tr id="SYNCHRONOUS_DATAGRAM_SOCKET_PROTOCOL_NAME">
@@ -18821,7 +18821,7 @@ for errors on the zircon socket in the same call.</p>
                     <td><code>fuchsia.posix.socket/SynchronousDatagramSocket</code></td>
                     <td><code>String</code></td>
             <td><p>Legacy protocol name. Use the generated discoverable protocol name instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span></div>
 </td>
         </tr>
         <tr id="USER_SIGNAL_0">
@@ -18882,7 +18882,7 @@ for errors on the zircon socket in the same call.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=1053">TcpState</a></td>
             <td>
                 <code>fuchsia.net.tcp/State</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>

@@ -177,7 +177,7 @@ appropriate driver to bind the child to.</p>
 
 <p>Event that is triggered when the associated <code>Node</code> is bound to a driver.
 Replaced with WaitForDriver.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span></div>
 
 
 
@@ -251,7 +251,7 @@ For a successfully started driver this returns immediately with the token of the
 node that the driver started on.
 If an error happens we wait until bootup is complete, which is when all drivers that
 can bind and start have done so, before returning the error.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 
 
@@ -840,14 +840,14 @@ in its name.</p>
 <td><h3 id="NodeError.OFFER_SOURCE_INSTANCE_FILTER_MISSING" class="add-link hide-from-toc">OFFER_SOURCE_INSTANCE_FILTER_MISSING</h3></td>
             <td><code>14</code></td>
             <td><p>The Node is missing source instance filters,</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="NodeError.OFFER_RENAMED_INSTANCES_MISSING">
 <td><h3 id="NodeError.OFFER_RENAMED_INSTANCES_MISSING" class="add-link hide-from-toc">OFFER_RENAMED_INSTANCES_MISSING</h3></td>
             <td><code>15</code></td>
             <td><p>The Node is missing renamed instances,</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>
@@ -1413,7 +1413,7 @@ driver framework to discern additional information about this node.</p>
             </td>
             <td><p>Root VMAR the driver is mapped into. All child mappings should be placed into this VMAR
 if they want to have the same scheduler profile applied to them.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>
@@ -1691,7 +1691,7 @@ Will not be provided when the symbol originates from the primary parent.</p>
 
 ### DriverResult [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DriverResult data-text="DriverResult"}
 *Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=240)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DriverResult.driver_started_node_token">

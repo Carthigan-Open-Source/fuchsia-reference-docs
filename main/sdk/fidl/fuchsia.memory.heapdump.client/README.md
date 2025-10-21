@@ -294,7 +294,7 @@ needs a unique match.</p>
             </td>
             <td><p>Number of allocated memory blocks that have been aggregated into this element.
 1 by default.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>

@@ -492,7 +492,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 
 <p>Identical to <code>AddRouteFromDictionary</code>, except it does not accept <code>from_dictionary</code> which
 it always sets to &quot;.&quot;.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 29</span></div>
 <p><b>DEPRECATED </b>- use AddRouteFromDictionary instead</p>
 
 
@@ -551,7 +551,7 @@ involved manifests to fail validation.</li>
 <li><code>BUILD_ALREADY_CALLED</code>: The <code>Builder.Build</code> function has been called
 for this realm, and thus this <code>Realm</code> channel can no longer be used.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 
 
@@ -1651,7 +1651,7 @@ component.</p>
             </td>
             <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
 the capability. Superseded by <a class='link' href='#Realm.AddRouteFromDictionary'>Realm.AddRouteFromDictionary</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -1747,7 +1747,7 @@ component.</p>
             </td>
             <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
 the capability. Superseded by <a class='link' href='#Realm.AddRouteFromDictionary'>Realm.AddRouteFromDictionary</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -1930,7 +1930,7 @@ component.</p>
             </td>
             <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
 the capability. Superseded by <a class='link' href='#Realm.AddRouteFromDictionary'>Realm.AddRouteFromDictionary</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -1983,7 +1983,7 @@ leading slash and omit a trailing slash, e.g.
             </td>
             <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
 the capability. Superseded by <a class='link' href='#Realm.AddRouteFromDictionary'>Realm.AddRouteFromDictionary</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -2036,7 +2036,7 @@ leading slash and omit a trailing slash, e.g.
             </td>
             <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
 the capability. Superseded by <a class='link' href='#Realm.AddRouteFromDictionary'>Realm.AddRouteFromDictionary</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -2102,7 +2102,7 @@ component.</p>
             </td>
             <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
 the capability. Superseded by <a class='link' href='#Realm.AddRouteFromDictionary'>Realm.AddRouteFromDictionary</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>

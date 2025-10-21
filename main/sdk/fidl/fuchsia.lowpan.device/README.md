@@ -898,7 +898,7 @@ considered as a synonym to Role::ROUTER.</p>
                 <code><a class='link' href='#BorderAgentCounters'>BorderAgentCounters</a></code>
             </td>
             <td><p>Border agent related counters.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>
@@ -908,7 +908,7 @@ considered as a synonym to Role::ROUTER.</p>
 
 *Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=228)*
 <p>Counters associated with border agent functionality.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>

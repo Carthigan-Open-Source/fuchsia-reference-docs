@@ -177,7 +177,7 @@ each batch in order to continue receiving future messages.</p>
 <p>Send this socket to be drained, using the structured logs format.</p>
 <p>See <a href="https://fuchsia.dev/fuchsia-src/reference/platform-spec/diagnostics/logs-encoding">Encoding structured records</a>
 for what is expected to be received over the socket.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span></div>
 
 
 

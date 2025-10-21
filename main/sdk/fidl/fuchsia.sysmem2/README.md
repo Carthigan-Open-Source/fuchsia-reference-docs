@@ -5585,7 +5585,7 @@ deprecated, and for overall compatibility with required_max_size_list,
 but this behavior is itself deprecated as well. Please switch to only
 using required_max_size_list.</p>
 <p>Please don't add additional usages of this field.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 29</span></div>
 </td>
         </tr>
         <tr id="ImageFormatConstraints.bytes_per_row_divisor">
@@ -5800,7 +5800,7 @@ makes sense if the participant needs to ensure that the buffer can be
 used to store images of a few different aspect ratios at up to the
 listed size per aspect ratio. In the response from the server, redundant
 entries are removed.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>
@@ -7021,7 +7021,7 @@ is limited to a separate maximum that is not settable via these protocols.</p>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="MAX_COUNT_PIXEL_FORMAT_AND_MODIFIERS">

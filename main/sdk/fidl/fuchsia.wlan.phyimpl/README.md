@@ -15,7 +15,7 @@ Addr:   Address</p>
 ## **PROTOCOLS**
 
 ## WlanPhyImpl {#WlanPhyImpl}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=70)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=82)*
 
 
 ### ClearCountry {#WlanPhyImpl.ClearCountry}
@@ -210,6 +210,29 @@ is powered off.</p>
         </tr>
 </table>
 
+### GetTxPowerScenario {#WlanPhyImpl.GetTxPowerScenario}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#WlanPhyImpl.GetTxPowerScenario_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#WlanPhyImpl.GetTxPowerScenario_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanPhyImpl_GetTxPowerScenario_Result'>WlanPhyImpl_GetTxPowerScenario_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### Init {#WlanPhyImpl.Init}
 
 <p>This method can be used by the WlanPhyImpl client to send the client end of the
@@ -332,6 +355,29 @@ ZX_ERR_NOT_SUPPORTED: the feature is not supported by the driver.</p>
         </tr>
 </table>
 
+### ResetTxPowerScenario {#WlanPhyImpl.ResetTxPowerScenario}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#WlanPhyImpl.ResetTxPowerScenario_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#WlanPhyImpl.ResetTxPowerScenario_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanPhyImpl_ResetTxPowerScenario_Result'>WlanPhyImpl_ResetTxPowerScenario_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### SetBtCoexistenceMode {#WlanPhyImpl.SetBtCoexistenceMode}
 
 <p>Set the Bluetooth coexistence mode.
@@ -433,8 +479,39 @@ ZX_ERR_NOT_SUPPORTED: Specified Power Save mode not supported.</p>
         </tr>
 </table>
 
+### SetTxPowerScenario {#WlanPhyImpl.SetTxPowerScenario}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#WlanPhyImpl.SetTxPowerScenario_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanPhyImplSetTxPowerScenarioRequest'>WlanPhyImplSetTxPowerScenarioRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanPhyImpl.SetTxPowerScenario_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanPhyImpl_SetTxPowerScenario_Result'>WlanPhyImpl_SetTxPowerScenario_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## WlanPhyImplNotify {#WlanPhyImplNotify}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=54)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=66)*
 <p>This protocol is specifically meant for passing events/notifications from the WlanPhyImpl server
 to its client.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -482,52 +559,77 @@ a higher layer module if it was forwarded).</p>
 ## **STRUCTS**
 
 ### WlanPhyImplNotify_OnCriticalError_Response  {#WlanPhyImplNotify_OnCriticalError_Response data-text="WlanPhyImplNotify_OnCriticalError_Response"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=65)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=77)*
 
 &lt;EMPTY&gt;
 
 ### WlanPhyImpl_ClearCountry_Response  {#WlanPhyImpl_ClearCountry_Response data-text="WlanPhyImpl_ClearCountry_Response"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=125)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=137)*
 
 &lt;EMPTY&gt;
 
 ### WlanPhyImpl_DestroyIface_Response  {#WlanPhyImpl_DestroyIface_Response data-text="WlanPhyImpl_DestroyIface_Response"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=115)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=127)*
 
 &lt;EMPTY&gt;
 
+### WlanPhyImpl_GetTxPowerScenario_Response  {#WlanPhyImpl_GetTxPowerScenario_Response data-text="WlanPhyImpl_GetTxPowerScenario_Response"}
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=212)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="WlanPhyImpl_GetTxPowerScenario_Response.scenario">
+            <td><code>scenario</code></td>
+            <td>
+                <code><a class='link' href='#TxPowerScenario'>TxPowerScenario</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### WlanPhyImpl_Init_Response  {#WlanPhyImpl_Init_Response data-text="WlanPhyImpl_Init_Response"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=81)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=93)*
 
 &lt;EMPTY&gt;
 
 ### WlanPhyImpl_PowerDown_Response  {#WlanPhyImpl_PowerDown_Response data-text="WlanPhyImpl_PowerDown_Response"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=156)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=168)*
 
 &lt;EMPTY&gt;
 
 ### WlanPhyImpl_PowerUp_Response  {#WlanPhyImpl_PowerUp_Response data-text="WlanPhyImpl_PowerUp_Response"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=163)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=175)*
+
+&lt;EMPTY&gt;
+
+### WlanPhyImpl_ResetTxPowerScenario_Response  {#WlanPhyImpl_ResetTxPowerScenario_Response data-text="WlanPhyImpl_ResetTxPowerScenario_Response"}
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=209)*
 
 &lt;EMPTY&gt;
 
 ### WlanPhyImpl_Reset_Response  {#WlanPhyImpl_Reset_Response data-text="WlanPhyImpl_Reset_Response"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=172)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=184)*
 
 &lt;EMPTY&gt;
 
 ### WlanPhyImpl_SetBtCoexistenceMode_Response  {#WlanPhyImpl_SetBtCoexistenceMode_Response data-text="WlanPhyImpl_SetBtCoexistenceMode_Response"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=189)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=201)*
 
 &lt;EMPTY&gt;
 
 ### WlanPhyImpl_SetCountry_Response  {#WlanPhyImpl_SetCountry_Response data-text="WlanPhyImpl_SetCountry_Response"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=120)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=132)*
 
 &lt;EMPTY&gt;
 
 ### WlanPhyImpl_SetPowerSaveMode_Response  {#WlanPhyImpl_SetPowerSaveMode_Response data-text="WlanPhyImpl_SetPowerSaveMode_Response"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=139)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=151)*
+
+&lt;EMPTY&gt;
+
+### WlanPhyImpl_SetTxPowerScenario_Response  {#WlanPhyImpl_SetTxPowerScenario_Response data-text="WlanPhyImpl_SetTxPowerScenario_Response"}
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=206)*
 
 &lt;EMPTY&gt;
 
@@ -537,7 +639,7 @@ a higher layer module if it was forwarded).</p>
 ### BtCoexistenceMode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BtCoexistenceMode data-text="BtCoexistenceMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=28)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=40)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -557,7 +659,7 @@ Type: <code>uint32</code>
 ### CriticalErrorReason [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CriticalErrorReason data-text="CriticalErrorReason"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=42)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=54)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -573,10 +675,56 @@ reset of the PHY) or ignore it.</p>
         </tr>
 </table>
 
+### TxPowerScenario [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TxPowerScenario data-text="TxPowerScenario"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=22)*
+<p>Specific absorption rate scenarios that can be applied to WLAN PHY devices.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="TxPowerScenario.DEFAULT">
+<td><h3 id="TxPowerScenario.DEFAULT" class="add-link hide-from-toc">DEFAULT</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="TxPowerScenario.VOICE_CALL">
+<td><h3 id="TxPowerScenario.VOICE_CALL" class="add-link hide-from-toc">VOICE_CALL</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="TxPowerScenario.HEAD_CELL_OFF">
+<td><h3 id="TxPowerScenario.HEAD_CELL_OFF" class="add-link hide-from-toc">HEAD_CELL_OFF</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="TxPowerScenario.HEAD_CELL_ON">
+<td><h3 id="TxPowerScenario.HEAD_CELL_ON" class="add-link hide-from-toc">HEAD_CELL_ON</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="TxPowerScenario.BODY_CELL_OFF">
+<td><h3 id="TxPowerScenario.BODY_CELL_OFF" class="add-link hide-from-toc">BODY_CELL_OFF</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+        <tr id="TxPowerScenario.BODY_CELL_ON">
+<td><h3 id="TxPowerScenario.BODY_CELL_ON" class="add-link hide-from-toc">BODY_CELL_ON</h3></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr>
+        <tr id="TxPowerScenario.BODY_BT_ACTIVE">
+<td><h3 id="TxPowerScenario.BODY_BT_ACTIVE" class="add-link hide-from-toc">BODY_BT_ACTIVE</h3></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr>
+</table>
+
 ### WlanPhyImplNotifyError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanPhyImplNotifyError data-text="WlanPhyImplNotifyError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=34)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=46)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -601,7 +749,7 @@ Type: <code>uint32</code>
 ### WlanPhyImplCreateIfaceRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WlanPhyImplCreateIfaceRequest data-text="WlanPhyImplCreateIfaceRequest"}
 
 
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=93)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=105)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -640,7 +788,7 @@ protocol. This field is required.</p>
 ### WlanPhyImplDestroyIfaceRequest  {#WlanPhyImplDestroyIfaceRequest data-text="WlanPhyImplDestroyIfaceRequest"}
 
 
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=112)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=124)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -658,7 +806,7 @@ protocol. This field is required.</p>
 ### WlanPhyImplInitRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WlanPhyImplInitRequest data-text="WlanPhyImplInitRequest"}
 
 
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=77)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=89)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -677,7 +825,7 @@ Required.</p>
 ### WlanPhyImplNotifyOnCriticalErrorRequest  {#WlanPhyImplNotifyOnCriticalErrorRequest data-text="WlanPhyImplNotifyOnCriticalErrorRequest"}
 
 
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=63)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=75)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -694,7 +842,7 @@ Required.</p>
 ### WlanPhyImplSetBtCoexistenceModeRequest  {#WlanPhyImplSetBtCoexistenceModeRequest data-text="WlanPhyImplSetBtCoexistenceModeRequest"}
 
 
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=187)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=199)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -711,7 +859,7 @@ Required.</p>
 ### WlanPhyImplSetPowerSaveModeRequest  {#WlanPhyImplSetPowerSaveModeRequest data-text="WlanPhyImplSetPowerSaveModeRequest"}
 
 
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=136)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=148)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -726,10 +874,27 @@ Required.</p>
         </tr>
 </table>
 
+### WlanPhyImplSetTxPowerScenarioRequest  {#WlanPhyImplSetTxPowerScenarioRequest data-text="WlanPhyImplSetTxPowerScenarioRequest"}
+
+
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=204)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanPhyImplSetTxPowerScenarioRequest.scenario">
+<td><h3 id="WlanPhyImplSetTxPowerScenarioRequest.scenario" class="add-link hide-from-toc">1</h3></td>
+            <td><code>scenario</code></td>
+            <td>
+                <code><a class='link' href='#TxPowerScenario'>TxPowerScenario</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### WlanPhyImpl_CreateIface_Response  {#WlanPhyImpl_CreateIface_Response data-text="WlanPhyImpl_CreateIface_Response"}
 
 
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=103)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=115)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -747,7 +912,7 @@ Required.</p>
 ### WlanPhyImpl_GetPowerSaveMode_Response  {#WlanPhyImpl_GetPowerSaveMode_Response data-text="WlanPhyImpl_GetPowerSaveMode_Response"}
 
 
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=143)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=155)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -765,7 +930,7 @@ Required.</p>
 ### WlanPhyImpl_GetPowerState_Response  {#WlanPhyImpl_GetPowerState_Response data-text="WlanPhyImpl_GetPowerState_Response"}
 
 
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=179)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=191)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -782,7 +947,7 @@ Required.</p>
 ### WlanPhyImpl_GetSupportedMacRoles_Response  {#WlanPhyImpl_GetSupportedMacRoles_Response data-text="WlanPhyImpl_GetSupportedMacRoles_Response"}
 
 
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=84)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=96)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -800,7 +965,7 @@ Required.</p>
 ## **UNIONS**
 
 ### WlanPhyCountry [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyCountry data-text="WlanPhyCountry"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=20)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=32)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanPhyCountry.alpha2">
@@ -817,7 +982,7 @@ requires more than two octets.</p>
 </table>
 
 ### WlanPhyImplNotify_OnCriticalError_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImplNotify_OnCriticalError_Result data-text="WlanPhyImplNotify_OnCriticalError_Result"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=65)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=77)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanPhyImplNotify_OnCriticalError_Result.response">
@@ -847,7 +1012,7 @@ requires more than two octets.</p>
 </table>
 
 ### WlanPhyImpl_ClearCountry_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_ClearCountry_Result data-text="WlanPhyImpl_ClearCountry_Result"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=125)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=137)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanPhyImpl_ClearCountry_Result.response">
@@ -877,7 +1042,7 @@ requires more than two octets.</p>
 </table>
 
 ### WlanPhyImpl_CreateIface_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_CreateIface_Result data-text="WlanPhyImpl_CreateIface_Result"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=103)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=115)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanPhyImpl_CreateIface_Result.response">
@@ -907,7 +1072,7 @@ requires more than two octets.</p>
 </table>
 
 ### WlanPhyImpl_DestroyIface_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_DestroyIface_Result data-text="WlanPhyImpl_DestroyIface_Result"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=115)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=127)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanPhyImpl_DestroyIface_Result.response">
@@ -937,7 +1102,7 @@ requires more than two octets.</p>
 </table>
 
 ### WlanPhyImpl_GetCountry_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_GetCountry_Result data-text="WlanPhyImpl_GetCountry_Result"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=130)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=142)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanPhyImpl_GetCountry_Result.response">
@@ -967,7 +1132,7 @@ requires more than two octets.</p>
 </table>
 
 ### WlanPhyImpl_GetPowerSaveMode_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_GetPowerSaveMode_Result data-text="WlanPhyImpl_GetPowerSaveMode_Result"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=143)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=155)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanPhyImpl_GetPowerSaveMode_Result.response">
@@ -997,7 +1162,7 @@ requires more than two octets.</p>
 </table>
 
 ### WlanPhyImpl_GetPowerState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_GetPowerState_Result data-text="WlanPhyImpl_GetPowerState_Result"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=179)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=191)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanPhyImpl_GetPowerState_Result.response">
@@ -1027,7 +1192,7 @@ requires more than two octets.</p>
 </table>
 
 ### WlanPhyImpl_GetSupportedMacRoles_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_GetSupportedMacRoles_Result data-text="WlanPhyImpl_GetSupportedMacRoles_Result"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=84)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=96)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanPhyImpl_GetSupportedMacRoles_Result.response">
@@ -1056,8 +1221,38 @@ requires more than two octets.</p>
         </tr>
 </table>
 
+### WlanPhyImpl_GetTxPowerScenario_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_GetTxPowerScenario_Result data-text="WlanPhyImpl_GetTxPowerScenario_Result"}
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=212)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanPhyImpl_GetTxPowerScenario_Result.response">
+<td><h3 id="WlanPhyImpl_GetTxPowerScenario_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WlanPhyImpl_GetTxPowerScenario_Response'>WlanPhyImpl_GetTxPowerScenario_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanPhyImpl_GetTxPowerScenario_Result.err">
+<td><h3 id="WlanPhyImpl_GetTxPowerScenario_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanPhyImpl_GetTxPowerScenario_Result.framework_err">
+<td><h3 id="WlanPhyImpl_GetTxPowerScenario_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### WlanPhyImpl_Init_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_Init_Result data-text="WlanPhyImpl_Init_Result"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=81)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=93)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanPhyImpl_Init_Result.response">
@@ -1087,7 +1282,7 @@ requires more than two octets.</p>
 </table>
 
 ### WlanPhyImpl_PowerDown_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_PowerDown_Result data-text="WlanPhyImpl_PowerDown_Result"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=156)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=168)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanPhyImpl_PowerDown_Result.response">
@@ -1117,7 +1312,7 @@ requires more than two octets.</p>
 </table>
 
 ### WlanPhyImpl_PowerUp_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_PowerUp_Result data-text="WlanPhyImpl_PowerUp_Result"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=163)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=175)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanPhyImpl_PowerUp_Result.response">
@@ -1146,8 +1341,38 @@ requires more than two octets.</p>
         </tr>
 </table>
 
+### WlanPhyImpl_ResetTxPowerScenario_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_ResetTxPowerScenario_Result data-text="WlanPhyImpl_ResetTxPowerScenario_Result"}
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=209)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanPhyImpl_ResetTxPowerScenario_Result.response">
+<td><h3 id="WlanPhyImpl_ResetTxPowerScenario_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WlanPhyImpl_ResetTxPowerScenario_Response'>WlanPhyImpl_ResetTxPowerScenario_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanPhyImpl_ResetTxPowerScenario_Result.err">
+<td><h3 id="WlanPhyImpl_ResetTxPowerScenario_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanPhyImpl_ResetTxPowerScenario_Result.framework_err">
+<td><h3 id="WlanPhyImpl_ResetTxPowerScenario_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### WlanPhyImpl_Reset_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_Reset_Result data-text="WlanPhyImpl_Reset_Result"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=172)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=184)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanPhyImpl_Reset_Result.response">
@@ -1177,7 +1402,7 @@ requires more than two octets.</p>
 </table>
 
 ### WlanPhyImpl_SetBtCoexistenceMode_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_SetBtCoexistenceMode_Result data-text="WlanPhyImpl_SetBtCoexistenceMode_Result"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=189)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=201)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanPhyImpl_SetBtCoexistenceMode_Result.response">
@@ -1207,7 +1432,7 @@ requires more than two octets.</p>
 </table>
 
 ### WlanPhyImpl_SetCountry_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_SetCountry_Result data-text="WlanPhyImpl_SetCountry_Result"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=120)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=132)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanPhyImpl_SetCountry_Result.response">
@@ -1237,7 +1462,7 @@ requires more than two octets.</p>
 </table>
 
 ### WlanPhyImpl_SetPowerSaveMode_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_SetPowerSaveMode_Result data-text="WlanPhyImpl_SetPowerSaveMode_Result"}
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=139)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=151)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WlanPhyImpl_SetPowerSaveMode_Result.response">
@@ -1266,6 +1491,36 @@ requires more than two octets.</p>
         </tr>
 </table>
 
+### WlanPhyImpl_SetTxPowerScenario_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanPhyImpl_SetTxPowerScenario_Result data-text="WlanPhyImpl_SetTxPowerScenario_Result"}
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=206)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanPhyImpl_SetTxPowerScenario_Result.response">
+<td><h3 id="WlanPhyImpl_SetTxPowerScenario_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WlanPhyImpl_SetTxPowerScenario_Response'>WlanPhyImpl_SetTxPowerScenario_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanPhyImpl_SetTxPowerScenario_Result.err">
+<td><h3 id="WlanPhyImpl_SetTxPowerScenario_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanPhyImpl_SetTxPowerScenario_Result.framework_err">
+<td><h3 id="WlanPhyImpl_SetTxPowerScenario_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 
 
 ## **CONSTANTS**
@@ -1286,11 +1541,11 @@ requires more than two octets.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=192)*
+*Defined in [fuchsia.wlan.phyimpl/phyimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=217)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="wlan_phy_impl">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=193">wlan_phy_impl</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.phyimpl/phyimpl.fidl;l=218">wlan_phy_impl</a></td>
             <td>
                 <code>fuchsia.wlan.phyimpl/WlanPhyImpl</code>
             </td>

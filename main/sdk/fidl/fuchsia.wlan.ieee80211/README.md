@@ -1131,112 +1131,112 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
         <tr id="StatusCode.ENERGY_LIMITED_OPERATION_NOT_SUPPORTED">
 <td><h3 id="StatusCode.ENERGY_LIMITED_OPERATION_NOT_SUPPORTED" class="add-link hide-from-toc">ENERGY_LIMITED_OPERATION_NOT_SUPPORTED</h3></td>
             <td><code>108</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="StatusCode.REJECTED_NDP_BLOCK_ACK_SUGGESTED">
 <td><h3 id="StatusCode.REJECTED_NDP_BLOCK_ACK_SUGGESTED" class="add-link hide-from-toc">REJECTED_NDP_BLOCK_ACK_SUGGESTED</h3></td>
             <td><code>109</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="StatusCode.REJECTED_MAX_AWAY_DURATION_UNACCEPTABLE">
 <td><h3 id="StatusCode.REJECTED_MAX_AWAY_DURATION_UNACCEPTABLE" class="add-link hide-from-toc">REJECTED_MAX_AWAY_DURATION_UNACCEPTABLE</h3></td>
             <td><code>110</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="StatusCode.FLOW_CONTROL_OPERATION_SUPPORTED">
 <td><h3 id="StatusCode.FLOW_CONTROL_OPERATION_SUPPORTED" class="add-link hide-from-toc">FLOW_CONTROL_OPERATION_SUPPORTED</h3></td>
             <td><code>111</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="StatusCode.FILS_AUTHENTICATION_FAILURE">
 <td><h3 id="StatusCode.FILS_AUTHENTICATION_FAILURE" class="add-link hide-from-toc">FILS_AUTHENTICATION_FAILURE</h3></td>
             <td><code>112</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="StatusCode.UNKNOWN_AUTHENTICATION_SERVER">
 <td><h3 id="StatusCode.UNKNOWN_AUTHENTICATION_SERVER" class="add-link hide-from-toc">UNKNOWN_AUTHENTICATION_SERVER</h3></td>
             <td><code>113</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="StatusCode.DENIED_NOTIFICATION_PERIOD_ALLOCATION">
 <td><h3 id="StatusCode.DENIED_NOTIFICATION_PERIOD_ALLOCATION" class="add-link hide-from-toc">DENIED_NOTIFICATION_PERIOD_ALLOCATION</h3></td>
             <td><code>116</code></td>
             <td><p>114-115 reserved.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="StatusCode.DENIED_CHANNEL_SPLITTING">
 <td><h3 id="StatusCode.DENIED_CHANNEL_SPLITTING" class="add-link hide-from-toc">DENIED_CHANNEL_SPLITTING</h3></td>
             <td><code>117</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="StatusCode.DENIED_ALLOCATION">
 <td><h3 id="StatusCode.DENIED_ALLOCATION" class="add-link hide-from-toc">DENIED_ALLOCATION</h3></td>
             <td><code>118</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="StatusCode.CMMG_FEATURES_NOT_SUPPORTED">
 <td><h3 id="StatusCode.CMMG_FEATURES_NOT_SUPPORTED" class="add-link hide-from-toc">CMMG_FEATURES_NOT_SUPPORTED</h3></td>
             <td><code>119</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="StatusCode.GAS_FRAGMENT_NOT_AVAILABLE">
 <td><h3 id="StatusCode.GAS_FRAGMENT_NOT_AVAILABLE" class="add-link hide-from-toc">GAS_FRAGMENT_NOT_AVAILABLE</h3></td>
             <td><code>120</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="StatusCode.SUCCESS_CAG_VERSIONS_MATCH">
 <td><h3 id="StatusCode.SUCCESS_CAG_VERSIONS_MATCH" class="add-link hide-from-toc">SUCCESS_CAG_VERSIONS_MATCH</h3></td>
             <td><code>121</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="StatusCode.GLK_NOT_AUTHORIZED">
 <td><h3 id="StatusCode.GLK_NOT_AUTHORIZED" class="add-link hide-from-toc">GLK_NOT_AUTHORIZED</h3></td>
             <td><code>122</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="StatusCode.UNKNOWN_PASSWORD_IDENTIFIER">
 <td><h3 id="StatusCode.UNKNOWN_PASSWORD_IDENTIFIER" class="add-link hide-from-toc">UNKNOWN_PASSWORD_IDENTIFIER</h3></td>
             <td><code>123</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="StatusCode.DENIED_LOCAL_MAC_ADDRESS_POLICY_VIOLATION">
 <td><h3 id="StatusCode.DENIED_LOCAL_MAC_ADDRESS_POLICY_VIOLATION" class="add-link hide-from-toc">DENIED_LOCAL_MAC_ADDRESS_POLICY_VIOLATION</h3></td>
             <td><code>125</code></td>
             <td><p>124 reserved.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="StatusCode.SAE_HASH_TO_ELEMENT">
 <td><h3 id="StatusCode.SAE_HASH_TO_ELEMENT" class="add-link hide-from-toc">SAE_HASH_TO_ELEMENT</h3></td>
             <td><code>126</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="StatusCode.TCLAS_PROCESSING_TERMINATED_INSUFFICIENT_QOS">
 <td><h3 id="StatusCode.TCLAS_PROCESSING_TERMINATED_INSUFFICIENT_QOS" class="add-link hide-from-toc">TCLAS_PROCESSING_TERMINATED_INSUFFICIENT_QOS</h3></td>
             <td><code>128</code></td>
             <td><p>127 reserved.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="StatusCode.TCLAS_PROCESSING_TERMINATED_POLICY_CONFLICT">
 <td><h3 id="StatusCode.TCLAS_PROCESSING_TERMINATED_POLICY_CONFLICT" class="add-link hide-from-toc">TCLAS_PROCESSING_TERMINATED_POLICY_CONFLICT</h3></td>
             <td><code>129</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="StatusCode.JOIN_FAILURE">

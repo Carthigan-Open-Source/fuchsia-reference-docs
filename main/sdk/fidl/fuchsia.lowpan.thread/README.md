@@ -209,7 +209,7 @@ does not support this protocol.</li>
 <p>ePSKc configuration protocol</p>
 <p>This allows callers to interact with the Thread stack's ePSKc functionality
 to produce or invalidate ephemeral keys.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 
 ### StartEphemeralKey {#Epskc.StartEphemeralKey}
@@ -307,7 +307,7 @@ fuchsia.lowpan.thread/FeatureConnector.</p>
 ## EpskcConnector {#EpskcConnector}
 *Defined in [fuchsia.lowpan.thread/epskc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/epskc.fidl;l=17)*
 <p>Protocol for connecting to <a class='link' href='#Epskc'>Epskc</a> on a LoWPAN device.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 
 ### Connect {#EpskcConnector.Connect}
@@ -923,7 +923,7 @@ be used in lowpan-ot-driver.</p>
                 <td><code>uint32</code></td>
             <td><p>Maximum length of the ephemeral key used by OpenThread Border Agent.
 See https://openthread.io/reference/group/api-border-agent for more details.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>

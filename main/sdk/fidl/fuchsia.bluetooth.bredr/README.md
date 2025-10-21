@@ -511,7 +511,7 @@ closure.</p>
 protocol once the underlying connection is disconnected. This can be used to order
 events to happen after the connection is dropped. If this is not necessary, the
 server will always disconnect the SCO when this protocol is closed by the client.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 
 

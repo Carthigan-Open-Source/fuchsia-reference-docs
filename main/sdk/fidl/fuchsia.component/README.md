@@ -1217,7 +1217,7 @@ or one of the handles provided to the call had insufficient rights.</p>
 <td><h3 id="Error.DEPENDENCY_CYCLE" class="add-link hide-from-toc">DEPENDENCY_CYCLE</h3></td>
             <td><code>15</code></td>
             <td><p>A capability route would have created a dependency cycle.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>

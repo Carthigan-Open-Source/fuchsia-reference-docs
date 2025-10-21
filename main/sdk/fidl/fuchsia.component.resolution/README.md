@@ -265,7 +265,7 @@ content, and relevant metadata as resolved <code>fuchsia.component.resolution.Re
             <td><p>The resolved URL of the component.
 This is the canonical URL obtained by the component resolver after
 following redirects and resolving relative paths.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span></div>
 </td>
         </tr>
         <tr id="Component.decl">

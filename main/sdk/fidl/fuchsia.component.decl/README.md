@@ -3009,7 +3009,7 @@ dictionary.</p>
 
 
 *Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=274)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3352,7 +3352,7 @@ will be delivered to the component's processargs.</p>
 <p>Must be a valid processargs ordinal defined in <code>zircon/processargs.h</code>.</p>
 <p>If this is set, we still require <code>target_path</code> to also be set, although we could relax this
 restriction in the future.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>
@@ -4195,7 +4195,7 @@ component.</p>
             <td>
                 <code><a class='link' href='#UseDictionary'>UseDictionary</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>

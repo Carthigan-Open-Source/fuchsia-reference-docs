@@ -1865,7 +1865,7 @@ Driver if it sees excessive interrupt triggers in a given period.</p>
 <td><h3 id="InterruptMode.LEGACY_NOACK" class="add-link hide-from-toc">LEGACY_NOACK</h3></td>
             <td><code>2</code></td>
             <td><p>Legacy interrupt mode (without ACKing, see |AckInterrupt|).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span></div>
 </td>
         </tr>
         <tr id="InterruptMode.MSI">

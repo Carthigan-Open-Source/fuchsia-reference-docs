@@ -733,7 +733,7 @@ previous reports received.</p>
 
 ### DisplayDimensions  {#DisplayDimensions data-text="DisplayDimensions"}
 *Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=40)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -817,7 +817,7 @@ coordinate space matches the physical coordinate space.</p>
             <td><code>2</code></td>
             <td><p>The physical display is mapped to a coordinate space from argument of
 RegisterTouchScreen.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>
@@ -1416,7 +1416,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
             </td>
             <td><p>the dimensions of the display, only used when coordinate_unit is
 <code>REGISTERED_DIMENSIONS</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>
@@ -1471,7 +1471,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
             </td>
             <td><p>the dimensions of the display, only used when coordinate_unit is
 <code>REGISTERED_DIMENSIONS</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>
@@ -1707,7 +1707,7 @@ registration.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>

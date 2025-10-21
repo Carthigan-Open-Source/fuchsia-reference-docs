@@ -77,7 +77,7 @@ malformed (i.e. <code>reasons</code> is absent or empty).</li>
 <h1>Deprecation</h1>
 <p>Use Shutdown, which allows callers to specify the intended action and reasons for the
 action.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 29</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -109,7 +109,7 @@ action.</p>
 ### PowerFullyOn {#Admin.PowerFullyOn}
 
 <p>Asks the device to enter a fully on state.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 29</span></div>
 
 
 
@@ -135,7 +135,7 @@ action.</p>
 <p>Asks all devices to enter a powered off state.</p>
 <h1>Deprecation</h1>
 <p>Use Shutdown, which allows callers to specify reasons why they are requesting a poweroff.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 29</span></div>
 
 
 
@@ -195,7 +195,7 @@ action.</p>
 <h1>Deprecation</h1>
 <p>Use Shutdown, which allows callers to specify reasons why they are requesting a reboot to
 bootloader.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 29</span></div>
 
 
 
@@ -222,7 +222,7 @@ bootloader.</p>
 <h1>Deprecation</h1>
 <p>Use Shutdown, which allows callers to specify reasons why they are requesting a reboot to
 recovery.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 29</span></div>
 
 
 
@@ -253,7 +253,7 @@ recovery.</p>
 <code>reasons</code> may be omitted, but adding a new enum value
 instead is strongly encouraged.</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 
 
@@ -347,7 +347,7 @@ expires, the channel will be closed by the client of RebootMethodsWatcher.</p>
 method is called. The main purpose of this protocol is to be able to track
 reboot reasons. Consider relying on Component Framework's orderly shutdown
 if you're looking at using this protocol.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 29</span></div>
 
 
 ### Register {#RebootMethodsWatcherRegister.Register}
@@ -450,7 +450,7 @@ Watchers will be given 'MAX_REBOOT_WATCHER_RESPONSE_TIME_SECONDS' to return
 before the system power state is changed. The channel will be used once to
 send a notification to the watcher. Once the watcher responds or the timeout
 expires, the channel will be closed by the client of RebootWatcher.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 29</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 ### OnReboot {#RebootWatcher.OnReboot}
@@ -482,7 +482,7 @@ Watchers will be given 'MAX_SHUTDOWN_WATCHER_RESPONSE_TIME_SECONDS' to return
 before the system power state is changed. The channel will be used once to
 send a notification to the watcher. Once the watcher responds or the timeout
 expires, the channel will be closed by the client of ShutdownWatcher.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 
 ### OnShutdown {#ShutdownWatcher.OnShutdown}
@@ -521,7 +521,7 @@ expires, the channel will be closed by the client of ShutdownWatcher.</p>
 method is called. The main purpose of this protocol is to be able to track
 shutdown reasons. Consider relying on Component Framework's orderly shutdown
 if you're looking at using this protocol.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 
 ### RegisterWatcher {#ShutdownWatcherRegister.RegisterWatcher}
@@ -700,7 +700,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.power.statecontrol/reboot_reason.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/reboot_reason.fidl;l=45)*
 <p>Why the system reboots.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 29</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -789,14 +789,14 @@ or similar interface, including within an automated test.</p>
 <td><h3 id="RebootReason2.ANDROID_RESCUE_PARTY" class="add-link hide-from-toc">ANDROID_RESCUE_PARTY</h3></td>
             <td><code>14</code></td>
             <td><p>Android called for the &quot;RescueParty&quot;.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="RebootReason2.ANDROID_CRITICAL_PROCESS_FAILURE">
 <td><h3 id="RebootReason2.ANDROID_CRITICAL_PROCESS_FAILURE" class="add-link hide-from-toc">ANDROID_CRITICAL_PROCESS_FAILURE</h3></td>
             <td><code>15</code></td>
             <td><p>A critical Android process failed.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>
@@ -805,7 +805,7 @@ or similar interface, including within an automated test.</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=141)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -836,7 +836,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.power.statecontrol/shutdown_reason.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/shutdown_reason.fidl;l=9)*
 <p>Why the system is shutting down.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -937,7 +937,7 @@ including within an automated test.</p>
 
 *Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=132)*
 <p>The options specified when a reboot is requested.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 29</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -957,7 +957,7 @@ including within an automated test.</p>
 
 *Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=150)*
 <p>The options specified when a shutdown is requested.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1239,7 +1239,7 @@ including within an automated test.</p>
                 <td><code>uint8</code></td>
             <td><p>The maximum number of reboot reasons that can be attributed to a single
 reboot request.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 29</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
         <tr id="MAX_REBOOT_WATCHER_RESPONSE_TIME_SECONDS">
@@ -1250,7 +1250,7 @@ reboot request.</p>
                 <td><code>uint32</code></td>
             <td><p>The maxium number of seconds the server will wait for responses from all RebootMethodsWatchers
 before changing the system power state.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 29</span></div>
 </td>
         </tr>
         <tr id="MAX_SHUTDOWN_REASONS">
@@ -1261,7 +1261,7 @@ before changing the system power state.</p>
                 <td><code>uint8</code></td>
             <td><p>The maximum number of shutdown reasons that can be attributed to a single
 shutdown request.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="MAX_SHUTDOWN_WATCHER_RESPONSE_TIME_SECONDS">
@@ -1272,7 +1272,7 @@ shutdown request.</p>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of seconds the server will wait for responses from all ShutdownWatchers
 before changing the system power state.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>

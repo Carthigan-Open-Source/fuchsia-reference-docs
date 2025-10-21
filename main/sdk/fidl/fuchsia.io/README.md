@@ -245,7 +245,7 @@ on the successfully created node.</p>
 ### DeprecatedClone {#Directory.DeprecatedClone}
 
 <p>DEPRECATED - Use <code>fuchsia.unknown/Cloneable.Clone</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 27</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span> <span class="fidl-attribute fidl-version">Deprecated: 27</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -1445,7 +1445,7 @@ status.</p>
 ### DeprecatedClone {#File.DeprecatedClone}
 
 <p>DEPRECATED - Use <code>fuchsia.unknown/Cloneable.Clone</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 27</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span> <span class="fidl-attribute fidl-version">Deprecated: 27</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -2598,7 +2598,7 @@ status.</p>
 ### DeprecatedClone {#Node.DeprecatedClone}
 
 <p>DEPRECATED - Use <code>fuchsia.unknown/Cloneable.Clone</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 27</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span> <span class="fidl-attribute fidl-version">Deprecated: 27</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -3283,7 +3283,7 @@ status.</p>
 ### DeprecatedClone {#Symlink.DeprecatedClone}
 
 <p>DEPRECATED - Use <code>fuchsia.unknown/Cloneable.Clone</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 27</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span> <span class="fidl-attribute fidl-version">Deprecated: 27</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -6735,14 +6735,14 @@ Type: <code>uint32</code>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=17">DIRECTORY_PROTOCOL_NAME</a></td>
                     <td><code>fuchsia.io/Directory</code></td>
                     <td><code>String</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span></div>
 </td>
         </tr>
         <tr id="FILE_PROTOCOL_NAME">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=69">FILE_PROTOCOL_NAME</a></td>
                     <td><code>fuchsia.io/File</code></td>
                     <td><code>String</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span></div>
 </td>
         </tr>
         <tr id="FLAG_TEMPORARY_AS_NOT_LINKABLE">
@@ -6904,7 +6904,7 @@ byte vectors.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=261">NODE_PROTOCOL_NAME</a></td>
                     <td><code>fuchsia.io/Node</code></td>
                     <td><code>String</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span></div>
 </td>
         </tr>
         <tr id="OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE">
@@ -6959,7 +6959,7 @@ byte vectors.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/symlink.fidl;l=11">SYMLINK_PROTOCOL_NAME</a></td>
                     <td><code>fuchsia.io/Symlink</code></td>
                     <td><code>String</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 18</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span>  <span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="W_STAR_DIR">
