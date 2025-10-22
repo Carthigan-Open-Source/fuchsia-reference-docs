@@ -567,7 +567,7 @@ events.</p>
 &lt;EMPTY&gt;
 
 ## TouchInputListener {#TouchInputListener}
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=110)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=106)*
 <p>A tool for applications to report touch input to interested parties (e.g. a test
 fixture).</p>
 
@@ -1479,7 +1479,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### TouchInputListenerReportTouchInputRequest  {#TouchInputListenerReportTouchInputRequest data-text="TouchInputListenerReportTouchInputRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=112)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=108)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1568,7 +1568,7 @@ is responsible for assembling the fingers as needed</p>
 ### TouchScreenSimulateMultiFingerGestureRequest  {#TouchScreenSimulateMultiFingerGestureRequest data-text="TouchScreenSimulateMultiFingerGestureRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=78)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=74)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1617,7 +1617,7 @@ fixed length, we use this field to know how many fingers in gesture.</p>
 ### TouchScreenSimulateMultiTapRequest  {#TouchScreenSimulateMultiTapRequest data-text="TouchScreenSimulateMultiTapRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=32)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=28)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1636,7 +1636,7 @@ registration.</p>
 ### TouchScreenSimulateSwipeRequest  {#TouchScreenSimulateSwipeRequest data-text="TouchScreenSimulateSwipeRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=46)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=42)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1699,15 +1699,6 @@ CHANGE_n - wait per step delay - UP.</p>
             </td>
             <td><p>Location of the tap event, in the coordinate units specified during
 registration.</p>
-</td>
-        </tr>
-        <tr id="TouchScreenSimulateTapRequest.duration">
-<td><h3 id="TouchScreenSimulateTapRequest.duration" class="add-link hide-from-toc">2</h3></td>
-            <td><code>duration</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
-            </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>
