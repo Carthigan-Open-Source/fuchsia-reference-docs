@@ -8,6 +8,39 @@
 
 ## **PROTOCOLS**
 
+## ConnectionWatcher {#ConnectionWatcher}
+*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=22)*
+
+
+### WatchConnectStatusChanged {#ConnectionWatcher.WatchConnectStatusChanged}
+
+<p>Hanging-get that notifies callers when USB has been connected or
+disconnected. Returns immediately on the first call, or if the
+connection status has changed since the last call.</p>
+<p>Returns:</p>
+<ul>
+<li><code>ZX_ERR_BAD_STATE</code>: A hanging-get call was already pending.</li>
+</ul>
+
+
+
+#### Request {#ConnectionWatcher.WatchConnectStatusChanged_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#ConnectionWatcher.WatchConnectStatusChanged_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ConnectionWatcher_WatchConnectStatusChanged_Result'>ConnectionWatcher_WatchConnectStatusChanged_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## UsbPhy {#UsbPhy}
 *Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=10)*
 
@@ -46,6 +79,21 @@
 
 ## **STRUCTS**
 
+### ConnectionWatcher_WatchConnectStatusChanged_Response  {#ConnectionWatcher_WatchConnectStatusChanged_Response data-text="ConnectionWatcher_WatchConnectStatusChanged_Response"}
+*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=29)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="ConnectionWatcher_WatchConnectStatusChanged_Response.connected">
+            <td><code>connected</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### UsbPhy_ConnectStatusChanged_Response  {#UsbPhy_ConnectStatusChanged_Response data-text="UsbPhy_ConnectStatusChanged_Response"}
 *Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=14)*
 
@@ -57,7 +105,7 @@
 ### AmlogicPhyType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AmlogicPhyType data-text="AmlogicPhyType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=39)*
+*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=56)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -76,7 +124,7 @@ Type: <code>uint32</code>
 ### Mode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Mode data-text="Mode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=26)*
+*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=43)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -105,7 +153,7 @@ Type: <code>uint32</code>
 ### ProtocolVersion [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ProtocolVersion data-text="ProtocolVersion"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=21)*
+*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=38)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -127,7 +175,7 @@ Type: <code>uint32</code>
 ### Metadata  {#Metadata data-text="Metadata"}
 
 
-*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=45)*
+*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=62)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -153,7 +201,7 @@ Type: <code>uint32</code>
 ### UsbPhyMode  {#UsbPhyMode data-text="UsbPhyMode"}
 
 
-*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=33)*
+*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=50)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -185,6 +233,36 @@ Type: <code>uint32</code>
 
 
 ## **UNIONS**
+
+### ConnectionWatcher_WatchConnectStatusChanged_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConnectionWatcher_WatchConnectStatusChanged_Result data-text="ConnectionWatcher_WatchConnectStatusChanged_Result"}
+*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=29)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ConnectionWatcher_WatchConnectStatusChanged_Result.response">
+<td><h3 id="ConnectionWatcher_WatchConnectStatusChanged_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ConnectionWatcher_WatchConnectStatusChanged_Response'>ConnectionWatcher_WatchConnectStatusChanged_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConnectionWatcher_WatchConnectStatusChanged_Result.err">
+<td><h3 id="ConnectionWatcher_WatchConnectStatusChanged_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConnectionWatcher_WatchConnectStatusChanged_Result.framework_err">
+<td><h3 id="ConnectionWatcher_WatchConnectStatusChanged_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### UsbPhy_ConnectStatusChanged_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbPhy_ConnectStatusChanged_Result data-text="UsbPhy_ConnectStatusChanged_Result"}
 *Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=14)*
@@ -221,6 +299,19 @@ Type: <code>uint32</code>
 
 ## **SERVICES**
 
+### ConnectionWatcherService {#ConnectionWatcherService data-text="ConnectionWatcherService"}
+
+*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=34)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="watcher">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=35">watcher</a></td>
+            <td>
+                <code>fuchsia.hardware.usb.phy/ConnectionWatcher</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
 ### Service {#Service data-text="Service"}
 
 *Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=17)*
