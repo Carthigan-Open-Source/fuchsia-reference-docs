@@ -13207,7 +13207,7 @@ Construct a product bundle using a platform, product config, and board config.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product-bundle create [--platform <platform>] [--product-config <product-config>] [--board-config <board-config>] [--output-name <output-name>] [--output-version <output-version>] [--tuf-keys <tuf-keys>] [--ota-manifest-key <ota-manifest-key>] [--stage] [--out <out>] [--auth <auth>] [product_config_board_config_combo]
+Usage:  ffx product-bundle create [--platform <platform>] [--product-config <product-config>] [--recovery-product-config <recovery-product-config>] [--board-config <board-config>] [--output-name <output-name>] [--output-version <output-version>] [--tuf-keys <tuf-keys>] [--ota-manifest-key <ota-manifest-key>] [--stage] [--out <out>] [--auth <auth>] [product_config_board_config_combo]
 
 ```
 
@@ -13216,6 +13216,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--platform</nobr> | the platform artifacts to use. See PLATFORM_ARTIFACT below.
 | <nobr>--product-config</nobr> | the product config to use. See ARTIFACT below.
+| <nobr>--recovery-product-config</nobr> | path to the product config to use for the recovery image.
 | <nobr>--board-config</nobr> | the board config to use. See ARTIFACT below.
 | <nobr>--output-name</nobr> | the name to add to the output product bundle. Defaults to product_config.board_config.
 | <nobr>--output-version</nobr> | the version to add to the output product bundle.
