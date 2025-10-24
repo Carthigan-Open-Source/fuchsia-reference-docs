@@ -28,6 +28,12 @@ Platform configuration options for storage support.
             <td>Enable the automatic garbage collection of mutable storage.</td>
             <td></td>
         </tr>
+        <tr id="keymint_enabled">
+            <td><code>keymint_enabled</code></td>
+            <td><code>bool</code></td>
+            <td>If set, use keymint for encrypting data.  Requires the `fuchsia::keymint` board capability.</td>
+            <td></td>
+        </tr>
         <tr id="filesystems">
             <td><code>filesystems</code></td>
             <td><code><a class='link' href="../ProductFilesystemConfig">ProductFilesystemConfig</code></td>
