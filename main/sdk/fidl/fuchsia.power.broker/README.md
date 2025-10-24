@@ -844,8 +844,8 @@ Note: dependencies UPON this element's levels cannot be added here.</p>
                 <code>server_end:<a class='link' href='#Lessor'>Lessor</a></code>
             </td>
             <td><p>REMOVED: 7: level_control_channels, use <code>element_runner</code> instead (see below).</p>
-<p>Optional. If passed, this will be treated as a consumer element and
-Leases for this element can be requested via this channel.</p>
+<p>Optional. If passed, Leases for this element can be requested via this
+channel.</p>
 </td>
         </tr>
         <tr id="ElementSchema.element_control">
