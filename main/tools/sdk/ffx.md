@@ -16756,6 +16756,7 @@ __Subcommands__ | &nbsp;
 | [flash](#ffx_target_flash) | Flash an image to a target device
 | [get-time](#ffx_target_get-time) | Returns the current time in the system monotonic clock.
 | [list](#ffx_target_list) | List all targets
+| [log-message](#ffx_target_log-message) | Writes a message to the device's log.
 | [off](#ffx_target_off) | Powers off a target
 | [package](#ffx_target_package) | Interact with target package management
 | [reboot](#ffx_target_reboot) | Reboots a target
@@ -17517,6 +17518,39 @@ targets run:
 __Errors__ | &nbsp;
 ----------- | ------
 | 2 | If a nodename is supplied, an error code of 2 will be returned if the nodename cannot be resolved
+
+
+### log-message {#ffx_target_log-message}
+
+Writes a message to the device's log.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target log-message [-t <tag>] [-s <severity>] message
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-t, --tag</nobr> | the log tag to use
+| <nobr>-s, --severity</nobr> | trace, debug, info, warn, error, fatal
+
+
+
+
+__Examples__
+
+
+<pre>To write a message:
+
+    $ ffx target log-message "this is a log message"
+</pre>
+
+
+
+
+
 
 
 ### off {#ffx_target_off}
