@@ -12,6 +12,38 @@
 *Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=45)*
 
 
+### ForceLowestPowerMode {#Suspender.ForceLowestPowerMode}
+
+<p>Forcibly puts the system into its lowest power mode.
+TODO(b/454722784): Consider removing this in the future.</p>
+
+
+
+#### Request {#Suspender.ForceLowestPowerMode_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#SuspenderForceLowestPowerModeRequest'>SuspenderForceLowestPowerModeRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Suspender.ForceLowestPowerMode_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Suspender_ForceLowestPowerMode_Result'>Suspender_ForceLowestPowerMode_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetSuspendStates {#Suspender.GetSuspendStates}
 
 <p>Returns a list of <a class='link' href='../fuchsia.hardware.power.suspend/'>fuchsia.hardware.power.suspend</a>/<a class='link' href='../fuchsia.hardware.power.suspend/#SuspendState'>SuspendState</a> supported.
@@ -79,6 +111,13 @@ was interrupted.</p>
 </table>
 
 
+## **STRUCTS**
+
+### Suspender_ForceLowestPowerMode_Response  {#Suspender_ForceLowestPowerMode_Response data-text="Suspender_ForceLowestPowerMode_Response"}
+*Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=89)*
+
+&lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
@@ -117,6 +156,23 @@ Type: <code>uint32</code>
             <td><p>The amount of time taken for the system to resume from this
 suspend state.</p>
 </td>
+        </tr>
+</table>
+
+### SuspenderForceLowestPowerModeRequest  {#SuspenderForceLowestPowerModeRequest data-text="SuspenderForceLowestPowerModeRequest"}
+
+
+*Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=87)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SuspenderForceLowestPowerModeRequest.enable">
+<td><h3 id="SuspenderForceLowestPowerModeRequest.enable" class="add-link hide-from-toc">1</h3></td>
+            <td><code>enable</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
@@ -251,6 +307,36 @@ vectors.</p>
 
 ## **UNIONS**
 
+### Suspender_ForceLowestPowerMode_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Suspender_ForceLowestPowerMode_Result data-text="Suspender_ForceLowestPowerMode_Result"}
+*Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=89)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Suspender_ForceLowestPowerMode_Result.response">
+<td><h3 id="Suspender_ForceLowestPowerMode_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Suspender_ForceLowestPowerMode_Response'>Suspender_ForceLowestPowerMode_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Suspender_ForceLowestPowerMode_Result.err">
+<td><h3 id="Suspender_ForceLowestPowerMode_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Suspender_ForceLowestPowerMode_Result.framework_err">
+<td><h3 id="Suspender_ForceLowestPowerMode_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Suspender_GetSuspendStates_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Suspender_GetSuspendStates_Result data-text="Suspender_GetSuspendStates_Result"}
 *Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=54)*
 <table>
@@ -332,11 +418,11 @@ vectors.</p>
 
 ### SuspendService {#SuspendService data-text="SuspendService"}
 
-*Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=86)*
+*Defined in [fuchsia.hardware.power.suspend/suspend.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=92)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="suspender">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=87">suspender</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.suspend/suspend.fidl;l=93">suspender</a></td>
             <td>
                 <code>fuchsia.hardware.power.suspend/Suspender</code>
             </td>
