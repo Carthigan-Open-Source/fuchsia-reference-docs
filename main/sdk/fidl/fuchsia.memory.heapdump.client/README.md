@@ -403,7 +403,7 @@ the size field of the corresponding Allocation.</p>
                 <code><a class='link' href='#ProcessSelector'>ProcessSelector</a></code>
             </td>
             <td><p>The instrumented process to operate on.</p>
-<p>Required.</p>
+<p>If not set, any process will be considered a match.</p>
 </td>
         </tr>
         <tr id="CollectorTakeLiveSnapshotRequest.receiver">
