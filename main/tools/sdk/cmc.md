@@ -10,11 +10,9 @@
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-
 Tool for assembly, compilation, and validation of component manifests
 
-USAGE:
-    cmc [OPTIONS] <SUBCOMMAND>
+Usage: cmc [OPTIONS] <COMMAND>
 
 
 ```
@@ -24,15 +22,8 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-    -h, --help
-            Prints help information
-
-    -V, --version
-            Prints version information
-
-    -s, --stamp <stamp>
-            Stamp this file on success
-
+  -s, --stamp <STAMP>  Stamp this file on success
+  -h, --help           Print help
 
 ```
 
@@ -40,15 +31,16 @@ __SUBCOMMANDS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-    check-includes         check if given includes are present in a given component manifest
-    compile                compile a CML file
-    debug-print-cm         print pretty rust-debug-format-string representation of .cm file
-    format                 format a json file
-    help                   Prints this message or the help of the given subcommand(s)
-    include                recursively process contents from includes, and optionally validate the result
-    merge                  merge the listed manifest files. Does NOT validate the resulting manifest
-    print-cml-reference    print generated .cml reference documentation
-    validate-references    validate a component manifest against package manifest
+  validate-references  validate a component manifest against package manifest
+  merge                merge the listed manifest files. Does NOT validate the resulting manifest
+  include              recursively process contents from includes, and optionally validate the result
+  check-includes       check if given includes are present in a given component manifest
+  format               format a json file
+  compile              compile a CML file
+  print-cml-reference  print generated .cml reference documentation
+  debug-print-cm       print pretty rust-debug-format-string representation of .cm file
+  help                 Print this message or the help of the given subcommand(s)
+
 
 ```
 
@@ -56,17 +48,15 @@ __SUBCOMMANDS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-cmc-check-includes
 check if given includes are present in a given component manifest
 
-USAGE:
-    cmc check-includes [OPTIONS] <FILE> [--] [expect]...
+Usage: cmc check-includes [OPTIONS] <FILE> [expect]...
 
-ARGS:
-    <FILE>
-            file to process
+Arguments:
+  <FILE>
+          file to process
 
-    <expect>...
+  [expect]...
 
 
 
@@ -77,27 +67,26 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-    -h, --help
-            Prints help information
+  -f, --fromfile <FROMFILE>
+          response file for includes to expect
 
-    -V, --version
-            Prints version information
+          If specified, additional includes to expect will be read from the path provided. The input format is delimited by newlines.
 
-    -d, --depfile <depfile>
-            depfile for includes
+  -d, --depfile <DEPFILE>
+          depfile for includes
 
-            If specified, include paths will be listed here, delimited by newlines.
-    -f, --fromfile <fromfile>
-            response file for includes to expect
+          If specified, include paths will be listed here, delimited by newlines.
 
-            If specified, additional includes to expect will be read from the path provided. The input format is
-            delimited by newlines.
-    -p, --includepath <includepath>...
-            base paths for resolving includes \[default: ]
+  -p, --includepath <INCLUDEPATH>...
+          base paths for resolving includes
 
-    -r, --includeroot <includeroot>
-            base path for resolving include paths that start with "//" \[default: ]
+  -r, --includeroot <INCLUDEROOT>
+          base path for resolving include paths that start with "//"
 
+          \[default: ]
+
+  -h, --help
+          Print help (see a summary with '-h')
 
 ```
 
@@ -105,15 +94,13 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-cmc-compile
 compile a CML file
 
-USAGE:
-    cmc compile [OPTIONS] <FILE> --output <output>
+Usage: cmc compile [OPTIONS] --output <OUTPUT> <FILE>
 
-ARGS:
-    <FILE>
-            file to format
+Arguments:
+  <FILE>
+          file to format
 
 
 ```
@@ -123,52 +110,50 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-    -h, --help
-            Prints help information
+  -o, --output <OUTPUT>
+          file to write the formatted results to
 
-    -V, --version
-            Prints version information
+  -d, --depfile <DEPFILE>
+          depfile for includes
 
-        --config-package-path <config-package-path>
-            path within the component's package at which its configuration will be available
+          If specified, include paths will be listed here, delimited by newlines.
 
-    -d, --depfile <depfile>
-            depfile for includes
+  -p, --includepath <INCLUDEPATH>...
+          base paths for resolving includes
 
-            If specified, include paths will be listed here, delimited by newlines.
-        --experimental-force-runner <experimental-force-runner>
-            override runner to this value in resulting CML
+  -r, --includeroot <INCLUDEROOT>
+          base path for resolving include paths that start with "//"
 
-            If specified, the program.runner field will be set to this value. This option is EXPERIMENTAL and subject to
-            removal without warning.
-    -f, --features <features>...
-            The set of non-standard features to compile with. Only applies to CML files
+          \[default: .]
 
-    -p, --includepath <includepath>...
-            base paths for resolving includes \[default: ]
+      --config-package-path <CONFIG_PACKAGE_PATH>
+          path within the component's package at which its configuration will be available
 
-    -r, --includeroot <includeroot>
-            base path for resolving include paths that start with "//" \[default: ]
+  -f, --features <FEATURES>...
+          The set of non-standard features to compile with. Only applies to CML files
 
-        --must-offer-dictionary <must-offer-dictionary>...
-            dictionaries to verify that all children and collections are used
+      --experimental-force-runner <EXPERIMENTAL_FORCE_RUNNER>
+          override runner to this value in resulting CML
 
-            If specified, for each offer named, cmc will require that the offer is in a use block. This can be used to
-            help find missing usages of important capabilities, like diagnostics
-        --must-offer-protocol <must-offer-protocol>...
-            protocols to verify that all children and collections are offered
+          If specified, the program.runner field will be set to this value. This option is EXPERIMENTAL and subject to removal without warning.
 
-            If specified, for each offer named, cmc will require that all children or collections in `files` have been
-            offered a capability named for the offer specified.  This can be used to help find missing offers of
-            important capabilities, like fuchsia.logger.LogSink
-        --must-use-protocol <must-use-protocol>...
-            protocols to verify that all children and collections are used
+      --must-offer-protocol <MUST_OFFER_PROTOCOL>
+          protocols to verify that all children and collections are offered
 
-            If specified, for each offer named, cmc will require that the offer is in a use block. This can be used to
-            help find missing usages of important capabilities, like fuchsia.logger.LogSink
-    -o, --output <output>
-            file to write the formatted results to
+          If specified, for each offer named, cmc will require that all children or collections in `files` have been offered a capability named for the offer specified.  This can be used to help find missing offers of important capabilities, like fuchsia.logger.LogSink
 
+      --must-use-protocol <MUST_USE_PROTOCOL>
+          protocols to verify that all children and collections are used
+
+          If specified, for each offer named, cmc will require that the offer is in a use block. This can be used to help find missing usages of important capabilities, like fuchsia.logger.LogSink
+
+      --must-offer-dictionary <MUST_OFFER_DICTIONARY>
+          dictionaries to verify that all children and collections are used
+
+          If specified, for each offer named, cmc will require that the offer is in a use block. This can be used to help find missing usages of important capabilities, like diagnostics
+
+  -h, --help
+          Print help (see a summary with '-h')
 
 ```
 
@@ -176,11 +161,12 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-cmc-debug-print-cm
 print pretty rust-debug-format-string representation of .cm file
 
-USAGE:
-    cmc debug-print-cm <FILE>
+Usage: cmc debug-print-cm <FILE>
+
+Arguments:
+  <FILE>  file to process
 
 
 ```
@@ -190,11 +176,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-    -h, --help       Prints help information
-    -V, --version    Prints version information
-
-ARGS:
-    <FILE>    file to process
+  -h, --help  Print help
 
 ```
 
@@ -202,11 +184,12 @@ ARGS:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-cmc-format
 format a json file
 
-USAGE:
-    cmc format [FLAGS] [OPTIONS] [FILE]
+Usage: cmc format [OPTIONS] [FILE]
+
+Arguments:
+  [FILE]  file to format. If missing, use stdin
 
 
 ```
@@ -216,16 +199,11 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-        --cml         deprecated and ignored. Please do not use (https://fxbug.dev/42060365)
-    -h, --help        Prints help information
-    -i, --in-place    replace the input file with the formatted output (implies `--output <inputfile>`)
-    -p, --pretty      deprecated and ignored. Please do not use (https://fxbug.dev/42060365)
-    -V, --version     Prints version information
-
-    -o, --output <output>    file to write the formatted results to, will print to stdout if not provided
-
-ARGS:
-    <FILE>    file to format. If missing, use stdin
+  -p, --pretty           deprecated and ignored. Please do not use (https://fxbug.dev/42060365)
+      --cml              deprecated and ignored. Please do not use (https://fxbug.dev/42060365)
+  -i, --in-place         replace the input file with the formatted output (implies `--output <inputfile>`)
+  -o, --output <OUTPUT>  file to write the formatted results to, will print to stdout if not provided
+  -h, --help             Print help
 
 ```
 
@@ -233,15 +211,13 @@ ARGS:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-cmc-include
 recursively process contents from includes, and optionally validate the result
 
-USAGE:
-    cmc include [OPTIONS] <FILE>
+Usage: cmc include [OPTIONS] <FILE>
 
-ARGS:
-    <FILE>
-            file to process
+Arguments:
+  <FILE>
+          file to process
 
 
 ```
@@ -251,31 +227,33 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-    -h, --help
-            Prints help information
+  -o, --output <OUTPUT>
+          file to write the merged results to, will print to stdout if not provided
 
-    -V, --version
-            Prints version information
+  -d, --depfile <DEPFILE>
+          depfile for includes
 
-    -d, --depfile <depfile>
-            depfile for includes
+          If specified, include paths will be listed here, delimited by newlines.
 
-            If specified, include paths will be listed here, delimited by newlines.
-    -f, --features <features>...
-            The set of non-standard features to compile with. Only applies to CML files
+  -p, --includepath <INCLUDEPATH>...
+          base paths for resolving includes
 
-    -p, --includepath <includepath>...
-            base paths for resolving includes \[default: ]
+  -r, --includeroot <INCLUDEROOT>
+          base path for resolving include paths that start with "//"
 
-    -r, --includeroot <includeroot>
-            base path for resolving include paths that start with "//" \[default: ]
+          \[default: .]
 
-    -o, --output <output>
-            file to write the merged results to, will print to stdout if not provided
+      --validate <VALIDATE>
+          validate the result
 
-        --validate <validate>
-            validate the result \[default: true]
+          \[default: true]
+          \[possible values: true, false]
 
+  -f, --features <FEATURES>...
+          The set of non-standard features to compile with. Only applies to CML files
+
+  -h, --help
+          Print help (see a summary with '-h')
 
 ```
 
@@ -283,19 +261,18 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-cmc-merge
 merge the listed manifest files. Does NOT validate the resulting manifest.
 
 The semantics for merging are the same ones used for `include`: https://fuchsia.dev/reference/cml#include
 
-USAGE:
-    cmc merge [OPTIONS] [FILE]...
+Usage: cmc merge [OPTIONS] [FILE]...
 
-ARGS:
-    <FILE>...
-            files to process
+Arguments:
+  [FILE]...
+          files to process
 
-            If any file contains an array at its root, every object in the array will be merged into the final object.
+          If any file contains an array at its root, every object in the array will be merged into the final object.
+
 
 ```
 
@@ -304,24 +281,21 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-    -h, --help
-            Prints help information
+  -o, --output <OUTPUT>
+          file to write the merged results to, will print to stdout if not provided
 
-    -V, --version
-            Prints version information
+  -f, --fromfile <FROMFILE>
+          response file for files to process
 
-    -d, --depfile <depfile>
-            depfile for includes
+          If specified, additional files to merge will be read from the path provided. The input format is delimited by newlines.
 
-            If specified, include paths will be listed here, delimited by newlines.
-    -f, --fromfile <fromfile>
-            response file for files to process
+  -d, --depfile <DEPFILE>
+          depfile for includes
 
-            If specified, additional files to merge will be read from the path provided. The input format is delimited
-            by newlines.
-    -o, --output <output>
-            file to write the merged results to, will print to stdout if not provided
+          If specified, include paths will be listed here, delimited by newlines.
 
+  -h, --help
+          Print help (see a summary with '-h')
 
 ```
 
@@ -329,11 +303,9 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-cmc-print-cml-reference
 print generated .cml reference documentation
 
-USAGE:
-    cmc print-cml-reference [OPTIONS]
+Usage: cmc print-cml-reference [OPTIONS]
 
 
 ```
@@ -343,11 +315,8 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-    -h, --help       Prints help information
-    -V, --version    Prints version information
-
-    -o, --output <file path>    If provided, will output generated reference documentation to a text file at the file
-                                path provided
+  -o, --output <file path>  If provided, will output generated reference documentation to a text file at the file path provided
+  -h, --help                Print help
 
 ```
 
@@ -355,11 +324,9 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-cmc-validate-references
 validate a component manifest against package manifest
 
-USAGE:
-    cmc validate-references [OPTIONS] --component-manifest <Component Manifest> --package-manifest <Package Manifest>
+Usage: cmc validate-references [OPTIONS] --component-manifest <Component Manifest> --package-manifest <Package Manifest>
 
 
 ```
@@ -369,12 +336,10 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-    -h, --help       Prints help information
-    -V, --version    Prints version information
-
-    -c, --component-manifest <Component Manifest>
-    -e, --context <Free text label, for instance as context for errors printed>
-    -p, --package-manifest <Package Manifest>
+  -c, --component-manifest <Component Manifest>
+  -p, --package-manifest <Package Manifest>
+  -e, --context <Free text label, for instance as context for errors printed>
+  -h, --help                                                                   Print help
 
 ```
 

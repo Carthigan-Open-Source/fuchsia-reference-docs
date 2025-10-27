@@ -10,10 +10,7 @@
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-
-
-USAGE:
-    bindc <SUBCOMMAND>
+Usage: bindc <COMMAND>
 
 
 ```
@@ -23,9 +20,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-    -h, --help       Prints help information
-    -V, --version    Prints version information
-
+  -h, --help  Print help
 
 ```
 
@@ -33,13 +28,14 @@ __SUBCOMMANDS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-    compile
-    debug
-    generate-bind    Generate a Bind Library based on the input FIDL IR file
-    generate-cpp     Generate a C++ header file based on the input Bind Library file
-    generate-rust    Generate a Rust file based on the input Bind Library file
-    help             Prints this message or the help of the given subcommand(s)
-    test
+  compile
+  debug
+  test
+  generate-bind  Generate a Bind Library based on the input FIDL IR file
+  generate-cpp   Generate a C++ header file based on the input Bind Library file
+  generate-rust  Generate a Rust file based on the input Bind Library file
+  help           Print this message or the help of the given subcommand(s)
+
 
 ```
 
@@ -47,10 +43,10 @@ __SUBCOMMANDS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-bindc-compile
+Usage: bindc compile [OPTIONS] [INPUT]
 
-USAGE:
-    bindc compile [FLAGS] [OPTIONS] [--] [input]
+Arguments:
+  [INPUT]  The bind rules input file. This should be in the format described in //tools/bindc/README.md. This is required unless disable_autobind is true, in which case the driver while bind unconditionally (but only on the user's request.)
 
 
 ```
@@ -60,27 +56,13 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-    -a, --disable-autobind    Disable automatically binding the driver so that the driver must be bound on a user's
-                              request
-    -h, --help                Prints help information
-    -l, --lint                Check inputs for style guide violations
-    -V, --version             Prints version information
-
-    -d, --depfile <depfile>              Specify a path for the compiler to generate a depfile. A depfile contain, in
-                                         Makefile format, the files that this invocation of the compiler depends on
-                                         including all bind libraries and the bind rules input itself. An output file
-                                         must be provided to generate a depfile
-    -i, --include <include>...           The bind library input files. These may be included by the bind rules. They
-                                         should be in the format described in //tools/bindc/README.md
-    -f, --include-file <include-file>    Specifiy the bind library input files as a file. The file must contain a list
-                                         of filenames that are bind library input files that may be included by the bind
-                                         rules. Those files should be in the format described in //tools/bindc/README.md
-    -o, --output <output>                Output file. The compiler emits a C header file
-
-ARGS:
-    <input>    The bind rules input file. This should be in the format described in //tools/bindc/README.md. This is
-               required unless disable_autobind is true, in which case the driver while bind unconditionally (but
-               only on the user's request.)
+  -i, --include <INCLUDE>...         The bind library input files. These may be included by the bind rules. They should be in the format described in //tools/bindc/README.md
+  -f, --include-file <INCLUDE_FILE>  Specifiy the bind library input files as a file. The file must contain a list of filenames that are bind library input files that may be included by the bind rules. Those files should be in the format described in //tools/bindc/README.md
+  -l, --lint                         Check inputs for style guide violations
+  -o, --output <OUTPUT>              Output file. The compiler emits a C header file
+  -d, --depfile <DEPFILE>            Specify a path for the compiler to generate a depfile. A depfile contain, in Makefile format, the files that this invocation of the compiler depends on including all bind libraries and the bind rules input itself. An output file must be provided to generate a depfile
+  -a, --disable-autobind             Disable automatically binding the driver so that the driver must be bound on a user's request
+  -h, --help                         Print help
 
 ```
 
@@ -88,10 +70,10 @@ ARGS:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-bindc-debug
+Usage: bindc debug [OPTIONS] --debug <DEVICE_FILE> [INPUT]
 
-USAGE:
-    bindc debug [FLAGS] [OPTIONS] --debug <device-file> [--] [input]
+Arguments:
+  [INPUT]  The bind rules input file. This should be in the format described in //tools/bindc/README.md. This is required unless disable_autobind is true, in which case the driver while bind unconditionally (but only on the user's request.)
 
 
 ```
@@ -101,22 +83,11 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-    -h, --help       Prints help information
-    -l, --lint       Check inputs for style guide violations
-    -V, --version    Prints version information
-
-    -d, --debug <device-file>            A file containing the properties of a specific device, as a list of key-value
-                                         pairs. This will be used as the input to the bind rules debugger
-    -i, --include <include>...           The bind library input files. These may be included by the bind rules. They
-                                         should be in the format described in //tools/bindc/README.md
-    -f, --include-file <include-file>    Specifiy the bind library input files as a file. The file must contain a list
-                                         of filenames that are bind library input files that may be included by the bind
-                                         rules. Those files should be in the format described in //tools/bindc/README.md
-
-ARGS:
-    <input>    The bind rules input file. This should be in the format described in //tools/bindc/README.md. This is
-               required unless disable_autobind is true, in which case the driver while bind unconditionally (but
-               only on the user's request.)
+  -i, --include <INCLUDE>...         The bind library input files. These may be included by the bind rules. They should be in the format described in //tools/bindc/README.md
+  -f, --include-file <INCLUDE_FILE>  Specifiy the bind library input files as a file. The file must contain a list of filenames that are bind library input files that may be included by the bind rules. Those files should be in the format described in //tools/bindc/README.md
+  -l, --lint                         Check inputs for style guide violations
+  -d, --debug <DEVICE_FILE>          A file containing the properties of a specific device, as a list of key-value pairs. This will be used as the input to the bind rules debugger
+  -h, --help                         Print help
 
 ```
 
@@ -124,11 +95,12 @@ ARGS:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-bindc-generate-bind
 Generate a Bind Library based on the input FIDL IR file
 
-USAGE:
-    bindc generate-bind [OPTIONS] <input>
+Usage: bindc generate-bind [OPTIONS] <INPUT>
+
+Arguments:
+  <INPUT>  The FIDL IR input file. This should be generated from a FIDL library by the FIDL compiler at //tools/fidl/fidlc using the $fidl_toolchain suffix
 
 
 ```
@@ -138,14 +110,8 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-    -h, --help       Prints help information
-    -V, --version    Prints version information
-
-    -o, --output <output>    Output Bind Library file
-
-ARGS:
-    <input>    The FIDL IR input file. This should be generated from a FIDL library by the FIDL compiler at
-               //tools/fidl/fidlc using the $fidl_toolchain suffix
+  -o, --output <OUTPUT>  Output Bind Library file
+  -h, --help             Print help
 
 ```
 
@@ -153,11 +119,12 @@ ARGS:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-bindc-generate-cpp
 Generate a C++ header file based on the input Bind Library file
 
-USAGE:
-    bindc generate-cpp [FLAGS] [OPTIONS] <input>
+Usage: bindc generate-cpp [OPTIONS] <INPUT>
+
+Arguments:
+  <INPUT>  The Bind Library input file
 
 
 ```
@@ -167,14 +134,9 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-    -h, --help       Prints help information
-    -l, --lint       Check the input for style guide violations
-    -V, --version    Prints version information
-
-    -o, --output <output>    Output C++ header file
-
-ARGS:
-    <input>    The Bind Library input file
+  -l, --lint             Check the input for style guide violations
+  -o, --output <OUTPUT>  Output C++ header file
+  -h, --help             Print help
 
 ```
 
@@ -182,11 +144,12 @@ ARGS:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-bindc-generate-rust
 Generate a Rust file based on the input Bind Library file
 
-USAGE:
-    bindc generate-rust [FLAGS] [OPTIONS] <input>
+Usage: bindc generate-rust [OPTIONS] <INPUT>
+
+Arguments:
+  <INPUT>  The Bind Library input file
 
 
 ```
@@ -196,14 +159,9 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-    -h, --help       Prints help information
-    -l, --lint       Check the input for style guide violations
-    -V, --version    Prints version information
-
-    -o, --output <output>    Output Rust file
-
-ARGS:
-    <input>    The Bind Library input file
+  -l, --lint             Check the input for style guide violations
+  -o, --output <OUTPUT>  Output Rust file
+  -h, --help             Print help
 
 ```
 
@@ -211,10 +169,10 @@ ARGS:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-bindc-test
+Usage: bindc test [OPTIONS] --test-spec <TEST_SPEC> [INPUT]
 
-USAGE:
-    bindc test [FLAGS] [OPTIONS] --test-spec <test-spec> [--] [input]
+Arguments:
+  [INPUT]  The bind rules input file. This should be in the format described in //tools/bindc/README.md. This is required unless disable_autobind is true, in which case the driver while bind unconditionally (but only on the user's request.)
 
 
 ```
@@ -224,21 +182,11 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-    -h, --help       Prints help information
-    -l, --lint       Check inputs for style guide violations
-    -V, --version    Prints version information
-
-    -i, --include <include>...           The bind library input files. These may be included by the bind rules. They
-                                         should be in the format described in //tools/bindc/README.md
-    -f, --include-file <include-file>    Specifiy the bind library input files as a file. The file must contain a list
-                                         of filenames that are bind library input files that may be included by the bind
-                                         rules. Those files should be in the format described in //tools/bindc/README.md
-    -t, --test-spec <test-spec>          A file containing the test specification
-
-ARGS:
-    <input>    The bind rules input file. This should be in the format described in //tools/bindc/README.md. This is
-               required unless disable_autobind is true, in which case the driver while bind unconditionally (but
-               only on the user's request.)
+  -i, --include <INCLUDE>...         The bind library input files. These may be included by the bind rules. They should be in the format described in //tools/bindc/README.md
+  -f, --include-file <INCLUDE_FILE>  Specifiy the bind library input files as a file. The file must contain a list of filenames that are bind library input files that may be included by the bind rules. Those files should be in the format described in //tools/bindc/README.md
+  -l, --lint                         Check inputs for style guide violations
+  -t, --test-spec <TEST_SPEC>        A file containing the test specification
+  -h, --help                         Print help
 
 ```
 
