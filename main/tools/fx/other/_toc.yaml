@@ -33,8 +33,6 @@ toc:
   path: /reference/tools/fx/cmd/serve-remote.md
 - title: "setup-firewall"
   path: /reference/tools/fx/cmd/setup-firewall.md
-- title: "setup-macos"
-  path: /reference/tools/fx/cmd/setup-macos.md
 - title: "setup-mcp-servers"
   path: /reference/tools/fx/cmd/setup-mcp-servers.md
 - title: "setup-ufw"
