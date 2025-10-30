@@ -12,6 +12,7 @@ Generates a board input bundle.
 | name | A unique name for this target. | <a href="https://bazel.build/concepts/labels#target-names">Name</a> | required | - |
 | base_driver_packages | Base-driver packages to include in board. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 | bootfs_driver_packages | Bootfs-driver packages to include in board. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
+| bootfs_or_base_driver_packages | driver packages to include in board which are placed in boot or base package set based on product. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 | base_packages | Base packages to include in board. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 | bootfs_packages | Bootfs packages to include in board. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 | energy_model_config | Path to energy model configuration | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
