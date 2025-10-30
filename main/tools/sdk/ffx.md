@@ -70,7 +70,7 @@ __Subcommands__ | &nbsp;
 | [sdk](#ffx_sdk) | Modify or query the installed SDKs
 | [session](#ffx_session) | Control the session component.
 | [setui](#ffx_setui) | Modify and query settings.
-| [speedtest](#ffx_speedtest) | Developer tool for testing fffx latency and throughput to the target.
+| [speedtest](#ffx_speedtest) | Developer tool for testing ffx latency and throughput to the target.
 | [starnix](#ffx_starnix) | Control starnix containers
 | [storage](#ffx_storage) | Manage Fuchsia Filesystems.
 | [target](#ffx_target) | Interact with a target device or emulator
@@ -16345,7 +16345,7 @@ __Options__ | &nbsp;
 
 ## speedtest {#ffx_speedtest}
 
-Developer tool for testing fffx latency and throughput to the target.
+Developer tool for testing ffx latency and throughput to the target.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
