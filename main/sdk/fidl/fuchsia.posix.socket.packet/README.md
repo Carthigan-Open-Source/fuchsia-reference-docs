@@ -1092,7 +1092,8 @@ mark can be set independently in each domain.</p>
 
 ### SetReusePort {#Socket.SetReusePort}
 
-<p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
+<p>Old version of <code>SetReusePort</code>. Will be deprecated and removed in the
+future.</p>
 
 
 
@@ -1117,6 +1118,38 @@ mark can be set independently in each domain.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetReusePort_Result'>BaseSocket_SetReusePort_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### SetReusePort2 {#Socket.SetReusePort2}
+
+<p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Socket.SetReusePort2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#ReusePortOption'>ReusePortOption</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Socket.SetReusePort2_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetReusePort2_Result'>BaseSocket_SetReusePort2_Result</a></code>
             </td>
         </tr>
 </table>
