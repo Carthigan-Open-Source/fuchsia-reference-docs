@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=80)*
+*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=85)*
 
 
 ### GetNodeGraph {#Device.GetNodeGraph}
@@ -94,7 +94,7 @@ a device node instantiated for it.</p>
 </table>
 
 ## Path {#Path}
-*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=112)*
+*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=117)*
 <p>Represents a path from a node in one interconnect to another.</p>
 
 
@@ -133,7 +133,7 @@ a device node instantiated for it.</p>
 ## **STRUCTS**
 
 ### Device_GetNodeGraph_Response  {#Device_GetNodeGraph_Response data-text="Device_GetNodeGraph_Response"}
-*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=91)*
+*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=96)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -156,7 +156,7 @@ a device node instantiated for it.</p>
 </table>
 
 ### Device_GetPathEndpoints_Response  {#Device_GetPathEndpoints_Response data-text="Device_GetPathEndpoints_Response"}
-*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=99)*
+*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=104)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -173,7 +173,7 @@ to destination node must exist in the node graph.</p>
 </table>
 
 ### Device_SetNodesBandwidth_Response  {#Device_SetNodesBandwidth_Response data-text="Device_SetNodesBandwidth_Response"}
-*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=83)*
+*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=88)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -188,7 +188,7 @@ to destination node must exist in the node graph.</p>
 </table>
 
 ### Path_SetBandwidth_Response  {#Path_SetBandwidth_Response data-text="Path_SetBandwidth_Response"}
-*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=114)*
+*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=119)*
 
 &lt;EMPTY&gt;
 
@@ -199,7 +199,7 @@ to destination node must exist in the node graph.</p>
 ### AggregatedBandwidth  {#AggregatedBandwidth data-text="AggregatedBandwidth"}
 
 
-*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=26)*
+*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=28)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -255,12 +255,21 @@ to destination node must exist in the node graph.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="BandwidthRequest.tag">
+<td><h3 id="BandwidthRequest.tag" class="add-link hide-from-toc">3</h3></td>
+            <td><code>tag</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Optional tag to be associated with the request.</p>
+</td>
+        </tr>
 </table>
 
 ### Edge  {#Edge data-text="Edge"}
 
 
-*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=48)*
+*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=50)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -300,7 +309,7 @@ be 1.</p>
 ### Metadata  {#Metadata data-text="Metadata"}
 
 
-*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=73)*
+*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=78)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -319,7 +328,7 @@ to destination node must exist in the node graph.</p>
 ### Node  {#Node data-text="Node"}
 
 
-*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=35)*
+*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=37)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -373,7 +382,7 @@ to destination node must exist in the node graph.</p>
 ### NodeBandwidth  {#NodeBandwidth data-text="NodeBandwidth"}
 
 
-*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=19)*
+*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=21)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -400,7 +409,7 @@ to destination node must exist in the node graph.</p>
 ### PathEndpoints  {#PathEndpoints data-text="PathEndpoints"}
 
 
-*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=61)*
+*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=63)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -440,13 +449,23 @@ to destination node must exist in the node graph.</p>
             <td><p>Destination where bus traffic may travel to.</p>
 </td>
         </tr>
+        <tr id="PathEndpoints.tag">
+<td><h3 id="PathEndpoints.tag" class="add-link hide-from-toc">5</h3></td>
+            <td><code>tag</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Optional tag associated with the path. Will be attached to bandwidth requests from
+the client of the path automatically.</p>
+</td>
+        </tr>
 </table>
 
 
 ## **UNIONS**
 
 ### Device_GetNodeGraph_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetNodeGraph_Result data-text="Device_GetNodeGraph_Result"}
-*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=91)*
+*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=96)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetNodeGraph_Result.response">
@@ -468,7 +487,7 @@ to destination node must exist in the node graph.</p>
 </table>
 
 ### Device_GetPathEndpoints_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetPathEndpoints_Result data-text="Device_GetPathEndpoints_Result"}
-*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=99)*
+*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=104)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetPathEndpoints_Result.response">
@@ -490,7 +509,7 @@ to destination node must exist in the node graph.</p>
 </table>
 
 ### Device_SetNodesBandwidth_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_SetNodesBandwidth_Result data-text="Device_SetNodesBandwidth_Result"}
-*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=83)*
+*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=88)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_SetNodesBandwidth_Result.response">
@@ -520,7 +539,7 @@ to destination node must exist in the node graph.</p>
 </table>
 
 ### Path_SetBandwidth_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Path_SetBandwidth_Result data-text="Path_SetBandwidth_Result"}
-*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=114)*
+*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=119)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Path_SetBandwidth_Result.response">
@@ -579,11 +598,11 @@ to destination node must exist in the node graph.</p>
 
 ### PathService {#PathService data-text="PathService"}
 
-*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=117)*
+*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=122)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="path">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=118">path</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=123">path</a></td>
             <td>
                 <code>fuchsia.hardware.interconnect/Path</code>
             </td>
@@ -592,11 +611,11 @@ to destination node must exist in the node graph.</p>
 </table>
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=106)*
+*Defined in [fuchsia.hardware.interconnect/interconnect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=111)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=107">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.interconnect/interconnect.fidl;l=112">device</a></td>
             <td>
                 <code>fuchsia.hardware.interconnect/Device</code>
             </td>
