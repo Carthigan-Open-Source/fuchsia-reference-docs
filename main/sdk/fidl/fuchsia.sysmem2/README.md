@@ -4849,33 +4849,43 @@ less than or equal to <code>size_bytes</code>.</p>
 <p>Producer participants <em>must</em> stay within <code>size_bytes</code> when determining
 whether an image will fit in a buffer, even if the VMO's size is larger
 than this.</p>
-<p>Note: The VMO's zx_vmo_get_stream_size / ZX_PROP_VMO_CONTENT_SIZE are
-not usable for this purpose, as that can't be set (and get returns
-0) for all VMO types that sysmem actually allocates (at least so far).
-In any case zx_vmo_get_stream_size is about current content size not max
-permitted content size.</p>
-<p>Any future padding-only constraint which is irrelevant to a non-padding
-participant when locating each valid pixel's valid data will be
-accounted for by checking ImageFormatImageSize() against <code>size_bytes</code>
-instead of the VMO size.</p>
+<p>Failure of a producer to use <code>size_bytes</code> as the constraint (not VMO
+size) when determining whether a given <code>ImageFormat</code> will fit in a
+buffer will, in general, cause problems for any participant that has set
+ImageFormatConstraints.pad_for_block_size to larger than {1, 1}, or
+pad_beyond_image_size_bytes to greater than 0. Those participants rely
+on the ability to access bytes in the VMO beyond the image size. Putting
+an image in the VMO that exceeds <code>size_bytes</code> can potentially lead to
+those participants trying to access an offset beyond the last page of
+the VMO.</p>
+<p>Similarly, any future padding-only constraint which is irrelevant to a
+non-padding participant when locating each valid pixel's valid data will
+also be accounted for by checking <code>ImageFormatImageSize()</code> against
+<code>size_bytes</code> instead of the VMO size.</p>
 <p>Following this rule allows producers to not need to worry about
-arbitrary padding requirements of other participants, including
-future-added padding-only constraints.</p>
+arbitrary padding requirements of participants, including future-added
+padding-only constraints.</p>
 <p>The <code>bytes_per_row</code> and rounding up to a tile size boundary are included
-in ImageFormatImageSize and accounted for in <code>size_bytes</code>, even though
+in <code>ImageFormatImageSize</code> and accounted for in <code>size_bytes</code>, even though
 these two aspects are partially about padding. These two aspects are
 included in the <code>ImageFormatImageSize</code> calculation because these two
 aspects are also relevant to all participants that need to locate pixel
-data.</p>
-<p>With the exception of <code>bytes_per_row</code> and rounding up to a tile size
-boundary when not PixelFormatModifier.Linear (and no other exceptions),
-this field does not include any extra VMO size padding that is added
-because of participant-specific padding constraint(s).</p>
+data. The <code>fuchsia.images2.ImageFormat</code> intentionally doesn't contain
+any padding-only fields.</p>
+<p>Participants with a padding constraint (in addition to <code>bytes_per_row</code>
+or tile size boundary), such as pad_for_block_size or
+pad_beyond_image_size_bytes, are allowed to access, but not treat as
+meaningful, bytes which are at offset <code>size_bytes</code> up to the max offset
+implied by their own padding constraint, which will never exceed the VMO
+size minus 1, as long as the <code>ImageFormatImageSize</code> is less than or
+equal to <code>BufferMemorySettings.size_bytes</code> and other constraints under
+<code>BufferCollectionInfo</code> aren't violated by the producer.</p>
 <p>The same <code>size_bytes</code> value is sent to all participants.</p>
 <p>This field is not page aligned. This value rounded up to
 zx_system_page_size() boundary is guaranteed to be less than or equal
-the buffer VMO size. In other words, the VMO is allowed to have more
-pages than implied by this value.</p>
+the buffer VMO size. In other words, the VMO can have more pages than
+implied by this value, due to padding-only constraints from
+participant(s).</p>
 </td>
         </tr>
         <tr id="BufferMemorySettings.is_physically_contiguous">
@@ -4913,6 +4923,35 @@ pages than implied by this value.</p>
             </td>
             <td><p>The specific heap from which buffers are allocated.</p>
 <p>This field will always be set by sysmem.</p>
+</td>
+        </tr>
+        <tr id="BufferMemorySettings.raw_vmo_size">
+<td><h3 id="BufferMemorySettings.raw_vmo_size" class="add-link hide-from-toc">6</h3></td>
+            <td><code>raw_vmo_size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>This is guaranteed to be equal to the VMO size obtained via
+<code>zx_vmo_get_size</code>. This field is here because <code>pad_*</code> constraints can
+result in the VMO size being larger than implied by <code>size_bytes</code>, and
+for participants using <code>pad_*</code> constraints, it can be convenient to have
+this field available rather than having to query for the VMO size.</p>
+<p>When checking with <code>ImageFormatImageSize</code> to see if an image will fit in
+a buffer, use <code>size_bytes</code> as the threshold, not <code>raw_vmo_size</code>.</p>
+<p>Producers using <code>pad_*</code> constraints must still only put images in the
+buffer which have <code>ImageFormatImageSize() &lt;= size_bytes</code>. Participants
+using <code>pad_*</code> constraints are allowed to access bytes beyond
+<code>size_bytes</code> consistent with what the participant set for the pad_*
+constriant(s), which will always fit within <code>raw_vmo_size</code> assuming
+correct operation of the participant and sysmem. This field can be
+useful for double-checking that accesses will be within the VMO.</p>
+<p>When setting up VMO mappings and VMO pins, a participant using <code>pad_*</code>
+constraint(s) should use <code>raw_vmo_size</code> for the size of the mapping. In
+contrast, a participant not using any pad_* constraint can use
+<code>size_bytes</code> rounded up to a page size boundary or said participant can
+use raw_vmo_size, but for that participant, using <code>size_bytes</code> rounded
+up to the page size can avoid mapping a few pages.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -5504,6 +5543,8 @@ dimensions using ['fuchsia.sysmem/ImageFormatConstraints.min_size`].</p>
 <li><code>size.width % size_alignment.width</code> must be 0.</li>
 <li><code>size.height % size_alignment.height</code> must be 0.</li>
 </ul>
+<p>Both <code>size_alignment.width</code> and <code>size_alignment.height</code> must be non-zero
+and a power of 2.</p>
 <p>Un-set is treated as 1, 1.</p>
 </td>
         </tr>
@@ -5614,9 +5655,10 @@ setting <code>size_alignment.width</code> to the least-common-multiple of the
 &quot;stride bytes per width pixel&quot; and the stride alignment requirement,
 enforcing the stride alignment requirement that way can lead to more
 padding than necessary (implying larger buffer than necessary), and can
-also result in a &quot;fake&quot; <code>size.width</code>; this field exists to avoid that
-situation. Instead, the stride alignment requirement in bytes is
-specified directly here.</p>
+also result in a &quot;fake&quot; <code>size.width</code> values that other participants
+would need to care about; this field exists to avoid that situation.
+Instead, the stride alignment requirement in bytes is specified directly
+here.</p>
 </td>
         </tr>
         <tr id="ImageFormatConstraints.start_offset_divisor">
@@ -5801,6 +5843,84 @@ used to store images of a few different aspect ratios at up to the
 listed size per aspect ratio. In the response from the server, redundant
 entries are removed.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
+</td>
+        </tr>
+        <tr id="ImageFormatConstraints.pad_for_block_size">
+<td><h3 id="ImageFormatConstraints.pad_for_block_size" class="add-link hide-from-toc">19</h3></td>
+            <td><code>pad_for_block_size</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
+            </td>
+            <td><p><code>pad_for_block_size</code> ensures that a participant will be able to access
+pixel data in blocks of the specified size, even for the lower right
+pixel whose access block can extend beyond that pixel, sometimes
+requiring more page(s) in the VMO to avoid access fault or out-of-bounds
+DMA. The extra &quot;pixel&quot; data of blocks on the right and bottom will not
+overlap with any other pixel (or &quot;pixel&quot;) data.</p>
+<p>At least for now this field is only accepted for linear single-plane
+formats. This corresponds to <code>PixelFormatModifier.Linear</code> and
+<code>ImageFormatPlaneByteOffset</code> returning false when plane is 1.</p>
+<p>This field being set is not accepted if the ImageFormatConstraints has
+PixelFormat.DO_NOT_CARE or PixelFormatModifier.DO_NOT_CARE.</p>
+<p>For linear single-plane formats, we don't need to force size_alignment
+to be the access block size, as (a) there's no intent by any participant
+to actually store more (valid) pixels in the buffer, and (b) no other
+non-block-accessing participant needs to know about block access by a
+different participant to correctly locate the data of any pixel. The
+accesses by the block-accessing participant just need to remain within
+the VMO, so that all accesses remain within the VMO's pages.</p>
+<p>This field ensures the VMO size is sufficient to store the lower right
+&quot;pixel&quot; of the lower right block, but by design, that &quot;pixel&quot; data is
+not necessarily within <code>BufferMemorySettings.size_bytes</code>. Participants
+specifying <code>pad_for_block_size</code> are allowed to access beyond
+<code>BufferMemorySettings.size_bytes</code>. Block access per <code>pad_for_block_size</code>
+will automatically be within the VMO sze (but participants may check as
+well of course).</p>
+<p>For a motivating example, see the top of pad_for_block_size_test.cc.</p>
+<p>If setting <code>pad_for_block_size.height</code> to a value greater than 1, the
+same participant must (enforced) set a <code>max_size.width</code> less than
+0xFFFFFFFF (preferably no more than a small multiple of the expected
+actual max width). This helps in controlling the space overhead incurred
+by the participant's use of blocks. If not burdensome, any of the
+following can also help:</p>
+<ul>
+<li><code>min_size.height</code> - any participant setting a value greater than 1</li>
+<li><code>size_alignment.height</code> - any participant setting to a value greater
+than 1</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="ImageFormatConstraints.pad_beyond_image_size_bytes">
+<td><h3 id="ImageFormatConstraints.pad_beyond_image_size_bytes" class="add-link hide-from-toc">20</h3></td>
+            <td><code>pad_beyond_image_size_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>pad_beyond_image_size_bytes ensures that there will be at least this
+many bytes in the VMO beyond the image size. Some SW video codecs need
+this for performance reasons.</p>
+<p>Some video decoders and encoders can require that a few more bytes be
+safe to access beyond the image's size as calculated by
+ImageFormatImageSize. This can sometimes require an additional page to
+be allocated. The padding specified by this field starts at byte 0 of
+the row beyond the last image row.</p>
+<p>This semantic is chosen because (a) it makes some video decoders used in
+ffmpeg happy (needs 16 bytes fully after the image as a run-out zone),
+and (b) it can serve as a not-particularly-wastful way to avoid adding
+pad_beyond_last_pixel_bytes as well, because this padding always starts
+at or beyond where that padding would without wasting more than
+bytes_per_row - pixel_stride_in_bytes * width which is very unlikely to
+result in wasting more than 1 page (and won't typically waste any
+pages).</p>
+<p>If the participant needs extra bytes beyond the image size to accomodate
+performance optimization(s), the number of extra bytes needed goes here.
+Do <em>not</em> store valid pixels or metadata in these bytes; some or all of
+these bytes may be the same bytes requested via other participant's
+pad_* constraints.</p>
+<p>Do not write to these bytes outside time intervals during which
+writing to pixel data is permitted.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>

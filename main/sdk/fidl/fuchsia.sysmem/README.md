@@ -2785,7 +2785,7 @@ image layout.  These constraints are per-pixel-format, so more than one
 is permitted. Entries in the list must have unique pixel_formats.</p>
 <p>When aggregating, only pixel formats that are specified by all
 participants with non-zero image_format_constraints_count (and non-Null)
-BufferCollectionConstraints) are retained.</p>
+BufferCollectionConstraints are retained.</p>
 </td>
             <td>No default</td>
         </tr>

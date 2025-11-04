@@ -13,7 +13,7 @@
 ### ColorSpace [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorSpace data-text="ColorSpace"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images2/image_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/image_format.fidl;l=353)*
+*Defined in [fuchsia.images2/image_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/image_format.fidl;l=371)*
 <p>Expresses the color space used to interpret video pixel values.</p>
 <p>This list has a separate entry for each variant of a color space standard.</p>
 <p>For this reason, should we ever add support for the RGB variant of 709, for
@@ -115,7 +115,7 @@ color space is chosen / used.</p>
 ### PixelFormat [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PixelFormat data-text="PixelFormat"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images2/image_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/image_format.fidl;l=148)*
+*Defined in [fuchsia.images2/image_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/image_format.fidl;l=166)*
 <p>Expresses the manner in which video pixels are encoded.</p>
 <p>The ordering of the channels in the format name reflects the actual layout
 of the channel.</p>
@@ -536,19 +536,34 @@ of bytes per row in the Y plane.</p>
 of pixels. In other words, when not set, the stride is equal to the
 &quot;stride bytes per width pixel&quot; times the <code>size.width</code>.</p>
 <p>When set, the value in this field must be &gt;= the &quot;stride bytes per width
-pixel&quot; times the <code>size.width</code>. If equal, there is no padding at
-the end of each row of pixels. If greater, the difference is how much
-padding is at the end of each row of pixels, in bytes.</p>
-<p>This is also known as the &quot;stride&quot;, &quot;line to line offset&quot;, &quot;row to row
-offset&quot;, and other names.</p>
-<p>As a specific example, it's not uncommon (but also not always required)
-for BGR24 (3 bytes per pixel) to have some padding at the end of each
-row so that each row of pixels starts at a 4 byte aligned offset from
-the start of the image (the upper left pixel). That padding's size is
-not necessarily divisible by the size in bytes of a pixel (&quot;stride bytes
-per width pixel&quot;), so we indicate the padding using this field rather
-than trying to incorporate the padding as a larger &quot;fake&quot;
-<code>size.width</code>.</p>
+pixel&quot; times the <code>size.width</code>. If equal, there is no padding at the end
+of each row of pixels. If greater, the difference is how much padding is
+at the end of each row of pixels, in bytes.</p>
+<p>This field has no assigned meaning when 'pixel_format_modifier' isn't
+'PixelFormatModifier::Linear'. Instead participants are expected to
+implicitly know that a tiled (not linear) format will contain <code>size</code>
+pixels by rounding up to the closest tile boundary greater than or equal
+to width and same separately for height, without any &quot;extra&quot; tiles in
+either direction. Tiled (not linear) formats don't have any way to
+specify more blocks in either direction than are implied by <code>size</code>. When
+relevant consumers support display_rect, <code>size</code> can imply more tiles
+than display_rect touches.</p>
+<p>This is not &quot;row stride in pixels&quot;, nor is it &quot;per-pixel stride&quot; (which
+themselves are two different things both distinct from bytes_per_row).</p>
+<p>The number in this field is also known as the &quot;row stride in bytes&quot;,
+&quot;line to line offset in bytes&quot;, &quot;row to row offset in bytes&quot;, and other
+variants of these names, sometimes just &quot;stride&quot;, but only when
+understood to be in bytes.</p>
+<p>Regarding &quot;row stride in pixels&quot; vs <code>bytes_per_row</code>, as an example, it's
+not uncommon for BGR24 (3 bytes per pixel) to have some padding at the
+end of each row so that each row of pixels starts at a 4 byte aligned
+offset from the start of the image. That padding's size is not
+necessarily divisible by the size in bytes of a pixel (&quot;stride bytes per
+width pixel&quot;), so we indicate the padding using this field rather than
+trying to incorporate the padding as a larger &quot;fake&quot; <code>size.width</code>.</p>
+<p>When <code>pixel_format_modifier</code> == <code>PixelFormatModifier.Linear</code>, this is
+the offset in bytes of byte 0 of row 1 of plane 0 minus the offset in
+bytes of byte 0 of row 0 of plane 0.</p>
 </td>
         </tr>
         <tr id="ImageFormat.display_rect">
