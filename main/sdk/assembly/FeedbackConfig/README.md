@@ -4,6 +4,14 @@ Configuration options for the feedback configuration area.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="spontaneous_reboot_reason">
+            <td><code>spontaneous_reboot_reason</code></td>
+            <td><code><a class='link' href="../SpontaneousRebootReason">SpontaneousRebootReason</code></td>
+            <td>How a device should interpret a spontaneous reboot, which occurs when a device did not cold boot and the kernel and bootloader cannot determine why a device shutdown (in other words, the Zircon reboot reason is "UNKNOWN").
+
+Note that this flag will only be used as the reboot reason for spontaneous reboots. For non-spontaneous reboots, other signals will be available and will be used to determine the reboot reason.</td>
+            <td></td>
+        </tr>
         <tr id="snapshot_exclusion">
             <td><code>snapshot_exclusion</code></td>
             <td><code><a class='link' href="../SnapshotExclusionConfig">SnapshotExclusionConfig</code></td>

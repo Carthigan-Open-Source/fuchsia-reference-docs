@@ -613,6 +613,12 @@ Specifies the configuration for the Bluetooth Snoop component (`bt-snoop`).</td>
 How starnix treats socket marks.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/SpontaneousRebootReason">SpontaneousRebootReason</a></td>
+    <td>Failed to generate docs for complex SpontaneousRebootReason enum: b/332348955 or b/436293725
+
+no description</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/StarnixVolumeConfig">StarnixVolumeConfig</a></td>
     <td>Platform configuration options for the main Starnix volume.
 
