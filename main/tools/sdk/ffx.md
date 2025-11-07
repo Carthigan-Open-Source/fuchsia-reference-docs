@@ -4823,7 +4823,7 @@ Forward connections between host and target device.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx forward [-q] [-i <ui-interval>] [spec...]
+Usage:  ffx forward [-q] [-i <ui-interval>] [--once] [spec...]
 
 ```
 
@@ -4832,6 +4832,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-q, --quiet</nobr> | omits all interactive terminal output
 | <nobr>-i, --ui-interval</nobr> | UI refresh interval in ms
+| <nobr>--once</nobr> | exit upon failure to communicate with the target If specified, errors cause forward to exit. Otherwise, the default behavior is to keep attempting target connection.
 
 
 
