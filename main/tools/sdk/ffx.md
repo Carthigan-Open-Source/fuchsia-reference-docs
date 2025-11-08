@@ -13696,7 +13696,7 @@ Usage:  ffx profile memory [--debug-json] [--process-koids <process-koids...>] [
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--debug-json</nobr> | outputs the json returned by memory_monitor. For debug purposes only, no garantee is made on the stability of the output of this command.
+| <nobr>--debug-json</nobr> | outputs the json returned by memory_monitor. For debug purposes only, no guarantee is made on the stability of the output of this command.
 | <nobr>--process-koids</nobr> | filters by process koids. Repeatable flag.
 | <nobr>--process-names</nobr> | filters by process names (exact match). Repeatable flag.
 | <nobr>--interval</nobr> | repeats the command at the given interval (in seconds) until terminated.
