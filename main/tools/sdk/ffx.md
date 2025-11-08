@@ -78,6 +78,7 @@ __Subcommands__ | &nbsp;
 | [trace](#ffx_trace) | Tracing is a tool that allows you to collect, aggregate, and visualize diagnostic tracing information from both userspace processes and the Zircon kernel on a Fuchsia device.
 | [triage](#ffx_triage) | Analyze Logs and Inspect in snapshots to find problems.
 | [usb-driver](#ffx_usb-driver) | Start a long-running process to drive USB-connected Fuchsia devices and allow them to be connected to from FFX.
+| [verify-ssh-keys](#ffx_verify-ssh-keys) | TODO
 | [version](#ffx_version) | Print out ffx tool and daemon versions
 | [wlan](#ffx_wlan) | Developer tool for manipulating WLAN state.
 | [wm](#ffx_wm) | Control views presented by the window manager.
@@ -18948,6 +18949,29 @@ __Options__ | &nbsp;
 | <nobr>--background</nobr> | whether to fork the driver process into the background rather than run
 | <nobr>--log-dir</nobr> | directory where log file should be placed
 | <nobr>--serial</nobr> | only allow this driver daemon to see the device with the given serial number
+
+
+
+
+
+
+
+
+
+
+## verify-ssh-keys {#ffx_verify-ssh-keys}
+
+TODO
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx verify-ssh-keys
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
 
 
 
