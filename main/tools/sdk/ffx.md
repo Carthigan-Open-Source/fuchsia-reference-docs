@@ -1048,12 +1048,12 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--usage</nobr> | purpose of the audio being played. Accepted values: ACCESSIBILITY (and A11Y), BACKGROUND, COMMUNICATION, INTERRUPTION, MEDIA, SYSTEM-AGENT, ULTRASOUND. Default: MEDIA.
-| <nobr>--buffer-size</nobr> | buffer size (bytes) to allocate on device VMO. Used to send audio data from ffx tool to AudioRenderer. Defaults to size to hold 1 second of audio data.
+| <nobr>--buffer-size</nobr> | buffer size (bytes) to allocate on device VMO. Used to send audio data from ffx tool to AudioRenderer. Defaults to size that holds 1 second of audio data.
 | <nobr>--packet-count</nobr> | how many packets to use when sending data to an AudioRenderer. Defaults to 4 packets.
 | <nobr>--gain</nobr> | gain (decibels) for the renderer. Default: 0 dB
 | <nobr>--mute</nobr> | mute the renderer. Default: false
 | <nobr>--clock</nobr> | explicitly set the renderer's reference clock. By default, SetReferenceClock is not called, which leads to a flexible clock. Options include: 'flexible', 'monotonic', and 'custom,<rate adjustment>,<offset>' where rate adjustment and offset are integers. To set offset without rate adjustment, pass 0 in place of rate adjustment.
-| <nobr>--file</nobr> | file in WAV format containing audio signal. If not specified,ffx command will read from stdin.
+| <nobr>--file</nobr> | file in WAV format containing audio signal. If not specified, the ffx command will read from stdin.
 
 
 
@@ -1086,7 +1086,7 @@ __Options__ | &nbsp;
 | <nobr>--duration</nobr> | duration of output signal. Examples: 5ms or 3s. If not specified, press ENTER to stop recording.
 | <nobr>--format</nobr> | output format (see 'ffx audio help' for more information).
 | <nobr>--usage</nobr> | purpose of the stream being recorded. Accepted values: BACKGROUND, FOREGROUND, SYSTEM-AGENT, COMMUNICATION, ULTRASOUND, or LOOPBACK. Default: COMMUNICATION.
-| <nobr>--buffer-size</nobr> | buffer size (bytes) to allocate on device VMO. Used to retrieve audio data from AudioCapturer. Defaults to size to hold 1 second of audio data.
+| <nobr>--buffer-size</nobr> | buffer size (bytes) to allocate on device VMO. Used to retrieve audio data from AudioCapturer. Defaults to size that holds 1 second of audio data.
 | <nobr>--clock</nobr> | explicitly set the capturer's reference clock. By default, SetReferenceClock is not called, which leads to a flexible clock. Options include: 'flexible', 'monotonic', and 'custom,<rate adjustment>,<offset>' where rate adjustment and offset are integers. To set offset without rate adjustment, pass 0 in place of rate adjustment.
 | <nobr>--gain</nobr> | gain (decibels) for the capturer. Default: 0 dB
 | <nobr>--mute</nobr> | mute the capturer. Default: false
