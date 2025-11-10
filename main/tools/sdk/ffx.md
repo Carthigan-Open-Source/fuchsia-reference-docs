@@ -323,7 +323,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [device](#ffx_audio_device) | Interact directly with device hardware.
+| [device](#ffx_audio_device) | Interact directly with device hardware. The flags on the device command filter the list of available devices. Commands that operate on a single device pick the first matching device, after filtering. For example, if the target has only one device, and no filter flags are provided, `ffx audio device` will use that device by default.
 | [gen](#ffx_audio_gen) | Generate an audio signal. Outputs a WAV file written to stdout.
 | [list-devices](#ffx_audio_list-devices) | Prints all available audio devices on target
 | [play](#ffx_audio_play) | Reads a WAV file from stdin and sends the audio data to audio_core's AudioRenderer API.
@@ -369,13 +369,7 @@ The <format> argument has the pattern: <SampleRate>,<SampleType>,<Channels>
 
 ### device {#ffx_audio_device}
 
-Interact directly with device hardware.
-
-The flags on the device command filter the list of available devices.
-
-Commands that operate on a single device pick the first matching device,
-after filtering. For example, if the target has only one device, and no
-filter flags are provided, `ffx audio device` will use that device by default.
+Interact directly with device hardware. The flags on the device command filter the list of available devices. Commands that operate on a single device pick the first matching device, after filtering. For example, if the target has only one device, and no filter flags are provided, `ffx audio device` will use that device by default.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
