@@ -1897,6 +1897,36 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: composite-driver
+  path: //src/devices/tests/composite-test/drivers
+  short_description: Driver Framework node group test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf-driver
+  path: //src/devices/tests/composite-test/drivers
+  short_description: Driver Framework node group test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root-driver
+  path: //src/devices/tests/composite-test/drivers
+  short_description: Driver Framework node group test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: basic-driver
   path: //src/devices/tests/ctf/basic_driver
   short_description: Driver Framework CTF basic driver
@@ -2120,36 +2150,6 @@ drivers_documentation:
   name: spec-composite-2
   path: //src/devices/tests/multibind-composite-test/drivers
   short_description: Driver Framework multibind legacy composite driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: leaf-driver
-  path: //src/devices/tests/node-group-test/drivers
-  short_description: Driver Framework node group test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: node-group-driver
-  path: //src/devices/tests/node-group-test/drivers
-  short_description: Driver Framework node group test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: root-driver
-  path: //src/devices/tests/node-group-test/drivers
-  short_description: Driver Framework node group test driver
   supported_system_configurations: []
 - areas:
   - DriverFramework
