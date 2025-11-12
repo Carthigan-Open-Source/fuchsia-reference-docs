@@ -19,6 +19,10 @@ Diagnostic switches:
     --extract, -x                  extract BOOTFS files
     --extract-items, -X            extract items as pseudo-files (see below)
     --extract-raw, -R              extract original payloads, not ZBI format
+    --embedded-zbi-start  START    When present, indicates that the ZBI
+                                   is embedded in the input file at START offset.
+                                   The contents will be verified against what
+                                   the container length claims to be.
 
 Output file switches:
     --output=FILE, -o FILE         output file name
