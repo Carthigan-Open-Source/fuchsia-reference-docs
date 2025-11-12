@@ -1092,8 +1092,8 @@ mark can be set independently in each domain.</p>
 
 ### SetReusePort {#Socket.SetReusePort}
 
-<p>Old version of <code>SetReusePort</code>. Will be deprecated and removed in the
-future.</p>
+<p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
@@ -1104,7 +1104,7 @@ future.</p>
         <tr>
             <td><code>value</code></td>
             <td>
-                <code>bool</code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#ReusePortOption'>ReusePortOption</a></code>
             </td>
         </tr>
 </table>
@@ -1122,34 +1122,33 @@ future.</p>
         </tr>
 </table>
 
-### SetReusePort2 {#Socket.SetReusePort2}
+### SetReusePortDeprecated {#Socket.SetReusePortDeprecated}
 
-<p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
-#### Request {#Socket.SetReusePort2_Request}
+
+#### Request {#Socket.SetReusePortDeprecated_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>value</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#ReusePortOption'>ReusePortOption</a></code>
+                <code>bool</code>
             </td>
         </tr>
 </table>
 
 
-#### Response {#Socket.SetReusePort2_Response}
+#### Response {#Socket.SetReusePortDeprecated_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetReusePort2_Result'>BaseSocket_SetReusePort2_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetReusePortDeprecated_Result'>BaseSocket_SetReusePortDeprecated_Result</a></code>
             </td>
         </tr>
 </table>
