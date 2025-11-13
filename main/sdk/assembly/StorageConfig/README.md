@@ -16,6 +16,12 @@ Platform configuration options for storage support.
             <td></td>
             <td></td>
         </tr>
+        <tr id="sdmmc_command_queueing_enabled">
+            <td><code>sdmmc_command_queueing_enabled</code></td>
+            <td><code>bool</code></td>
+            <td>If set, enables SDMMC command queueing.  Requires the `fuchsia::sdmmc_cqe` board capability.</td>
+            <td></td>
+        </tr>
         <tr id="provision_fxfs">
             <td><code>provision_fxfs</code></td>
             <td><code>bool</code></td>
