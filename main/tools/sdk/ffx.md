@@ -12970,7 +12970,7 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--slot</nobr> | the slot where image will be located in. Valid slots are A,B,R.
-| <nobr>--image-type</nobr> | the type of image. Supported types are zbi, vbmeta, fvm, fxfs, fxfs.fastboot, qemu-kernel, or dtbo.
+| <nobr>--image-type</nobr> | the type of image. Supported types are zbi, vbmeta, fvm, fxfs.fastboot, qemu-kernel, or dtbo.
 | <nobr>-b, --bootloader</nobr> | the type of bootloader.
 | <nobr>-r, --relative-path</nobr> | return relative path or not
 
