@@ -449,6 +449,21 @@ an empty value for <code>alarm_id</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
+        <tr id="WakeAlarmsError.DRIVER_CONNECTION">
+<td><h3 id="WakeAlarmsError.DRIVER_CONNECTION" class="add-link hide-from-toc">DRIVER_CONNECTION</h3></td>
+            <td><code>5</code></td>
+            <td><p>The driver connection was cut off. The wake alarms service can not
+recover.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="WakeAlarmsError.DRIVER">
+<td><h3 id="WakeAlarmsError.DRIVER" class="add-link hide-from-toc">DRIVER</h3></td>
+            <td><code>6</code></td>
+            <td><p>The driver reported an internal error. This is a driver bug most likely.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 
