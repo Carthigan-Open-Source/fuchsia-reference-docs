@@ -182,6 +182,33 @@ the DriverTestRealm.</p>
         </tr>
 </table>
 
+## ResourceProvider {#ResourceProvider}
+*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=62)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### GetDeviceTree {#ResourceProvider.GetDeviceTree}
+
+
+
+
+#### Request {#ResourceProvider.GetDeviceTree_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#ResourceProvider.GetDeviceTree_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ResourceProvider_GetDeviceTree_Result'>ResourceProvider_GetDeviceTree_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
@@ -344,6 +371,21 @@ the DriverTestRealm.</p>
 *Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=207)*
 
 &lt;EMPTY&gt;
+
+### ResourceProvider_GetDeviceTree_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ResourceProvider_GetDeviceTree_Response data-text="ResourceProvider_GetDeviceTree_Response"}
+*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=63)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="ResourceProvider_GetDeviceTree_Response.devicetree">
+            <td><code>devicetree</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### SoftwareDevice  {#SoftwareDevice data-text="SoftwareDevice"}
 *Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=53)*
@@ -801,6 +843,28 @@ Default: empty</p>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### ResourceProvider_GetDeviceTree_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ResourceProvider_GetDeviceTree_Result data-text="ResourceProvider_GetDeviceTree_Result"}
+*Defined in [fuchsia.driver.test/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/internal.fidl;l=63)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ResourceProvider_GetDeviceTree_Result.response">
+<td><h3 id="ResourceProvider_GetDeviceTree_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ResourceProvider_GetDeviceTree_Response'>ResourceProvider_GetDeviceTree_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ResourceProvider_GetDeviceTree_Result.err">
+<td><h3 id="ResourceProvider_GetDeviceTree_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
