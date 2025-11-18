@@ -140,6 +140,33 @@ test package.</p>
         </tr>
 </table>
 
+## ManifestProvider {#ManifestProvider}
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=212)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### GetManifest {#ManifestProvider.GetManifest}
+
+
+
+
+#### Request {#ManifestProvider.GetManifest_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#ManifestProvider.GetManifest_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ManifestProvider_GetManifest_Result'>ManifestProvider_GetManifest_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Realm {#Realm}
 *Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=199)*
 <p>This protocol is for the DriverTestRealm. It is an integration test
@@ -337,6 +364,21 @@ the DriverTestRealm.</p>
             <td><code>context</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component.resolution/'>fuchsia.component.resolution</a>/<a class='link' href='../fuchsia.component.resolution/#Context'>Context</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ManifestProvider_GetManifest_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ManifestProvider_GetManifest_Response data-text="ManifestProvider_GetManifest_Response"}
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=213)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="ManifestProvider_GetManifest_Response.manifest">
+            <td><code>manifest</code></td>
+            <td>
+                <code>handle&lt;stream&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -810,6 +852,28 @@ Default: empty</p>
         </tr>
         <tr id="Internal_GetTestResolutionContext_Result.err">
 <td><h3 id="Internal_GetTestResolutionContext_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### ManifestProvider_GetManifest_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ManifestProvider_GetManifest_Result data-text="ManifestProvider_GetManifest_Result"}
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=213)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ManifestProvider_GetManifest_Result.response">
+<td><h3 id="ManifestProvider_GetManifest_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ManifestProvider_GetManifest_Response'>ManifestProvider_GetManifest_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ManifestProvider_GetManifest_Result.err">
+<td><h3 id="ManifestProvider_GetManifest_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
