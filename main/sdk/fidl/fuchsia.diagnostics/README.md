@@ -322,7 +322,7 @@ passed:</p>
 
 
 ## Sample {#Sample}
-*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=129)*
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=161)*
 <p>Configure Archivist to alert you periodically about the state of data
 provided via <code>SampleParameters</code>.</p>
 <p>If the given configuration results in a hit, a <code>BatchIterator</code> is sent
@@ -391,11 +391,24 @@ gigantic.</p>
 
 
 ## SampleSink {#SampleSink}
-*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=40)*
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=64)*
 <p><code>SampleSink</code> is served by the client, in order to be notified when samples
 are ready.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
+
+### OnNowOrNever {#SampleSink.OnNowOrNever}
+
+<p><code>OnNowOrNever</code> initiates a final sample of all data in this server, and
+exits after the next <code>OnSampleReadied</code> event is drained.</p>
+<p>It ignores polling periods but not diffing behavior.</p>
+
+
+
+
+#### Response {#SampleSink.OnNowOrNever_Response}
+
+&lt;EMPTY&gt;
 
 ### OnSampleReadied {#SampleSink.OnSampleReadied}
 
@@ -520,7 +533,7 @@ on any node matched by node_path.</p>
 </table>
 
 ### Sample_Commit_Response  {#Sample_Commit_Response data-text="Sample_Commit_Response"}
-*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=147)*
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=179)*
 
 &lt;EMPTY&gt;
 
@@ -558,7 +571,7 @@ will match all nodes below b which start with the character &quot;c&quot;.</p>
 ### ConfigurationError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConfigurationError data-text="ConfigurationError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=102)*
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=134)*
 <p>ConfigurationError indicates a bad setting in <code>Sample::Set</code>. This value
 is returned before the first sample is taken.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -690,7 +703,7 @@ Check Archivist's logs for more information.</p>
 ### SampleStrategy [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SampleStrategy data-text="SampleStrategy"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=49)*
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=79)*
 <p><code>SampleStrategy</code> instructs Archivist on the circumstances under which you
 want to receive data for the given <code>SampleDatum</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -979,7 +992,7 @@ NOTE: OPTIONAL</p>
 ### SampleDatum  {#SampleDatum data-text="SampleDatum"}
 
 
-*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=63)*
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=93)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -1028,7 +1041,7 @@ MINIMUM_SAMPLE_PERIOD_SECONDS above.)</p>
 ### SampleParameters  {#SampleParameters data-text="SampleParameters"}
 
 
-*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=92)*
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=122)*
 <p>The data for one Sample server.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1038,10 +1051,54 @@ MINIMUM_SAMPLE_PERIOD_SECONDS above.)</p>
 <td><h3 id="SampleParameters.data" class="add-link hide-from-toc">1</h3></td>
             <td><code>data</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SampleDatum'>SampleDatum</a>&gt;:300</code>
+                <code>vector&lt;<a class='link' href='#SampleDatum'>SampleDatum</a>&gt;:100</code>
             </td>
             <td><p>The set of data to sample.</p>
-<p>These samples will be batched by the intervals in each SampleDatum.</p>
+<p>These samples will be batched by the intervals in each SampleDatum.
+You should use <code>MAX_SAMPLE_PARAMETERS_PER_SET</code> to paginate inputs; it should
+generally be well-sized for most selectors.</p>
+</td>
+        </tr>
+</table>
+
+### SampleReady [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SampleReady data-text="SampleReady"}
+
+
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=25)*
+<p><code>SampleReady</code> carries the data for a ready-to-consume sample.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SampleReady.batch_iter">
+<td><h3 id="SampleReady.batch_iter" class="add-link hide-from-toc">1</h3></td>
+            <td><code>batch_iter</code></td>
+            <td>
+                <code>client_end:<a class='link' href='#BatchIterator'>BatchIterator</a></code>
+            </td>
+            <td><p><code>batch_iter</code> is the <code>BatchIterator</code> over the set of data.</p>
+</td>
+        </tr>
+        <tr id="SampleReady.seconds_since_start">
+<td><h3 id="SampleReady.seconds_since_start" class="add-link hide-from-toc">2</h3></td>
+            <td><code>seconds_since_start</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#DurationMono'>DurationMono</a></code>
+            </td>
+            <td><p><code>seconds_since_start</code> is <code>ticks * interval_secs</code> for the current
+polling period.</p>
+<p>This can be used to check whether a value in the batch corresponds
+to a <code>SampleDatum</code>, assuming you have not registered the same selector
+with different <code>SampleStrategy</code> types. The procedure is:</p>
+<ol>
+<li>Resolve <code>batch_iter</code> into a set of Inspect hierarchies.</li>
+<li>Filter the set of <code>SampleDatum</code>s committed to this server with
+the predicate <code>seconds_since_start % datum.interval_secs == 0</code>.</li>
+<li>Any selector from the filtered <code>SampleDatum</code>s that matches data
+in the resolved Inspect hierarchies is valid.</li>
+</ol>
+<p>If you DO have one selector registered twice with different strategies,
+you must maintain a local cache and check the value yourself.</p>
 </td>
         </tr>
 </table>
@@ -1364,15 +1421,15 @@ The size will be in ZX_PROP_VMO_CONTENT_SIZE.</p>
 </table>
 
 ### SampleSinkResult [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SampleSinkResult data-text="SampleSinkResult"}
-*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=24)*
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=48)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="SampleSinkResult.sample_ready">
-<td><h3 id="SampleSinkResult.sample_ready" class="add-link hide-from-toc">1</h3></td>
-            <td><code>sample_ready</code></td>
+        <tr id="SampleSinkResult.ready">
+<td><h3 id="SampleSinkResult.ready" class="add-link hide-from-toc">1</h3></td>
+            <td><code>ready</code></td>
             <td>
-                <code>client_end:<a class='link' href='#BatchIterator'>BatchIterator</a></code>
+                <code><a class='link' href='#SampleReady'>SampleReady</a></code>
             </td>
             <td><p><code>SampleReady</code> provides a <code>BatchIterator</code> for the client containing all
 ready samples.</p>
@@ -1393,7 +1450,7 @@ sample server.</p>
 </table>
 
 ### Sample_Commit_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Sample_Commit_Result data-text="Sample_Commit_Result"}
-*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=147)*
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=179)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Sample_Commit_Result.response">
@@ -1612,7 +1669,7 @@ canonical selectors we've ecountered.</p>
         <tr id="MAX_SAMPLE_PARAMETERS_PER_SET">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=10">MAX_SAMPLE_PARAMETERS_PER_SET</a></td>
                 <td>
-                    <code>300</code>
+                    <code>100</code>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>The maximum number of parameters that can be sent in one <code>Set</code> call.</p>
