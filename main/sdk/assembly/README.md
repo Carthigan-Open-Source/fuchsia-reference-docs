@@ -583,6 +583,16 @@ This also includes configuration for those packages:
 no description</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/RfcommConfig">RfcommConfig</a></td>
+    <td>Failed to generate docs for complex RfcommConfig enum: b/332348955 or b/436293725
+
+no description</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/RfcommEnabledConfig">RfcommEnabledConfig</a></td>
+    <td>Platform Configuration for the enabled RFCOMM (`bt-rfcomm`) service.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/SamplerConfig">SamplerConfig</a></td>
     <td>Diagnostics configuration options for the sampler configuration area.</td>
 </tr>

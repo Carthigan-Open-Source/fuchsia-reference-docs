@@ -4,6 +4,12 @@ Platform configuration to enable Bluetooth profiles.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="rfcomm">
+            <td><code>rfcomm</code></td>
+            <td><code><a class='link' href="../RfcommConfig">RfcommConfig</code></td>
+            <td>Specifies the configuration for `bt-rfcomm`.</td>
+            <td></td>
+        </tr>
         <tr id="map">
             <td><code>map</code></td>
             <td><code><a class='link' href="../MapConfig">MapConfig</code></td>
