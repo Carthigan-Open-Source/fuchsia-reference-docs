@@ -629,6 +629,20 @@ How starnix treats socket marks.</td>
 no description</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/StarnixContainerConfig">StarnixContainerConfig</a></td>
+    <td>no description</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/StarnixImage">StarnixImage</a></td>
+    <td>A Starnix image with its type and path.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/StarnixImageType">StarnixImageType</a></td>
+    <td>Failed to generate docs for complex StarnixImageType enum: b/332348955 or b/436293725
+
+The type of a Starnix image.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/StarnixVolumeConfig">StarnixVolumeConfig</a></td>
     <td>Platform configuration options for the main Starnix volume.
 

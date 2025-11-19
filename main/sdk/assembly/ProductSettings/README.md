@@ -24,6 +24,12 @@ The Product-provided configuration details.
             <td>Configuration strategy for TEE.</td>
             <td></td>
         </tr>
+        <tr id="starnix_containers">
+            <td><code>starnix_containers</code></td>
+            <td><code>vector</code></td>
+            <td>Inputs for generating Starnix Container</td>
+            <td></td>
+        </tr>
         <tr id="session">
             <td><code>session</code></td>
             <td><code><a class='link' href="../ProductSessionConfig">ProductSessionConfig</code></td>
