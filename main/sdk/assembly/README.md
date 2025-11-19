@@ -697,6 +697,12 @@ Configuration strategy for TEE.</td>
     <td>Platform-provided tools for development and debugging.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/TracingConfig">TracingConfig</a></td>
+    <td>Failed to generate docs for complex TracingConfig enum: b/332348955 or b/436293725
+
+no description</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/TrustedApp">TrustedApp</a></td>
     <td>Configuration for how to run a trusted application in Fuchsia.</td>
 </tr>

@@ -10,6 +10,12 @@ Platform configuration options for enabling development support.
             <td></td>
             <td></td>
         </tr>
+        <tr id="tracing">
+            <td><code>tracing</code></td>
+            <td><code><a class='link' href="../TracingConfig">TracingConfig</code></td>
+            <td>Configure tracing. Note: \[`DevelopmentSupportConfig::include_tracing`] must be `true` for tracing to be available.</td>
+            <td></td>
+        </tr>
         <tr id="tools">
             <td><code>tools</code></td>
             <td><code><a class='link' href="../ToolsConfig">ToolsConfig</code></td>
