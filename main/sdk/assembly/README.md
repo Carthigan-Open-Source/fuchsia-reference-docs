@@ -441,6 +441,10 @@ What should happen if the device runs out-of-memory.</td>
 Options for user page tables the reclamation policy.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/PersistenceConfig">PersistenceConfig</a></td>
+    <td>Configuration options for the Persistence component.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/PipelineType">PipelineType</a></td>
     <td>Failed to generate docs for complex PipelineType enum: b/332348955 or b/436293725
 

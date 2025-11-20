@@ -10,6 +10,14 @@ Diagnostics configuration options for the diagnostics area.
             <td></td>
             <td></td>
         </tr>
+        <tr id="persistence">
+            <td><code>persistence</code></td>
+            <td><code><a class='link' href="../PersistenceConfig">PersistenceConfig</code></td>
+            <td>Defines whether or not the Persistence component should skip its update check.
+
+This is a privacy and security sensitive setting that is rarely used and always set to false on user builds.</td>
+            <td></td>
+        </tr>
         <tr id="no_console">
             <td><code>no_console</code></td>
             <td><code>bool</code></td>
