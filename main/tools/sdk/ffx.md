@@ -78,7 +78,7 @@ __Subcommands__ | &nbsp;
 | [trace](#ffx_trace) | Tracing is a tool that allows you to collect, aggregate, and visualize diagnostic tracing information from both userspace processes and the Zircon kernel on a Fuchsia device.
 | [triage](#ffx_triage) | Analyze Logs and Inspect in snapshots to find problems.
 | [usb-driver](#ffx_usb-driver) | Start a long-running process to drive USB-connected Fuchsia devices and allow them to be connected to from FFX.
-| [verify-ssh-keys](#ffx_verify-ssh-keys) | TODO
+| [verify-ssh-keys](#ffx_verify-ssh-keys) | Checks the device's authorized keys to determine whether we have any of the available public keys locally. Checks for public keys in the fuchsia directory (if set in $FUCHSIA_DIR), the home directory under `.ssh` and also checks the ssh agent.
 | [version](#ffx_version) | Print out ffx tool and daemon versions
 | [wlan](#ffx_wlan) | Developer tool for manipulating WLAN state.
 | [wm](#ffx_wm) | Control views presented by the window manager.
@@ -18956,7 +18956,7 @@ __Options__ | &nbsp;
 
 ## verify-ssh-keys {#ffx_verify-ssh-keys}
 
-TODO
+Checks the device's authorized keys to determine whether we have any of the available public keys locally. Checks for public keys in the fuchsia directory (if set in $FUCHSIA_DIR), the home directory under `.ssh` and also checks the ssh agent.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
