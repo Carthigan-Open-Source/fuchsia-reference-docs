@@ -4,6 +4,12 @@ no description
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="monikers">
+            <td><code>monikers</code></td>
+            <td><code>vector</code></td>
+            <td>Monikers that the ELF runner will inject the instrumentation into.</td>
+            <td></td>
+        </tr>
         <tr id="driver_framework">
             <td><code>driver_framework</code></td>
             <td><code>bool</code></td>
