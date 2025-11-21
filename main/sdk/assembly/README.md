@@ -309,6 +309,10 @@ Configuration options for the Bluetooth HFP Hands Free component ('bt-hfp-hands-
 `verify_components` are capable of blocking an update if they do not report a healthy status.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/HeapConfig">HeapConfig</a></td>
+    <td>Configurations related to the kernel heap.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/HeapdumpConfig">HeapdumpConfig</a></td>
     <td>no description</td>
 </tr>

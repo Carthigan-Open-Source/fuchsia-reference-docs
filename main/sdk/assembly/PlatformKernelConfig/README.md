@@ -94,6 +94,12 @@ Please tune to specific CPU prior to setting and provide validation data like en
 Please tune to specific CPU prior to setting and provide validation data like entropy rating to associated CL (similar process to go/fuchsia-jitterentropy-sorrel)</td>
             <td></td>
         </tr>
+        <tr id="heap">
+            <td><code>heap</code></td>
+            <td><code><a class='link' href="../HeapConfig">HeapConfig</code></td>
+            <td>Configurations related to the kernel heap.</td>
+            <td></td>
+        </tr>
         <tr id="cprng">
             <td><code>cprng</code></td>
             <td><code><a class='link' href="../CprngConfig">CprngConfig</code></td>
