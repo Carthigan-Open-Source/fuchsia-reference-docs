@@ -16754,7 +16754,7 @@ __Subcommands__ | &nbsp;
 | [echo](#ffx_target_echo) | run echo test against the target
 | [fastboot](#ffx_target_fastboot) | Perform fastboot operations on a target device
 | [flash](#ffx_target_flash) | Flash an image to a target device
-| [get-time](#ffx_target_get-time) | Returns the current time in the system monotonic clock.
+| [get-time](#ffx_target_get-time) | Returns the current time in the system monotonic clock. This is the number of nanoseconds since the system was powered on. It does not always reset on reboot and does not adjust during sleep, and thus should not be used as a reliable source of uptime. See https://fuchsia.dev/reference/syscalls/clock_get_monotonic
 | [list](#ffx_target_list) | List all targets
 | [log-message](#ffx_target_log-message) | Writes a message to the device's log.
 | [off](#ffx_target_off) | Powers off a target
@@ -17409,12 +17409,7 @@ The format for the `--oem-stage` parameter is a comma separated pair:
 
 ### get-time {#ffx_target_get-time}
 
-Returns the current time in the system monotonic clock.
-This is the number of nanoseconds since the system was powered on.
-It does not always reset on reboot and does not adjust during sleep,
-and thus should not be used as a reliable source of uptime.
-
-See https://fuchsia.dev/reference/syscalls/clock_get_monotonic
+Returns the current time in the system monotonic clock. This is the number of nanoseconds since the system was powered on. It does not always reset on reboot and does not adjust during sleep, and thus should not be used as a reliable source of uptime. See https://fuchsia.dev/reference/syscalls/clock_get_monotonic
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
