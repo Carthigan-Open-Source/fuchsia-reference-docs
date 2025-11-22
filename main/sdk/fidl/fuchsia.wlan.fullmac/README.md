@@ -493,6 +493,39 @@ disconnect or key rotation.</p>
         </tr>
 </table>
 
+### SetMacAddress {#WlanFullmacImpl.SetMacAddress}
+
+<p>Sets the MAC address for the interface, which may be retrieved via the Query() method. To
+reset to the default/factory MAC address, use the Query() method to retrieve the <code>factory_addr</code>,
+and pass that value to this method.</p>
+
+
+
+#### Request {#WlanFullmacImpl.SetMacAddress_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>mac_addr</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#WlanFullmacImpl.SetMacAddress_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImpl_SetMacAddress_Result'>WlanFullmacImpl_SetMacAddress_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### StartBss {#WlanFullmacImpl.StartBss}
 
 
@@ -1174,6 +1207,11 @@ Fullmac must send this start indication for all roam attempts.</p>
             <td>No default</td>
         </tr>
 </table>
+
+### WlanFullmacImpl_SetMacAddress_Response  {#WlanFullmacImpl_SetMacAddress_Response data-text="WlanFullmacImpl_SetMacAddress_Response"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=548)*
+
+&lt;EMPTY&gt;
 
 ### WlanFullmacRssiStats  {#WlanFullmacRssiStats data-text="WlanFullmacRssiStats"}
 *Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=146)*
@@ -2956,6 +2994,28 @@ Required.</p>
         </tr>
 </table>
 
+### WlanFullmacImpl_SetMacAddress_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WlanFullmacImpl_SetMacAddress_Result data-text="WlanFullmacImpl_SetMacAddress_Result"}
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=548)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacImpl_SetMacAddress_Result.response">
+<td><h3 id="WlanFullmacImpl_SetMacAddress_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#WlanFullmacImpl_SetMacAddress_Response'>WlanFullmacImpl_SetMacAddress_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacImpl_SetMacAddress_Result.err">
+<td><h3 id="WlanFullmacImpl_SetMacAddress_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 
 
 ## **CONSTANTS**
@@ -2986,11 +3046,11 @@ used for WPA.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=544)*
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=551)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="wlan_fullmac_impl">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=545">wlan_fullmac_impl</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=552">wlan_fullmac_impl</a></td>
             <td>
                 <code>fuchsia.wlan.fullmac/WlanFullmacImpl</code>
             </td>
