@@ -17864,7 +17864,7 @@ Make the target aware of a specific repository
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target repository register [-r <repository>] [-p <port>] [--address-override <address-override>] [--storage-type <storage-type>] [--alias <alias...>] [--alias-conflict-mode <alias-conflict-mode>]
+Usage:  ffx target repository register [-r <repository>] [-p <port>] [--address-override <address-override>] [--storage-type <storage-type>] [--alias <alias...>] [--alias-conflict-mode <alias-conflict-mode>] [--json-uri <json-uri>]
 
 ```
 
@@ -17877,6 +17877,7 @@ __Options__ | &nbsp;
 | <nobr>--storage-type</nobr> | enable persisting this repository across reboots.
 | <nobr>--alias</nobr> | set up a rewrite rule mapping each `alias` host to to the repository identified by `name`.
 | <nobr>--alias-conflict-mode</nobr> | resolution mechanism when alias registrations conflict. Must be either `error-out` or `replace`. Default is `replace`.
+| <nobr>--json-uri</nobr> | register a repository on the target device from a configuration in a json file. Must be either a path or an URL. Note that ffx will not manage this repository automatically. This flag is mutually exclusive with the other flags, since it reads all repo config data from the provided configuration file.
 
 
 
