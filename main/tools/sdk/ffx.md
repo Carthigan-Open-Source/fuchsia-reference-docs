@@ -17088,14 +17088,14 @@ Discovers targets
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target discover [-f] [-q] [-t <time>] [--stop]
+Usage:  ffx target discover [-l <loop>] [-q] [-t <time>] [--stop]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>-f, --foreground</nobr> | run in the foreground
+| <nobr>-l, --loop</nobr> | run in a loop, in the specified mode (fg or bg)
 | <nobr>-q, --quiet</nobr> | do not write to stdout
 | <nobr>-t, --time</nobr> | time in seconds between updates (default: 60). 0 to run once (only valid in foreground)
 | <nobr>--stop</nobr> | stop the discover process (whether in foreground or background)
