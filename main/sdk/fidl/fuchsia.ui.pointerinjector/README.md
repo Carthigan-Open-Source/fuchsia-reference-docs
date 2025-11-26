@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.ui.pointerinjector/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/device.fidl;l=79)*
+*Defined in [fuchsia.ui.pointerinjector/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/device.fidl;l=80)*
 <p>The channel for injecting pointer events into a target.
 The associated |Config| applies to injected pointer events.</p>
 <p>A |Device| may <em>inject</em> pointer events into a target in the scene, but the
@@ -26,6 +26,7 @@ batches per injection call.</p>
 <p>Flow control: The caller is allowed at most one in-flight |Inject| call
 at at time: subsequent |Inject| calls must wait until the acknowledgment
 returns. Non-compliance results in channel closure.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div>
 
 
 
@@ -45,6 +46,29 @@ returns. Non-compliance results in channel closure.</p>
 #### Response {#Device.Inject_Response}
 
 &lt;EMPTY&gt;
+
+### InjectEvents {#Device.InjectEvents}
+
+<p>Injects events into a target.</p>
+<p>Batching: The caller is expected to batch-inject all events that share the
+same timestamp (e.g., multiple finger samples). There may be multiple such
+batches per injection call.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Device.InjectEvents_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>events</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Event'>Event</a>&gt;:128</code>
+            </td>
+        </tr>
+</table>
+
 
 ## Registry {#Registry}
 *Defined in [fuchsia.ui.pointerinjector/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/device.fidl;l=57)*
@@ -131,7 +155,7 @@ call, and (2) the |Device| is connected.</p>
 ## **STRUCTS**
 
 ### DeviceInjectRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceInjectRequest data-text="DeviceInjectRequest"}
-*Defined in [fuchsia.ui.pointerinjector/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/device.fidl;l=98)*
+*Defined in [fuchsia.ui.pointerinjector/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/device.fidl;l=108)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
