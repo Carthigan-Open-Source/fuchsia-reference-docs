@@ -22,7 +22,7 @@ zx.Status epitaph.</p>
 
 
 ## ChildIterator {#ChildIterator}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=185)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=184)*
 <p>A protocol to iterate over the list of children in a realm.</p>
 
 
@@ -140,6 +140,49 @@ manager's logs will contain more detail.</li>
         </tr>
 </table>
 
+### OpenExposedDir {#Controller.OpenExposedDir}
+
+<p>Opens the exposed directory of the controlled component, through which
+capabilities the component exposed via <code>ComponentDecl.exposes</code> are
+available, on success.</p>
+<p>Binding to the exposed directory requires that the component be
+resolved, but it will not be started until/unless some capability is
+requested that requires it to be.</p>
+<p>If this component is destroyed, any outstanding connections to
+<code>exposed_dir</code> will be closed.</p>
+<p>Errors:</p>
+<ul>
+<li><code>INSTANCE_CANNOT_RESOLVE</code>: This component failed to resolve.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Controller.OpenExposedDir_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>exposed_dir</code></td>
+            <td>
+                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Controller.OpenExposedDir_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Controller_OpenExposedDir_Result'>Controller_OpenExposedDir_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### Start {#Controller.Start}
 
 <p>Start the component, optionally providing additional handles to be given
@@ -226,7 +269,7 @@ that subscribe has completed before components are started.</p>
 &lt;EMPTY&gt;
 
 ## ExecutionController {#ExecutionController}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=78)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=96)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
 
 
@@ -612,13 +655,12 @@ return <code>ACCESS_DENIED</code> or component manager may close <code>iter</cod
 
 ### OpenExposedDir {#Realm.OpenExposedDir}
 
-<p>Opens the exposed directory of a child component instance. When this
-function successfully returns, <code>exposed_dir</code> is bound to a directory
-that contains the capabilities which the child exposed to its realm
-via <code>ComponentDecl.exposes</code> (specified via &quot;expose&quot; declarations in
-the component's manifest). The child component will not start as a
-result of this call. Instead, starting will occur iff the parent binds
-to one of the capabilities contained within <code>exposed_dir</code>.</p>
+<p>Opens the exposed directory of a child component. When this function
+successfully returns, <code>exposed_dir</code> is bound to a directory that
+contains the capabilities which the child exposed to its realm via
+<code>ComponentDecl.exposes</code> (specified via &quot;expose&quot; declarations in the
+component's manifest). The child component will not start as a result of
+this call.</p>
 <p><code>exposed_dir</code> is open as long as <code>child</code> exists.</p>
 <p>Errors:</p>
 <ul>
@@ -907,12 +949,12 @@ been returned.</p>
 ## **STRUCTS**
 
 ### Controller_Destroy_Response  {#Controller_Destroy_Response data-text="Controller_Destroy_Response"}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=50)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=68)*
 
 &lt;EMPTY&gt;
 
 ### Controller_GetExposedDictionary_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Controller_GetExposedDictionary_Response data-text="Controller_GetExposedDictionary_Response"}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=35)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=53)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -940,6 +982,11 @@ been returned.</p>
             <td>No default</td>
         </tr>
 </table>
+
+### Controller_OpenExposedDir_Response  {#Controller_OpenExposedDir_Response data-text="Controller_OpenExposedDir_Response"}
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=49)*
+
+&lt;EMPTY&gt;
 
 ### Controller_Start_Response  {#Controller_Start_Response data-text="Controller_Start_Response"}
 *Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=26)*
@@ -1001,17 +1048,17 @@ been returned.</p>
 </table>
 
 ### Realm_CreateChild_Response  {#Realm_CreateChild_Response data-text="Realm_CreateChild_Response"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=92)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=91)*
 
 &lt;EMPTY&gt;
 
 ### Realm_DestroyChild_Response  {#Realm_DestroyChild_Response data-text="Realm_DestroyChild_Response"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=107)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=106)*
 
 &lt;EMPTY&gt;
 
 ### Realm_GetChildOutputDictionary_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Realm_GetChildOutputDictionary_Response data-text="Realm_GetChildOutputDictionary_Response"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=137)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=136)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1026,7 +1073,7 @@ been returned.</p>
 </table>
 
 ### Realm_GetResolvedInfo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Realm_GetResolvedInfo_Response data-text="Realm_GetResolvedInfo_Response"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=130)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=129)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1041,7 +1088,7 @@ been returned.</p>
 </table>
 
 ### Realm_ListChildren_Response  {#Realm_ListChildren_Response data-text="Realm_ListChildren_Response"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=125)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=124)*
 
 &lt;EMPTY&gt;
 
@@ -1051,7 +1098,7 @@ been returned.</p>
 &lt;EMPTY&gt;
 
 ### Realm_OpenExposedDir_Response  {#Realm_OpenExposedDir_Response data-text="Realm_OpenExposedDir_Response"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=66)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=65)*
 
 &lt;EMPTY&gt;
 
@@ -1403,7 +1450,7 @@ capability.</p>
 ### CreateChildArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateChildArgs data-text="CreateChildArgs"}
 
 
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=142)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=141)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1604,7 +1651,7 @@ be created. The other side is sent to the runner in ComponentStartInfo.</p>
 ### NamespaceEntry [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NamespaceEntry data-text="NamespaceEntry"}
 
 
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=98)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=116)*
 <p>A single component namespace entry, which describes a namespace mount point
 (<code>path</code>) and the directory backing it (<code>directory</code>). This type is usually
 composed inside a vector.  See <code>ComponentStartInfo.ns</code> for more details.</p>
@@ -1658,7 +1705,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
 ### StartChildArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StartChildArgs data-text="StartChildArgs"}
 
 
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=54)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=72)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
 
 <table>
@@ -1791,7 +1838,7 @@ will publish the Zircon process return code here.</p>
 ## **UNIONS**
 
 ### Controller_Destroy_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_Destroy_Result data-text="Controller_Destroy_Result"}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=50)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=68)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Controller_Destroy_Result.response">
@@ -1821,7 +1868,7 @@ will publish the Zircon process return code here.</p>
 </table>
 
 ### Controller_GetExposedDictionary_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Controller_GetExposedDictionary_Result data-text="Controller_GetExposedDictionary_Result"}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=35)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=53)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Controller_GetExposedDictionary_Result.response">
@@ -1875,6 +1922,28 @@ will publish the Zircon process return code here.</p>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Controller_OpenExposedDir_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_OpenExposedDir_Result data-text="Controller_OpenExposedDir_Result"}
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=49)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Controller_OpenExposedDir_Result.response">
+<td><h3 id="Controller_OpenExposedDir_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_OpenExposedDir_Response'>Controller_OpenExposedDir_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Controller_OpenExposedDir_Result.err">
+<td><h3 id="Controller_OpenExposedDir_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
             </td>
             <td></td>
         </tr>
@@ -2061,7 +2130,7 @@ will publish the Zircon process return code here.</p>
 </table>
 
 ### Realm_CreateChild_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_CreateChild_Result data-text="Realm_CreateChild_Result"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=92)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=91)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_CreateChild_Result.response">
@@ -2083,7 +2152,7 @@ will publish the Zircon process return code here.</p>
 </table>
 
 ### Realm_DestroyChild_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_DestroyChild_Result data-text="Realm_DestroyChild_Result"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=107)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=106)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_DestroyChild_Result.response">
@@ -2105,7 +2174,7 @@ will publish the Zircon process return code here.</p>
 </table>
 
 ### Realm_GetChildOutputDictionary_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Realm_GetChildOutputDictionary_Result data-text="Realm_GetChildOutputDictionary_Result"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=137)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=136)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_GetChildOutputDictionary_Result.response">
@@ -2127,7 +2196,7 @@ will publish the Zircon process return code here.</p>
 </table>
 
 ### Realm_GetResolvedInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Realm_GetResolvedInfo_Result data-text="Realm_GetResolvedInfo_Result"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=130)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=129)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_GetResolvedInfo_Result.response">
@@ -2149,7 +2218,7 @@ will publish the Zircon process return code here.</p>
 </table>
 
 ### Realm_ListChildren_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_ListChildren_Result data-text="Realm_ListChildren_Result"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=125)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=124)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_ListChildren_Result.response">
@@ -2193,7 +2262,7 @@ will publish the Zircon process return code here.</p>
 </table>
 
 ### Realm_OpenExposedDir_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_OpenExposedDir_Result data-text="Realm_OpenExposedDir_Result"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=66)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=65)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_OpenExposedDir_Result.response">
