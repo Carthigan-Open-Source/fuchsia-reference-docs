@@ -468,6 +468,37 @@
         </tr>
 </table>
 
+### GetKoid {#FDomain.GetKoid}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#FDomain.GetKoid_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#FDomain.GetKoid_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#FDomain_GetKoid_Result'>FDomain_GetKoid_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetNamespace {#FDomain.GetNamespace}
 
 
@@ -1353,6 +1384,21 @@
 
 &lt;EMPTY&gt;
 
+### FDomain_GetKoid_Response  {#FDomain_GetKoid_Response data-text="FDomain_GetKoid_Response"}
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=187)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="FDomain_GetKoid_Response.koid">
+            <td><code>koid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### FDomain_GetNamespace_Response  {#FDomain_GetNamespace_Response data-text="FDomain_GetNamespace_Response"}
 *Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=138)*
 
@@ -2133,6 +2179,36 @@ Type: <code>uint32</code>
         </tr>
         <tr id="FDomain_Duplicate_Result.framework_err">
 <td><h3 id="FDomain_Duplicate_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### FDomain_GetKoid_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_GetKoid_Result data-text="FDomain_GetKoid_Result"}
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=187)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="FDomain_GetKoid_Result.response">
+<td><h3 id="FDomain_GetKoid_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#FDomain_GetKoid_Response'>FDomain_GetKoid_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="FDomain_GetKoid_Result.err">
+<td><h3 id="FDomain_GetKoid_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="FDomain_GetKoid_Result.framework_err">
+<td><h3 id="FDomain_GetKoid_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
