@@ -27,7 +27,7 @@ Note that this flag will only be used as the reboot reason for spontaneous reboo
         <tr id="large_disk">
             <td><code>large_disk</code></td>
             <td><code>bool</code></td>
-            <td>If true, Feedback will apply the config found at //src/developer/forensics/feedback/configs/product/large_disk.json. Compared to the default, this will persist snapshots to disk if the network is unavailable.</td>
+            <td>If true, Feedback will persist snapshots to disk if the network is unavailable.</td>
             <td></td>
         </tr>
         <tr id="include_kernel_logs_in_last_reboot_info">
