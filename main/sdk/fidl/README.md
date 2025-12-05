@@ -315,6 +315,13 @@
 </td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.google.nanohub/index">fuchsia.hardware.google.nanohub</a></td>
+    <td> The `fuchsia.hardware.google.nanohub` library defines the display protocol for
+ interacting with a display driver connected to a microcontroller unit (MCU).
+ This interface targets a specific piece of hardware, and may be revised in the future,
+ and aims to be an exact translation of an existing API.</td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.gpio/index">fuchsia.hardware.gpio</a></td>
     <td></td>
 </tr>

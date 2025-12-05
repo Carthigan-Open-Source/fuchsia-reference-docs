@@ -233,6 +233,9 @@ toc:
   - title: fuchsia.hardware.gnss
     path: /reference/fidl/fuchsia.hardware.gnss
     version_added: "HEAD"
+  - title: fuchsia.hardware.google.nanohub
+    path: /reference/fidl/fuchsia.hardware.google.nanohub
+    version_added: "HEAD"
   - title: fuchsia.hardware.gpio
     path: /reference/fidl/fuchsia.hardware.gpio
     version_added: "25"
