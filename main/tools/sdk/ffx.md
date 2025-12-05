@@ -17445,7 +17445,7 @@ List all targets
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target list [-f <format>] [--no-ipv4] [--no-ipv6] [--no-probe] [--no-mdns] [--no-usb] [nodename]
+Usage:  ffx target list [-f <format>] [--no-ipv4] [--no-ipv6] [--allow-addrs <allow-addrs>] [--deny-addrs <deny-addrs>] [--no-probe] [--no-mdns] [--no-usb] [nodename]
 
 ```
 
@@ -17453,8 +17453,10 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-f, --format</nobr> | determines the output format for the list operation
-| <nobr>--no-ipv4</nobr> | do not return IPv4 addresses
-| <nobr>--no-ipv6</nobr> | do not return IPv6 addresses
+| <nobr>--no-ipv4</nobr> | do not return IPv4 addresses (deprecated, use --allow-addrs/--deny-addrs)
+| <nobr>--no-ipv6</nobr> | do not return IPv6 addresses (deprecated, use --allow-addrs/--deny-addrs)
+| <nobr>--allow-addrs</nobr> | list of address types to show in the output. Value is a comma-separated list of address types. Use 'ipv4', 'ip4', or '4' for IPv4 addresses, 'ipv6', 'ip6' or '6' for IPv6 addresses, 'usb' for USB addresses (e.g. "usb:cid:4"), and 'vsock' for VSOCK addresses (e.g. "vsock:cid:4"). You can also use "all" to accept any addresses, which is the default. --allow-addrs applies before --deny-addrs.
+| <nobr>--deny-addrs</nobr> | list of address types to show in the output. Value is a comma-separated list of address types. Use 'ipv4', 'ip4', or '4' for IPv4 addresses, 'ipv6', 'ip6' or '6' for IPv6 addresses, 'usb' for USB addresses (e.g. "usb:cid:4"), and 'vsock' for VSOCK addresses (e.g. "vsock:cid:4"). You can also use "none" to accept any addresses, which is the default. --allow-addrs applies before --deny-addrs.
 | <nobr>--no-probe</nobr> | do not connect to targets (local discovery only)
 | <nobr>--no-mdns</nobr> | do not do mDNS discovery (local discovery only)
 | <nobr>--no-usb</nobr> | do not do USB discovery (local discovery only)
