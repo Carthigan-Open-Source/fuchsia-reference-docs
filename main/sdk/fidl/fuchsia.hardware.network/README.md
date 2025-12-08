@@ -1680,6 +1680,16 @@ in the range [0, <code>descriptor_count</code>).</p>
 <p>Close the channel to release the lease.</p>
 </td>
         </tr>
+        <tr id="DelegatedRxLeaseHandle.eventpair">
+<td><h3 id="DelegatedRxLeaseHandle.eventpair" class="add-link hide-from-toc">2</h3></td>
+            <td><code>eventpair</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td><p>An eventpair representing a lease.</p>
+<p>Close the eventpair to release the lease.</p>
+</td>
+        </tr>
 </table>
 
 ### DevicePortEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DevicePortEvent data-text="DevicePortEvent"}
