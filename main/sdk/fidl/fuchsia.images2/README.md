@@ -13,7 +13,7 @@
 ### ColorSpace [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorSpace data-text="ColorSpace"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images2/image_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/image_format.fidl;l=371)*
+*Defined in [fuchsia.images2/image_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/image_format.fidl;l=369)*
 <p>Expresses the color space used to interpret video pixel values.</p>
 <p>This list has a separate entry for each variant of a color space standard.</p>
 <p>For this reason, should we ever add support for the RGB variant of 709, for
@@ -115,7 +115,7 @@ color space is chosen / used.</p>
 ### PixelFormat [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PixelFormat data-text="PixelFormat"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images2/image_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/image_format.fidl;l=166)*
+*Defined in [fuchsia.images2/image_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/image_format.fidl;l=164)*
 <p>Expresses the manner in which video pixels are encoded.</p>
 <p>The ordering of the channels in the format name reflects the actual layout
 of the channel.</p>
