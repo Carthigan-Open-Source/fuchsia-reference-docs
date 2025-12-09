@@ -180,10 +180,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.developer.console/index">fuchsia.developer.console</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.developer.ffxdaemonlifecycle/index">fuchsia.developer.ffxdaemonlifecycle</a></td>
     <td></td>
 </tr>
