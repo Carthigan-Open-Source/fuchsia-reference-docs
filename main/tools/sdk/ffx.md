@@ -16764,7 +16764,6 @@ __Subcommands__ | &nbsp;
 | [repository](#ffx_target_repository) | Interact with target repository registration
 | [screenshot](#ffx_target_screenshot) | Takes a screenshot of the target
 | [set-preferred-ssh-address](#ffx_target_set-preferred-ssh-address) | Sets the preferred SSH address
-| [shell](#ffx_target_shell) | open a developer shell to a target device
 | [show](#ffx_target_show) | Display relevant information for the target
 | [snapshot](#ffx_target_snapshot) | Takes a snapshot of the target's state
 | [ssh](#ffx_target_ssh) | SSH to a target device
@@ -17972,29 +17971,6 @@ __Notes__
 successful, then any existing connection to the target is severed and a new
 connection is established. The specified address is not persisted across daemon
 version changes or restarts.</pre>
-
-
-
-
-### shell {#ffx_target_shell}
-
-open a developer shell to a target device
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx target shell shell_command
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-
-
-
-
 
 
 
