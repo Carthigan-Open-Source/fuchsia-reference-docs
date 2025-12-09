@@ -17602,6 +17602,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [explore](#ffx_target_package_explore) | Resolves a package and then spawns a shell with said package loaded into the namespace at /pkg.
+| [gc](#ffx_target_package_gc) | Trigger garbage collection on a target
 | [resolve](#ffx_target_package_resolve) | Resolve packages from configured repositories on a target
 
 
@@ -17672,6 +17673,29 @@ of the --tools arguments, ending with the built-in dash tools (/.dash/tools/debu
 the same package and binary names. An error, `NonUniqueBinaryName`, is returned if a binary name
 collision occurs.
 </pre>
+
+
+
+
+#### gc {#ffx_target_package_gc}
+
+Trigger garbage collection on a target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target package gc
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
 
 
 
