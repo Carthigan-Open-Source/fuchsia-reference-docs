@@ -539,6 +539,9 @@ toc:
   - title: fuchsia.overnet.protocol
     path: /reference/fidl/fuchsia.overnet.protocol
     version_added: "16"
+  - title: fuchsia.pkg.garbagecollector
+    path: /reference/fidl/fuchsia.pkg.garbagecollector
+    version_added: "NEXT"
   - title: fuchsia.pkg.resolution
     path: /reference/fidl/fuchsia.pkg.resolution
     version_added: "HEAD"

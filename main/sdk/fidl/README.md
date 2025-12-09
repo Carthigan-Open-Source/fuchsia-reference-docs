@@ -750,6 +750,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.pkg.garbagecollector/index">fuchsia.pkg.garbagecollector</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.pkg.resolution/index">fuchsia.pkg.resolution</a></td>
     <td></td>
 </tr>
