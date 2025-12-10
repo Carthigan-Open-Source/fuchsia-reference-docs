@@ -14903,7 +14903,7 @@ Extracts the structured configuration from Fuchsia build artifacts.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx scrutiny extract structured-config --product-bundle <product-bundle> --build-path <build-path> --depfile <depfile> --output <output> [--recovery]
+Usage:  ffx scrutiny extract structured-config --product-bundle <product-bundle> --build-path <build-path> --depfile <depfile> --output <output> [--recovery] [--component-tree-config <component-tree-config>]
 
 ```
 
@@ -14915,6 +14915,7 @@ __Options__ | &nbsp;
 | <nobr>--depfile</nobr> | path to a depfile that should be written for build integration
 | <nobr>--output</nobr> | path to file to which to write the extracted configuration.
 | <nobr>--recovery</nobr> | build scrutiny model based on recovery-mode build artifacts.
+| <nobr>--component-tree-config</nobr> | absolute or working path-relative path to component tree configuration file that affects how component tree data is gathered.
 
 
 
@@ -15417,7 +15418,7 @@ Verifies component configuration according to configured assertions.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx scrutiny verify structured-config --policy <policy> --product-bundle <product-bundle>
+Usage:  ffx scrutiny verify structured-config --policy <policy> --product-bundle <product-bundle> [--component-tree-config <component-tree-config>]
 
 ```
 
@@ -15426,9 +15427,20 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--policy</nobr> | absolute or working directory-relative path to a policy file for structured configuration
 | <nobr>--product-bundle</nobr> | path to a product bundle.
+| <nobr>--component-tree-config</nobr> | absolute or working path-relative path to component tree configuration file that affects how component tree data is gathered.
 
 
 
+
+__Examples__
+
+
+<pre>To verify structured config on your current build:
+
+    $ ffx scrutiny verify structured-config \
+        --product-bundle $(fx get-build-dir)/obj/build/images/fuchsia/product_bundle \
+        --policy path/to/policy
+        --component_tree_config path/to/config</pre>
 
 
 
