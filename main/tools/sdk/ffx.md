@@ -17834,6 +17834,7 @@ __Subcommands__ | &nbsp;
 | [deregister](#ffx_target_repository_deregister) | Make the target forget a specific repository
 | [list](#ffx_target_repository_list) | List all the repositories on a target
 | [register](#ffx_target_repository_register) | Make the target aware of a specific repository
+| [rule](#ffx_target_repository_rule) | Configure rewriting rules on a target
 
 
 
@@ -17916,6 +17917,57 @@ __Options__ | &nbsp;
 | <nobr>--alias</nobr> | set up a rewrite rule mapping each `alias` host to to the repository identified by `name`.
 | <nobr>--alias-conflict-mode</nobr> | resolution mechanism when alias registrations conflict. Must be either `error-out` or `replace`. Default is `replace`.
 | <nobr>--json-uri</nobr> | register a repository on the target device from a configuration in a json file. Must be either a path or an URL. Note that ffx will not manage this repository automatically. This flag is mutually exclusive with the other flags, since it reads all repo config data from the provided configuration file.
+
+
+
+
+
+
+
+
+
+
+#### rule {#ffx_target_repository_rule}
+
+Configure rewriting rules on a target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target repository rule [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [replace](#ffx_target_repository_rule_replace) | Replace all dynamic rules with the provided rules
+
+
+
+
+
+
+
+
+##### replace {#ffx_target_repository_rule_replace}
+
+Replace all dynamic rules with the provided rules
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target repository rule replace [-u <json-uri>] [-r <rule>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-u, --json-uri</nobr> | read the rules from a configuration in a json file. Must be either a path or an URL. This is mutually exclusive with the `rule` option.
+| <nobr>-r, --rule</nobr> | read the rules from a string provided in the argument. Must be valid JSON. This is mutually exclusive with the `json_uri` option.
 
 
 
