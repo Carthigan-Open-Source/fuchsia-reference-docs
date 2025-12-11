@@ -422,7 +422,7 @@ must be a string value.</p>
 </table>
 
 ### NodePropertyEntry  {#NodePropertyEntry data-text="NodePropertyEntry"}
-*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=16)*
+*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=17)*
 <p>Contains the node properties that belong to a node.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span> <span class="fidl-attribute fidl-version">Added: 19</span></div>
 
@@ -451,7 +451,7 @@ its parents' properties.</p>
 </table>
 
 ### NodePropertyEntry2  {#NodePropertyEntry2 data-text="NodePropertyEntry2"}
-*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=31)*
+*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=32)*
 <p>Contains the node properties that belong to a node.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
@@ -1259,7 +1259,7 @@ If not provided, 1 is the assumed version.</p>
 ### DriverStartArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DriverStartArgs data-text="DriverStartArgs"}
 
 
-*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=45)*
+*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=54)*
 <p>Arguments for starting a driver.</p>
 
 <table>
@@ -1414,6 +1414,21 @@ driver framework to discern additional information about this node.</p>
             <td><p>Root VMAR the driver is mapped into. All child mappings should be placed into this VMAR
 if they want to have the same scheduler profile applied to them.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
+</td>
+        </tr>
+        <tr id="DriverStartArgs.power_element_args">
+<td><h3 id="DriverStartArgs.power_element_args" class="add-link hide-from-toc">14</h3></td>
+            <td><code>power_element_args</code></td>
+            <td>
+                <code><a class='link' href='#PowerElementArgs'>PowerElementArgs</a></code>
+            </td>
+            <td><p>Handles related to the driver's power elements on products where suspend is enabled by the
+<code>fuchsia.power.SuspendEnabled</code> config capability.
+If the driver's manifest contains <code>suspend_enabled = &quot;true&quot;</code> in the program section of its
+manifest, the <code>element_server</code>, <code>lessor_client</code>, and <code>token</code> are passed to the driver,
+otherwise the handles are retained by the driver host. <code>control_client</code> is always retained
+by the driver host and never passed to the driver.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
 </table>
@@ -1601,6 +1616,48 @@ a driver host.</p>
 Will not be provided when the symbol originates from the primary parent.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
+        </tr>
+</table>
+
+### PowerElementArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerElementArgs data-text="PowerElementArgs"}
+
+
+*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=43)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="PowerElementArgs.control_client">
+<td><h3 id="PowerElementArgs.control_client" class="add-link hide-from-toc">1</h3></td>
+            <td><code>control_client</code></td>
+            <td>
+                <code>client_end:<a class='link' href='../fuchsia.power.broker/'>fuchsia.power.broker</a>/<a class='link' href='../fuchsia.power.broker/#ElementControl'>ElementControl</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PowerElementArgs.runner_server">
+<td><h3 id="PowerElementArgs.runner_server" class="add-link hide-from-toc">2</h3></td>
+            <td><code>runner_server</code></td>
+            <td>
+                <code>server_end:<a class='link' href='../fuchsia.power.broker/'>fuchsia.power.broker</a>/<a class='link' href='../fuchsia.power.broker/#ElementRunner'>ElementRunner</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PowerElementArgs.lessor_client">
+<td><h3 id="PowerElementArgs.lessor_client" class="add-link hide-from-toc">3</h3></td>
+            <td><code>lessor_client</code></td>
+            <td>
+                <code>client_end:<a class='link' href='../fuchsia.power.broker/'>fuchsia.power.broker</a>/<a class='link' href='../fuchsia.power.broker/#Lessor'>Lessor</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PowerElementArgs.token">
+<td><h3 id="PowerElementArgs.token" class="add-link hide-from-toc">4</h3></td>
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.power.broker/'>fuchsia.power.broker</a>/<a class='link' href='../fuchsia.power.broker/#DependencyToken'>DependencyToken</a></code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
@@ -1961,7 +2018,7 @@ Will not be provided when the symbol originates from the primary parent.</p>
 </td>
         </tr>
         <tr id="MAX_NAMESPACE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=12">MAX_NAMESPACE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=13">MAX_NAMESPACE_COUNT</a></td>
                 <td>
                     <code><a class='link' href='../fuchsia.component.runner/'>fuchsia.component.runner</a>/<a class='link' href='../fuchsia.component.runner/#MAX_NAMESPACE_COUNT'>MAX_NAMESPACE_COUNT</a></code>
                 </td>
@@ -2044,14 +2101,14 @@ Will not be provided when the symbol originates from the primary parent.</p>
 </td>
         </tr>
         <tr id="NodePropertyDictionary">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=27">NodePropertyDictionary</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=28">NodePropertyDictionary</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='../fidl/'>fidl</a>/<a class='link' href='../fidl/#MAX'>MAX</a></code>]</td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span> <span class="fidl-attribute fidl-version">Added: 19</span></div>
 </td>
         </tr>
         <tr id="NodePropertyDictionary2">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=42">NodePropertyDictionary2</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=51">NodePropertyDictionary2</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='../fidl/'>fidl</a>/<a class='link' href='../fidl/#MAX'>MAX</a></code>]</td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
