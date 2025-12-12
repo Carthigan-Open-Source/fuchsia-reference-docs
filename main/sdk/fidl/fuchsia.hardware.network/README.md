@@ -484,7 +484,7 @@ mode more restrictive than the one requested.</li>
 </table>
 
 
-### GetIdEvent {#Port.GetIdEvent}
+### GetIdentity {#Port.GetIdentity}
 
 <p>Retrieves a unique event handle that is always associated only with
 this port.</p>
@@ -493,12 +493,12 @@ across different APIs in the system.</p>
 
 
 
-#### Request {#Port.GetIdEvent_Request}
+#### Request {#Port.GetIdentity_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#Port.GetIdEvent_Response}
+#### Response {#Port.GetIdentity_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
