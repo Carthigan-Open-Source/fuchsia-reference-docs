@@ -14903,7 +14903,7 @@ Extracts the structured configuration from Fuchsia build artifacts.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx scrutiny extract structured-config --product-bundle <product-bundle> --build-path <build-path> --depfile <depfile> --output <output> [--recovery] [--component-tree-config <component-tree-config>]
+Usage:  ffx scrutiny extract structured-config --product-bundle <product-bundle> --build-path <build-path> --depfile <depfile> --output <output> [--recovery] [--component-tree-config <component-tree-config...>]
 
 ```
 
@@ -15351,7 +15351,7 @@ Verifies capability routes in the component tree
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx scrutiny verify routes [--capability-type <capability-type...>] [--response-level <response-level>] --product-bundle <product-bundle> [--component-tree-config <component-tree-config>]
+Usage:  ffx scrutiny verify routes [--capability-type <capability-type...>] [--response-level <response-level>] --product-bundle <product-bundle> [--component-tree-config <component-tree-config...>]
 
 ```
 
@@ -15418,7 +15418,7 @@ Verifies component configuration according to configured assertions.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx scrutiny verify structured-config --policy <policy> --product-bundle <product-bundle> [--component-tree-config <component-tree-config>]
+Usage:  ffx scrutiny verify structured-config --policy <policy> --product-bundle <product-bundle> [--component-tree-config <component-tree-config...>]
 
 ```
 
@@ -15440,7 +15440,8 @@ __Examples__
     $ ffx scrutiny verify structured-config \
         --product-bundle $(fx get-build-dir)/obj/build/images/fuchsia/product_bundle \
         --policy path/to/policy
-        --component_tree_config path/to/config</pre>
+        --component-tree-config path/to/platform
+        --component-tree-config path/to/product</pre>
 
 
 
