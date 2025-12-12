@@ -17,6 +17,7 @@ Generates a set of scrutiny configs.
 | component_resolver_allowlist | Allowlist of components that can be resolved using privileged component resolvers. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | component_route_exceptions | Allowlist of all capability routes that are exempt from route checking. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 | component_tree_config | Tree of expected component routes. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
+| component_tree_configs | List of files of tree of expected component routes. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 | base_packages | Set of base packages expected in the fvm. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | static_packages | Set of base and cache packages expected in the fvm. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 | structured_config_policy | File describing the policy of structured config. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
