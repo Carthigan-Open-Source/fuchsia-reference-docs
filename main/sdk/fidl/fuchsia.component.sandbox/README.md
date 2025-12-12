@@ -614,12 +614,11 @@ will be dispatched to this [DirReceiver].</p>
 
 ### DirConnectorOpen {#CapabilityStore.DirConnectorOpen}
 
-<p>Open a connection from the provided [DirConnector] capability that will be dispatched to
-the [DirReceiver] on the other end.</p>
-<p>This method does not take <code>Open</code>/<code>Open3</code> parameters such as <code>flags</code> or <code>path</code>.
-Clients that wish to specify these can get an initial connection from this method
-and call <code>fuchsia.io/Directory.Open</code> on it. See the [DirReceiver] documentation for
-more information about the expectations of the server side.</p>
+<p>Open a connection from the provided [DirConnector] capability that will
+be dispatched to the [DirReceiver] on the other end. The <code>id</code> and
+<code>server_end</code> arguments are required, and the <code>flags</code> and <code>path</code>
+arguments are optional (a path of <code>.</code> will be used if one is not
+otherwise set).</p>
 <p>If there was an error making the connection, it will be reported as a zx.Status
 epitaph on <code>server_end</code>.</p>
 <p>Errors:</p>
@@ -635,15 +634,9 @@ epitaph on <code>server_end</code>.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>id</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#CapabilityId'>CapabilityId</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>server_end</code></td>
-            <td>
-                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code><a class='link' href='#CapabilityStoreDirConnectorOpenRequest'>CapabilityStoreDirConnectorOpenRequest</a></code>
             </td>
         </tr>
 </table>
@@ -1147,10 +1140,7 @@ framework.</p>
 
 <p>Sends a directory channel to this receiver.</p>
 <p>The server should implement this method by forwarding <code>channel</code> to a vfs instance
-of the language appropriate <code>vfs</code> library. To keep this interface decoupled from
-<code>fuchsia.io</code>, it deliberately omits <code>Open</code>/<code>Open3</code> parameters such as <code>flags</code> and
-<code>path</code>. If a client wishes to specify these, they can obtain an initial
-[fuchsia.io/Directory] channel first and then call <code>Open</code>/<code>Open3</code> on it.</p>
+of the language appropriate <code>vfs</code> library.</p>
 
 
 
@@ -1159,9 +1149,9 @@ of the language appropriate <code>vfs</code> library. To keep this interface dec
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>channel</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code><a class='link' href='#DirReceiverReceiveRequest'>DirReceiverReceiveRequest</a></code>
             </td>
         </tr>
 </table>
@@ -1527,7 +1517,7 @@ instance or component manager's instance.</p>
 </table>
 
 ### ProtocolPayload [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProtocolPayload data-text="ProtocolPayload"}
-*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=635)*
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=634)*
 <p>Contains a protocol open request.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1779,6 +1769,80 @@ Type: <code>uint32</code>
 
 
 ## **TABLES**
+
+### CapabilityStoreDirConnectorOpenRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CapabilityStoreDirConnectorOpenRequest data-text="CapabilityStoreDirConnectorOpenRequest"}
+
+
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=268)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="CapabilityStoreDirConnectorOpenRequest.id">
+<td><h3 id="CapabilityStoreDirConnectorOpenRequest.id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityId'>CapabilityId</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStoreDirConnectorOpenRequest.server_end">
+<td><h3 id="CapabilityStoreDirConnectorOpenRequest.server_end" class="add-link hide-from-toc">2</h3></td>
+            <td><code>server_end</code></td>
+            <td>
+                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStoreDirConnectorOpenRequest.flags">
+<td><h3 id="CapabilityStoreDirConnectorOpenRequest.flags" class="add-link hide-from-toc">3</h3></td>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Flags'>Flags</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="CapabilityStoreDirConnectorOpenRequest.path">
+<td><h3 id="CapabilityStoreDirConnectorOpenRequest.path" class="add-link hide-from-toc">4</h3></td>
+            <td><code>path</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Path'>Path</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### DirReceiverReceiveRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DirReceiverReceiveRequest data-text="DirReceiverReceiveRequest"}
+
+
+*Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=625)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DirReceiverReceiveRequest.channel">
+<td><h3 id="DirReceiverReceiveRequest.channel" class="add-link hide-from-toc">1</h3></td>
+            <td><code>channel</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DirReceiverReceiveRequest.flags">
+<td><h3 id="DirReceiverReceiveRequest.flags" class="add-link hide-from-toc">2</h3></td>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Flags'>Flags</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DirReceiverReceiveRequest.subdir">
+<td><h3 id="DirReceiverReceiveRequest.subdir" class="add-link hide-from-toc">3</h3></td>
+            <td><code>subdir</code></td>
+            <td>
+                <code>string:4095</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### RouteRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RouteRequest data-text="RouteRequest"}
 
