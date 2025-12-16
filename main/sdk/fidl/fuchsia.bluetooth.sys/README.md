@@ -1792,6 +1792,16 @@ clients drop their tokens.</p>
             <td><p>Bonding data that is present when this peer is paired on the BR/EDR transport.</p>
 </td>
         </tr>
+        <tr id="BondingData.device_class">
+<td><h3 id="BondingData.device_class" class="add-link hide-from-toc">9</h3></td>
+            <td><code>device_class</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceClass'>DeviceClass</a></code>
+            </td>
+            <td><p>The device class of the peer, if known.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### BredrBondData  {#BredrBondData data-text="BredrBondData"}
@@ -1836,7 +1846,7 @@ stronger.</p>
 ### HostData  {#HostData data-text="HostData"}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=110)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=114)*
 <p>Represents persistent local host data.</p>
 
 <table>
@@ -1941,7 +1951,7 @@ LE physical channels.</p>
 ### Identity  {#Identity data-text="Identity"}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=132)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=136)*
 <p>Represents the persistent configuration of a single host-subsystem instance. This is used for
 identity presentation (inquiry, inquiry response, and advertisement) and for bonding secrets
 recall (encrypting link data to peers associated with this identity).</p>
