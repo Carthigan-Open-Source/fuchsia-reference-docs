@@ -3797,6 +3797,7 @@ __Subcommands__ | &nbsp;
 ----------- | ------
 | [disable](#ffx_driver_disable) | Disables the given driver, and restart its nodes with rematching.
 | [dump](#ffx_driver_dump) | Dump device tree
+| [host](#ffx_driver_host) | Commands to interact with driver framework driver hosts.
 | [list](#ffx_driver_list) | List drivers
 | [list-composite-node-specs](#ffx_driver_list-composite-node-specs) | List composite node specs.
 | [list-composites](#ffx_driver_list-composites) | List composites
@@ -3898,6 +3899,65 @@ __Examples__
 <pre>To graph device tree:
 
     $ driver dump --graph | dot -Tpng | display</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
+
+
+### host {#ffx_driver_host}
+
+Commands to interact with driver framework driver hosts.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver host [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [list](#ffx_driver_host_list) | List driver hosts and drivers loaded within them
+
+
+
+
+
+
+
+
+#### list {#ffx_driver_host_list}
+
+List driver hosts and drivers loaded within them
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver host list
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To list all driver hosts:
+
+    $ driver host list</pre>
 
 
 
