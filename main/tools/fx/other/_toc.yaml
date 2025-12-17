@@ -27,7 +27,7 @@ toc:
   path: /reference/tools/fx/cmd/netboot-remote.md
 - title: "run-script"
   path: /reference/tools/fx/cmd/run-script.md
-- title: "sdk-deps"
+- title: "DEPRECATED! sdk-deps"
   path: /reference/tools/fx/cmd/sdk-deps.md
 - title: "serve-remote"
   path: /reference/tools/fx/cmd/serve-remote.md

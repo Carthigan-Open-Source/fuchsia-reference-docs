@@ -16,7 +16,7 @@ Command | Description
 [multi](../cmd/multi.md) | Run an `fx` command across multiple build directories.
 [netboot-remote](../cmd/netboot-remote.md) | Remotely build, fetch and netboot
 [run-script](../cmd/run-script.md) | Run a custom combination of commands, able to take advantage of `fx -i` (iterative mode)
-[sdk-deps](../cmd/sdk-deps.md) | List the dependencies of a target, and if dependencies are in SDK
+[sdk-deps](../cmd/sdk-deps.md) | DEPRECATED! List the dependencies of a target, and if dependencies are in SDK
 [serve-remote](../cmd/serve-remote.md) | serve from a remote workstation
 [setup-firewall](../cmd/setup-firewall.md) | setup Linux firewall rules to allow Fuchsia device and emulator traffic.
 [setup-mcp-servers](../cmd/setup-mcp-servers.md) | 
