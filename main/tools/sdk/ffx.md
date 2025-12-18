@@ -16422,13 +16422,14 @@ Developer tool for testing ffx latency and throughput to the target.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx speedtest [-r <repeat>] [-I <delay>] [subcommand...]
+Usage:  ffx speedtest [--overnet] [-r <repeat>] [-I <delay>] [subcommand...]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+| <nobr>--overnet</nobr> | test the legacy Overnet connectivity.
 | <nobr>-r, --repeat</nobr> | how many times to repeat the test. Set zero to run until interrupted.
 | <nobr>-I, --delay</nobr> | time to delay between repetitions, in milliseconds.
 
