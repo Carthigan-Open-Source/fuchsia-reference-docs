@@ -184,7 +184,7 @@ of a gpio.</p>
 ### GpioButtonConfig  {#GpioButtonConfig data-text="GpioButtonConfig"}
 
 
-*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=78)*
+*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=75)*
 <p>Configuration information of a button that uses gpios to function.</p>
 
 <table>
@@ -229,7 +229,7 @@ of a gpio.</p>
 ### GpioButtonsMetadata  {#GpioButtonsMetadata data-text="GpioButtonsMetadata"}
 
 
-*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=101)*
+*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=98)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -256,7 +256,7 @@ of a gpio.</p>
 ### GpioConfig  {#GpioConfig data-text="GpioConfig"}
 
 
-*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=92)*
+*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=89)*
 <p>Configuration information of a gpio used by a button.</p>
 
 <table>
@@ -439,12 +439,6 @@ Type: <code>uint32</code>
 <td><h3 id="GpioFlag.INVERTED" class="add-link hide-from-toc">INVERTED</h3></td>
             <td>128</td>
             <td><p>Invert the gpio's signal.</p>
-</td>
-        </tr>
-        <tr id="GpioFlag.WAKE_VECTOR">
-<td><h3 id="GpioFlag.WAKE_VECTOR" class="add-link hide-from-toc">WAKE_VECTOR</h3></td>
-            <td>64</td>
-            <td><p>Use the gpio as a wake vector.</p>
 </td>
         </tr>
 </table>
