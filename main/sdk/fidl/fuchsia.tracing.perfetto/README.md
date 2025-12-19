@@ -94,7 +94,7 @@ Multiple producers may be connected simultaneously.</p>
 </table>
 
 ## ProducerConnector {#ProducerConnector}
-*Defined in [fuchsia.tracing.perfetto/producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.perfetto/producer.fidl;l=45)*
+*Defined in [fuchsia.tracing.perfetto/producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.perfetto/producer.fidl;l=46)*
 <p>Interface for creating connections between Perfetto &quot;Producers&quot; and
 a shared Perfetto service.
 To learn more about Perfetto, see: https://www.perfetto.dev/docs/
@@ -161,7 +161,7 @@ Multiple Producers may be connected simultaneously.</p>
 &lt;EMPTY&gt;
 
 ### ProducerConnector_ConnectProducer_Response  {#ProducerConnector_ConnectProducer_Response data-text="ProducerConnector_ConnectProducer_Response"}
-*Defined in [fuchsia.tracing.perfetto/producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.perfetto/producer.fidl;l=62)*
+*Defined in [fuchsia.tracing.perfetto/producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.perfetto/producer.fidl;l=63)*
 
 &lt;EMPTY&gt;
 
@@ -215,7 +215,7 @@ Multiple Producers may be connected simultaneously.</p>
 </table>
 
 ### ProducerConnector_ConnectProducer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ProducerConnector_ConnectProducer_Result data-text="ProducerConnector_ConnectProducer_Result"}
-*Defined in [fuchsia.tracing.perfetto/producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.perfetto/producer.fidl;l=62)*
+*Defined in [fuchsia.tracing.perfetto/producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.perfetto/producer.fidl;l=63)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ProducerConnector_ConnectProducer_Result.response">
@@ -237,7 +237,7 @@ Multiple Producers may be connected simultaneously.</p>
 </table>
 
 ### TraceBuffer [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TraceBuffer data-text="TraceBuffer"}
-*Defined in [fuchsia.tracing.perfetto/producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.perfetto/producer.fidl;l=35)*
+*Defined in [fuchsia.tracing.perfetto/producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.perfetto/producer.fidl;l=36)*
 <p>Specifies how the trace buffer should be exchanged.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>

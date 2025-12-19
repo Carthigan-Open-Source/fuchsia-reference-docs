@@ -121,7 +121,7 @@ a component declaration. Optional.</p>
 &lt;EMPTY&gt;
 
 ### NameMapping  {#NameMapping data-text="NameMapping"}
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=38)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=39)*
 <p>Type used to create a mapping between 2 names. Used to rename service or component instances
 in FIDL declarations.</p>
 
@@ -218,7 +218,7 @@ in FIDL declarations.</p>
 ### AllowedOffers [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AllowedOffers data-text="AllowedOffers"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/collection.fidl;l=65)*
+*Defined in [fuchsia.component.decl/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/collection.fidl;l=67)*
 <p>The kinds of offers that can target the children in a collection.</p>
 
 <table>
@@ -246,7 +246,7 @@ that are passed to <code>CreateChild</code> at runtime.</p>
 ### Availability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Availability data-text="Availability"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=53)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=55)*
 <p>Describes the expected availability of the capability.</p>
 <p>Some capabilities may not be present on all system configurations. In those
 cases, the availability will be declared as <code>OPTIONAL</code> along the chains of
@@ -392,7 +392,7 @@ directory when the server endpoint becomes readable.</p>
 ### DependencyType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DependencyType data-text="DependencyType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=26)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=27)*
 <p>Describes the type of dependency implied by the capability.</p>
 
 <table>
@@ -416,7 +416,7 @@ arbitrary times.</p>
 ### Durability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Durability data-text="Durability"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/collection.fidl;l=55)*
+*Defined in [fuchsia.component.decl/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/collection.fidl;l=56)*
 <p>The durability of component instances created in a collection.</p>
 
 <table>
@@ -440,7 +440,7 @@ it stops.</p>
 ### EnvironmentExtends [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EnvironmentExtends data-text="EnvironmentExtends"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=44)*
+*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=45)*
 <p>Specifies how a declared environment's initial set of properties are assigned.</p>
 
 <table>
@@ -463,7 +463,7 @@ Inherited properties include any fields defined in <code>EnvironmentDecl</code>.
 ### OnTerminate [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OnTerminate data-text="OnTerminate"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=61)*
+*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=63)*
 <p>Describes the action to take if this component instance terminates
 unexpectedly.</p>
 
@@ -489,7 +489,7 @@ Framework security policy.</p>
 ### StartupMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StartupMode data-text="StartupMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=49)*
+*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=50)*
 <p>Describes under what conditions the component may be started.</p>
 
 <table>
@@ -513,7 +513,7 @@ components) when the component is created.</p>
 ### StorageId [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StorageId data-text="StorageId"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=105)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=106)*
 <p>Declares which identifier to use to key a component's isolated storage
 directory.</p>
 
@@ -862,7 +862,7 @@ against this layout at build time and run time.</p>
 ### ConfigOverride  {#ConfigOverride data-text="ConfigOverride"}
 
 
-*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=74)*
+*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=76)*
 <p>A directive to override the value of a particular configuration field in the child.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 12</span></div>
 
@@ -985,7 +985,7 @@ manifest and config parser library used to resolve the final configuration.</p>
 ### Configuration  {#Configuration data-text="Configuration"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=195)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=196)*
 <p>Declares a configuration capability.</p>
 <p>To learn more about configuration capabilities, see:
 https://fuchsia.dev/fuchsia-src/glossary#configuration-capability
@@ -1018,7 +1018,7 @@ https://fuchsia.dev/fuchsia-src/docs/concepts/components/v2/capabilities/configu
 ### DebugProtocolRegistration  {#DebugProtocolRegistration data-text="DebugProtocolRegistration"}
 
 
-*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=94)*
+*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=95)*
 <p>Registers a protocol in the environment as a debug capability. This makes
 it available to any component in the environment that uses it with
 <code>source == debug</code>.</p>
@@ -1060,7 +1060,7 @@ itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</
 ### Dictionary  {#Dictionary data-text="Dictionary"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=163)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=164)*
 <p>Declares a dictionary capability.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 
@@ -1235,7 +1235,7 @@ stop before it is killed. Required if this environment <code>extends</code> from
 ### EventStream  {#EventStream data-text="EventStream"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=153)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=154)*
 <p>Declares an event_stream capability</p>
 <p>This type cannot be used in <code>fuchsia.component.decl.Component</code>. It is only
 used for the framework's built-in capabilities declared in
@@ -1828,7 +1828,7 @@ dictionary.</p>
 ### OfferConfiguration  {#OfferConfiguration data-text="OfferConfiguration"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=408)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=410)*
 <p>Declares a configuration capability offered by a component to one of its children,
 which may have been offered by the component's containing realm, the
 component itself, or one of its other children.</p>
@@ -1907,7 +1907,7 @@ dictionary.</p>
 ### OfferDictionary  {#OfferDictionary data-text="OfferDictionary"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=366)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=368)*
 <p>Declares a dictionary offered by a component to one of its children,
 which may have been offered by the component's containing realm, the
 component itself, or one of its other children.</p>
@@ -2000,7 +2000,7 @@ dictionary.</p>
 ### OfferDirectory  {#OfferDirectory data-text="OfferDirectory"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=195)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=197)*
 <p>Declares a directory offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component
 itself, or one of its other children.</p>
@@ -2110,7 +2110,7 @@ dictionary.</p>
 ### OfferEventStream  {#OfferEventStream data-text="OfferEventStream"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=327)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=329)*
 <p>Declares an event stream offered by a component.</p>
 
 <table>
@@ -2186,7 +2186,7 @@ availability set in the target.</p>
 ### OfferProtocol  {#OfferProtocol data-text="OfferProtocol"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=154)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=156)*
 <p>Declares a protocol offered by a component to one of its children,
 which may have been offered by the component's containing realm, the
 component itself, or one of its other children.</p>
@@ -2278,7 +2278,7 @@ dictionary.</p>
 ### OfferResolver  {#OfferResolver data-text="OfferResolver"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=301)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=303)*
 <p>Declares a resolver capability offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
@@ -2343,7 +2343,7 @@ dictionary.</p>
 ### OfferRunner  {#OfferRunner data-text="OfferRunner"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=273)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=275)*
 <p>Declares a runner offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
@@ -2408,7 +2408,7 @@ dictionary.</p>
 ### OfferService  {#OfferService data-text="OfferService"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=90)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=92)*
 <p>Declares a service offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
@@ -2530,7 +2530,7 @@ unavailable at any point.</p>
 ### OfferStorage  {#OfferStorage data-text="OfferStorage"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=244)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=246)*
 <p>Declares a storage capability offered by a component to one of its children,
 such as meta storage offered by the component's containing realm or cache
 storage offered by the component itself.</p>
@@ -2684,7 +2684,7 @@ requests the capability. See details on <code>DeliveryType</code>.</p>
 ### Resolver  {#Resolver data-text="Resolver"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=134)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=135)*
 <p>Declares a resolver which is responsible for resolving component URLs to
 actual components. See <code>fuchsia.component.resolution.Resolver</code> for the
 protocol resolvers are expected to implement.</p>
@@ -2717,7 +2717,7 @@ directory</p>
 ### ResolverRegistration  {#ResolverRegistration data-text="ResolverRegistration"}
 
 
-*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=68)*
+*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=69)*
 <p>A mapping of URL scheme to resolver name.</p>
 
 <table>
@@ -2758,7 +2758,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
 ### Runner  {#Runner data-text="Runner"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=118)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=119)*
 <p>Declares a runner capability backed by a service.</p>
 
 <table>
@@ -2789,7 +2789,7 @@ directory.</p>
 ### RunnerRegistration  {#RunnerRegistration data-text="RunnerRegistration"}
 
 
-*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=53)*
+*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=54)*
 <p>A repository of the runners available in an environment.</p>
 
 <table>
@@ -3853,7 +3853,7 @@ Two configuration interfaces are the same if their checksums are the same.</p>
 </table>
 
 ### DebugRegistration [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DebugRegistration data-text="DebugRegistration"}
-*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=84)*
+*Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=85)*
 <p>Declares a capability registered in the debug section of an environment.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>

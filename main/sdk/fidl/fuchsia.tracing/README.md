@@ -41,7 +41,7 @@
 ### BufferDisposition [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BufferDisposition data-text="BufferDisposition"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.tracing/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing/tracing.fidl;l=56)*
+*Defined in [fuchsia.tracing/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing/tracing.fidl;l=57)*
 <p>Choices for clearing/retaining trace buffer contents at Start.
 A brief summary of buffer contents:
 The trace buffer is divided into two main pieces: durable and non-durable.
@@ -87,7 +87,7 @@ preceding Stop and the current contents are to be retained.</p>
 ### BufferingMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BufferingMode data-text="BufferingMode"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.tracing/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing/tracing.fidl;l=82)*
+*Defined in [fuchsia.tracing/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing/tracing.fidl;l=84)*
 <p>The trace buffering mode.</p>
 
 <table>

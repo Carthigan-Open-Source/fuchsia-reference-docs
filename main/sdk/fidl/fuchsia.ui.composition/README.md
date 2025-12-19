@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Allocator {#Allocator}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=107)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=109)*
 
 
 ### RegisterBufferCollection {#Allocator.RegisterBufferCollection}
@@ -47,7 +47,7 @@ BufferCollection as their backing memory.</p>
 </table>
 
 ## ChildViewWatcher {#ChildViewWatcher}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=200)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=206)*
 <p>A protocol that provides information about a particular child View which is attached to the
 Viewport owned by the parent client; connections to this protocol are estabished in
 <a class='link' href='#CreateViewport'>CreateViewport</a>.  Since a Flatland instance may contain any number of Viewports, each of
@@ -126,7 +126,7 @@ a ViewRef for that View.</p>
 </table>
 
 ## Flatland {#Flatland}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=440)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=446)*
 <p>Each Flatland instance contains a Graph, which consists of a set of objects, and the
 relationships between those objects. The client can specify a subset of those objects
 (specifically, the directed acyclic graph starting at the root transform) to be presented as
@@ -1303,7 +1303,7 @@ be set using this function.</p>
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1053)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1059)*
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
@@ -1356,7 +1356,7 @@ for the tree of Flatland content that are attached to this display. See
 
 
 ## ParentViewportWatcher {#ParentViewportWatcher}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=149)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=154)*
 <p>A protocol that provides information about the parent Viewport attached to a Flatland instance's
 sole View.  Although Flatland instances can have at most one view, it is possible to have
 multiple ParentViewportWatchers during the brief transition period when replacing the instance's
@@ -1430,7 +1430,7 @@ closed.</p>
 </table>
 
 ## ScreenCapture {#ScreenCapture}
-*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=74)*
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=75)*
 <p>This protocol provides a low-level ScreenCapture API for clients to use.
 ScreenCapture clients should familiarize themselves with the
 <a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollection'>BufferCollection</a> and <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Allocator'>Allocator</a> protocols
@@ -1705,12 +1705,12 @@ general use. Misuse of this API can negatively impact system performance and sta
 ## **STRUCTS**
 
 ### Allocator_RegisterBufferCollection_Response  {#Allocator_RegisterBufferCollection_Response data-text="Allocator_RegisterBufferCollection_Response"}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=115)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=117)*
 
 &lt;EMPTY&gt;
 
 ### BufferCollectionExportToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionExportToken data-text="BufferCollectionExportToken"}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=16)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=17)*
 <p>A typed wrapper for an eventpair, representing the registry endpoint of a buffer collection.</p>
 
 <table>
@@ -1726,7 +1726,7 @@ general use. Misuse of this API can negatively impact system performance and sta
 </table>
 
 ### BufferCollectionImportToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionImportToken data-text="BufferCollectionImportToken"}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=22)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=23)*
 <p>A typed wrapper for an eventpair, representing the Image import endpoint of a buffer
 collection.</p>
 
@@ -1743,7 +1743,7 @@ collection.</p>
 </table>
 
 ### ColorRgba  {#ColorRgba data-text="ColorRgba"}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=67)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=70)*
 <p>Represents a color with alpha channel.
 Values are unorm (i.e. the valid range is [0,1]), and are in linear color
 space. They are not gamma-corrected nor premultiplied.</p>
@@ -1785,7 +1785,7 @@ space. They are not gamma-corrected nor premultiplied.</p>
 </table>
 
 ### ContentId  {#ContentId data-text="ContentId"}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=273)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=279)*
 <p>A user-defined identifier for a particular piece of Content. See Content creation functions
 (e.g. <a class='link' href='#CreateViewport'>CreateViewport</a>, <a class='link' href='#CreateImage'>CreateImage</a>) for more information.</p>
 
@@ -1802,7 +1802,7 @@ space. They are not gamma-corrected nor premultiplied.</p>
 </table>
 
 ### HitRegion  {#HitRegion data-text="HitRegion"}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=418)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=424)*
 <p>An interactive area of a View, placed in the coordinate space of a specific Transform.</p>
 
 <table>
@@ -1830,17 +1830,17 @@ To specify &quot;no interaction at all&quot;, remove this hit region from the ow
 </table>
 
 ### ScreenCapture_Configure_Response  {#ScreenCapture_Configure_Response data-text="ScreenCapture_Configure_Response"}
-*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=100)*
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=101)*
 
 &lt;EMPTY&gt;
 
 ### ScreenCapture_ReleaseFrame_Response  {#ScreenCapture_ReleaseFrame_Response data-text="ScreenCapture_ReleaseFrame_Response"}
-*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=128)*
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=129)*
 
 &lt;EMPTY&gt;
 
 ### TransformId  {#TransformId data-text="TransformId"}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=262)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=268)*
 <p>A user-defined identifier for a particular transform. See <a class='link' href='#CreateTransform'>CreateTransform</a> and
 <a class='link' href='#ReleaseTransform'>ReleaseTransform</a> for more information.</p>
 
@@ -1867,7 +1867,7 @@ To specify &quot;no interaction at all&quot;, remove this hit region from the ow
 ### BlendMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BlendMode data-text="BlendMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=38)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=41)*
 <p>The set of possible blending functions to choose from when determining how an image should
 be composited on top of other images.</p>
 
@@ -1892,7 +1892,7 @@ that is displayed is calculated as: C_src + (1.0 - alpha_src) * C_dst).</p>
 ### BlendMode2 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BlendMode2 data-text="BlendMode2"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=50)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=53)*
 <p>The set of possible blending functions to choose from when determining how an image should
 be composited on top of other images.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
@@ -1925,7 +1925,7 @@ displayed is calculated as: alpha_src * C_src + (1.0 - alpha_src) * C_dst.</p>
 ### ChildViewStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ChildViewStatus data-text="ChildViewStatus"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=181)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=187)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1944,7 +1944,7 @@ attaching the child to the global scene graph).</p>
 ### FlatlandError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FlatlandError data-text="FlatlandError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=14)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=15)*
 <p>The set of error codes returned in <a class='link' href='#OnError'>OnError</a>. Everything except NO_ERROR, causes Flatland
 channel to be closed.</p>
 
@@ -1974,7 +1974,7 @@ queued more <a class='link' href='#Present'>Present</a>s than allowed.</p>
 ### HitTestInteraction [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HitTestInteraction data-text="HitTestInteraction"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=406)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=412)*
 <p>The kind of hit test interaction expected for a hit region.</p>
 
 <table>
@@ -1999,7 +1999,7 @@ semantic tree data, which describes UI elements in a View.</p>
 ### ImageFlip [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ImageFlip data-text="ImageFlip"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=77)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=81)*
 <p>The set of possible image flip functions to choose from when determining how the image texture
 should be displayed.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
@@ -2034,7 +2034,7 @@ coordinate is reflected across H. The x coordinates remain constant. For instanc
 ### Orientation [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Orientation data-text="Orientation"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=29)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=31)*
 <p>In Flatland, the +X axis is to the right and +Y axis is down. There is no notion of a Z axis.
 Due to the lack of a Z axis, there is no mathematical notion of &quot;handedness&quot; (either right or
 left) with respect to rotation. Thus, we define a counter-clockwise rotation in the same way
@@ -2068,7 +2068,7 @@ moving in a CCW motion from the POV of the observer.</p>
 ### ParentViewportStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ParentViewportStatus data-text="ParentViewportStatus"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=135)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=140)*
 <p>ParentViewportWatchers will be informed when they are actively attached to a output display
 (either directly, or through a chain of parent Viewports) and when they are not. Until they are
 connected to a display, some pieces of information (such as pixel scale) may be unavailable.</p>
@@ -2090,7 +2090,7 @@ connected to a display, some pieces of information (such as pixel scale) may be 
 ### RegisterBufferCollectionError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RegisterBufferCollectionError data-text="RegisterBufferCollectionError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=11)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=12)*
 <p>The set of error codes returned by Allocator::RegisterBufferCollection().</p>
 
 <table>
@@ -2105,7 +2105,7 @@ Type: <code>uint32</code>
 ### RegisterBufferCollectionUsage [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RegisterBufferCollectionUsage data-text="RegisterBufferCollectionUsage"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=27)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=29)*
 <p>The possible usages for registered buffer collection.</p>
 
 <table>
@@ -2130,7 +2130,7 @@ screenshotting purposes.</p>
 ### Rotation [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Rotation data-text="Rotation"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=33)*
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=34)*
 <p>The rotation to be applied to the image.</p>
 <p>If a given display is rotated, say, 270 degrees according to its
 <code>display_info</code> config file, then applying the equal and opposite rotation,
@@ -2255,7 +2255,7 @@ is invalid or if the system is unable to create a new Flatland instance.</p>
 ### FrameInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FrameInfo data-text="FrameInfo"}
 
 
-*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=63)*
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=64)*
 <p>Metadata about the frame rendered by <a class='link' href='#GetNextFrame'>GetNextFrame</a>.</p>
 
 <table>
@@ -2274,7 +2274,7 @@ is invalid or if the system is unable to create a new Flatland instance.</p>
 ### GetNextFrameArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#GetNextFrameArgs data-text="GetNextFrameArgs"}
 
 
-*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=57)*
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=58)*
 <p>The arguments passed into the <a class='link' href='#GetNextFrame'>GetNextFrame</a> call. All fields are necessary.</p>
 
 <table>
@@ -2293,7 +2293,7 @@ is invalid or if the system is unable to create a new Flatland instance.</p>
 ### ImageProperties  {#ImageProperties data-text="ImageProperties"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=255)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=261)*
 <p>The properties of an Image as defined by the client. These properties determine how an Image
 uses the backing BufferCollection. See <a class='link' href='#CreateImage'>CreateImage</a> for more information.</p>
 
@@ -2313,7 +2313,7 @@ uses the backing BufferCollection. See <a class='link' href='#CreateImage'>Creat
 ### LayoutInfo  {#LayoutInfo data-text="LayoutInfo"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=95)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=99)*
 <p>The return type of <a class='link' href='#GetLayout'>GetLayout</a>. This table contains most of the information necessary
 for a client to decide how to layout their content in a Flatland instance. This data may be
 provided to the client before the command that creates the View is presented, so that the
@@ -2367,7 +2367,7 @@ coordinate system. The HiDPI-aware clients should scale this by <code>device_pix
 ### OnNextFrameBeginValues  {#OnNextFrameBeginValues data-text="OnNextFrameBeginValues"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=368)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=374)*
 <p>Fields that a client needs in order to produce its next frame, returned in
 <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a>. Each field is guaranteed to be  set and contain valid information.</p>
 
@@ -2399,7 +2399,7 @@ precise scheduling behavior.</p>
 ### PresentArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PresentArgs data-text="PresentArgs"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=284)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=290)*
 <p>Arguments passed into <a class='link' href='#Present'>Present</a>. All arguments are optional, and if an
 argument is omitted Flatland will use a reasonable default, specified below.</p>
 
@@ -2486,7 +2486,7 @@ it.</p>
 ### RegisterBufferCollectionArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegisterBufferCollectionArgs data-text="RegisterBufferCollectionArgs"}
 
 
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=53)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=55)*
 <p>The table of arguments for <a class='link' href='#RegisterBufferCollection'>RegisterBufferCollection</a>. Note that some
 fields below are REQUIRED.</p>
 
@@ -2569,7 +2569,7 @@ are released.</p>
 ### ScreenCaptureConfig [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ScreenCaptureConfig data-text="ScreenCaptureConfig"}
 
 
-*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=41)*
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=42)*
 <p>The arguments passed into the <a class='link' href='#Configure'>Configure</a> call. Note that not all fields are necessary.</p>
 
 <table>
@@ -2768,7 +2768,7 @@ will ignore present credits, instead relying on their own flow control system.</
 ### ViewBoundProtocols [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ViewBoundProtocols data-text="ViewBoundProtocols"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=380)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=386)*
 <p>The protocol endpoints bound to a Flatland ViewCreationToken. These protocols operate on the
 View that ViewCreationToken created in the Flatland session.</p>
 
@@ -2821,7 +2821,7 @@ used in View creation as the &quot;requestor&quot; ViewRef.</p>
 ### ViewportProperties  {#ViewportProperties data-text="ViewportProperties"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=242)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=248)*
 <p>The properties of a Viewport as defined by the parent. This data, along with the set of attached
 Transforms, will be used to compute the LayoutInfo for the View of the Viewport.
 <code>ViewportProperties</code> must have <code>logical_size</code> set at least once. This is the initial size that
@@ -2857,7 +2857,7 @@ equal to 0.</p>
 ## **UNIONS**
 
 ### Allocator_RegisterBufferCollection_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Allocator_RegisterBufferCollection_Result data-text="Allocator_RegisterBufferCollection_Result"}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=115)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=117)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Allocator_RegisterBufferCollection_Result.response">
@@ -2879,7 +2879,7 @@ equal to 0.</p>
 </table>
 
 ### ScreenCapture_Configure_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ScreenCapture_Configure_Result data-text="ScreenCapture_Configure_Result"}
-*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=100)*
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=101)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ScreenCapture_Configure_Result.response">
@@ -2901,7 +2901,7 @@ equal to 0.</p>
 </table>
 
 ### ScreenCapture_GetNextFrame_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ScreenCapture_GetNextFrame_Result data-text="ScreenCapture_GetNextFrame_Result"}
-*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=122)*
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=123)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ScreenCapture_GetNextFrame_Result.response">
@@ -2923,7 +2923,7 @@ equal to 0.</p>
 </table>
 
 ### ScreenCapture_ReleaseFrame_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ScreenCapture_ReleaseFrame_Result data-text="ScreenCapture_ReleaseFrame_Result"}
-*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=128)*
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=129)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ScreenCapture_ReleaseFrame_Result.response">
@@ -2972,7 +2972,7 @@ equal to 0.</p>
 ### RegisterBufferCollectionUsages [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RegisterBufferCollectionUsages data-text="RegisterBufferCollectionUsages"}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=41)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=43)*
 <p>The possible usages for a registered buffer collection. Can be a combination of options.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
@@ -2999,7 +2999,7 @@ Type: <code>uint16</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_ACQUIRE_RELEASE_FENCE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=280">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=286">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -3007,7 +3007,7 @@ Type: <code>uint16</code>
             <td></td>
         </tr>
         <tr id="MAX_CHILD_TRANSFORMS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=269">MAX_CHILD_TRANSFORMS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=275">MAX_CHILD_TRANSFORMS</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -3018,7 +3018,7 @@ beyond this limit using <a class='link' href='#AddChild'>AddChild</a>.</p>
 </td>
         </tr>
         <tr id="MAX_HIT_REGION_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=403">MAX_HIT_REGION_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=409">MAX_HIT_REGION_COUNT</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -3027,7 +3027,7 @@ beyond this limit using <a class='link' href='#AddChild'>AddChild</a>.</p>
 </td>
         </tr>
         <tr id="MAX_PRESENT_ARGS_FENCE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=278">MAX_PRESENT_ARGS_FENCE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=284">MAX_PRESENT_ARGS_FENCE_COUNT</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -3041,7 +3041,7 @@ beyond this limit using <a class='link' href='#AddChild'>AddChild</a>.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="FuturePresentationInfos">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=364">FuturePresentationInfos</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=370">FuturePresentationInfos</a></td>
             <td>
                 <code>vector</code>[<code>8</code>]</td>
             <td><p>A user-defined identifier for future presentation info. A maximum of 8

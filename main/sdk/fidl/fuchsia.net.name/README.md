@@ -48,7 +48,7 @@ server end of the protocol to be closed.</p>
 </table>
 
 ## Lookup {#Lookup}
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=31)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=32)*
 <p>Provides name and address resolution.</p>
 
 
@@ -201,7 +201,7 @@ conditions above.</li>
 &lt;EMPTY&gt;
 
 ### Lookup_LookupHostname_Response  {#Lookup_LookupHostname_Response data-text="Lookup_LookupHostname_Response"}
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=82)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=83)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -216,7 +216,7 @@ conditions above.</li>
 </table>
 
 ### Lookup_LookupIp_Response  {#Lookup_LookupIp_Response data-text="Lookup_LookupIp_Response"}
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=65)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=66)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -236,7 +236,7 @@ conditions above.</li>
 ### LookupError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LookupError data-text="LookupError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=9)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=10)*
 <p>Lookup operation errors.</p>
 
 <table>
@@ -341,7 +341,7 @@ was not encoded correctly, or was too long).</p>
 ### LookupIpOptions  {#LookupIpOptions data-text="LookupIpOptions"}
 
 
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=42)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=43)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -394,7 +394,7 @@ selection described in
 ### LookupResult  {#LookupResult data-text="LookupResult"}
 
 
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=66)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=67)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -547,7 +547,7 @@ an agent other than Fuchsia.</p>
 </table>
 
 ### Lookup_LookupHostname_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Lookup_LookupHostname_Result data-text="Lookup_LookupHostname_Result"}
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=82)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=83)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Lookup_LookupHostname_Result.response">
@@ -569,7 +569,7 @@ an agent other than Fuchsia.</p>
 </table>
 
 ### Lookup_LookupIp_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Lookup_LookupIp_Result data-text="Lookup_LookupIp_Result"}
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=65)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=66)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Lookup_LookupIp_Result.response">
@@ -597,7 +597,7 @@ an agent other than Fuchsia.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_ADDRESSES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=27">MAX_ADDRESSES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=28">MAX_ADDRESSES</a></td>
                 <td>
                     <code>1024</code>
                 </td>

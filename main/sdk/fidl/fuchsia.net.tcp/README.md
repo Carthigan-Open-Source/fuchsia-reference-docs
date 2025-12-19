@@ -14,7 +14,7 @@
 ### CongestionControlState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CongestionControlState data-text="CongestionControlState"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.tcp/tcp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tcp/tcp.fidl;l=10)*
+*Defined in [fuchsia.net.tcp/tcp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tcp/tcp.fidl;l=11)*
 <p>TCP congestion control state machine state.</p>
 
 <table>
@@ -58,7 +58,7 @@ packets have been ACKed.</p>
 ### State [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#State data-text="State"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.tcp/tcp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tcp/tcp.fidl;l=28)*
+*Defined in [fuchsia.net.tcp/tcp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tcp/tcp.fidl;l=30)*
 <p>TCP state machine state.</p>
 
 <table>
@@ -126,7 +126,7 @@ Type: <code>uint32</code>
 ### Info  {#Info data-text="Info"}
 
 
-*Defined in [fuchsia.net.tcp/tcp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tcp/tcp.fidl;l=43)*
+*Defined in [fuchsia.net.tcp/tcp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tcp/tcp.fidl;l=45)*
 <p>TCP protocol state.</p>
 
 <table>

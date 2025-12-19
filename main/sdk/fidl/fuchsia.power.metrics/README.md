@@ -18,7 +18,7 @@ specifying:</p>
 ## **PROTOCOLS**
 
 ## Recorder {#Recorder}
-*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=114)*
+*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=116)*
 <p>A protocol for managing on-demand metrics logging.</p>
 
 
@@ -202,7 +202,7 @@ stopped (true) or there'sno existing logging for the client.</li>
 ## **STRUCTS**
 
 ### CpuLoad  {#CpuLoad data-text="CpuLoad"}
-*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=74)*
+*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=76)*
 <p>CPU Load metric details.</p>
 
 <table>
@@ -222,7 +222,7 @@ in the logging request.</p>
 </table>
 
 ### GpuUsage  {#GpuUsage data-text="GpuUsage"}
-*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=83)*
+*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=85)*
 <p>GPU Usage metric details.</p>
 
 <table>
@@ -242,7 +242,7 @@ in the logging request.</p>
 </table>
 
 ### NetworkActivity  {#NetworkActivity data-text="NetworkActivity"}
-*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=92)*
+*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=94)*
 <p>Network Activity metric details.</p>
 
 <table>
@@ -262,7 +262,7 @@ in the logging request.</p>
 </table>
 
 ### Power  {#Power data-text="Power"}
-*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=101)*
+*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=103)*
 <p>Power metric details.</p>
 
 <table>
@@ -291,17 +291,17 @@ Must be smaller than <code>duration_ms</code> of the logging request.</p>
 </table>
 
 ### Recorder_StartLoggingForever_Response  {#Recorder_StartLoggingForever_Response data-text="Recorder_StartLoggingForever_Response"}
-*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=163)*
+*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=165)*
 
 &lt;EMPTY&gt;
 
 ### Recorder_StartLogging_Response  {#Recorder_StartLogging_Response data-text="Recorder_StartLogging_Response"}
-*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=141)*
+*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=143)*
 
 &lt;EMPTY&gt;
 
 ### StatisticsArgs  {#StatisticsArgs data-text="StatisticsArgs"}
-*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=51)*
+*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=53)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -322,7 +322,7 @@ the logging request.</p>
 </table>
 
 ### Temperature  {#Temperature data-text="Temperature"}
-*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=62)*
+*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=64)*
 <p>Temperature metric details.</p>
 
 <table>
@@ -356,7 +356,7 @@ Must be smaller than <code>duration_ms</code> of the logging request.</p>
 ### RecorderError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RecorderError data-text="RecorderError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=21)*
+*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=22)*
 <p>Errors associated with Recorder methods.
 If the request contains any of the following errors, it will fail without
 affecting the existing logging tasks.</p>
@@ -416,7 +416,7 @@ is provided.</p>
 ## **UNIONS**
 
 ### Metric [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Metric data-text="Metric"}
-*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=43)*
+*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=45)*
 <p>Metric type requested in Recorder methods.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -463,7 +463,7 @@ is provided.</p>
 </table>
 
 ### Recorder_StartLoggingForever_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Recorder_StartLoggingForever_Result data-text="Recorder_StartLoggingForever_Result"}
-*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=163)*
+*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=165)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Recorder_StartLoggingForever_Result.response">
@@ -485,7 +485,7 @@ is provided.</p>
 </table>
 
 ### Recorder_StartLogging_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Recorder_StartLogging_Result data-text="Recorder_StartLogging_Result"}
-*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=141)*
+*Defined in [fuchsia.power.metrics/recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.metrics/recorder.fidl;l=143)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Recorder_StartLogging_Result.response">

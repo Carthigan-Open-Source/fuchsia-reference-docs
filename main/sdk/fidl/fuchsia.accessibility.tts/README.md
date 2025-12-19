@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Engine {#Engine}
-*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=43)*
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=44)*
 <p>An interface to produce speech output.
 Assistive technology use an Engine to start producing speech output and
 set configuration parameters that control the speech.
@@ -178,12 +178,12 @@ engine at a time. If already in use, BUSY error is returned.</p>
 &lt;EMPTY&gt;
 
 ### Engine_Enqueue_Response  {#Engine_Enqueue_Response data-text="Engine_Enqueue_Response"}
-*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=48)*
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=49)*
 
 &lt;EMPTY&gt;
 
 ### Engine_Speak_Response  {#Engine_Speak_Response data-text="Engine_Speak_Response"}
-*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=52)*
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=53)*
 
 &lt;EMPTY&gt;
 
@@ -198,7 +198,7 @@ engine at a time. If already in use, BUSY error is returned.</p>
 ### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=10)*
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=11)*
 <p>Error codes for TTS operations.</p>
 
 <table>
@@ -235,7 +235,7 @@ Type: <code>uint32</code>
 ### Utterance  {#Utterance data-text="Utterance"}
 
 
-*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=29)*
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=30)*
 <p>An utterance holds information about its message and how it should be spoken.</p>
 
 <table>
@@ -265,7 +265,7 @@ splitting when necessary into several utterances.</p>
 ### VoiceParameters  {#VoiceParameters data-text="VoiceParameters"}
 
 
-*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=23)*
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=24)*
 <p>Parameters of a voice.
 TODO(https://fxbug.dev/42090141): Add extra voice parameters such as speech rate and  pitch.</p>
 
@@ -308,7 +308,7 @@ TODO(https://fxbug.dev/42090141): Add extra voice parameters such as speech rate
 </table>
 
 ### Engine_Enqueue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Engine_Enqueue_Result data-text="Engine_Enqueue_Result"}
-*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=48)*
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=49)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Engine_Enqueue_Result.response">
@@ -330,7 +330,7 @@ TODO(https://fxbug.dev/42090141): Add extra voice parameters such as speech rate
 </table>
 
 ### Engine_Speak_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Engine_Speak_Result data-text="Engine_Speak_Result"}
-*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=52)*
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=53)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Engine_Speak_Result.response">

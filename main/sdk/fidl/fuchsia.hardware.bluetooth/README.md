@@ -10,7 +10,7 @@
 ## **PROTOCOLS**
 
 ## Emulator {#Emulator}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=312)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=313)*
 <p>Protocol used to emulate a Bluetooth controller that supports the standard Bluetooth HCI.
 Represents the bt-emulator device protocol. A bt-emulator device is used for configuring and
 publishing fake bt-hci devices.</p>
@@ -208,7 +208,7 @@ a response as soon as there is a change to the scan state.</p>
 </table>
 
 ## Hci {#Hci}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=129)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=130)*
 
 
 ### ConfigureSco {#Hci.ConfigureSco}
@@ -460,7 +460,7 @@ driver.</p>
 </table>
 
 ## HciTransport {#HciTransport}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=102)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=103)*
 
 
 ### AckReceive {#HciTransport.AckReceive}
@@ -549,7 +549,7 @@ If an event or SCO packet is received by the server, the server should close the
 </table>
 
 ## Peer {#Peer}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=255)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=256)*
 <p>Protocol used to drive the state of a fake peer device.</p>
 
 
@@ -740,7 +740,7 @@ a response as soon as there is a change to the scan state.</p>
 </table>
 
 ## ScoConnection {#ScoConnection}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=60)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=61)*
 
 
 ### AckReceive {#ScoConnection.AckReceive}
@@ -820,7 +820,7 @@ synchronization (e.g. before configuring another <code>ScoConnection</code>).</p
 
 
 ## Snoop {#Snoop}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=77)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=78)*
 
 
 ### AcknowledgePackets {#Snoop.AcknowledgePackets}
@@ -1076,22 +1076,22 @@ The zircon channel is closed in the event of an error.</p>
 ## **STRUCTS**
 
 ### Emulator_AddBredrPeer_Response  {#Emulator_AddBredrPeer_Response data-text="Emulator_AddBredrPeer_Response"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=344)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=345)*
 
 &lt;EMPTY&gt;
 
 ### Emulator_AddLowEnergyPeer_Response  {#Emulator_AddLowEnergyPeer_Response data-text="Emulator_AddLowEnergyPeer_Response"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=330)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=331)*
 
 &lt;EMPTY&gt;
 
 ### Emulator_Publish_Response  {#Emulator_Publish_Response data-text="Emulator_Publish_Response"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=316)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=317)*
 
 &lt;EMPTY&gt;
 
 ### Emulator_WatchLeScanStates_Response  {#Emulator_WatchLeScanStates_Response data-text="Emulator_WatchLeScanStates_Response"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=357)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=358)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1106,7 +1106,7 @@ The zircon channel is closed in the event of an error.</p>
 </table>
 
 ### Emulator_WatchLegacyAdvertisingStates_Response  {#Emulator_WatchLegacyAdvertisingStates_Response data-text="Emulator_WatchLegacyAdvertisingStates_Response"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=368)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=369)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1121,67 +1121,67 @@ The zircon channel is closed in the event of an error.</p>
 </table>
 
 ### HciTransport_Send_Response  {#HciTransport_Send_Response data-text="HciTransport_Send_Response"}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=107)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=108)*
 
 &lt;EMPTY&gt;
 
 ### Hci_ConfigureSco_Response  {#Hci_ConfigureSco_Response data-text="Hci_ConfigureSco_Response"}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=162)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=163)*
 
 &lt;EMPTY&gt;
 
 ### Hci_OpenAclDataChannel_Response  {#Hci_OpenAclDataChannel_Response data-text="Hci_OpenAclDataChannel_Response"}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=141)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=142)*
 
 &lt;EMPTY&gt;
 
 ### Hci_OpenCommandChannel_Response  {#Hci_OpenCommandChannel_Response data-text="Hci_OpenCommandChannel_Response"}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=135)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=136)*
 
 &lt;EMPTY&gt;
 
 ### Hci_OpenIsoDataChannel_Response  {#Hci_OpenIsoDataChannel_Response data-text="Hci_OpenIsoDataChannel_Response"}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=178)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=179)*
 
 &lt;EMPTY&gt;
 
 ### Hci_OpenScoDataChannel_Response  {#Hci_OpenScoDataChannel_Response data-text="Hci_OpenScoDataChannel_Response"}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=152)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=153)*
 
 &lt;EMPTY&gt;
 
 ### Hci_OpenSnoopChannel_Response  {#Hci_OpenSnoopChannel_Response data-text="Hci_OpenSnoopChannel_Response"}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=189)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=190)*
 
 &lt;EMPTY&gt;
 
 ### Hci_ResetSco_Response  {#Hci_ResetSco_Response data-text="Hci_ResetSco_Response"}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=168)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=169)*
 
 &lt;EMPTY&gt;
 
 ### Peer_AssignConnectionStatus_Response  {#Peer_AssignConnectionStatus_Response data-text="Peer_AssignConnectionStatus_Response"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=261)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=262)*
 
 &lt;EMPTY&gt;
 
 ### Peer_SetDeviceClass_Response  {#Peer_SetDeviceClass_Response data-text="Peer_SetDeviceClass_Response"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=286)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=287)*
 
 &lt;EMPTY&gt;
 
 ### Peer_SetLeAdvertisement_Response  {#Peer_SetLeAdvertisement_Response data-text="Peer_SetLeAdvertisement_Response"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=305)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=306)*
 
 &lt;EMPTY&gt;
 
 ### Peer_SetServiceDefinitions_Response  {#Peer_SetServiceDefinitions_Response data-text="Peer_SetServiceDefinitions_Response"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=292)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=293)*
 
 &lt;EMPTY&gt;
 
 ### Peer_WatchConnectionStates_Response  {#Peer_WatchConnectionStates_Response data-text="Peer_WatchConnectionStates_Response"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=279)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=280)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1196,7 +1196,7 @@ The zircon channel is closed in the event of an error.</p>
 </table>
 
 ### ScoConnection_Send_Response  {#ScoConnection_Send_Response data-text="ScoConnection_Send_Response"}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=64)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=65)*
 
 &lt;EMPTY&gt;
 
@@ -1753,7 +1753,7 @@ values are taken from Bluetooth Core Specification v5.4, Vol 2, Part D, Section 
 ### LegacyAdvertisingType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LegacyAdvertisingType data-text="LegacyAdvertisingType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=214)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=215)*
 <p>LE legacy advertising types from Bluetooth Core Specification v5.4, Vol 4, Part E, 7.8.5.</p>
 
 <table>
@@ -1793,7 +1793,7 @@ Type: <code>uint8</code>
 ### PacketDirection [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PacketDirection data-text="PacketDirection"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=55)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=56)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -2095,7 +2095,7 @@ total_num_data_packets: 5</p>
 ### HciTransportConfigureScoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#HciTransportConfigureScoRequest data-text="HciTransportConfigureScoRequest"}
 
 
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=117)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=118)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2205,7 +2205,7 @@ ms).</p>
 ### LegacyAdvertisingState  {#LegacyAdvertisingState data-text="LegacyAdvertisingState"}
 
 
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=232)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=233)*
 <p>Controller parameters for legacy advertising.</p>
 
 <table>
@@ -2317,7 +2317,7 @@ requests. The peer will ignore connection requests if not connectable.</p>
 ### PeerSetLeAdvertisementRequest  {#PeerSetLeAdvertisementRequest data-text="PeerSetLeAdvertisementRequest"}
 
 
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=294)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=295)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2355,7 +2355,7 @@ scannable advertising packets and scan response events.</p>
 ### SnoopOnDroppedPacketsRequest  {#SnoopOnDroppedPacketsRequest data-text="SnoopOnDroppedPacketsRequest"}
 
 
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=96)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=97)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2380,7 +2380,7 @@ scannable advertising packets and scan response events.</p>
 ### SnoopOnObservePacketRequest  {#SnoopOnObservePacketRequest data-text="SnoopOnObservePacketRequest"}
 
 
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=81)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=82)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2510,7 +2510,7 @@ vendors. Ignored when priority is normal.</p>
 ## **UNIONS**
 
 ### Emulator_AddBredrPeer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Emulator_AddBredrPeer_Result data-text="Emulator_AddBredrPeer_Result"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=344)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=345)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Emulator_AddBredrPeer_Result.response">
@@ -2540,7 +2540,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Emulator_AddLowEnergyPeer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Emulator_AddLowEnergyPeer_Result data-text="Emulator_AddLowEnergyPeer_Result"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=330)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=331)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Emulator_AddLowEnergyPeer_Result.response">
@@ -2570,7 +2570,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Emulator_Publish_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Emulator_Publish_Result data-text="Emulator_Publish_Result"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=316)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=317)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Emulator_Publish_Result.response">
@@ -2600,7 +2600,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Emulator_WatchControllerParameters_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Emulator_WatchControllerParameters_Result data-text="Emulator_WatchControllerParameters_Result"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=348)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=349)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Emulator_WatchControllerParameters_Result.response">
@@ -2622,7 +2622,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Emulator_WatchLeScanStates_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Emulator_WatchLeScanStates_Result data-text="Emulator_WatchLeScanStates_Result"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=357)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=358)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Emulator_WatchLeScanStates_Result.response">
@@ -2644,7 +2644,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Emulator_WatchLegacyAdvertisingStates_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Emulator_WatchLegacyAdvertisingStates_Result data-text="Emulator_WatchLegacyAdvertisingStates_Result"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=368)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=369)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Emulator_WatchLegacyAdvertisingStates_Result.response">
@@ -2666,7 +2666,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### HciTransport_Send_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#HciTransport_Send_Result data-text="HciTransport_Send_Result"}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=107)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=108)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="HciTransport_Send_Result.response">
@@ -2688,7 +2688,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Hci_ConfigureSco_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Hci_ConfigureSco_Result data-text="Hci_ConfigureSco_Result"}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=162)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=163)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Hci_ConfigureSco_Result.response">
@@ -2718,7 +2718,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Hci_OpenAclDataChannel_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Hci_OpenAclDataChannel_Result data-text="Hci_OpenAclDataChannel_Result"}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=141)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=142)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Hci_OpenAclDataChannel_Result.response">
@@ -2748,7 +2748,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Hci_OpenCommandChannel_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Hci_OpenCommandChannel_Result data-text="Hci_OpenCommandChannel_Result"}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=135)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=136)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Hci_OpenCommandChannel_Result.response">
@@ -2778,7 +2778,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Hci_OpenIsoDataChannel_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Hci_OpenIsoDataChannel_Result data-text="Hci_OpenIsoDataChannel_Result"}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=178)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=179)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Hci_OpenIsoDataChannel_Result.response">
@@ -2808,7 +2808,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Hci_OpenScoDataChannel_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Hci_OpenScoDataChannel_Result data-text="Hci_OpenScoDataChannel_Result"}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=152)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=153)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Hci_OpenScoDataChannel_Result.response">
@@ -2838,7 +2838,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Hci_OpenSnoopChannel_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Hci_OpenSnoopChannel_Result data-text="Hci_OpenSnoopChannel_Result"}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=189)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=190)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Hci_OpenSnoopChannel_Result.response">
@@ -2868,7 +2868,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Hci_ResetSco_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Hci_ResetSco_Result data-text="Hci_ResetSco_Result"}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=168)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=169)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Hci_ResetSco_Result.response">
@@ -2898,7 +2898,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Peer_AssignConnectionStatus_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Peer_AssignConnectionStatus_Result data-text="Peer_AssignConnectionStatus_Result"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=261)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=262)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Peer_AssignConnectionStatus_Result.response">
@@ -2920,7 +2920,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Peer_SetDeviceClass_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Peer_SetDeviceClass_Result data-text="Peer_SetDeviceClass_Result"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=286)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=287)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Peer_SetDeviceClass_Result.response">
@@ -2942,7 +2942,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Peer_SetLeAdvertisement_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Peer_SetLeAdvertisement_Result data-text="Peer_SetLeAdvertisement_Result"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=305)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=306)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Peer_SetLeAdvertisement_Result.response">
@@ -2972,7 +2972,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Peer_SetServiceDefinitions_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Peer_SetServiceDefinitions_Result data-text="Peer_SetServiceDefinitions_Result"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=292)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=293)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Peer_SetServiceDefinitions_Result.response">
@@ -2994,7 +2994,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### Peer_WatchConnectionStates_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Peer_WatchConnectionStates_Result data-text="Peer_WatchConnectionStates_Result"}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=279)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=280)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Peer_WatchConnectionStates_Result.response">
@@ -3047,7 +3047,7 @@ vendors. Ignored when priority is normal.</p>
 </table>
 
 ### ScoConnection_Send_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ScoConnection_Send_Result data-text="ScoConnection_Send_Result"}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=64)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=65)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ScoConnection_Send_Result.response">
@@ -3430,11 +3430,11 @@ Update when adding new commands that might require a larger buffer.</p>
 
 ### EmulatorService {#EmulatorService data-text="EmulatorService"}
 
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=374)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=375)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=375">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=376">device</a></td>
             <td>
                 <code>fuchsia.hardware.bluetooth/Emulator</code>
             </td>
@@ -3443,25 +3443,25 @@ Update when adding new commands that might require a larger buffer.</p>
 </table>
 ### HciService {#HciService data-text="HciService"}
 
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=193)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=194)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="hci">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=194">hci</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=195">hci</a></td>
             <td>
                 <code>fuchsia.hardware.bluetooth/Hci</code>
             </td>
             <td>Channel</td>
         </tr>
         <tr id="hci_transport">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=195">hci_transport</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=196">hci_transport</a></td>
             <td>
                 <code>fuchsia.hardware.bluetooth/HciTransport</code>
             </td>
             <td>Channel</td>
         </tr>
         <tr id="snoop">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=196">snoop</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=197">snoop</a></td>
             <td>
                 <code>fuchsia.hardware.bluetooth/Snoop</code>
             </td>

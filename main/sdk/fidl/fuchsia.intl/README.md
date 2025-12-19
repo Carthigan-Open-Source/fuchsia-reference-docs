@@ -295,7 +295,7 @@ Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday<
 ### DayOfWeek [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DayOfWeek data-text="DayOfWeek"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.intl/calendar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/calendar.fidl;l=8)*
+*Defined in [fuchsia.intl/calendar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/calendar.fidl;l=9)*
 <p>Enumeration of the days of the week.</p>
 
 <table>
@@ -340,7 +340,7 @@ Type: <code>uint8</code>
 ### Month [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Month data-text="Month"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.intl/calendar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/calendar.fidl;l=19)*
+*Defined in [fuchsia.intl/calendar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/calendar.fidl;l=21)*
 <p>Enumeration of the months of the year.</p>
 
 <table>
@@ -458,7 +458,7 @@ time, <code>2:30 AM</code> doesn't exist, so the next valid time, <code>3:00 AM<
 ### TemperatureUnit [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TemperatureUnit data-text="TemperatureUnit"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.intl/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/intl.fidl;l=59)*
+*Defined in [fuchsia.intl/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/intl.fidl;l=60)*
 <p>Selection of <a href="https://en.wikipedia.org/wiki/Degree_(temperature)">temperature units</a>.</p>
 
 <table>
@@ -645,7 +645,7 @@ transitions.</p>
 ### Profile  {#Profile data-text="Profile"}
 
 
-*Defined in [fuchsia.intl/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/intl.fidl;l=73)*
+*Defined in [fuchsia.intl/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/intl.fidl;l=74)*
 <p>A collection of ranked internationalization properties.</p>
 <p>There is no implied origin for this information; it might come from a user account, device
 settings, a synthesis of user settings and app-specific overrides, or anywhere else.</p>

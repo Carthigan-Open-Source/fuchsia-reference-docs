@@ -333,7 +333,7 @@ the image may still be in use in the presentation queue.</p>
 ## **STRUCTS**
 
 ### ImageInfo  {#ImageInfo data-text="ImageInfo"}
-*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=126)*
+*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=131)*
 <p>Information about a graphical image (texture) including its format and size.</p>
 
 <table>
@@ -455,7 +455,7 @@ changing display modes.</p>
 ### AlphaFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AlphaFormat data-text="AlphaFormat"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=99)*
+*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=103)*
 <p>Specifies how alpha information should be interpreted.</p>
 
 <table>
@@ -486,7 +486,7 @@ Blend function is: (src.RGB * src.A) + (dest.RGB * (1 - src.A))</p>
 ### ColorSpace [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorSpace data-text="ColorSpace"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=83)*
+*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=85)*
 <p>Specifies how pixel color information should be interpreted.</p>
 
 <table>
@@ -525,7 +525,7 @@ VkImportMemoryFuchsiaHandleInfoKHR wrapped in a VkMemoryAllocateInfo.</p>
 ### PixelFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PixelFormat data-text="PixelFormat"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=7)*
+*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=8)*
 <p>Specifies how pixels are represented in the image buffer.</p>
 
 <table>
@@ -607,7 +607,7 @@ Equivalent to Zircon <code>ABGR_8888</code> pixel format on little-endian arch.<
 ### Tiling [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Tiling data-text="Tiling"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=88)*
+*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=91)*
 <p>Specifies how pixels are arranged in memory.</p>
 
 <table>
@@ -631,7 +631,7 @@ Equivalent to <code>VK_IMAGE_TILING_OPTIMAL</code>.</p>
 ### Transform [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Transform data-text="Transform"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=111)*
+*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=116)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Control {#Control}
-*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=83)*
+*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=84)*
 <p>These are the original interfaces, which are being used for compatibility.
 The names are preserved from the ones in camera.h for porting ease.</p>
 
@@ -284,7 +284,7 @@ a device in GetFormats, GetStream and GetStreamAndBufferCollection.</p>
 </table>
 
 ## Stream {#Stream}
-*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=114)*
+*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=115)*
 
 
 ### OnFrameAvailable {#Stream.OnFrameAvailable}
@@ -418,7 +418,7 @@ simultaneously.</p>
 </table>
 
 ### FrameAvailableEvent  {#FrameAvailableEvent data-text="FrameAvailableEvent"}
-*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=59)*
+*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=60)*
 <p>Sent by the driver to the client when a frame is available for processing,
 or an error occurred.</p>
 
@@ -453,7 +453,7 @@ or an error occurred.</p>
 </table>
 
 ### FrameRate  {#FrameRate data-text="FrameRate"}
-*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=69)*
+*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=70)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -477,7 +477,7 @@ or an error occurred.</p>
 </table>
 
 ### Metadata  {#Metadata data-text="Metadata"}
-*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=51)*
+*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=52)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -501,7 +501,7 @@ or an error occurred.</p>
 </table>
 
 ### VideoFormat  {#VideoFormat data-text="VideoFormat"}
-*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=75)*
+*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=76)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -595,7 +595,7 @@ format.format should match buffer_info.format.</p>
 ### FrameStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FrameStatus data-text="FrameStatus"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=40)*
+*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=41)*
 <p>Status to be set when a frame is signalled available.</p>
 
 <table>

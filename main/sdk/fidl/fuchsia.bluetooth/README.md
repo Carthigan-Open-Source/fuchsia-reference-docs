@@ -109,7 +109,7 @@ not changed.</p>
 ## **STRUCTS**
 
 ### Address  {#Address data-text="Address"}
-*Defined in [fuchsia.bluetooth/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/address.fidl;l=15)*
+*Defined in [fuchsia.bluetooth/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/address.fidl;l=16)*
 <p>Represents a 48-bit Bluetooth Device Address.</p>
 
 <table>
@@ -191,7 +191,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 </table>
 
 ### Error  {#Error data-text="Error"}
-*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=42)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=43)*
 <p><b>DEPRECATED </b>- Use protocol specific error enums instead</p>
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -287,7 +287,7 @@ remote peer.</p>
 </table>
 
 ### Status  {#Status data-text="Status"}
-*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=60)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=61)*
 <p><b>DEPRECATED </b>- Use protocol specific error enums and the &#x27;error&#x27; syntax instead</p>
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -341,7 +341,7 @@ be represented in their canonical 128-bit form.</p>
 ### AddressType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AddressType data-text="AddressType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/address.fidl;l=6)*
+*Defined in [fuchsia.bluetooth/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/address.fidl;l=7)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -735,7 +735,7 @@ peer rejects the requested mode, the channel will fail to be established.</p>
 ### ConnectionRole [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConnectionRole data-text="ConnectionRole"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth/connection_role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/connection_role.fidl;l=9)*
+*Defined in [fuchsia.bluetooth/connection_role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/connection_role.fidl;l=10)*
 <p>Refers to the role of a Bluetooth device (local or peer) in a physical channel piconet. See
 <a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/bluetooth/docs/vocabulary.md">Bluetooth Vocabulary Guide</a>
 for more information.</p>
@@ -761,7 +761,7 @@ for more information.</p>
 ### DataDirection [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DataDirection data-text="DataDirection"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth/coding_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/coding_format.fidl;l=58)*
+*Defined in [fuchsia.bluetooth/coding_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/coding_format.fidl;l=59)*
 <p>Indicates direction of data in a stream. Note that these values do not correspond to constants
 from the Bluetooth Core specification.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
@@ -785,7 +785,7 @@ from the Bluetooth Core specification.</p>
 ### ErrorCode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ErrorCode data-text="ErrorCode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=25)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=26)*
 <p><b>DEPRECATED </b>- Use protocol specific error enums and zx.Status instead</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -854,7 +854,7 @@ Type: <code>uint32</code>
 ### LogicalTransportType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LogicalTransportType data-text="LogicalTransportType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth/coding_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/coding_format.fidl;l=70)*
+*Defined in [fuchsia.bluetooth/coding_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/coding_format.fidl;l=71)*
 <p>Logical transport types that may be used with encoded data streams. Note that these values do
 not correspond to constants from the Bluetooth Core specification, nor are BR/EDR values
 supported yet.</p>
@@ -1250,7 +1250,7 @@ specifications (v5.2, Vol 4, Part E, 7.3.11 and Vol 3, Part C, 12.1).</p>
 </td>
         </tr>
         <tr id="UUID_STRING_REPRESENTATION_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=67">UUID_STRING_REPRESENTATION_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=68">UUID_STRING_REPRESENTATION_LENGTH</a></td>
                 <td>
                     <code>36</code>
                 </td>
@@ -1273,13 +1273,13 @@ specifications (v5.2, Vol 4, Part E, 7.3.11 and Vol 3, Part C, 12.1).</p>
 </td>
         </tr>
         <tr id="PeerIdString">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=73">PeerIdString</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=74">PeerIdString</a></td>
             <td>
                 <code>string</code>[<code>16</code>]</td>
             <td><p><b>DEPRECATED </b>- Use fuchsia.bluetooth/PeerId instead</p></td>
         </tr>
         <tr id="UuidString">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=70">UuidString</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=71">UuidString</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#UUID_STRING_REPRESENTATION_LENGTH'>UUID_STRING_REPRESENTATION_LENGTH</a></code>]</td>
             <td><p><b>DEPRECATED </b>- Use fuchsia.bluetooth/Uuid instead</p></td>

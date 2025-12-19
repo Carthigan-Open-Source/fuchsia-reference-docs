@@ -264,7 +264,7 @@ Type: <code>uint32</code>
 ### KeyType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#KeyType data-text="KeyType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=81)*
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=82)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
@@ -1269,7 +1269,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
 ### WlanAccessCategory [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanAccessCategory data-text="WlanAccessCategory"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=57)*
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=58)*
 <p>IEEE Std 802.11-2020 9.4.2.173</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
 
@@ -1300,7 +1300,7 @@ Type: <code>uint32</code>
 ### WlanBand [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanBand data-text="WlanBand"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=75)*
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=76)*
 <p>Identifies a frequency band in metadata of various operations.</p>
 <p>Examples of this enum in use are labeling scan results or reporting
 a driver capabilities from various frequency bands.</p>
@@ -1330,7 +1330,7 @@ and migrate the platform to use it.</p>
 ### SetKeyDescriptor  {#SetKeyDescriptor data-text="SetKeyDescriptor"}
 
 
-*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=90)*
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=91)*
 <p>IEEE Std 802.11-2020 6.3.19.1.2</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 

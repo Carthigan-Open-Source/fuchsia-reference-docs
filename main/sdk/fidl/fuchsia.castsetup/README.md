@@ -11,7 +11,7 @@ This API is not to be used within the Fuchsia tree.</p>
 ## **PROTOCOLS**
 
 ## ApiRegistry {#ApiRegistry}
-*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=33)*
+*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=35)*
 <p>Registry that hosts APIs on behalf of clients.</p>
 
 
@@ -59,7 +59,7 @@ adhere to.</p>
 
 
 ## ApiRequestHandler {#ApiRequestHandler}
-*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=14)*
+*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=15)*
 <p>Registered API that handles an incoming request.</p>
 
 
@@ -137,7 +137,7 @@ change.</p>
 ### ApiMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ApiMode data-text="ApiMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=26)*
+*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=28)*
 <p>API operation mode to specify during registration.</p>
 
 <table>
@@ -157,7 +157,7 @@ Type: <code>uint32</code>
 ### SecurityState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SecurityState data-text="SecurityState"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=7)*
+*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=8)*
 <p>Specifies the required security for a client of the API.</p>
 
 <table>
@@ -182,7 +182,7 @@ Type: <code>uint32</code>
 ### State [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#State data-text="State"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castsetup/cast_setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/cast_setup.fidl;l=17)*
+*Defined in [fuchsia.castsetup/cast_setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/cast_setup.fidl;l=18)*
 <p>Enum of different possible setup states</p>
 
 <table>

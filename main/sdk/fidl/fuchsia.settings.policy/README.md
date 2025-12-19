@@ -13,7 +13,7 @@
 ### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings.policy/error.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/error.fidl;l=7)*
+*Defined in [fuchsia.settings.policy/error.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/error.fidl;l=8)*
 <p>Common error code used across policies.</p>
 
 <table>

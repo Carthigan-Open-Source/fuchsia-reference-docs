@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## EffectsController {#EffectsController}
-*Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=14)*
+*Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=15)*
 
 
 ### UpdateEffect {#EffectsController.UpdateEffect}
@@ -272,7 +272,7 @@ the value is clamped before application.</p>
 ## **STRUCTS**
 
 ### EffectsController_UpdateEffect_Response  {#EffectsController_UpdateEffect_Response data-text="EffectsController_UpdateEffect_Response"}
-*Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=35)*
+*Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=36)*
 
 &lt;EMPTY&gt;
 
@@ -282,7 +282,7 @@ the value is clamped before application.</p>
 ### RampType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RampType data-text="RampType"}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.media.audio/gain_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/gain_control.fidl;l=90)*
+*Defined in [fuchsia.media.audio/gain_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/gain_control.fidl;l=91)*
 <p>Enumerates gain control ramp types.</p>
 
 <table>
@@ -298,7 +298,7 @@ Type: <code>uint16</code>
 ### UpdateEffectError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UpdateEffectError data-text="UpdateEffectError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=6)*
+*Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=7)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -319,7 +319,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### EffectsController_UpdateEffect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#EffectsController_UpdateEffect_Result data-text="EffectsController_UpdateEffect_Result"}
-*Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=35)*
+*Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=36)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="EffectsController_UpdateEffect_Result.response">
@@ -347,7 +347,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_EFFECT_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=11">MAX_EFFECT_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=12">MAX_EFFECT_NAME_LENGTH</a></td>
                 <td>
                     <code>128</code>
                 </td>

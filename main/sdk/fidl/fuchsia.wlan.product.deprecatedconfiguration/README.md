@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## DeprecatedConfigurator {#DeprecatedConfigurator}
-*Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl;l=19)*
+*Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl;l=20)*
 <p>Allows for the configuration of WLAN devices to support legacy applications.</p>
 
 
@@ -49,7 +49,7 @@ new soft access point interfaces and notifies when the request is complete.</p>
 ## **STRUCTS**
 
 ### DeprecatedConfigurator_SuggestAccessPointMacAddress_Response  {#DeprecatedConfigurator_SuggestAccessPointMacAddress_Response data-text="DeprecatedConfigurator_SuggestAccessPointMacAddress_Response"}
-*Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl;l=24)*
+*Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl;l=25)*
 
 &lt;EMPTY&gt;
 
@@ -59,7 +59,7 @@ new soft access point interfaces and notifies when the request is complete.</p>
 ### SuggestMacAddressError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SuggestMacAddressError data-text="SuggestMacAddressError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl;l=11)*
+*Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl;l=12)*
 <p>Represents error statuses returned by
 <a class='link' href='../fuchsia.wlan.product.deprecatedconfiguration/'>fuchsia.wlan.product.deprecatedconfiguration</a>/<a class='link' href='../fuchsia.wlan.product.deprecatedconfiguration/#DeprecatedConfigurator.SuggestAccessPointMacAddress'>DeprecatedConfigurator.SuggestAccessPointMacAddress</a></p>
 
@@ -82,7 +82,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### DeprecatedConfigurator_SuggestAccessPointMacAddress_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DeprecatedConfigurator_SuggestAccessPointMacAddress_Result data-text="DeprecatedConfigurator_SuggestAccessPointMacAddress_Result"}
-*Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl;l=24)*
+*Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl;l=25)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DeprecatedConfigurator_SuggestAccessPointMacAddress_Result.response">

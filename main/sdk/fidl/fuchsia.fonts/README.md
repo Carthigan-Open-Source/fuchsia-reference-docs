@@ -39,7 +39,7 @@
 &lt;EMPTY&gt;
 
 ## Provider {#Provider}
-*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=113)*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=114)*
 <p>Provider of digital font files and metadata.</p>
 <p>TODO(https://fxbug.dev/42170326): Remove deprecated methods and move to provider.fidl.</p>
 
@@ -208,7 +208,7 @@ A client can register as many listeners as it wishes.</p>
 ## **STRUCTS**
 
 ### FamilyInfo  {#FamilyInfo data-text="FamilyInfo"}
-*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=98)*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=99)*
 <p>Deprecated. See <code>FontFamilyInfo</code>.</p>
 <p>Information about font family that can be requested using GetFamilyInfo().</p>
 
@@ -256,7 +256,7 @@ will FamilyInfo.name = &quot;Robot Slab&quot;.</p>
 </table>
 
 ### Request  {#Request data-text="Request"}
-*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=32)*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=33)*
 <p>Deprecated. See <code>FaceRequest</code>.</p>
 
 <table>
@@ -346,7 +346,7 @@ family.</p>
 </table>
 
 ### Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Response data-text="Response"}
-*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=74)*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=75)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -382,7 +382,7 @@ than one font per file, e.g. TTC (TrueType Collection).</p>
 </table>
 
 ### Style  {#Style data-text="Style"}
-*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=89)*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=90)*
 <p>Deprecated.
 See <code>Style2</code>.</p>
 
@@ -420,7 +420,7 @@ See <code>Style2</code>.</p>
 ### CacheMissPolicy [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CacheMissPolicy data-text="CacheMissPolicy"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=50)*
+*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=52)*
 <p>Options for what the font server should do if the client requests a typeface that is not yet
 cached.</p>
 
@@ -458,7 +458,7 @@ downloaded asynchronously to be available for future requests.</p>
 ### FallbackGroup [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FallbackGroup data-text="FallbackGroup"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=11)*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=12)*
 <p>Deprecated. See <code>GenericFontFamily</code>.</p>
 
 <table>
@@ -498,7 +498,7 @@ Type: <code>uint32</code>
 ### GenericFontFamily [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GenericFontFamily data-text="GenericFontFamily"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.fonts/styles.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/styles.fidl;l=90)*
+*Defined in [fuchsia.fonts/styles.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/styles.fidl;l=93)*
 <p>Generic groups of font families that can serve as fallbacks for a specific family.</p>
 <p>Every font family belongs to some <em>generic</em> font family (see examples below).</p>
 <p>If an exact requested family is unavailable but a fallback group is specified in the request,
@@ -582,7 +582,7 @@ Government documents.</p>
 ### Slant [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Slant data-text="Slant"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.fonts/styles.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/styles.fidl;l=20)*
+*Defined in [fuchsia.fonts/styles.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/styles.fidl;l=21)*
 <p>The type of slant of a type face.</p>
 
 <table>
@@ -611,7 +611,7 @@ rather than a custom-designed variant.</p>
 ### Width [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Width data-text="Width"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.fonts/styles.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/styles.fidl;l=33)*
+*Defined in [fuchsia.fonts/styles.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/styles.fidl;l=35)*
 <p>Horizontal width class of the glyphs.</p>
 <p>See https://docs.microsoft.com/en-us/typography/opentype/spec/os2#uswidthclass.</p>
 
@@ -679,7 +679,7 @@ Type: <code>uint32</code>
 ### FontFamilyInfo  {#FontFamilyInfo data-text="FontFamilyInfo"}
 
 
-*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=167)*
+*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=169)*
 <p>Information about a font family that can be requested using <code>Provider.GetFontFamilyInfo()</code>.</p>
 <p>If a matching font family is not found, the table will be empty.</p>
 
@@ -722,7 +722,7 @@ re-requesting fonts and re-rendering any displayed text.</p>
 ### Style2  {#Style2 data-text="Style2"}
 
 
-*Defined in [fuchsia.fonts/styles.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/styles.fidl;l=64)*
+*Defined in [fuchsia.fonts/styles.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/styles.fidl;l=66)*
 <p>Style properties that can be used when requesting or describing a type face.</p>
 
 <table>
@@ -764,7 +764,7 @@ https://docs.microsoft.com/en-us/typography/opentype/spec/os2#usweightclass</p>
 ### TypefaceQuery  {#TypefaceQuery data-text="TypefaceQuery"}
 
 
-*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=94)*
+*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=96)*
 <p>Parameters for looking up a typeface.</p>
 
 <table>
@@ -856,7 +856,7 @@ TrueType/OpenType <code>name</code> table.</p>
 ### TypefaceRequest  {#TypefaceRequest data-text="TypefaceRequest"}
 
 
-*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=74)*
+*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=76)*
 <p>Parameters for requesting a typeface.</p>
 
 <table>
@@ -899,7 +899,7 @@ cache by calling <a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a c
 ### TypefaceResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TypefaceResponse data-text="TypefaceResponse"}
 
 
-*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=148)*
+*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=150)*
 <p>Response to a TypefaceRequest. Contains the digital font file and metadata corresponding to a
 returned typeface. Clients are expected to cache the results if they plan to reuse them.</p>
 <p>If a matching typeface cannot be found, the table will be empty.</p>
@@ -947,7 +947,7 @@ contain more than one typeface per file, e.g. TTC (TrueType Collection).</p>
 ### TypefaceRequestFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TypefaceRequestFlags data-text="TypefaceRequestFlags"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=37)*
+*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=38)*
 <p>Boolean flags for <code>TypefaceRequest</code>.</p>
 
 <table>
@@ -975,12 +975,12 @@ requested &quot;semi-bold&quot; weight, or &quot;oblique&quot; for a requested &
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="DEFAULT_SLANT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/styles.fidl;l=58">DEFAULT_SLANT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/styles.fidl;l=60">DEFAULT_SLANT</a></td>
             <td><p>Default slant of a typeface when none is specified.</p>
 </td>
         </tr>
         <tr id="DEFAULT_WEIGHT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/styles.fidl;l=55">DEFAULT_WEIGHT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/styles.fidl;l=57">DEFAULT_WEIGHT</a></td>
                 <td>
                     <code><a class='link' href='#WEIGHT_NORMAL'>WEIGHT_NORMAL</a></code>
                 </td>
@@ -989,7 +989,7 @@ requested &quot;semi-bold&quot; weight, or &quot;oblique&quot; for a requested &
 </td>
         </tr>
         <tr id="DEFAULT_WIDTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/styles.fidl;l=61">DEFAULT_WIDTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/styles.fidl;l=63">DEFAULT_WIDTH</a></td>
             <td><p>Default width of a typeface when none is specified.</p>
 </td>
         </tr>
@@ -1049,7 +1049,7 @@ table specification.</p>
 </td>
         </tr>
         <tr id="REQUEST_FLAG_EXACT_MATCH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=29">REQUEST_FLAG_EXACT_MATCH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=30">REQUEST_FLAG_EXACT_MATCH</a></td>
                 <td>
                     <code>2</code>
                 </td>
@@ -1060,7 +1060,7 @@ matches the requested style exactly.</p>
 </td>
         </tr>
         <tr id="REQUEST_FLAG_NO_FALLBACK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=24">REQUEST_FLAG_NO_FALLBACK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=25">REQUEST_FLAG_NO_FALLBACK</a></td>
                 <td>
                     <code>1</code>
                 </td>

@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## CaseIterator {#CaseIterator}
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=130)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=131)*
 <p>Iterator for listing available test cases.</p>
 
 
@@ -37,7 +37,7 @@
 </table>
 
 ## CaseListener {#CaseListener}
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=99)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=100)*
 <p>Listens to updates from an individual test case run.</p>
 
 
@@ -62,7 +62,7 @@ available.</p>
 
 
 ## RunListener {#RunListener}
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=117)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=118)*
 <p>Listens to updates from test runs.</p>
 
 
@@ -109,7 +109,7 @@ available.</p>
 
 
 ## Suite {#Suite}
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=138)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=139)*
 
 
 ### GetTests {#Suite.GetTests}
@@ -173,7 +173,7 @@ Closing <code>listener</code> marks the end of this call.</p>
 ### Status [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Status data-text="Status"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=41)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=42)*
 <p>Represents success, failure, or other possible conditions following a test invocation.</p>
 
 <table>
@@ -239,7 +239,7 @@ If the member is omitted, the test is assumed to be enabled.</p>
 ### Invocation  {#Invocation data-text="Invocation"}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=59)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=60)*
 <p>Specification of a test to run.</p>
 
 <table>
@@ -270,7 +270,7 @@ back as is by <code>OnTestCaseStarted</code>.</p>
 ### Result  {#Result data-text="Result"}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=93)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=94)*
 <p>Result of invoking a single test case.</p>
 
 <table>
@@ -289,7 +289,7 @@ back as is by <code>OnTestCaseStarted</code>.</p>
 ### RunOptions  {#RunOptions data-text="RunOptions"}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=71)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=72)*
 <p>Optional additional instructions for running test cases.</p>
 
 <table>
@@ -342,7 +342,7 @@ suite.</p>
 ### StdHandles [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StdHandles data-text="StdHandles"}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=108)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=109)*
 <p>Standard out/err handles from test case.</p>
 
 <table>

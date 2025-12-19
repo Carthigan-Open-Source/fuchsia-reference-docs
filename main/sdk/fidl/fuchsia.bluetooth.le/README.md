@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## AdvertisedPeripheral {#AdvertisedPeripheral}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=130)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=132)*
 <p>Protocol that is valid for the duration of advertising. The caller can close
 the protocol to stop advertising. If the system internally stops advertising
 for any reason, the protocol will be closed to communicate this to the
@@ -64,14 +64,14 @@ connection and resume advertising (for flow control).</li>
 &lt;EMPTY&gt;
 
 ## AdvertisingHandle {#AdvertisingHandle}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=124)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=126)*
 <p>Capability that is valid for the duration of advertising. The caller can close the handle to
 stop advertising. If the system internally stops advertising for any reason, the handle will be
 closed to communicate this to the client.</p>
 
 
 ## Central {#Central}
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=99)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=100)*
 
 
 ### Connect {#Central.Connect}
@@ -672,7 +672,7 @@ Returns ZX_ERR_INTERNAL for all other failures.</p>
 </table>
 
 ## ConnectedIsochronousGroup {#ConnectedIsochronousGroup}
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=287)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=289)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
@@ -907,7 +907,7 @@ the connected peer.</p>
 </table>
 
 ## IsochronousStream {#IsochronousStream}
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=199)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=201)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 
 
@@ -1146,7 +1146,7 @@ Only one call may be pending at a time.</p>
 </table>
 
 ## Peripheral {#Peripheral}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=155)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=157)*
 
 
 ### Advertise {#Peripheral.Advertise}
@@ -1345,7 +1345,7 @@ initiated. In this case the <code>handle</code> will be closed.</li>
 </table>
 
 ## PrivilegedPeripheral {#PrivilegedPeripheral}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=246)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=248)*
 <p>Privileged version of the Peripheral protocol.
 This protocol should only be routed to trusted and system components. Using this protocol will
 enable the client to break normal privacy restrictions which could leak information about the
@@ -1551,7 +1551,7 @@ initiated. In this case the <code>handle</code> will be closed.</li>
 </table>
 
 ## ScanResultWatcher {#ScanResultWatcher}
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=83)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=84)*
 <p>Represents an active scan procedure. This protocol remains valid for the
 duration of a scan and can be used to obtain scan results. The client can
 close the protocol to stop scanning. If a scan is stopped by the system, the
@@ -1682,7 +1682,7 @@ These are full URIs (they are encoded/decoded automatically)</p>
 &lt;EMPTY&gt;
 
 ### ConnectedIsochronousGroup_EstablishStreams_Response  {#ConnectedIsochronousGroup_EstablishStreams_Response data-text="ConnectedIsochronousGroup_EstablishStreams_Response"}
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=299)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=301)*
 
 &lt;EMPTY&gt;
 
@@ -1697,12 +1697,12 @@ These are full URIs (they are encoded/decoded automatically)</p>
 &lt;EMPTY&gt;
 
 ### IsochronousStream_SetupDataPath_Response  {#IsochronousStream_SetupDataPath_Response data-text="IsochronousStream_SetupDataPath_Response"}
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=236)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=238)*
 
 &lt;EMPTY&gt;
 
 ### IsochronousStream_Write_Response  {#IsochronousStream_Write_Response data-text="IsochronousStream_Write_Response"}
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=268)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=270)*
 
 &lt;EMPTY&gt;
 
@@ -1776,12 +1776,12 @@ These are full URIs (they are encoded/decoded automatically)</p>
 &lt;EMPTY&gt;
 
 ### Peripheral_Advertise_Response  {#Peripheral_Advertise_Response data-text="Peripheral_Advertise_Response"}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=191)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=193)*
 
 &lt;EMPTY&gt;
 
 ### Peripheral_StartAdvertising_Response  {#Peripheral_StartAdvertising_Response data-text="Peripheral_StartAdvertising_Response"}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=217)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=219)*
 
 &lt;EMPTY&gt;
 
@@ -1959,7 +1959,7 @@ loss calculation;</li>
 ### AdvertisingModeHint [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AdvertisingModeHint data-text="AdvertisingModeHint"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=35)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=37)*
 <p>A client can indicate the transmission rate of advertising packets by specifying a mode. The
 mode provides a hint to the system when configuring the controller with advertising interval and
 window parameters.</p>
@@ -1996,7 +1996,7 @@ on the coded PHY.</p>
 ### CentralError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CentralError data-text="CentralError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=9)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=10)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -2029,7 +2029,7 @@ Type: <code>uint32</code>
 ### CigFramingOptions [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CigFramingOptions data-text="CigFramingOptions"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=91)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=93)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
@@ -2049,7 +2049,7 @@ Type: <code>uint32</code>
 ### CigPacking [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CigPacking data-text="CigPacking"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=97)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=99)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
@@ -2069,7 +2069,7 @@ Type: <code>uint32</code>
 ### CreateCigError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CreateCigError data-text="CreateCigError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=170)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=172)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
@@ -2099,7 +2099,7 @@ for one or more CISes are invalid.</p>
 ### EstablishStreamsError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EstablishStreamsError data-text="EstablishStreamsError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=184)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=186)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
@@ -2133,7 +2133,7 @@ Type: <code>uint32</code>
 ### IsoPacketStatusFlag [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#IsoPacketStatusFlag data-text="IsoPacketStatusFlag"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=78)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=79)*
 <p>Flags indicating validity of data received from an isochronous channel.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 
@@ -2229,7 +2229,7 @@ Type: <code>uint32</code>
 ### PeripheralError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PeripheralError data-text="PeripheralError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=7)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=8)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -2460,7 +2460,7 @@ long and no more than 32 characters.</p>
 ### AdvertisingParameters  {#AdvertisingParameters data-text="AdvertisingParameters"}
 
 
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=69)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=71)*
 <p>Represents the parameters for configuring advertisements.</p>
 
 <table>
@@ -2555,7 +2555,7 @@ is enabled in the system.</p>
 ### BroadcastIsochronousGroupInfo  {#BroadcastIsochronousGroupInfo data-text="BroadcastIsochronousGroupInfo"}
 
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=275)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=277)*
 <p>The &quot;BIGInfo&quot; parameters describing an LE Audio Broadcast Isochronous Group (BIG).
 Missing fields to be added as part of fxbug.dev/429213165.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
@@ -2631,7 +2631,7 @@ Missing fields to be added as part of fxbug.dev/429213165.</p>
 ### CentralCreateConnectedIsochronousGroupRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CentralCreateConnectedIsochronousGroupRequest data-text="CentralCreateConnectedIsochronousGroupRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=193)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=194)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2667,7 +2667,7 @@ Missing fields to be added as part of fxbug.dev/429213165.</p>
 ### CentralSyncToPeriodicAdvertisingRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CentralSyncToPeriodicAdvertisingRequest data-text="CentralSyncToPeriodicAdvertisingRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=167)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=168)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2717,7 +2717,7 @@ Required.</p>
 ### Central_CreateConnectedIsochronousGroup_Response  {#Central_CreateConnectedIsochronousGroup_Response data-text="Central_CreateConnectedIsochronousGroup_Response"}
 
 
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=200)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=201)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2781,7 +2781,7 @@ range of PSM values.</p>
 ### CigParameters  {#CigParameters data-text="CigParameters"}
 
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=103)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=105)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
@@ -2931,7 +2931,7 @@ Peripheral to the Central.</p>
 ### CisParameters  {#CisParameters data-text="CisParameters"}
 
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=159)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=161)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
@@ -2961,7 +2961,7 @@ Required.</p>
 ### CisRequestedParameters [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CisRequestedParameters data-text="CisRequestedParameters"}
 
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=135)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=137)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
@@ -3123,7 +3123,7 @@ Always provided on success.</p>
 ### ConnectedIsochronousGroupEstablishStreamsRequest  {#ConnectedIsochronousGroupEstablishStreamsRequest data-text="ConnectedIsochronousGroupEstablishStreamsRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=296)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=298)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3307,7 +3307,7 @@ Default: 0</p>
 ### Extended  {#Extended data-text="Extended"}
 
 
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=65)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=67)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3316,7 +3316,7 @@ Default: 0</p>
 ### Filter  {#Filter data-text="Filter"}
 
 
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=25)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=26)*
 <p>Filter parameters for use during a scan. A discovered peer only matches the
 filter if it satisfies all of the present filter parameters.</p>
 
@@ -3412,7 +3412,7 @@ provide a service we want to use.</p>
 ### IsochronousStreamOnEstablishedRequest  {#IsochronousStreamOnEstablishedRequest data-text="IsochronousStreamOnEstablishedRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=202)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=204)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3440,7 +3440,7 @@ but was unable to establish the stream.</p>
 ### IsochronousStreamSetupDataPathRequest  {#IsochronousStreamSetupDataPathRequest data-text="IsochronousStreamSetupDataPathRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=223)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=225)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3480,7 +3480,7 @@ Required.</p>
 ### IsochronousStreamWriteRequest  {#IsochronousStreamWriteRequest data-text="IsochronousStreamWriteRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=265)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=267)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3498,7 +3498,7 @@ Required.</p>
 ### IsochronousStream_Read_Response  {#IsochronousStream_Read_Response data-text="IsochronousStream_Read_Response"}
 
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=243)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=245)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3547,7 +3547,7 @@ Optional.</p>
 ### Legacy  {#Legacy data-text="Legacy"}
 
 
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=54)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=56)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3938,7 +3938,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/uri-scheme-name-string
 ### ScanOptions  {#ScanOptions data-text="ScanOptions"}
 
 
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=70)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=71)*
 <p>Parameters used during a scan.</p>
 
 <table>
@@ -3961,7 +3961,7 @@ reported can specify an empty filter.</p>
 ## **UNIONS**
 
 ### AdvertisingProcedure [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AdvertisingProcedure data-text="AdvertisingProcedure"}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=51)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=53)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -3994,7 +3994,7 @@ and not supported.</p>
 </table>
 
 ### Central_CreateConnectedIsochronousGroup_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Central_CreateConnectedIsochronousGroup_Result data-text="Central_CreateConnectedIsochronousGroup_Result"}
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=200)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=201)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Central_CreateConnectedIsochronousGroup_Result.response">
@@ -4082,7 +4082,7 @@ and not supported.</p>
 </table>
 
 ### ConnectedIsochronousGroup_EstablishStreams_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConnectedIsochronousGroup_EstablishStreams_Result data-text="ConnectedIsochronousGroup_EstablishStreams_Result"}
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=299)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=301)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ConnectedIsochronousGroup_EstablishStreams_Result.response">
@@ -4156,7 +4156,7 @@ and not supported.</p>
 </table>
 
 ### IsochronousStream_Read_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#IsochronousStream_Read_Result data-text="IsochronousStream_Read_Result"}
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=243)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=245)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="IsochronousStream_Read_Result.response">
@@ -4178,7 +4178,7 @@ and not supported.</p>
 </table>
 
 ### IsochronousStream_SetupDataPath_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#IsochronousStream_SetupDataPath_Result data-text="IsochronousStream_SetupDataPath_Result"}
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=236)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=238)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="IsochronousStream_SetupDataPath_Result.response">
@@ -4208,7 +4208,7 @@ and not supported.</p>
 </table>
 
 ### IsochronousStream_Write_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#IsochronousStream_Write_Result data-text="IsochronousStream_Write_Result"}
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=268)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=270)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="IsochronousStream_Write_Result.response">
@@ -4290,7 +4290,7 @@ and not supported.</p>
 </table>
 
 ### Peripheral_Advertise_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Peripheral_Advertise_Result data-text="Peripheral_Advertise_Result"}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=191)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=193)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Peripheral_Advertise_Result.response">
@@ -4312,7 +4312,7 @@ and not supported.</p>
 </table>
 
 ### Peripheral_StartAdvertising_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Peripheral_StartAdvertising_Result data-text="Peripheral_StartAdvertising_Result"}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=217)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=219)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Peripheral_StartAdvertising_Result.response">

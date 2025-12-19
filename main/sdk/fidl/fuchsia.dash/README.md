@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=73)*
+*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=75)*
 
 
 ### ExploreComponentOverPty {#Launcher.ExploreComponentOverPty}
@@ -277,22 +277,22 @@ the socket.</p>
 ## **STRUCTS**
 
 ### Launcher_ExploreComponentOverPty_Response  {#Launcher_ExploreComponentOverPty_Response data-text="Launcher_ExploreComponentOverPty_Response"}
-*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=88)*
+*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=90)*
 
 &lt;EMPTY&gt;
 
 ### Launcher_ExploreComponentOverSocket_Response  {#Launcher_ExploreComponentOverSocket_Response data-text="Launcher_ExploreComponentOverSocket_Response"}
-*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=107)*
+*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=109)*
 
 &lt;EMPTY&gt;
 
 ### Launcher_ExplorePackageOverSocket2_Response  {#Launcher_ExplorePackageOverSocket2_Response data-text="Launcher_ExplorePackageOverSocket2_Response"}
-*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=174)*
+*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=176)*
 
 &lt;EMPTY&gt;
 
 ### Launcher_ExplorePackageOverSocket_Response  {#Launcher_ExplorePackageOverSocket_Response data-text="Launcher_ExplorePackageOverSocket_Response"}
-*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=140)*
+*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=142)*
 
 &lt;EMPTY&gt;
 
@@ -302,7 +302,7 @@ the socket.</p>
 ### DashNamespaceLayout [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DashNamespaceLayout data-text="DashNamespaceLayout"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=51)*
+*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=53)*
 <p>The namespace layout to create for the dash process.</p>
 
 <table>
@@ -328,7 +328,7 @@ more compatible than nesting for running Fuchsia ELF binaries in the shell.</p>
 ### FuchsiaPkgResolver [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FuchsiaPkgResolver data-text="FuchsiaPkgResolver"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=64)*
+*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=66)*
 <p>The package resolvers available for resolving package URLs with the <code>fuchsia-pkg</code> scheme.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
@@ -352,7 +352,7 @@ repositories.</p>
 ### LauncherError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LauncherError data-text="LauncherError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=15)*
+*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=16)*
 <p>Standard errors for the Launcher protocol</p>
 
 <table>
@@ -460,7 +460,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Launcher_ExploreComponentOverPty_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Launcher_ExploreComponentOverPty_Result data-text="Launcher_ExploreComponentOverPty_Result"}
-*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=88)*
+*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=90)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Launcher_ExploreComponentOverPty_Result.response">
@@ -482,7 +482,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Launcher_ExploreComponentOverSocket_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Launcher_ExploreComponentOverSocket_Result data-text="Launcher_ExploreComponentOverSocket_Result"}
-*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=107)*
+*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=109)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Launcher_ExploreComponentOverSocket_Result.response">
@@ -504,7 +504,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Launcher_ExplorePackageOverSocket2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Launcher_ExplorePackageOverSocket2_Result data-text="Launcher_ExplorePackageOverSocket2_Result"}
-*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=174)*
+*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=176)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Launcher_ExplorePackageOverSocket2_Result.response">
@@ -526,7 +526,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Launcher_ExplorePackageOverSocket_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Launcher_ExplorePackageOverSocket_Result data-text="Launcher_ExplorePackageOverSocket_Result"}
-*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=140)*
+*Defined in [fuchsia.dash/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.dash/launcher.fidl;l=142)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Launcher_ExplorePackageOverSocket_Result.response">

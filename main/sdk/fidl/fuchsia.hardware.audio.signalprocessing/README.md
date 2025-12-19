@@ -662,7 +662,7 @@ Type: <code>uint8</code>
 ### GainType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GainType data-text="GainType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/gain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/gain.fidl;l=19)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/gain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/gain.fidl;l=20)*
 <p>Gain type of representation.</p>
 
 <table>
@@ -684,7 +684,7 @@ Type: <code>uint8</code>
 ### LevelType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LevelType data-text="LevelType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=11)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=12)*
 <p>Level type.</p>
 
 <table>
@@ -728,7 +728,7 @@ Type: <code>uint32</code>
 ### ThresholdType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ThresholdType data-text="ThresholdType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=20)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=22)*
 <p>Threshold type.</p>
 
 <table>
@@ -808,7 +808,7 @@ for minimum lead time (during playback) and minimum capture delay (during captur
 ### Dynamics  {#Dynamics data-text="Dynamics"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=71)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=73)*
 <p>Parameters for an <code>Element</code> with <code>type</code> equal to <code>DYNAMICS</code>.</p>
 
 <table>
@@ -842,7 +842,7 @@ this processing element.</p>
 ### DynamicsBand  {#DynamicsBand data-text="DynamicsBand"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=29)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=31)*
 <p>Parameters for a <code>Dynamics</code> element band.</p>
 
 <table>
@@ -864,7 +864,7 @@ protocol is closed.</p>
 ### DynamicsBandState  {#DynamicsBandState data-text="DynamicsBandState"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=90)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=92)*
 <p>State for a single band within an <code>Element</code> with <code>type</code> equal to <code>DYNAMICS</code>.
 <code>WatchElementState</code> may return control band fields, even if the values cannot be changed by the
 client (i.e. the bits are not set in <code>supported_controls</code>).</p>
@@ -1051,7 +1051,7 @@ in <code>supported_controls</code>.</p>
 ### DynamicsElementState  {#DynamicsElementState data-text="DynamicsElementState"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=200)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=202)*
 <p>State for an <code>Element</code> with <code>type</code> equal to <code>DYNAMICS</code>.</p>
 
 <table>
@@ -1499,7 +1499,7 @@ The bands controlled by <code>band_states</code> are determined by each <code>ba
 ### Gain  {#Gain data-text="Gain"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/gain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/gain.fidl;l=28)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/gain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/gain.fidl;l=29)*
 <p>Parameters for an <code>Element</code> with <code>type</code> equal to <code>GAIN</code>.</p>
 
 <table>
@@ -1562,7 +1562,7 @@ The actual gain set may be queried by the client with a <code>WatchElementState<
 ### GainElementState  {#GainElementState data-text="GainElementState"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/gain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/gain.fidl;l=59)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/gain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/gain.fidl;l=60)*
 <p>State for an <code>Element</code> with <code>type</code> equal to <code>GAIN</code>.</p>
 
 <table>
@@ -2011,7 +2011,7 @@ union. This type-specific variant must match the <code>ElementType</code> entry 
 ### DynamicsSupportedControls [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DynamicsSupportedControls data-text="DynamicsSupportedControls"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=41)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=43)*
 <p>Supported controls for <code>Dynamics</code>.
 If included, each bit representing a parameter of the dynamics processing bands can be changed
 with <code>SetElementState</code>.</p>

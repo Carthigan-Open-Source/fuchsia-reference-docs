@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Listener {#Listener}
-*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=38)*
+*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=39)*
 <p>An interface to listen for accessibility gestures.</p>
 <p>Accessibility services offer a set of gestures defined in Type above, which
 can be targeted by a system UI.
@@ -69,7 +69,7 @@ necessary to describe the result of the action.</p>
 </table>
 
 ## ListenerRegistry {#ListenerRegistry}
-*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=57)*
+*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=58)*
 <p>An interface for registering a listener of accessibility gestures.</p>
 
 
@@ -109,7 +109,7 @@ epitaph.</p>
 ### Type [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Type data-text="Type"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=14)*
+*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=15)*
 <p>Gestures types that accessibility offers to a UI component for listening.</p>
 
 <table>

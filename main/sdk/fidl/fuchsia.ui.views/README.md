@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Focuser {#Focuser}
-*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=19)*
+*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=20)*
 <p>A method of programmatically transferring View focus.</p>
 <p>The protocol client has implicit access to a requestor ViewRef, which is
 used as the basis for request authority.</p>
@@ -209,7 +209,7 @@ returns. Non-compliance results in channel closure.</p>
 </table>
 
 ## ViewRefInstalled {#ViewRefInstalled}
-*Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=24)*
+*Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=25)*
 <p>A method of enabling ViewRef holders to determine if a ViewRef has been
 &quot;installed&quot; in the view tree: the time it is first connected, transitively,
 to the root view.  Typically, after installation, view focus may be
@@ -271,12 +271,12 @@ the ViewRef is valid.</p>
 ## **STRUCTS**
 
 ### Focuser_RequestFocus_Response  {#Focuser_RequestFocus_Response data-text="Focuser_RequestFocus_Response"}
-*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=41)*
+*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=42)*
 
 &lt;EMPTY&gt;
 
 ### Focuser_SetAutoFocus_Response  {#Focuser_SetAutoFocus_Response data-text="Focuser_SetAutoFocus_Response"}
-*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=75)*
+*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=76)*
 
 &lt;EMPTY&gt;
 
@@ -417,7 +417,7 @@ is not created.</p>
 </table>
 
 ### ViewRefInstalled_Watch_Response  {#ViewRefInstalled_Watch_Response data-text="ViewRefInstalled_Watch_Response"}
-*Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=42)*
+*Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=43)*
 
 &lt;EMPTY&gt;
 
@@ -468,7 +468,7 @@ used as an unclonable object with peer.</p>
 ### AutoFocusError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AutoFocusError data-text="AutoFocusError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=13)*
+*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=14)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
 <table>
@@ -478,7 +478,7 @@ Type: <code>uint32</code>
 ### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=7)*
+*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=8)*
 <p>Problematic situations that occur on Focuser.RequestFocus.</p>
 
 <table>
@@ -494,7 +494,7 @@ Type: <code>uint32</code>
 ### ViewRefInstalledError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ViewRefInstalledError data-text="ViewRefInstalledError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=7)*
+*Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=8)*
 <p>A collection of error codes related to |ViewRefInstalled|.</p>
 
 <table>
@@ -533,7 +533,7 @@ Type: <code>uint32</code>
 ### FocuserSetAutoFocusRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FocuserSetAutoFocusRequest data-text="FocuserSetAutoFocusRequest"}
 
 
-*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=73)*
+*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=74)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -567,7 +567,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Focuser_RequestFocus_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Focuser_RequestFocus_Result data-text="Focuser_RequestFocus_Result"}
-*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=41)*
+*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=42)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Focuser_RequestFocus_Result.response">
@@ -589,7 +589,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Focuser_SetAutoFocus_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Focuser_SetAutoFocus_Result data-text="Focuser_SetAutoFocus_Result"}
-*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=75)*
+*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=76)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Focuser_SetAutoFocus_Result.response">
@@ -611,7 +611,7 @@ Type: <code>uint32</code>
 </table>
 
 ### ViewRefInstalled_Watch_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ViewRefInstalled_Watch_Result data-text="ViewRefInstalled_Watch_Result"}
-*Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=42)*
+*Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=43)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ViewRefInstalled_Watch_Result.response">

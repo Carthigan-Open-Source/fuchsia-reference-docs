@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.power.profile/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.profile/profile.fidl;l=25)*
+*Defined in [fuchsia.power.profile/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.profile/profile.fidl;l=26)*
 <p>Protocol for observing changes to the system power profile.</p>
 
 
@@ -48,7 +48,7 @@ errors are considered fatal and will result in the channel being closed.</p>
 ### Profile [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Profile data-text="Profile"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power.profile/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.profile/profile.fidl;l=8)*
+*Defined in [fuchsia.power.profile/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.profile/profile.fidl;l=9)*
 <p>System power profiles that may be returned by [Watcher.Watch].</p>
 
 <table>

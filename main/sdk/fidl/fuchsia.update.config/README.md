@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## OptOut {#OptOut}
-*Defined in [fuchsia.update.config/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.config/config.fidl;l=28)*
+*Defined in [fuchsia.update.config/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.config/config.fidl;l=29)*
 <p>The state of the update system's opt-out functionality.</p>
 
 
@@ -40,7 +40,7 @@
 </table>
 
 ## OptOutAdmin {#OptOutAdmin}
-*Defined in [fuchsia.update.config/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.config/config.fidl;l=40)*
+*Defined in [fuchsia.update.config/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.config/config.fidl;l=41)*
 <p>Management for the state of the update system's opt-out functionality.</p>
 
 
@@ -85,7 +85,7 @@
 ## **STRUCTS**
 
 ### OptOutAdmin_Set_Response  {#OptOutAdmin_Set_Response data-text="OptOutAdmin_Set_Response"}
-*Defined in [fuchsia.update.config/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.config/config.fidl;l=49)*
+*Defined in [fuchsia.update.config/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.config/config.fidl;l=50)*
 
 &lt;EMPTY&gt;
 
@@ -95,7 +95,7 @@
 ### OptOutAdminError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OptOutAdminError data-text="OptOutAdminError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update.config/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.config/config.fidl;l=18)*
+*Defined in [fuchsia.update.config/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.config/config.fidl;l=19)*
 <p>An error encountered while administering the user's opt-out preference.</p>
 
 <table>
@@ -113,7 +113,7 @@ except to try again later.</p>
 ### OptOutPreference [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OptOutPreference data-text="OptOutPreference"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update.config/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.config/config.fidl;l=8)*
+*Defined in [fuchsia.update.config/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.config/config.fidl;l=9)*
 <p>User specified preference for automatic updates.</p>
 
 <table>
@@ -137,7 +137,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### OptOutAdmin_Set_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#OptOutAdmin_Set_Result data-text="OptOutAdmin_Set_Result"}
-*Defined in [fuchsia.update.config/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.config/config.fidl;l=49)*
+*Defined in [fuchsia.update.config/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.config/config.fidl;l=50)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="OptOutAdmin_Set_Result.response">

@@ -19,7 +19,7 @@ completed it might be deleted before then.</p>
 ## **PROTOCOLS**
 
 ## Control {#Control}
-*Defined in [fuchsia.net.stackmigrationdeprecated/stackmigrationdeprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stackmigrationdeprecated/stackmigrationdeprecated.fidl;l=38)*
+*Defined in [fuchsia.net.stackmigrationdeprecated/stackmigrationdeprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stackmigrationdeprecated/stackmigrationdeprecated.fidl;l=39)*
 <p>Provides access to controlling netstack migration configuration.</p>
 
 
@@ -82,7 +82,7 @@ version preference is cleared.</li>
 &lt;EMPTY&gt;
 
 ## State {#State}
-*Defined in [fuchsia.net.stackmigrationdeprecated/stackmigrationdeprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stackmigrationdeprecated/stackmigrationdeprecated.fidl;l=66)*
+*Defined in [fuchsia.net.stackmigrationdeprecated/stackmigrationdeprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stackmigrationdeprecated/stackmigrationdeprecated.fidl;l=67)*
 <p>Provides access to reading netstack migration configuration.</p>
 
 
@@ -116,7 +116,7 @@ version preference is cleared.</li>
 ## **STRUCTS**
 
 ### InEffectVersion  {#InEffectVersion data-text="InEffectVersion"}
-*Defined in [fuchsia.net.stackmigrationdeprecated/stackmigrationdeprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stackmigrationdeprecated/stackmigrationdeprecated.fidl;l=71)*
+*Defined in [fuchsia.net.stackmigrationdeprecated/stackmigrationdeprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stackmigrationdeprecated/stackmigrationdeprecated.fidl;l=72)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -157,7 +157,7 @@ configuration through <a class='link' href='#Control.SetUserNetstackVersion'>Con
 </table>
 
 ### VersionSetting  {#VersionSetting data-text="VersionSetting"}
-*Defined in [fuchsia.net.stackmigrationdeprecated/stackmigrationdeprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stackmigrationdeprecated/stackmigrationdeprecated.fidl;l=32)*
+*Defined in [fuchsia.net.stackmigrationdeprecated/stackmigrationdeprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stackmigrationdeprecated/stackmigrationdeprecated.fidl;l=33)*
 <p>A wrapper type around <a class='link' href='#NetstackVersion'>NetstackVersion</a> providing optionality for
 <a class='link' href='#Control'>Control</a> methods.</p>
 
@@ -179,7 +179,7 @@ configuration through <a class='link' href='#Control.SetUserNetstackVersion'>Con
 ### NetstackVersion [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NetstackVersion data-text="NetstackVersion"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.stackmigrationdeprecated/stackmigrationdeprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stackmigrationdeprecated/stackmigrationdeprecated.fidl;l=24)*
+*Defined in [fuchsia.net.stackmigrationdeprecated/stackmigrationdeprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stackmigrationdeprecated/stackmigrationdeprecated.fidl;l=25)*
 <p>Known Network Stack versions.</p>
 
 <table>

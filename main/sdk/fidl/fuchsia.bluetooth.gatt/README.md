@@ -939,7 +939,7 @@ that can be used to unregister the service.</p>
 ## **STRUCTS**
 
 ### AttributePermissions  {#AttributePermissions data-text="AttributePermissions"}
-*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=70)*
+*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=72)*
 <p>Specifies the access permissions for a specific attribute value.</p>
 
 <table>
@@ -984,7 +984,7 @@ must be left as null.</p>
 </table>
 
 ### Characteristic  {#Characteristic data-text="Characteristic"}
-*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=125)*
+*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=127)*
 <p>Represents a local or remote GATT characteristic.</p>
 
 <table>
@@ -1042,7 +1042,7 @@ discovered via read and write requests.</p>
 </table>
 
 ### Descriptor  {#Descriptor data-text="Descriptor"}
-*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=149)*
+*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=151)*
 <p>Represents a local or remote GATT characteristic descriptor.</p>
 
 <table>
@@ -1097,7 +1097,7 @@ discovered via read and write requests.</p>
 </table>
 
 ### SecurityRequirements  {#SecurityRequirements data-text="SecurityRequirements"}
-*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=56)*
+*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=58)*
 <p>Represents encryption, authentication, and authorization permissions that can
 be assigned to a specific access permission.</p>
 
@@ -1135,7 +1135,7 @@ attribute.</p>
 </table>
 
 ### ServiceInfo  {#ServiceInfo data-text="ServiceInfo"}
-*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=105)*
+*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=107)*
 <p>Represents a local or remote GATT service.</p>
 
 <table>
@@ -1195,7 +1195,7 @@ in the canonical 8-4-4-4-12 format.</p>
 ### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=27)*
+*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=29)*
 <p>Errors that are returned by bluetooth.gatt methods.</p>
 
 <table>
@@ -1254,7 +1254,7 @@ reading attributes individually.</p>
 ### ErrorCode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ErrorCode data-text="ErrorCode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=10)*
+*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=11)*
 <p>Codes that can be returned in the <code>protocol_error_code</code> field of a
 bluetooth.Error.</p>
 
@@ -1291,7 +1291,7 @@ length allowed for the destionation characteristic or descriptor.</p>
 ### ReliableMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ReliableMode data-text="ReliableMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=170)*
+*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=173)*
 <p>Represents the reliability mode during long and prepared write operations.</p>
 <p>If enabled, every value blob is verified against an echo response from the server.
 The procedure is aborted if a value blob has not been reliably delivered to the peer.</p>
@@ -1352,7 +1352,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
 ### WriteOptions  {#WriteOptions data-text="WriteOptions"}
 
 
-*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=176)*
+*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=179)*
 <p>Represents the supported options to write a characteristic value to a server.</p>
 
 <table>
@@ -1457,7 +1457,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
             <td></td>
         </tr>
         <tr id="kPropertyAuthenticatedSignedWrites">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=100">kPropertyAuthenticatedSignedWrites</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=102">kPropertyAuthenticatedSignedWrites</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -1465,7 +1465,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
             <td></td>
         </tr>
         <tr id="kPropertyBroadcast">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=94">kPropertyBroadcast</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=96">kPropertyBroadcast</a></td>
                 <td>
                     <code>1</code>
                 </td>
@@ -1475,7 +1475,7 @@ GATT procedures that are allowed for a particular characteristic.</p>
 </td>
         </tr>
         <tr id="kPropertyIndicate">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=99">kPropertyIndicate</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=101">kPropertyIndicate</a></td>
                 <td>
                     <code>32</code>
                 </td>
@@ -1483,7 +1483,7 @@ GATT procedures that are allowed for a particular characteristic.</p>
             <td></td>
         </tr>
         <tr id="kPropertyNotify">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=98">kPropertyNotify</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=100">kPropertyNotify</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -1491,7 +1491,7 @@ GATT procedures that are allowed for a particular characteristic.</p>
             <td></td>
         </tr>
         <tr id="kPropertyRead">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=95">kPropertyRead</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=97">kPropertyRead</a></td>
                 <td>
                     <code>2</code>
                 </td>
@@ -1499,7 +1499,7 @@ GATT procedures that are allowed for a particular characteristic.</p>
             <td></td>
         </tr>
         <tr id="kPropertyReliableWrite">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=101">kPropertyReliableWrite</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=103">kPropertyReliableWrite</a></td>
                 <td>
                     <code>256</code>
                 </td>
@@ -1507,7 +1507,7 @@ GATT procedures that are allowed for a particular characteristic.</p>
             <td></td>
         </tr>
         <tr id="kPropertyWritableAuxiliaries">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=102">kPropertyWritableAuxiliaries</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=104">kPropertyWritableAuxiliaries</a></td>
                 <td>
                     <code>512</code>
                 </td>
@@ -1515,7 +1515,7 @@ GATT procedures that are allowed for a particular characteristic.</p>
             <td></td>
         </tr>
         <tr id="kPropertyWrite">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=97">kPropertyWrite</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=99">kPropertyWrite</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -1523,7 +1523,7 @@ GATT procedures that are allowed for a particular characteristic.</p>
             <td></td>
         </tr>
         <tr id="kPropertyWriteWithoutResponse">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=96">kPropertyWriteWithoutResponse</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/types.fidl;l=98">kPropertyWriteWithoutResponse</a></td>
                 <td>
                     <code>4</code>
                 </td>

@@ -41,7 +41,7 @@ call per connection and then on change after that.</p>
 </table>
 
 ## ProgressRenderer {#ProgressRenderer}
-*Defined in [fuchsia.recovery.ui/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.recovery.ui/progress.fidl;l=18)*
+*Defined in [fuchsia.recovery.ui/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.recovery.ui/progress.fidl;l=19)*
 <p>Protocol to receive progress updates to display a carnelian based progress bar UI.</p>
 
 
@@ -112,7 +112,7 @@ each message in order to continue receiving future messages.</p>
 ### Status [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Status data-text="Status"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.recovery.ui/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.recovery.ui/progress.fidl;l=8)*
+*Defined in [fuchsia.recovery.ui/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.recovery.ui/progress.fidl;l=9)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -171,7 +171,7 @@ clock. This field is left unpopulated if no reset is scheduled.</p>
 ### ProgressRendererRender2Request  {#ProgressRendererRender2Request data-text="ProgressRendererRender2Request"}
 
 
-*Defined in [fuchsia.recovery.ui/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.recovery.ui/progress.fidl;l=37)*
+*Defined in [fuchsia.recovery.ui/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.recovery.ui/progress.fidl;l=38)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
