@@ -31,5 +31,3 @@ toc:
   path: /reference/tools/fx/cmd/remove-update-source.md
 - title: "show-package"
   path: /reference/tools/fx/cmd/show-package.md
-- title: "unarchive-package"
-  path: /reference/tools/fx/cmd/unarchive-package.md

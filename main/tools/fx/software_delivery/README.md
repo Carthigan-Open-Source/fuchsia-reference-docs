@@ -18,4 +18,3 @@ Command | Description
 [publish](../cmd/publish.md) | publish a set of packages
 [remove-update-source](../cmd/remove-update-source.md) | unregister a repository package server as a device's update source
 [show-package](../cmd/show-package.md) | lists package contents
-[unarchive-package](../cmd/unarchive-package.md) | unarchive a Fuchsia package archive in FAR format
