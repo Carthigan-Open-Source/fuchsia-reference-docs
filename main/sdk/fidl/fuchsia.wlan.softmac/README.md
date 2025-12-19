@@ -2301,32 +2301,6 @@ the performance of processing data frames through the wlan-mlme library.</p>
 
 ## **STRUCTS**
 
-### DiscoverySupport  {#DiscoverySupport data-text="DiscoverySupport"}
-*Defined in [fuchsia.wlan.softmac/features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/features.fidl;l=29)*
-<p>Features related to discovery of potential BSSs.
-See IEEE 802.11-2016 11.1.4.2 and 11.1.4.3.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="DiscoverySupport.scan_offload">
-            <td><code>scan_offload</code></td>
-            <td>
-                <code><a class='link' href='#ScanOffloadExtension'>ScanOffloadExtension</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="DiscoverySupport.probe_response_offload">
-            <td><code>probe_response_offload</code></td>
-            <td>
-                <code><a class='link' href='#ProbeResponseOffloadExtension'>ProbeResponseOffloadExtension</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### EthernetRx_Transfer_Response  {#EthernetRx_Transfer_Response data-text="EthernetRx_Transfer_Response"}
 *Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=388)*
 
@@ -2336,54 +2310,6 @@ See IEEE 802.11-2016 11.1.4.2 and 11.1.4.3.</p>
 *Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=418)*
 
 &lt;EMPTY&gt;
-
-### ProbeResponseOffloadExtension  {#ProbeResponseOffloadExtension data-text="ProbeResponseOffloadExtension"}
-*Defined in [fuchsia.wlan.softmac/features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/features.fidl;l=21)*
-<p>Indicates where and how probe responses are to be handled.
-See IEEE 802.11-2016 11.1.4.3.
-This is a discovery extension, expected to be used for softmac only.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="ProbeResponseOffloadExtension.supported">
-            <td><code>supported</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>If true, driver responds to probe requests; otherwise MLME must respond.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ScanOffloadExtension  {#ScanOffloadExtension data-text="ScanOffloadExtension"}
-*Defined in [fuchsia.wlan.softmac/features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/features.fidl;l=10)*
-<p>Indicates where and how scan logic is orchestrated.
-See IEEE 802.11-2016 11.1.4.2 and 11.1.4.3.
-This is a discovery extension, expected to be used for softmac only.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="ScanOffloadExtension.supported">
-            <td><code>supported</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>If true, driver orchestrates scans; otherwise MLME must do so.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="ScanOffloadExtension.scan_cancel_supported">
-            <td><code>scan_cancel_supported</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### WlanRxInfo  {#WlanRxInfo data-text="WlanRxInfo"}
 *Defined in [fuchsia.wlan.softmac/softmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/softmac.fidl;l=187)*
@@ -2763,6 +2689,34 @@ Type: <code>uint8</code>
 
 ## **TABLES**
 
+### DiscoverySupport  {#DiscoverySupport data-text="DiscoverySupport"}
+
+
+*Defined in [fuchsia.wlan.softmac/features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/features.fidl;l=29)*
+<p>Features related to discovery of potential BSSs.
+See IEEE 802.11-2016 11.1.4.2 and 11.1.4.3.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DiscoverySupport.scan_offload">
+<td><h3 id="DiscoverySupport.scan_offload" class="add-link hide-from-toc">1</h3></td>
+            <td><code>scan_offload</code></td>
+            <td>
+                <code><a class='link' href='#ScanOffloadExtension'>ScanOffloadExtension</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DiscoverySupport.probe_response_offload">
+<td><h3 id="DiscoverySupport.probe_response_offload" class="add-link hide-from-toc">2</h3></td>
+            <td><code>probe_response_offload</code></td>
+            <td>
+                <code><a class='link' href='#ProbeResponseOffloadExtension'>ProbeResponseOffloadExtension</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### EthernetRxTransferRequest  {#EthernetRxTransferRequest data-text="EthernetRxTransferRequest"}
 
 
@@ -2832,6 +2786,58 @@ Type: <code>uint8</code>
             <td><code>complete_borrowed_operation</code></td>
             <td>
                 <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### ProbeResponseOffloadExtension  {#ProbeResponseOffloadExtension data-text="ProbeResponseOffloadExtension"}
+
+
+*Defined in [fuchsia.wlan.softmac/features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/features.fidl;l=21)*
+<p>Indicates where and how probe responses are to be handled.
+See IEEE 802.11-2016 11.1.4.3.
+This is a discovery extension, expected to be used for softmac only.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ProbeResponseOffloadExtension.supported">
+<td><h3 id="ProbeResponseOffloadExtension.supported" class="add-link hide-from-toc">1</h3></td>
+            <td><code>supported</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, driver responds to probe requests; otherwise MLME must respond.</p>
+</td>
+        </tr>
+</table>
+
+### ScanOffloadExtension  {#ScanOffloadExtension data-text="ScanOffloadExtension"}
+
+
+*Defined in [fuchsia.wlan.softmac/features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.softmac/features.fidl;l=10)*
+<p>Indicates where and how scan logic is orchestrated.
+See IEEE 802.11-2016 11.1.4.2 and 11.1.4.3.
+This is a discovery extension, expected to be used for softmac only.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ScanOffloadExtension.supported">
+<td><h3 id="ScanOffloadExtension.supported" class="add-link hide-from-toc">1</h3></td>
+            <td><code>supported</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, driver orchestrates scans; otherwise MLME must do so.</p>
+</td>
+        </tr>
+        <tr id="ScanOffloadExtension.scan_cancel_supported">
+<td><h3 id="ScanOffloadExtension.scan_cancel_supported" class="add-link hide-from-toc">2</h3></td>
+            <td><code>scan_cancel_supported</code></td>
+            <td>
+                <code>bool</code>
             </td>
             <td></td>
         </tr>
