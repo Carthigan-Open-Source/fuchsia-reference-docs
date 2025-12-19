@@ -17,6 +17,48 @@ implemented as event pair handles.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
+### CapabilityAssociateHandle {#Capabilities.CapabilityAssociateHandle}
+
+<p>Associates <code>other_handle</code> with the same capability referenced by
+<code>capability_handle</code>.</p>
+<p>Typically if one already has <code>capability_handle</code> the handle can be
+duplicated to make a new handle that references the same object, but
+this doesn't work when someone else has provided a handle that should be
+associated with an existing object.</p>
+
+
+
+#### Request {#Capabilities.CapabilityAssociateHandle_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>capability_handle</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>other_handle</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Capabilities.CapabilityAssociateHandle_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Capabilities_CapabilityAssociateHandle_Result'>Capabilities_CapabilityAssociateHandle_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### ConnectorCreate {#Capabilities.ConnectorCreate}
 
 <p>Creates a reference to a new connector capability. When the connector is
@@ -1946,6 +1988,11 @@ been given to any <code>Connector</code> associated with this <code>Receiver</co
 
 ## **STRUCTS**
 
+### Capabilities_CapabilityAssociateHandle_Response  {#Capabilities_CapabilityAssociateHandle_Response data-text="Capabilities_CapabilityAssociateHandle_Response"}
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=495)*
+
+&lt;EMPTY&gt;
+
 ### Capabilities_ConnectorCreate_Response  {#Capabilities_ConnectorCreate_Response data-text="Capabilities_ConnectorCreate_Response"}
 *Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=228)*
 
@@ -2606,6 +2653,36 @@ component manager.</p>
 
 
 ## **UNIONS**
+
+### Capabilities_CapabilityAssociateHandle_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_CapabilityAssociateHandle_Result data-text="Capabilities_CapabilityAssociateHandle_Result"}
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=495)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Capabilities_CapabilityAssociateHandle_Result.response">
+<td><h3 id="Capabilities_CapabilityAssociateHandle_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Capabilities_CapabilityAssociateHandle_Response'>Capabilities_CapabilityAssociateHandle_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Capabilities_CapabilityAssociateHandle_Result.err">
+<td><h3 id="Capabilities_CapabilityAssociateHandle_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#CapabilitiesError'>CapabilitiesError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Capabilities_CapabilityAssociateHandle_Result.framework_err">
+<td><h3 id="Capabilities_CapabilityAssociateHandle_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### Capabilities_ConnectorCreate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_ConnectorCreate_Result data-text="Capabilities_ConnectorCreate_Result"}
 *Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=228)*
