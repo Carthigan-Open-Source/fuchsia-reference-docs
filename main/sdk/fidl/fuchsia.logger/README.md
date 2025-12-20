@@ -13,33 +13,6 @@
 <p>Interface for LogListenerSafe to register to listen to logs.</p>
 
 
-### DumpLogsSafe {#Log.DumpLogsSafe}
-
-<p>Dumps all cached logs by calling LogMany() followed by Done() on <code>log_listener</code>.
-A null <code>options</code> indicates no filtering is requested.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span></div>
-
-
-
-#### Request {#Log.DumpLogsSafe_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>log_listener</code></td>
-            <td>
-                <code>client_end:<a class='link' href='#LogListenerSafe'>LogListenerSafe</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>options</code></td>
-            <td>
-                <code><a class='link' href='#LogFilterOptions'>LogFilterOptions</a>?</code>
-            </td>
-        </tr>
-</table>
-
-
 ### ListenSafe {#Log.ListenSafe}
 
 <p>Dumps all cached logs by calling LogMany() in batches followed by Log() for each new log
@@ -62,39 +35,6 @@ A null <code>options</code> indicates no filtering is requested.</p>
             <td><code>options</code></td>
             <td>
                 <code><a class='link' href='#LogFilterOptions'>LogFilterOptions</a>?</code>
-            </td>
-        </tr>
-</table>
-
-
-### ListenSafeWithSelectors {#Log.ListenSafeWithSelectors}
-
-<p>Listens to new log entries by calling Log() on <code>log_listener</code>.
-A null <code>options</code> indicates no filtering is requested.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span></div>
-
-
-
-#### Request {#Log.ListenSafeWithSelectors_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>log_listener</code></td>
-            <td>
-                <code>client_end:<a class='link' href='#LogListenerSafe'>LogListenerSafe</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>options</code></td>
-            <td>
-                <code><a class='link' href='#LogFilterOptions'>LogFilterOptions</a>?</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>selectors</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#LogInterestSelector'>LogInterestSelector</a>&gt;:64</code>
             </td>
         </tr>
 </table>

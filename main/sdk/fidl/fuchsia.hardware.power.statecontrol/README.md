@@ -156,39 +156,6 @@ action.</p>
         </tr>
 </table>
 
-### Reboot {#Admin.Reboot}
-
-<p>Asks the device to reboot.</p>
-<p>Replaced by <code>PerformReboot</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-
-
-
-#### Request {#Admin.Reboot_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>reason</code></td>
-            <td>
-                <code><a class='link' href='#RebootReason'>RebootReason</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Admin.Reboot_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#Admin_Reboot_Result'>Admin_Reboot_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### RebootToBootloader {#Admin.RebootToBootloader}
 
 <p>Asks the device to reboot into the bootloader.</p>
@@ -308,39 +275,6 @@ returned. If the device successfully suspends, ZX_OK is returned when the device
         </tr>
 </table>
 
-## RebootMethodsWatcher {#RebootMethodsWatcher}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=263)*
-<p>Allows components to be notified when Reboot related methods are called.
-Watchers will be given 'MAX_REBOOT_WATCHER_RESPONSE_TIME_SECONDS' to return
-before the system power state is changed. The channel will be used once to
-send a notification to the watcher. Once the watcher responds or the timeout
-expires, the channel will be closed by the client of RebootMethodsWatcher.</p>
-<p>Replaced by <code>RebootWatcher</code></p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-
-
-### OnReboot {#RebootMethodsWatcher.OnReboot}
-
-
-
-
-#### Request {#RebootMethodsWatcher.OnReboot_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>reason</code></td>
-            <td>
-                <code><a class='link' href='#RebootReason'>RebootReason</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#RebootMethodsWatcher.OnReboot_Response}
-
-&lt;EMPTY&gt;
-
 ## RebootMethodsWatcherRegister {#RebootMethodsWatcherRegister}
 *Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=166)*
 <p>Allows components to register a callback that will be executed when a Reboot
@@ -348,30 +282,6 @@ method is called. The main purpose of this protocol is to be able to track
 reboot reasons. Consider relying on Component Framework's orderly shutdown
 if you're looking at using this protocol.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 29</span></div>
-
-
-### Register {#RebootMethodsWatcherRegister.Register}
-
-<p>Register a watcher to be notified when a Reboot method is called. The
-Register channel will be used at most once to notify the watcher of an
-impending reboot and allow it the chance to respond.</p>
-<p>Watchers can unregister by closing the underlying channel.</p>
-<p>Replaced by <code>RegisterWatcher</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-
-
-
-#### Request {#RebootMethodsWatcherRegister.Register_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>watcher</code></td>
-            <td>
-                <code>client_end:<a class='link' href='#RebootMethodsWatcher'>RebootMethodsWatcher</a></code>
-            </td>
-        </tr>
-</table>
 
 
 ### RegisterWatcher {#RebootMethodsWatcherRegister.RegisterWatcher}
@@ -405,41 +315,6 @@ watcher of an impending reboot and allow it the chance to respond.</p>
 
 
 #### Response {#RebootMethodsWatcherRegister.RegisterWatcher_Response}
-
-&lt;EMPTY&gt;
-
-### RegisterWithAck {#RebootMethodsWatcherRegister.RegisterWithAck}
-
-<p>Registers a watcher to be notified when a Reboot method is called.</p>
-<p>Once the watcher has been successfully registered with the server, then
-the request will be completed and the RebootMethodsWatcherRegister
-channel will be left open (though a client is free to close it at this
-time).</p>
-<p>If there is an error in registering the watcher, then the
-RebootMethodsWatcherRegister channel will be closed without completing
-the request.</p>
-<p>The provided <code>watcher</code> channel will be used at most once to notify the
-watcher of an impending reboot and allow it the chance to respond.</p>
-<p>Watchers can unregister by closing their <code>RebootMethodsWatcher</code> channel.</p>
-<p>Replaced by <code>RegisterWatcher</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
-
-
-
-#### Request {#RebootMethodsWatcherRegister.RegisterWithAck_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>watcher</code></td>
-            <td>
-                <code>client_end:<a class='link' href='#RebootMethodsWatcher'>RebootMethodsWatcher</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#RebootMethodsWatcherRegister.RegisterWithAck_Response}
 
 &lt;EMPTY&gt;
 
@@ -598,11 +473,6 @@ watcher of an impending shutdown and allow it the chance to respond.</p>
 
 &lt;EMPTY&gt;
 
-### Admin_Reboot_Response  {#Admin_Reboot_Response data-text="Admin_Reboot_Response"}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=59)*
-
-&lt;EMPTY&gt;
-
 ### Admin_Shutdown_Response  {#Admin_Shutdown_Response data-text="Admin_Shutdown_Response"}
 *Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=49)*
 
@@ -625,75 +495,6 @@ watcher of an impending shutdown and allow it the chance to respond.</p>
 
 
 ## **ENUMS**
-
-### RebootReason [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RebootReason data-text="RebootReason"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.hardware.power.statecontrol/reboot_reason.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/reboot_reason.fidl;l=12)*
-<p>Why the system reboots.</p>
-<p>Replaced by <code>RebootReason2</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="RebootReason.USER_REQUEST">
-<td><h3 id="RebootReason.USER_REQUEST" class="add-link hide-from-toc">USER_REQUEST</h3></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr>
-        <tr id="RebootReason.SYSTEM_UPDATE">
-<td><h3 id="RebootReason.SYSTEM_UPDATE" class="add-link hide-from-toc">SYSTEM_UPDATE</h3></td>
-            <td><code>2</code></td>
-            <td><p>A new system update has been downloaded.</p>
-</td>
-        </tr>
-        <tr id="RebootReason.RETRY_SYSTEM_UPDATE">
-<td><h3 id="RebootReason.RETRY_SYSTEM_UPDATE" class="add-link hide-from-toc">RETRY_SYSTEM_UPDATE</h3></td>
-            <td><code>8</code></td>
-            <td><p>Applying the system update has failed.</p>
-</td>
-        </tr>
-        <tr id="RebootReason.HIGH_TEMPERATURE">
-<td><h3 id="RebootReason.HIGH_TEMPERATURE" class="add-link hide-from-toc">HIGH_TEMPERATURE</h3></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr>
-        <tr id="RebootReason.FACTORY_DATA_RESET">
-<td><h3 id="RebootReason.FACTORY_DATA_RESET" class="add-link hide-from-toc">FACTORY_DATA_RESET</h3></td>
-            <td><code>6</code></td>
-            <td></td>
-        </tr>
-        <tr id="RebootReason.SESSION_FAILURE">
-<td><h3 id="RebootReason.SESSION_FAILURE" class="add-link hide-from-toc">SESSION_FAILURE</h3></td>
-            <td><code>4</code></td>
-            <td><p>Sessionmgr has failed.</p>
-</td>
-        </tr>
-        <tr id="RebootReason.SYSMGR_FAILURE">
-<td><h3 id="RebootReason.SYSMGR_FAILURE" class="add-link hide-from-toc">SYSMGR_FAILURE</h3></td>
-            <td><code>5</code></td>
-            <td><p>sysmgr crashed.</p>
-</td>
-        </tr>
-        <tr id="RebootReason.CRITICAL_COMPONENT_FAILURE">
-<td><h3 id="RebootReason.CRITICAL_COMPONENT_FAILURE" class="add-link hide-from-toc">CRITICAL_COMPONENT_FAILURE</h3></td>
-            <td><code>7</code></td>
-            <td><p>A critical system component has failed.</p>
-</td>
-        </tr>
-        <tr id="RebootReason.ZBI_SWAP">
-<td><h3 id="RebootReason.ZBI_SWAP" class="add-link hide-from-toc">ZBI_SWAP</h3></td>
-            <td><code>9</code></td>
-            <td><p>A boot partition change was effected.</p>
-</td>
-        </tr>
-        <tr id="RebootReason.OUT_OF_MEMORY">
-<td><h3 id="RebootReason.OUT_OF_MEMORY" class="add-link hide-from-toc">OUT_OF_MEMORY</h3></td>
-            <td><code>10</code></td>
-            <td><p>The system hit a critical low threshold of available memory.</p>
-</td>
-        </tr>
-</table>
 
 ### RebootReason2 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RebootReason2 data-text="RebootReason2"}
 Type: <code>uint32</code>
@@ -1107,28 +908,6 @@ including within an automated test.</p>
         </tr>
         <tr id="Admin_RebootToRecovery_Result.err">
 <td><h3 id="Admin_RebootToRecovery_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### Admin_Reboot_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Admin_Reboot_Result data-text="Admin_Reboot_Result"}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=59)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Admin_Reboot_Result.response">
-<td><h3 id="Admin_Reboot_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Admin_Reboot_Response'>Admin_Reboot_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Admin_Reboot_Result.err">
-<td><h3 id="Admin_Reboot_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>

@@ -784,40 +784,6 @@ EnablePerformanceCounterAccess before calling this method.</p>
 </table>
 
 
-### ExecuteImmediateCommands {#Primary.ExecuteImmediateCommands}
-
-<p>Submits a series of commands for execution on the hardware without using a command buffer.
-<code>semaphores</code> must refer to events that have been imported, and will be signaled after
-the commands are completed.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span></div>
-
-
-
-#### Request {#Primary.ExecuteImmediateCommands_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>context_id</code></td>
-            <td>
-                <code><a class='link' href='#ContextId'>ContextId</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>command_data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;:2048</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>semaphores</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ObjectId'>ObjectId</a>&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
 ### ExecuteInlineCommands {#Primary.ExecuteInlineCommands}
 
 <p>Submits a series of commands for execution on the hardware without using a command buffer.
@@ -2169,16 +2135,6 @@ the hardware being in protected mode for part of the time.</p>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>The maximum number of ICDs supported by a Magma system driver.</p>
-</td>
-        </tr>
-        <tr id="MAX_IMMEDIATE_COMMANDS_DATA_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=183">MAX_IMMEDIATE_COMMANDS_DATA_SIZE</a></td>
-                <td>
-                    <code>2048</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The batch size used to send multiple immediate commands in a single message.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 27</span></div>
 </td>
         </tr>
         <tr id="MAX_INLINE_COMMANDS_DATA_SIZE">
