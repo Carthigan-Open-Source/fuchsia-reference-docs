@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=30)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=15)*
 <p>The provider interface which applications must implement and register
 with the <code>TraceRegistry</code> to participate in tracing.</p>
 <p>See //zircon/system/ulib/trace-provider/ for a C++ implementation of
@@ -117,7 +117,7 @@ finished.</p>
 
 
 ## Registry {#Registry}
-*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=82)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=67)*
 <p>The service which trace providers use to register themselves with
 the tracing system.
 Note that one property of this interface is that once registration is made
@@ -221,7 +221,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
 ## **STRUCTS**
 
 ### ProviderConfig [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProviderConfig data-text="ProviderConfig"}
-*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=148)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=106)*
 <p>Trace provider configuration.</p>
 
 <table>
@@ -231,7 +231,8 @@ provider. Both of these are used in logging and diagnostic messages.</p>
             <td>
                 <code><a class='link' href='../fuchsia.tracing/'>fuchsia.tracing</a>/<a class='link' href='../fuchsia.tracing/#BufferingMode'>BufferingMode</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+            <td><p><code>buffering_mode</code> specifies what happens when the buffer fills.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
             <td>No default</td>
         </tr>
@@ -261,14 +262,15 @@ any in-flight trace data.</p>
             <td>
                 <code>vector&lt;string:100&gt;:5000</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+            <td><p>What trace categories to collect data for.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
             <td>No default</td>
         </tr>
 </table>
 
 ### StartOptions  {#StartOptions data-text="StartOptions"}
-*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=207)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=127)*
 <p>Additional options to control tracing at start.</p>
 
 <table>
@@ -278,7 +280,10 @@ any in-flight trace data.</p>
             <td>
                 <code><a class='link' href='../fuchsia.tracing/'>fuchsia.tracing</a>/<a class='link' href='../fuchsia.tracing/#BufferDisposition'>BufferDisposition</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+            <td><p>Whether and how to clear the buffer when starting data collection.
+This allows, for example, multiple Start/Stop trace runs to be
+collected in the same buffer.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
             <td>No default</td>
         </tr>
@@ -287,7 +292,9 @@ any in-flight trace data.</p>
             <td>
                 <code>vector&lt;string:100&gt;:5000</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+            <td><p>The trace categories to add to the initial set provided in
+<code>ProviderConfig</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
             <td>No default</td>
         </tr>
