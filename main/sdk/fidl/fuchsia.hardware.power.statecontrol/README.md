@@ -716,6 +716,13 @@ including within an automated test.</p>
             <td><p>An Android-initiated shutdown reason that Starnix doesn't recognize.</p>
 </td>
         </tr>
+        <tr id="ShutdownReason.STARNIX_CONTAINER_NO_REASON">
+<td><h3 id="ShutdownReason.STARNIX_CONTAINER_NO_REASON" class="add-link hide-from-toc">STARNIX_CONTAINER_NO_REASON</h3></td>
+            <td><code>15</code></td>
+            <td><p>A Starnix container initiated the shutdown but Starnix doesn't know why.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
         <tr id="ShutdownReason.ANDROID_RESCUE_PARTY">
 <td><h3 id="ShutdownReason.ANDROID_RESCUE_PARTY" class="add-link hide-from-toc">ANDROID_RESCUE_PARTY</h3></td>
             <td><code>13</code></td>
