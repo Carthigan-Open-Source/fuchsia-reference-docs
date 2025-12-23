@@ -19,20 +19,20 @@ Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [--schema] [--stamp
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>-c, --config</nobr> | override configuration values (key=value, JSON string, or path to a JSON config file)
-| <nobr>-e, --env</nobr> | override the path to the environment configuration file (file path)
-| <nobr>--machine</nobr> | produce output for a machine in the specified format; available formats: "json", "json-pretty", "raw"
-| <nobr>--schema</nobr> | produce the JSON schema for the MachineWriter output. The `--machine` option is required when producing the schema.
-| <nobr>--stamp</nobr> | create a stamp file at the given path containing the exit code
-| <nobr>-t, --target</nobr> | apply operations across single or multiple targets
-| <nobr>--timeout</nobr> | override default proxy timeout (default is 1 second)
-| <nobr>-l, --log-level</nobr> | sets the log level for ffx output (default = Info). Other possible values are Info, Error, Warn, and Trace. Can be persisted via log.level config setting.
-| <nobr>--isolate-dir</nobr> | turn on isolation mode using the given directory to isolate all config and socket files into the specified directory. This overrides the FFX_ISOLATE_DIR env variable, which can also put ffx into this mode.
-| <nobr>-v, --verbose</nobr> | logs ffx output to stdio according to log level
-| <nobr>-o, --log-output</nobr> | specify destination of log output. "-" or "stdout" for stdout, "stderr" for stderr. If no destination is specified, log.dir will be used. If a destination is specified, then log.dir will be ignored.
-| <nobr>--no-environment</nobr> | disables loading configuration from the file system and only uses configuration specified on the command line or the compiled in default values. Intended for use when running ffx as part of a hermetic build.
-| <nobr>--strict</nobr> | switch which enables the 'strict' feature set. When set, ffx has stricter behavioual patterns. Including but not limited to:   * Not doing discovery   * Not starting the daemon   * Communicating directly with the target from the ffx cli (not the daemon)   * Configuration is read only The features in this flag are currently under active development.
-| <nobr>-d, --direct</nobr> | make a direct connection to the target
+| <nobr>-c, --config</nobr> | set config values (key=value, JSON string, or file path).
+| <nobr>-e, --env</nobr> | override path to environment config file.
+| <nobr>--machine</nobr> | machine output format: json, json-pretty, raw.
+| <nobr>--schema</nobr> | output JSON schema for machine output. Requires --machine.
+| <nobr>--stamp</nobr> | write exit code to stamp file (file path).
+| <nobr>-t, --target</nobr> | apply operations to single or multiple targets.
+| <nobr>--timeout</nobr> | override proxy timeout (default: 1s).
+| <nobr>-l, --log-level</nobr> | set log level: Info (default), Error, Warn, Trace.
+| <nobr>--isolate-dir</nobr> | isolate config/sockets in dir (overrides FFX_ISOLATE_DIR).
+| <nobr>-v, --verbose</nobr> | log output to stdio based on log level.
+| <nobr>-o, --log-output</nobr> | log destination: stdout/stderr. Overrides log.dir.
+| <nobr>--no-environment</nobr> | disable file config; use CLI/defaults only (hermetic).
+| <nobr>--strict</nobr> | strict mode: no daemon/discovery, direct connect, RO config.
+| <nobr>-d, --direct</nobr> | connect directly to the target.
 
 
 __Subcommands__ | &nbsp;
@@ -70,15 +70,15 @@ __Subcommands__ | &nbsp;
 | [sdk](#ffx_sdk) | Modify or query the installed SDKs
 | [session](#ffx_session) | Control the session component.
 | [setui](#ffx_setui) | Modify and query settings.
-| [speedtest](#ffx_speedtest) | Developer tool for testing ffx latency and throughput to the target.
+| [speedtest](#ffx_speedtest) | Test ffx latency and throughput between the host and target.
 | [starnix](#ffx_starnix) | Control starnix containers
 | [storage](#ffx_storage) | Manage Fuchsia Filesystems.
 | [target](#ffx_target) | Interact with a target device or emulator
 | [test](#ffx_test) | Run test suite
-| [trace](#ffx_trace) | Tracing is a tool that allows you to collect, aggregate, and visualize diagnostic tracing information from both userspace processes and the Zircon kernel on a Fuchsia device.
+| [trace](#ffx_trace) | Collect, aggregate, and visualize traces
 | [triage](#ffx_triage) | Analyze Logs and Inspect in snapshots to find problems.
-| [usb-driver](#ffx_usb-driver) | Start a long-running process to drive USB-connected Fuchsia devices and allow them to be connected to from FFX.
-| [verify-ssh-keys](#ffx_verify-ssh-keys) | Checks the device's authorized keys to determine whether we have any of the available public keys locally. Checks for public keys in the fuchsia directory (if set in $FUCHSIA_DIR), the home directory under `.ssh` and also checks the ssh agent.
+| [usb-driver](#ffx_usb-driver) | Drive USB devices to/from ffx
+| [verify-ssh-keys](#ffx_verify-ssh-keys) | Check target access keys in $FUCHSIA_DIR, ~/.ssh, or agent.
 | [version](#ffx_version) | Print out ffx tool and daemon versions
 | [wlan](#ffx_wlan) | Developer tool for manipulating WLAN state.
 | [wm](#ffx_wm) | Control views presented by the window manager.
@@ -16418,7 +16418,7 @@ __Options__ | &nbsp;
 
 ## speedtest {#ffx_speedtest}
 
-Developer tool for testing ffx latency and throughput to the target.
+Test ffx latency and throughput between the host and target.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -18806,7 +18806,7 @@ When multiple test suites are run, either through the --count option or through
 
 ## trace {#ffx_trace}
 
-Tracing is a tool that allows you to collect, aggregate, and visualize diagnostic tracing information from both userspace processes and the Zircon kernel on a Fuchsia device.
+Collect, aggregate, and visualize traces
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -18848,7 +18848,11 @@ This will produce a file `trace.fxt` which can be uploaded to ui.perfetto.dev to
 
 __Notes__
 
-* <pre>For a full tutorial, visit https://fuchsia.dev/fuchsia-src/development/sdk/ffx/record-traces</pre>
+* <pre>Tracing is a tool that allows you to collect, aggregate, and visualize diagnostic
+tracing information from both userspace processes and the Zircon kernel on a Fuchsia device.
+
+For a full tutorial, visit https://fuchsia.dev/fuchsia-src/development/sdk/ffx/record-traces.
+</pre>
 
 
 
@@ -19102,7 +19106,7 @@ __Options__ | &nbsp;
 
 ## usb-driver {#ffx_usb-driver}
 
-Start a long-running process to drive USB-connected Fuchsia devices and allow them to be connected to from FFX.
+Drive USB devices to/from ffx
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -19128,7 +19132,7 @@ __Options__ | &nbsp;
 
 ## verify-ssh-keys {#ffx_verify-ssh-keys}
 
-Checks the device's authorized keys to determine whether we have any of the available public keys locally. Checks for public keys in the fuchsia directory (if set in $FUCHSIA_DIR), the home directory under `.ssh` and also checks the ssh agent.
+Check target access keys in $FUCHSIA_DIR, ~/.ssh, or agent.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -19145,6 +19149,13 @@ __Options__ | &nbsp;
 
 
 
+__Notes__
+
+* <pre>Checks the device's authorized keys to determine whether we have any of the available
+public keys locally.
+
+Also, checks for public keys in the fuchsia directory (if set in $FUCHSIA_DIR), the home directory
+under `.ssh` and also checks the ssh agent.</pre>
 
 
 
