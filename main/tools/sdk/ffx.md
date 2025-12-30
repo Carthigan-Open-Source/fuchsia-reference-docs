@@ -16476,7 +16476,7 @@ Calculates throughput to the target using zircon socket abstractions.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx speedtest socket [-L <transfer-mb>] [-b <buffer-kb>] [-R]
+Usage:  ffx speedtest socket [-L <transfer-mb>] [-b <buffer-kb>] [-R] [--fdomain-individual-reads] [--fdomain-writes-in-flight <fdomain-writes-in-flight>]
 
 ```
 
@@ -16486,6 +16486,8 @@ __Options__ | &nbsp;
 | <nobr>-L, --transfer-mb</nobr> | transfer size in Mega Bytes (MB).
 | <nobr>-b, --buffer-kb</nobr> | buffer size in Kilo Bytes (KiB).
 | <nobr>-R, --rx</nobr> | perform target->host transfer. host->target transfer is performed by default.
+| <nobr>--fdomain-individual-reads</nobr> | suppress the use of FDomain's streaming read API and instead receive data by making individual read requests. This means more round trips and less efficient use of the stream.
+| <nobr>--fdomain-writes-in-flight</nobr> | how many writes to send via FDomain at a time before waiting for a response. More writes in flight means better chance of saturating the outgoing stream. Defaults to enough to send the whole transfer at once.
 
 
 
