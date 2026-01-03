@@ -70,6 +70,12 @@ This is a security sensitive protocol, and very few assemblies are expected to h
             <td>If set, timekeeper will use the capabilities related to power management.</td>
             <td></td>
         </tr>
+        <tr id="min_utc_reference_to_backstop_diff_minutes">
+            <td><code>min_utc_reference_to_backstop_diff_minutes</code></td>
+            <td><code>uint64</code></td>
+            <td>If we receive a UTC reference timestamp that is less than this amount of time away from backstop, we reject it.</td>
+            <td>60</td>
+        </tr>
         <tr id="first_sampling_delay_sec">
             <td><code>first_sampling_delay_sec</code></td>
             <td><code>int64</code></td>
