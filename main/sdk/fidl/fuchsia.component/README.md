@@ -705,7 +705,7 @@ this call.</p>
 
 ## StorageAdmin {#StorageAdmin}
 *Defined in [fuchsia.component/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/storage_admin.fidl;l=49)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 ### DeleteAllStorageContents {#StorageAdmin.DeleteAllStorageContents}
@@ -916,7 +916,7 @@ hasn't yet been created.</p>
 *Defined in [fuchsia.component/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/storage_admin.fidl;l=107)*
 <p>An iterator protocol for returning a set of components using a storage
 capability. See |StorageAdmin.ListStorageInRealm| for more information.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 ### Next {#StorageIterator.Next}
@@ -1134,7 +1134,7 @@ been returned.</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.component/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/storage_admin.fidl;l=32)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1382,7 +1382,7 @@ Type: <code>uint32</code>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.component/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/storage_admin.fidl;l=15)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1801,7 +1801,7 @@ will publish the Zircon process return code here.</p>
 
 *Defined in [fuchsia.component/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/storage_admin.fidl;l=120)*
 <p>Metadata about status of the storage</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2534,7 +2534,7 @@ to a component. This is merely a limit for a single invocation of the
             <td><p>The maximum length of a storage instance ID.
 A storage instance ID is a 256-bit UUID, which when encoded
 in hex notation is 64 characters long.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
         <tr id="MAX_SUBSCRIPTION_REQUESTS">
