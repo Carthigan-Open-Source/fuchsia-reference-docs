@@ -17578,9 +17578,9 @@ in early boot state such as fastboot, the NAME column may be `<unknown>` with
 a STATE being `fastboot` and a SERIAL attribute.
 
 By default, the `list` command outputs in a tabular format. To override
-the format, pass `--format` and can take the following options: 'simple'
-, 'tabular|table|tab', 'addresses|addrs|addr', 'name-only', 'json|JSON' or
-in short form 's', 't', 'a', 'n', 'j'.
+the format, pass `--format` and can take the following options: 'simple|s'
+, 'tabular|table|tab|t', 'addresses|addrs|addr|a', 'name-only|n', 'json|JSON|j' or
+'serials'.
 
 By default, Zedboot discovery is disabled.  To enable discovery of Zedboot
 targets run:
