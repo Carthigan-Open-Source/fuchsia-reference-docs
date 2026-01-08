@@ -861,6 +861,11 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.storage.blobfs/index">fuchsia.storage.blobfs</a></td>
+    <td> Provides control of the blobfs overwrite preference to the product.
+</td>
+</tr>
+<tr>
     <td><a href="fuchsia.storage.ftl/index">fuchsia.storage.ftl</a></td>
     <td> Provides control of the FTL outside of the normal block operations
  (read/write/trim/etc) or filesystem operations (mount/unmount/format/etc).
