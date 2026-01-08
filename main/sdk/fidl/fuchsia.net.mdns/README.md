@@ -2037,8 +2037,8 @@ name, including separators, must be 255 characters or less.</p>
             <td>
                 <code>string</code>[<code>63</code>]</td>
             <td><p>Identifies a specific instance of a service being published. Instance names
-consist of a single label, which is at most 63 characters long and which
-contains no '.'s. Instance names are UTF-8-encoded.</p>
+consist of a single label, which is at most 63 characters long. Instance names
+are UTF-8-encoded. An instance name may contain any number of '.'s.</p>
 </td>
         </tr>
         <tr id="service_name">
