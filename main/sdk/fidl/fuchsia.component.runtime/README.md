@@ -3406,7 +3406,7 @@ manager.</p>
 <td><h3 id="ConnectorRouter_Route_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#RouterError'>RouterError</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -3507,7 +3507,7 @@ is useful for setting values in the metadata of a <code>RouteRequest</code>.</p>
 <td><h3 id="DataRouter_Route_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#RouterError'>RouterError</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -3567,7 +3567,7 @@ is useful for setting values in the metadata of a <code>RouteRequest</code>.</p>
 <td><h3 id="DictionaryRouter_Route_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#RouterError'>RouterError</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
@@ -3693,7 +3693,7 @@ is useful for setting values in the metadata of a <code>RouteRequest</code>.</p>
 <td><h3 id="DirConnectorRouter_Route_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#RouterError'>RouterError</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
