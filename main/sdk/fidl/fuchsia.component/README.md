@@ -22,7 +22,7 @@ zx.Status epitaph.</p>
 
 
 ## ChildIterator {#ChildIterator}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=194)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=204)*
 <p>A protocol to iterate over the list of children in a realm.</p>
 
 
@@ -294,7 +294,7 @@ that subscribe has completed before components are started.</p>
 &lt;EMPTY&gt;
 
 ## ExecutionController {#ExecutionController}
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=104)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=114)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
 
 
@@ -1596,7 +1596,22 @@ component's lifecycle.</p>
             <td>
                 <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#DictionaryRef'>DictionaryRef</a></code>
             </td>
-            <td><p>A dictionary that contains extra capabilities for the component instance.</p>
+            <td><p>A dictionary that contains extra capabilities for the component instance.
+This field should be considered deprecated in favor of
+<code>additional_inputs</code>. If both are set, an <code>INVALID_ARGUMENTS</code> error will
+be returned.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="CreateChildArgs.additional_inputs">
+<td><h3 id="CreateChildArgs.additional_inputs" class="add-link hide-from-toc">5</h3></td>
+            <td><code>additional_inputs</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td><p>A handle to a dictionary created using
+fuchsia.component.runtime.Capabilities that contains additional
+capabilities that should be added to the inputs of the created child.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
@@ -1739,7 +1754,7 @@ be created. The other side is sent to the runner in ComponentStartInfo.</p>
 ### NamespaceEntry [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NamespaceEntry data-text="NamespaceEntry"}
 
 
-*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=124)*
+*Defined in [fuchsia.component/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/controller.fidl;l=134)*
 <p>A single component namespace entry, which describes a namespace mount point
 (<code>path</code>) and the directory backing it (<code>directory</code>). This type is usually
 composed inside a vector.  See <code>ComponentStartInfo.ns</code> for more details.</p>
@@ -1830,7 +1845,22 @@ the component.</p>
             <td>
                 <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#DictionaryRef'>DictionaryRef</a></code>
             </td>
-            <td><p>A dictionary that contains extra capabilities for the component instance.</p>
+            <td><p>A dictionary that contains extra capabilities for the component instance.
+This field should be considered deprecated in favor of
+<code>additional_inputs</code>. If both are set, an <code>INVALID_ARGUMENTS</code> error will
+be returned.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="StartChildArgs.additional_inputs">
+<td><h3 id="StartChildArgs.additional_inputs" class="add-link hide-from-toc">4</h3></td>
+            <td><code>additional_inputs</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td><p>A handle to a dictionary created using
+fuchsia.component.runtime.Capabilities that contains additional
+capabilities that should be added to the inputs of the started program.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
