@@ -805,7 +805,7 @@ fuchsia.hardware.ethernet/EthernetFeature.</p>
 ### DfsFeature  {#DfsFeature data-text="DfsFeature"}
 
 
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=116)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=121)*
 <p>Dynamic Frequency Selection.
 See IEEE 802.11-2016 11.9.
 This is a spectrum management feature, usable for fullmac or softmac.</p>
@@ -934,7 +934,7 @@ See IEEE 802.11-2016 10.</p>
 ### MfpFeature  {#MfpFeature data-text="MfpFeature"}
 
 
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=102)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=107)*
 <p>Management Frame Protection.
 See IEEE 802.11-2016 4.5.4.9.
 This is a security feature, usable for fullmac or softmac.</p>
@@ -1022,6 +1022,18 @@ This is a security feature, usable for fullmac or softmac.</p>
             <td><p>SAE can be handled by SME.</p>
 </td>
         </tr>
+        <tr id="SaeFeature.hash_to_element_supported">
+<td><h3 id="SaeFeature.hash_to_element_supported" class="add-link hide-from-toc">3</h3></td>
+            <td><code>hash_to_element_supported</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Indicates whether the driver is compatible with SAE hash-to-element.
+In the SME handler case, this just means passing through SAE frames
+with the SAE_HASH_TO_ELEMENT status code.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### ScanOffloadExtension  {#ScanOffloadExtension data-text="ScanOffloadExtension"}
@@ -1058,7 +1070,7 @@ This is a discovery extension, expected to be used for softmac only.</p>
 ### SecuritySupport  {#SecuritySupport data-text="SecuritySupport"}
 
 
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=108)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=113)*
 <p>Features related to security / access control and data confidentiality.
 See IEEE 802.11-2016 4.5.4 and 802.11-2016 12.</p>
 
@@ -1085,7 +1097,7 @@ See IEEE 802.11-2016 4.5.4 and 802.11-2016 12.</p>
 ### SpectrumManagementSupport  {#SpectrumManagementSupport data-text="SpectrumManagementSupport"}
 
 
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=126)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=131)*
 <p>Features related to spectrum management.
 See IEEE 802.11-2016 4.5.5, 11.8, and 11.9.</p>
 
