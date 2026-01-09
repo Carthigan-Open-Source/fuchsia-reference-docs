@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=219)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=227)*
 <p>A protocol for binding and controlling the lifetime of a component instance
 started using <code>ComponentRunner.Start()</code>. The component manager is the
 intended direct client of this protocol.</p>
@@ -285,7 +285,7 @@ resources are cleaned up.</p>
 ### ComponentControllerOnEscrowRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentControllerOnEscrowRequest data-text="ComponentControllerOnEscrowRequest"}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=268)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=276)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -314,6 +314,25 @@ the framework will return these handles via
 <p>Let's say a component needs to escrow an event pair that represents
 the result of some expensive calculation. It can create a
 dictionary, put the event pair inside with an appropriate key
+(e.g. <code>&quot;my_event_pair&quot;</code>), then check for that entry on startup.
+Note that this is deprecated, please use
+<code>escrowed_dictionary_handle</code> instead.</p>
+</td>
+        </tr>
+        <tr id="ComponentControllerOnEscrowRequest.escrowed_dictionary_handle">
+<td><h3 id="ComponentControllerOnEscrowRequest.escrowed_dictionary_handle" class="add-link hide-from-toc">3</h3></td>
+            <td><code>escrowed_dictionary_handle</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td><p>Escrow some user defined state. Whenever the component is started,
+the framework will return these handles via
+<a class='link' href='#ComponentStartInfo.escrowed_dictionary'>ComponentStartInfo.escrowed_dictionary</a>.</p>
+<p>The framework will not wait for any signals on these objects.</p>
+<h2>Example</h2>
+<p>Let's say a component needs to escrow an event pair that represents
+the result of some expensive calculation. It can create a
+dictionary, put the event pair inside with an appropriate key
 (e.g. <code>&quot;my_event_pair&quot;</code>), then check for that entry on startup.</p>
 </td>
         </tr>
@@ -322,7 +341,7 @@ dictionary, put the event pair inside with an appropriate key
 ### ComponentDiagnostics [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentDiagnostics data-text="ComponentDiagnostics"}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=346)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=371)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
@@ -506,6 +525,19 @@ identify the running component without knowing its moniker.</p>
                 <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#DictionaryRef'>DictionaryRef</a></code>
             </td>
             <td><p>A dictionary containing data and handles that the component has escrowed
+during its previous execution via <a class='link' href='#ComponentController.OnEscrow'>ComponentController.OnEscrow</a>. Note
+that this field is considered deprecated, please use
+<code>escrowed_dictionary_handle</code> instead.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="ComponentStartInfo.escrowed_dictionary_handle">
+<td><h3 id="ComponentStartInfo.escrowed_dictionary_handle" class="add-link hide-from-toc">11</h3></td>
+            <td><code>escrowed_dictionary_handle</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td><p>A dictionary containing data and handles that the component has escrowed
 during its previous execution via <a class='link' href='#ComponentController.OnEscrow'>ComponentController.OnEscrow</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
@@ -515,7 +547,7 @@ during its previous execution via <a class='link' href='#ComponentController.OnE
 ### ComponentStopInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentStopInfo data-text="ComponentStopInfo"}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=298)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=323)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -547,7 +579,7 @@ leave this blank.</p>
 ### ComponentTasks [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentTasks data-text="ComponentTasks"}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=326)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=351)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
@@ -574,7 +606,7 @@ leave this blank.</p>
 ## **UNIONS**
 
 ### Task [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Task data-text="Task"}
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=316)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=341)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
