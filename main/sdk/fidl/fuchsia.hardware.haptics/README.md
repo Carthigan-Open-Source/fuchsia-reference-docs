@@ -12,6 +12,29 @@
 *Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=10)*
 
 
+### GetProperties {#Device.GetProperties}
+
+<p>Returns the haptics-related properties of the haptics device.</p>
+
+
+
+#### Request {#Device.GetProperties_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Device.GetProperties_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetProperties_Result'>Device_GetProperties_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### SetAmplitude {#Device.SetAmplitude}
 
 <p>Alters the gain on vibrations played in the future.</p>
@@ -94,6 +117,32 @@ currently playing. All pending <code>StartVibration()</code> requests are comple
 
 ## **STRUCTS**
 
+### Device_GetProperties_Response  {#Device_GetProperties_Response data-text="Device_GetProperties_Response"}
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=28)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Device_GetProperties_Response.fundamental_resonant_frequency_hz">
+            <td><code>fundamental_resonant_frequency_hz</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>The fundamental resonant frequency (F0) (in hertz) of the haptics device. Also known as
+F0.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="Device_GetProperties_Response.quality_factor">
+            <td><code>quality_factor</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>The quality factor of the haptics device. Also known as the Q factor.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Device_SetAmplitude_Response  {#Device_SetAmplitude_Response data-text="Device_SetAmplitude_Response"}
 *Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=25)*
 
@@ -113,6 +162,36 @@ currently playing. All pending <code>StartVibration()</code> requests are comple
 
 
 ## **UNIONS**
+
+### Device_GetProperties_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetProperties_Result data-text="Device_GetProperties_Result"}
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=28)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_GetProperties_Result.response">
+<td><h3 id="Device_GetProperties_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetProperties_Response'>Device_GetProperties_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_GetProperties_Result.err">
+<td><h3 id="Device_GetProperties_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_GetProperties_Result.framework_err">
+<td><h3 id="Device_GetProperties_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### Device_SetAmplitude_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_SetAmplitude_Result data-text="Device_SetAmplitude_Result"}
 *Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=25)*
@@ -211,11 +290,11 @@ currently playing. All pending <code>StartVibration()</code> requests are comple
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=28)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=38)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=29">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=39">device</a></td>
             <td>
                 <code>fuchsia.hardware.haptics/Device</code>
             </td>
