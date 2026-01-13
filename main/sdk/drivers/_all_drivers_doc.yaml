@@ -3481,6 +3481,16 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Storage
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: toy_driver
+  path: //src/storage/block-relay/testing/toy-driver
+  short_description: Toy driver for block-relay integration test
+  supported_system_configurations: []
+- areas:
+  - Storage
   families:
   - generic
   manufacturer: ''
