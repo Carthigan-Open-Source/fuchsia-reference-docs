@@ -164,6 +164,7 @@ Command | Category | Description
 [flash-kola](cmd/flash-kola.md) | [Other](other/README.md) | Flash Fuchsia onto a Kola board that has an unmodified bootloader.
 [force-ota-from-devhost](cmd/force-ota-from-devhost.md) | [Software delivery](software_delivery/README.md) | force an Over The Air system update from devhost (reboots!)
 [fuzz](cmd/fuzz.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | DEPRECATED! run a fuzz test on target a device
+[g-build](cmd/g-build.md) | [Build](build/README.md) | Build Fuchsia and attempt to fix failures with Gemini.
 [g-review](cmd/g-review.md) | [Code submission and review](code_submission_and_review/README.md) | Perform a Gemini review on the current commit
 [gc](cmd/gc.md) | [Software delivery](software_delivery/README.md) | garbage collect packages on the target (reboots!)
 [gce](cmd/gce.md) | [Other](other/README.md) | Google Compute Engine commands
