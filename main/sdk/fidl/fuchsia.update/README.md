@@ -822,7 +822,7 @@ this time due to policy restrictions.</p>
             <td>
                 <code><a class='link' href='#InstallationErrorData'>InstallationErrorData</a></code>
             </td>
-            <td><p>The Manager encountered an update in the installation of the update.</p>
+            <td><p>The Manager encountered an error during the installation of the update.</p>
 <p><strong>This is a terminal state</strong></p>
 </td>
         </tr>
