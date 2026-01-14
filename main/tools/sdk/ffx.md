@@ -13782,7 +13782,7 @@ Components.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx profile memory components [--stdin-input] [--debug-json] [--csv] [--buckets] [--detailed] [--stats-only <stats-only>]
+Usage:  ffx profile memory components [--stdin-input] [--debug-json] [--csv] [-b] [-l] [--detailed] [--stats-only <stats-only>]
 
 ```
 
@@ -13792,7 +13792,8 @@ __Options__ | &nbsp;
 | <nobr>--stdin-input</nobr> | loads the unprocessed memory information as json from stdin.
 | <nobr>--debug-json</nobr> | outputs the unprocessed memory information from the device as json.
 | <nobr>--csv</nobr> | outputs data in csv format.
-| <nobr>--buckets</nobr> | prints a bucketized digest of the memory usage.
+| <nobr>-b, --buckets</nobr> | prints a bucketized digest of the memory usage.
+| <nobr>-l, --list-vmos</nobr> | used in conjunction with --buckets to print the content of each bucket.
 | <nobr>--detailed</nobr> | outputs a detailed output, machine only.
 | <nobr>--stats-only</nobr> | outputs system-wide statistics at regular intervals (in seconds)
 
