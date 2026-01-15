@@ -320,7 +320,7 @@ Returns <code>WRONG_TYPE</code> if the <code>ElementType</code> of the element r
         <tr>
             <td><code>format</code></td>
             <td>
-                <code><a class='link' href='#Format'>Format</a></code>
+                <code><a class='link' href='#Format2'>Format2</a></code>
             </td>
         </tr>
         <tr>
@@ -356,7 +356,7 @@ by <code>GetElements</code>.
 Returns <code>WRONG_TYPE</code> if the <code>ElementType</code> of the element represented by the id is not
 <code>DAI_INTERCONNECT</code>.
 Retrieving multiple <code>DaiSupportedFormats</code> allows for cases where exclusive combinations of
-the parameters in SupportedFormats may be supported.</p>
+the parameters in DaiSupportedFormats may be supported.</p>
 
 
 
@@ -443,8 +443,8 @@ Returns <code>INVALID_ARGS</code> if the <code>processing_element_id</code> does
 by <code>GetElements</code>.
 Returns <code>WRONG_TYPE</code> if the <code>ElementType</code> of the element represented by the id is not
 <code>RING_BUFFER</code>.
-Retrieving multiple <code>SupportedFormats</code> allows for cases where exclusive combinations of
-the parameters in <code>SupportedFormats</code> may be supported.</p>
+Retrieving multiple <code>SupportedFormats2</code> allows for cases where exclusive combinations of
+the parameters in <code>SupportedFormats2</code> may be supported.</p>
 
 
 
@@ -1448,7 +1448,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
         <tr id="Composite_GetRingBufferFormats_Response.ring_buffer_formats">
             <td><code>ring_buffer_formats</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SupportedFormats'>SupportedFormats</a>&gt;:64</code>
+                <code>vector&lt;<a class='link' href='#SupportedFormats2'>SupportedFormats2</a>&gt;:64</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1690,7 +1690,7 @@ For more detailed information see
 </table>
 
 ### PcmFormat  {#PcmFormat data-text="PcmFormat"}
-*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=120)*
+*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=136)*
 <p>Format supporting non-compressed PCM audio. Frames are made up of <code>number_of_channels</code> samples
 which have <code>valid_bits_per_sample</code> bits of most-significant (left-justified) data within
 <code>bytes_per_sample</code>. bytes. For more detailed information see
@@ -2469,7 +2469,8 @@ buffering needed to copy data in and out of the ring buffer, which is contained 
 ### Format  {#Format data-text="Format"}
 
 
-*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=109)*
+*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=120)*
+<p>Deprecated: Use <code>Format2</code> instead.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2479,9 +2480,7 @@ buffering needed to copy data in and out of the ring buffer, which is contained 
             <td>
                 <code><a class='link' href='#PcmFormat'>PcmFormat</a></code>
             </td>
-            <td><p>Format supporting non-compressed PCM samples.</p>
-<p>Required.</p>
-</td>
+            <td></td>
         </tr>
 </table>
 
@@ -2551,7 +2550,7 @@ hardware via a GPIO or control over the power subsystem.</p>
 ### PcmSupportedFormats  {#PcmSupportedFormats data-text="PcmSupportedFormats"}
 
 
-*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=73)*
+*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=81)*
 <p>Format supporting non-compressed PCM audio. Each frame consists of one or more
 (number_of_channels) samples, stored contiguously. Within the <code>bytes_per_sample</code> allocated for
 each sample, <code>valid_bits_per_sample</code> bits of data are stored in the most-significant
@@ -2870,8 +2869,8 @@ notification updates to recover the hardware's clock.</p>
 ### SupportedFormats  {#SupportedFormats data-text="SupportedFormats"}
 
 
-*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=58)*
-<p>All the possible formats supported by this device.</p>
+*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=60)*
+<p>Deprecated: Use <code>SupportedFormats2</code> instead.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2881,9 +2880,7 @@ notification updates to recover the hardware's clock.</p>
             <td>
                 <code><a class='link' href='#PcmSupportedFormats'>PcmSupportedFormats</a></code>
             </td>
-            <td><p>Supported formats for non-compressed PCM samples, with attributes.</p>
-<p>Required.</p>
-</td>
+            <td></td>
         </tr>
 </table>
 
@@ -3175,6 +3172,22 @@ notification updates to recover the hardware's clock.</p>
         </tr>
 </table>
 
+### Format2 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Format2 data-text="Format2"}
+*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=127)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Format2.pcm_format">
+<td><h3 id="Format2.pcm_format" class="add-link hide-from-toc">1</h3></td>
+            <td><code>pcm_format</code></td>
+            <td>
+                <code><a class='link' href='#PcmFormat'>PcmFormat</a></code>
+            </td>
+            <td><p>Format supporting non-compressed PCM samples.</p>
+</td>
+        </tr>
+</table>
+
 ### RingBuffer_GetVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Result data-text="RingBuffer_GetVmo_Result"}
 *Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=198)*
 <table>
@@ -3238,6 +3251,23 @@ notification updates to recover the hardware's clock.</p>
                 <code>internal</code>
             </td>
             <td></td>
+        </tr>
+</table>
+
+### SupportedFormats2 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SupportedFormats2 data-text="SupportedFormats2"}
+*Defined in [fuchsia.hardware.audio/ring_buffer_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer_format.fidl;l=68)*
+<p>All the possible formats supported by this device.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="SupportedFormats2.pcm_supported_formats">
+<td><h3 id="SupportedFormats2.pcm_supported_formats" class="add-link hide-from-toc">1</h3></td>
+            <td><code>pcm_supported_formats</code></td>
+            <td>
+                <code><a class='link' href='#PcmSupportedFormats'>PcmSupportedFormats</a></code>
+            </td>
+            <td><p>Supported formats for non-compressed PCM samples, with attributes.</p>
+</td>
         </tr>
 </table>
 
