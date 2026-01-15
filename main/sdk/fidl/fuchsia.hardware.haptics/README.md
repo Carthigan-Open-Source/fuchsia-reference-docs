@@ -35,6 +35,39 @@
         </tr>
 </table>
 
+### PlayVibration {#Device.PlayVibration}
+
+<p>Play a constant vibration for a period of time. Returns an error if a vibration is currently
+playing.</p>
+<p>Function does not return until the vibration has completed.</p>
+
+
+
+#### Request {#Device.PlayVibration_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>duration</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Device.PlayVibration_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_PlayVibration_Result'>Device_PlayVibration_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### SetAmplitude {#Device.SetAmplitude}
 
 <p>Alters the gain on vibrations played in the future.</p>
@@ -68,8 +101,8 @@
 
 ### StartVibration {#Device.StartVibration}
 
-<p>Starts a vibration. Doesn't return until the vibration has completed or if <code>StopVibration()</code>
-is called. Returns ZX_ERR_BAD_STATE if there is a vibration already playing.</p>
+<p>Deprecated. Do not use.
+TODO(b/419629139): Remove once no longer used.</p>
 
 
 
@@ -93,7 +126,9 @@ is called. Returns ZX_ERR_BAD_STATE if there is a vibration already playing.</p>
 ### StopVibration {#Device.StopVibration}
 
 <p>Stops the vibration that is currently playing. Does nothing if there isn't a vibration
-currently playing. All pending <code>StartVibration()</code> requests are completed immediately.</p>
+currently playing.</p>
+<p>Function does not return until the vibration has stopped and its corresponding FIDL request
+to play the vibration has completed.</p>
 
 
 
@@ -118,7 +153,7 @@ currently playing. All pending <code>StartVibration()</code> requests are comple
 ## **STRUCTS**
 
 ### Device_GetProperties_Response  {#Device_GetProperties_Response data-text="Device_GetProperties_Response"}
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=28)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=40)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -143,8 +178,13 @@ F0.</p>
         </tr>
 </table>
 
+### Device_PlayVibration_Response  {#Device_PlayVibration_Response data-text="Device_PlayVibration_Response"}
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=22)*
+
+&lt;EMPTY&gt;
+
 ### Device_SetAmplitude_Response  {#Device_SetAmplitude_Response data-text="Device_SetAmplitude_Response"}
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=25)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=37)*
 
 &lt;EMPTY&gt;
 
@@ -154,7 +194,7 @@ F0.</p>
 &lt;EMPTY&gt;
 
 ### Device_StopVibration_Response  {#Device_StopVibration_Response data-text="Device_StopVibration_Response"}
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=17)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=29)*
 
 &lt;EMPTY&gt;
 
@@ -164,7 +204,7 @@ F0.</p>
 ## **UNIONS**
 
 ### Device_GetProperties_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetProperties_Result data-text="Device_GetProperties_Result"}
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=28)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=40)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetProperties_Result.response">
@@ -193,8 +233,38 @@ F0.</p>
         </tr>
 </table>
 
+### Device_PlayVibration_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_PlayVibration_Result data-text="Device_PlayVibration_Result"}
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=22)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_PlayVibration_Result.response">
+<td><h3 id="Device_PlayVibration_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_PlayVibration_Response'>Device_PlayVibration_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_PlayVibration_Result.err">
+<td><h3 id="Device_PlayVibration_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_PlayVibration_Result.framework_err">
+<td><h3 id="Device_PlayVibration_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Device_SetAmplitude_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_SetAmplitude_Result data-text="Device_SetAmplitude_Result"}
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=25)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=37)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_SetAmplitude_Result.response">
@@ -254,7 +324,7 @@ F0.</p>
 </table>
 
 ### Device_StopVibration_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_StopVibration_Result data-text="Device_StopVibration_Result"}
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=17)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=29)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_StopVibration_Result.response">
@@ -290,11 +360,11 @@ F0.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=38)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=50)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=39">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=51">device</a></td>
             <td>
                 <code>fuchsia.hardware.haptics/Device</code>
             </td>

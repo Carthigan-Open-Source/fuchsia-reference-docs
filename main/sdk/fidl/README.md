@@ -290,7 +290,9 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.audio/index">fuchsia.hardware.audio</a></td>
-    <td></td>
+    <td> This file defines the PacketStream protocols, which are used for streaming
+ packet-based (e.g. encoded) audio, for both playback and capture.
+</td>
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.audio.signalprocessing/index">fuchsia.hardware.audio.signalprocessing</a></td>
