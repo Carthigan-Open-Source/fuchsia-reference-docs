@@ -426,7 +426,7 @@ The client may retry the operation after a NACK was sent for instance due to a p
 ### ControllerInfo  {#ControllerInfo data-text="ControllerInfo"}
 
 
-*Defined in [fuchsia.hardware.spmi/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/metadata.fidl;l=32)*
+*Defined in [fuchsia.hardware.spmi/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/metadata.fidl;l=36)*
 <p><code>ControllerInfo</code> is passed to SPMI controller drivers via metadata.</p>
 
 <table>
@@ -535,7 +535,16 @@ If included, this string must be non-empty.</p>
             <td>
                 <code>string:64</code>
             </td>
-            <td><p>The name of this sub-target. Optional.</p>
+            <td><p>The name of this sub-target to be used for bind properties. Optional.</p>
+</td>
+        </tr>
+        <tr id="SubTargetInfo.display_name">
+<td><h3 id="SubTargetInfo.display_name" class="add-link hide-from-toc">4</h3></td>
+            <td><code>display_name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>A human-readable name for this sub-target. Optional.</p>
 </td>
         </tr>
 </table>
@@ -543,7 +552,7 @@ If included, this string must be non-empty.</p>
 ### TargetInfo  {#TargetInfo data-text="TargetInfo"}
 
 
-*Defined in [fuchsia.hardware.spmi/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/metadata.fidl;l=21)*
+*Defined in [fuchsia.hardware.spmi/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/metadata.fidl;l=23)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -571,7 +580,16 @@ If included, this string must be non-empty.</p>
             <td>
                 <code>string:64</code>
             </td>
-            <td><p>The name of this target. Optional.</p>
+            <td><p>The name of this target to be used for bind properties. Optional.</p>
+</td>
+        </tr>
+        <tr id="TargetInfo.display_name">
+<td><h3 id="TargetInfo.display_name" class="add-link hide-from-toc">4</h3></td>
+            <td><code>display_name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>A human-readable name for this target. Optional.</p>
 </td>
         </tr>
 </table>
