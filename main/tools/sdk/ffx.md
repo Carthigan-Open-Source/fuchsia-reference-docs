@@ -17231,6 +17231,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [authorize](#ffx_target_fastboot_authorize) | Authorize subcommand.
 | [continue](#ffx_target_fastboot_continue) | Continue subcommand
 | [flash](#ffx_target_fastboot_flash) | Flash subcommand
 | [getvar](#ffx_target_fastboot_getvar) | Get Variable subcommand
@@ -17249,6 +17250,33 @@ __Examples__
 
 
 
+
+
+
+
+#### authorize {#ffx_target_fastboot_authorize}
+
+Authorize subcommand.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target fastboot authorize
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+__Notes__
+
+* <pre>Sends a Fuchsia-specific OEM command to the target to upload the
+ssh authorized keys and continue boot for the Target.</pre>
 
 
 
