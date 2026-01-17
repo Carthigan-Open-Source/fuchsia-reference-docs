@@ -672,18 +672,6 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: bootpart
-  path: //src/devices/block/drivers/bootpart
-  short_description: Partition map driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
   name: block.core
   path: //src/devices/block/drivers/core
   short_description: Core block driver
