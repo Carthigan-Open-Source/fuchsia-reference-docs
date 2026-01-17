@@ -37,6 +37,7 @@
 ## Thread Sampling
 
 * [sampler_create](sampler_create.md) - Create a sampler session, returning an IOBuffer containing a buffer allocated for each
+* [sampler_read](sampler_read.md) - Read out available samples.
 * [sampler_start](sampler_start.md) - Begin sampling to the provided IOBuffer.
 * [sampler_stop](sampler_stop.md) - Stop writing samples to the provided IOBuffer.
 

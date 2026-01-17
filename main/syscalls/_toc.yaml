@@ -63,6 +63,8 @@ toc:
   section:
   - title: "zx_sampler_create"
     path: /reference/syscalls/sampler_create.md
+  - title: "zx_sampler_read"
+    path: /reference/syscalls/sampler_read.md
   - title: "zx_sampler_start"
     path: /reference/syscalls/sampler_start.md
   - title: "zx_sampler_stop"
