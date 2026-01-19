@@ -700,7 +700,7 @@ be notified of stalls.</p>
 </table>
 
 ## Stats {#Stats}
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=116)*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=122)*
 <p>Protocol for providing kernel stats. This is roughly a wrapper around zx_object_get_info for
 the ZX_INFO_KMEM_STATS and ZX_INFO_CPU_STATS topics, which today require the very powerful
 'Root Resource' capability to obtain. Instead of vending out that capability, programs that
@@ -896,7 +896,7 @@ executable.</p>
 ## **STRUCTS**
 
 ### CpuStats  {#CpuStats data-text="CpuStats"}
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=102)*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=108)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1465,6 +1465,33 @@ for all CPUs.</p>
                 <code>uint64</code>
             </td>
             <td></td>
+        </tr>
+        <tr id="PerCpuStats.normalized_busy_time">
+<td><h3 id="PerCpuStats.normalized_busy_time" class="add-link hide-from-toc">16</h3></td>
+            <td><code>normalized_busy_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="PerCpuStats.active_energy_consumption_nj">
+<td><h3 id="PerCpuStats.active_energy_consumption_nj" class="add-link hide-from-toc">17</h3></td>
+            <td><code>active_energy_consumption_nj</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="PerCpuStats.idle_energy_consumption_nj">
+<td><h3 id="PerCpuStats.idle_energy_consumption_nj" class="add-link hide-from-toc">18</h3></td>
+            <td><code>idle_energy_consumption_nj</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
 </table>
 
