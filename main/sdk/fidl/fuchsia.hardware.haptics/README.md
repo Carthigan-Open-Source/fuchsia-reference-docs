@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=66)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=121)*
 
 
 ### GetProperties {#Device.GetProperties}
@@ -35,9 +35,43 @@
         </tr>
 </table>
 
+### PlayCompositeWaveform {#Device.PlayCompositeWaveform}
+
+<p>Play a composite waveform. Returns <code>ZX_ERR_BAD_STATE</code> if a vibration is
+currently playing.</p>
+<p>Function does not return until the vibration has completed.</p>
+
+
+
+#### Request {#Device.PlayCompositeWaveform_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>composite_waveform</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#CompositeEffect'>CompositeEffect</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Device.PlayCompositeWaveform_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_PlayCompositeWaveform_Result'>Device_PlayCompositeWaveform_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### PlayEffect {#Device.PlayEffect}
 
-<p>Play an effect. Returns <code>zx.Status.ZX_ERR_BAD_STATE</code> if a vibration is currently playing.</p>
+<p>Play an effect. Returns <code>ZX_ERR_BAD_STATE</code> if a vibration is currently
+playing.</p>
 <p>Function does not return until the vibration has completed.</p>
 
 
@@ -75,8 +109,8 @@
 
 ### PlayVibration {#Device.PlayVibration}
 
-<p>Play a constant vibration for a period of time. Returns <code>zx.Status.ZX_ERR_BAD_STATE</code> if a
-vibration is currently playing.</p>
+<p>Play a constant vibration for a period of time. Returns
+<code>ZX_ERR_BAD_STATE</code> if a vibration is currently playing.</p>
 <p>Function does not return until the vibration has completed.</p>
 
 
@@ -163,10 +197,10 @@ TODO(b/419629139): Remove once no longer used.</p>
 
 ### StopVibration {#Device.StopVibration}
 
-<p>Stops the vibration that is currently playing. Does nothing if there isn't a vibration
-currently playing.</p>
-<p>Function does not return until the vibration has stopped and its corresponding FIDL request
-to play the vibration has completed.</p>
+<p>Stops the vibration that is currently playing. Does nothing if there
+isn't a vibration currently playing.</p>
+<p>Function does not return until the vibration has stopped and its
+corresponding FIDL request to play the vibration has completed.</p>
 
 
 
@@ -190,8 +224,45 @@ to play the vibration has completed.</p>
 
 ## **STRUCTS**
 
+### CompositeEffect  {#CompositeEffect data-text="CompositeEffect"}
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=95)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="CompositeEffect.delay">
+            <td><code>delay</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>Delay before <a class='link' href='../fuchsia.hardware.haptics/'>fuchsia.hardware.haptics</a>/<a class='link' href='../fuchsia.hardware.haptics/#SupportedEffect.waveform'>SupportedEffect.waveform</a> is
+played.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="CompositeEffect.waveform">
+            <td><code>waveform</code></td>
+            <td>
+                <code><a class='link' href='#CompositeEffectWaveform'>CompositeEffectWaveform</a></code>
+            </td>
+            <td><p>Waveform to be played.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="CompositeEffect.scale">
+            <td><code>scale</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>Adjusts the gain applied to
+<a class='link' href='../fuchsia.hardware.haptics/'>fuchsia.hardware.haptics</a>/<a class='link' href='../fuchsia.hardware.haptics/#SupportedEffect.waveform'>SupportedEffect.waveform</a> when played. Must
+be in range [0.0, 1.0] where 0.0 is the minimum &quot;feelable&quot; amplitude.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Device_GetProperties_Response  {#Device_GetProperties_Response data-text="Device_GetProperties_Response"}
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=107)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=172)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -200,7 +271,8 @@ to play the vibration has completed.</p>
             <td>
                 <code>float32</code>
             </td>
-            <td><p>The fundamental resonant frequency (F0) (in hertz) of the haptics device. Also known as F0.</p>
+            <td><p>The fundamental resonant frequency (in hertz) of the haptics
+device. Also known as F0.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -209,7 +281,8 @@ to play the vibration has completed.</p>
             <td>
                 <code>float32</code>
             </td>
-            <td><p>The quality factor of the haptics device. Also known as the Q factor.</p>
+            <td><p>The quality factor of the haptics device. Also known as the Q
+factor.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -222,32 +295,95 @@ to play the vibration has completed.</p>
 </td>
             <td>No default</td>
         </tr>
+        <tr id="Device_GetProperties_Response.supported_composite_effect_waveforms">
+            <td><code>supported_composite_effect_waveforms</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SupportedCompositeEffectWaveform'>SupportedCompositeEffectWaveform</a>&gt;</code>
+            </td>
+            <td><p>List of composite effect waveforms that the haptics device can
+play.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="Device_GetProperties_Response.max_composite_waveform_effect_count">
+            <td><code>max_composite_waveform_effect_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The max number of <code>CompositeEffect</code>'s that a composite waveform can
+be composed of.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="Device_GetProperties_Response.max_composite_effect_delay">
+            <td><code>max_composite_effect_delay</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>Returns the max delay a <code>CompositeEffect</code> can have in a composite
+waveform.</p>
+</td>
+            <td>No default</td>
+        </tr>
 </table>
 
+### Device_PlayCompositeWaveform_Response  {#Device_PlayCompositeWaveform_Response data-text="Device_PlayCompositeWaveform_Response"}
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=154)*
+
+&lt;EMPTY&gt;
+
 ### Device_PlayEffect_Response  {#Device_PlayEffect_Response data-text="Device_PlayEffect_Response"}
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=89)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=145)*
 
 &lt;EMPTY&gt;
 
 ### Device_PlayVibration_Response  {#Device_PlayVibration_Response data-text="Device_PlayVibration_Response"}
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=78)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=133)*
 
 &lt;EMPTY&gt;
 
 ### Device_SetAmplitude_Response  {#Device_SetAmplitude_Response data-text="Device_SetAmplitude_Response"}
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=104)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=169)*
 
 &lt;EMPTY&gt;
 
 ### Device_StartVibration_Response  {#Device_StartVibration_Response data-text="Device_StartVibration_Response"}
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=69)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=124)*
 
 &lt;EMPTY&gt;
 
 ### Device_StopVibration_Response  {#Device_StopVibration_Response data-text="Device_StopVibration_Response"}
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=96)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=161)*
 
 &lt;EMPTY&gt;
+
+### SupportedCompositeEffectWaveform  {#SupportedCompositeEffectWaveform data-text="SupportedCompositeEffectWaveform"}
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=110)*
+<p>Composite effect waveform that the haptics device can play.</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="SupportedCompositeEffectWaveform.waveform">
+            <td><code>waveform</code></td>
+            <td>
+                <code><a class='link' href='#CompositeEffectWaveform'>CompositeEffectWaveform</a></code>
+            </td>
+            <td><p>Composite effect waveform that the haptics device can play.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="SupportedCompositeEffectWaveform.duration">
+            <td><code>duration</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>Duration of
+<a class='link' href='../fuchsia.hardware.haptics/'>fuchsia.hardware.haptics</a>/<a class='link' href='../fuchsia.hardware.haptics/#SupportedCompositeEffectWaveform.waveform'>SupportedCompositeEffectWaveform.waveform</a>
+when played by the haptics device.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### SupportedEffect  {#SupportedEffect data-text="SupportedEffect"}
 *Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=57)*
@@ -269,7 +405,8 @@ to play the vibration has completed.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
-            <td><p>Duration of |effect| when played by the haptics device.</p>
+            <td><p>Duration of <a class='link' href='../fuchsia.hardware.haptics/'>fuchsia.hardware.haptics</a>/<a class='link' href='../fuchsia.hardware.haptics/#SupportedEffect.effect'>SupportedEffect.effect</a> when
+played by the haptics device.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -277,6 +414,69 @@ to play the vibration has completed.</p>
 
 
 ## **ENUMS**
+
+### CompositeEffectWaveform [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CompositeEffectWaveform data-text="CompositeEffectWaveform"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=66)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="CompositeEffectWaveform.NOOP">
+<td><h3 id="CompositeEffectWaveform.NOOP" class="add-link hide-from-toc">NOOP</h3></td>
+            <td><code>0</code></td>
+            <td><p>No vibration.</p>
+</td>
+        </tr>
+        <tr id="CompositeEffectWaveform.CLICK">
+<td><h3 id="CompositeEffectWaveform.CLICK" class="add-link hide-from-toc">CLICK</h3></td>
+            <td><code>1</code></td>
+            <td><p>A sharp, crisp click waveform.</p>
+</td>
+        </tr>
+        <tr id="CompositeEffectWaveform.THUD">
+<td><h3 id="CompositeEffectWaveform.THUD" class="add-link hide-from-toc">THUD</h3></td>
+            <td><code>2</code></td>
+            <td><p>A dull, heavy impact waveform.</p>
+</td>
+        </tr>
+        <tr id="CompositeEffectWaveform.SPIN">
+<td><h3 id="CompositeEffectWaveform.SPIN" class="add-link hide-from-toc">SPIN</h3></td>
+            <td><code>3</code></td>
+            <td><p>A spinning or rotating sensation.</p>
+</td>
+        </tr>
+        <tr id="CompositeEffectWaveform.QUICK_RISE">
+<td><h3 id="CompositeEffectWaveform.QUICK_RISE" class="add-link hide-from-toc">QUICK_RISE</h3></td>
+            <td><code>4</code></td>
+            <td><p>A waveform with a rapid onset.</p>
+</td>
+        </tr>
+        <tr id="CompositeEffectWaveform.SLOW_RISE">
+<td><h3 id="CompositeEffectWaveform.SLOW_RISE" class="add-link hide-from-toc">SLOW_RISE</h3></td>
+            <td><code>5</code></td>
+            <td><p>A waveform with a gradual onset.</p>
+</td>
+        </tr>
+        <tr id="CompositeEffectWaveform.QUICK_FALL">
+<td><h3 id="CompositeEffectWaveform.QUICK_FALL" class="add-link hide-from-toc">QUICK_FALL</h3></td>
+            <td><code>6</code></td>
+            <td><p>A waveform with a rapid decay.</p>
+</td>
+        </tr>
+        <tr id="CompositeEffectWaveform.LIGHT_TICK">
+<td><h3 id="CompositeEffectWaveform.LIGHT_TICK" class="add-link hide-from-toc">LIGHT_TICK</h3></td>
+            <td><code>7</code></td>
+            <td><p>A light, short tick waveform.</p>
+</td>
+        </tr>
+        <tr id="CompositeEffectWaveform.LOW_TICK">
+<td><h3 id="CompositeEffectWaveform.LOW_TICK" class="add-link hide-from-toc">LOW_TICK</h3></td>
+            <td><code>8</code></td>
+            <td><p>A low-frequency tick waveform.</p>
+</td>
+        </tr>
+</table>
 
 ### Effect [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Effect data-text="Effect"}
 Type: <code>uint32</code>
@@ -324,8 +524,8 @@ Type: <code>uint32</code>
         <tr id="Effect.RINGTONE_1">
 <td><h3 id="Effect.RINGTONE_1" class="add-link hide-from-toc">RINGTONE_1</h3></td>
             <td><code>6</code></td>
-            <td><p>The ringtone effects are vendor-specific variations. A method to query these may be added in
-the future if needed.</p>
+            <td><p>The ringtone effects are vendor-specific variations. A method to query
+these may be added in the future if needed.</p>
 </td>
         </tr>
         <tr id="Effect.RINGTONE_2">
@@ -435,7 +635,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Device_GetProperties_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetProperties_Result data-text="Device_GetProperties_Result"}
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=107)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=172)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetProperties_Result.response">
@@ -464,8 +664,38 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### Device_PlayCompositeWaveform_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_PlayCompositeWaveform_Result data-text="Device_PlayCompositeWaveform_Result"}
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=154)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_PlayCompositeWaveform_Result.response">
+<td><h3 id="Device_PlayCompositeWaveform_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_PlayCompositeWaveform_Response'>Device_PlayCompositeWaveform_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_PlayCompositeWaveform_Result.err">
+<td><h3 id="Device_PlayCompositeWaveform_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_PlayCompositeWaveform_Result.framework_err">
+<td><h3 id="Device_PlayCompositeWaveform_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Device_PlayEffect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_PlayEffect_Result data-text="Device_PlayEffect_Result"}
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=89)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=145)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_PlayEffect_Result.response">
@@ -495,7 +725,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Device_PlayVibration_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_PlayVibration_Result data-text="Device_PlayVibration_Result"}
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=78)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=133)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_PlayVibration_Result.response">
@@ -525,7 +755,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Device_SetAmplitude_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_SetAmplitude_Result data-text="Device_SetAmplitude_Result"}
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=104)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=169)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_SetAmplitude_Result.response">
@@ -555,7 +785,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Device_StartVibration_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_StartVibration_Result data-text="Device_StartVibration_Result"}
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=69)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=124)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_StartVibration_Result.response">
@@ -585,7 +815,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Device_StopVibration_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_StopVibration_Result data-text="Device_StopVibration_Result"}
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=96)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=161)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_StopVibration_Result.response">
@@ -621,11 +851,11 @@ Type: <code>uint32</code>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=119)*
+*Defined in [fuchsia.hardware.haptics/haptics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=198)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=120">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.haptics/haptics.fidl;l=199">device</a></td>
             <td>
                 <code>fuchsia.hardware.haptics/Device</code>
             </td>
