@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.temperature/temperature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.temperature/temperature.fidl;l=16)*
+*Defined in [fuchsia.hardware.temperature/temperature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.temperature/temperature.fidl;l=17)*
 
 
 ### GetSensorName {#Device.GetSensorName}
@@ -75,7 +75,7 @@
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_SENSOR_NAME_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.temperature/temperature.fidl;l=10">MAX_SENSOR_NAME_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.temperature/temperature.fidl;l=11">MAX_SENSOR_NAME_LEN</a></td>
                 <td>
                     <code>256</code>
                 </td>
@@ -90,7 +90,7 @@
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="SensorName">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.temperature/temperature.fidl;l=14">SensorName</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.temperature/temperature.fidl;l=15">SensorName</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_SENSOR_NAME_LEN'>MAX_SENSOR_NAME_LEN</a></code>]</td>
             <td><p>An arbritrary, human-readable string that uniquely identifies a temperature sensor.</p>
@@ -103,13 +103,20 @@
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.temperature/temperature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.temperature/temperature.fidl;l=29)*
+*Defined in [fuchsia.hardware.temperature/temperature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.temperature/temperature.fidl;l=30)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.temperature/temperature.fidl;l=30">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.temperature/temperature.fidl;l=31">device</a></td>
             <td>
                 <code>fuchsia.hardware.temperature/Device</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+        <tr id="trippoint">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.temperature/temperature.fidl;l=34">trippoint</a></td>
+            <td>
+                <code>fuchsia.hardware.trippoint/TripPoint</code>
             </td>
             <td>Channel</td>
         </tr>

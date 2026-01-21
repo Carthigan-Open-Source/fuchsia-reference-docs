@@ -9,66 +9,13 @@
 ## **PROTOCOLS**
 
 ## TripPoint {#TripPoint}
-*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=82)*
+*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=79)*
 <p>The server should enforce that only one client may be connected and
 configuring trip points at any given time.
 If a second client attempts to configure trip points while a client is
 already connected, the server should return ZX_ERR_ALREADY_BOUND to indicate
-that it is busy.
-The server <em>may</em> allow multiple clients to access the</p>
+that it is busy.</p>
 
-
-### GetSensorName {#TripPoint.GetSensorName}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
-
-
-
-#### Request {#TripPoint.GetSensorName_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#TripPoint.GetSensorName_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.hardware.temperature/'>fuchsia.hardware.temperature</a>/<a class='link' href='../fuchsia.hardware.temperature/#SensorName'>SensorName</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetTemperatureCelsius {#TripPoint.GetTemperatureCelsius}
-
-<p>Get the current temperature in degrees Celsius.</p>
-
-
-
-#### Request {#TripPoint.GetTemperatureCelsius_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#TripPoint.GetTemperatureCelsius_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>temp</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-        </tr>
-</table>
 
 ### GetTripPointDescriptors {#TripPoint.GetTripPointDescriptors}
 
@@ -155,12 +102,12 @@ all configured trip points are cleared by a call to SetTripPoints.</p>
 ## **STRUCTS**
 
 ### ClearedTripPoint  {#ClearedTripPoint data-text="ClearedTripPoint"}
-*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=46)*
+*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=45)*
 
 &lt;EMPTY&gt;
 
 ### OneshotTempAboveTripPoint  {#OneshotTempAboveTripPoint data-text="OneshotTempAboveTripPoint"}
-*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=49)*
+*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=48)*
 <p>See the comment in TripPointType for more information.</p>
 
 <table>
@@ -177,7 +124,7 @@ all configured trip points are cleared by a call to SetTripPoints.</p>
 </table>
 
 ### OneshotTempBelowTripPoint  {#OneshotTempBelowTripPoint data-text="OneshotTempBelowTripPoint"}
-*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=54)*
+*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=53)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -193,7 +140,7 @@ all configured trip points are cleared by a call to SetTripPoints.</p>
 </table>
 
 ### TripDeviceMetadata  {#TripDeviceMetadata data-text="TripDeviceMetadata"}
-*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=11)*
+*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=10)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -209,7 +156,7 @@ all configured trip points are cleared by a call to SetTripPoints.</p>
 </table>
 
 ### TripPointDescriptor  {#TripPointDescriptor data-text="TripPointDescriptor"}
-*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=60)*
+*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=59)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -247,7 +194,7 @@ defined by <code>type</code>.</p>
 </table>
 
 ### TripPointResult  {#TripPointResult data-text="TripPointResult"}
-*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=35)*
+*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=34)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -273,7 +220,7 @@ performed.</p>
 </table>
 
 ### TripPoint_GetTripPointDescriptors_Response  {#TripPoint_GetTripPointDescriptors_Response data-text="TripPoint_GetTripPointDescriptors_Response"}
-*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=85)*
+*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=82)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -288,12 +235,12 @@ performed.</p>
 </table>
 
 ### TripPoint_SetTripPoints_Response  {#TripPoint_SetTripPoints_Response data-text="TripPoint_SetTripPoints_Response"}
-*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=103)*
+*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=100)*
 
 &lt;EMPTY&gt;
 
 ### TripPoint_WaitForAnyTripPoint_Response  {#TripPoint_WaitForAnyTripPoint_Response data-text="TripPoint_WaitForAnyTripPoint_Response"}
-*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=109)*
+*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=106)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -313,7 +260,7 @@ performed.</p>
 ### TripPointType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TripPointType data-text="TripPointType"}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=17)*
+*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=16)*
 <p>Denotes the type of a particular trip point.</p>
 
 <table>
@@ -338,7 +285,7 @@ no longer configured and must be rearmed before it can fire again.</p>
 ## **UNIONS**
 
 ### TripPointValue [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TripPointValue data-text="TripPointValue"}
-*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=26)*
+*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=25)*
 <p>A union that defines all the possible types of trip points.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -371,7 +318,7 @@ clients to clear previously configured trip point.</p>
 </table>
 
 ### TripPoint_GetTripPointDescriptors_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TripPoint_GetTripPointDescriptors_Result data-text="TripPoint_GetTripPointDescriptors_Result"}
-*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=85)*
+*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=82)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="TripPoint_GetTripPointDescriptors_Result.response">
@@ -401,7 +348,7 @@ clients to clear previously configured trip point.</p>
 </table>
 
 ### TripPoint_SetTripPoints_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TripPoint_SetTripPoints_Result data-text="TripPoint_SetTripPoints_Result"}
-*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=103)*
+*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=100)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="TripPoint_SetTripPoints_Result.response">
@@ -431,7 +378,7 @@ clients to clear previously configured trip point.</p>
 </table>
 
 ### TripPoint_WaitForAnyTripPoint_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TripPoint_WaitForAnyTripPoint_Result data-text="TripPoint_WaitForAnyTripPoint_Result"}
-*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=109)*
+*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=106)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="TripPoint_WaitForAnyTripPoint_Result.response">
@@ -467,11 +414,11 @@ clients to clear previously configured trip point.</p>
 
 ### TripPointService {#TripPointService data-text="TripPointService"}
 
-*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=116)*
+*Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=111)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="trippoint">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=117">trippoint</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=112">trippoint</a></td>
             <td>
                 <code>fuchsia.hardware.trippoint/TripPoint</code>
             </td>
