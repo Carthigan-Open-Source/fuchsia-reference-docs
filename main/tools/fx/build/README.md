@@ -10,6 +10,8 @@ Command | Description
 [clean-build](../cmd/clean-build.md) | Clean the build directory and then perform a full build
 [cleandead](../cmd/cleandead.md) | Delete stale generated files in the build output directory.
 [cleandead-build](../cmd/cleandead-build.md) | Delete stale generated files and then perform a full build.
+[cleanrepo](../cmd/cleanrepo.md) | Remove the published repsitory in amber-files/.
+[cleanrepo-build](../cmd/cleanrepo-build.md) | Remove the published repsitory in amber-files/ and perform a full build.
 [cmc](../cmd/cmc.md) | Component manifest compiler
 [fargo](../cmd/fargo.md) | Fargo is a prototype Fuchsia-specific wrapper around Cargo
 [fetch-build-artifacts](../cmd/fetch-build-artifacts.md) | TODO(https://fxbug.dev/42139110): under construction.

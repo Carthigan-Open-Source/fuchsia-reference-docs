@@ -30,6 +30,8 @@ Command | Category | Description
 [clean-build](cmd/clean-build.md) | [Build](build/README.md) | Clean the build directory and then perform a full build
 [cleandead](cmd/cleandead.md) | [Build](build/README.md) | Delete stale generated files in the build output directory.
 [cleandead-build](cmd/cleandead-build.md) | [Build](build/README.md) | Delete stale generated files and then perform a full build.
+[cleanrepo](cmd/cleanrepo.md) | [Build](build/README.md) | Remove the published repsitory in amber-files/.
+[cleanrepo-build](cmd/cleanrepo-build.md) | [Build](build/README.md) | Remove the published repsitory in amber-files/ and perform a full build.
 [cmc](cmd/cmc.md) | [Build](build/README.md) | Component manifest compiler
 [cp](cmd/cp.md) | [Device management](device_management/README.md) | copy a file to/from a target device
 [create-pb-zip](cmd/create-pb-zip.md) | [Other](other/README.md) | Create pb.zip suitable for flashing based on product\_bundles.json file.

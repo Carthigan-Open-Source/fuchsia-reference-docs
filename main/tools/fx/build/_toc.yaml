@@ -15,6 +15,10 @@ toc:
   path: /reference/tools/fx/cmd/cleandead.md
 - title: "cleandead-build"
   path: /reference/tools/fx/cmd/cleandead-build.md
+- title: "cleanrepo"
+  path: /reference/tools/fx/cmd/cleanrepo.md
+- title: "cleanrepo-build"
+  path: /reference/tools/fx/cmd/cleanrepo-build.md
 - title: "cmc"
   path: /reference/tools/fx/cmd/cmc.md
 - title: "fargo"
