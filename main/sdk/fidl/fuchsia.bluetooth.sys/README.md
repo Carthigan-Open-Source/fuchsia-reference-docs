@@ -1799,7 +1799,7 @@ clients drop their tokens.</p>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceClass'>DeviceClass</a></code>
             </td>
             <td><p>The device class of the peer, if known.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
 </table>

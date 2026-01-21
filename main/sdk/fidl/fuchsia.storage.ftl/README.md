@@ -5,7 +5,7 @@
 
 <p>Provides control of the FTL outside of the normal block operations
 (read/write/trim/etc) or filesystem operations (mount/unmount/format/etc).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span> <span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 25</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span> <span class="fidl-attribute fidl-version">Deprecated: 30</span> <span class="fidl-attribute fidl-version">Added: 25</span></div>
 
 
 ## **PROTOCOLS**

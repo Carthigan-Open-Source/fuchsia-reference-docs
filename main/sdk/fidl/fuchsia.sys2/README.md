@@ -515,7 +515,7 @@ monikers must start with &quot;./&quot;.</p>
 
 <p>Connects to the StorageAdmin protocol of a storage declared by an instance.
 Deprecated, use OpenStorageAdmin instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 11</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 30</span>  <span class="fidl-attribute fidl-version">Added: 11</span></div>
 
 
 
@@ -764,7 +764,7 @@ compatible with overnet.</p>
 ### OpenStorageAdmin {#RealmQuery.OpenStorageAdmin}
 
 <p>Connects to the StorageAdmin protocol of a storage declared by an instance.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 
 
 
@@ -949,7 +949,7 @@ This function may cause components to be resolved.</p>
 
 ## StorageAdmin {#StorageAdmin}
 *Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=52)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 30</span></div>
 
 
 ### DeleteAllStorageContents {#StorageAdmin.DeleteAllStorageContents}
@@ -1155,7 +1155,7 @@ the storage if it hasn't been already.</p>
 *Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=109)*
 <p>An iterator protocol for returning a set of components using a storage capability. See
 |StorageAdmin.ListStorageInRealm| for more information.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 30</span></div>
 
 
 ### Next {#StorageIterator.Next}
@@ -1632,7 +1632,7 @@ Type: <code>uint32</code>
         <tr id="CreateError.DICTIONARY_AND_ADDITIONAL_INPUTS_SET">
 <td><h3 id="CreateError.DICTIONARY_AND_ADDITIONAL_INPUTS_SET" class="add-link hide-from-toc">DICTIONARY_AND_ADDITIONAL_INPUTS_SET</h3></td>
             <td><code>11</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
 </table>
@@ -1670,7 +1670,7 @@ in inputs only, for fuzzy matching.</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=35)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 30</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -2141,7 +2141,7 @@ Type: <code>uint32</code>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=17)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 30</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -2534,7 +2534,7 @@ including the collection name if the component is a child.</p>
 
 *Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=120)*
 <p>Metadata about status of the storage</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 30</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3243,7 +3243,7 @@ MAX_MONIKER_LENGTH + MAX_NAME_LENGTH + 26 (4222 characters).</p>
             <td><p>The maximum length of a storage instance ID.
 A storage instance ID is a 256-bit UUID, which when encoded
 in hex notation is 64 characters long.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 30</span></div>
 </td>
         </tr>
 </table>

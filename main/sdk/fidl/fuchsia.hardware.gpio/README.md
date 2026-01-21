@@ -428,7 +428,7 @@ Type: <code>uint32</code>
             <td>1</td>
             <td><p>The interrupt wakes up the system if the system is suspended.
 Must not be set if system suspend / resume is disabled.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 27</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 30</span>  <span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
         <tr id="InterruptOptions.TIMESTAMP_MONO">

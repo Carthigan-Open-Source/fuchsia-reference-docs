@@ -1,9 +1,9 @@
 toc:
 - versioning:
     library_name: fidl
-    versions: ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "20", "22", "23", "25", "26", "27", "28", "29", "HEAD"]
+    versions: ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "20", "22", "23", "25", "26", "27", "28", "29", "30", "HEAD"]
     selector_label: API Level
-    default_version: "29"
+    default_version: "30"
 - title: Overview
   path: /reference/fidl/README.md
 - title: API
@@ -544,7 +544,7 @@ toc:
     version_added: "16"
   - title: fuchsia.pkg.garbagecollector
     path: /reference/fidl/fuchsia.pkg.garbagecollector
-    version_added: "NEXT"
+    version_added: "30"
   - title: fuchsia.pkg.resolution
     path: /reference/fidl/fuchsia.pkg.resolution
     version_added: "HEAD"
@@ -616,7 +616,7 @@ toc:
     version_added: "18"
   - title: fuchsia.storage.blobfs
     path: /reference/fidl/fuchsia.storage.blobfs
-    version_added: "NEXT"
+    version_added: "30"
   - title: fuchsia.storage.ftl
     path: /reference/fidl/fuchsia.storage.ftl
     version_added: "25"

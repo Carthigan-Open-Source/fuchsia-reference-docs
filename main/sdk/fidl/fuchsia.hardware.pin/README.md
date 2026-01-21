@@ -216,7 +216,7 @@ Type: <code>uint32</code>
         <tr id="Pull.BUS_HOLD">
 <td><h3 id="Pull.BUS_HOLD" class="add-link hide-from-toc">BUS_HOLD</h3></td>
             <td><code>3</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
 </table>
@@ -284,7 +284,7 @@ Type: <code>uint32</code>
                 <code>bool</code>
             </td>
             <td><p>Determines whether the interrupt is wakeable or not.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
         <tr id="Configuration.slew_rate">
@@ -295,7 +295,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>Configures how quickly the pin can transition between high and low states. The
 interpretation of <code>slew_rate</code> is controller dependent.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
 </table>

@@ -608,7 +608,7 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
 <td><h3 id="RebootReason.ANDROID_NO_REASON" class="add-link hide-from-toc">ANDROID_NO_REASON</h3></td>
             <td><code>25</code></td>
             <td><p>An Android-initiated shutdown that Starnix doesn't know the reason for.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
         <tr id="RebootReason.ANDROID_RESCUE_PARTY">

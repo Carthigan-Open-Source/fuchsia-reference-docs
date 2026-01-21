@@ -1031,7 +1031,7 @@ This is a security feature, usable for fullmac or softmac.</p>
             <td><p>Indicates whether the driver is compatible with SAE hash-to-element.
 In the SME handler case, this just means passing through SAE frames
 with the SAE_HASH_TO_ELEMENT status code.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
 </table>

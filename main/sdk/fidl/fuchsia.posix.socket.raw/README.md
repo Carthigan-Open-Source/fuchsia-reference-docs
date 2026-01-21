@@ -2537,7 +2537,7 @@ mark can be set independently in each domain.</p>
 ### SetReusePort {#Socket.SetReusePort}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 
 
 
@@ -2568,7 +2568,7 @@ mark can be set independently in each domain.</p>
 
 ### SetReusePortDeprecated {#Socket.SetReusePortDeprecated}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 30</span> <span class="fidl-attribute fidl-version">Added: 30</span></div>
 
 
 

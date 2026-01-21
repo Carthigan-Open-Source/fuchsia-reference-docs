@@ -4951,7 +4951,7 @@ contrast, a participant not using any pad_* constraint can use
 <code>size_bytes</code> rounded up to a page size boundary or said participant can
 use raw_vmo_size, but for that participant, using <code>size_bytes</code> rounded
 up to the page size can avoid mapping a few pages.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
 </table>
@@ -5888,7 +5888,7 @@ following can also help:</p>
 <li><code>size_alignment.height</code> - any participant setting to a value greater
 than 1</li>
 </ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
         <tr id="ImageFormatConstraints.pad_beyond_image_size_bytes">
@@ -5920,7 +5920,7 @@ these bytes may be the same bytes requested via other participant's
 pad_* constraints.</p>
 <p>Do not write to these bytes outside time intervals during which
 writing to pixel data is permitted.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
 </table>

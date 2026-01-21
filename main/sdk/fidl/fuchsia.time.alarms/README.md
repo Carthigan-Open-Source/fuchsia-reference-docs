@@ -454,14 +454,14 @@ an empty value for <code>alarm_id</code>.</p>
             <td><code>5</code></td>
             <td><p>The driver connection was cut off. The wake alarms service can not
 recover.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
         <tr id="WakeAlarmsError.DRIVER">
 <td><h3 id="WakeAlarmsError.DRIVER" class="add-link hide-from-toc">DRIVER</h3></td>
             <td><code>6</code></td>
             <td><p>The driver reported an internal error. This is a driver bug most likely.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
 </table>

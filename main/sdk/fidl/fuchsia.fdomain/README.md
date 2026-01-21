@@ -470,7 +470,7 @@
 
 ### GetKoid {#FDomain.GetKoid}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 
 
 

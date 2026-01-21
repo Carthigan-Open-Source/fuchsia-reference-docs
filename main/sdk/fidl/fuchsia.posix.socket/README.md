@@ -2138,7 +2138,7 @@ mark can be set independently in each domain.</p>
 ### SetReusePort {#BaseDatagramSocket.SetReusePort}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 
 
 
@@ -2169,7 +2169,7 @@ mark can be set independently in each domain.</p>
 
 ### SetReusePortDeprecated {#BaseDatagramSocket.SetReusePortDeprecated}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 30</span> <span class="fidl-attribute fidl-version">Added: 30</span></div>
 
 
 
@@ -4393,7 +4393,7 @@ mark can be set independently in each domain.</p>
 ### SetReusePort {#BaseNetworkSocket.SetReusePort}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 
 
 
@@ -4424,7 +4424,7 @@ mark can be set independently in each domain.</p>
 
 ### SetReusePortDeprecated {#BaseNetworkSocket.SetReusePortDeprecated}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 30</span> <span class="fidl-attribute fidl-version">Added: 30</span></div>
 
 
 
@@ -5333,7 +5333,7 @@ mark can be set independently in each domain.</p>
 ### SetReusePort {#BaseSocket.SetReusePort}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 
 
 
@@ -5364,7 +5364,7 @@ mark can be set independently in each domain.</p>
 
 ### SetReusePortDeprecated {#BaseSocket.SetReusePortDeprecated}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 30</span> <span class="fidl-attribute fidl-version">Added: 30</span></div>
 
 
 
@@ -7672,7 +7672,7 @@ mark can be set independently in each domain.</p>
 ### SetReusePort {#DatagramSocket.SetReusePort}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 
 
 
@@ -7703,7 +7703,7 @@ mark can be set independently in each domain.</p>
 
 ### SetReusePortDeprecated {#DatagramSocket.SetReusePortDeprecated}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 30</span> <span class="fidl-attribute fidl-version">Added: 30</span></div>
 
 
 
@@ -10694,7 +10694,7 @@ mark can be set independently in each domain.</p>
 ### SetReusePort {#StreamSocket.SetReusePort}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 
 
 
@@ -10725,7 +10725,7 @@ mark can be set independently in each domain.</p>
 
 ### SetReusePortDeprecated {#StreamSocket.SetReusePortDeprecated}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 30</span> <span class="fidl-attribute fidl-version">Added: 30</span></div>
 
 
 
@@ -13532,7 +13532,7 @@ mark can be set independently in each domain.</p>
 ### SetReusePort {#SynchronousDatagramSocket.SetReusePort}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 
 
 
@@ -13563,7 +13563,7 @@ mark can be set independently in each domain.</p>
 
 ### SetReusePortDeprecated {#SynchronousDatagramSocket.SetReusePortDeprecated}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 30</span> <span class="fidl-attribute fidl-version">Added: 30</span></div>
 
 
 
@@ -18049,7 +18049,7 @@ readiness or shutdown-ness.</p>
 ### ReusePortOption [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ReusePortOption data-text="ReusePortOption"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=60)*
 <p>SO_REUSEPORT option.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ReusePortOption.disabled">
@@ -19128,7 +19128,7 @@ for errors on the zircon socket in the same call.</p>
             <td>
                 <code>zx/Handle</code></td>
             <td><p>A token used to identify a sharing domain used for SO_REUSEPORT.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
         <tr id="TcpState">

@@ -1039,7 +1039,7 @@ the primary node.</p>
 in. All drivers which specify the same identifier will be colocated into the same driver
 host. If the driver host hasn't been started, it will be started upon the time the node is
 bound to. </p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
 </table>
@@ -1551,7 +1551,7 @@ If the driver host hasn't been started, it will be started upon the time the nod
 to. Only respected if the driver binds directly to this node. If a composite binds to this
 node, then this field will be ignored as it should be expressed in the composite node spec
 instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
 </table>
@@ -2017,7 +2017,7 @@ Will not be provided when the symbol originates from the primary parent.</p>
             </td>
             <td><p>An offer that lives in the |offers_dictionary|. This is equivalent to a |zircon_transport|
 offer for all other purposes (eg. bind property generation).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
 </table>
@@ -2052,7 +2052,7 @@ offer for all other purposes (eg. bind property generation).</p>
                     <code>128</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
         <tr id="MAX_MODULE_NAME_LENGTH">
