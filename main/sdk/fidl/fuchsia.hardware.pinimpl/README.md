@@ -97,7 +97,9 @@ interrupts returned by <code>GetInterrupt()</code> if the client that requested 
 
 ### GetInterrupt {#PinImpl.GetInterrupt}
 
-<p>The PinImpl server should create a new interrupt object for each call to <code>GetInterrupt()</code>.</p>
+<p>The PinImpl server should create a new interrupt object for each call to <code>GetInterrupt()</code>.
+The interrupt corresponding to <code>pin</code> should be unmasked prior to being returned to the
+caller.</p>
 
 
 
@@ -164,6 +166,7 @@ interrupts returned by <code>GetInterrupt()</code> if the client that requested 
 
 ### ReleaseInterrupt {#PinImpl.ReleaseInterrupt}
 
+<p>The PinImpl server should mask the interrupt corresponding to <code>pin</code>.</p>
 
 
 
@@ -262,7 +265,7 @@ interrupts returned by <code>GetInterrupt()</code> if the client that requested 
 &lt;EMPTY&gt;
 
 ### PinImpl_Configure_Response  {#PinImpl_Configure_Response data-text="PinImpl_Configure_Response"}
-*Defined in [fuchsia.hardware.pinimpl/pin-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/pin-impl.fidl;l=55)*
+*Defined in [fuchsia.hardware.pinimpl/pin-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/pin-impl.fidl;l=58)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -277,7 +280,7 @@ interrupts returned by <code>GetInterrupt()</code> if the client that requested 
 </table>
 
 ### PinImpl_GetInterrupt_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PinImpl_GetInterrupt_Response data-text="PinImpl_GetInterrupt_Response"}
-*Defined in [fuchsia.hardware.pinimpl/pin-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/pin-impl.fidl;l=44)*
+*Defined in [fuchsia.hardware.pinimpl/pin-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/pin-impl.fidl;l=46)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -307,7 +310,7 @@ interrupts returned by <code>GetInterrupt()</code> if the client that requested 
 </table>
 
 ### PinImpl_ReleaseInterrupt_Response  {#PinImpl_ReleaseInterrupt_Response data-text="PinImpl_ReleaseInterrupt_Response"}
-*Defined in [fuchsia.hardware.pinimpl/pin-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/pin-impl.fidl;l=50)*
+*Defined in [fuchsia.hardware.pinimpl/pin-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/pin-impl.fidl;l=53)*
 
 &lt;EMPTY&gt;
 
@@ -457,7 +460,7 @@ arguments.</p>
 </table>
 
 ### PinImpl_Configure_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PinImpl_Configure_Result data-text="PinImpl_Configure_Result"}
-*Defined in [fuchsia.hardware.pinimpl/pin-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/pin-impl.fidl;l=55)*
+*Defined in [fuchsia.hardware.pinimpl/pin-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/pin-impl.fidl;l=58)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PinImpl_Configure_Result.response">
@@ -479,7 +482,7 @@ arguments.</p>
 </table>
 
 ### PinImpl_GetInterrupt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PinImpl_GetInterrupt_Result data-text="PinImpl_GetInterrupt_Result"}
-*Defined in [fuchsia.hardware.pinimpl/pin-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/pin-impl.fidl;l=44)*
+*Defined in [fuchsia.hardware.pinimpl/pin-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/pin-impl.fidl;l=46)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PinImpl_GetInterrupt_Result.response">
@@ -523,7 +526,7 @@ arguments.</p>
 </table>
 
 ### PinImpl_ReleaseInterrupt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PinImpl_ReleaseInterrupt_Result data-text="PinImpl_ReleaseInterrupt_Result"}
-*Defined in [fuchsia.hardware.pinimpl/pin-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/pin-impl.fidl;l=50)*
+*Defined in [fuchsia.hardware.pinimpl/pin-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/pin-impl.fidl;l=53)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PinImpl_ReleaseInterrupt_Result.response">
@@ -584,11 +587,11 @@ arguments.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.pinimpl/pin-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/pin-impl.fidl;l=60)*
+*Defined in [fuchsia.hardware.pinimpl/pin-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/pin-impl.fidl;l=63)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/pin-impl.fidl;l=61">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/pin-impl.fidl;l=64">device</a></td>
             <td>
                 <code>fuchsia.hardware.pinimpl/PinImpl</code>
             </td>
