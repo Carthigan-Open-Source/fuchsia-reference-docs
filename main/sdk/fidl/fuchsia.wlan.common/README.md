@@ -805,7 +805,7 @@ fuchsia.hardware.ethernet/EthernetFeature.</p>
 ### DfsFeature  {#DfsFeature data-text="DfsFeature"}
 
 
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=121)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=131)*
 <p>Dynamic Frequency Selection.
 See IEEE 802.11-2016 11.9.
 This is a spectrum management feature, usable for fullmac or softmac.</p>
@@ -951,6 +951,27 @@ This is a security feature, usable for fullmac or softmac.</p>
         </tr>
 </table>
 
+### OweFeature  {#OweFeature data-text="OweFeature"}
+
+
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=115)*
+<p>Opportunistic Wireless Encryption.
+See RFC 8110.
+This is a security feature, usable for fullmac or softmac.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="OweFeature.supported">
+<td><h3 id="OweFeature.supported" class="add-link hide-from-toc">1</h3></td>
+            <td><code>supported</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### ProbeResponseOffloadExtension  {#ProbeResponseOffloadExtension data-text="ProbeResponseOffloadExtension"}
 
 
@@ -1070,7 +1091,7 @@ This is a discovery extension, expected to be used for softmac only.</p>
 ### SecuritySupport  {#SecuritySupport data-text="SecuritySupport"}
 
 
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=113)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=121)*
 <p>Features related to security / access control and data confidentiality.
 See IEEE 802.11-2016 4.5.4 and 802.11-2016 12.</p>
 
@@ -1092,12 +1113,21 @@ See IEEE 802.11-2016 4.5.4 and 802.11-2016 12.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="SecuritySupport.owe">
+<td><h3 id="SecuritySupport.owe" class="add-link hide-from-toc">3</h3></td>
+            <td><code>owe</code></td>
+            <td>
+                <code><a class='link' href='#OweFeature'>OweFeature</a></code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### SpectrumManagementSupport  {#SpectrumManagementSupport data-text="SpectrumManagementSupport"}
 
 
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=131)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=141)*
 <p>Features related to spectrum management.
 See IEEE 802.11-2016 4.5.5, 11.8, and 11.9.</p>
 
