@@ -27,7 +27,7 @@ The Product-provided configuration details.
         <tr id="starnix_containers">
             <td><code>starnix_containers</code></td>
             <td><code>vector</code></td>
-            <td>Inputs for generating Starnix Container</td>
+            <td>Inputs for generating Starnix Containers</td>
             <td></td>
         </tr>
         <tr id="session">

@@ -641,14 +641,18 @@ no description</td>
     <td>no description</td>
 </tr>
 <tr>
-    <td><a href="/reference/assembly/StarnixImage">StarnixImage</a></td>
-    <td>A Starnix image with its type and path.</td>
+    <td><a href="/reference/assembly/StarnixHalConfig">StarnixHalConfig</a></td>
+    <td>no description</td>
 </tr>
 <tr>
-    <td><a href="/reference/assembly/StarnixImageType">StarnixImageType</a></td>
-    <td>Failed to generate docs for complex StarnixImageType enum: b/332348955 or b/436293725
+    <td><a href="/reference/assembly/StarnixImages">StarnixImages</a></td>
+    <td>no description</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/StarnixImagesOrPackage">StarnixImagesOrPackage</a></td>
+    <td>Failed to generate docs for complex StarnixImagesOrPackage enum: b/332348955 or b/436293725
 
-The type of a Starnix image.</td>
+no description</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/StarnixVolumeConfig">StarnixVolumeConfig</a></td>

@@ -22,15 +22,17 @@ no description
             <td>Path to extra init scripts, will go in /odm/etc/init. Can be passed more than once.</td>
             <td></td>
         </tr>
-        <tr id="images">
-            <td><code>images</code></td>
-            <td><code>vector</code></td>
-            <td>File system images to include in the container</td>
-            <td></td>
+        <tr id="images_or_package">
+            <td><code>images_or_package</code></td>
+            <td><code><a class='link' href="../StarnixImagesOrPackage">StarnixImagesOrPackage</code></td>
+            <td>Initially, we have images, but at some point we have converted it to a package, and we should track that for hybrid assembly.
+
+The fields above are whatever we need for either container generation or hybrid container generation. If there is something we only need for container generation, we could consider moving it into StarnixImages.</td>
+            <td>\[object]</td>
         </tr>
         <tr id="hals">
             <td><code>hals</code></td>
-            <td><code>Utf8PathBuf</code></td>
+            <td><code>vector</code></td>
             <td>Config for HAL packages</td>
             <td></td>
         </tr>
