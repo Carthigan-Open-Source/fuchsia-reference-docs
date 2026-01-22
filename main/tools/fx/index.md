@@ -139,6 +139,7 @@ Command | Category | Description
 [blobstats](cmd/blobstats.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | compute some blobfs statistics from the build
 [bt-snoop-from-snapshot](cmd/bt-snoop-from-snapshot.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | extract a snoop log from a snapshot as pcap formatted data
 [build-main-pb](cmd/build-main-pb.md) | [Build](build/README.md) | build the current default product bundle
+[build-zbi](cmd/build-zbi.md) | [Kernel](kernel/README.md) | Publish a product zbi to be flashed to a device for development.
 [check-deps](cmd/check-deps.md) | [Build](build/README.md) | checks dependency graph in areas
 [check-goldens](cmd/check-goldens.md) | [Source tree](source_tree/README.md) | Checks all golden file comparisons in the GN build graph.
 [check-licenses](cmd/check-licenses.md) | [Documentation](documentation/README.md) | analyze the license state of a given package or directory

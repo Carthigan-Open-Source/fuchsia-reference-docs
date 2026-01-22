@@ -35,6 +35,10 @@ toc:
   path: /reference/tools/fx/internal_api/README.md
   section:
   - include: /reference/tools/fx/internal_api/_toc.yaml
+- title: "Kernel commands"
+  path: /reference/tools/fx/kernel/README.md
+  section:
+  - include: /reference/tools/fx/kernel/_toc.yaml
 - title: "Other commands"
   path: /reference/tools/fx/other/README.md
   section:
