@@ -15,7 +15,6 @@ included in the Fuchsia IDK.
 | name | A unique name for this target. | <a href="https://bazel.build/concepts/labels#target-names">Name</a> | required | - |
 | aemu_runfiles | emulator runfiles | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | assembly_config | assembly_config tool executable. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
-| bootserver | bootserver executable | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | blobfs | blobfs tool executable. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | blobfs_manifest | blobfs tool's manifest, required by ffx. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | bindc | bindc tool executable. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
