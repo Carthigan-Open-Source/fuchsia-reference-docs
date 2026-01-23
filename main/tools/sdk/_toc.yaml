@@ -7,8 +7,6 @@ toc:
   path: "/reference/tools/sdk/blobfs-compression.md"
 - title: blobfs_do_not_depend
   path: "/reference/tools/sdk/blobfs_do_not_depend.md"
-- title: bootserver
-  path: "/reference/tools/sdk/bootserver.md"
 - title: cmc
   path: "/reference/tools/sdk/cmc.md"
 - title: configc
