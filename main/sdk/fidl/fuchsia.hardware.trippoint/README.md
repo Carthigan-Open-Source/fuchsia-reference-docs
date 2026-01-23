@@ -8,6 +8,44 @@
 
 ## **PROTOCOLS**
 
+## Debug {#Debug}
+*Defined in [fuchsia.hardware.trippoint/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/debug.fidl;l=10)*
+<p>Debug protocol to fake tripping trip points.</p>
+
+
+### Trip {#Debug.Trip}
+
+<p>Trips the trip point with index if it exists. If not, returns ZX_ERR_NOT_FOUND. Note that
+for OneShot trip points, if it is tripped, it gets cleared. Tripping manually with this
+method will have the same effect.</p>
+
+
+
+#### Request {#Debug.Trip_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Debug.Trip_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Debug_Trip_Result'>Debug_Trip_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## TripPoint {#TripPoint}
 *Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=79)*
 <p>The server should enforce that only one client may be connected and
@@ -103,6 +141,11 @@ all configured trip points are cleared by a call to SetTripPoints.</p>
 
 ### ClearedTripPoint  {#ClearedTripPoint data-text="ClearedTripPoint"}
 *Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=45)*
+
+&lt;EMPTY&gt;
+
+### Debug_Trip_Response  {#Debug_Trip_Response data-text="Debug_Trip_Response"}
+*Defined in [fuchsia.hardware.trippoint/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/debug.fidl;l=16)*
 
 &lt;EMPTY&gt;
 
@@ -284,6 +327,36 @@ no longer configured and must be rearmed before it can fire again.</p>
 
 ## **UNIONS**
 
+### Debug_Trip_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Debug_Trip_Result data-text="Debug_Trip_Result"}
+*Defined in [fuchsia.hardware.trippoint/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/debug.fidl;l=16)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Debug_Trip_Result.response">
+<td><h3 id="Debug_Trip_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Debug_Trip_Response'>Debug_Trip_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Debug_Trip_Result.err">
+<td><h3 id="Debug_Trip_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Debug_Trip_Result.framework_err">
+<td><h3 id="Debug_Trip_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### TripPointValue [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TripPointValue data-text="TripPointValue"}
 *Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=25)*
 <p>A union that defines all the possible types of trip points.</p>
@@ -412,6 +485,19 @@ clients to clear previously configured trip point.</p>
 
 ## **SERVICES**
 
+### TripPointDebugService {#TripPointDebugService data-text="TripPointDebugService"}
+
+*Defined in [fuchsia.hardware.trippoint/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/debug.fidl;l=19)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="debug">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/debug.fidl;l=20">debug</a></td>
+            <td>
+                <code>fuchsia.hardware.trippoint/Debug</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
 ### TripPointService {#TripPointService data-text="TripPointService"}
 
 *Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=111)*
