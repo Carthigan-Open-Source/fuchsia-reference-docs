@@ -854,6 +854,16 @@ Releasing this will reset the operation.</p>
             <td><p>List of dispatchers .</p>
 </td>
         </tr>
+        <tr id="DriverHostInfo.name">
+<td><h3 id="DriverHostInfo.name" class="add-link hide-from-toc">5</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Optional name of the driver host.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### NodeBindingInfo  {#NodeBindingInfo data-text="NodeBindingInfo"}
@@ -1003,7 +1013,7 @@ start, and the node is no longer running its driver instance.</p>
 ### TestNodeAddArgs  {#TestNodeAddArgs data-text="TestNodeAddArgs"}
 
 
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=129)*
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=133)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1343,7 +1353,7 @@ start, and the node is no longer running its driver instance.</p>
 ### RestartRematchFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RestartRematchFlags data-text="RestartRematchFlags"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=141)*
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=145)*
 <p>These flags indicate when a |fuchsia.driver.index.DriverIndex::MatchDriver| call should be
 made for a node that is restarting in order to find a new driver, instead of reusing the driver
 that was previously bound to the node.</p>
