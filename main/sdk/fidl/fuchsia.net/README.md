@@ -258,7 +258,7 @@ independently.</p>
 ### Marks  {#Marks data-text="Marks"}
 
 
-*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=103)*
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=116)*
 <p>Includes all the marks the platform supports.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -339,6 +339,22 @@ independently.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MARK_DOMAIN_SOCKET_UID">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=111">MARK_DOMAIN_SOCKET_UID</a></td>
+            <td><p>Fuchsia does not have UIDs, we use the <code>MARK_2</code> domain mark to store the
+UID of the process that created the sockets when the socket was created
+by a process running in Starnix. This mark should be left unset otherwise.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="MARK_DOMAIN_SO_MARK">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=105">MARK_DOMAIN_SO_MARK</a></td>
+            <td><p><code>MARK_1</code> domain is used to store the <code>SO_MARK</code> value set by Starnix
+processes. If a mark in this domain is absent, it will be reported to
+applications as a <code>0</code> since that is the default mark value on Linux.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
         <tr id="MAX_HOSTNAME_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=9">MAX_HOSTNAME_SIZE</a></td>
                 <td>
@@ -383,7 +399,7 @@ by a period (e.g. abc.com has two labels, 'abc' and 'com').</p>
 </td>
         </tr>
         <tr id="RouteMetric">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=111">RouteMetric</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=124">RouteMetric</a></td>
             <td>
                 <code>uint32</code></td>
             <td><p>The metric of a route. Lower metrics indicate higher priority.</p>
