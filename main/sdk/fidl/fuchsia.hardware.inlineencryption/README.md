@@ -104,6 +104,103 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
         </tr>
 </table>
 
+## DriverDevice {#DriverDevice}
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=51)*
+<p>A driver transport variant of the <code>Device</code> protocol.</p>
+
+
+### DeriveRawSecret {#DriverDevice.DeriveRawSecret}
+
+<p>Derives a raw software secret from the ephemerally wrapped <code>wrapped_key</code>. <code>wrapped_key</code>
+must be a key wrapped by the inline encryption hardware (in the same session/boot) via a
+separate mechanism to this protocol. The returned secret can be used for non-inline
+cryptographic operations e.g. it can be used for encrypting filesystem metadata not covered
+by inline encryption.
+Returns</p>
+<ul>
+<li>ZX_ERR_INVALID_ARGS if <code>wrapped_key</code> is not the expected size or if the <code>wrapped_key</code>
+fails authentication (e.g. wrapped_key is from a previous boot).</li>
+<li>ZX_ERR_TIMED_OUT if the operation times out.</li>
+<li>ZX_ERR_INTERNAL if the operation failed for any other reason.</li>
+</ul>
+
+
+
+#### Request {#DriverDevice.DeriveRawSecret_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>wrapped_key</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#DriverDevice.DeriveRawSecret_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_DeriveRawSecret_Result'>Device_DeriveRawSecret_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### ProgramKey {#DriverDevice.ProgramKey}
+
+<p>Programs the ephemerally wrapped <code>wrapped_key</code> into the inline encryption hardware in the
+next available <code>slot</code>. All slots programmed via the connection this method is called on
+will be evicted once the connection is dropped. It is not possible to evict individual keys
+(not for any technical reasons; a need for this has not yet arisen). <code>wrapped_key</code> must be
+a key wrapped by the inline encryption hardware (in the same session/boot) via a separate
+mechanism to this protocol.</p>
+<p>Returns</p>
+<ul>
+<li>ZX_ERR_NO_RESOURCES if there are no available key slots.</li>
+<li>ZX_ERR_INVALID_ARGS if <code>wrapped_key</code> is not the expected size or if the <code>wrapped_key</code>
+fails authentication (e.g. wrapped_key is from a previous boot).</li>
+<li>ZX_ERR_TIMED_OUT if the operation times out.</li>
+<li>ZX_ERR_INTERNAL if the operation failed for any other reason.</li>
+</ul>
+
+
+
+#### Request {#DriverDevice.ProgramKey_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>wrapped_key</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>data_unit_size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#DriverDevice.ProgramKey_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_ProgramKey_Result'>Device_ProgramKey_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
@@ -188,19 +285,3 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
 
 
 
-
-## **SERVICES**
-
-### Service {#Service data-text="Service"}
-
-*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=48)*
-<table>
-    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
-        <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=49">device</a></td>
-            <td>
-                <code>fuchsia.hardware.inlineencryption/Device</code>
-            </td>
-            <td>Channel</td>
-        </tr>
-</table>
