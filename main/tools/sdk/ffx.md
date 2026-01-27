@@ -3927,6 +3927,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [list](#ffx_driver_host_list) | List driver hosts and drivers loaded within them
+| [show](#ffx_driver_host_show) | Show details about a specific drivers host
 
 
 
@@ -3958,6 +3959,42 @@ __Examples__
 <pre>To list all driver hosts:
 
     $ driver host list</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
+
+
+#### show {#ffx_driver_host_show}
+
+Show details about a specific drivers host
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver host show [-s] [-r] [-t] pid_or_name
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
+| <nobr>-r, --runtime</nobr> | whether to print driver runtime info for the driver host.
+| <nobr>-t, --stack-trace</nobr> | whether to print stack traces for the driver host.
+
+
+
+
+__Examples__
+
+
+<pre>To show information about a specific driver host:
+
+    $ driver host show <PID></pre>
 
 
 
