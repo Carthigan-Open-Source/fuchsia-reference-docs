@@ -18964,7 +18964,7 @@ Record a trace.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx trace start [--buffering-mode <buffering-mode>] [--buffer-size <buffer-size>] [--categories <categories>] [--duration <duration>] [--output <output>] [--background] [-v] [--on-boot] [--trigger <trigger...>] [--no-symbolize] [--no-verify-trace]
+Usage:  ffx trace start [--buffering-mode <buffering-mode>] [--buffer-size <buffer-size>] [--categories <categories>] [--duration <duration>] [--output <output>] [--background] [-v] [--on-boot] [--trigger <trigger...>] [--no-symbolize] [--no-verify-trace] [--retain-raw-fidl]
 
 ```
 
@@ -18982,6 +18982,7 @@ __Options__ | &nbsp;
 | <nobr>--trigger</nobr> | a trigger consists of an alert leading to an action. An alert is written into the code being traced, and an action here is what to do when the alert has happened. The list of supported actions are: 'terminate'. The expected format is "<alert>:<action>" ex:   -trigger "my_alert:terminate" This can be used with a duration, but keep in mind that this introduces a race between whether the alert leads to an action, and when the trace stops from the duration being reached. Triggers can only be used in the background outside of interactive mode.
 | <nobr>--no-symbolize</nobr> | prevent symbolization of the trace file. Defaults to false. If the 'kernel:ipc' category is not included in tracing, this flag does nothing. Otherwise this flag will prevent the symbolization of the kernel IPC traces, leaving the ordinals as is in the trace. This flag is only used if tracing is manually stopped.
 | <nobr>--no-verify-trace</nobr> | prevent checking the trace data when stopping tracing. Defaults to false. If this flag is enabled, trace result analysis will not be triggered.
+| <nobr>--retain-raw-fidl</nobr> | retain raw FIDL-related trace arguments after symbolization. Defaults to false.
 
 
 
@@ -19061,7 +19062,7 @@ Stops an active running trace.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx trace stop [--output <output>] [-v] [--no-symbolize] [--no-verify-trace]
+Usage:  ffx trace stop [--output <output>] [-v] [--no-symbolize] [--no-verify-trace] [--retain-raw-fidl]
 
 ```
 
@@ -19072,6 +19073,7 @@ __Options__ | &nbsp;
 | <nobr>-v, --verbose</nobr> | increase verbosity of command output. Defaults to false. Enabling this prints stats from trace providers including the number of records dropped, wrapped buffers count, % of durable buffer used and non durable bytes written.
 | <nobr>--no-symbolize</nobr> | prevent symbolization of the trace file. Defaults to false. If the 'kernel:ipc' category is not included in tracing, this flag does nothing. Otherwise this flag will prevent the symbolization of the kernel IPC traces, leaving only the ordinals in the trace.
 | <nobr>--no-verify-trace</nobr> | prevent checking the trace data when stopping tracing. Defaults to false. If this flag is enabled, trace result analysis will not be triggered.
+| <nobr>--retain-raw-fidl</nobr> | retain raw FIDL-related trace arguments after symbolization. Defaults to false.
 
 
 
@@ -19088,7 +19090,7 @@ Symbolizes the provided ordinal
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx trace symbolize [--ordinal <ordinal>] [--fxt <fxt>] [--outfile <outfile>] [--ir-path <ir-path...>]
+Usage:  ffx trace symbolize [--ordinal <ordinal>] [--fxt <fxt>] [--outfile <outfile>] [--ir-path <ir-path...>] [--retain-raw-fidl]
 
 ```
 
@@ -19099,6 +19101,7 @@ __Options__ | &nbsp;
 | <nobr>--fxt</nobr> | trace file to be symbolized.
 | <nobr>--outfile</nobr> | symbolized file path. Defaults to overwriting the input file.
 | <nobr>--ir-path</nobr> | additional IR files to use for symbolization. Path provided must be absolute or relative to $FUCHSIA_BUILD_DIR. If not provided, only the files listed in $FUCHSIA_BUILD_DIR/all_fidl_json.txt will be checked.
+| <nobr>--retain-raw-fidl</nobr> | retain raw FIDL-related trace arguments after symbolization. Defaults to false.
 
 
 
