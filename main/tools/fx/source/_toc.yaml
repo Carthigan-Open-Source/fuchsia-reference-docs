@@ -1,3 +1,5 @@
 toc:
+- title: "cog"
+  path: /reference/tools/fx/cmd/cog.md
 - title: "git"
   path: /reference/tools/fx/cmd/git.md
