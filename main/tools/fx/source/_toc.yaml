@@ -1,5 +1,7 @@
 toc:
 - title: "cog"
   path: /reference/tools/fx/cmd/cog.md
+- title: "cog-clean"
+  path: /reference/tools/fx/cmd/cog-clean.md
 - title: "git"
   path: /reference/tools/fx/cmd/git.md

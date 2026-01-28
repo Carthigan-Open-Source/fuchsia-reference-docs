@@ -34,6 +34,7 @@ Command | Category | Description
 [cleanrepo-build](cmd/cleanrepo-build.md) | [Build](build/README.md) | Remove the published repsitory in amber-files/ and perform a full build.
 [cmc](cmd/cmc.md) | [Build](build/README.md) | Component manifest compiler
 [cog](cmd/cog.md) | [Source](source/README.md) | Run fx commands in the cog workspace.
+[cog-clean](cmd/cog-clean.md) | [Source](source/README.md) | Clean up the stale CartFS directories.
 [cp](cmd/cp.md) | [Device management](device_management/README.md) | copy a file to/from a target device
 [create-pb-zip](cmd/create-pb-zip.md) | [Other](other/README.md) | Create pb.zip suitable for flashing based on product\_bundles.json file.
 [create](cmd/create.md) | [Source tree](source_tree/README.md) | Scaffold new projects
