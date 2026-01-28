@@ -10,12 +10,6 @@ Platform configuration options for driver framework support.
             <td>Fuzzing configuration used for testing.</td>
             <td></td>
         </tr>
-        <tr id="enable_driver_index_stop_on_idle">
-            <td><code>enable_driver_index_stop_on_idle</code></td>
-            <td><code>bool</code></td>
-            <td>Whether to enable the driver index's stop_on_idle feature, where it waits until it reaches an idle timeout, escrows its state and handles, then exits. If unspecified, this will default to `false`. See: https://fuchsia.dev/fuchsia-src/development/components/stop_idle</td>
-            <td></td>
-        </tr>
         <tr id="eager_drivers">
             <td><code>eager_drivers</code></td>
             <td><code>vector</code></td>
