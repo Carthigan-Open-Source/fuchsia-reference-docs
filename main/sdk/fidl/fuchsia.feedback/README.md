@@ -544,6 +544,14 @@ of its critical processes crashed.</p>
 Use DEVELOPER_REQUEST below instead.</p>
 </td>
         </tr>
+        <tr id="RebootReason.USER_REQUEST_DEVICE_STUCK">
+<td><h3 id="RebootReason.USER_REQUEST_DEVICE_STUCK" class="add-link hide-from-toc">USER_REQUEST_DEVICE_STUCK</h3></td>
+            <td><code>26</code></td>
+            <td><p>The device rebooted because the end user of the device initiated the reboot because the
+device was stuck.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
         <tr id="RebootReason.DEVELOPER_REQUEST">
 <td><h3 id="RebootReason.DEVELOPER_REQUEST" class="add-link hide-from-toc">DEVELOPER_REQUEST</h3></td>
             <td><code>22</code></td>
@@ -643,7 +651,7 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
 ### ShutdownAction [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ShutdownAction data-text="ShutdownAction"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=165)*
+*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=170)*
 <p>How a device last shutdown.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 

@@ -650,6 +650,13 @@ Type: <code>uint32</code>
 Use DEVELOPER_REQUEST below instead.</p>
 </td>
         </tr>
+        <tr id="ShutdownReason.USER_REQUEST_DEVICE_STUCK">
+<td><h3 id="ShutdownReason.USER_REQUEST_DEVICE_STUCK" class="add-link hide-from-toc">USER_REQUEST_DEVICE_STUCK</h3></td>
+            <td><code>16</code></td>
+            <td><p>The end user of the device initiated the shutdown because the device was stuck.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
         <tr id="ShutdownReason.DEVELOPER_REQUEST">
 <td><h3 id="ShutdownReason.DEVELOPER_REQUEST" class="add-link hide-from-toc">DEVELOPER_REQUEST</h3></td>
             <td><code>2</code></td>
