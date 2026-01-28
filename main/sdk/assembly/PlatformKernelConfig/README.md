@@ -57,7 +57,7 @@ Platform configuration options for the kernel area.
             <td><code>uint32</code></td>
             <td>Sets the "memory loops" parameter for jitterentropy. When jitterentropy is performing memory operations (to increase variation in CPU timing), this controls how many times the memory access routine is repeated. This parameter is only used when `kernel.jitterentropy.raw` is true. If the value of this parameter is `0` or if `kernel.jitterentropy.raw` is `false`, then jitterentropy chooses the number of loops is a random-ish way.
 
-Please tune to specific CPU prior to setting and provide validation data like entropy rating to associated CL (similar process to go/fuchsia-jitterentropy-sorrel)</td>
+Please tune to specific CPU prior to setting and provide validation data like entropy rating to associated CL (similar process to go/fuchsia-per-device:jitter)</td>
             <td></td>
         </tr>
         <tr id="jitterentropy_ll">
@@ -65,7 +65,7 @@ Please tune to specific CPU prior to setting and provide validation data like en
             <td><code>uint32</code></td>
             <td>Sets the "LFSR loops" parameter for jitterentropy. When jitterentropy is performing CPU-intensive LFSR operations (to increase variation in CPU timing), this controls how many times the LFSR routine is repeated.  This parameter is only used when `kernel.jitterentropy.raw` is true. If the value of this parameter is `0` or if `kernel.jitterentropy.raw` is `false`, then jitterentropy chooses the number of loops is a random-ish way.
 
-Please tune to specific CPU prior to setting and provide validation data like entropy rating to associated CL (similar process to go/fuchsia-jitterentropy-sorrel)</td>
+Please tune to specific CPU prior to setting and provide validation data like entropy rating to associated CL (similar process to go/fuchsia-per-device:jitter)</td>
             <td></td>
         </tr>
         <tr id="jitterentropy_entropy_per_1000_bytes">
@@ -75,7 +75,7 @@ Please tune to specific CPU prior to setting and provide validation data like en
 
 The value is calculated as: 0.1 (safety factor) * <entropy bit per byte> * 1000
 
-Please tune to specific CPU prior to setting and provide validation data like entropy rating to associated CL (similar process to go/fuchsia-jitterentropy-sorrel)</td>
+Please tune to specific CPU prior to setting and provide validation data like entropy rating to associated CL (similar process to go/fuchsia-per-device:jitter)</td>
             <td></td>
         </tr>
         <tr id="jitterentropy_bs">
@@ -83,7 +83,7 @@ Please tune to specific CPU prior to setting and provide validation data like en
             <td><code>uint32</code></td>
             <td>Sets the "memory block size" parameter for jitterentropy. When jitterentropy is performing memory operations (to increase variation in CPU timing), the memory will be accessed in blocks of this size.
 
-Please tune to specific CPU prior to setting and provide validation data like entropy rating to associated CL (similar process to go/fuchsia-jitterentropy-sorrel)</td>
+Please tune to specific CPU prior to setting and provide validation data like entropy rating to associated CL (similar process to go/fuchsia-per-device:jitter)</td>
             <td></td>
         </tr>
         <tr id="jitterentropy_bc">
@@ -91,7 +91,7 @@ Please tune to specific CPU prior to setting and provide validation data like en
             <td><code>uint32</code></td>
             <td>Sets the "memory block count" parameter for jitterentropy. When jitterentropy is performing memory operations (to increase variation in CPU timing), this controls how many blocks (of size `kernel.jitterentropy.bs`) are accessed.
 
-Please tune to specific CPU prior to setting and provide validation data like entropy rating to associated CL (similar process to go/fuchsia-jitterentropy-sorrel)</td>
+Please tune to specific CPU prior to setting and provide validation data like entropy rating to associated CL (similar process to go/fuchsia-per-device:jitter)</td>
             <td></td>
         </tr>
         <tr id="heap">
