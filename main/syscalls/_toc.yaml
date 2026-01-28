@@ -55,6 +55,8 @@ toc:
     path: /reference/syscalls/thread_raise_exception.md
   - title: "zx_thread_read_state"
     path: /reference/syscalls/thread_read_state.md
+  - title: "zx_thread_set_rseq"
+    path: /reference/syscalls/thread_set_rseq.md
   - title: "zx_thread_start"
     path: /reference/syscalls/thread_start.md
   - title: "zx_thread_write_state"

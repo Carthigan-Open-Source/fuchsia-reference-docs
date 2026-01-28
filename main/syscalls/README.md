@@ -31,6 +31,7 @@
 * [thread_legacy_yield](thread_legacy_yield.md) - Yield the CPU of the current thread back to the scheduler.
 * [thread_raise_exception](thread_raise_exception.md) - Raise a user-generated exception.
 * [thread_read_state](thread_read_state.md) - Read one aspect of thread state.
+* [thread_set_rseq](thread_set_rseq.md) - Register a restartable sequence for a thread.
 * [thread_start](thread_start.md) - Start execution on a thread.
 * [thread_write_state](thread_write_state.md) - Write one aspect of thread state.
 
