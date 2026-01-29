@@ -485,11 +485,11 @@ steps.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=76)*
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=77)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="vreg">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=77">vreg</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/vreg.fidl;l=78">vreg</a></td>
             <td>
                 <code>fuchsia.hardware.vreg/Vreg</code>
             </td>
