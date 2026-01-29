@@ -50,7 +50,7 @@ Type: <code>uint8</code>
 <p>A transform is an operation that is applied to a policy property when the
 fuchsia.settings.Audio API is used. Multiple transforms of the same time can
 be active for a single property.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -99,7 +99,7 @@ documentation of the MAX volume transform for more information.</p>
 
 *Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=124)*
 <p>Definition for a policy that is applied to the fuchsia.settings.Audio API.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -130,7 +130,7 @@ documentation of the MAX volume transform for more information.</p>
 *Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=59)*
 <p>A controllable property of the fuchsia.settings.Audio API that can have
 transforms applied to it.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -168,7 +168,7 @@ transforms applied to it.</p>
 
 
 *Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=150)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -191,7 +191,7 @@ transforms applied to it.</p>
 <p>Specifies the type of policy transform and its arguments.</p>
 <p>The chosen union field implies the type of transform that the arguments
 apply to.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PolicyParameters.min">
@@ -219,7 +219,7 @@ the volume level to clamp the audio stream to.</p>
 ### Target [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Target data-text="Target"}
 *Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=74)*
 <p>Specifies what aspect of the settings a property controls.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Target.stream">
@@ -244,7 +244,7 @@ the volume level to clamp the audio stream to.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=9">PolicyId</a></td>
             <td>
                 <code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 </td>
         </tr>
 </table>
