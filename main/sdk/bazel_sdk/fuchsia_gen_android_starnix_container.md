@@ -16,6 +16,7 @@ Construct a starnix container that can include an Android system and HALs.
 | system | The Android system image | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | vendor | The Android vendor image | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | ramdisk | The ramdisk image | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
+| ramdisks | The set of ramdisk images | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 | hals | HALs to include in this container. List of fuchsia_prebuilt_package labels or far files | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 | skip_subpackages | Skip including HALs as subpackages. | <a href="https://bazel.build/rules/lib/toplevel/attr#bool">Boolean</a> | optional | `False` |
 
