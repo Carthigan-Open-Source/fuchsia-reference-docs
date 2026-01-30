@@ -1304,7 +1304,8 @@ Fuchsia domain.</p>
             </td>
             <td><p>The usage of the player's audio output. Either 'usage' or 'usage2'
 may be set, but not both. If neither is set, this is assumed to be MEDIA.</p>
-<p><b>DEPRECATED </b>- Use usage2 and AudioRenderUsage2</p></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+</td>
         </tr>
         <tr id="PlayerRegistration.usage2">
 <td><h3 id="PlayerRegistration.usage2" class="add-link hide-from-toc">3</h3></td>
