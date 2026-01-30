@@ -133,6 +133,8 @@ __SUBCOMMANDS:__
   board             Arguments to generate a board config.
   hybrid-board      Arguments to generate a hybrid board config.
   partitions        Arguments to generate a partitions config.
+  platform-artifacts
+                    Arguments to generate a platform artifacts directory.
 
 
 ```
@@ -338,6 +340,34 @@ __OPTIONS:__
 
   --config          the input partitions config with absolute paths.
   --output          the directory to write the partitions config to.
+  --depfile         a depfile to write.
+  --help            display usage information
+
+
+```
+
+### platform-artifacts
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: assembly_config generate platform-artifacts --name <name> --aib-list <aib-list> --repo <repo> --version <version> [--tools <tools...>] --output <output> --depfile <depfile>
+
+Arguments to generate a platform artifacts directory.
+
+
+```
+
+__OPTIONS:__
+
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --name            the name to give the platform artifacts.
+  --aib-list        the list of AIBs to include.
+  --repo            the repository URL.
+  --version         the platform version.
+  --tools           paths to tool binaries to include.
+  --output          the directory to write the platform artifacts to.
   --depfile         a depfile to write.
   --help            display usage information
 
