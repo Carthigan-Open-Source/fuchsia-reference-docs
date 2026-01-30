@@ -16,6 +16,12 @@ Platform configuration options for the session.
             <td></td>
             <td></td>
         </tr>
+        <tr id="enable_debug_shortcut">
+            <td><code>enable_debug_shortcut</code></td>
+            <td><code>bool</code></td>
+            <td></td>
+            <td></td>
+        </tr>
         <tr id="autolaunch">
             <td><code>autolaunch</code></td>
             <td><code>bool</code></td>
