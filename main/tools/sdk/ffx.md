@@ -13271,7 +13271,7 @@ Arguments to run bisection.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product-bundle bisect --name <name> --from-success <from-success> --to-failure <to-failure> [--out-dir <out-dir>] [--gen-dir <gen-dir>] [--auth <auth>] [--strategy <strategy>]
+Usage:  ffx product-bundle bisect --name <name> --from-success <from-success> --to-failure <to-failure> [--out-dir <out-dir>] [--gen-dir <gen-dir>] [--auth <auth>] [--strategy <strategy>] [--slot <slot>]
 
 ```
 
@@ -13285,6 +13285,7 @@ __Options__ | &nbsp;
 | <nobr>--gen-dir</nobr> | directory to write intermediate files.
 | <nobr>--auth</nobr> | authentication method to use.
 | <nobr>--strategy</nobr> | search strategy to use.
+| <nobr>--slot</nobr> | slot to bisect over (a or r).
 
 
 
