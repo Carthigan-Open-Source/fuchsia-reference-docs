@@ -48,7 +48,7 @@ to indicate that the iteration is complete.</p>
 <p>Retrieve the next batch of debug data. This is a hanging get; if no data is
 immediately available, the call hangs until data is available. After all data has
 been returned, the call returns an empty vector.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
 
 
 
@@ -74,7 +74,7 @@ been returned, the call returns an empty vector.</p>
 <p>Retrieve the next batch of debug data (compressed using zstd). This is
 a hanging get; if no data is immediately available, the call hangs until
 data is available. After all data has been returned, the call returns an empty vector.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
