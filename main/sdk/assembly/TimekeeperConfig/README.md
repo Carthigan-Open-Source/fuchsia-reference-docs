@@ -74,7 +74,7 @@ This is a security sensitive protocol, and very few assemblies are expected to h
             <td><code>min_utc_reference_to_backstop_diff_minutes</code></td>
             <td><code>uint64</code></td>
             <td>If we receive a UTC reference timestamp that is less than this amount of time away from backstop, we reject it.</td>
-            <td>60</td>
+            <td>20</td>
         </tr>
         <tr id="first_sampling_delay_sec">
             <td><code>first_sampling_delay_sec</code></td>
