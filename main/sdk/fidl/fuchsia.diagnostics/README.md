@@ -288,7 +288,7 @@ passed:</p>
 
 
 ## Sample {#Sample}
-*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=161)*
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=162)*
 <p>Configure Archivist to alert you periodically about the state of data
 provided via <code>SampleParameters</code>.</p>
 <p>If the given configuration results in a hit, a <code>BatchIterator</code> is sent
@@ -357,7 +357,7 @@ gigantic.</p>
 
 
 ## SampleSink {#SampleSink}
-*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=64)*
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=65)*
 <p><code>SampleSink</code> is served by the client, in order to be notified when samples
 are ready.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -499,7 +499,7 @@ on any node matched by node_path.</p>
 </table>
 
 ### Sample_Commit_Response  {#Sample_Commit_Response data-text="Sample_Commit_Response"}
-*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=179)*
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=180)*
 
 &lt;EMPTY&gt;
 
@@ -537,7 +537,7 @@ will match all nodes below b which start with the character &quot;c&quot;.</p>
 ### ConfigurationError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConfigurationError data-text="ConfigurationError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=134)*
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=135)*
 <p>ConfigurationError indicates a bad setting in <code>Sample::Set</code>. This value
 is returned before the first sample is taken.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -669,7 +669,7 @@ Check Archivist's logs for more information.</p>
 ### SampleStrategy [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SampleStrategy data-text="SampleStrategy"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=79)*
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=80)*
 <p><code>SampleStrategy</code> instructs Archivist on the circumstances under which you
 want to receive data for the given <code>SampleDatum</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -888,7 +888,7 @@ NOTE: OPTIONAL</p>
 ### SampleDatum  {#SampleDatum data-text="SampleDatum"}
 
 
-*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=93)*
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=94)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -937,7 +937,7 @@ MINIMUM_SAMPLE_PERIOD_SECONDS above.)</p>
 ### SampleParameters  {#SampleParameters data-text="SampleParameters"}
 
 
-*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=122)*
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=123)*
 <p>The data for one Sample server.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1335,7 +1335,7 @@ sample server.</p>
 </table>
 
 ### Sample_Commit_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Sample_Commit_Result data-text="Sample_Commit_Result"}
-*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=179)*
+*Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=180)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Sample_Commit_Result.response">
