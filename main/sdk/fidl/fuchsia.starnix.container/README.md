@@ -12,6 +12,30 @@
 *Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=32)*
 
 
+### ClearSyscallLogFilters {#Controller.ClearSyscallLogFilters}
+
+<p>Clears all syscall log filters.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Controller.ClearSyscallLogFilters_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Controller.ClearSyscallLogFilters_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Controller_ClearSyscallLogFilters_Result'>Controller_ClearSyscallLogFilters_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetJobHandle {#Controller.GetJobHandle}
 
 <p>Returns the job handle of the container.</p>
@@ -96,6 +120,38 @@
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Controller_SendSignal_Result'>Controller_SendSignal_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### SetSyscallLogFilter {#Controller.SetSyscallLogFilter}
+
+<p>Sets a filter to log syscalls at INFO level for processes matching <code>process_name</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Controller.SetSyscallLogFilter_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ControllerSetSyscallLogFilterRequest'>ControllerSetSyscallLogFilterRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Controller.SetSyscallLogFilter_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Controller_SetSyscallLogFilter_Result'>Controller_SetSyscallLogFilter_Result</a></code>
             </td>
         </tr>
 </table>
@@ -194,8 +250,18 @@ as components with the <code>starnix_container</code> runner.</p>
         </tr>
 </table>
 
+### Controller_ClearSyscallLogFilters_Response  {#Controller_ClearSyscallLogFilters_Response data-text="Controller_ClearSyscallLogFilters_Response"}
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=85)*
+
+&lt;EMPTY&gt;
+
 ### Controller_SendSignal_Response  {#Controller_SendSignal_Response data-text="Controller_SendSignal_Response"}
 *Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=73)*
+
+&lt;EMPTY&gt;
+
+### Controller_SetSyscallLogFilter_Response  {#Controller_SetSyscallLogFilter_Response data-text="Controller_SetSyscallLogFilter_Response"}
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=80)*
 
 &lt;EMPTY&gt;
 
@@ -217,10 +283,26 @@ as components with the <code>starnix_container</code> runner.</p>
 
 ## **ENUMS**
 
+### SetSyscallLogFilterError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SetSyscallLogFilterError data-text="SetSyscallLogFilterError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=89)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="SetSyscallLogFilterError.MISSING_PROCESS_NAME">
+<td><h3 id="SetSyscallLogFilterError.MISSING_PROCESS_NAME" class="add-link hide-from-toc">MISSING_PROCESS_NAME</h3></td>
+            <td><code>1</code></td>
+            <td><p>The process name was missing in the request.</p>
+</td>
+        </tr>
+</table>
+
 ### SignalError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SignalError data-text="SignalError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=77)*
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=95)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -242,7 +324,7 @@ Type: <code>uint32</code>
 ### SpawnConsoleError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SpawnConsoleError data-text="SpawnConsoleError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=85)*
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=103)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -302,6 +384,24 @@ Type: <code>uint32</code>
                 <code>uint64</code>
             </td>
             <td></td>
+        </tr>
+</table>
+
+### ControllerSetSyscallLogFilterRequest  {#ControllerSetSyscallLogFilterRequest data-text="ControllerSetSyscallLogFilterRequest"}
+
+
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=77)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ControllerSetSyscallLogFilterRequest.process_name">
+<td><h3 id="ControllerSetSyscallLogFilterRequest.process_name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>process_name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The process name (or substring) to match.</p>
+</td>
         </tr>
 </table>
 
@@ -470,6 +570,28 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
+### Controller_ClearSyscallLogFilters_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_ClearSyscallLogFilters_Result data-text="Controller_ClearSyscallLogFilters_Result"}
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=85)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Controller_ClearSyscallLogFilters_Result.response">
+<td><h3 id="Controller_ClearSyscallLogFilters_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_ClearSyscallLogFilters_Response'>Controller_ClearSyscallLogFilters_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Controller_ClearSyscallLogFilters_Result.framework_err">
+<td><h3 id="Controller_ClearSyscallLogFilters_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Controller_GetJobHandle_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Controller_GetJobHandle_Result data-text="Controller_GetJobHandle_Result"}
 *Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=64)*
 <table>
@@ -536,6 +658,36 @@ Type: <code>uint32</code>
         </tr>
         <tr id="Controller_SendSignal_Result.framework_err">
 <td><h3 id="Controller_SendSignal_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Controller_SetSyscallLogFilter_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_SetSyscallLogFilter_Result data-text="Controller_SetSyscallLogFilter_Result"}
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=80)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Controller_SetSyscallLogFilter_Result.response">
+<td><h3 id="Controller_SetSyscallLogFilter_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_SetSyscallLogFilter_Response'>Controller_SetSyscallLogFilter_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Controller_SetSyscallLogFilter_Result.err">
+<td><h3 id="Controller_SetSyscallLogFilter_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#SetSyscallLogFilterError'>SetSyscallLogFilterError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Controller_SetSyscallLogFilter_Result.framework_err">
+<td><h3 id="Controller_SetSyscallLogFilter_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
