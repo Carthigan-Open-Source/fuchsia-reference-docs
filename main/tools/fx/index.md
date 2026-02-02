@@ -213,6 +213,7 @@ Command | Category | Description
 [set-petal](cmd/set-petal.md) | [Source tree](source_tree/README.md) | configure jiri to manage a specific petal
 [set-relay](cmd/set-relay.md) | [Other](other/README.md) | Actuates the state of an external relay by writing a single byte to \|tty\|.
 [setup-go](cmd/setup-go.md) | [Other](other/README.md) | Set up the checkout for Go development.
+[setup-jj](cmd/setup-jj.md) | [Developer tools](developer_tools/README.md) | sets up the jj tool (if installed) for use with Fuchsia.
 [setup-usb-ethernet](cmd/setup-usb-ethernet.md) | [Other](other/README.md) | Setup udev rules for USB CDC ethernet
 [show-package](cmd/show-package.md) | [Software delivery](software_delivery/README.md) | lists package contents
 [shush](cmd/shush.md) | [Source tree](source_tree/README.md) | silence rust lints with allows or compiler suggested fixes
