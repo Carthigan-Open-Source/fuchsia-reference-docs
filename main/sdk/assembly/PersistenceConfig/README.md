@@ -4,6 +4,12 @@ Configuration options for the Persistence component.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="stop_on_idle_timeout_millis">
+            <td><code>stop_on_idle_timeout_millis</code></td>
+            <td><code>int64</code></td>
+            <td>Controls how long persistence will wait when it is idle before it escrows its FIDL connections back to the component framework and exits. By default, persistence runs indefinitely and does not escrow on idle.</td>
+            <td></td>
+        </tr>
         <tr id="skip_update_check">
             <td><code>skip_update_check</code></td>
             <td><code>bool</code></td>
