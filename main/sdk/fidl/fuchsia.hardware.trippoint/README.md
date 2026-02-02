@@ -485,7 +485,7 @@ clients to clear previously configured trip point.</p>
 
 ## **SERVICES**
 
-### TripPointDebugService {#TripPointDebugService data-text="TripPointDebugService"}
+### DebugService {#DebugService data-text="DebugService"}
 
 *Defined in [fuchsia.hardware.trippoint/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/debug.fidl;l=19)*
 <table>
@@ -498,7 +498,7 @@ clients to clear previously configured trip point.</p>
             <td>Channel</td>
         </tr>
 </table>
-### TripPointService {#TripPointService data-text="TripPointService"}
+### Service {#Service data-text="Service"}
 
 *Defined in [fuchsia.hardware.trippoint/trippoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.trippoint/trippoint.fidl;l=111)*
 <table>
