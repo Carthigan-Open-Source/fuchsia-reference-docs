@@ -13821,7 +13821,7 @@ Components.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx profile memory components [--stdin-input] [--debug-json] [--csv] [-b] [-l] [--detailed] [--stats-only <stats-only>]
+Usage:  ffx profile memory components [--stdin-input] [--debug-json] [--csv] [-b] [-l] [--detailed] [--stats-only <stats-only>] [--assembly-manifest <assembly-manifest>]
 
 ```
 
@@ -13835,6 +13835,7 @@ __Options__ | &nbsp;
 | <nobr>-l, --list-vmos</nobr> | used in conjunction with --buckets to print the content of each bucket.
 | <nobr>--detailed</nobr> | outputs a detailed output, machine only.
 | <nobr>--stats-only</nobr> | outputs system-wide statistics at regular intervals (in seconds)
+| <nobr>--assembly-manifest</nobr> | path to the assembly manifest. Adds blob manifest and file path to the detailed json output. Locate manifest in the build output with: cat "assembly_manifests.json" | jq -r '.\[] | select(.image_name=="fuchsia").assembly_manifest_path'
 
 
 
