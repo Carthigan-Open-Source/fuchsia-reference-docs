@@ -4,7 +4,7 @@ runs source formatters on modified files
 
 ```none
 Usage: fx format-code
-          [--dry-run] [--verbose] [--all]
+          [--dry-run] [--verbose] [--emit] [--all]
           [--files=FILES,[FILES ...]]
           [--target=GN_TARGET]
           [--git] [--changed-lines] [-- PATTERN]
@@ -12,6 +12,7 @@ Usage: fx format-code
   --dry-run Stops the program short of running the formatters
   --all     Formats all code in the git repo under the current working
             directory.
+  --emit    Emits the files on stdout as opposed to writing them to disk.
   --args    Formats the configured build's |args.gn|
   --files   Allows the user to specify files.  Files are comma separated.
             Does not support globs. To format all files in a directory, use
