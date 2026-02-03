@@ -291,7 +291,7 @@ connections.</p>
 
 
 ## Composite {#Composite}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=159)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=154)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -1629,7 +1629,7 @@ channel must be closed with an error <code>ZX_ERR_BAD_STATE</code> returned.</p>
 </table>
 
 ## StreamConfig {#StreamConfig}
-*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=118)*
+*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=113)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a></p>
 <h1>Deprecation</h1>
@@ -1915,17 +1915,17 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### Composite_CreatePacketStream_Response  {#Composite_CreatePacketStream_Response data-text="Composite_CreatePacketStream_Response"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=291)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=286)*
 
 &lt;EMPTY&gt;
 
 ### Composite_CreateRingBuffer_Response  {#Composite_CreateRingBuffer_Response data-text="Composite_CreateRingBuffer_Response"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=218)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=213)*
 
 &lt;EMPTY&gt;
 
 ### Composite_GetDaiFormats_Response  {#Composite_GetDaiFormats_Response data-text="Composite_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=234)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=229)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1940,7 +1940,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### Composite_GetPacketStreamFormats_Response  {#Composite_GetPacketStreamFormats_Response data-text="Composite_GetPacketStreamFormats_Response"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=268)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=263)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1955,7 +1955,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### Composite_GetProperties_Response  {#Composite_GetProperties_Response data-text="Composite_GetProperties_Response"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=181)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=176)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1970,7 +1970,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### Composite_GetRingBufferFormats_Response  {#Composite_GetRingBufferFormats_Response data-text="Composite_GetRingBufferFormats_Response"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=199)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=194)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1985,12 +1985,12 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### Composite_Reset_Response  {#Composite_Reset_Response data-text="Composite_Reset_Response"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=178)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=173)*
 
 &lt;EMPTY&gt;
 
 ### Composite_SetDaiFormat_Response  {#Composite_SetDaiFormat_Response data-text="Composite_SetDaiFormat_Response"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=249)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=244)*
 
 &lt;EMPTY&gt;
 
@@ -2695,6 +2695,43 @@ Type: <code>uint8</code>
         </tr>
 </table>
 
+### SingularUniqueId [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SingularUniqueId data-text="SingularUniqueId"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.hardware.audio/unique_id.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/unique_id.fidl;l=17)*
+<p>Identifies devices that are unique within the system.
+A UniqueId for these devices consists of the enum value followed by (UNIQUE_ID_SIZE - 1) zeroes.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="SingularUniqueId.DSP">
+<td><h3 id="SingularUniqueId.DSP" class="add-link hide-from-toc">DSP</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="SingularUniqueId.BUILTIN_SPEAKERS">
+<td><h3 id="SingularUniqueId.BUILTIN_SPEAKERS" class="add-link hide-from-toc">BUILTIN_SPEAKERS</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="SingularUniqueId.BUILTIN_HEADPHONE_JACK">
+<td><h3 id="SingularUniqueId.BUILTIN_HEADPHONE_JACK" class="add-link hide-from-toc">BUILTIN_HEADPHONE_JACK</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="SingularUniqueId.BUILTIN_MICROPHONE">
+<td><h3 id="SingularUniqueId.BUILTIN_MICROPHONE" class="add-link hide-from-toc">BUILTIN_MICROPHONE</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="SingularUniqueId.BUILTIN_HEADSET_JACK">
+<td><h3 id="SingularUniqueId.BUILTIN_HEADSET_JACK" class="add-link hide-from-toc">BUILTIN_HEADSET_JACK</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+</table>
+
 
 ## **TABLES**
 
@@ -2881,10 +2918,10 @@ If included, this string must be non-empty.</p>
 <td><h3 id="CodecProperties.unique_id" class="add-link hide-from-toc">4</h3></td>
             <td><code>unique_id</code></td>
             <td>
-                <code>array&lt;uint8,&nbsp;16&gt;</code>
+                <code><a class='link' href='#UniqueId'>UniqueId</a></code>
             </td>
-            <td><p>Unique identifier for the codec.
-If not included, there is no unique id for the Codec.</p>
+            <td><p>Unique identifier for the codec. If not included, there is no unique id for this Codec.
+See <code>unique_id.fidl</code> for considerations about specific pre-defined values and ranges.</p>
 <p>Optional.</p>
 </td>
         </tr>
@@ -2933,15 +2970,10 @@ If included, this string must be non-empty.</p>
 <td><h3 id="CompositeProperties.unique_id" class="add-link hide-from-toc">4</h3></td>
             <td><code>unique_id</code></td>
             <td>
-                <code>array&lt;uint8,&nbsp;16&gt;</code>
+                <code><a class='link' href='#UniqueId'>UniqueId</a></code>
             </td>
-            <td><p>A unique identifier. If not included, there is no unique id for the Device.
-<code>unique_id</code> arrays starting with 0x42, 0x54, ... (or <code>BT</code> in ASCII) are
-reserved for drivers implementing Bluetooth technologies.
-<code>unique_id</code> arrays starting with 0x55, 0x53, 0x42, ... (or <code>USB</code> in ASCII) are
-reserved for drivers implementing USB technologies.
-Note that even though the above values map to readable ASCII characters, array
-values can span the entire uint8 range (0-255).</p>
+            <td><p>A unique identifier. If not included, there is no unique id for this Device.
+See <code>unique_id.fidl</code> for considerations about specific pre-defined values and ranges.</p>
 <p>Optional.</p>
 </td>
         </tr>
@@ -3019,10 +3051,10 @@ If included, this string must be non-empty.</p>
 <td><h3 id="DaiProperties.unique_id" class="add-link hide-from-toc">4</h3></td>
             <td><code>unique_id</code></td>
             <td>
-                <code>array&lt;uint8,&nbsp;16&gt;</code>
+                <code><a class='link' href='#UniqueId'>UniqueId</a></code>
             </td>
-            <td><p>A unique identifier for the driver.
-If not included, there is no unique id for the driver.</p>
+            <td><p>A unique identifier for the DAI. If not included, there is no unique id for this DAI.
+See <code>unique_id.fidl</code> for considerations about specific pre-defined values and ranges.</p>
 <p>Optional.</p>
 </td>
         </tr>
@@ -3546,15 +3578,10 @@ processing abstracted by the driver. Those delays are communicated by <code>inte
 <td><h3 id="StreamProperties.unique_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>unique_id</code></td>
             <td>
-                <code>array&lt;uint8,&nbsp;16&gt;</code>
+                <code><a class='link' href='#UniqueId'>UniqueId</a></code>
             </td>
-            <td><p>A unique identifier. If not included, there is no unique id for the StreamConfig.
-<code>unique_id</code> arrays starting with 0x42, 0x54, ... (or <code>BT</code> in ASCII) are
-reserved for drivers implementing Bluetooth technologies.
-<code>unique_id</code> arrays starting with 0x55, 0x53, 0x42, ... (or <code>USB</code> in ASCII) are
-reserved for drivers implementing USB technologies.
-Note that even though the above values map to readable ASCII characters, array
-values can span the entire uint8 range (0-255).</p>
+            <td><p>A unique identifier. If not included, there is no unique id for this StreamConfig.
+See <code>unique_id.fidl</code> for considerations about specific pre-defined values and ranges.</p>
 <p>Optional.</p>
 </td>
         </tr>
@@ -3899,7 +3926,7 @@ This is relative to the start of that VMO.</p>
 </table>
 
 ### Composite_CreatePacketStream_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_CreatePacketStream_Result data-text="Composite_CreatePacketStream_Result"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=291)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=286)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Composite_CreatePacketStream_Result.response">
@@ -3929,7 +3956,7 @@ This is relative to the start of that VMO.</p>
 </table>
 
 ### Composite_CreateRingBuffer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_CreateRingBuffer_Result data-text="Composite_CreateRingBuffer_Result"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=218)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=213)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Composite_CreateRingBuffer_Result.response">
@@ -3959,7 +3986,7 @@ This is relative to the start of that VMO.</p>
 </table>
 
 ### Composite_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_GetDaiFormats_Result data-text="Composite_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=234)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=229)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Composite_GetDaiFormats_Result.response">
@@ -3989,7 +4016,7 @@ This is relative to the start of that VMO.</p>
 </table>
 
 ### Composite_GetPacketStreamFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_GetPacketStreamFormats_Result data-text="Composite_GetPacketStreamFormats_Result"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=268)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=263)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Composite_GetPacketStreamFormats_Result.response">
@@ -4019,7 +4046,7 @@ This is relative to the start of that VMO.</p>
 </table>
 
 ### Composite_GetProperties_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_GetProperties_Result data-text="Composite_GetProperties_Result"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=181)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=176)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Composite_GetProperties_Result.response">
@@ -4041,7 +4068,7 @@ This is relative to the start of that VMO.</p>
 </table>
 
 ### Composite_GetRingBufferFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_GetRingBufferFormats_Result data-text="Composite_GetRingBufferFormats_Result"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=199)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=194)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Composite_GetRingBufferFormats_Result.response">
@@ -4071,7 +4098,7 @@ This is relative to the start of that VMO.</p>
 </table>
 
 ### Composite_Reset_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_Reset_Result data-text="Composite_Reset_Result"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=178)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=173)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Composite_Reset_Result.response">
@@ -4101,7 +4128,7 @@ This is relative to the start of that VMO.</p>
 </table>
 
 ### Composite_SetDaiFormat_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Composite_SetDaiFormat_Result data-text="Composite_SetDaiFormat_Result"}
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=249)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=244)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Composite_SetDaiFormat_Result.response">
@@ -4949,6 +4976,18 @@ Multiple values can be supported by the driver.</p>
                 <code>uint64</code></td>
             <td></td>
         </tr>
+        <tr id="UniqueId">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/unique_id.fidl;l=12">UniqueId</a></td>
+            <td>
+                <code>array</code>[<code><a class='link' href='#UNIQUE_ID_SIZE'>UNIQUE_ID_SIZE</a></code>]</td>
+            <td><p>UniqueId arrays starting with 0x42, 0x54, ... (or <code>BT</code> in ASCII) are
+reserved for drivers implementing Bluetooth technologies.
+UniqueId arrays starting with 0x55, 0x53, 0x42, ... (or <code>USB</code> in ASCII) are
+reserved for drivers implementing USB technologies.
+Note that even though the above values map to readable ASCII characters, array
+values can span the entire uint8 range (0-255).</p>
+</td>
+        </tr>
         <tr id="VmoId">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=12">VmoId</a></td>
             <td>
@@ -5034,11 +5073,11 @@ Multiple values can be supported by the driver.</p>
 </table>
 ### DeviceService {#DeviceService data-text="DeviceService"}
 
-*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=294)*
+*Defined in [fuchsia.hardware.audio/composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=289)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=295">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/composite.fidl;l=290">device</a></td>
             <td>
                 <code>fuchsia.hardware.audio/Composite</code>
             </td>
@@ -5086,11 +5125,11 @@ Multiple values can be supported by the driver.</p>
 </table>
 ### StreamConfigService {#StreamConfigService data-text="StreamConfigService"}
 
-*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=186)*
+*Defined in [fuchsia.hardware.audio/stream_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=181)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="stream_config">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=187">stream_config</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config.fidl;l=182">stream_config</a></td>
             <td>
                 <code>fuchsia.hardware.audio/StreamConfig</code>
             </td>
