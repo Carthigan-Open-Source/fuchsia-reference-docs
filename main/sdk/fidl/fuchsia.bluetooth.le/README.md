@@ -725,7 +725,7 @@ all of the associated streams have closed and the group has been removed.</p>
 
 
 ## Connection {#Connection}
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=117)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=134)*
 <p>Protocol that represents the connection to a peer. This can be used to interact with GATT
 services and establish L2CAP channels.</p>
 <p>This lifetime of this capability is tied to that of the LE connection it represents. Closing the
@@ -1687,12 +1687,12 @@ These are full URIs (they are encoded/decoded automatically)</p>
 &lt;EMPTY&gt;
 
 ### Connection_AcceptPeriodicAdvertisingSyncTransfer_Response  {#Connection_AcceptPeriodicAdvertisingSyncTransfer_Response data-text="Connection_AcceptPeriodicAdvertisingSyncTransfer_Response"}
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=193)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=210)*
 
 &lt;EMPTY&gt;
 
 ### Connection_TransferPeriodicAdvertisingSync_Response  {#Connection_TransferPeriodicAdvertisingSync_Response data-text="Connection_TransferPeriodicAdvertisingSync_Response"}
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=182)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=199)*
 
 &lt;EMPTY&gt;
 
@@ -2193,7 +2193,7 @@ Type: <code>uint32</code>
 ### PeriodicAdvertisingSyncTransferError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PeriodicAdvertisingSyncTransferError data-text="PeriodicAdvertisingSyncTransferError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=103)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=120)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
@@ -3141,7 +3141,7 @@ Always provided on success.</p>
 ### ConnectionAcceptCisRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ConnectionAcceptCisRequest data-text="ConnectionAcceptCisRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=145)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=162)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3181,7 +3181,7 @@ the same CIG/CIS parameters.</p>
 ### ConnectionAcceptPeriodicAdvertisingSyncTransferRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ConnectionAcceptPeriodicAdvertisingSyncTransferRequest data-text="ConnectionAcceptPeriodicAdvertisingSyncTransferRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=187)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=204)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3209,7 +3209,7 @@ cancel the transfer.</p>
 ### ConnectionConnectL2capRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ConnectionConnectL2capRequest data-text="ConnectionConnectL2capRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=163)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=180)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3278,7 +3278,7 @@ services that match this field. Otherwise, by default all available services are
 ### ConnectionTransferPeriodicAdvertisingSyncRequest  {#ConnectionTransferPeriodicAdvertisingSyncRequest data-text="ConnectionTransferPeriodicAdvertisingSyncRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=175)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=192)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3556,7 +3556,7 @@ Optional.</p>
 ### Peer  {#Peer data-text="Peer"}
 
 
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=43)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=60)*
 <p>Represents a Bluetooth Low Energy peer that may act in the broadcaster, peripheral, or central
 role. The peer's role depends on whether it is obtained from the Central or Peripheral protocol.</p>
 
@@ -3933,6 +3933,33 @@ https://www.bluetooth.com/specifications/assigned-numbers/uri-scheme-name-string
             <td><p>The monotonic time when this scan data was received.</p>
 </td>
         </tr>
+        <tr id="ScanData.resolvable_set_identifier">
+<td><h3 id="ScanData.resolvable_set_identifier" class="add-link hide-from-toc">8</h3></td>
+            <td><code>resolvable_set_identifier</code></td>
+            <td>
+                <code>array&lt;uint8,&nbsp;6&gt;</code>
+            </td>
+            <td><p>Identifies the peer as belonging to a Coordinated Set.
+Resolution and generation of this parameter is defined in the
+Coordinated Set Identification Service Specification.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="ScanData.broadcast_name">
+<td><h3 id="ScanData.broadcast_name" class="add-link hide-from-toc">9</h3></td>
+            <td><code>broadcast_name</code></td>
+            <td>
+                <code>string:128</code>
+            </td>
+            <td><p>The broadcast name string can be used by a user interface on a scanning
+device that displays information on the available broadcast sources.</p>
+<p>Multiple devices with the same Broadcast Name may be transmitting the
+same data, allowing devices to choose one.  At least 4 unicode characters
+long and no more than 32 characters.</p>
+<p>Defined in the Public Broadcast Profile specification.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### ScanOptions  {#ScanOptions data-text="ScanOptions"}
@@ -4112,7 +4139,7 @@ and not supported.</p>
 </table>
 
 ### Connection_AcceptPeriodicAdvertisingSyncTransfer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Connection_AcceptPeriodicAdvertisingSyncTransfer_Result data-text="Connection_AcceptPeriodicAdvertisingSyncTransfer_Result"}
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=193)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=210)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Connection_AcceptPeriodicAdvertisingSyncTransfer_Result.response">
@@ -4134,7 +4161,7 @@ and not supported.</p>
 </table>
 
 ### Connection_TransferPeriodicAdvertisingSync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Connection_TransferPeriodicAdvertisingSync_Result data-text="Connection_TransferPeriodicAdvertisingSync_Result"}
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=182)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=199)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Connection_TransferPeriodicAdvertisingSync_Result.response">
