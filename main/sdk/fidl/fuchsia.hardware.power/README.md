@@ -262,7 +262,7 @@ a dependent of this power domain.</p>
 </table>
 
 ## PowerTokenProvider {#PowerTokenProvider}
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=119)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=124)*
 
 
 ### GetToken {#PowerTokenProvider.GetToken}
@@ -294,7 +294,7 @@ power element this token is associated with.</p>
 ## **STRUCTS**
 
 ### ComponentPowerConfiguration  {#ComponentPowerConfiguration data-text="ComponentPowerConfiguration"}
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=83)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=88)*
 <p>The configuration for a component's power elements.</p>
 
 <table>
@@ -408,7 +408,7 @@ power element this token is associated with.</p>
 &lt;EMPTY&gt;
 
 ### PowerTokenProvider_GetToken_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerTokenProvider_GetToken_Response data-text="PowerTokenProvider_GetToken_Response"}
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=123)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=128)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -428,7 +428,7 @@ power element this token is associated with.</p>
 ### CpuPowerElement [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CpuPowerElement data-text="CpuPowerElement"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=98)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=103)*
 <p>Represents the power elements related to controlling the CPU. This is an
 enum with a single variant to add flexibility for future addition of more
 elements related to CPU power state.</p>
@@ -437,6 +437,25 @@ elements related to CPU power state.</p>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="CpuPowerElement.CPU">
 <td><h3 id="CpuPowerElement.CPU" class="add-link hide-from-toc">CPU</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+</table>
+
+### FrameworkElementLevels [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FrameworkElementLevels data-text="FrameworkElementLevels"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=35)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="FrameworkElementLevels.OFF">
+<td><h3 id="FrameworkElementLevels.OFF" class="add-link hide-from-toc">OFF</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="FrameworkElementLevels.ON">
+<td><h3 id="FrameworkElementLevels.ON" class="add-link hide-from-toc">ON</h3></td>
             <td><code>1</code></td>
             <td></td>
         </tr>
@@ -464,7 +483,7 @@ Type: <code>uint8</code>
 ### SagElement [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SagElement data-text="SagElement"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=90)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=95)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -525,7 +544,7 @@ Used to associate power consumers that belong to the same power domain.</p>
 ### LevelTuple  {#LevelTuple data-text="LevelTuple"}
 
 
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=56)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=61)*
 <p>Represents a dependency between two power levels of two different
 <code>PowerElement</code>s.</p>
 
@@ -552,7 +571,7 @@ Used to associate power consumers that belong to the same power domain.</p>
 ### PowerDependency  {#PowerDependency data-text="PowerDependency"}
 
 
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=67)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=72)*
 <p>Describes the relationship between the <code>PowerLevel</code>s of two
 <code>PowerElement</code>s. <code>child</code> is the name of the <code>PowerElement</code> which has
 <code>PowerLevel</code>s that depend on <code>parent</code>.</p>
@@ -593,7 +612,7 @@ Used to associate power consumers that belong to the same power domain.</p>
 ### PowerElement  {#PowerElement data-text="PowerElement"}
 
 
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=49)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=54)*
 <p>Set of <code>PowerLevel</code>s and a human-readable identifier. A <code>PowerLevel</code> itself
 contains information about valid transitions out of that level.</p>
 
@@ -620,7 +639,7 @@ contains information about valid transitions out of that level.</p>
 ### PowerElementConfiguration  {#PowerElementConfiguration data-text="PowerElementConfiguration"}
 
 
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=75)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=80)*
 <p>Contains the <code>PowerElement</code> description and any dependencies it has on
 other <code>PowerElement</code>s.</p>
 
@@ -647,7 +666,7 @@ other <code>PowerElement</code>s.</p>
 ### PowerLevel  {#PowerLevel data-text="PowerLevel"}
 
 
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=41)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=46)*
 <p>A zero-indexed set of levels that a device can assume.</p>
 <ul>
 <li><code>level</code> is the zero-indexed level of this <code>PowerLevel</code>.</li>
@@ -895,7 +914,7 @@ debugging.</li>
 </table>
 
 ### ParentElement [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ParentElement data-text="ParentElement"}
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=104)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=109)*
 <p>Identifier for an element that is another element's parent, in other words
 an element that the other element depends upon.</p>
 <table>
@@ -933,7 +952,7 @@ protocol.</p>
 </table>
 
 ### PowerTokenProvider_GetToken_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerTokenProvider_GetToken_Result data-text="PowerTokenProvider_GetToken_Result"}
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=123)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=128)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PowerTokenProvider_GetToken_Result.response">
@@ -994,7 +1013,7 @@ protocol.</p>
             <td></td>
         </tr>
         <tr id="MAX_POWER_ELEMENTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=80">MAX_POWER_ELEMENTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=85">MAX_POWER_ELEMENTS</a></td>
                 <td>
                     <code>32</code>
                 </td>
@@ -1017,11 +1036,11 @@ enough.</p>
 
 ### PowerTokenService {#PowerTokenService data-text="PowerTokenService"}
 
-*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=129)*
+*Defined in [fuchsia.hardware.power/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=134)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="token_provider">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=130">token_provider</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/config.fidl;l=135">token_provider</a></td>
             <td>
                 <code>fuchsia.hardware.power/PowerTokenProvider</code>
             </td>
