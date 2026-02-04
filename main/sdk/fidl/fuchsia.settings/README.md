@@ -91,7 +91,7 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
 <p>Sets audio settings. Any field not explicitly set in the table performs a
 no-op, and will not make any changes.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 
@@ -159,7 +159,7 @@ existing settings are unchanged.</p>
 subsequent calls return when the value changes.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 
@@ -1009,17 +1009,17 @@ will be closed.</p>
 &lt;EMPTY&gt;
 
 ### Audio_Set2_Response  {#Audio_Set2_Response data-text="Audio_Set2_Response"}
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=49)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=51)*
 
 &lt;EMPTY&gt;
 
 ### Audio_Set_Response  {#Audio_Set_Response data-text="Audio_Set_Response"}
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=42)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=44)*
 
 &lt;EMPTY&gt;
 
 ### Audio_Watch2_Response  {#Audio_Watch2_Response data-text="Audio_Watch2_Response"}
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=31)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=32)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1116,7 +1116,7 @@ generated per second.</p>
 ### AudioStreamSettingSource [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioStreamSettingSource data-text="AudioStreamSettingSource"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=54)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=56)*
 <p>The source of the volume settings. The volume is set according to the source.</p>
 
 <table>
@@ -1585,8 +1585,8 @@ that explains what is happening visually while there is no dialogue.</p>
 ### AudioSettings  {#AudioSettings data-text="AudioSettings"}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=112)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=116)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1605,7 +1605,7 @@ There should only be one AudioStreamSettings for each fuchsia.media.AudioRenderU
 ### AudioSettings2  {#AudioSettings2 data-text="AudioSettings2"}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=122)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=126)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
@@ -1625,8 +1625,8 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage2.</p>
 ### AudioStreamSettings  {#AudioStreamSettings data-text="AudioStreamSettings"}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=84)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=87)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1663,7 +1663,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage2.</p>
 ### AudioStreamSettings2  {#AudioStreamSettings2 data-text="AudioStreamSettings2"}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=97)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=100)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
@@ -2325,7 +2325,7 @@ over during setup.</p>
 ### Volume  {#Volume data-text="Volume"}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=70)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=72)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2378,7 +2378,7 @@ regardless of <code>level</code>.</p>
 </table>
 
 ### Audio_Set2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Audio_Set2_Result data-text="Audio_Set2_Result"}
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=49)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=51)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Audio_Set2_Result.response">
@@ -2408,7 +2408,7 @@ regardless of <code>level</code>.</p>
 </table>
 
 ### Audio_Set_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Audio_Set_Result data-text="Audio_Set_Result"}
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=42)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=44)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Audio_Set_Result.response">
@@ -2430,7 +2430,7 @@ regardless of <code>level</code>.</p>
 </table>
 
 ### Audio_Watch2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Audio_Watch2_Result data-text="Audio_Watch2_Result"}
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=31)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=32)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Audio_Watch2_Result.response">
