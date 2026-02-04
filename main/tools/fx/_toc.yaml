@@ -7,6 +7,10 @@ toc:
   path: /reference/tools/fx/build/README.md
   section:
   - include: /reference/tools/fx/build/_toc.yaml
+- title: "Code review commands"
+  path: /reference/tools/fx/code_review/README.md
+  section:
+  - include: /reference/tools/fx/code_review/_toc.yaml
 - title: "Code submission and review commands"
   path: /reference/tools/fx/code_submission_and_review/README.md
   section:

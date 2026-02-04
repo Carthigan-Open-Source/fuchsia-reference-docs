@@ -27,6 +27,7 @@ Command | Description
 [bisect-rustc](../cmd/bisect-rustc.md) | 
 [clippy](../cmd/clippy.md) | Runs a Rust helper script inside the fx environment under the lock
 [extract-zbi](../cmd/extract-zbi.md) | 
+[fetch-cl-comments.py](../cmd/fetch-cl-comments.py.md) | 
 [ffx](../cmd/ffx.md) | execute ffx - developer tools for fuchsia devices.
 [fidltags](../cmd/fidltags.md) | generate tags for .fidl files
 [find-owner](../cmd/find-owner.md) | 

@@ -49,6 +49,8 @@ toc:
   path: /reference/tools/fx/cmd/clippy.md
 - title: "extract-zbi"
   path: /reference/tools/fx/cmd/extract-zbi.md
+- title: "fetch-cl-comments.py"
+  path: /reference/tools/fx/cmd/fetch-cl-comments.py.md
 - title: "ffx"
   path: /reference/tools/fx/cmd/ffx.md
 - title: "fidltags"
