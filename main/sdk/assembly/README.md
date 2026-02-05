@@ -367,6 +367,10 @@ no description</td>
     <td>Platform configuration options to use for the mdns area.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/MemoryAllocatorConfig">MemoryAllocatorConfig</a></td>
+    <td>Standard library memory allocator configuration options.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/MemoryMonitorConfig">MemoryMonitorConfig</a></td>
     <td>Diagnostics configuration options for the memory monitor configuration area.</td>
 </tr>

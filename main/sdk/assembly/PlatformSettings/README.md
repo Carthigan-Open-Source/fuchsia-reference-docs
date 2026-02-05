@@ -98,6 +98,12 @@ SetUI is added to the platform config on all Standard systems.</td>
             <td>Platform configuration options for the memory monitor area.</td>
             <td></td>
         </tr>
+        <tr id="memory_allocator">
+            <td><code>memory_allocator</code></td>
+            <td><code><a class='link' href="../MemoryAllocatorConfig">MemoryAllocatorConfig</code></td>
+            <td>Configuration options for the standard library memory allocator.</td>
+            <td></td>
+        </tr>
         <tr id="media">
             <td><code>media</code></td>
             <td><code><a class='link' href="../PlatformMediaConfig">PlatformMediaConfig</code></td>
