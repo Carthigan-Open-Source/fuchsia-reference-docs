@@ -30,7 +30,8 @@ __OPTIONS:__
     The compressed file output path (override if existing). Unless --type is specified, will contain compressed data with zero-padding at the end to ensure the compressed file size matches the size in stdout.
 --type=TYPE
     If specified, use specified type when generating the output. Supported types:
-	1 - Type A: zstd-chunked, default compression level
+	1 - Type 1: zstd-chunked, default compression level
+	2 - Type 2: zstd-chunked, high compression level, large chunks
 --disable_size_alignment
     Do not align compressed output with block size. Incompatible with --type.
 --calculate_digest=/path/to/file
