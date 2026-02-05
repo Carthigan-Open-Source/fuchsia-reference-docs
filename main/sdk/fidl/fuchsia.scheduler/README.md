@@ -9,9 +9,55 @@
 ## **PROTOCOLS**
 
 ## RoleManager {#RoleManager}
-*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=45)*
+*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=54)*
 <p>Allows callers to modify the runtime profiles of zircon objects.</p>
 
+
+### GetProfileForRole {#RoleManager.GetProfileForRole}
+
+<p>Returns a profile handle for the requested role.</p>
+<ul>
+<li>request <code>target</code> is the type of profile to retrieve.</li>
+<li>request <code>role</code> is the name of the role to retrieve.</li>
+<li>request <code>input_parameters</code> is a vector of key/value pairs used to
+distinguish between multiple variants of the same role.</li>
+</ul>
+<ul>
+<li>response <code>profile</code> is the handle to the requested profile.</li>
+<li>response <code>output_parameters</code> is a vector of key/value pairs that
+roles can be configured to emit.</li>
+</ul>
+<ul>
+<li>error a zx_status value indicating success or failure.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#RoleManager.GetProfileForRole_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#RoleManagerGetProfileForRoleRequest'>RoleManagerGetProfileForRoleRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#RoleManager.GetProfileForRole_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#RoleManager_GetProfileForRole_Result'>RoleManager_GetProfileForRole_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ### SetRole {#RoleManager.SetRole}
 
@@ -102,13 +148,68 @@ roles can be configured to emit.</li>
 </table>
 
 
+## **ENUMS**
+
+### RoleType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RoleType data-text="RoleType"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=44)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="RoleType.TASK">
+<td><h3 id="RoleType.TASK" class="add-link hide-from-toc">TASK</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="RoleType.MEMORY">
+<td><h3 id="RoleType.MEMORY" class="add-link hide-from-toc">MEMORY</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+</table>
+
 
 ## **TABLES**
+
+### RoleManagerGetProfileForRoleRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RoleManagerGetProfileForRoleRequest data-text="RoleManagerGetProfileForRoleRequest"}
+
+
+*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=86)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="RoleManagerGetProfileForRoleRequest.target">
+<td><h3 id="RoleManagerGetProfileForRoleRequest.target" class="add-link hide-from-toc">1</h3></td>
+            <td><code>target</code></td>
+            <td>
+                <code><a class='link' href='#RoleType'>RoleType</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="RoleManagerGetProfileForRoleRequest.role">
+<td><h3 id="RoleManagerGetProfileForRoleRequest.role" class="add-link hide-from-toc">2</h3></td>
+            <td><code>role</code></td>
+            <td>
+                <code><a class='link' href='#RoleName'>RoleName</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="RoleManagerGetProfileForRoleRequest.input_parameters">
+<td><h3 id="RoleManagerGetProfileForRoleRequest.input_parameters" class="add-link hide-from-toc">3</h3></td>
+            <td><code>input_parameters</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Parameter'>Parameter</a>&gt;:512</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### RoleManagerSetRoleRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RoleManagerSetRoleRequest data-text="RoleManagerSetRoleRequest"}
 
 
-*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=58)*
+*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=67)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -138,10 +239,35 @@ roles can be configured to emit.</li>
         </tr>
 </table>
 
+### RoleManager_GetProfileForRole_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RoleManager_GetProfileForRole_Response data-text="RoleManager_GetProfileForRole_Response"}
+
+
+*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=90)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="RoleManager_GetProfileForRole_Response.profile">
+<td><h3 id="RoleManager_GetProfileForRole_Response.profile" class="add-link hide-from-toc">1</h3></td>
+            <td><code>profile</code></td>
+            <td>
+                <code>handle&lt;profile&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="RoleManager_GetProfileForRole_Response.output_parameters">
+<td><h3 id="RoleManager_GetProfileForRole_Response.output_parameters" class="add-link hide-from-toc">2</h3></td>
+            <td><code>output_parameters</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Parameter'>Parameter</a>&gt;:512</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### RoleManager_SetRole_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RoleManager_SetRole_Response data-text="RoleManager_SetRole_Response"}
 
 
-*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=62)*
+*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=71)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -188,8 +314,38 @@ roles can be configured to emit.</li>
         </tr>
 </table>
 
+### RoleManager_GetProfileForRole_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RoleManager_GetProfileForRole_Result data-text="RoleManager_GetProfileForRole_Result"}
+*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=90)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="RoleManager_GetProfileForRole_Result.response">
+<td><h3 id="RoleManager_GetProfileForRole_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RoleManager_GetProfileForRole_Response'>RoleManager_GetProfileForRole_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="RoleManager_GetProfileForRole_Result.err">
+<td><h3 id="RoleManager_GetProfileForRole_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="RoleManager_GetProfileForRole_Result.framework_err">
+<td><h3 id="RoleManager_GetProfileForRole_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### RoleManager_SetRole_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RoleManager_SetRole_Result data-text="RoleManager_SetRole_Result"}
-*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=62)*
+*Defined in [fuchsia.scheduler/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/role.fidl;l=71)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RoleManager_SetRole_Result.response">
