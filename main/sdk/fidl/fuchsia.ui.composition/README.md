@@ -582,6 +582,25 @@ construct a new Image).</p>
 </table>
 
 
+### ReleaseImageImmediately {#Flatland.ReleaseImageImmediately}
+
+<p>Releases an image immediately, without waiting for the next present.</p>
+
+
+
+#### Request {#Flatland.ReleaseImageImmediately_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>image_id</code></td>
+            <td>
+                <code><a class='link' href='#ContentId'>ContentId</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ### ReleaseTransform {#Flatland.ReleaseTransform}
 
 <p>Released Transforms will be garbage collected by the system once they are no longer
@@ -1303,7 +1322,7 @@ be set using this function.</p>
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1059)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1067)*
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
@@ -1652,6 +1671,34 @@ as is the case for ffx tools.</p>
             </td>
         </tr>
 </table>
+
+## TrustedFlatland {#TrustedFlatland}
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=65)*
+<p>A privileged protocol for trusted Flatland instances that require special capabilities.</p>
+<p>This protocol is composed into <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland'>Flatland</a>. Methods in this protocol
+are only available if the <code>Flatland</code> instance was created through
+<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#TrustedFlatlandFactory'>TrustedFlatlandFactory</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### ReleaseImageImmediately {#TrustedFlatland.ReleaseImageImmediately}
+
+<p>Releases an image immediately, without waiting for the next present.</p>
+
+
+
+#### Request {#TrustedFlatland.ReleaseImageImmediately_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>image_id</code></td>
+            <td>
+                <code><a class='link' href='#ContentId'>ContentId</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## TrustedFlatlandFactory {#TrustedFlatlandFactory}
 *Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=44)*
