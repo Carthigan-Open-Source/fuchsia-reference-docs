@@ -817,6 +817,16 @@ runtime.</p>
             <td><p>(Optional) The schema of the component's configuration interface.</p>
 </td>
         </tr>
+        <tr id="Component.debug_info">
+<td><h3 id="Component.debug_info" class="add-link hide-from-toc">11</h3></td>
+            <td><code>debug_info</code></td>
+            <td>
+                <code><a class='link' href='#DebugInfo'>DebugInfo</a></code>
+            </td>
+            <td><p>(Optional) Debug information about the component.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### ConfigField  {#ConfigField data-text="ConfigField"}
@@ -1011,6 +1021,26 @@ https://fuchsia.dev/fuchsia-src/docs/concepts/components/v2/capabilities/configu
                 <code><a class='link' href='#ConfigValue'>ConfigValue</a></code>
             </td>
             <td><p>(Required) The value of this Configuration.</p>
+</td>
+        </tr>
+</table>
+
+### DebugInfo  {#DebugInfo data-text="DebugInfo"}
+
+
+*Defined in [fuchsia.component.decl/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/component.fidl;l=67)*
+<p>Debug information about the component.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DebugInfo.manifest_sources">
+<td><h3 id="DebugInfo.manifest_sources" class="add-link hide-from-toc">1</h3></td>
+            <td><code>manifest_sources</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>The list of CML files that were compiled to produce this manifest.</p>
 </td>
         </tr>
 </table>
