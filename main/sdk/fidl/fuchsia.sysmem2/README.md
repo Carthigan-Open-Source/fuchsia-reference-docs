@@ -5590,6 +5590,12 @@ than for a consumer to set these fields.</p>
 <p>While <code>min_size</code> and <code>max_size</code> aggregate by effectively taking the
 intersection, the <code>required_min_size</code> and <code>required_max_size</code> aggregate
 by effectively taking the union.</p>
+<p>The <code>min_size</code> is the minimum size that a client is capable of handling.
+If any participant sets <code>required_min_size</code> smaller than this,
+allocation will fail.</p>
+<p>The <code>max_size</code> is the maximum size that a client is capable of handling.
+If any participant sets <code>required_max_size</code> larger than this, allocation
+will fail.</p>
 <p>This field aggregates by taking the min per component, and
 required_max_size aggregates by taking the max per component. In
 addition the aggregated required_max_size is included in the aggregated
