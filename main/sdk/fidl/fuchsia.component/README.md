@@ -380,13 +380,14 @@ does not correspond to a component under this realm.</p>
 </table>
 
 ## Namespace {#Namespace}
-*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=35)*
+*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=48)*
 <p>Protocol for performing namespace operations.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 
 ### Create {#Namespace.Create}
 
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div>
 
 
 
@@ -411,6 +412,37 @@ does not correspond to a component under this realm.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Namespace_Create_Result'>Namespace_Create_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### Create2 {#Namespace.Create2}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Namespace.Create2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>entries</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NamespaceInputEntry2'>NamespaceInputEntry2</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Namespace.Create2_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Namespace_Create2_Result'>Namespace_Create2_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1082,8 +1114,8 @@ been returned.</p>
 </table>
 
 ### NamespaceInputEntry [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NamespaceInputEntry data-text="NamespaceInputEntry"}
-*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=8)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
+*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=11)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 20</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1105,8 +1137,50 @@ been returned.</p>
         </tr>
 </table>
 
+### NamespaceInputEntry2 [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NamespaceInputEntry2 data-text="NamespaceInputEntry2"}
+*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=17)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="NamespaceInputEntry2.path">
+            <td><code>path</code></td>
+            <td>
+                <code>string:4095</code>
+            </td>
+            <td><p>The path at which the entry will exist in the namespace.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="NamespaceInputEntry2.capability">
+            <td><code>capability</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td><p>A capability (created using fuchsia.component.runtime.Capabilities) to
+install in the namespace. Currently only dictionaries are supported.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Namespace_Create2_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Namespace_Create2_Response data-text="Namespace_Create2_Response"}
+*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=59)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Namespace_Create2_Response.entries">
+            <td><code>entries</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NamespaceEntry'>NamespaceEntry</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Namespace_Create_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Namespace_Create_Response data-text="Namespace_Create_Response"}
-*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=38)*
+*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=52)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1428,7 +1502,7 @@ perform some setup before any processes are created.</p>
 ### NamespaceError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NamespaceError data-text="NamespaceError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=15)*
+*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=28)*
 <p>Error returned from methods in <a class='link' href='#Namespace'>Namespace</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
@@ -2247,8 +2321,38 @@ will publish the Zircon process return code here.</p>
         </tr>
 </table>
 
+### Namespace_Create2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Namespace_Create2_Result data-text="Namespace_Create2_Result"}
+*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=59)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Namespace_Create2_Result.response">
+<td><h3 id="Namespace_Create2_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Namespace_Create2_Response'>Namespace_Create2_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Namespace_Create2_Result.err">
+<td><h3 id="Namespace_Create2_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#NamespaceError'>NamespaceError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Namespace_Create2_Result.framework_err">
+<td><h3 id="Namespace_Create2_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Namespace_Create_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Namespace_Create_Result data-text="Namespace_Create_Result"}
-*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=38)*
+*Defined in [fuchsia.component/namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/namespace.fidl;l=52)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Namespace_Create_Result.response">
