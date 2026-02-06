@@ -1264,6 +1264,13 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
             <td><p>Failure establishing security association</p>
 </td>
         </tr>
+        <tr id="StatusCode.OWE_HANDSHAKE_FAILURE">
+<td><h3 id="StatusCode.OWE_HANDSHAKE_FAILURE" class="add-link hide-from-toc">OWE_HANDSHAKE_FAILURE</h3></td>
+            <td><code>260</code></td>
+            <td><p>Failure initiating OWE handshake or receiving public key from peer</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### WlanAccessCategory [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanAccessCategory data-text="WlanAccessCategory"}
