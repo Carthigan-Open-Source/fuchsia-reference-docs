@@ -97,7 +97,8 @@ If <code>id</code> doesn't identify an existing sound in the collection, the met
 <code>PlaySoundError.NO_SUCH_SOUND</code>. The most recent <code>PlaySound</code> call for a given valid id can
 be stopped using <code>StopPlayingSound</code>, in which case, this method returns
 <code>PlaySoundError.STOPPED</code>.</p>
-<p><b>DEPRECATED </b>- Use PlaySound2 and AudioRenderUsage2</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+
 
 
 #### Request {#Player.PlaySound_Request}
