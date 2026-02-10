@@ -1,0 +1,1445 @@
+<link rel="stylesheet" href="../style.css" />
+
+[TOC]
+# fuchsia.storage.block
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+## **PROTOCOLS**
+
+## Block {#Block}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=325)*
+<p>Defines access to a device which is accessible in block-granularity chunks
+for reading and writing.</p>
+
+
+### Destroy {#Block.Destroy}
+
+<p>Destroys the current volume, removing it from the VolumeManager, and
+freeing all underlying storage. The connection to the volume is also closed.</p>
+<p>Returns ZX_ERR_NOT_SUPPORTED if the device is not a volume.</p>
+
+
+
+#### Request {#Block.Destroy_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Block.Destroy_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+</table>
+
+### Extend {#Block.Extend}
+
+<p>Extends the mapping of this partition.</p>
+<p>The ability to extend the partition is dependent on having sufficient free space on the
+underlying device, having sufficient free slots for tracking the bytes in the volume
+manager header, and the partition limit (see VolumeManager.SetPartitionLimit).</p>
+<p>Returns ZX_ERR_NOT_SUPPORTED if the device is not a volume.</p>
+
+
+
+#### Request {#Block.Extend_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>start_slice</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>slice_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Block.Extend_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetInfo {#Block.GetInfo}
+
+<p>Get information about the underlying block device.</p>
+
+
+
+#### Request {#Block.GetInfo_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Block.GetInfo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Block_GetInfo_Result'>Block_GetInfo_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetInstanceGuid {#Block.GetInstanceGuid}
+
+<p>Gets the instance GUID of the partition (if one exists).
+If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
+
+
+
+#### Request {#Block.GetInstanceGuid_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Block.GetInstanceGuid_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>guid</code></td>
+            <td>
+                <code><a class='link' href='#Guid'>Guid</a>?</code>
+            </td>
+        </tr>
+</table>
+
+### GetMetadata {#Block.GetMetadata}
+
+<p>Gets the metadata for the partition.</p>
+<p>Fields may be absent if the partition doesn't have the given metadata.</p>
+
+
+
+#### Request {#Block.GetMetadata_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Block.GetMetadata_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Block_GetMetadata_Result'>Block_GetMetadata_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetName {#Block.GetName}
+
+<p>Gets the name of the partition (if one exists).
+If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
+
+
+
+#### Request {#Block.GetName_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Block.GetName_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string:128?</code>
+            </td>
+        </tr>
+</table>
+
+### GetTypeGuid {#Block.GetTypeGuid}
+
+<p>Gets the type GUID of the partition (if one exists).
+If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
+
+
+
+#### Request {#Block.GetTypeGuid_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Block.GetTypeGuid_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>guid</code></td>
+            <td>
+                <code><a class='link' href='#Guid'>Guid</a>?</code>
+            </td>
+        </tr>
+</table>
+
+### GetVolumeInfo {#Block.GetVolumeInfo}
+
+<p>Returns the information about this volume and the volume manager it is embedded in.</p>
+<p>Returns ZX_ERR_NOT_SUPPORTED if the device is not a volume.</p>
+
+
+
+#### Request {#Block.GetVolumeInfo_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Block.GetVolumeInfo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>manager</code></td>
+            <td>
+                <code><a class='link' href='#VolumeManagerInfo'>VolumeManagerInfo</a>?</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>volume</code></td>
+            <td>
+                <code><a class='link' href='#VolumeInfo'>VolumeInfo</a>?</code>
+            </td>
+        </tr>
+</table>
+
+### OpenSession {#Block.OpenSession}
+
+<p>Opens a new FIFO-based session on the block device.</p>
+
+
+
+#### Request {#Block.OpenSession_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>session</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#Session'>Session</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### OpenSessionWithOffsetMap {#Block.OpenSessionWithOffsetMap}
+
+<p>Opens a new FIFO-based session on the block device, providing a mapping which is
+transparently applied to device offsets in block FIFO requests.</p>
+<p>This interface is intended to be used internally between nested Block implementations, in
+order to provide passthrough I/O.  For example, a fixed partition map (e.g. GPT) will serve
+a Block protocol for each partition, and will respond to OpenSession requests by calling
+OpenSessionWithOffsetMap on the underlying block device, establishing itself as the source
+for translating client block offsets (relative to the partition start) to absolute offsets.
+The client can then communicate directly with the underlying block device, and the partition
+offsets can be transparently applied to requests.</p>
+
+
+
+#### Request {#Block.OpenSessionWithOffsetMap_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>session</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#Session'>Session</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>mapping</code></td>
+            <td>
+                <code><a class='link' href='#BlockOffsetMapping'>BlockOffsetMapping</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### QuerySlices {#Block.QuerySlices}
+
+<p>Returns the number of contiguous allocated (or unallocated) vslices
+starting from each vslice.</p>
+<p>Returns ZX_ERR_NOT_SUPPORTED if the device is not a volume.</p>
+
+
+
+#### Request {#Block.QuerySlices_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>start_slices</code></td>
+            <td>
+                <code>vector&lt;uint64&gt;:16</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Block.QuerySlices_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>response</code></td>
+            <td>
+                <code>array&lt;<a class='link' href='#VsliceRange'>VsliceRange</a>,&nbsp;16&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>response_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+### Shrink {#Block.Shrink}
+
+<p>Shrinks a virtual partition. Returns <code>ZX_OK</code> if ANY slices are
+freed, even if part of the requested range contains unallocated slices.</p>
+<p>Returns ZX_ERR_NOT_SUPPORTED if the device is not a volume.</p>
+
+
+
+#### Request {#Block.Shrink_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>start_slice</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>slice_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Block.Shrink_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+</table>
+
+## Session {#Session}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=84)*
+<p>Represents a session with a block device.</p>
+<p>This protocol encodes the underlying object's lifetime in both directions; the underlying object
+is alive iff both ends of the protocol are open. That is:</p>
+<ul>
+<li>Closing the client end causes the object to be destroyed.</li>
+<li>Observing a closure of the server end indicates the object no longer exists.</li>
+</ul>
+<p>The object can be destroyed synchronously using <a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Closeable.Close'>Closeable.Close</a>.</p>
+
+
+### AttachVmo {#Session.AttachVmo}
+
+<p>Attaches a VMO to the session.</p>
+<p>Returns an identifer that can be used to refer to the VMO.</p>
+
+
+
+#### Request {#Session.AttachVmo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Session.AttachVmo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Session_AttachVmo_Result'>Session_AttachVmo_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### Close {#Session.Close}
+
+<p>Terminates the connection.</p>
+<p>After calling <code>Close</code>, the client must not send any other requests.</p>
+<p>Servers, after sending the status response, should close the connection
+regardless of status and without sending an epitaph.</p>
+<p>Closing the client end of the channel should be semantically equivalent
+to calling <code>Close</code> without knowing when the close has completed or its
+status.</p>
+
+
+
+#### Request {#Session.Close_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Session.Close_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Closeable_Close_Result'>Closeable_Close_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetFifo {#Session.GetFifo}
+
+<p>Returns a handle to the client end of the FIFO.</p>
+
+
+
+#### Request {#Session.GetFifo_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Session.GetFifo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Session_GetFifo_Result'>Session_GetFifo_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+## VolumeManager {#VolumeManager}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=212)*
+<p>VolumeManager controls a collection of Volumes.</p>
+
+
+### Activate {#VolumeManager.Activate}
+
+<p>Atomically marks a vpartition (by instance GUID) as inactive, while finding
+another partition (by instance GUID) and marking it as active.</p>
+<p>If the &quot;old&quot; partition does not exist, the GUID is ignored.
+If the &quot;old&quot; partition is the same as the &quot;new&quot; partition, the &quot;old&quot;
+GUID is ignored.
+If the &quot;new&quot; partition does not exist, <code>ZX_ERR_NOT_FOUND</code> is returned.</p>
+<p>This function does not destroy the &quot;old&quot; partition, it just marks it as
+inactive -- to reclaim that space, the &quot;old&quot; partition must be explicitly
+destroyed.  This destruction can also occur automatically when the FVM driver
+is rebound (i.e., on reboot).</p>
+<p>This function may be useful for A/B updates within the FVM,
+since it will allow activating updated partitions.</p>
+
+
+
+#### Request {#VolumeManager.Activate_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>old_guid</code></td>
+            <td>
+                <code><a class='link' href='#Guid'>Guid</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>new_guid</code></td>
+            <td>
+                <code><a class='link' href='#Guid'>Guid</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#VolumeManager.Activate_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+</table>
+
+### AllocatePartition {#VolumeManager.AllocatePartition}
+
+<p>Allocates a virtual partition with the requested features.</p>
+<p><code>slice_count</code> is the number of slices initially allocated to the partition, at
+offset zero. The number of slices allocated to a new partition must be at least one.
+<code>type</code> and <code>value</code> indicate type and instance GUIDs for the partition, respectively.
+<code>name</code> indicates the name of the new partition.</p>
+
+
+
+#### Request {#VolumeManager.AllocatePartition_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>slice_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#Guid'>Guid</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>instance</code></td>
+            <td>
+                <code><a class='link' href='#Guid'>Guid</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string:128</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#VolumeManager.AllocatePartition_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetInfo {#VolumeManager.GetInfo}
+
+<p>Gets the VolumeManagerInfo describing this instance of the <code>VolumeManager</code>.</p>
+<p><strong>NOTE</strong>: GetInfo() is used to synchronize child partition device visibility with devfs.
+Implementations must only respond once all child partitions of <code>VolumeManager</code> have been
+added to devfs, to guarantee clients can safely enumerate them.</p>
+<p>See https://fxbug.dev/42077585 for more information.</p>
+
+
+
+#### Request {#VolumeManager.GetInfo_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#VolumeManager.GetInfo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#VolumeManagerInfo'>VolumeManagerInfo</a>?</code>
+            </td>
+        </tr>
+</table>
+
+### GetPartitionLimit {#VolumeManager.GetPartitionLimit}
+
+<p>Retrieves the allocation limit for the partition. A return value of 0 indicates that there
+is no limit and the partition can be extended as long as there is available space on the
+device.</p>
+<p>The partition may be larger than this limit if a smaller limit was applied after the
+partition had already grown to the current size.</p>
+<p>Currently the partition limit is not persisted across reboots but this may change in the
+future.</p>
+
+
+
+#### Request {#VolumeManager.GetPartitionLimit_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>guid</code></td>
+            <td>
+                <code><a class='link' href='#Guid'>Guid</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#VolumeManager.GetPartitionLimit_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>slice_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+### SetPartitionLimit {#VolumeManager.SetPartitionLimit}
+
+<p>Sets the allocation limit for the partition. Partitions can not be extended beyond their
+allocation limit. The partition limit will never shrink partitions so if this value is
+less than the current partition size, it will keep the current size but prevent further
+growth.</p>
+<p>The allocation limits are on the VolumeManager API rather than on the partition because
+they represent a higher capability level. These limits are designed to put guards on
+users of the block device (and hence the Volume API).</p>
+<p>Currently the partition limit is not persisted across reboots but this may change in the
+future.</p>
+
+
+
+#### Request {#VolumeManager.SetPartitionLimit_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>guid</code></td>
+            <td>
+                <code><a class='link' href='#Guid'>Guid</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>slice_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#VolumeManager.SetPartitionLimit_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+</table>
+
+### SetPartitionName {#VolumeManager.SetPartitionName}
+
+<p>Renames the specified partition. Any existing devices that include the name of the partition
+in their topological path might <em>not</em> reflect the name change until the next time that the
+device is instantiated.</p>
+
+
+
+#### Request {#VolumeManager.SetPartitionName_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>guid</code></td>
+            <td>
+                <code><a class='link' href='#Guid'>Guid</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string:128</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#VolumeManager.SetPartitionName_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#VolumeManager_SetPartitionName_Result'>VolumeManager_SetPartitionName_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+
+## **STRUCTS**
+
+### BlockInfo  {#BlockInfo data-text="BlockInfo"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=136)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="BlockInfo.block_count">
+            <td><code>block_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of blocks in this block device.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="BlockInfo.block_size">
+            <td><code>block_size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The size of a single block.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="BlockInfo.max_transfer_size">
+            <td><code>max_transfer_size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The maximum size, in bytes, of a transfer.
+Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="BlockInfo.flags">
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#DeviceFlag'>DeviceFlag</a></code>
+            </td>
+            <td><p>Identifiers about the device.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### BlockOffsetMapping  {#BlockOffsetMapping data-text="BlockOffsetMapping"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=153)*
+<p>Describes a re-mapping of a block range.  See OffsetMap.
+Note that all fields are in <em>blocks</em>, not bytes.</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="BlockOffsetMapping.source_block_offset">
+            <td><code>source_block_offset</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="BlockOffsetMapping.target_block_offset">
+            <td><code>target_block_offset</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="BlockOffsetMapping.length">
+            <td><code>length</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Block_GetInfo_Response  {#Block_GetInfo_Response data-text="Block_GetInfo_Response"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=327)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Block_GetInfo_Response.info">
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#BlockInfo'>BlockInfo</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Guid  {#Guid data-text="Guid"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=164)*
+<p>A Globally Unique IDentifier, which may be utilized to identify
+a partition.</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Guid.value">
+            <td><code>value</code></td>
+            <td>
+                <code>array&lt;uint8,&nbsp;16&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Session_AttachVmo_Response  {#Session_AttachVmo_Response data-text="Session_AttachVmo_Response"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=97)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Session_AttachVmo_Response.vmoid">
+            <td><code>vmoid</code></td>
+            <td>
+                <code><a class='link' href='#VmoId'>VmoId</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Session_GetFifo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Session_GetFifo_Response data-text="Session_GetFifo_Response"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=88)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Session_GetFifo_Response.fifo">
+            <td><code>fifo</code></td>
+            <td>
+                <code>handle&lt;fifo&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### VmoId  {#VmoId data-text="VmoId"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=100)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="VmoId.id">
+            <td><code>id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### VolumeInfo  {#VolumeInfo data-text="VolumeInfo"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=191)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="VolumeInfo.partition_slice_count">
+            <td><code>partition_slice_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Number of slices allocated to the volume.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="VolumeInfo.slice_limit">
+            <td><code>slice_limit</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Limit on the maximum slices assigned to this partition, if there is one. If the size of the
+partition is not limited, this value will be 0. Partitions can grow into free slices
+available in the volume manager as long as their slices are less than or equal to this
+value.</p>
+<p>The partition may be larger than this limit if a smaller limit was applied after the
+partition had already grown to the current size.</p>
+<p>See <code>VolumeManager.GetPartitionLimit()</code></p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### VolumeManagerInfo  {#VolumeManagerInfo data-text="VolumeManagerInfo"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=169)*
+<p>VolumeManagerInfo describes the properties of the volume manager and not each individual volume.</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="VolumeManagerInfo.slice_size">
+            <td><code>slice_size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Size of a single slice, in bytes.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="VolumeManagerInfo.slice_count">
+            <td><code>slice_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Number of slices the volume manager is able use right now. This counts the
+allocated_slice_count plus the number of available slices.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="VolumeManagerInfo.assigned_slice_count">
+            <td><code>assigned_slice_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Number of slices currently assigned to partitions.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="VolumeManagerInfo.maximum_slice_count">
+            <td><code>maximum_slice_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The maximum capacity which the Volume Manager could grow to utilize if the partition
+containing the Volume Manager itself expands (i.e., the Volume Manager is initialized on a
+GPT partition that has extended beyond the originally allocated capacity). This value is
+the number of entries reserved in the volume manager header and is not related to the size
+of the physical device (which may be larger or smaller).</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="VolumeManagerInfo.max_virtual_slice">
+            <td><code>max_virtual_slice</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Largest value that can be used for a virtual slice number.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### VolumeManager_SetPartitionName_Response  {#VolumeManager_SetPartitionName_Response data-text="VolumeManager_SetPartitionName_Response"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=303)*
+
+&lt;EMPTY&gt;
+
+### VsliceRange  {#VsliceRange data-text="VsliceRange"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=314)*
+<p>VsliceRange describes a range of virtual slices: start, length, and allocated status.</p>
+<p>These ranges are returned in an ordered container, which implicitly describes the
+starting offset, starting from the &quot;index zero&quot; slice.</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="VsliceRange.allocated">
+            <td><code>allocated</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>True if the virtual slices are allocated, false otherwise.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="VsliceRange.count">
+            <td><code>count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of contiguous virtual slices.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+## **ENUMS**
+
+### BlockOpcode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BlockOpcode data-text="BlockOpcode"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=23)*
+<p>The opcode used in FIFO requests.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="BlockOpcode.READ">
+<td><h3 id="BlockOpcode.READ" class="add-link hide-from-toc">READ</h3></td>
+            <td><code>1</code></td>
+            <td><p>Performs a regular data read or write from the device. The operation may
+be cached internally.</p>
+</td>
+        </tr>
+        <tr id="BlockOpcode.WRITE">
+<td><h3 id="BlockOpcode.WRITE" class="add-link hide-from-toc">WRITE</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="BlockOpcode.FLUSH">
+<td><h3 id="BlockOpcode.FLUSH" class="add-link hide-from-toc">FLUSH</h3></td>
+            <td><code>3</code></td>
+            <td><p>Write any controller or device cached data to nonvolatile storage.</p>
+</td>
+        </tr>
+        <tr id="BlockOpcode.TRIM">
+<td><h3 id="BlockOpcode.TRIM" class="add-link hide-from-toc">TRIM</h3></td>
+            <td><code>4</code></td>
+            <td><p>Instructs the device to invalidate a number of blocks, making them  usable
+for storing something else. This is basically a &quot;delete&quot; optimization,
+where the device is in charge of discarding the old content without
+clients having to write a given pattern. The operation may be cached
+internally.</p>
+</td>
+        </tr>
+        <tr id="BlockOpcode.CLOSE_VMO">
+<td><h3 id="BlockOpcode.CLOSE_VMO" class="add-link hide-from-toc">CLOSE_VMO</h3></td>
+            <td><code>5</code></td>
+            <td><p>Detaches the VMO from the block device.</p>
+</td>
+        </tr>
+</table>
+
+
+## **TABLES**
+
+### Block_GetMetadata_Response  {#Block_GetMetadata_Response data-text="Block_GetMetadata_Response"}
+
+
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=380)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Block_GetMetadata_Response.name">
+<td><h3 id="Block_GetMetadata_Response.name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string:128</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Block_GetMetadata_Response.type_guid">
+<td><h3 id="Block_GetMetadata_Response.type_guid" class="add-link hide-from-toc">2</h3></td>
+            <td><code>type_guid</code></td>
+            <td>
+                <code><a class='link' href='#Guid'>Guid</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Block_GetMetadata_Response.instance_guid">
+<td><h3 id="Block_GetMetadata_Response.instance_guid" class="add-link hide-from-toc">3</h3></td>
+            <td><code>instance_guid</code></td>
+            <td>
+                <code><a class='link' href='#Guid'>Guid</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Block_GetMetadata_Response.start_block_offset">
+<td><h3 id="Block_GetMetadata_Response.start_block_offset" class="add-link hide-from-toc">4</h3></td>
+            <td><code>start_block_offset</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>start_block_offset will be absent if the partition is non-contiguous.</p>
+</td>
+        </tr>
+        <tr id="Block_GetMetadata_Response.num_blocks">
+<td><h3 id="Block_GetMetadata_Response.num_blocks" class="add-link hide-from-toc">5</h3></td>
+            <td><code>num_blocks</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>num_blocks will be absent if the partition is a dynamic volume, in which case
+fuchsia.storage.block.Block/GetVolumeInfo should be called instead.</p>
+</td>
+        </tr>
+        <tr id="Block_GetMetadata_Response.flags">
+<td><h3 id="Block_GetMetadata_Response.flags" class="add-link hide-from-toc">6</h3></td>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+
+## **UNIONS**
+
+### Block_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Block_GetInfo_Result data-text="Block_GetInfo_Result"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=327)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Block_GetInfo_Result.response">
+<td><h3 id="Block_GetInfo_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Block_GetInfo_Response'>Block_GetInfo_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Block_GetInfo_Result.err">
+<td><h3 id="Block_GetInfo_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Block_GetMetadata_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Block_GetMetadata_Result data-text="Block_GetMetadata_Result"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=380)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Block_GetMetadata_Result.response">
+<td><h3 id="Block_GetMetadata_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Block_GetMetadata_Response'>Block_GetMetadata_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Block_GetMetadata_Result.err">
+<td><h3 id="Block_GetMetadata_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Session_AttachVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Session_AttachVmo_Result data-text="Session_AttachVmo_Result"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=97)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Session_AttachVmo_Result.response">
+<td><h3 id="Session_AttachVmo_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Session_AttachVmo_Response'>Session_AttachVmo_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Session_AttachVmo_Result.err">
+<td><h3 id="Session_AttachVmo_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Session_GetFifo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Session_GetFifo_Result data-text="Session_GetFifo_Result"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=88)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Session_GetFifo_Result.response">
+<td><h3 id="Session_GetFifo_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Session_GetFifo_Response'>Session_GetFifo_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Session_GetFifo_Result.err">
+<td><h3 id="Session_GetFifo_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### VolumeManager_SetPartitionName_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#VolumeManager_SetPartitionName_Result data-text="VolumeManager_SetPartitionName_Result"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=303)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="VolumeManager_SetPartitionName_Result.response">
+<td><h3 id="VolumeManager_SetPartitionName_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#VolumeManager_SetPartitionName_Response'>VolumeManager_SetPartitionName_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="VolumeManager_SetPartitionName_Result.err">
+<td><h3 id="VolumeManager_SetPartitionName_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+
+## **BITS**
+
+### BlockIoFlag [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BlockIoFlag data-text="BlockIoFlag"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=44)*
+<p>Flags which may be attached to FIFO requests.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="BlockIoFlag.GROUP_ITEM">
+<td><h3 id="BlockIoFlag.GROUP_ITEM" class="add-link hide-from-toc">GROUP_ITEM</h3></td>
+            <td>1</td>
+            <td><p>Associate the following request with <code>group</code>.</p>
+</td>
+        </tr>
+        <tr id="BlockIoFlag.GROUP_LAST">
+<td><h3 id="BlockIoFlag.GROUP_LAST" class="add-link hide-from-toc">GROUP_LAST</h3></td>
+            <td>2</td>
+            <td><p>Only respond after this request (and all previous within group) have
+completed. Only valid with <code>GROUP_ITEM</code>.</p>
+</td>
+        </tr>
+        <tr id="BlockIoFlag.FORCE_ACCESS">
+<td><h3 id="BlockIoFlag.FORCE_ACCESS" class="add-link hide-from-toc">FORCE_ACCESS</h3></td>
+            <td>4</td>
+            <td><p>Mark this operation as &quot;Force Unit Access&quot; (FUA), indicating that
+it should not complete until the data is written to the non-volatile
+medium (write), and that reads should bypass any on-device caches.</p>
+</td>
+        </tr>
+        <tr id="BlockIoFlag.PRE_BARRIER">
+<td><h3 id="BlockIoFlag.PRE_BARRIER" class="add-link hide-from-toc">PRE_BARRIER</h3></td>
+            <td>8</td>
+            <td><p>Attaches a pre-barrier to a request.  This will ensure that no request which was
+executed before this request will be re-ordered to execute after this request.</p>
+<p>NOTE: Barriers do NOT guarantee ordering of in-flight requests.  Any request which the
+client has not yet received a response for is considered in-flight, and no guarantees
+are made about relative ordering with this request.  This has important implications for
+grouped requests:  A request in the middle of a group with PRE_BARRIER set will NOT have
+ordering guarantees relative to the other requests in the same group.</p>
+</td>
+        </tr>
+        <tr id="BlockIoFlag.DECOMPRESS_WITH_ZSTD">
+<td><h3 id="BlockIoFlag.DECOMPRESS_WITH_ZSTD" class="add-link hide-from-toc">DECOMPRESS_WITH_ZSTD</h3></td>
+            <td>16</td>
+            <td><p>If set, the request is to be decompressed.</p>
+</td>
+        </tr>
+        <tr id="BlockIoFlag.INLINE_ENCRYPTION_ENABLED">
+<td><h3 id="BlockIoFlag.INLINE_ENCRYPTION_ENABLED" class="add-link hide-from-toc">INLINE_ENCRYPTION_ENABLED</h3></td>
+            <td>32</td>
+            <td><p>Use the <code>slot</code> and <code>dun</code> inline encryption (write) or decryption (read) parameters.
+Can only be used if the underlying hardware supports inline encryption.</p>
+</td>
+        </tr>
+</table>
+
+### DeviceFlag [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceFlag data-text="DeviceFlag"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=106)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="DeviceFlag.READONLY">
+<td><h3 id="DeviceFlag.READONLY" class="add-link hide-from-toc">READONLY</h3></td>
+            <td>1</td>
+            <td><p>All writes to the block device will fail.</p>
+</td>
+        </tr>
+        <tr id="DeviceFlag.REMOVABLE">
+<td><h3 id="DeviceFlag.REMOVABLE" class="add-link hide-from-toc">REMOVABLE</h3></td>
+            <td>2</td>
+            <td><p>The block device may be removed from the device during operation.</p>
+</td>
+        </tr>
+        <tr id="DeviceFlag.TRIM_SUPPORT">
+<td><h3 id="DeviceFlag.TRIM_SUPPORT" class="add-link hide-from-toc">TRIM_SUPPORT</h3></td>
+            <td>8</td>
+            <td><p>The device provides trim support.</p>
+</td>
+        </tr>
+        <tr id="DeviceFlag.FUA_SUPPORT">
+<td><h3 id="DeviceFlag.FUA_SUPPORT" class="add-link hide-from-toc">FUA_SUPPORT</h3></td>
+            <td>16</td>
+            <td><p>The device provides Force Unit Access (FUA) support.</p>
+<p>If this bit is unset, and a request is sent with the FORCE_ACCESS option set, the device
+will simulate a FUA by executing a device flush after the request completes (but before
+responding to the client).  Clients are strongly encouraged to probe for FUA support and
+avoid usage of FORCE_ACCESS without device support, since this is expensive.</p>
+</td>
+        </tr>
+        <tr id="DeviceFlag.ZSTD_DECOMPRESSION_SUPPORT">
+<td><h3 id="DeviceFlag.ZSTD_DECOMPRESSION_SUPPORT" class="add-link hide-from-toc">ZSTD_DECOMPRESSION_SUPPORT</h3></td>
+            <td>32</td>
+            <td><p>The device provides zstd decompression support.</p>
+</td>
+        </tr>
+        <tr id="DeviceFlag.BARRIER_SUPPORT">
+<td><h3 id="DeviceFlag.BARRIER_SUPPORT" class="add-link hide-from-toc">BARRIER_SUPPORT</h3></td>
+            <td>64</td>
+            <td><p>The device provides Barrier support.</p>
+<p>If this bit is unset, and a request is sent with the PRE_BARRIER option set, the device
+will simulate a barrier by executing a device flush before the request is submitted.
+Clients are strongly encouraged to probe for barrier support and avoid usage of
+PRE_BARRIER without device support, since this is expensive.</p>
+</td>
+        </tr>
+</table>
+
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="ALLOCATE_PARTITION_FLAG_INACTIVE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=209">ALLOCATE_PARTITION_FLAG_INACTIVE</a></td>
+                <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Indicates that the partition should be created as inactive, implying that it
+will be destroyed on reboot (unless activated by a call to &quot;Activate&quot;).</p>
+</td>
+        </tr>
+        <tr id="GUID_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=159">GUID_LENGTH</a></td>
+                <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+        <tr id="MAX_DECOMPRESSED_BYTES">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=20">MAX_DECOMPRESSED_BYTES</a></td>
+                <td>
+                    <code>134217728</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>The maximum amount of data that can be decompressed in a single group of decompression
+operations.</p>
+</td>
+        </tr>
+        <tr id="MAX_SLICE_REQUESTS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=308">MAX_SLICE_REQUESTS</a></td>
+                <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>An arbitrary cap on the number of slices which may be requested when querying
+for allocation information from a volume.</p>
+</td>
+        </tr>
+        <tr id="MAX_TRANSFER_UNBOUNDED">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=12">MAX_TRANSFER_UNBOUNDED</a></td>
+                <td>
+                    <code>4294967295</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum value for a transfer size, identifying that there
+effectively exists no maximum for a single operation.</p>
+</td>
+        </tr>
+        <tr id="NAME_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=160">NAME_LENGTH</a></td>
+                <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+        <tr id="VMOID_INVALID">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=16">VMOID_INVALID</a></td>
+                <td>
+                    <code>0</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td><p>Value reserved for &quot;invalid&quot; VmoId. Will never be allocated by the server,
+and may be utilized as a local value for an unallocated ID.</p>
+</td>
+        </tr>
+</table>

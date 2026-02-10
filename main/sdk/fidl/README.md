@@ -299,6 +299,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.block.volume/index">fuchsia.hardware.block.volume</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.bluetooth/index">fuchsia.hardware.bluetooth</a></td>
     <td> APIs for interacting with Bluetooth vendor and transport drivers.
 </td>
@@ -866,6 +870,10 @@
     <td><a href="fuchsia.storage.blobfs/index">fuchsia.storage.blobfs</a></td>
     <td> Provides control of the blobfs overwrite preference to the product.
 </td>
+</tr>
+<tr>
+    <td><a href="fuchsia.storage.block/index">fuchsia.storage.block</a></td>
+    <td></td>
 </tr>
 <tr>
     <td><a href="fuchsia.storage.ftl/index">fuchsia.storage.ftl</a></td>

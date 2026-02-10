@@ -221,6 +221,9 @@ toc:
   - title: fuchsia.hardware.audio.signalprocessing
     path: /reference/fidl/fuchsia.hardware.audio.signalprocessing
     version_added: "7"
+  - title: fuchsia.hardware.block.volume
+    path: /reference/fidl/fuchsia.hardware.block.volume
+    version_added: "HEAD"
   - title: fuchsia.hardware.bluetooth
     path: /reference/fidl/fuchsia.hardware.bluetooth
     version_added: "23"
@@ -617,6 +620,9 @@ toc:
   - title: fuchsia.storage.blobfs
     path: /reference/fidl/fuchsia.storage.blobfs
     version_added: "30"
+  - title: fuchsia.storage.block
+    path: /reference/fidl/fuchsia.storage.block
+    version_added: "HEAD"
   - title: fuchsia.storage.ftl
     path: /reference/fidl/fuchsia.storage.ftl
     version_added: "25"
