@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Block {#Block}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=325)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=383)*
 <p>Defines access to a device which is accessible in block-granularity chunks
 for reading and writing.</p>
 
@@ -390,7 +390,7 @@ freed, even if part of the requested range contains unallocated slices.</p>
 </table>
 
 ## Session {#Session}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=84)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=142)*
 <p>Represents a session with a block device.</p>
 <p>This protocol encodes the underlying object's lifetime in both directions; the underlying object
 is alive iff both ends of the protocol are open. That is:</p>
@@ -486,7 +486,7 @@ status.</p>
 </table>
 
 ## VolumeManager {#VolumeManager}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=212)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=270)*
 <p>VolumeManager controls a collection of Volumes.</p>
 
 
@@ -761,7 +761,7 @@ device is instantiated.</p>
 ## **STRUCTS**
 
 ### BlockInfo  {#BlockInfo data-text="BlockInfo"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=136)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=194)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -805,7 +805,7 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
 </table>
 
 ### BlockOffsetMapping  {#BlockOffsetMapping data-text="BlockOffsetMapping"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=153)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=211)*
 <p>Describes a re-mapping of a block range.  See OffsetMap.
 Note that all fields are in <em>blocks</em>, not bytes.</p>
 
@@ -838,7 +838,7 @@ Note that all fields are in <em>blocks</em>, not bytes.</p>
 </table>
 
 ### Block_GetInfo_Response  {#Block_GetInfo_Response data-text="Block_GetInfo_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=327)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=385)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -853,7 +853,7 @@ Note that all fields are in <em>blocks</em>, not bytes.</p>
 </table>
 
 ### Guid  {#Guid data-text="Guid"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=164)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=222)*
 <p>A Globally Unique IDentifier, which may be utilized to identify
 a partition.</p>
 
@@ -870,7 +870,7 @@ a partition.</p>
 </table>
 
 ### Session_AttachVmo_Response  {#Session_AttachVmo_Response data-text="Session_AttachVmo_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=97)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=155)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -885,7 +885,7 @@ a partition.</p>
 </table>
 
 ### Session_GetFifo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Session_GetFifo_Response data-text="Session_GetFifo_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=88)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=146)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -900,7 +900,7 @@ a partition.</p>
 </table>
 
 ### VmoId  {#VmoId data-text="VmoId"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=100)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=158)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -915,7 +915,7 @@ a partition.</p>
 </table>
 
 ### VolumeInfo  {#VolumeInfo data-text="VolumeInfo"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=191)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=249)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -946,7 +946,7 @@ partition had already grown to the current size.</p>
 </table>
 
 ### VolumeManagerInfo  {#VolumeManagerInfo data-text="VolumeManagerInfo"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=169)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=227)*
 <p>VolumeManagerInfo describes the properties of the volume manager and not each individual volume.</p>
 
 <table>
@@ -1004,12 +1004,12 @@ of the physical device (which may be larger or smaller).</p>
 </table>
 
 ### VolumeManager_SetPartitionName_Response  {#VolumeManager_SetPartitionName_Response data-text="VolumeManager_SetPartitionName_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=303)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=361)*
 
 &lt;EMPTY&gt;
 
 ### VsliceRange  {#VsliceRange data-text="VsliceRange"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=314)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=372)*
 <p>VsliceRange describes a range of virtual slices: start, length, and allocated status.</p>
 <p>These ranges are returned in an ordered container, which implicitly describes the
 starting offset, starting from the &quot;index zero&quot; slice.</p>
@@ -1042,7 +1042,7 @@ starting offset, starting from the &quot;index zero&quot; slice.</p>
 ### BlockOpcode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BlockOpcode data-text="BlockOpcode"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=23)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=81)*
 <p>The opcode used in FIFO requests.</p>
 
 <table>
@@ -1089,7 +1089,7 @@ internally.</p>
 ### Block_GetMetadata_Response  {#Block_GetMetadata_Response data-text="Block_GetMetadata_Response"}
 
 
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=380)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=438)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1150,7 +1150,7 @@ fuchsia.storage.block.Block/GetVolumeInfo should be called instead.</p>
 ## **UNIONS**
 
 ### Block_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Block_GetInfo_Result data-text="Block_GetInfo_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=327)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=385)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Block_GetInfo_Result.response">
@@ -1172,7 +1172,7 @@ fuchsia.storage.block.Block/GetVolumeInfo should be called instead.</p>
 </table>
 
 ### Block_GetMetadata_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Block_GetMetadata_Result data-text="Block_GetMetadata_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=380)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=438)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Block_GetMetadata_Result.response">
@@ -1194,7 +1194,7 @@ fuchsia.storage.block.Block/GetVolumeInfo should be called instead.</p>
 </table>
 
 ### Session_AttachVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Session_AttachVmo_Result data-text="Session_AttachVmo_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=97)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=155)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Session_AttachVmo_Result.response">
@@ -1216,7 +1216,7 @@ fuchsia.storage.block.Block/GetVolumeInfo should be called instead.</p>
 </table>
 
 ### Session_GetFifo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Session_GetFifo_Result data-text="Session_GetFifo_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=88)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=146)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Session_GetFifo_Result.response">
@@ -1238,7 +1238,7 @@ fuchsia.storage.block.Block/GetVolumeInfo should be called instead.</p>
 </table>
 
 ### VolumeManager_SetPartitionName_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#VolumeManager_SetPartitionName_Result data-text="VolumeManager_SetPartitionName_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=303)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=361)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="VolumeManager_SetPartitionName_Result.response">
@@ -1265,7 +1265,7 @@ fuchsia.storage.block.Block/GetVolumeInfo should be called instead.</p>
 ### BlockIoFlag [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BlockIoFlag data-text="BlockIoFlag"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=44)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=102)*
 <p>Flags which may be attached to FIFO requests.</p>
 
 <table>
@@ -1321,7 +1321,7 @@ Can only be used if the underlying hardware supports inline encryption.</p>
 ### DeviceFlag [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceFlag data-text="DeviceFlag"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=106)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=164)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1377,7 +1377,7 @@ PRE_BARRIER without device support, since this is expensive.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="ALLOCATE_PARTITION_FLAG_INACTIVE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=209">ALLOCATE_PARTITION_FLAG_INACTIVE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=267">ALLOCATE_PARTITION_FLAG_INACTIVE</a></td>
                 <td>
                     <code>1</code>
                 </td>
@@ -1387,7 +1387,7 @@ will be destroyed on reboot (unless activated by a call to &quot;Activate&quot;)
 </td>
         </tr>
         <tr id="GUID_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=159">GUID_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=217">GUID_LENGTH</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -1405,7 +1405,7 @@ operations.</p>
 </td>
         </tr>
         <tr id="MAX_SLICE_REQUESTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=308">MAX_SLICE_REQUESTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=366">MAX_SLICE_REQUESTS</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -1424,8 +1424,66 @@ for allocation information from a volume.</p>
 effectively exists no maximum for a single operation.</p>
 </td>
         </tr>
+        <tr id="MAX_TXN_GROUP_COUNT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=78">MAX_TXN_GROUP_COUNT</a></td>
+                <td>
+                    <code>8</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Multiple block I/O operations may be sent at once before a response is
+actually sent back. Block I/O ops may be sent concurrently to different
+vmoids, and they also may be sent to different groups at any point in time.</p>
+<p><code>MAX_TXN_GROUP_COUNT</code> &quot;groups&quot; are pre-allocated lanes separated on the
+block server.  Using a group allows multiple message to be buffered at once
+on a single communication channel before receiving a response.</p>
+<p>Usage of groups is identified by the <code>GROUP_ITEM</code> flag, and is optional.</p>
+<p>These groups may be referred to with a &quot;groupid&quot;, in the range [0,
+<code>MAX_TXN_GROUP_COUNT</code>).</p>
+<p>The protocol to communicate with a single group is as follows:</p>
+<ol>
+<li>SEND [N - 1] messages with an allocated groupid for any value of 1 &lt;= N.
+The <code>GROUP_ITEM</code> flag is set for these messages.</li>
+<li>SEND a final Nth message with the same groupid. The <code>GROUP_ITEM | GROUP_LAST</code> flags are set for this message.</li>
+<li>RECEIVE a single response from the Block I/O server after all N requests
+have completed. This response is sent once all operations either complete
+or a single operation fails. At this point, step (1) may begin again for
+the same groupid.</li>
+</ol>
+<p>For <code>READ</code> and <code>WRITE</code>, N may be greater than 1. Otherwise,
+N == 1 (skipping step (1) in the protocol above).</p>
+<p>Notes:</p>
+<ul>
+<li>groupids may operate on any number of vmoids at once.</li>
+<li>If additional requests are sent on the same groupid before step (3) has
+completed, then the additional request will not be processed. If
+<code>GROUP_LAST</code> is set, an error will be returned. Otherwise, the
+request will be silently dropped.</li>
+<li>Messages within a group are not guaranteed to be processed in any order
+relative to each other.</li>
+<li>All requests receive responses, except for ones with <code>GROUP_ITEM</code>
+that do not have <code>GROUP_LAST</code> set.</li>
+</ul>
+<p>For example, the following is a valid sequence of transactions:</p>
+<p>-&gt; (groupid = 1, vmoid = 1, OP = Write | GroupItem,             reqid = 1)
+-&gt; (groupid = 1, vmoid = 2, OP = Write | GroupItem,             reqid = 2)
+-&gt; (groupid = 2, vmoid = 3, OP = Write | GroupItem | GroupLast, reqid = 0)
+&lt;- Response sent to groupid = 2, reqid = 0
+-&gt; (groupid = 1, vmoid = 1, OP = Read | GroupItem | GroupLast,  reqid = 3)
+&lt;- Response sent to groupid = 1, reqid = 3
+-&gt; (groupid = 3, vmoid = 1, OP = Write | GroupItem,             reqid = 4)
+-&gt; (groupid = don't care, vmoid = 1, OP = Read, reqid = 5)
+&lt;- Response sent to reqid = 5
+-&gt; (groupid = 3, vmoid = 1, OP = Read | GroupItem | GroupLast,  reqid = 6)
+&lt;- Response sent to groupid = 3, reqid = 6</p>
+<p>Each transaction reads or writes up to <code>length</code> blocks from the device,
+starting at <code>dev_offset</code> blocks, into the VMO associated with <code>vmoid</code>,
+starting at <code>vmo_offset</code> blocks.  If the transaction is out of range, for
+example if <code>length</code> is too large or if <code>dev_offset</code> is beyond the end of the
+device, <code>ZX_ERR_OUT_OF_RANGE</code> is returned.</p>
+</td>
+        </tr>
         <tr id="NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=160">NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=218">NAME_LENGTH</a></td>
                 <td>
                     <code>128</code>
                 </td>
