@@ -2710,8 +2710,8 @@ A UniqueId for these devices consists of the enum value followed by (UNIQUE_ID_S
             <td><code>0</code></td>
             <td></td>
         </tr>
-        <tr id="SingularUniqueId.BUILTIN_SPEAKERS">
-<td><h3 id="SingularUniqueId.BUILTIN_SPEAKERS" class="add-link hide-from-toc">BUILTIN_SPEAKERS</h3></td>
+        <tr id="SingularUniqueId.BUILTIN_SPEAKER">
+<td><h3 id="SingularUniqueId.BUILTIN_SPEAKER" class="add-link hide-from-toc">BUILTIN_SPEAKER</h3></td>
             <td><code>1</code></td>
             <td></td>
         </tr>
