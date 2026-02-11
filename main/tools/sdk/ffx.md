@@ -7095,7 +7095,7 @@ Usage:  ffx net dhcpd get option path-mtu-plateau-table [--mtu-sizes <mtu-sizes.
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--mtu-sizes</nobr> | A list of MTU sizes, ordered from smallest to largest. The smallest value cannot be smaller than 68.
+| <nobr>--mtu-sizes</nobr> | a list of MTU sizes, ordered from smallest to largest. The smallest value cannot be smaller than 68.
 
 
 
@@ -7143,7 +7143,7 @@ Usage:  ffx net dhcpd get option perform-router-discovery [--do-discovery]
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--do-discovery</nobr> | A flag indicating whether the client should solicit routers using Router Discovery as defined in RFC 1256.
+| <nobr>--do-discovery</nobr> | a flag indicating whether the client should solicit routers using Router Discovery as defined in RFC 1256.
 
 
 
@@ -7848,7 +7848,7 @@ Usage:  ffx net dhcpd get parameter ip-addrs [--addrs <addrs...>]
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--addrs</nobr> | A list of IPv4 Addresses to which the server is bound.
+| <nobr>--addrs</nobr> | a list of IPv4 Addresses to which the server is bound.
 
 
 
@@ -9218,7 +9218,7 @@ Usage:  ffx net dhcpd set option path-mtu-plateau-table [--mtu-sizes <mtu-sizes.
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--mtu-sizes</nobr> | A list of MTU sizes, ordered from smallest to largest. The smallest value cannot be smaller than 68.
+| <nobr>--mtu-sizes</nobr> | a list of MTU sizes, ordered from smallest to largest. The smallest value cannot be smaller than 68.
 
 
 
@@ -9266,7 +9266,7 @@ Usage:  ffx net dhcpd set option perform-router-discovery [--do-discovery]
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--do-discovery</nobr> | A flag indicating whether the client should solicit routers using Router Discovery as defined in RFC 1256.
+| <nobr>--do-discovery</nobr> | a flag indicating whether the client should solicit routers using Router Discovery as defined in RFC 1256.
 
 
 
@@ -9971,7 +9971,7 @@ Usage:  ffx net dhcpd set parameter ip-addrs [--addrs <addrs...>]
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--addrs</nobr> | A list of IPv4 Addresses to which the server is bound.
+| <nobr>--addrs</nobr> | a list of IPv4 Addresses to which the server is bound.
 
 
 
