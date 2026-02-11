@@ -148,10 +148,36 @@ received by the application.</p>
 
 
 ## MediaButtonsDevice {#MediaButtonsDevice}
-*Defined in [fuchsia.ui.test.input/media_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/media_buttons.fidl;l=12)*
+*Defined in [fuchsia.ui.test.input/media_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/media_buttons.fidl;l=13)*
 <p>A tool to inject media button events into Input Pipeline.</p>
 <p>Please extend as necessary.</p>
 
+
+### ScheduleSimulateButtonPress {#MediaButtonsDevice.ScheduleSimulateButtonPress}
+
+<p>Schedules a button press and release of the requested button at a
+specific duration from now. &quot;Now&quot; is defined as the time when the request is processed by the
+device, so there is some latency.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#MediaButtonsDevice.ScheduleSimulateButtonPress_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#MediaButtonsDeviceScheduleSimulateButtonPressRequest'>MediaButtonsDeviceScheduleSimulateButtonPressRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#MediaButtonsDevice.ScheduleSimulateButtonPress_Response}
+
+&lt;EMPTY&gt;
 
 ### SendButtonsState {#MediaButtonsDevice.SendButtonsState}
 
@@ -1015,10 +1041,37 @@ move focus to the <textarea> before inject key events.</p>
         </tr>
 </table>
 
+### MediaButtonsDeviceScheduleSimulateButtonPressRequest  {#MediaButtonsDeviceScheduleSimulateButtonPressRequest data-text="MediaButtonsDeviceScheduleSimulateButtonPressRequest"}
+
+
+*Defined in [fuchsia.ui.test.input/media_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/media_buttons.fidl;l=34)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="MediaButtonsDeviceScheduleSimulateButtonPressRequest.button">
+<td><h3 id="MediaButtonsDeviceScheduleSimulateButtonPressRequest.button" class="add-link hide-from-toc">1</h3></td>
+            <td><code>button</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#ConsumerControlButton'>ConsumerControlButton</a></code>
+            </td>
+            <td><p>The button receiving the button press.</p>
+</td>
+        </tr>
+        <tr id="MediaButtonsDeviceScheduleSimulateButtonPressRequest.delay">
+<td><h3 id="MediaButtonsDeviceScheduleSimulateButtonPressRequest.delay" class="add-link hide-from-toc">2</h3></td>
+            <td><code>delay</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>The length of the delay before sending the button (in nanos).</p>
+</td>
+        </tr>
+</table>
+
 ### MediaButtonsDeviceSendButtonsStateRequest  {#MediaButtonsDeviceSendButtonsStateRequest data-text="MediaButtonsDeviceSendButtonsStateRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/media_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/media_buttons.fidl;l=23)*
+*Defined in [fuchsia.ui.test.input/media_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/media_buttons.fidl;l=24)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1036,7 +1089,7 @@ move focus to the <textarea> before inject key events.</p>
 ### MediaButtonsDeviceSimulateButtonPressRequest  {#MediaButtonsDeviceSimulateButtonPressRequest data-text="MediaButtonsDeviceSimulateButtonPressRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/media_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/media_buttons.fidl;l=15)*
+*Defined in [fuchsia.ui.test.input/media_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/media_buttons.fidl;l=16)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
