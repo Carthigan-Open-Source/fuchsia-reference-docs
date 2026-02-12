@@ -82,6 +82,12 @@ Platform configuration options for the UI area.
             <td></td>
             <td></td>
         </tr>
+        <tr id="enable_merge_touch_events">
+            <td><code>enable_merge_touch_events</code></td>
+            <td><code>bool</code></td>
+            <td></td>
+            <td></td>
+        </tr>
         <tr id="enable_button_baton_passing">
             <td><code>enable_button_baton_passing</code></td>
             <td><code>bool</code></td>
