@@ -76,8 +76,6 @@ Command | Category | Description
 [mkzedboot-remote](cmd/mkzedboot-remote.md) | [Software delivery](software_delivery/README.md) | make a zedboot USB key
 [multi](cmd/multi.md) | [Other](other/README.md) | Run an `fx` command across multiple build directories.
 [netaddr](cmd/netaddr.md) | [Device discovery](device_discovery/README.md) | get the address of a running fuchsia system
-[netboot](cmd/netboot.md) | [Software delivery](software_delivery/README.md) | run bootserver for netbooting
-[netboot-remote](cmd/netboot-remote.md) | [Other](other/README.md) | Remotely build, fetch and netboot
 [netls](cmd/netls.md) | [Device discovery](device_discovery/README.md) | list running fuchsia systems on the local network
 [ninja](cmd/ninja.md) | [Build](build/README.md) | directly run the build system. Don't use for regular workflows.
 [ninjatrace2json](cmd/ninjatrace2json.md) | [Build](build/README.md) | Collect Ninja trace information for analysis in chrome://tracing

@@ -14,7 +14,6 @@ Command | Description
 [merge-package-config](../cmd/merge-package-config.md) | 
 [metrics](../cmd/metrics.md) | manage collection of metrics in fx tools
 [multi](../cmd/multi.md) | Run an `fx` command across multiple build directories.
-[netboot-remote](../cmd/netboot-remote.md) | Remotely build, fetch and netboot
 [run-script](../cmd/run-script.md) | Run a custom combination of commands, able to take advantage of `fx -i` (iterative mode)
 [sdk-deps](../cmd/sdk-deps.md) | DEPRECATED! List the dependencies of a target, and if dependencies are in SDK
 [serve-remote](../cmd/serve-remote.md) | serve from a remote workstation

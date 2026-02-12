@@ -23,8 +23,6 @@ toc:
   path: /reference/tools/fx/cmd/metrics.md
 - title: "multi"
   path: /reference/tools/fx/cmd/multi.md
-- title: "netboot-remote"
-  path: /reference/tools/fx/cmd/netboot-remote.md
 - title: "run-script"
   path: /reference/tools/fx/cmd/run-script.md
 - title: "DEPRECATED! sdk-deps"

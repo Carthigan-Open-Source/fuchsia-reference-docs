@@ -25,7 +25,6 @@ the GN graph relative to the build directory.
 
  MODE          One of the following:
                `images` -- returns the list of images
-               `netboot`-- returns the list of images needed to netboot
                `flash`-- returns the list of images needed to flash
                `mkzedboot` -- returns the list of images needed to mkzedboot
                `tools` -- returns the list of host tools
