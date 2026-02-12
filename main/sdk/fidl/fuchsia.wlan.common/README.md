@@ -741,6 +741,43 @@ Type: <code>uint8</code>
 
 ## **TABLES**
 
+### ApfPacketFilterSupport  {#ApfPacketFilterSupport data-text="ApfPacketFilterSupport"}
+
+
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=147)*
+<p>Android Packet Filter (APF) support.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ApfPacketFilterSupport.supported">
+<td><h3 id="ApfPacketFilterSupport.supported" class="add-link hide-from-toc">1</h3></td>
+            <td><code>supported</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ApfPacketFilterSupport.version">
+<td><h3 id="ApfPacketFilterSupport.version" class="add-link hide-from-toc">2</h3></td>
+            <td><code>version</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td><p>Only valid if 'supported' is true.</p>
+</td>
+        </tr>
+        <tr id="ApfPacketFilterSupport.max_filter_length">
+<td><h3 id="ApfPacketFilterSupport.max_filter_length" class="add-link hide-from-toc">3</h3></td>
+            <td><code>max_filter_length</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td><p>Only valid if 'supported' is true.</p>
+</td>
+        </tr>
+</table>
+
 ### DataPlaneExtension  {#DataPlaneExtension data-text="DataPlaneExtension"}
 
 

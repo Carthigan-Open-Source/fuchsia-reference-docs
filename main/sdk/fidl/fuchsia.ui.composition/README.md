@@ -140,9 +140,13 @@ executed until <a class='link' href='#Present'>Present</a> is called.</p>
 
 ### AddChild {#Flatland.AddChild}
 
-<p>Adds a child Transform to a parent Transform. The new child Transform, and any Content
-attached to it or its children, will be rendered on top of the parent's Content, as well as
-any previously added children.</p>
+<p>Adds a child Transform to a parent Transform. The new child Transform,
+and any Content attached to it or its children, will be rendered on top
+of the parent's Content, as well as any previously added children.</p>
+<p>The caller must ensure that <code>child_transform_id</code> is valid and that there
+are no repetitions.  Sending a repeated <code>child_transform_id</code> over
+multiple calls will result in session closure.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
 
@@ -700,8 +704,12 @@ after the presented operations have been executed.</p>
 
 ### ReplaceChildren {#Flatland.ReplaceChildren}
 
-<p>Removes all child Transforms from a parent Transform and replaces them with the new child
-transforms in <code>new_child_transform_ids</code>.</p>
+<p>Removes all child Transforms from a parent Transform and replaces them
+with the new child transforms in <code>new_child_transform_ids</code>.  The caller
+must ensure that all <code>TransformId</code> values in <code>new_child_transform_ids</code>
+are valid and that there are no repetitions.  Sending a repeated
+<code>TransformId</code> in <code>new_child_transform_ids</code> will result in session
+closure.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
@@ -1322,7 +1330,7 @@ be set using this function.</p>
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1067)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1076)*
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
