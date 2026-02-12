@@ -5713,7 +5713,7 @@ Start the monitor server
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx monitor start [--nodename <nodename>] [--port <port>] [--no-probe] [--no-mdns] [--no-usb] [--log-file <log-file>]
+Usage:  ffx monitor start [--nodename <nodename>] [--port <port>] [--no-probe] [--no-mdns] [--no-usb] [--log-file <log-file>] [--aggregations-file <aggregations-file>]
 
 ```
 
@@ -5726,6 +5726,7 @@ __Options__ | &nbsp;
 | <nobr>--no-mdns</nobr> | do not do mDNS discovery (local discovery only)
 | <nobr>--no-usb</nobr> | do not do USB discovery (local discovery only)
 | <nobr>--log-file</nobr> | file to store the monitor log file (relative to log.dir or absolute)
+| <nobr>--aggregations-file</nobr> | file to store the monitor log aggregations file (relative to log.dir or absolute)
 
 
 
