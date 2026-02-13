@@ -49,6 +49,8 @@ toc:
   path: /reference/tools/fx/cmd/extract-zbi.md
 - title: "fetch-cl-comments.py"
   path: /reference/tools/fx/cmd/fetch-cl-comments.py.md
+- title: "fetch-cl-diff.py"
+  path: /reference/tools/fx/cmd/fetch-cl-diff.py.md
 - title: "ffx"
   path: /reference/tools/fx/cmd/ffx.md
 - title: "fidltags"
