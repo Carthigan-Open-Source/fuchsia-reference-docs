@@ -16560,6 +16560,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [adb](#ffx_starnix_adb) | Bridge from host adb to adbd running inside starnix
+| [console](#ffx_starnix_console) | Attach a console to a starnix container
 | [kill](#ffx_starnix_kill) | Sends <signal> to the task with <pid>, inside the container
 | [vmo](#ffx_starnix_vmo) | Return all processes that have references to a file backed by a vmo with koid
 
@@ -16645,6 +16646,36 @@ __Options__ | &nbsp;
 
 
 
+
+
+
+
+
+
+
+### console {#ffx_starnix_console}
+
+Attach a console to a starnix container
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx starnix console [-m <moniker>] [-e <env...>] argv
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-m, --moniker</nobr> | the moniker of the container in which to create the console (defaults to looking for a container in the current session)
+| <nobr>-e, --env</nobr> | environment variables to pass to the program.
+
+
+
+
+__Examples__
+
+
+<pre>ffx starnix console \[-e ENV=VAL -e ...] program \[argument ...]</pre>
 
 
 
