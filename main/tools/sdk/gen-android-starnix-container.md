@@ -37,7 +37,7 @@ __OPTIONS:__
                     passed more than once.
   --skip-subpackages
                     whether to skip including HALs as subpackages.
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```

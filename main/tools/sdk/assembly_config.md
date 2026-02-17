@@ -22,7 +22,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -55,7 +55,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -92,7 +92,7 @@ __OPTIONS:__
   --output-package-manifest
                     the filename to write the package manifest to.
   --depfile         a depfile to write.
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -113,7 +113,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -169,7 +169,7 @@ __OPTIONS:__
   --repo            name of repository where this board is released.
   --repo-file       path to a file containing the repository information.
   --depfile         a depfile to write.
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -231,7 +231,7 @@ __OPTIONS:__
   --repo            name of repository where this board is released.
   --repo-file       path to a file containing the repository information.
   --depfile         a depfile to write.
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -262,7 +262,7 @@ __OPTIONS:__
   --repo-file       path to a file containing the repository information.
   --output          the directory to write the board config to.
   --depfile         a depfile to write.
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -293,7 +293,7 @@ __OPTIONS:__
   --replace-devicetree
                     a new devicetree to add to the board.
   --depfile         a depfile to write.
-  --help            display usage information
+  --help, help      display usage information
 
 ### hybrid-product
 
@@ -317,7 +317,7 @@ __OPTIONS:__
                     a product input bundle to replace in the input.
   --output          the directory to write the product config to.
   --depfile         a depfile to write.
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -341,7 +341,7 @@ __OPTIONS:__
   --config          the input partitions config with absolute paths.
   --output          the directory to write the partitions config to.
   --depfile         a depfile to write.
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -369,7 +369,7 @@ __OPTIONS:__
   --tools           paths to tool binaries to include.
   --output          the directory to write the platform artifacts to.
   --depfile         a depfile to write.
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -400,7 +400,7 @@ __OPTIONS:__
                     paths to product input bundles to include.
   --output          the directory to write the product config to.
   --depfile         a depfile to write.
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -437,7 +437,7 @@ __OPTIONS:__
   --repo            name of repository where this board is released.
   --repo-file       path to a file containing the repository information.
   --depfile         a depfile to write.
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```

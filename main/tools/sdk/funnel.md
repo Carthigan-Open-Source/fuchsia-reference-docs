@@ -24,7 +24,7 @@ __OPTIONS:__
 
   -l, --log-level   sets the log level for  output (default = Error). Other
                     possible values are Info, Debug, Warn, and Trace
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -54,7 +54,7 @@ __SUBCOMMANDS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: funnel cleanup-remote-host <host>
+Usage: funnel cleanup-remote-host [--] <host>
 
 Cleans up a remote host's connections. This will ssh to the provided remote host and look for sshd processes that are actively listening to port 8022. If there are any, then it will kill them. This needs to be run from an interactive shell as it will prompt the user for their password (sudo).
 
@@ -69,7 +69,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -78,7 +78,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: funnel close-local-tunnel <host>
+Usage: funnel close-local-tunnel [--] <host>
 
 Closes the local tunnel if it exists. Instructs the ControlMaster running for funnel to exit
 
@@ -93,7 +93,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -102,7 +102,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: funnel host <host> [-t <target-name>] [-r <repository-ports...>] [-p <additional-port-forwards...>] [-w <wait-for-target-time>]
+Usage: funnel host [-t <target-name>] [-r <repository-ports...>] [-p <additional-port-forwards...>] [-w <wait-for-target-time>] [--] <host>
 
 Remotely forwards a target from your local host to a remote one.
 
@@ -126,7 +126,7 @@ __OPTIONS:__
                     target.
   -w, --wait-for-target-time
                     time to wait to discover targets.
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -148,7 +148,7 @@ __OPTIONS:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   -w, --watch       time to wait to discover targets.
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```

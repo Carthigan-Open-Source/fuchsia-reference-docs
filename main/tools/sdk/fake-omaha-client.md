@@ -27,7 +27,7 @@ __OPTIONS:__
   --key             public key (ECDSA), .pem format
   --app-id          omaha app ID
   --channel         omaha channel
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```

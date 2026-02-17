@@ -22,7 +22,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -74,7 +74,7 @@ __OPTIONS:__
   --fidl-library-name
                     name for the internal FIDL library
   --clang-format    path to clang-format binary
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -99,7 +99,7 @@ __OPTIONS:__
   --values          JSON5 file containing a single object with each config field
                     as a top level key in an object.
   --output          path to which to write configuration value file
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -124,7 +124,7 @@ __OPTIONS:__
   --values          JSON5 file containing a single object with each config field
                     as a top level key in an object.
   --output          path to which to write configuration value file
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -148,7 +148,7 @@ __OPTIONS:__
   --cm              path to the compiled manifest
   --cvf             path to the configuration value file
   --output          path to the JSON output, print to stdout if not provided
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -173,7 +173,7 @@ __OPTIONS:__
   --output          path to which to output FIDL source file
   --library-name    name for the internal FIDL library
   --fidl-format     path to fidl-format binary
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -200,7 +200,7 @@ __OPTIONS:__
                     name for the internal FIDL library
   --rustfmt         path to rustfmt binary
   --rustfmt-config  path to rustfmt.toml configuration file
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
@@ -209,7 +209,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: configc validate-package <package> --stamp <stamp>
+Usage: configc validate-package --stamp <stamp> [--] <package>
 
 validate that any components in the package which declare structured config are able to have their configuration resolved from their package
 
@@ -225,7 +225,7 @@ __OPTIONS:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --stamp           path to the stamp file to write when done validating
-  --help            display usage information
+  --help, help      display usage information
 
 
 ```
