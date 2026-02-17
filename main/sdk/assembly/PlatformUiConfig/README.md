@@ -85,7 +85,7 @@ Platform configuration options for the UI area.
         <tr id="enable_merge_touch_events">
             <td><code>enable_merge_touch_events</code></td>
             <td><code>bool</code></td>
-            <td></td>
+            <td>Enables merging move only touch events in the input pipeline.</td>
             <td></td>
         </tr>
         <tr id="enable_button_baton_passing">
