@@ -68,7 +68,7 @@ receives ownership of the handle.</p>
 
 ### GetCqhciMmio {#Device.GetCqhciMmio}
 
-<p>Mmio size minus offset must be at least 260 bytes as per the CQHCI specification.
+<p>Mmio size minus offset must be at least 128 bytes (0x7C + 4) as per the CQHCI specification.
 Returns</p>
 <ul>
 <li>ZX_ERR_NOT_SUPPORTED if the device does not support CQHCI</li>
