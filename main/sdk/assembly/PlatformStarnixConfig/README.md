@@ -22,6 +22,12 @@ Platform configuration options for the starnix area.
             <td></td>
             <td></td>
         </tr>
+        <tr id="enable_wakeup_test">
+            <td><code>enable_wakeup_test</code></td>
+            <td><code>bool</code></td>
+            <td></td>
+            <td></td>
+        </tr>
         <tr id="enable_android_support">
             <td><code>enable_android_support</code></td>
             <td><code>bool</code></td>
