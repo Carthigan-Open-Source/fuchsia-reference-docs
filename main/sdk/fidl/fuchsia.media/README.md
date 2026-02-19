@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## ActivityReporter {#ActivityReporter}
-*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=11)*
+*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=10)*
 <p>A protocol for monitoring the usage activity of the AudioRenderers and AudioCapturers.</p>
 
 
@@ -17,7 +17,8 @@
 
 <p>Notifies the client whenever there is a change in the set of active AudioCaptureUsages.
 It returns immediately the first time that it is called.</p>
-<p><b>DEPRECATED </b>- Use WatchCaptureActivity2 and AudioCaptureUsage2</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+
 
 
 #### Request {#ActivityReporter.WatchCaptureActivity_Request}
@@ -65,7 +66,8 @@ It returns immediately the first time that it is called.</p>
 
 <p>Notifies the client whenever there is a change in the set of active AudioRenderUsages.
 It returns immediately the first time that it is called.</p>
-<p><b>DEPRECATED </b>- Use WatchRenderActivity2 and AudioRenderUsage2</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+
 
 
 #### Request {#ActivityReporter.WatchRenderActivity_Request}
@@ -4199,7 +4201,7 @@ events will eventually be disconnected.</p>
 &lt;EMPTY&gt;
 
 ### ActivityReporter_WatchCaptureActivity2_Response  {#ActivityReporter_WatchCaptureActivity2_Response data-text="ActivityReporter_WatchCaptureActivity2_Response"}
-*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=34)*
+*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=33)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4214,7 +4216,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### ActivityReporter_WatchRenderActivity2_Response  {#ActivityReporter_WatchRenderActivity2_Response data-text="ActivityReporter_WatchRenderActivity2_Response"}
-*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=21)*
+*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=20)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -7297,7 +7299,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### ActivityReporter_WatchCaptureActivity2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ActivityReporter_WatchCaptureActivity2_Result data-text="ActivityReporter_WatchCaptureActivity2_Result"}
-*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=34)*
+*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=33)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ActivityReporter_WatchCaptureActivity2_Result.response">
@@ -7319,7 +7321,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### ActivityReporter_WatchRenderActivity2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ActivityReporter_WatchRenderActivity2_Result data-text="ActivityReporter_WatchRenderActivity2_Result"}
-*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=21)*
+*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=20)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ActivityReporter_WatchRenderActivity2_Result.response">
