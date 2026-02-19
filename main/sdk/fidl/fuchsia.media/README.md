@@ -3831,7 +3831,8 @@ Audio submitted to such a consumer is always rendered locally.</p>
 ## UsageAudioConsumerFactory {#UsageAudioConsumerFactory}
 *Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=26)*
 <p>Interface for creating audio consumers for local rendering.</p>
-<p><b>DEPRECATED </b></p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+
 
 ### CreateAudioConsumer {#UsageAudioConsumerFactory.CreateAudioConsumer}
 
