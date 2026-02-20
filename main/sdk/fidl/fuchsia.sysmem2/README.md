@@ -4456,7 +4456,7 @@ specify any <code>image_format_constraints</code> entries.</p>
 ### BufferCollectionInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionInfo data-text="BufferCollectionInfo"}
 
 
-*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=45)*
+*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=59)*
 <p>Information about a buffer collection and its buffers.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
 
@@ -4828,7 +4828,7 @@ that the secure heap is acceptable via <code>heap_permitted</code>, or specify
 ### BufferMemorySettings  {#BufferMemorySettings data-text="BufferMemorySettings"}
 
 
-*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=112)*
+*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=126)*
 <p>These are memory-related settings for all buffers of a buffer collection.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
 
@@ -6450,7 +6450,7 @@ may ZX_PANIC().</p>
 ### SingleBufferSettings  {#SingleBufferSettings data-text="SingleBufferSettings"}
 
 
-*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=95)*
+*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=109)*
 <p>These settings and constraints apply to all the buffers in the collection.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
 
@@ -6525,12 +6525,23 @@ actually checking this field.</p>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
-            <td><p>This field is set iff <code>vmo</code> is a sysmem weak VMO handle. The client must
-keep <code>close_weak_asap</code> around for as long as <code>vmo</code>, and must notice
-<code>ZX_EVENTPAIR_PEER_CLOSED</code>. If that signal occurs, the client must close
-<code>vmo</code> asap. Not doing so is considered a VMO leak by the client and in
-that case sysmem will eventually complain loudly via syslog (currently
-5s later).</p>
+            <td><p>This field is set iff <code>vmo</code> is a sysmem weak VMO handle.</p>
+<p>If the client sent <code>SetWeakOk</code>, the client must keep <code>close_weak_asap</code>
+around for as long as <code>vmo</code>, and must notice <code>ZX_EVENTPAIR_PEER_CLOSED</code>.
+If that signal occurs, the client must close <code>vmo</code> asap.</p>
+<p>If the <code>vmo</code> is a sysmem weak VMO handle but the client didn't send
+<code>SetWeakOk</code>, this means that a holder of a parent node sent <code>SetWeakOk</code>
+with <code>for_child_nodes_also</code> true, and the owner of that parent node is
+responsible for paying attention to <code>close_weak_asap</code> and informing
+child token participants to close handles. In this case the participant
+that never sent <code>SetWeakOk</code> is allowed to retain and/or pay attention to
+<code>close_weak_asap</code> (to close the handle faster, or for other reasons such
+as diagnosing overall buffer cleanup timing), but is not required to
+retain or pay attention to <code>close_weak_asap</code>.</p>
+<p>If sysmem closing the sysmem end of <code>close_weak_asap</code> does not result in
+quick closure of all sysmem weak VMO handles to the buffer, that's
+considered a VMO leak, and in that case sysmem will eventually complain
+loudly via syslog (currently 5s later).</p>
 </td>
         </tr>
 </table>
@@ -7084,7 +7095,7 @@ that case sysmem will eventually complain loudly via syslog (currently
 </td>
         </tr>
         <tr id="MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=41">MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=55">MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS</a></td>
                 <td>
                     <code>128</code>
                 </td>
