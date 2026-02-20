@@ -13305,7 +13305,7 @@ Construct a product bundle using a platform, product config, and board config.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product-bundle create [--platform <platform>] [--product-config <product-config>] [--recovery-product-config <recovery-product-config>] [--board-config <board-config>] [--recovery-board-config <recovery-board-config>] [--output-name <output-name>] [--output-version <output-version>] [--output-version-file <output-version-file>] [--tuf-keys <tuf-keys>] [--ota-manifest-key <ota-manifest-key>] [--stage] [--out <out>] [--auth <auth>] [--zbi-only] [product_config_board_config_combo]
+Usage:  ffx product-bundle create [--platform <platform>] [--product-config <product-config>] [--recovery-product-config <recovery-product-config>] [--board-config <board-config>] [--recovery-board-config <recovery-board-config>] [--output-name <output-name>] [--output-version <output-version>] [--output-version-file <output-version-file>] [--tuf-keys <tuf-keys>] [--ota-manifest-key <ota-manifest-key>] [--stage] [--developer-overrides <developer-overrides>] [--out <out>] [--auth <auth>] [--zbi-only] [product_config_board_config_combo]
 
 ```
 
@@ -13323,6 +13323,7 @@ __Options__ | &nbsp;
 | <nobr>--tuf-keys</nobr> | the tuf keys to use.
 | <nobr>--ota-manifest-key</nobr> | path to the Ed25519 private key in PEM format to sign the ota manifest.
 | <nobr>--stage</nobr> | prepare the assembly inputs, but do not run assembly yet.
+| <nobr>--developer-overrides</nobr> | path to a file specifying developer-level overrides for assembly.
 | <nobr>--out</nobr> | the location to write the product bundle to.
 | <nobr>--auth</nobr> | authentication method to use.
 | <nobr>--zbi-only</nobr> | only build the ZBI and copy it to the top level of the output directory.
