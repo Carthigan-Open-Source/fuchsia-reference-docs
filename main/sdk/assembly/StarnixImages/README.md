@@ -19,7 +19,7 @@ no description
         <tr id="ramdisk">
             <td><code>ramdisk</code></td>
             <td><code>Utf8PathBuf</code></td>
-            <td>Path to the ramdisk image</td>
+            <td>Path to the ramdisk images</td>
             <td></td>
         </tr>
 </table>

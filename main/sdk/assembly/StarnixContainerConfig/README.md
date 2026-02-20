@@ -28,7 +28,7 @@ no description
             <td>Initially, we have images, but at some point we have converted it to a package, and we should track that for hybrid assembly.
 
 The fields above are whatever we need for either container generation or hybrid container generation. If there is something we only need for container generation, we could consider moving it into StarnixImages.</td>
-            <td>\[object]</td>
+            <td></td>
         </tr>
         <tr id="hals">
             <td><code>hals</code></td>
@@ -40,6 +40,12 @@ The fields above are whatever we need for either container generation or hybrid 
             <td><code>fstab</code></td>
             <td><code>Utf8PathBuf</code></td>
             <td>Path to fstab, will go in /odm which overrides the one in /vendor</td>
+            <td></td>
+        </tr>
+        <tr id="base">
+            <td><code>base</code></td>
+            <td><code>Utf8PathBuf</code></td>
+            <td>Path to package containing base resources to include.</td>
             <td></td>
         </tr>
 </table>
