@@ -13258,7 +13258,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [bisect](#ffx_product-bundle_bisect) | Arguments to run bisection.
+| [bisect](#ffx_product-bundle_bisect) | Generate a list of released versions between \[--from-success] and \[--to-failure] for every artifact contained within the given product bundle (e.g. platform, product, board). Assemble intermediate product bundles using combinations of the artifacts, and facilitate running tests on those PBs to quickly identify which artifact is the source of a bug or behavior change.
 | [create](#ffx_product-bundle_create) | Construct a product bundle using a platform, product config, and board config.
 
 
@@ -13270,25 +13270,24 @@ __Subcommands__ | &nbsp;
 
 ### bisect {#ffx_product-bundle_bisect}
 
-Arguments to run bisection.
+Generate a list of released versions between \[--from-success] and \[--to-failure] for every artifact contained within the given product bundle (e.g. platform, product, board). Assemble intermediate product bundles using combinations of the artifacts, and facilitate running tests on those PBs to quickly identify which artifact is the source of a bug or behavior change.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product-bundle bisect --name <name> --from-success <from-success> --to-failure <to-failure> [--out-dir <out-dir>] [--gen-dir <gen-dir>] [--auth <auth>] [--strategy <strategy>] [--slot <slot>]
+Usage:  ffx product-bundle bisect --from-success <from-success> --to-failure <to-failure> [--slot <slot>] [--strategy <strategy>] [--out-dir <out-dir>] [--gen-dir <gen-dir>] [--auth <auth>] name
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>--name</nobr> | product bundle name to bisect.
-| <nobr>--from-success</nobr> | latest known-good version of the product bundle.
-| <nobr>--to-failure</nobr> | earliest known-bad version of the product bundle.
-| <nobr>--out-dir</nobr> | directory to write assembled images and other artifacts.
-| <nobr>--gen-dir</nobr> | directory to write intermediate files.
+| <nobr>--from-success</nobr> | known-good version of the product bundle. The bisection search window begins here.
+| <nobr>--to-failure</nobr> | known-bad version of the product bundle. The bisection search window ends here.
+| <nobr>--slot</nobr> | slot to bisect over (a or r). Defaults to slot A.
+| <nobr>--strategy</nobr> | search strategy to use. Defaults to "AllDimensions", which bisects across all pb artifact types (platform, product, board...) simultaneously.
+| <nobr>--out-dir</nobr> | directory to write assembled images and other artifacts. Defaults to ~/<plan_directory>/out
+| <nobr>--gen-dir</nobr> | directory to write intermediate files. Defaults to ~/<plan_directory>/gen
 | <nobr>--auth</nobr> | authentication method to use.
-| <nobr>--strategy</nobr> | search strategy to use.
-| <nobr>--slot</nobr> | slot to bisect over (a or r).
 
 
 
