@@ -18,7 +18,7 @@ A new implementation of fuchsia_product_configuration that takes raw a json conf
 | base_driver_packages | Base driver packages to include in product. | `None` |
 | ota_configuration | OTA configuration to use with the product. | `None` |
 | starnix_containers | List of Starnix containers. | `[]` |
-| relative_paths | - | `False` |
+| relative_paths | Whether to generate an Assembly product configuration<br>with relative path, so it can be relocated. | `False` |
 | kwargs | Common bazel rule args passed through to the implementation rule. | - |
 
 
