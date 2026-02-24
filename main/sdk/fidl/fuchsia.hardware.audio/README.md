@@ -2284,7 +2284,7 @@ For more detailed information see
 &lt;EMPTY&gt;
 
 ### PcmFormat  {#PcmFormat data-text="PcmFormat"}
-*Defined in [fuchsia.hardware.audio/pcm_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/pcm_format.fidl;l=110)*
+*Defined in [fuchsia.hardware.audio/pcm_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/pcm_format.fidl;l=111)*
 <p>Format supporting PCM audio. Frames are made up of <code>number_of_channels</code> samples
 which have <code>valid_bits_per_sample</code> bits of most-significant (left-justified) data within
 <code>bytes_per_sample</code> bytes.</p>
@@ -3147,7 +3147,7 @@ buffering needed to copy data in and out of the ring buffer, which is contained 
 ### Encoding  {#Encoding data-text="Encoding"}
 
 
-*Defined in [fuchsia.hardware.audio/encoding.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/encoding.fidl;l=72)*
+*Defined in [fuchsia.hardware.audio/encoding.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/encoding.fidl;l=73)*
 <p>Format specification for an encoded audio stream.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -3410,7 +3410,8 @@ in <code>channel_sets</code> can contain <code>attributes</code> vectors with th
             <td>
                 <code>vector&lt;<a class='link' href='#SampleFormat'>SampleFormat</a>&gt;:3</code>
             </td>
-            <td><p>Vector of possible <code>SampleFormat</code>s supported.</p>
+            <td><p>Vector of possible <code>SampleFormat</code>s supported.
+Values in this vector must be unique.</p>
 <p>Required.</p>
 </td>
         </tr>
@@ -3735,7 +3736,8 @@ A <code>ChannelSet</code> specifies a channel configuration (including a channel
 of optional attributes.</p>
 <p>Each entry in this vector must describe a unique channel count. For example, this
 vector cannot contain two different <code>ChannelSet</code> entries that both apply to a
-2-channel configuration.</p>
+2-channel configuration.
+Values must be listed in ascending order of channel count.</p>
 <p>Required.</p>
 </td>
         </tr>
