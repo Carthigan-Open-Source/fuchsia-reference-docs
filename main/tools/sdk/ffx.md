@@ -5540,7 +5540,7 @@ Display logs from a target device
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx log [--filter <filter...>] [--moniker <moniker...>] [--component <component...>] [--exclude <exclude...>] [--tag <tag...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-boot <since-boot>] [--until <until>] [--until-boot <until-boot>] [--hide-tags] [--hide-file] [--no-color] [--case-sensitive] [--show-metadata] [--show-full-moniker] [--prefer-url-component-name] [--hide-moniker] [--clock <clock>] [--symbolize <symbolize>] [--set-severity <set-severity...>] [--pid <pid>] [--tid <tid>] [--force-set-severity] [--disable-reconnect] [subcommand...]
+Usage:  ffx log [--filter <filter...>] [--moniker <moniker...>] [--component <component...>] [--exclude <exclude...>] [--tag <tag...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-boot <since-boot>] [--until <until>] [--until-boot <until-boot>] [--hide-tags] [--hide-file] [--no-color] [--case-sensitive] [--show-metadata] [--show-full-moniker] [--prefer-url-component-name] [--noprefer-url-component-name] [--hide-moniker] [--clock <clock>] [--symbolize <symbolize>] [--set-severity <set-severity...>] [--pid <pid>] [--tid <tid>] [--force-set-severity] [--disable-reconnect] [subcommand...]
 
 ```
 
@@ -5566,6 +5566,7 @@ __Options__ | &nbsp;
 | <nobr>--show-metadata</nobr> | shows process-id and thread-id in log output
 | <nobr>--show-full-moniker</nobr> | shows the full moniker in log output. By default this is false and only the last segment of the moniker is printed.
 | <nobr>--prefer-url-component-name</nobr> | if enabled, prefer using the component URL for the component name over the moniker.
+| <nobr>--noprefer-url-component-name</nobr> | if enabled, do not prefer using the component URL for the component name over the moniker.
 | <nobr>--hide-moniker</nobr> | hide the moniker field from output (does not exclude any log messages)
 | <nobr>--clock</nobr> | how to display log timestamps. Options are "utc", "local", or "boot" (i.e. nanos since target boot). Default is boot.
 | <nobr>--symbolize</nobr> | configure symbolization options. Valid options are: - pretty (default): pretty concise symbolization - off: disables all symbolization - classic: traditional, non-prettified symbolization
