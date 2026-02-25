@@ -12975,7 +12975,7 @@ Create a Product Bundle using the outputs of Product Assembly.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product create-old --product-name <product-name> [--product-version <product-version>] [--product-version-file <product-version-file>] [--partitions <partitions>] [--system-a <system-a>] [--system-b <system-b>] [--system-r <system-r>] [--tuf-keys <tuf-keys>] [--ota-manifest-key <ota-manifest-key>] [--update-package-version-file <update-package-version-file>] [--update-package-epoch <update-package-epoch>] [--virtual-device <virtual-device...>] [--recommended-device <recommended-device>] --out-dir <out-dir> [--delivery-blob-type <delivery-blob-type>] [--with-deprecated-flash-manifest] [--gerrit-size-report <gerrit-size-report>]
+Usage:  ffx product create-old --product-name <product-name> [--product-version <product-version>] [--product-version-file <product-version-file>] [--system-a <system-a>] [--system-b <system-b>] [--system-r <system-r>] [--tuf-keys <tuf-keys>] [--ota-manifest-key <ota-manifest-key>] [--update-package-version-file <update-package-version-file>] [--update-package-epoch <update-package-epoch>] [--virtual-device <virtual-device...>] [--recommended-device <recommended-device>] --out-dir <out-dir> [--delivery-blob-type <delivery-blob-type>] [--with-deprecated-flash-manifest] [--gerrit-size-report <gerrit-size-report>]
 
 ```
 
@@ -12985,7 +12985,6 @@ __Options__ | &nbsp;
 | <nobr>--product-name</nobr> | product.board label. e.g. "workstation_eng.x64".
 | <nobr>--product-version</nobr> | unique version of this product.board.
 | <nobr>--product-version-file</nobr> | file containing a unique version of this product.board.
-| <nobr>--partitions</nobr> | path to a partitions config, which lists the physical partitions of the target.
 | <nobr>--system-a</nobr> | path to an assembly manifest, which specifies images to put in slot A.
 | <nobr>--system-b</nobr> | path to an assembly manifest, which specifies images to put in slot B.
 | <nobr>--system-r</nobr> | path to an assembly manifest, which specifies images to put in slot R.
