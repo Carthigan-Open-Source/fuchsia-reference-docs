@@ -13323,8 +13323,31 @@ __Options__ | &nbsp;
 
 
 
+__Examples__
 
 
+<pre>// Bisect the core.vim3 product bundle between two provided versions.
+// (Note: core.vim3 is not yet supported: https://fxbug.dev/485981469 .)
+
+ffx product-bundle bisect core.vim3 \
+    --from-success 29.20250826.6.1 \
+    --to-failure 29.20250905.6.1
+    </pre>
+
+
+
+__Notes__
+
+* <pre>VERSION formats:
+  This parameter type (from-success, to-failure) refers to the product bundle version.
+
+  Steps to retrieve this information depends on which product bundle is being bisected,
+  but it can always be retrieved from the product bundle itself by running:
+
+    ffx product-bundle get-version <path/to/product/bundle>
+    </pre>
+* <pre>For more information about how to use this tool, see go/fuchsia-product-bisection-userguide
+    </pre>
 
 
 
