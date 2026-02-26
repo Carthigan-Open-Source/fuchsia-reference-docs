@@ -663,6 +663,34 @@ Type: <code>uint8</code>
             <td><p>Represents palm on touchscreen.</p>
 </td>
         </tr>
+        <tr id="TouchButton.SWIPE_UP">
+<td><h3 id="TouchButton.SWIPE_UP" class="add-link hide-from-toc">SWIPE_UP</h3></td>
+            <td><code>2</code></td>
+            <td><p>Represents a swipe up gesture on the touchscreen.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="TouchButton.SWIPE_LEFT">
+<td><h3 id="TouchButton.SWIPE_LEFT" class="add-link hide-from-toc">SWIPE_LEFT</h3></td>
+            <td><code>3</code></td>
+            <td><p>Represents a swipe left gesture on the touchscreen.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="TouchButton.SWIPE_RIGHT">
+<td><h3 id="TouchButton.SWIPE_RIGHT" class="add-link hide-from-toc">SWIPE_RIGHT</h3></td>
+            <td><code>4</code></td>
+            <td><p>Represents a swipe right gesture on the touchscreen.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="TouchButton.SWIPE_DOWN">
+<td><h3 id="TouchButton.SWIPE_DOWN" class="add-link hide-from-toc">SWIPE_DOWN</h3></td>
+            <td><code>5</code></td>
+            <td><p>Represents a swipe down gesture on the touchscreen.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### TouchConfigurationInputMode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchConfigurationInputMode data-text="TouchConfigurationInputMode"}
@@ -1672,7 +1700,7 @@ Output information typically represents device output to the user
 ### SelectiveReportingFeatureReport  {#SelectiveReportingFeatureReport data-text="SelectiveReportingFeatureReport"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=139)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=155)*
 <p>Selective Reporting Feature Report indicating which types of input are reported.</p>
 
 <table>
@@ -1979,7 +2007,7 @@ can be requested from the touchpad, or sent to the touchpad.</p>
 ### TouchFeatureReport  {#TouchFeatureReport data-text="TouchFeatureReport"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=151)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=167)*
 <p>A TouchFeatureReport describes the features of a given touch device. If a
 FeatureReport is sent to the Input Device it sets the configuration of the device.
 If a FeatureReport is requested from the Input Device it shows the device's
@@ -2057,7 +2085,7 @@ to the device.</p>
 ### TouchInputReport  {#TouchInputReport data-text="TouchInputReport"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=127)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=143)*
 <p><code>TouchInputReport</code> describes the current contacts recorded by the touchscreen.</p>
 
 <table>
