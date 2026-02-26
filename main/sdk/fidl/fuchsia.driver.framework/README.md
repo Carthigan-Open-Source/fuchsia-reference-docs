@@ -422,7 +422,7 @@ must be a string value.</p>
 </table>
 
 ### NodePropertyEntry  {#NodePropertyEntry data-text="NodePropertyEntry"}
-*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=17)*
+*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=18)*
 <p>Contains the node properties that belong to a node.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span> <span class="fidl-attribute fidl-version">Added: 19</span></div>
 
@@ -451,7 +451,7 @@ its parents' properties.</p>
 </table>
 
 ### NodePropertyEntry2  {#NodePropertyEntry2 data-text="NodePropertyEntry2"}
-*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=32)*
+*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=33)*
 <p>Contains the node properties that belong to a node.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
@@ -1272,7 +1272,7 @@ If not provided, 1 is the assumed version.</p>
 ### DriverStartArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DriverStartArgs data-text="DriverStartArgs"}
 
 
-*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=54)*
+*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=55)*
 <p>Arguments for starting a driver.</p>
 
 <table>
@@ -1441,6 +1441,16 @@ If the driver's manifest contains <code>suspend_enabled = &quot;true&quot;</code
 manifest, the <code>element_server</code>, <code>lessor_client</code>, and <code>token</code> are passed to the driver,
 otherwise the handles are retained by the driver host. <code>control_client</code> is always retained
 by the driver host and never passed to the driver.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="DriverStartArgs.log_sink">
+<td><h3 id="DriverStartArgs.log_sink" class="add-link hide-from-toc">15</h3></td>
+            <td><code>log_sink</code></td>
+            <td>
+                <code>client_end:<a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a></code>
+            </td>
+            <td><p>Log sink channel.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
@@ -1649,7 +1659,7 @@ Will not be provided when the symbol originates from the primary parent.</p>
 ### PowerElementArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerElementArgs data-text="PowerElementArgs"}
 
 
-*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=43)*
+*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=44)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -2065,7 +2075,7 @@ offer for all other purposes (eg. bind property generation).</p>
 </td>
         </tr>
         <tr id="MAX_NAMESPACE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=13">MAX_NAMESPACE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=14">MAX_NAMESPACE_COUNT</a></td>
                 <td>
                     <code><a class='link' href='../fuchsia.component.runner/'>fuchsia.component.runner</a>/<a class='link' href='../fuchsia.component.runner/#MAX_NAMESPACE_COUNT'>MAX_NAMESPACE_COUNT</a></code>
                 </td>
@@ -2148,14 +2158,14 @@ offer for all other purposes (eg. bind property generation).</p>
 </td>
         </tr>
         <tr id="NodePropertyDictionary">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=28">NodePropertyDictionary</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=29">NodePropertyDictionary</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='../fidl/'>fidl</a>/<a class='link' href='../fidl/#MAX'>MAX</a></code>]</td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span> <span class="fidl-attribute fidl-version">Added: 19</span></div>
 </td>
         </tr>
         <tr id="NodePropertyDictionary2">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=51">NodePropertyDictionary2</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=52">NodePropertyDictionary2</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='../fidl/'>fidl</a>/<a class='link' href='../fidl/#MAX'>MAX</a></code>]</td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
