@@ -38,6 +38,7 @@ Command | Category | Description
 [create-pb-zip](cmd/create-pb-zip.md) | [Other](other/README.md) | Create pb.zip suitable for flashing based on product\_bundles.json file.
 [create](cmd/create.md) | [Source tree](source_tree/README.md) | Scaffold new projects
 [doc-checker](cmd/doc-checker.md) | [Code submission and review](code_submission_and_review/README.md) | Check the markdown documentation using a variety of checks.
+[emu](cmd/emu.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Emulate a device and interact with it (forwarded to ffx emu).
 [exec](cmd/exec.md) | [Other](other/README.md) | read the current build config, then exec
 [fargo](cmd/fargo.md) | [Build](build/README.md) | Fargo is a prototype Fuchsia-specific wrapper around Cargo
 [fetch-build-artifacts](cmd/fetch-build-artifacts.md) | [Build](build/README.md) | TODO(https://fxbug.dev/42139110): under construction.
