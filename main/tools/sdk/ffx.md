@@ -19190,7 +19190,7 @@ Stops an active running trace.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx trace stop [--output <output>] [-v] [--no-symbolize] [--no-verify-trace] [--retain-raw-fidl]
+Usage:  ffx trace stop [--output <output>] [-v] [--no-symbolize] [--no-verify-trace] [--retain-raw-fidl] [--abort]
 
 ```
 
@@ -19202,6 +19202,7 @@ __Options__ | &nbsp;
 | <nobr>--no-symbolize</nobr> | prevent symbolization of the trace file. Defaults to false. If the 'kernel:ipc' category is not included in tracing, this flag does nothing. Otherwise this flag will prevent the symbolization of the kernel IPC traces, leaving only the ordinals in the trace.
 | <nobr>--no-verify-trace</nobr> | prevent checking the trace data when stopping tracing. Defaults to false. If this flag is enabled, trace result analysis will not be triggered.
 | <nobr>--retain-raw-fidl</nobr> | retain raw FIDL-related trace arguments after symbolization. Defaults to false.
+| <nobr>--abort</nobr> | stop the currently running background trace session. Discard the trace data. Defaults to false.
 
 
 
