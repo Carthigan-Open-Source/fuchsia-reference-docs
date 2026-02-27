@@ -544,7 +544,7 @@ should generally filter results by at least one of <code>filter.service_uuids</c
 
 
 ## ChannelListener {#ChannelListener}
-*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=33)*
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=54)*
 <p>Represents a service or protocol that accepts incoming channel requests.
 Incoming channel requests for the associated PSM will be connected via this
 protocol. Closing this protocol will also cease accepting any incoming
@@ -556,6 +556,7 @@ reuse the PSM that was previously assigned for this instance.</p>
 
 ### Accept {#ChannelListener.Accept}
 
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
 
 
 
@@ -584,8 +585,40 @@ reuse the PSM that was previously assigned for this instance.</p>
         </tr>
 </table>
 
+### Connected {#ChannelListener.Connected}
+
+<p>Called for each successful incoming channel connection.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#ChannelListener.Connected_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ChannelListenerConnectedRequest'>ChannelListenerConnectedRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#ChannelListener.Connected_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ChannelListener_Connected_Result'>ChannelListener_Connected_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## ChannelListenerRegistry {#ChannelListenerRegistry}
-*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=48)*
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=81)*
 <p>Represents the ability to register and accept incoming connections on
 connection oriented channels.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
@@ -625,6 +658,54 @@ communicate the assigned PSM to any clients.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ChannelListenerRegistry_ListenL2cap_Result'>ChannelListenerRegistry_ListenL2cap_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+## ChannelOffloadExt {#ChannelOffloadExt}
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=30)*
+<p>Protocol extension for a <code>bt.Channel</code>. This is typically provided by or to
+privileged clients alongside a <code>bt.Channel</code>. This protocol can be closed
+before or after StartOffload has returned with no effect.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+### StartOffload {#ChannelOffloadExt.StartOffload}
+
+<p>StartOffload MUST be called before Channel.Receive(). The offloaded
+channel will have 0 RX credits given to the peer to prevent the peer
+from sending data until the offload processor is ready. This method may
+be called a maximum of one time.</p>
+<p>The following errors may be returned:</p>
+<ul>
+<li>error <code>BAD_STATE</code> : Channel.Receive() has already been called or
+StartOffload() has already been called.</li>
+<li>error <code>INTERNAL</code>: An internal error occurred and the channel could not be offloaded.</li>
+</ul>
+
+
+
+#### Request {#ChannelOffloadExt.StartOffload_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ChannelOffloadExtStartOffloadRequest'>ChannelOffloadExtStartOffloadRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#ChannelOffloadExt.StartOffload_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ChannelOffloadExt_StartOffload_Result'>ChannelOffloadExt_StartOffload_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1344,6 +1425,483 @@ initiated. In this case the <code>handle</code> will be closed.</li>
         </tr>
 </table>
 
+## PrivilegedCentral {#PrivilegedCentral}
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=299)*
+<p>Privileged version of the Central protocol, providing advanced features
+like socket offload. This protocol should only be routed to trusted and
+system components due to sensitive information and capabilities it composes.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+### Connect {#PrivilegedCentral.Connect}
+
+<p>Connect to the peer with the given identifier.</p>
+<p>The requested <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Connection'>Connection</a> represents the
+client's interest on the LE connection to the peer. Closing the channel
+removes interest, but may not result in disconnection if another client
+holds a valid <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Connection'>Connection</a> to the same peer.</p>
+<p>The <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Connection'>Connection</a> <code>handle</code> will be closed by the
+system if the connection to the peer is lost or an error occurs.</p>
+<p>The following epitaphs may be sent by the server on error:</p>
+<ul>
+<li>
+<p><code>INVALID_ARGS</code>: Some of the parameters are invalid.</p>
+</li>
+<li>
+<p><code>ALREADY_BOUND</code>: A Connection to the peer already exists for this Central. The existing
+Connection should be used.</p>
+</li>
+<li>
+<p><code>NOT_CONNECTED</code>: A connection could not be established.</p>
+</li>
+<li>
+<p><code>CONNECTION_RESET</code>: The peer disconnected.</p>
+</li>
+<li>
+<p>request <code>id</code> Identifier of the peer to initiate a connection to.</p>
+</li>
+<li>
+<p>request <code>options</code> Options used to configure the connection.</p>
+</li>
+<li>
+<p>request <code>handle</code> Handle that remains valid for the duration of this
+connection.</p>
+</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
+
+
+
+#### Request {#PrivilegedCentral.Connect_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#ConnectionOptions'>ConnectionOptions</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>handle</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#Connection'>Connection</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### ConnectPeripheral {#PrivilegedCentral.ConnectPeripheral}
+
+<p>Creates a connection to the peripheral device with the given identifier.
+Returns the status of the operation in <code>status</code>.</p>
+<p>On success, <code>gatt_client</code> will be bound and can be used for GATT client
+role procedures. On failure, <code>gatt_client</code> will be closed and <code>status</code> will
+indicate an error.</p>
+<p><b>DEPRECATED </b>- Use Connect instead</p>
+
+
+#### Request {#PrivilegedCentral.ConnectPeripheral_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>identifier</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerIdString'>PeerIdString</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#ConnectionOptions'>ConnectionOptions</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>gatt_client</code></td>
+            <td>
+                <code>server_end:<a class='link' href='../fuchsia.bluetooth.gatt/'>fuchsia.bluetooth.gatt</a>/<a class='link' href='../fuchsia.bluetooth.gatt/#Client'>Client</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#PrivilegedCentral.ConnectPeripheral_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+            </td>
+        </tr>
+</table>
+
+### CreateConnectedIsochronousGroup {#PrivilegedCentral.CreateConnectedIsochronousGroup}
+
+<p>Create a new Connected Iosochronous Group (CIG) with the specified parameters. This
+operation is only valid when operating in the Central role for a connection.</p>
+<p>If the Central channel is closed before the CIG is explicitly removed, the group will
+be removed and disconnected.</p>
+<p>On failure, returns an error code, see <code>CreateCigError</code>. On success, returns a unique
+id allocated by the host.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
+
+
+
+#### Request {#PrivilegedCentral.CreateConnectedIsochronousGroup_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#CentralCreateConnectedIsochronousGroupRequest'>CentralCreateConnectedIsochronousGroupRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#PrivilegedCentral.CreateConnectedIsochronousGroup_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Central_CreateConnectedIsochronousGroup_Result'>Central_CreateConnectedIsochronousGroup_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### DisconnectPeripheral {#PrivilegedCentral.DisconnectPeripheral}
+
+<p>Disconnects this Central's connection to the peripheral with the given identifier.</p>
+<p><b>DEPRECATED </b></p>
+
+
+#### Request {#PrivilegedCentral.DisconnectPeripheral_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>identifier</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerIdString'>PeerIdString</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#PrivilegedCentral.DisconnectPeripheral_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetPeripheral {#PrivilegedCentral.GetPeripheral}
+
+<p><strong>This method is not implemented by the Fuchsia core stack- TODO(https://fxbug.dev/42087303)</strong></p>
+<p>Returns information about a single peripheral that is known to the system from previous scan,
+connection, and/or bonding procedures based on its unique identifier. Returns null if
+<code>identifier</code> is not recognized.</p>
+<p><b>DEPRECATED </b></p>
+
+
+#### Request {#PrivilegedCentral.GetPeripheral_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>identifier</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerIdString'>PeerIdString</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#PrivilegedCentral.GetPeripheral_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>peripheral</code></td>
+            <td>
+                <code><a class='link' href='#RemoteDevice'>RemoteDevice</a>?</code>
+            </td>
+        </tr>
+</table>
+
+### GetPeripherals {#PrivilegedCentral.GetPeripherals}
+
+<p>Returns the list of peripherals that are known to the system from previous scan, connection,
+and/or bonding procedures. The results can be filtered based on service UUIDs that are known to
+be present on the peripheral.</p>
+<p>This method only returns peripherals (i.e. connectable devices).</p>
+<p><b>DEPRECATED </b></p>
+
+
+#### Request {#PrivilegedCentral.GetPeripherals_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>service_uuids</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#UuidString'>UuidString</a>&gt;?</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#PrivilegedCentral.GetPeripherals_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>peripherals</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#RemoteDevice'>RemoteDevice</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+### ListenL2cap {#PrivilegedCentral.ListenL2cap}
+
+<p>Register a listener for incoming channels. The registry will assign a
+PSM value that is unique for the local device, as well as open a
+<a class='link' href='#ChannelListener'>ChannelListener</a> for accepting incoming channels. In the unlikely
+event that all PSMs have been assigned, this call will fail with
+<code>ZX_ERR_NO_RESOURCES</code>.</p>
+<p>Note that the method of service discovery or advertising is defined by
+the service or protocol, so it is the responsibility of the caller to
+communicate the assigned PSM to any clients.</p>
+
+
+
+#### Request {#PrivilegedCentral.ListenL2cap_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ChannelListenerRegistryListenL2capRequest'>ChannelListenerRegistryListenL2capRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#PrivilegedCentral.ListenL2cap_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ChannelListenerRegistry_ListenL2cap_Result'>ChannelListenerRegistry_ListenL2cap_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### OnDeviceDiscovered {#PrivilegedCentral.OnDeviceDiscovered}
+
+<p>Called for each peripheral/broadcaster that is discovered during a scan session. <code>rssi</code>
+contains the received signal strength of the advertising packet that generated this event, if
+available.</p>
+<p><b>DEPRECATED </b></p>
+
+
+
+#### Response {#PrivilegedCentral.OnDeviceDiscovered_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>device</code></td>
+            <td>
+                <code><a class='link' href='#RemoteDevice'>RemoteDevice</a></code>
+            </td>
+        </tr>
+</table>
+
+### OnPeripheralDisconnected {#PrivilegedCentral.OnPeripheralDisconnected}
+
+<p>Called when this Central's connection to a peripheral with the given identifier is terminated.</p>
+<p><b>DEPRECATED </b></p>
+
+
+
+#### Response {#PrivilegedCentral.OnPeripheralDisconnected_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>identifier</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerIdString'>PeerIdString</a></code>
+            </td>
+        </tr>
+</table>
+
+### OnScanStateChanged {#PrivilegedCentral.OnScanStateChanged}
+
+<p>Called when the scan state changes, e.g. when a scan session terminates due to a call to
+Central.StopScan() or another unexpected condition.</p>
+<p><b>DEPRECATED </b></p>
+
+
+
+#### Response {#PrivilegedCentral.OnScanStateChanged_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>scanning</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr>
+</table>
+
+### Scan {#PrivilegedCentral.Scan}
+
+<p>Scans for nearby LE peripherals and broadcasters. If the scan cannot be
+initiated, then <code>result_watcher</code> will be closed with an epitaph.</p>
+<p>A Central client is allowed to have only one active scan at a time.
+Accordingly, only one Scan request can be outstanding at a time.
+Additional calls to Scan will fail.</p>
+<p>The lifetime of the scan session is tied to the <code>result_watcher</code>
+protocol provided. The scan will be stopped if the channel is closed.</p>
+<p>Once a scan is started, the <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#ScanResultWatcher'>ScanResultWatcher</a>
+can be used to watch for scan results.</p>
+<ul>
+<li>request <code>options</code> Options used to configure the scan session.</li>
+<li>request <code>result_watcher</code> Protocol that remains valid for the duration
+of this scan session.</li>
+</ul>
+<ul>
+<li>response An empty response will be sent to acknowledge the scan has
+stopped.</li>
+</ul>
+<p>The following epitaphs may be sent by the server on error:</p>
+<ul>
+<li>error <code>ALREADY_EXISTS</code>: A scan is already in progress. Each <code>Central</code>
+protocol is only allowed 1 active scan.</li>
+<li>error <code>INVALID_ARGS</code>: Some of the scan <code>options</code> are invalid. See the
+<code>ScanOptions</code> documentation.</li>
+<li>error <code>INTERNAL</code>: An internal error occurred and a scan could not be
+started.</li>
+</ul>
+
+
+
+#### Request {#PrivilegedCentral.Scan_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#ScanOptions'>ScanOptions</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>result_watcher</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#ScanResultWatcher'>ScanResultWatcher</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#PrivilegedCentral.Scan_Response}
+
+&lt;EMPTY&gt;
+
+### StartScan {#PrivilegedCentral.StartScan}
+
+<p>Initiates a scan session for nearby peripherals and broadcasters. Discovered devices will be
+reported via CentralDelegate.OnDeviceDiscovered(). If a scan session is already in progress,
+<code>filter</code> will replace the existing session's filter.</p>
+<p>If <code>filter</code> is null or empty (i.e. none of its fields has been populated) then the delegate
+will be notified for all discoverable devices that are found. This is not recommended; clients
+should generally filter results by at least one of <code>filter.service_uuids</code>,
+<code>filter.service_data</code>, and/or <code>filter.manufacturer_identifier</code>.</p>
+<p><b>DEPRECATED </b>- Use Scan instead</p>
+
+
+#### Request {#PrivilegedCentral.StartScan_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>filter</code></td>
+            <td>
+                <code><a class='link' href='#ScanFilter'>ScanFilter</a>?</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#PrivilegedCentral.StartScan_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+            </td>
+        </tr>
+</table>
+
+### StopScan {#PrivilegedCentral.StopScan}
+
+<p>Terminate a previously started scan session.</p>
+<p><b>DEPRECATED </b></p>
+
+
+#### Request {#PrivilegedCentral.StopScan_Request}
+
+&lt;EMPTY&gt;
+
+
+### SyncToPeriodicAdvertising {#PrivilegedCentral.SyncToPeriodicAdvertising}
+
+<p>Synchronize to a periodic advertising train. Reports will be delivered via the
+<code>PeriodicAdvertisingSync</code> protocol.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
+
+
+
+#### Request {#PrivilegedCentral.SyncToPeriodicAdvertising_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#CentralSyncToPeriodicAdvertisingRequest'>CentralSyncToPeriodicAdvertisingRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ## PrivilegedPeripheral {#PrivilegedPeripheral}
 *Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=248)*
 <p>Privileged version of the Peripheral protocol.
@@ -1677,7 +2235,12 @@ These are full URIs (they are encoded/decoded automatically)</p>
 </table>
 
 ### ChannelListener_Accept_Response  {#ChannelListener_Accept_Response data-text="ChannelListener_Accept_Response"}
-*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=36)*
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=58)*
+
+&lt;EMPTY&gt;
+
+### ChannelListener_Connected_Response  {#ChannelListener_Connected_Response data-text="ChannelListener_Connected_Response"}
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=69)*
 
 &lt;EMPTY&gt;
 
@@ -1687,12 +2250,12 @@ These are full URIs (they are encoded/decoded automatically)</p>
 &lt;EMPTY&gt;
 
 ### Connection_AcceptPeriodicAdvertisingSyncTransfer_Response  {#Connection_AcceptPeriodicAdvertisingSyncTransfer_Response data-text="Connection_AcceptPeriodicAdvertisingSyncTransfer_Response"}
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=210)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=216)*
 
 &lt;EMPTY&gt;
 
 ### Connection_TransferPeriodicAdvertisingSync_Response  {#Connection_TransferPeriodicAdvertisingSync_Response data-text="Connection_TransferPeriodicAdvertisingSync_Response"}
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=199)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=205)*
 
 &lt;EMPTY&gt;
 
@@ -2732,10 +3295,39 @@ Required.</p>
         </tr>
 </table>
 
+### ChannelListenerConnectedRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ChannelListenerConnectedRequest data-text="ChannelListenerConnectedRequest"}
+
+
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=62)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ChannelListenerConnectedRequest.channel">
+<td><h3 id="ChannelListenerConnectedRequest.channel" class="add-link hide-from-toc">1</h3></td>
+            <td><code>channel</code></td>
+            <td>
+                <code>client_end:<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Channel'>Channel</a></code>
+            </td>
+            <td><p>Required.</p>
+</td>
+        </tr>
+        <tr id="ChannelListenerConnectedRequest.ext_offload">
+<td><h3 id="ChannelListenerConnectedRequest.ext_offload" class="add-link hide-from-toc">2</h3></td>
+            <td><code>ext_offload</code></td>
+            <td>
+                <code>client_end:<a class='link' href='#ChannelOffloadExt'>ChannelOffloadExt</a></code>
+            </td>
+            <td><p>Channel offload extension. See ChannelOffloadExt.
+Only present for privileged clients, enabling them to initiate
+channel offloading.</p>
+</td>
+        </tr>
+</table>
+
 ### ChannelListenerRegistryListenL2capRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ChannelListenerRegistryListenL2capRequest data-text="ChannelListenerRegistryListenL2capRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=58)*
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=91)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2762,7 +3354,7 @@ Required.</p>
 ### ChannelListenerRegistry_ListenL2cap_Response  {#ChannelListenerRegistry_ListenL2cap_Response data-text="ChannelListenerRegistry_ListenL2cap_Response"}
 
 
-*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=63)*
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=96)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2775,6 +3367,32 @@ Required.</p>
             <td><p>PSM assigned by the registry. Guaranteed to be in the <code>DYNAMIC</code>
 range of PSM values.</p>
 </td>
+        </tr>
+</table>
+
+### ChannelOffloadExtStartOffloadRequest  {#ChannelOffloadExtStartOffloadRequest data-text="ChannelOffloadExtStartOffloadRequest"}
+
+
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=40)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+</table>
+
+### ChannelOffloadExt_StartOffload_Response  {#ChannelOffloadExt_StartOffload_Response data-text="ChannelOffloadExt_StartOffload_Response"}
+
+
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=40)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ChannelOffloadExt_StartOffload_Response.offload_parameters">
+<td><h3 id="ChannelOffloadExt_StartOffload_Response.offload_parameters" class="add-link hide-from-toc">1</h3></td>
+            <td><code>offload_parameters</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#L2capChannelOffloadParameters'>L2capChannelOffloadParameters</a></code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
@@ -3181,7 +3799,7 @@ the same CIG/CIS parameters.</p>
 ### ConnectionAcceptPeriodicAdvertisingSyncTransferRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ConnectionAcceptPeriodicAdvertisingSyncTransferRequest data-text="ConnectionAcceptPeriodicAdvertisingSyncTransferRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=204)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=210)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3240,6 +3858,19 @@ cancel the transfer.</p>
             <td><p>The PSM of the remote side to connect to.</p>
 </td>
         </tr>
+        <tr id="ConnectionConnectL2capRequest.ext_offload">
+<td><h3 id="ConnectionConnectL2capRequest.ext_offload" class="add-link hide-from-toc">4</h3></td>
+            <td><code>ext_offload</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#ChannelOffloadExt'>ChannelOffloadExt</a></code>
+            </td>
+            <td><p>Channel offload extension. See <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#ChannelOffloadExt'>ChannelOffloadExt</a>.
+Only privileged clients are allowed to offload channels. This
+protocol will be closed for other clients. The client must
+additionally call <code>ChannelOffloadExt.StartOffload</code> to start offloading.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### ConnectionOptions  {#ConnectionOptions data-text="ConnectionOptions"}
@@ -3278,7 +3909,7 @@ services that match this field. Otherwise, by default all available services are
 ### ConnectionTransferPeriodicAdvertisingSyncRequest  {#ConnectionTransferPeriodicAdvertisingSyncRequest data-text="ConnectionTransferPeriodicAdvertisingSyncRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=192)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=198)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4043,7 +4674,7 @@ and not supported.</p>
 </table>
 
 ### ChannelListenerRegistry_ListenL2cap_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ChannelListenerRegistry_ListenL2cap_Result data-text="ChannelListenerRegistry_ListenL2cap_Result"}
-*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=63)*
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=96)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ChannelListenerRegistry_ListenL2cap_Result.response">
@@ -4065,7 +4696,7 @@ and not supported.</p>
 </table>
 
 ### ChannelListener_Accept_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ChannelListener_Accept_Result data-text="ChannelListener_Accept_Result"}
-*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=36)*
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=58)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ChannelListener_Accept_Result.response">
@@ -4078,6 +4709,58 @@ and not supported.</p>
         </tr>
         <tr id="ChannelListener_Accept_Result.framework_err">
 <td><h3 id="ChannelListener_Accept_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### ChannelListener_Connected_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ChannelListener_Connected_Result data-text="ChannelListener_Connected_Result"}
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=69)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ChannelListener_Connected_Result.response">
+<td><h3 id="ChannelListener_Connected_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ChannelListener_Connected_Response'>ChannelListener_Connected_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ChannelListener_Connected_Result.framework_err">
+<td><h3 id="ChannelListener_Connected_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### ChannelOffloadExt_StartOffload_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ChannelOffloadExt_StartOffload_Result data-text="ChannelOffloadExt_StartOffload_Result"}
+*Defined in [fuchsia.bluetooth.le/l2cap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=40)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ChannelOffloadExt_StartOffload_Result.response">
+<td><h3 id="ChannelOffloadExt_StartOffload_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ChannelOffloadExt_StartOffload_Response'>ChannelOffloadExt_StartOffload_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ChannelOffloadExt_StartOffload_Result.err">
+<td><h3 id="ChannelOffloadExt_StartOffload_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ChannelOffloadExt_StartOffload_Result.framework_err">
+<td><h3 id="ChannelOffloadExt_StartOffload_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
@@ -4139,7 +4822,7 @@ and not supported.</p>
 </table>
 
 ### Connection_AcceptPeriodicAdvertisingSyncTransfer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Connection_AcceptPeriodicAdvertisingSyncTransfer_Result data-text="Connection_AcceptPeriodicAdvertisingSyncTransfer_Result"}
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=210)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=216)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Connection_AcceptPeriodicAdvertisingSyncTransfer_Result.response">
@@ -4161,7 +4844,7 @@ and not supported.</p>
 </table>
 
 ### Connection_TransferPeriodicAdvertisingSync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Connection_TransferPeriodicAdvertisingSync_Result data-text="Connection_TransferPeriodicAdvertisingSync_Result"}
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=199)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=205)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Connection_TransferPeriodicAdvertisingSync_Result.response">
@@ -4460,7 +5143,7 @@ a connected isochronous group.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="Psm">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=43">Psm</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/l2cap.fidl;l=76">Psm</a></td>
             <td>
                 <code>uint16</code></td>
             <td><p>An identifier for a service that accepts connection-oriented channel

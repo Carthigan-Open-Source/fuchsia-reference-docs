@@ -974,6 +974,78 @@ Optionally present, as determined by codec being used.</p>
         </tr>
 </table>
 
+### L2capChannelOffloadParameters  {#L2capChannelOffloadParameters data-text="L2capChannelOffloadParameters"}
+
+
+*Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=124)*
+<p>Set of low-level L2CAP channel parameters needed to transfer control of
+a channel to an offload processor.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="L2capChannelOffloadParameters.acl_connection_handle">
+<td><h3 id="L2capChannelOffloadParameters.acl_connection_handle" class="add-link hide-from-toc">1</h3></td>
+            <td><code>acl_connection_handle</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>The HCI ACL connection handle to the peer over which this L2CAP channel exists.
+Required.</p>
+</td>
+        </tr>
+        <tr id="L2capChannelOffloadParameters.local_l2cap_channel_id">
+<td><h3 id="L2capChannelOffloadParameters.local_l2cap_channel_id" class="add-link hide-from-toc">2</h3></td>
+            <td><code>local_l2cap_channel_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Required.</p>
+</td>
+        </tr>
+        <tr id="L2capChannelOffloadParameters.remote_l2cap_channel_id">
+<td><h3 id="L2capChannelOffloadParameters.remote_l2cap_channel_id" class="add-link hide-from-toc">3</h3></td>
+            <td><code>remote_l2cap_channel_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Required.</p>
+</td>
+        </tr>
+        <tr id="L2capChannelOffloadParameters.local_l2cap_maximum_payload_size">
+<td><h3 id="L2capChannelOffloadParameters.local_l2cap_maximum_payload_size" class="add-link hide-from-toc">4</h3></td>
+            <td><code>local_l2cap_maximum_payload_size</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>The maximum payload size of a RX L2CAP PDU, not to be confused with the MTU of
+application layer payloads.
+Required.</p>
+</td>
+        </tr>
+        <tr id="L2capChannelOffloadParameters.remote_l2cap_maximum_payload_size">
+<td><h3 id="L2capChannelOffloadParameters.remote_l2cap_maximum_payload_size" class="add-link hide-from-toc">5</h3></td>
+            <td><code>remote_l2cap_maximum_payload_size</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>The maximum paylod size of a TX L2CAP PDU, not to be confused with the MTU of
+application layer payloads.
+Required.</p>
+</td>
+        </tr>
+        <tr id="L2capChannelOffloadParameters.initial_tx_credits">
+<td><h3 id="L2capChannelOffloadParameters.initial_tx_credits" class="add-link hide-from-toc">6</h3></td>
+            <td><code>initial_tx_credits</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>The initial number of TX flow control credits received from the peer.
+Optional. Not present for channels without flow control.</p>
+</td>
+        </tr>
+</table>
+
 ### SecurityRequirements  {#SecurityRequirements data-text="SecurityRequirements"}
 
 
