@@ -792,7 +792,19 @@ drivers_documentation:
   manufacturer: Unknown
   models:
   - generic
-  name: ufs
+  name: ufs-pci
+  path: //src/devices/block/drivers/ufs
+  short_description: UFS host controller interface driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: Unknown
+  models:
+  - generic
+  name: ufs-pdev
   path: //src/devices/block/drivers/ufs
   short_description: UFS host controller interface driver
   supported_system_configurations: []
