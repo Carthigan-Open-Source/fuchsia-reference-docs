@@ -116,6 +116,36 @@ used to start/stop tracing as many times as needed. Dropping the Session
 will terminate tracing.</p>
 
 
+### FlushBuffers {#Session.FlushBuffers}
+
+<p>Requests to flush of all tracing buffers into the provided socket.</p>
+<p>Normally streaming mode only sends data once it has enough data to
+require a buffer swap and data flush. This produces fewer, but larger
+and bursty data transfers.</p>
+<p>Some clients may want more regular smaller data transfers. These clients
+may instead manually invoke FlushBuffers whenever they are ready for
+data.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Session.FlushBuffers_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Session.FlushBuffers_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Session_FlushBuffers_Result'>Session_FlushBuffers_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### OnSessionStateChange {#Session.OnSessionStateChange}
 
 <p>Event sent when the Session state changes.</p>
@@ -530,6 +560,11 @@ little value at this time.</p>
         </tr>
 </table>
 
+### Session_FlushBuffers_Response  {#Session_FlushBuffers_Response data-text="Session_FlushBuffers_Response"}
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=298)*
+
+&lt;EMPTY&gt;
+
 ### Session_StartTracing_Response  {#Session_StartTracing_Response data-text="Session_StartTracing_Response"}
 *Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=262)*
 
@@ -589,6 +624,35 @@ Type: <code>uint32</code>
 <td><h3 id="CompressionType.ZSTD" class="add-link hide-from-toc">ZSTD</h3></td>
             <td><code>1</code></td>
             <td><p>Zstd compression.</p>
+</td>
+        </tr>
+</table>
+
+### FlushError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FlushError data-text="FlushError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=389)*
+<p>Error codes from Flush operations.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="FlushError.NOT_INITIALIZED">
+<td><h3 id="FlushError.NOT_INITIALIZED" class="add-link hide-from-toc">NOT_INITIALIZED</h3></td>
+            <td><code>1</code></td>
+            <td><p>Trace controller is unavailable. Nothing to flush.</p>
+</td>
+        </tr>
+        <tr id="FlushError.NOT_STARTED">
+<td><h3 id="FlushError.NOT_STARTED" class="add-link hide-from-toc">NOT_STARTED</h3></td>
+            <td><code>2</code></td>
+            <td><p>Tracing has not started or is currently stoppped.</p>
+</td>
+        </tr>
+        <tr id="FlushError.ABORTED">
+<td><h3 id="FlushError.ABORTED" class="add-link hide-from-toc">ABORTED</h3></td>
+            <td><code>3</code></td>
+            <td><p>Tracing aborted due to error.</p>
 </td>
         </tr>
 </table>
@@ -718,7 +782,7 @@ to the READY state.</p>
 ### StartError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StartError data-text="StartError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=354)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=366)*
 <p>Error codes from Start operations.</p>
 
 <table>
@@ -752,7 +816,7 @@ Type: <code>uint32</code>
 ### StopError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StopError data-text="StopError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=366)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=378)*
 <p>Error codes from Stop operations.</p>
 
 <table>
@@ -783,7 +847,7 @@ Type: <code>uint32</code>
 ### FxtVersion  {#FxtVersion data-text="FxtVersion"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=419)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=442)*
 <p>Version of trace record format.</p>
 <p>Default to the latest available version, which is currently 0.1.</p>
 <p>More information about the format of trace records can be found here:
@@ -814,7 +878,7 @@ https://fuchsia.dev/fuchsia-src/reference/tracing/trace-format</p>
 ### ProviderInfo  {#ProviderInfo data-text="ProviderInfo"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=402)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=425)*
 <p>Result of <code>GetProviders</code>.</p>
 
 <table>
@@ -851,7 +915,7 @@ https://fuchsia.dev/fuchsia-src/reference/tracing/trace-format</p>
 ### ProviderSpec  {#ProviderSpec data-text="ProviderSpec"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=290)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=302)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -884,7 +948,7 @@ https://fuchsia.dev/fuchsia-src/reference/tracing/trace-format</p>
 ### ProviderStats  {#ProviderStats data-text="ProviderStats"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=338)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=350)*
 <p>Statistics data per provider collected over the course of the tracing session</p>
 
 <table>
@@ -950,7 +1014,7 @@ https://fuchsia.dev/fuchsia-src/reference/tracing/trace-format</p>
 ### StartOptions  {#StartOptions data-text="StartOptions"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=376)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=399)*
 <p>Additional options to control trace data collection.</p>
 
 <table>
@@ -985,7 +1049,7 @@ limit then the extra categories past the limit are discarded.</p>
 ### StopOptions  {#StopOptions data-text="StopOptions"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=393)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=416)*
 <p>Additional options to control stopping of a trace.</p>
 
 <table>
@@ -1007,7 +1071,7 @@ trace and start a new one.</p>
 ### StopResult  {#StopResult data-text="StopResult"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=349)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=361)*
 <p>Result of a terminate request.</p>
 
 <table>
@@ -1025,7 +1089,7 @@ trace and start a new one.</p>
 ### TraceConfig  {#TraceConfig data-text="TraceConfig"}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=297)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=309)*
 <p>Provides options for the trace.</p>
 
 <table>
@@ -1456,6 +1520,36 @@ See fuchsia.tracing.controller.Controller.WatchAlert for more info.</p>
         </tr>
         <tr id="SessionManager_Status_Result.framework_err">
 <td><h3 id="SessionManager_Status_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Session_FlushBuffers_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Session_FlushBuffers_Result data-text="Session_FlushBuffers_Result"}
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=298)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Session_FlushBuffers_Result.response">
+<td><h3 id="Session_FlushBuffers_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Session_FlushBuffers_Response'>Session_FlushBuffers_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Session_FlushBuffers_Result.err">
+<td><h3 id="Session_FlushBuffers_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#FlushError'>FlushError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Session_FlushBuffers_Result.framework_err">
+<td><h3 id="Session_FlushBuffers_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
