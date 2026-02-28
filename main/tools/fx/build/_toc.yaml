@@ -7,6 +7,8 @@ toc:
   path: /reference/tools/fx/cmd/bazel-tool.md
 - title: "build"
   path: /reference/tools/fx/cmd/build.md
+- title: "build-and-upload"
+  path: /reference/tools/fx/cmd/build-and-upload.md
 - title: "clean"
   path: /reference/tools/fx/cmd/clean.md
 - title: "clean-build"

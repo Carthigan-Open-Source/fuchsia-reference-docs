@@ -23,6 +23,7 @@ Command | Category | Description
 [bazel-tool](cmd/bazel-tool.md) | [Build](build/README.md) | Run the bazel-tool script in the Fuchsia Bazel workspace.
 [bootfs-size-report](cmd/bootfs-size-report.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | produce an uncompressed size report from a ZBI
 [build](cmd/build.md) | [Build](build/README.md) | Run Ninja to build Fuchsia
+[build-and-upload](cmd/build-and-upload.md) | [Build](build/README.md) | Build and upload to GCS.
 [build-metrics](cmd/build-metrics.md) | [Other](other/README.md) | manage build metrics configuration
 [build-profile](cmd/build-profile.md) | [Other](other/README.md) | manage build profile configuration
 [cipd](cmd/cipd.md) | [Source tree](source_tree/README.md) | run the cipd command line tool

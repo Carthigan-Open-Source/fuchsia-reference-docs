@@ -6,6 +6,7 @@ Command | Description
 [bazel](../cmd/bazel.md) | Run experimental Bazel build for Fuchsia platform tree
 [bazel-tool](../cmd/bazel-tool.md) | Run the bazel-tool script in the Fuchsia Bazel workspace.
 [build](../cmd/build.md) | Run Ninja to build Fuchsia
+[build-and-upload](../cmd/build-and-upload.md) | Build and upload to GCS.
 [clean](../cmd/clean.md) | clean the current Fuchsia build artifacts
 [clean-build](../cmd/clean-build.md) | Clean the build directory and then perform a full build
 [cleandead](../cmd/cleandead.md) | Delete stale generated files in the build output directory.
