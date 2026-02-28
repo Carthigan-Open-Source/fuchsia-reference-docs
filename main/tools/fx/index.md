@@ -227,7 +227,6 @@ Command | Category | Description
 [sniff.py](cmd/sniff.py.md) | [Other](other/README.md) | 
 [sync-from-stem](cmd/sync-from-stem.md) | [Source tree](source_tree/README.md) | sync integration and deps to a state matching fuchsia.git state
 [system-status](cmd/system-status.md) | [Device management](device_management/README.md) | Get a summary of system status
-[test-rustdoc](cmd/test-rustdoc.md) | [Test](test/README.md) | runs "fx rustdoc" on all rust targets
 [test-stats](cmd/test-stats.md) | [Test](test/README.md) | Query and calculate test stats.
 [test-stats.py](cmd/test-stats.py.md) | [Test](test/README.md) | Query and calculate test stats.
 [triage](cmd/triage.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | generate a report of error conditions, with Google-specific rules.
