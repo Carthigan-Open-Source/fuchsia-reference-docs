@@ -1289,6 +1289,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [start](#ffx_bluetooth_discovery_start) | Start a general discovery procedure.
+| [stop](#ffx_bluetooth_discovery_stop) | Stop an ongoing general discovery procedure.
 
 
 __Examples__
@@ -1323,6 +1324,34 @@ __Examples__
 
 
 <pre>ffx bluetooth discovery start</pre>
+
+
+
+
+
+
+
+#### stop {#ffx_bluetooth_discovery_stop}
+
+Stop an ongoing general discovery procedure.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth discovery stop
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>ffx bluetooth discovery stop</pre>
 
 
 
