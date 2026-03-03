@@ -52,6 +52,11 @@ __OPTIONS:__
       the first two characters of the build ID and yyyyyyyy is the rest.
       However, the name of the directory doesn't need to be .build-id.
 
+  --config-file=<file>
+      Reads a script file from a file. The file must contains valid zxdb
+      commands as they would be input from the command line. They will be
+      executed sequentially without waiting for completion.
+
   --connect=<host>:<port>
   -c <host>:<port>
       Attempts to connect to a debug_agent running on the given host/port.
@@ -110,9 +115,16 @@ __OPTIONS:__
 
   --script-file=<file>
   -S <file>
-      Reads a script file from a file. The file must contains valid zxdb
-      commands as they would be input from the command line. They will be
-      executed sequentially.
+      Reads and executes a script file. A script file is a sequence of plain
+      text lines. Lines beginning with "\[zxdb]" are interpreted as commands to
+      be interpreted. What follows each of these lines is any number of lines
+      (with no prefix) that will be fuzzy matched against the output of the
+      prior command before executing the next command (again on a line starting
+      with "\[zxdb]"). This is different than --config-file since it waits on
+      some output of each command before executing the next.
+
+      See examples in //src/developer/debug/examples.
+
 
   --signal-when-ready=<pid>
       Send SIGUSR1 to pid when ready for interactive commands.
