@@ -249,14 +249,16 @@ interest is updated with the new minimum interest in the set.</p>
 &lt;EMPTY&gt;
 
 ## LogStream {#LogStream}
-*Defined in [fuchsia.diagnostics/log_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_stream.fidl;l=38)*
+*Defined in [fuchsia.diagnostics/log_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_stream.fidl;l=44)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 ### Connect {#LogStream.Connect}
 
 <p>Enables clients to stream all logs stored in the Archivist.
-Expects a Datagram socket handle that can be written to.</p>
+Expects a datagram or stream socket handle that can be written to.
+If subscribe_to_manifest is used, a stream socket is required,
+otherwise either a stream or datagram socket can be used.</p>
 <p>Logs will be written in the original FXT format with two additional
 arguments appended at the end of the record depending on the options
 passed:</p>
@@ -843,6 +845,14 @@ Default: false</p>
 arguments.
 Default: false</p>
 </td>
+        </tr>
+        <tr id="LogStreamOptions.subscribe_to_manifest">
+<td><h3 id="LogStreamOptions.subscribe_to_manifest" class="add-link hide-from-toc">5</h3></td>
+            <td><code>subscribe_to_manifest</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
