@@ -1681,7 +1681,7 @@ as is the case for ffx tools.</p>
 </table>
 
 ## TrustedFlatland {#TrustedFlatland}
-*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=65)*
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=71)*
 <p>A privileged protocol for trusted Flatland instances that require special capabilities.</p>
 <p>This protocol is composed into <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland'>Flatland</a>. Methods in this protocol
 are only available if the <code>Flatland</code> instance was created through
@@ -1709,7 +1709,7 @@ are only available if the <code>Flatland</code> instance was created through
 
 
 ## TrustedFlatlandFactory {#TrustedFlatlandFactory}
-*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=44)*
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=50)*
 <p>A privileged factory for creating Flatland instances with special configurations.</p>
 <p>This protocol is intended for trusted clients that require fine-grained control over
 Flatland's behavior for performance-critical applications. It is not intended for
@@ -1912,7 +1912,7 @@ To specify &quot;no interaction at all&quot;, remove this hit region from the ow
 </table>
 
 ### TrustedFlatlandFactory_CreateFlatland_Response  {#TrustedFlatlandFactory_CreateFlatland_Response data-text="TrustedFlatlandFactory_CreateFlatland_Response"}
-*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=56)*
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=62)*
 
 &lt;EMPTY&gt;
 
@@ -2289,7 +2289,7 @@ Type: <code>uint8</code>
 ### TrustedFlatlandFactoryError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TrustedFlatlandFactoryError data-text="TrustedFlatlandFactoryError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=31)*
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=37)*
 <p>An error that can occur when using the <code>TrustedFlatlandFactory</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -2790,9 +2790,14 @@ to the <code>fuchsia.ui.composition.Flatland</code> service instead of connectin
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If true, a frame will be scheduled to be presented as soon as all acquire fences are
-signaled, instead of waiting for other clients to present in the same vsync. This can reduce
-latency for this client, but may increase power consumption.</p>
+            <td><p>If true and <code>requested_presentation_time</code> in <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a> is
+set to 0 or less than or equal to the nearest presentation time, a frame will be scheduled
+to be presented as soon as all acquire fences are signaled, instead of waiting for other
+clients to present within the same vsync. This allows the caller to decide when to wake up
+for preparing a frame.</p>
+<p>If <code>requested_presentation_time</code> is set to a value greater than the nearest presentation
+time, this flag will have no effect and the wakeup time decision will be made by the
+scheduler.</p>
 <p>If absent, <code>schedule_asap</code> is false.</p>
 </td>
         </tr>
@@ -3000,7 +3005,7 @@ equal to 0.</p>
 </table>
 
 ### TrustedFlatlandFactory_CreateFlatland_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TrustedFlatlandFactory_CreateFlatland_Result data-text="TrustedFlatlandFactory_CreateFlatland_Result"}
-*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=56)*
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=62)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="TrustedFlatlandFactory_CreateFlatland_Result.response">
