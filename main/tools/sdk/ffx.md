@@ -13164,7 +13164,7 @@ Usage:  ffx product get-artifacts -g <artifacts-group> [-r] [product_bundle]
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>-g, --artifacts-group</nobr> | select what group of artifacts to list. One of flash, emu, update, bootloader
+| <nobr>-g, --artifacts-group</nobr> | select what group of artifacts to list. One of flash, emu, update, bootloader, all
 | <nobr>-r, --relative-path</nobr> | return relative path or not
 
 
