@@ -502,6 +502,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.ufs.phy/index">fuchsia.hardware.ufs.phy</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.usb.dci/index">fuchsia.hardware.usb.dci</a></td>
     <td></td>
 </tr>

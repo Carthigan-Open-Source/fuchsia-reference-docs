@@ -365,6 +365,9 @@ toc:
   - title: fuchsia.hardware.trippoint
     path: /reference/fidl/fuchsia.hardware.trippoint
     version_added: "HEAD"
+  - title: fuchsia.hardware.ufs.phy
+    path: /reference/fidl/fuchsia.hardware.ufs.phy
+    version_added: "HEAD"
   - title: fuchsia.hardware.usb.dci
     path: /reference/fidl/fuchsia.hardware.usb.dci
     version_added: "HEAD"
