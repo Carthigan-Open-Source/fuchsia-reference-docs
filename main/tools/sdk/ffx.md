@@ -13394,7 +13394,7 @@ Generate a list of released versions between \[--from-success] and \[--to-failur
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product-bundle bisect --from-success <from-success> --to-failure <to-failure> [--slot <slot>] [--strategy <strategy>] [--out-dir <out-dir>] [--gen-dir <gen-dir>] [--auth <auth>] name
+Usage:  ffx product-bundle bisect --from-success <from-success> --to-failure <to-failure> [--slot <slot>] [--strategy <strategy>] [--out-dir <out-dir>] [--gen-dir <gen-dir>] [--script <script>] [--auth <auth>] name
 
 ```
 
@@ -13407,6 +13407,7 @@ __Options__ | &nbsp;
 | <nobr>--strategy</nobr> | search strategy to use. Defaults to "AllDimensions", which bisects across all pb artifact types (platform, product, board...) simultaneously.
 | <nobr>--out-dir</nobr> | directory to write assembled images and other artifacts. Defaults to ~/<plan_directory>/out
 | <nobr>--gen-dir</nobr> | directory to write intermediate files. Defaults to ~/<plan_directory>/gen
+| <nobr>--script</nobr> | script to run for automated bisection.
 | <nobr>--auth</nobr> | authentication method to use.
 
 
@@ -13415,12 +13416,44 @@ __Options__ | &nbsp;
 __Examples__
 
 
-<pre>// Bisect the core.vim3 product bundle between two provided versions.
+<pre>// 1. Bisect the core.vim3 product bundle between two provided versions.
 // (Note: core.vim3 is not yet supported: https://fxbug.dev/485981469 .)
 
 ffx product-bundle bisect core.vim3 \
     --from-success 29.20250826.6.1 \
     --to-failure 29.20250905.6.1
+
+
+// 2. Automate bisection with a validation script.
+// Create a file called `validate.sh` with the following content:
+
+#!/bin/bash
+# Extract the PB path from the arguments
+while \[\[ "$#" -gt 0 ]]; do
+    case $1 in
+        --pb) PB_PATH="$2"; shift 2 ;;
+        *) shift ;;
+    esac
+done
+
+# Flash the device with the assembled product bundle
+ffx target flash "$PB_PATH"
+if \[ $? -ne 0 ]; then
+    echo "Failed to flash, skipping..."
+    exit 125 # Skip
+fi
+
+# <this is where the test code goes>
+# e.g., ffx test run ...
+
+# Return 0 for Pass, 1 for Fail
+exit 0
+
+// Then pass the script to the bisection tool:
+ffx product-bundle bisect core.vim3 \
+    --from-success 29.20250826.6.1 \
+    --to-failure 29.20250905.6.1 \
+    --script ./validate.sh
     </pre>
 
 
@@ -13436,6 +13469,17 @@ __Notes__
     ffx product-bundle get-version <path/to/product/bundle>
     </pre>
 * <pre>For more information about how to use this tool, see go/fuchsia-product-bisection-userguide
+    </pre>
+* <pre>VALIDATION SCRIPT REQUIREMENTS:
+  If a --script is provided, it will be executed for each bisection step.
+  The script will receive the following arguments:
+    --pb <path>  : The absolute path to the assembled product bundle for the current step.
+
+  The script must exit with one of the following codes:
+    0          : Pass (The bug is NOT present in this version)
+    1-124      : Fail (The bug IS present in this version)
+    125        : Skip (The PB was untestable, e.g. failed to flash)
+    128+       : Abort (A critical infrastructure failure occurred)
     </pre>
 
 
