@@ -4,6 +4,12 @@ Platform configuration for Bluetooth core features.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="start_connectable">
+            <td><code>start_connectable</code></td>
+            <td><code>bool</code></td>
+            <td>Whether the device is BR/EDR connectable by default on boot.</td>
+            <td>true</td>
+        </tr>
         <tr id="sco_offload_path_index">
             <td><code>sco_offload_path_index</code></td>
             <td><code>uint8</code></td>
