@@ -605,6 +605,12 @@ no description</td>
     <td>Platform Configuration for the enabled RFCOMM (`bt-rfcomm`) service.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/RtcInitializationPolicy">RtcInitializationPolicy</a></td>
+    <td>Failed to generate docs for complex RtcInitializationPolicy enum: b/332348955 or b/436293725
+
+The policy for how to handle RTC readings that are in the past with respect to the current boot clock.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/SamplerConfig">SamplerConfig</a></td>
     <td>Diagnostics configuration options for the sampler configuration area.</td>
 </tr>

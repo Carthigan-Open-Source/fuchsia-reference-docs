@@ -16,7 +16,7 @@ Platform configuration options for the input area.
             <td>Maximum absolute difference between proposed UTC reference and actual UTC reference, expressed in seconds, when the proposed UTC reference is in the "past" with respect of actual UTC reference.
 
 This is always expressed as a non-negative value.</td>
-            <td>0</td>
+            <td></td>
         </tr>
         <tr id="utc_max_allowed_delta_future_sec">
             <td><code>utc_max_allowed_delta_future_sec</code></td>
@@ -24,7 +24,7 @@ This is always expressed as a non-negative value.</td>
             <td>Maximum absolute difference between proposed UTC reference and actual UTC reference, expressed in seconds, when the proposed UTC reference is in the "future" with respect of actual UTC reference.
 
 This is always expressed as a non-negative value.</td>
-            <td>0</td>
+            <td></td>
         </tr>
         <tr id="use_persistent_storage">
             <td><code>use_persistent_storage</code></td>
@@ -64,6 +64,12 @@ This is a security sensitive protocol, and very few assemblies are expected to h
             <td>If set, Timekeeper will serve `fuchsia.time.alarms` and will connect to the appropriate hardware device to do so.</td>
             <td></td>
         </tr>
+        <tr id="rtc_allow_setting_past_utc">
+            <td><code>rtc_allow_setting_past_utc</code></td>
+            <td><code><a class='link' href="../RtcInitializationPolicy">RtcInitializationPolicy</code></td>
+            <td>The policy for how to handle RTC readings that are in the past with respect to the current boot clock.</td>
+            <td></td>
+        </tr>
         <tr id="power_topology_integration_enabled">
             <td><code>power_topology_integration_enabled</code></td>
             <td><code>bool</code></td>
@@ -80,7 +86,7 @@ This is a security sensitive protocol, and very few assemblies are expected to h
             <td><code>first_sampling_delay_sec</code></td>
             <td><code>int64</code></td>
             <td>The time to wait before sampling the time source for the first time, expressed in seconds.</td>
-            <td>0</td>
+            <td></td>
         </tr>
         <tr id="back_off_time_between_pull_samples_sec">
             <td><code>back_off_time_between_pull_samples_sec</code></td>
