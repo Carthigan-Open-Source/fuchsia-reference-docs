@@ -684,6 +684,18 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
+  name: cqhci
+  path: //src/devices/block/drivers/cqhci
+  short_description: CQHCI driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
   name: ftl
   path: //src/devices/block/drivers/ftl
   short_description: Flash Translation Layer for NAND devices driver
