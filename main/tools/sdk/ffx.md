@@ -41,6 +41,7 @@ __Subcommands__ | &nbsp;
 | [audio](#ffx_audio) | Interact with the audio subsystem.
 | [auth](#ffx_auth) | Generate Fuchsia authorization credentials.
 | [bluetooth](#ffx_bluetooth) | Issue a command to Sapphire, the Bluetooth system.
+| [completion](#ffx_completion) | Generate shell completions for ffx
 | [component](#ffx_component) | Discover and manage components
 | [config](#ffx_config) | View and switch default and user configurations
 | [coverage](#ffx_coverage) | Show coverage from test outputs
@@ -1614,6 +1615,41 @@ __Examples__
 
 
 <pre>ffx bluetooth peer show <id|addr></pre>
+
+
+
+
+
+
+
+## completion {#ffx_completion}
+
+Generate shell completions for ffx
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx completion shell
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To load completions for zsh, run:
+  $ source <(ffx completion zsh)
+
+To load completions for fish, run:
+  $ ffx completion fish | source -
+
+To load completions for bash, run:
+  $ source <(ffx completion bash)</pre>
 
 
 
