@@ -1291,6 +1291,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [start](#ffx_bluetooth_discoverable_start) | Make this device discoverable.
+| [stop](#ffx_bluetooth_discoverable_stop) | Revoking this device's discoverability.
 
 
 __Examples__
@@ -1325,6 +1326,34 @@ __Examples__
 
 
 <pre>ffx bluetooth discoverable start</pre>
+
+
+
+
+
+
+
+#### stop {#ffx_bluetooth_discoverable_stop}
+
+Revoking this device's discoverability.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth discoverable stop
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>ffx bluetooth discoverable stop</pre>
 
 
 
