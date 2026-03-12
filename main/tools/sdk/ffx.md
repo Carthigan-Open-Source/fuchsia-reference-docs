@@ -1173,6 +1173,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [controller](#ffx_bluetooth_controller) | Interact with the Bluetooth controller(s) available to the system.
+| [discoverable](#ffx_bluetooth_discoverable) | Set this device to be discoverable or undiscoverable.
 | [discovery](#ffx_bluetooth_discovery) | Start or stop a general discovery procedure.
 | [pandora](#ffx_bluetooth_pandora) | Start/stop a Pandora gRPC test interface server and bluetooth-rootcanal virtual controller.
 | [peer](#ffx_bluetooth_peer) | Show details for a known peer.
@@ -1265,6 +1266,65 @@ __Examples__
 
 
 <pre>ffx bluetooth controller show</pre>
+
+
+
+
+
+
+
+### discoverable {#ffx_bluetooth_discoverable}
+
+Set this device to be discoverable or undiscoverable.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth discoverable [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [start](#ffx_bluetooth_discoverable_start) | Make this device discoverable.
+
+
+__Examples__
+
+
+<pre>ffx bluetooth discoverable</pre>
+
+
+
+
+
+
+
+#### start {#ffx_bluetooth_discoverable_start}
+
+Make this device discoverable.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth discoverable start
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>ffx bluetooth discoverable start</pre>
 
 
 
