@@ -14468,6 +14468,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [attach](#ffx_profiler_attach) | Profile a running task or component
+| [download-android-symbols](#ffx_profiler_download-android-symbols) | Download Android debug symbols from Android Build using fetch_artifact.
 | [launch](#ffx_profiler_launch) | Record a profile.
 | [symbolize](#ffx_profiler_symbolize) | Symbolize a previously-recorded profile that was not symbolized.
 
@@ -14505,6 +14506,31 @@ __Options__ | &nbsp;
 | <nobr>--pprof-conversion</nobr> | if false, output the raw symbolized sample file instead of attempting to convert to the pprof format. Ignored if --symbolize is false.
 | <nobr>--sample-period-us</nobr> | how frequently to take a sample
 | <nobr>--color-output</nobr> | if true, include color codes in output. Defaults to true if terminal output is detected, else false
+
+
+
+
+
+
+
+
+
+
+### download-android-symbols {#ffx_profiler_download-android-symbols}
+
+Download Android debug symbols from Android Build using fetch_artifact.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profiler download-android-symbols --bid <bid> --target <target>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--bid</nobr> | build id of the Android target (e.g. 11000000 or P023423)
+| <nobr>--target</nobr> | target name of the Android build (e.g. aosp_arm64-userdebug, etc.)
 
 
 
