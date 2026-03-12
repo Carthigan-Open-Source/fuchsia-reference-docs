@@ -12097,6 +12097,7 @@ __Subcommands__ | &nbsp;
 | [build](#ffx_package_build) | Builds a package.
 | [far](#ffx_package_far) | Work with Fuchsia Archive Format (FAR) files
 | [file-hash](#ffx_package_file-hash) | Compute the merkle tree root hash of one or more files.
+| [ota-manifest](#ffx_package_ota-manifest) | Inspect or modify OTA Manifests
 
 
 
@@ -12588,6 +12589,57 @@ Usage:  ffx package file-hash [paths...]
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### ota-manifest {#ffx_package_ota-manifest}
+
+Inspect or modify OTA Manifests
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package ota-manifest [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [show](#ffx_package_ota-manifest_show) | Show the contents of a signed ota-manifest.
+
+
+
+
+
+
+
+
+#### show {#ffx_package_ota-manifest_show}
+
+Show the contents of a signed ota-manifest.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package ota-manifest show [--public-key <public-key>] [--print-blobs] manifest
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--public-key</nobr> | optional public key file for verifying the manifest signature
+| <nobr>--print-blobs</nobr> | whether to print the full list of blobs (default is false outside of machine mode)
 
 
 
