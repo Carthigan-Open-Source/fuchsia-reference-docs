@@ -277,8 +277,8 @@ Whether the filesystem should be placed in a separate partition, in a ramdisk, o
     <td>Whether for format the data filesystem when a corruption is detected.</td>
 </tr>
 <tr>
-    <td><a href="/reference/assembly/FvmVolumeConfig">FvmVolumeConfig</a></td>
-    <td>A FVM volume.</td>
+    <td><a href="/reference/assembly/FvmConfig">FvmConfig</a></td>
+    <td>An FVM container.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/GlobalPlatformTee">GlobalPlatformTee</a></td>
