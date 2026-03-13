@@ -16168,13 +16168,14 @@ Drop the power lease reserved for the current session component.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx session drop-power-lease
+Usage:  ffx session drop-power-lease [--allow-missing]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+| <nobr>--allow-missing</nobr> | if true, the tool will not return an error if the lease has already been dropped
 
 
 
