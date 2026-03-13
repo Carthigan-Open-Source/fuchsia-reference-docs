@@ -1556,6 +1556,7 @@ __Subcommands__ | &nbsp;
 | [disconnect](#ffx_bluetooth_peer_disconnect) | Disconnect from a peer.
 | [forget](#ffx_bluetooth_peer_forget) | Delete and disconnect a peer.
 | [list](#ffx_bluetooth_peer_list) | Show all known peers in a summarized view (optionally filtered).
+| [pair](#ffx_bluetooth_peer_pair) | Pair to a peer.
 | [show](#ffx_bluetooth_peer_show) | Show details for a known peer.
 
 
@@ -1676,6 +1677,43 @@ __Examples__
 
 
 <pre>ffx bluetooth peer list <filter></pre>
+
+
+
+
+
+
+
+#### pair {#ffx_bluetooth_peer_pair}
+
+Pair to a peer.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth peer pair [--le-security-level <le-security-level>] [--non-bondable] [-t <transport>] id_or_addr
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--le-security-level</nobr> | only relevant for LE. Setting this option when transport is "classic" will throw an error. Specify the Security Manager security level to pair with. Allowed values are "encrypted"/"enc" and "authenticated"/"auth". Default value is "authenticated"
+| <nobr>--non-bondable</nobr> | prevent the device from forming a bond during pairing. Bonding is enabled by default. If transport is "classic", this option must be absent or an error will be thrown (non bondable mode is not currently supported for the "classic" transport)
+| <nobr>-t, --transport</nobr> | specify the technology type to pair over. Allowed values are "lowenergy"/"le", "classic"/"bredr"/"c", and "dualmode"/"both"/"dual"/"dm". Default value is "dualmode"
+
+
+
+
+__Examples__
+
+
+<pre>Basic usage:
+
+    $ ffx bluetooth peer pair <id|addr>
+
+To set LE security level, specify `--le-security-level`. To disable bonding, use `--non-bondable`. To set the transport technology to use, specify `--transport` or `-t`.
+
+    $ ffx bluetooth peer pair <id|addr> --le-security-level auth --non-bondable -t dm</pre>
 
 
 
