@@ -8,6 +8,123 @@
 
 ## **PROTOCOLS**
 
+## Cqhci {#Cqhci}
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=236)*
+
+
+### DisableCqhci {#Cqhci.DisableCqhci}
+
+<p>Disables the Command Queueing Engine.  <code>EnableCqhci</code> must have previously been called.  From
+this point onwards, regular requests can be submitted (until <code>EnableCqhci</code> is called again).</p>
+
+
+
+#### Request {#Cqhci.DisableCqhci_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Cqhci.DisableCqhci_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Cqhci_DisableCqhci_Result'>Cqhci_DisableCqhci_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### EnableCqhci {#Cqhci.EnableCqhci}
+
+<p>Enables the Command Queueing Engine.  The CQHCI driver is expected to already have called
+<a class='link' href='#InitializeCommandQueueing'>InitializeCommandQueueing</a> to handle interrupts.
+While CQHCI is enabled, it is the caller's responsibility to only submit regular requests
+(via <a class='link' href='#Request'>Request</a>) via DCMD, or after disabling CQHCI.</p>
+
+
+
+#### Request {#Cqhci.EnableCqhci_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Cqhci.EnableCqhci_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Cqhci_EnableCqhci_Result'>Cqhci_EnableCqhci_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### InitializeCommandQueueing {#Cqhci.InitializeCommandQueueing}
+
+<p>Initializes the CQHCI driver, providing it with all necessary resources.</p>
+<p>This call is expected to be made once.  The server should reject any additional calls
+until the peer end of <code>virtual_interrupt_lifeline</code> closes.</p>
+<h1>Interrupt Delegation</h1>
+<p>While the CQHCI driver is running, it takes over the physical IRQ object from its underlying
+driver, and directly handles any CQHCI-specific interrupts.  Interrupts which it cannot
+service (e.g. SDHCI interrupts) are forwarded to the underlying driver via
+<code>virtual_interrupt</code>.  The server should service interrupts exactly as it normally would.
+The CQHCI driver will wait for the virtual IRQ to be acked before acking the physical IRQ.</p>
+<h1>Arguments</h1>
+<ul>
+<li><code>virtual_interrupt</code> - A virtual interrupt to monitor instead of the physical IRQ.
+The CQHCI driver will use this to forward interrupts which it cannot directly service.</li>
+<li><code>virtual_interrupt_lifeline</code> - A lifeline for the virtual interrupt.  The CQHCI
+driver will destroy the peer end upon shutdown, which should be handled by the server as a
+signal to stop monitoring the virtual interrupt and return to monitoring the physical
+interrupt.</li>
+</ul>
+<h1>Returns</h1>
+<ul>
+<li><code>cqhci_mmio</code> and <code>cqhci_mmio_offset</code> - An MMIO for the CQHCI register block.
+MMIO size minus offset must be at least 512 bytes as per the CQHCI specification.</li>
+<li><code>sdhci_mmio</code> and <code>sdhci_mmio_offset</code> - An MMIO for the SDHCI register block.
+MMIO size minus offset must be at least 512 bytes as per the SDHCI specification.</li>
+<li><code>bti</code> - The BTI to use for pinning pages for DMA.</li>
+<li><code>interrupt</code> - The physical interrupt to monitor.</li>
+</ul>
+
+
+
+#### Request {#Cqhci.InitializeCommandQueueing_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>virtual_interrupt</code></td>
+            <td>
+                <code>handle&lt;interrupt&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>virtual_interrupt_lifeline</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Cqhci.InitializeCommandQueueing_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Cqhci_InitializeCommandQueueing_Result'>Cqhci_InitializeCommandQueueing_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## InBandInterrupt {#InBandInterrupt}
 *Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=136)*
 
@@ -39,6 +156,56 @@
 
 &lt;EMPTY&gt;
 
+
+### DisableCqhci {#Sdmmc.DisableCqhci}
+
+<p>Disables the Command Queueing Engine.  <code>EnableCqhci</code> must have previously been called.  From
+this point onwards, regular requests can be submitted (until <code>EnableCqhci</code> is called again).</p>
+
+
+
+#### Request {#Sdmmc.DisableCqhci_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Sdmmc.DisableCqhci_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Cqhci_DisableCqhci_Result'>Cqhci_DisableCqhci_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### EnableCqhci {#Sdmmc.EnableCqhci}
+
+<p>Enables the Command Queueing Engine.  The CQHCI driver is expected to already have called
+<a class='link' href='#InitializeCommandQueueing'>InitializeCommandQueueing</a> to handle interrupts.
+While CQHCI is enabled, it is the caller's responsibility to only submit regular requests
+(via <a class='link' href='#Request'>Request</a>) via DCMD, or after disabling CQHCI.</p>
+
+
+
+#### Request {#Sdmmc.EnableCqhci_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Sdmmc.EnableCqhci_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Cqhci_EnableCqhci_Result'>Cqhci_EnableCqhci_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ### HostInfo {#Sdmmc.HostInfo}
 
@@ -82,6 +249,69 @@
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Sdmmc_HwReset_Result'>Sdmmc_HwReset_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### InitializeCommandQueueing {#Sdmmc.InitializeCommandQueueing}
+
+<p>Initializes the CQHCI driver, providing it with all necessary resources.</p>
+<p>This call is expected to be made once.  The server should reject any additional calls
+until the peer end of <code>virtual_interrupt_lifeline</code> closes.</p>
+<h1>Interrupt Delegation</h1>
+<p>While the CQHCI driver is running, it takes over the physical IRQ object from its underlying
+driver, and directly handles any CQHCI-specific interrupts.  Interrupts which it cannot
+service (e.g. SDHCI interrupts) are forwarded to the underlying driver via
+<code>virtual_interrupt</code>.  The server should service interrupts exactly as it normally would.
+The CQHCI driver will wait for the virtual IRQ to be acked before acking the physical IRQ.</p>
+<h1>Arguments</h1>
+<ul>
+<li><code>virtual_interrupt</code> - A virtual interrupt to monitor instead of the physical IRQ.
+The CQHCI driver will use this to forward interrupts which it cannot directly service.</li>
+<li><code>virtual_interrupt_lifeline</code> - A lifeline for the virtual interrupt.  The CQHCI
+driver will destroy the peer end upon shutdown, which should be handled by the server as a
+signal to stop monitoring the virtual interrupt and return to monitoring the physical
+interrupt.</li>
+</ul>
+<h1>Returns</h1>
+<ul>
+<li><code>cqhci_mmio</code> and <code>cqhci_mmio_offset</code> - An MMIO for the CQHCI register block.
+MMIO size minus offset must be at least 512 bytes as per the CQHCI specification.</li>
+<li><code>sdhci_mmio</code> and <code>sdhci_mmio_offset</code> - An MMIO for the SDHCI register block.
+MMIO size minus offset must be at least 512 bytes as per the SDHCI specification.</li>
+<li><code>bti</code> - The BTI to use for pinning pages for DMA.</li>
+<li><code>interrupt</code> - The physical interrupt to monitor.</li>
+</ul>
+
+
+
+#### Request {#Sdmmc.InitializeCommandQueueing_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>virtual_interrupt</code></td>
+            <td>
+                <code>handle&lt;interrupt&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>virtual_interrupt_lifeline</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Sdmmc.InitializeCommandQueueing_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Cqhci_InitializeCommandQueueing_Result'>Cqhci_InitializeCommandQueueing_Result</a></code>
             </td>
         </tr>
 </table>
@@ -434,6 +664,71 @@ client.</li>
 
 
 ## **STRUCTS**
+
+### Cqhci_DisableCqhci_Response  {#Cqhci_DisableCqhci_Response data-text="Cqhci_DisableCqhci_Response"}
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=287)*
+
+&lt;EMPTY&gt;
+
+### Cqhci_EnableCqhci_Response  {#Cqhci_EnableCqhci_Response data-text="Cqhci_EnableCqhci_Response"}
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=283)*
+
+&lt;EMPTY&gt;
+
+### Cqhci_InitializeCommandQueueing_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Cqhci_InitializeCommandQueueing_Response data-text="Cqhci_InitializeCommandQueueing_Response"}
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=270)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Cqhci_InitializeCommandQueueing_Response.cqhci_mmio">
+            <td><code>cqhci_mmio</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="Cqhci_InitializeCommandQueueing_Response.cqhci_mmio_offset">
+            <td><code>cqhci_mmio_offset</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Off'>Off</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="Cqhci_InitializeCommandQueueing_Response.sdhci_mmio">
+            <td><code>sdhci_mmio</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="Cqhci_InitializeCommandQueueing_Response.sdhci_mmio_offset">
+            <td><code>sdhci_mmio_offset</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Off'>Off</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="Cqhci_InitializeCommandQueueing_Response.bti">
+            <td><code>bti</code></td>
+            <td>
+                <code>handle&lt;bti&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="Cqhci_InitializeCommandQueueing_Response.interrupt">
+            <td><code>interrupt</code></td>
+            <td>
+                <code>handle&lt;interrupt&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### SdmmcBufferRegion [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SdmmcBufferRegion data-text="SdmmcBufferRegion"}
 *Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=57)*
@@ -909,6 +1204,72 @@ is provided), the default value is false.</p>
 
 ## **UNIONS**
 
+### Cqhci_DisableCqhci_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Cqhci_DisableCqhci_Result data-text="Cqhci_DisableCqhci_Result"}
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=287)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Cqhci_DisableCqhci_Result.response">
+<td><h3 id="Cqhci_DisableCqhci_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Cqhci_DisableCqhci_Response'>Cqhci_DisableCqhci_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Cqhci_DisableCqhci_Result.err">
+<td><h3 id="Cqhci_DisableCqhci_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Cqhci_EnableCqhci_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Cqhci_EnableCqhci_Result data-text="Cqhci_EnableCqhci_Result"}
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=283)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Cqhci_EnableCqhci_Result.response">
+<td><h3 id="Cqhci_EnableCqhci_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Cqhci_EnableCqhci_Response'>Cqhci_EnableCqhci_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Cqhci_EnableCqhci_Result.err">
+<td><h3 id="Cqhci_EnableCqhci_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Cqhci_InitializeCommandQueueing_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Cqhci_InitializeCommandQueueing_Result data-text="Cqhci_InitializeCommandQueueing_Result"}
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=270)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Cqhci_InitializeCommandQueueing_Result.response">
+<td><h3 id="Cqhci_InitializeCommandQueueing_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Cqhci_InitializeCommandQueueing_Response'>Cqhci_InitializeCommandQueueing_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Cqhci_InitializeCommandQueueing_Result.err">
+<td><h3 id="Cqhci_InitializeCommandQueueing_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### SdmmcBuffer [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SdmmcBuffer data-text="SdmmcBuffer"}
 *Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=49)*
 <table>
@@ -1332,18 +1693,18 @@ matches DMA_DESC_COUNT in dev/block/sdhci
 
 ### SdmmcService {#SdmmcService data-text="SdmmcService"}
 
-*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=233)*
+*Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=290)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="sdmmc">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=234">sdmmc</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=291">sdmmc</a></td>
             <td>
                 <code>fuchsia.hardware.sdmmc/Sdmmc</code>
             </td>
             <td>Driver</td>
         </tr>
         <tr id="inline_crypto">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=235">inline_crypto</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdmmc/sdmmc.fidl;l=292">inline_crypto</a></td>
             <td>
                 <code>fuchsia.hardware.inlineencryption/DriverDevice</code>
             </td>
