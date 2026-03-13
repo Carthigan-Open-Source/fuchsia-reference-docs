@@ -14649,6 +14649,8 @@ __Subcommands__ | &nbsp;
 | [attach](#ffx_profiler_attach) | Profile a running task or component
 | [download-android-symbols](#ffx_profiler_download-android-symbols) | Download Android debug symbols from Android Build using fetch_artifact.
 | [launch](#ffx_profiler_launch) | Record a profile.
+| [status](#ffx_profiler_status) | List active profiling sessions.
+| [stop](#ffx_profiler_stop) | Stop a background profiling session and download results.
 | [symbolize](#ffx_profiler_symbolize) | Symbolize a previously-recorded profile that was not symbolized.
 
 
@@ -14664,7 +14666,7 @@ Profile a running task or component
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx profiler attach [--url <url>] [--buffer-size-mb <buffer-size-mb>] [--moniker <moniker>] [--pids <pids...>] [--tids <tids...>] [--job-ids <job-ids...>] [--system-wide] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--sample-period-us <sample-period-us>] [--color-output <color-output>]
+Usage:  ffx profiler attach [--url <url>] [--buffer-size-mb <buffer-size-mb>] [--moniker <moniker>] [--pids <pids...>] [--tids <tids...>] [--job-ids <job-ids...>] [--system-wide] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--sample-period-us <sample-period-us>] [--color-output <color-output>] [--background]
 
 ```
 
@@ -14685,6 +14687,7 @@ __Options__ | &nbsp;
 | <nobr>--pprof-conversion</nobr> | if false, output the raw symbolized sample file instead of attempting to convert to the pprof format. Ignored if --symbolize is false.
 | <nobr>--sample-period-us</nobr> | how frequently to take a sample
 | <nobr>--color-output</nobr> | if true, include color codes in output. Defaults to true if terminal output is detected, else false
+| <nobr>--background</nobr> | run the profiler session in the background
 
 
 
@@ -14726,7 +14729,7 @@ Record a profile.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx profiler launch --url <url> [--buffer-size-mb <buffer-size-mb>] [--moniker <moniker>] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--sample-period-us <sample-period-us>] [--test] [--test-filters <test-filters...>] [--color-output <color-output>]
+Usage:  ffx profiler launch --url <url> [--buffer-size-mb <buffer-size-mb>] [--moniker <moniker>] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--sample-period-us <sample-period-us>] [--test] [--test-filters <test-filters...>] [--color-output <color-output>] [--background]
 
 ```
 
@@ -14745,6 +14748,59 @@ __Options__ | &nbsp;
 | <nobr>--test</nobr> | the package being launched is a test to be launched via test_manager
 | <nobr>--test-filters</nobr> | test case filters to apply to profiled tests
 | <nobr>--color-output</nobr> | if true, include color codes in output. Defaults to true if terminal output is detected, else false
+| <nobr>--background</nobr> | run the profiler session in the background
+
+
+
+
+
+
+
+
+
+
+### status {#ffx_profiler_status}
+
+List active profiling sessions.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profiler status
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### stop {#ffx_profiler_stop}
+
+Stop a background profiling session and download results.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profiler stop [--output <output>] [--abort] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--color-output <color-output>] [--print-stats]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--output</nobr> | path to save the profile
+| <nobr>--abort</nobr> | abort the session without saving the profile data
+| <nobr>--symbolize</nobr> | whether to try to symbolize the profile using the debug symbol index
+| <nobr>--pprof-conversion</nobr> | if false, output the raw symbolized sample file instead of attempting to convert to the pprof format.
+| <nobr>--color-output</nobr> | if true, include color codes in output. Defaults to true if terminal output is detected, else false
+| <nobr>--print-stats</nobr> | print stats to stdout
 
 
 
