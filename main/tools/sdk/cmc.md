@@ -83,7 +83,7 @@ __OPTIONS:__
   -r, --includeroot <INCLUDEROOT>
           base path for resolving include paths that start with "//"
 
-          \[default: ]
+          \[default: ""]
 
   -h, --help
           Print help (see a summary with '-h')
