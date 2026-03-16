@@ -4077,6 +4077,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [disable](#ffx_driver_disable) | Disables the given driver, and restart its nodes with rematching.
+| [doctor](#ffx_driver_doctor) | Diagnose driver binding issues
 | [dump](#ffx_driver_dump) | Dump device tree
 | [host](#ffx_driver_host) | Commands to interact with driver framework driver hosts.
 | [list](#ffx_driver_list) | List drivers
@@ -4141,6 +4142,33 @@ your own driver for the node, the fallback driver should be disabled as well.</p
 __Errors__ | &nbsp;
 ----------- | ------
 | 1 | Failed to connect to the driver development service
+
+
+### doctor {#ffx_driver_doctor}
+
+Diagnose driver binding issues
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver doctor [--driver <driver>] [--node <node>] [-s] [--composite-node-spec <composite-node-spec>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--driver</nobr> | URL or a substring of the URL of the driver to diagnose. The command will fail if multiple drivers match.
+| <nobr>--node</nobr> | moniker of the node to diagnose.
+| <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
+| <nobr>--composite-node-spec</nobr> | name of the composite node spec to diagnose.
+
+
+
+
+
+
+
+
 
 
 ### dump {#ffx_driver_dump}
