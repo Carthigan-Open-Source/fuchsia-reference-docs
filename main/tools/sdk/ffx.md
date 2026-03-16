@@ -4088,6 +4088,7 @@ __Subcommands__ | &nbsp;
 | [node](#ffx_driver_node) | Commands to interact with driver framework nodes.
 | [register](#ffx_driver_register) | Informs the driver manager that a new driver package is available. The driver manager will cache a copy of the driver
 | [restart](#ffx_driver_restart) | Restart all driver hosts containing the driver specified by driver_path.
+| [show](#ffx_driver_show) | Show driver details
 | [static-checks](#ffx_driver_static-checks) | Run static checks against a driver file.
 | [test-node](#ffx_driver_test-node) | Commands to interact with test nodes.
 
@@ -4327,7 +4328,7 @@ Usage:  ffx driver list [-v] [--loaded] [-s]
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
-| <nobr>-v, --verbose</nobr> | list all driver properties
+| <nobr>-v, --verbose</nobr> | \[Deprecated] Use `ffx driver show` instead. List all driver properties.
 | <nobr>--loaded</nobr> | only list loaded drivers
 | <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
 
@@ -4337,9 +4338,9 @@ __Options__ | &nbsp;
 __Examples__
 
 
-<pre>To list all drivers with properties:
+<pre>To list all drivers:
 
-    $ driver list -v
+    $ driver list
 
 To list only loaded drivers:
 
@@ -4782,6 +4783,40 @@ __Examples__
 __Errors__ | &nbsp;
 ----------- | ------
 | 1 | Failed to connect to the driver manager service
+
+
+### show {#ffx_driver_show}
+
+Show driver details
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver show [-s] query
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
+
+
+
+
+__Examples__
+
+
+<pre>To show details for a driver:
+
+    $ driver show fuchsia-boot:///dovi#meta/dovi.cm</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
 
 
 ### static-checks {#ffx_driver_static-checks}
