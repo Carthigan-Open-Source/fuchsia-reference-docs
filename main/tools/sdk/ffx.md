@@ -14729,7 +14729,7 @@ Profile a running task or component
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx profiler attach [--url <url>] [--buffer-size-mb <buffer-size-mb>] [--moniker <moniker>] [--pids <pids...>] [--tids <tids...>] [--job-ids <job-ids...>] [--system-wide] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--sample-period-us <sample-period-us>] [--color-output <color-output>] [--background]
+Usage:  ffx profiler attach [--url <url>] [--buffer-size-mb <buffer-size-mb>] [--moniker <moniker>] [--pids <pids...>] [--tids <tids...>] [--job-ids <job-ids...>] [--system-wide] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--sample-period-us <sample-period-us>] [--color-output <color-output>] [--background] [--unwind-strategy <unwind-strategy>]
 
 ```
 
@@ -14751,6 +14751,7 @@ __Options__ | &nbsp;
 | <nobr>--sample-period-us</nobr> | how frequently to take a sample
 | <nobr>--color-output</nobr> | if true, include color codes in output. Defaults to true if terminal output is detected, else false
 | <nobr>--background</nobr> | run the profiler session in the background
+| <nobr>--unwind-strategy</nobr> | unwinding strategy to use. Options are "fp" and "dwarf". fp: uses on-device frame pointers for unwinding. dwarf: uses off-device DWARF unwinding. Enable this to profile binaries compiled without frame pointers, such as 32 bit starnix containers.
 
 
 
@@ -14792,7 +14793,7 @@ Record a profile.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx profiler launch --url <url> [--buffer-size-mb <buffer-size-mb>] [--moniker <moniker>] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--sample-period-us <sample-period-us>] [--test] [--test-filters <test-filters...>] [--color-output <color-output>] [--background]
+Usage:  ffx profiler launch --url <url> [--buffer-size-mb <buffer-size-mb>] [--moniker <moniker>] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--sample-period-us <sample-period-us>] [--test] [--test-filters <test-filters...>] [--color-output <color-output>] [--background] [--unwind-strategy <unwind-strategy>]
 
 ```
 
@@ -14812,6 +14813,7 @@ __Options__ | &nbsp;
 | <nobr>--test-filters</nobr> | test case filters to apply to profiled tests
 | <nobr>--color-output</nobr> | if true, include color codes in output. Defaults to true if terminal output is detected, else false
 | <nobr>--background</nobr> | run the profiler session in the background
+| <nobr>--unwind-strategy</nobr> | unwinding strategy to use. Options are "fp" and "dwarf". fp: uses on-device frame pointers for unwinding. dwarf: uses off-device DWARF unwinding. Enable this to profile binaries compiled without frame pointers, such as 32 bit starnix containers.
 
 
 
