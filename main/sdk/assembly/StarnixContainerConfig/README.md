@@ -44,7 +44,7 @@ The fields above are whatever we need for either container generation or hybrid 
         </tr>
         <tr id="base">
             <td><code>base</code></td>
-            <td><code>Utf8PathBuf</code></td>
+            <td><code>string</code></td>
             <td>Path to package containing base resources to include.</td>
             <td></td>
         </tr>

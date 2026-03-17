@@ -651,10 +651,6 @@ no description</td>
     <td>no description</td>
 </tr>
 <tr>
-    <td><a href="/reference/assembly/StarnixHalConfig">StarnixHalConfig</a></td>
-    <td>no description</td>
-</tr>
-<tr>
     <td><a href="/reference/assembly/StarnixImages">StarnixImages</a></td>
     <td>no description</td>
 </tr>
