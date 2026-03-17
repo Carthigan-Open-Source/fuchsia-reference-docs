@@ -9,8 +9,33 @@
 
 ## **PROTOCOLS**
 
+## Device {#Device}
+*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=136)*
+
+
+### OpenUci {#Device.OpenUci}
+
+<p>Opens a UCI channel to the UWB controller. This will power on the
+device. The device will be powered off when the <code>uci</code> channel is closed
+(either by the client or by calling <code>Uci.PowerOff()</code>).</p>
+
+
+
+#### Request {#Device.OpenUci_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#DeviceOpenUciRequest'>DeviceOpenUciRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ## Snoop {#Snoop}
-*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=48)*
+*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=54)*
 <p>The Snoop protocol is an output-only channel for monitoring UCI traffic. The
 snoop channel contains messages that are sent from the Host to the
 Controller (e.g. control packets, data packets). The snoop channel also
@@ -44,23 +69,60 @@ long to call WatchPacket().</p>
 </table>
 
 ## Uci {#Uci}
-*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=68)*
+*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=74)*
 <p>The UCI protocol is the way the UWB HAL interfaces with the vendor chip via
 the Driver.</p>
+
+
+### OnInitialized {#Uci.OnInitialized}
+
+<p>Sent by the server when the UWB Controller has been initialized. The
+<code>status</code> indicates whether initialization was successful. If <code>status</code> is
+<code>ZX_OK</code>, the controller is ready to receive UCI packets. The client
+should wait for this event before sending data to ensure the controller
+is in a known ready state, though the Driver may buffer a limited number
+of packets sent before initialization is complete.</p>
+
+
+
+
+#### Response {#Uci.OnInitialized_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#UciOnInitializedRequest'>UciOnInitializedRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+### PowerOff {#Uci.PowerOff}
+
+<p>Request the UWB Controller to power off and close the UCI channel. The
+server will close the channel after the device has been powered off.</p>
+
+
+
+#### Request {#Uci.PowerOff_Request}
+
+&lt;EMPTY&gt;
 
 
 ### Send {#Uci.Send}
 
 <p>Send serialized UCI packets to the UWB Controller via the Driver. The
-UWB HAL or driver aren't responsible for performing any packet
-segmentation or reassembly. Bytes will be sent to the UWB Controller as
-is.</p>
+server isn't responsible for performing any packet segmentation or
+reassembly. Bytes will be sent to the UWB Controller as is.</p>
 <p>NOTE: The UWB spec requires the host to wait for a response to a sent
 command before sending another (FiRa UWB UCI Generic Specification
-Version 3.0.0 Section 4.3.1). This method can be called multiple times
-to queue up data to be sent to the UWB Controller (e.g. when sending a
-segmented packet). However, it's the Host's responsibility to ensure
-only a single command is sent.</p>
+Version 3.0.0 Section 4.3.1). The client should wait for a response
+before sending another command. One <code>Send()</code> may be queued by the Driver
+if called before <code>OnInitialized()</code> is received, which will be answered
+once initialization is complete.</p>
+<p>NOTE: This method and <code>SessionInit</code> are mutually exclusive. The client
+must ensure that only one of these operations is active at a time.</p>
 
 
 
@@ -99,6 +161,12 @@ However, some Controllers may require vendor specific configuration
 during session initialization. This command instructs the Driver to
 perform that vendor specific initialization, inserting the necessary
 bytes into the UCI data stream.</p>
+<p>NOTE: The client should wait for a response before sending another
+command. One command may be queued by the Driver if <code>SessionInit()</code> is
+called before <code>OnInitialized()</code> is received, which will be answered once
+initialization is complete.</p>
+<p>NOTE: This method and <code>Send</code> are mutually exclusive. The client must
+ensure that only one of these operations is active at a time.</p>
 
 
 
@@ -129,9 +197,9 @@ bytes into the UCI data stream.</p>
 
 ### WatchReceive {#Uci.WatchReceive}
 
-<p>Watch for UCI packets from the UWB Controller. The UWB HAL or driver
-isn't responsible for performing any packet segmentation or
-reassembly. Bytes will be sent to the UWB Host as is.</p>
+<p>Watch for UCI packets from the UWB Controller. The server isn't
+responsible for performing any packet segmentation or reassembly. Bytes
+will be sent to the UWB Host as is.</p>
 
 
 
@@ -156,12 +224,12 @@ reassembly. Bytes will be sent to the UWB Host as is.</p>
 ## **STRUCTS**
 
 ### Uci_Send_Response  {#Uci_Send_Response data-text="Uci_Send_Response"}
-*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=82)*
+*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=100)*
 
 &lt;EMPTY&gt;
 
 ### Uci_SessionInit_Response  {#Uci_SessionInit_Response data-text="Uci_SessionInit_Response"}
-*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=95)*
+*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=121)*
 
 &lt;EMPTY&gt;
 
@@ -169,10 +237,27 @@ reassembly. Bytes will be sent to the UWB Host as is.</p>
 
 ## **TABLES**
 
+### DeviceOpenUciRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceOpenUciRequest data-text="DeviceOpenUciRequest"}
+
+
+*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=140)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DeviceOpenUciRequest.uci">
+<td><h3 id="DeviceOpenUciRequest.uci" class="add-link hide-from-toc">1</h3></td>
+            <td><code>uci</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#Uci'>Uci</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Packet  {#Packet data-text="Packet"}
 
 
-*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=23)*
+*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=29)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -180,7 +265,7 @@ reassembly. Bytes will be sent to the UWB Host as is.</p>
 <td><h3 id="Packet.data" class="add-link hide-from-toc">1</h3></td>
             <td><code>data</code></td>
             <td>
-                <code>vector&lt;uint8&gt;:65540</code>
+                <code>vector&lt;uint8&gt;:65500</code>
             </td>
             <td></td>
         </tr>
@@ -189,7 +274,7 @@ reassembly. Bytes will be sent to the UWB Host as is.</p>
 ### Snoop_WatchPacket_Response  {#Snoop_WatchPacket_Response data-text="Snoop_WatchPacket_Response"}
 
 
-*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=52)*
+*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=58)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -225,10 +310,27 @@ only non-zero when WatchPacket() is slow to poll.</p>
         </tr>
 </table>
 
+### UciOnInitializedRequest  {#UciOnInitializedRequest data-text="UciOnInitializedRequest"}
+
+
+*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=81)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="UciOnInitializedRequest.status">
+<td><h3 id="UciOnInitializedRequest.status" class="add-link hide-from-toc">1</h3></td>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### UciSendRequest  {#UciSendRequest data-text="UciSendRequest"}
 
 
-*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=80)*
+*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=98)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -245,7 +347,7 @@ only non-zero when WatchPacket() is slow to poll.</p>
 ### UciSessionInitRequest  {#UciSessionInitRequest data-text="UciSessionInitRequest"}
 
 
-*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=93)*
+*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=119)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -262,7 +364,7 @@ only non-zero when WatchPacket() is slow to poll.</p>
 ### Uci_WatchReceive_Response  {#Uci_WatchReceive_Response data-text="Uci_WatchReceive_Response"}
 
 
-*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=100)*
+*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=126)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -280,7 +382,7 @@ only non-zero when WatchPacket() is slow to poll.</p>
 ## **UNIONS**
 
 ### SnoopPacket [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SnoopPacket data-text="SnoopPacket"}
-*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=34)*
+*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=40)*
 <p>The full packet sent between the controller and the host, including
 packet headers.</p>
 <p>Note: if the host or controller performed packet segmentation, the bytes
@@ -332,7 +434,7 @@ information on segmentation and reassembly.</p>
 </table>
 
 ### Snoop_WatchPacket_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Snoop_WatchPacket_Result data-text="Snoop_WatchPacket_Result"}
-*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=52)*
+*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=58)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Snoop_WatchPacket_Result.response">
@@ -354,7 +456,7 @@ information on segmentation and reassembly.</p>
 </table>
 
 ### Uci_Send_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Uci_Send_Result data-text="Uci_Send_Result"}
-*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=82)*
+*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=100)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Uci_Send_Result.response">
@@ -376,7 +478,7 @@ information on segmentation and reassembly.</p>
 </table>
 
 ### Uci_SessionInit_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Uci_SessionInit_Result data-text="Uci_SessionInit_Result"}
-*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=95)*
+*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=121)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Uci_SessionInit_Result.response">
@@ -398,7 +500,7 @@ information on segmentation and reassembly.</p>
 </table>
 
 ### Uci_WatchReceive_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Uci_WatchReceive_Result data-text="Uci_WatchReceive_Result"}
-*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=100)*
+*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=126)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Uci_WatchReceive_Result.response">
@@ -426,9 +528,9 @@ information on segmentation and reassembly.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_PACKET_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=21">MAX_PACKET_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=27">MAX_PACKET_SIZE</a></td>
                 <td>
-                    <code>65540</code>
+                    <code>65500</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
@@ -439,18 +541,18 @@ information on segmentation and reassembly.</p>
 
 ### Vendor {#Vendor data-text="Vendor"}
 
-*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=107)*
+*Defined in [fuchsia.hardware.uwb/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=147)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
-        <tr id="uci">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=108">uci</a></td>
+        <tr id="device">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=148">device</a></td>
             <td>
-                <code>fuchsia.hardware.uwb/Uci</code>
+                <code>fuchsia.hardware.uwb/Device</code>
             </td>
             <td>Channel</td>
         </tr>
         <tr id="snoop">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=109">snoop</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.uwb/vendor.fidl;l=149">snoop</a></td>
             <td>
                 <code>fuchsia.hardware.uwb/Snoop</code>
             </td>
