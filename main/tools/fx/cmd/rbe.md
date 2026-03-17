@@ -8,9 +8,10 @@ usage:
      Verify authentication to RBE services through reclient and bazel.
      Options:
        -f,--force: Always request a fresh authentication token.
-       All other unknown options are forwarded to 'gcloud auth login'.
+       All other unknown options are forwarded to 'gcloud auth application-default login'.
      Testing tips:
        To revoke gcloud credentials: gcloud auth revoke
+       To revoke ADC credentials: rm ~/.config/gcloud/application_default_credentials.json
        To revoke LOAS credentials: loas_destroy
 
  fx rbe check_loas [options...]
