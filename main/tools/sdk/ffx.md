@@ -63,7 +63,7 @@ __Subcommands__ | &nbsp;
 | [power](#ffx_power) | Control system power features
 | [process](#ffx_process) | Processes related commands
 | [product](#ffx_product) | Discover and access product bundle metadata and image data.
-| [product-bundle](#ffx_product-bundle) | Manage the construction and usage of a product bundle.
+| [product-bundle](#ffx_product-bundle) | Manage product bundles. NOTE: 'list' and 'get' have been moved to 'ffx product'
 | [profile](#ffx_profile) | Profile run-time information from various subsystems
 | [profiler](#ffx_profiler) | Interact with the profiling subsystem.
 | [repository](#ffx_repository) | Inspect and manage package repositories
@@ -13641,7 +13641,7 @@ __Options__ | &nbsp;
 
 ## product-bundle {#ffx_product-bundle}
 
-Manage the construction and usage of a product bundle.
+Manage product bundles. NOTE: 'list' and 'get' have been moved to 'ffx product'
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
