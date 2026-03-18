@@ -66,7 +66,7 @@ The audio stack to use in the platform.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/AudioDeviceRegistryConfig">AudioDeviceRegistryConfig</a></td>
-    <td>Configuration options for the AudioDeviceRegistry stack.</td>
+    <td>Configuration options for AudioDeviceRegistry.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/AudioGatewayConfig">AudioGatewayConfig</a></td>
