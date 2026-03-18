@@ -4,6 +4,12 @@ Configuration options for the feedback configuration area.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="supports_user_initiated_poweroffs">
+            <td><code>supports_user_initiated_poweroffs</code></td>
+            <td><code>bool</code></td>
+            <td>Whether the device on which this product runs supports user-initiated poweroffs.</td>
+            <td></td>
+        </tr>
         <tr id="spontaneous_reboot_reason">
             <td><code>spontaneous_reboot_reason</code></td>
             <td><code><a class='link' href="../SpontaneousRebootReason">SpontaneousRebootReason</code></td>
