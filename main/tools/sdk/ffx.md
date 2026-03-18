@@ -190,7 +190,7 @@ Arguments for performing a high-level product assembly operation.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx assembly product --product <product> --board-config <board-config> --outdir <outdir> --gendir <gendir> --input-bundles-dir <input-bundles-dir> [--package-validation <package-validation>] [--custom-kernel-aib <custom-kernel-aib>] [--custom-boot-shim-aib <custom-boot-shim-aib>] [--suppress-overrides-warning] [--developer-overrides <developer-overrides>] [--include-example-aib-for-tests <include-example-aib-for-tests>] [--mode <mode>]
+Usage:  ffx assembly product --product <product> --board-config <board-config> --outdir <outdir> --gendir <gendir> --input-bundles-dir <input-bundles-dir> [--package-validation <package-validation>] [--custom-kernel-aib <custom-kernel-aib>] [--custom-boot-shim-aib <custom-boot-shim-aib>] [--suppress-overrides-warning] [--developer-overrides <developer-overrides>] [--include-example-aib-for-tests <include-example-aib-for-tests>] [--mode <mode>] [--board-input-bundle-sets <board-input-bundle-sets...>] [--product-input-bundles <product-input-bundles...>]
 
 ```
 
@@ -209,6 +209,8 @@ __Options__ | &nbsp;
 | <nobr>--developer-overrides</nobr> | path to a file specifying developer-level overrides for assembly.
 | <nobr>--include-example-aib-for-tests</nobr> | flag stating whether the example AIB should be included.
 | <nobr>--mode</nobr> | change the default mode assembly runs in to produce test images.
+| <nobr>--board-input-bundle-sets</nobr> | a list of board input bundle sets to override with.
+| <nobr>--product-input-bundles</nobr> | a list of product input bundles to override with.
 
 
 
@@ -13769,7 +13771,7 @@ Construct a product bundle using a platform, product config, and board config.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product-bundle create [--platform <platform>] [--product-config <product-config>] [--recovery-product-config <recovery-product-config>] [--board-config <board-config>] [--recovery-board-config <recovery-board-config>] [--output-name <output-name>] [--output-version <output-version>] [--output-version-file <output-version-file>] [--tuf-keys <tuf-keys>] [--ota-manifest-key <ota-manifest-key>] [--stage] [--developer-overrides <developer-overrides>] [--out <out>] [--auth <auth>] [--zbi-only] [product_config_board_config_combo]
+Usage:  ffx product-bundle create [--platform <platform>] [--product-config <product-config>] [--recovery-product-config <recovery-product-config>] [--board-config <board-config>] [--recovery-board-config <recovery-board-config>] [--bib-set <bib-set...>] [--pib <pib...>] [--output-name <output-name>] [--output-version <output-version>] [--output-version-file <output-version-file>] [--tuf-keys <tuf-keys>] [--ota-manifest-key <ota-manifest-key>] [--stage] [--developer-overrides <developer-overrides>] [--out <out>] [--auth <auth>] [--zbi-only] [product_config_board_config_combo]
 
 ```
 
@@ -13781,6 +13783,8 @@ __Options__ | &nbsp;
 | <nobr>--recovery-product-config</nobr> | path to the product config to use for the recovery image.
 | <nobr>--board-config</nobr> | the board config to use. See ARTIFACT below.
 | <nobr>--recovery-board-config</nobr> | the board config to use for the recovery image.
+| <nobr>--bib-set</nobr> | the board input bundle sets (bib_sets) to use. See ARTIFACT below.
+| <nobr>--pib</nobr> | the product input bundles (pibs) to use. See ARTIFACT below.
 | <nobr>--output-name</nobr> | the name to add to the output product bundle. Defaults to product_config.board_config.
 | <nobr>--output-version</nobr> | the version to add to the output product bundle.
 | <nobr>--output-version-file</nobr> | file containing the version to add to the output product bundle.
