@@ -11,6 +11,7 @@ Command | Description
 [bazel2gn](../cmd/bazel2gn.md) | Syncs BUILD.gn and BUILD.bazel for targets that are dual-building in both.
 [check-goldens](../cmd/check-goldens.md) | Checks all golden file comparisons in the GN build graph.
 [clang-tidy](../cmd/clang-tidy.md) | runs clang-tidy on specified files
+[dtsfmt](../cmd/dtsfmt.md) | dtsfmt is a utility for formatting device tree source (.dts) files.
 [gen-cargo](../cmd/gen-cargo.md) | generate symlinks to Rust Cargo.toml output files
 [grep](../cmd/grep.md) | print lines in the Fuchsia sources matching the given pattern
 [lint](../cmd/lint.md) | runs source linters on modified files
