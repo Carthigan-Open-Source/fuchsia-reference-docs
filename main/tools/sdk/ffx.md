@@ -1554,7 +1554,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [connect](#ffx_bluetooth_peer_connect) | Connect to a peer.
+| [connect](#ffx_bluetooth_peer_connect) | Send a connection request to a peer.
 | [disconnect](#ffx_bluetooth_peer_disconnect) | Disconnect from a peer.
 | [forget](#ffx_bluetooth_peer_forget) | Delete and disconnect a peer.
 | [list](#ffx_bluetooth_peer_list) | Show all known peers in a summarized view (optionally filtered).
@@ -1575,7 +1575,7 @@ __Examples__
 
 #### connect {#ffx_bluetooth_peer_connect}
 
-Connect to a peer.
+Send a connection request to a peer.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
