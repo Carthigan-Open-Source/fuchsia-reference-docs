@@ -831,6 +831,13 @@ including within an automated test.</p>
             <td><p>A critical Android process failed.</p>
 </td>
         </tr>
+        <tr id="ShutdownReason.BATTERY_DRAINED">
+<td><h3 id="ShutdownReason.BATTERY_DRAINED" class="add-link hide-from-toc">BATTERY_DRAINED</h3></td>
+            <td><code>17</code></td>
+            <td><p>The device battery is drained.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 
