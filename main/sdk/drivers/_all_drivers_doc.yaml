@@ -3171,6 +3171,16 @@ drivers_documentation:
   short_description: Test driver that sends metadata using the //src/lib/ddktl library
   supported_system_configurations: []
 - areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: logger_driver
+  path: //src/lib/diagnostics/log/rust/tests
+  short_description: Driver Framework logging test driver
+  supported_system_configurations: []
+- areas:
   - Media
   - Audio
   families: []
