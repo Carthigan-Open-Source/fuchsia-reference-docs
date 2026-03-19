@@ -380,6 +380,9 @@ toc:
   - title: fuchsia.hardware.usb.phy
     path: /reference/fidl/fuchsia.hardware.usb.phy
     version_added: "HEAD"
+  - title: fuchsia.hardware.usb.policy
+    path: /reference/fidl/fuchsia.hardware.usb.policy
+    version_added: "HEAD"
   - title: fuchsia.hardware.usb.request
     path: /reference/fidl/fuchsia.hardware.usb.request
     version_added: "HEAD"
@@ -743,6 +746,9 @@ toc:
   - title: fuchsia.url
     path: /reference/fidl/fuchsia.url
     version_added: "7"
+  - title: fuchsia.usb.policy
+    path: /reference/fidl/fuchsia.usb.policy
+    version_added: "HEAD"
   - title: fuchsia.version
     path: /reference/fidl/fuchsia.version
     version_added: "9"

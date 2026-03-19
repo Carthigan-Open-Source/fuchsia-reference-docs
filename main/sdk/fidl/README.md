@@ -522,6 +522,12 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.usb.policy/index">fuchsia.hardware.usb.policy</a></td>
+    <td> Communication between USB driver components and the USB policy manager
+ In this context, the USB policy manager is the client and the
+ USB driver components - such as the dwc3 driver - are the servers.</td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.usb.request/index">fuchsia.hardware.usb.request</a></td>
     <td></td>
 </tr>
@@ -1038,6 +1044,13 @@
 <tr>
     <td><a href="fuchsia.url/index">fuchsia.url</a></td>
     <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.usb.policy/index">fuchsia.usb.policy</a></td>
+    <td> The fuchsia.usb.policy interfaces provide mechanisms for clients to query and monitor
+ the overall state of USB devices and the USB subsystem, independent of the underlying
+ hardware driver implementations.
+</td>
 </tr>
 <tr>
     <td><a href="fuchsia.version/index">fuchsia.version</a></td>
