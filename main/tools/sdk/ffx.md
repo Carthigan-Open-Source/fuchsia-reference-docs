@@ -15027,6 +15027,7 @@ __Subcommands__ | &nbsp;
 | [default](#ffx_repository_default) | Manage the default repository
 | [package](#ffx_repository_package) | List the packages inside a repository
 | [publish](#ffx_repository_publish) | Publish packages.
+| [serve-archive](#ffx_repository_serve-archive) | Serve a package archive to a target device
 | [server](#ffx_repository_server) | Inspect and manage the repository server
 
 
@@ -15367,6 +15368,34 @@ __Options__ | &nbsp;
 | <nobr>--ignore-missing-packages</nobr> | ignore if package paths do not exist
 | <nobr>--blob-manifest</nobr> | path to write the blob manifest to
 | <nobr>--blob-repo-dir</nobr> | path to the blobs directory (default '$repo_path/repository/blobs')
+
+
+
+
+
+
+
+
+
+
+### serve-archive {#ffx_repository_serve-archive}
+
+Serve a package archive to a target device
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx repository serve-archive [-r <repository>] [--address <address>] [--alias <alias...>] [--tunnel-addr <tunnel-addr>] [--no-device] archive
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-r, --repository</nobr> | repository name. Default is `devhost`.
+| <nobr>--address</nobr> | address on which to serve the repository. Default is `\[::]:8083`.
+| <nobr>--alias</nobr> | set up a rewrite rule mapping each `alias` host to the repository identified by `name`.
+| <nobr>--tunnel-addr</nobr> | the address used to listen on target-side when tunneling is used.
+| <nobr>--no-device</nobr> | if true, will not register repositories to device. Default is `false`.
 
 
 
