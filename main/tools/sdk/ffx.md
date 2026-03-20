@@ -4078,6 +4078,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [composite](#ffx_driver_composite) | Commands to interact with composite node specs.
 | [disable](#ffx_driver_disable) | Disables the given driver, and restart its nodes with rematching.
 | [doctor](#ffx_driver_doctor) | Diagnose driver binding issues
 | [dump](#ffx_driver_dump) | Dump device tree
@@ -4099,6 +4100,106 @@ __Subcommands__ | &nbsp;
 
 
 
+
+
+### composite {#ffx_driver_composite}
+
+Commands to interact with composite node specs.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver composite [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [list](#ffx_driver_composite_list) | List composite node specs
+| [show](#ffx_driver_composite_show) | Show detailed information for a composite node spec
+
+
+
+
+
+
+
+
+#### list {#ffx_driver_composite_list}
+
+List composite node specs
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver composite list [-v] [-o <only>] [name]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-v, --verbose</nobr> | shows the composite's state and bound driver url if one exists.
+| <nobr>-o, --only</nobr> | filter the list by a criteria: bound, unbound, incomplete
+
+
+
+
+__Examples__
+
+
+<pre>To list all composite node specs:
+
+    $ driver composite list
+
+To list only bound composite node specs:
+
+    $ driver composite list --only bound</pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
+
+
+#### show {#ffx_driver_composite_show}
+
+Show detailed information for a composite node spec
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver composite show query
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>To show a composite node spec:
+
+    $ driver composite show my_composite_spec
+    </pre>
+
+
+
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
 
 
 ### disable {#ffx_driver_disable}
