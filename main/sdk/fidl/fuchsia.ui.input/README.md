@@ -1947,6 +1947,15 @@ Type: <code>uint32</code>
             <td><p>Optional wake lease for power baton passing.</p>
 </td>
         </tr>
+        <tr id="TouchButtonsEvent.trace_flow_id">
+<td><h3 id="TouchButtonsEvent.trace_flow_id" class="add-link hide-from-toc">5</h3></td>
+            <td><code>trace_flow_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Optional trace flow ID to connect the event flow.</p>
+</td>
+        </tr>
 </table>
 
 ### TouchDeviceInfo  {#TouchDeviceInfo data-text="TouchDeviceInfo"}
