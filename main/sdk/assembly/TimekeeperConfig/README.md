@@ -76,6 +76,12 @@ This is a security sensitive protocol, and very few assemblies are expected to h
             <td>If set, timekeeper will use the capabilities related to power management.</td>
             <td></td>
         </tr>
+        <tr id="periodic_rtc_update">
+            <td><code>periodic_rtc_update</code></td>
+            <td><code><a class='link' href="../PeriodicRtcUpdate">PeriodicRtcUpdate</code></td>
+            <td>The interval at which the RTC is updated from the UTC clock,</td>
+            <td></td>
+        </tr>
         <tr id="min_utc_reference_to_backstop_diff_minutes">
             <td><code>min_utc_reference_to_backstop_diff_minutes</code></td>
             <td><code>uint64</code></td>
