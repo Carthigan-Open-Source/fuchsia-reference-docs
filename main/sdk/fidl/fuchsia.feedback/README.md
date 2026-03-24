@@ -536,6 +536,13 @@ device's power supply in rapid succession.</p>
 of its critical processes crashed.</p>
 </td>
         </tr>
+        <tr id="RebootReason.USER_HARD_RESET">
+<td><h3 id="RebootReason.USER_HARD_RESET" class="add-link hide-from-toc">USER_HARD_RESET</h3></td>
+            <td><code>28</code></td>
+            <td><p>The device rebooted because the user intentionally held the power button to hard reset it.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
         <tr id="RebootReason.USER_REQUEST">
 <td><h3 id="RebootReason.USER_REQUEST" class="add-link hide-from-toc">USER_REQUEST</h3></td>
             <td><code>9</code></td>
@@ -658,7 +665,7 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
 ### ShutdownAction [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ShutdownAction data-text="ShutdownAction"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=174)*
+*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=178)*
 <p>How a device last shutdown.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
