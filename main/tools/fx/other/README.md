@@ -25,6 +25,7 @@ Command | Description
 [arm-esr](../cmd/arm-esr.md) | decode ARM Exception Syndrome Register values
 [bisect-rustc](../cmd/bisect-rustc.md) | 
 [clippy](../cmd/clippy.md) | Runs a Rust helper script inside the fx environment under the lock
+[enable-ffx-usb](../cmd/enable-ffx-usb.md) | Enable support for ffx's USB protocol
 [extract-zbi](../cmd/extract-zbi.md) | 
 [fetch-cl-comments.py](../cmd/fetch-cl-comments.py.md) | 
 [fetch-cl-diff.py](../cmd/fetch-cl-diff.py.md) | 
