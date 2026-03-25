@@ -25,19 +25,20 @@ zx_status_t zx_interrupt_ack(zx_handle_t handle);
 
 ## Description
 
-`zx_interrupt_ack()` acknowledges an interrupt object, causing it to be eligible
-to trigger again (and delivering a packet to the port it is bound to).
+`zx_interrupt_ack()` acknowledges a port-bound interrupt object which was previously
+triggered, causing it to reset to the untriggered state and be eligible to trigger again,
+delivering a packet to the port it is bound to in the process.
 
-If the interrupt object is a physical interrupt, if it is a level interrupt and
-still asserted, or is an edge interrupt that has been asserted since it last
-triggered, the interrupt will trigger immediately, delivering a packet to the
-port it is bound to.
+If the interrupt object is a physical level-triggered interrupt which is still asserted, or
+is an edge or virtual interrupt that has been asserted since it was last triggered, the
+interrupt will immediately trigger again delivering a packet to the port it is bound to.
 
-Virtual interrupts behave as edge interrupts.
-
-This syscall only operates on interrupts bound to a port.  Interrupts
-being waited upon with [`zx_interrupt_wait()`] do not need to be re-armed with this
-call -- it happens automatically when [`zx_interrupt_wait()`] is called.
+This syscall only operates on interrupts bound to a port.  Interrupts being waited upon with
+[`zx_interrupt_wait()`] cannot be re-armed with this call -- it happens automatically when
+[`zx_interrupt_wait()`] is called again after a previous [`zx_interrupt_wait()`] operation
+has been satisfied.  Please see (here)[Interrupts#asynchronous-waiting-and-acknowledgement]
+for details on how to properly wait for and acknowledge interrupt events when using a
+port-bound interrupt object.
 
 ## Rights
 
@@ -62,6 +63,7 @@ of failure, a negative error value is returned.
 
 ## See also
 
+ - [Interrupts]
  - [`zx_handle_close()`]
  - [`zx_interrupt_bind()`]
  - [`zx_interrupt_create()`]
@@ -70,6 +72,8 @@ of failure, a negative error value is returned.
  - [`zx_interrupt_wait()`]
  - [`zx_port_wait()`]
 
+[Interrupts]: /docs/reference/kernel_objects/interrupts.md
+[Interrupts#asynchronous-waiting-and-acknowledgement]: /docs/reference/kernel_objects/interrupts.md#asynchronous-waiting-and-acknowledgement
 [`zx_handle_close()`]: handle_close.md
 [`zx_interrupt_bind()`]: interrupt_bind.md
 [`zx_interrupt_create()`]: interrupt_create.md

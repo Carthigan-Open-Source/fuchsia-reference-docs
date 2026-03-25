@@ -28,20 +28,29 @@ zx_status_t zx_interrupt_create(zx_handle_t src_obj,
 
 ## Description
 
-`zx_interrupt_create()` creates an interrupt object that represents a physical
-or virtual interrupt.
+`zx_interrupt_create()` creates an interrupt object that represents a
+(physical)[Interrupts#physical-interrupts] or (virtual)[Interrupts#virtual-interrupts]
+interrupt.  Users of Zircon interrupt objects are *strongly* encouraged to read the
+(Interrupt Object)[Interrupts] overview documentation to become familiar with the
+operational model for interrupt objects before making use of them in code.
 
-If *options* is `ZX_INTERRUPT_VIRTUAL`, *src_obj* and *src_num* are ignored and
-a virtual interrupt is returned.
+To create a physical interrupt, users must:
++ Pass a handle to a suitable resource for creating platform interrupts, or a handle to a
+  PCI object, via the *src_obj* parameter.
++ Pass the associated interrupt number via the *src_num* parameter.
 
-Otherwise *src_obj* must be a suitable resource for creating platform interrupts
-or a PCI object, and *src_num* is the associated interrupt number.  This restricts
-the creation of interrupts to the internals of the Driver Framework.
-Physical interrupts are obtained by drivers through various Driver Framework APIs.
+Requiring a platform resource or PCI object handle largely restricts the creation of
+interrupts to the internals of the [Driver Framework]. Physical interrupts are typically
+obtained by drivers through various [Driver Framework] APIs.
 
 Physical interrupts honor the options `ZX_INTERRUPT_MODE_EDGE_LOW`,
 `ZX_INTERRUPT_MODE_EDGE_HIGH`, `ZX_INTERRUPT_MODE_LEVEL_LOW`,
 `ZX_INTERRUPT_MODE_LEVEL_HIGH`, and `ZX_INTERRUPT_REMAP_IRQ`.
+
+To create a virtual interrupt, users may pass the `ZX_INTERRUPT_VIRTUAL` flag via the
+*options* parameter.  Virtual interrupts always behave as edge triggered interrupts, whose
+polarity does not need to be specified as they are triggered by software via a call to
+[`zx_interrupt_trigger()`] instead of a hardware signal.
 
 Both physical and virtual interrupts honor the option `ZX_INTERRUPT_TIMESTAMP_MONO`.
 An interrupt created with this option will return a monotonic timestamp from
@@ -53,13 +62,17 @@ The handles will have `ZX_RIGHT_INSPECT`, `ZX_RIGHT_DUPLICATE`, `ZX_RIGHT_TRANSF
 `ZX_RIGHT_WRITE` (required for [`zx_interrupt_ack()`]), `ZX_RIGHT_WAIT` (required for
 [`zx_interrupt_wait()`], and `ZX_RIGHT_SIGNAL` (required for [`zx_interrupt_trigger()`]).
 
-Interrupts are said to be "triggered" when the underlying physical interrupt occurs
-or when [`zx_interrupt_trigger()`] is called on a virtual interrupt.  A triggered interrupt,
-when bound to a port with [`zx_interrupt_bind()`], causes a packet to be delivered to the port.
+Interrupts are said to be "triggered" when the underlying physical interrupt occurs or when
+[`zx_interrupt_trigger()`] is called on a virtual interrupt.  A triggered interrupt, when
+bound to a port with [`zx_interrupt_bind()`], causes a packet to be delivered to the port.
+Alternatively, if the interrupt is not bound to a port, users may block a thread on an
+interrupt until it is triggered, using a call to [`zx_interrupt_wait()`].
 
-If not bound to a port, an interrupt object may be waited on with [`zx_interrupt_wait()`].
-
-Interrupts cannot be waited on with the `zx_object_wait_` family of calls.
+Receiving a notification that an interrupt has occurred, either from port packets or from
+calls to [`zx_interrupt_wait()`], and subsequently acknowledging the interrupt when
+processing is complete is a moderately complicated process which depends on a number of
+factors.  Please see (here)[Interrupts#waiting-for-and-acknowledging-interrupts] for
+details.
 
 ## Rights
 
@@ -87,6 +100,8 @@ In a future build this error will no longer occur.
 
 ## See also
 
+ - [Interrupts]
+ - [Driver Framework]
  - [`zx_handle_close()`]
  - [`zx_interrupt_ack()`]
  - [`zx_interrupt_bind()`]
@@ -94,6 +109,11 @@ In a future build this error will no longer occur.
  - [`zx_interrupt_wait()`]
  - [`zx_port_wait()`]
 
+[Interrupts]: /docs/reference/kernel_objects/interrupts.md
+[Interrupts#physical-interrupts]: /docs/reference/kernel_objects/interrupts.md#physical-interrupts
+[Interrupts#virtual-interrupts]: /docs/reference/kernel_objects/interrupts.md#virtual-interrupts
+[Interrupts#waiting-for-and-acknowledging-interrupts]: /docs/reference/kernel_objects/interrupts.md#waiting-for-and-acknowledging-interrupts
+[Driver Framework]: /docs/concepts/drivers/driver_framework.md
 [`zx_channel_write()`]: channel_write.md
 [`zx_handle_close()`]: handle_close.md
 [`zx_interrupt_ack()`]: interrupt_ack.md

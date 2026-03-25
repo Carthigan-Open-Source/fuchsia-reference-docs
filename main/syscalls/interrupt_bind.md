@@ -50,11 +50,12 @@ To unbind a previously bound port pass `ZX_INTERRUPT_UNBIND` in *options*. For u
 *port_handle* is required but the *key* is ignored. Unbinding the port removes previously
 queued packets to the port.
 
-Before another packet may be delivered, the bound interrupt must be re-armed using the
-[`zx_interrupt_ack()`] syscall.  This is (in almost all cases) best done after the interrupt
-packet has been fully processed.  Especially in the case of multiple threads reading
-packets from a port, if the processing thread re-arms the interrupt and it has triggered,
-a packet will immediately be delivered to a waiting thread.
+When a interrupt has been bound to a port, and an interrupt packet has been delivered to the
+port and read by the user, the interrupt will need to be acknowledged before another packet
+may be delivered. Port-bound interrupts are acknowledged with a call to the
+[`zx_interrupt_ack()`] syscall. Please see
+(here)[Interrupts#asynchronous-waiting-and-acknowledgement] for details of how to receive
+and acknowledge interrupts when using port-bound interrupt objects.
 
 Interrupt packets are delivered via a dedicated queue on ports and are higher priority
 than non-interrupt packets.
@@ -91,6 +92,7 @@ lacks `ZX_RIGHT_WRITE`
 
 ## See also
 
+ - [Interrupts]
  - [`zx_handle_close()`]
  - [`zx_interrupt_ack()`]
  - [`zx_interrupt_create()`]
@@ -99,6 +101,8 @@ lacks `ZX_RIGHT_WRITE`
  - [`zx_interrupt_wait()`]
  - [`zx_port_wait()`]
 
+[Interrupts]: /docs/reference/kernel_objects/interrupts.md
+[Interrupts#asynchronous-waiting-and-acknowledgement]: /docs/reference/kernel_objects/interrupts.md#asynchronous-waiting-and-acknowledgement
 [`zx_handle_close()`]: handle_close.md
 [`zx_interrupt_ack()`]: interrupt_ack.md
 [`zx_interrupt_create()`]: interrupt_create.md

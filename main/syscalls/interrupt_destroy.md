@@ -62,6 +62,7 @@ being waited for.
 
 ## See also
 
+ - [Interrupts]
  - [`zx_handle_close()`]
  - [`zx_interrupt_ack()`]
  - [`zx_interrupt_bind()`]
@@ -70,6 +71,7 @@ being waited for.
  - [`zx_interrupt_wait()`]
  - [`zx_port_wait()`]
 
+[Interrupts]: /docs/reference/kernel_objects/interrupts.md
 [`zx_handle_close()`]: handle_close.md
 [`zx_interrupt_ack()`]: interrupt_ack.md
 [`zx_interrupt_bind()`]: interrupt_bind.md

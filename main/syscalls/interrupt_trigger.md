@@ -37,6 +37,17 @@ to a port, or [`zx_interrupt_wait()`] to return if it is waiting on this interru
 the interrupt was created with the `ZX_INTERRUPT_TIMESTAMP_MONO` option, then this
 timestamp will be interpreted as a timestamp on `ZX_CLOCK_MONOTONIC`.
 
+`zx_interrupt_trigger()` is only valid when the underlying object is a virtual interrupt
+created explicitly using the `ZX_INTERRUPT_VIRTUAL` option, and may not be used to
+force-trigger a physical interrupt.
+
+Virtual interrupts also support a Zircon signal, `ZX_VIRTUAL_INTERRUPT_UNTRIGGERED`, which
+can be used along with the standard Zircon signal waiting mechanisms (*not*
+[`zx_interrupt_wait()`]) to inform the triggering driver of when the interrupt consumer has
+processed and acknowledged the interrupt trigger event.  Please see
+(here)[Interrupts#virtual-interrupts-and-the-untriggered-signal] for the details of how to
+use the `ZX_VIRTUAL_INTERRUPT_UNTRIGGERED` signal.
+
 ## Rights
 
 *handle* must be of type `ZX_OBJ_TYPE_INTERRUPT` and have `ZX_RIGHT_SIGNAL`.
@@ -62,6 +73,7 @@ of failure, a negative error value is returned.
 
 ## See also
 
+ - [Interrupts]
  - [`zx_handle_close()`]
  - [`zx_interrupt_ack()`]
  - [`zx_interrupt_bind()`]
@@ -70,6 +82,8 @@ of failure, a negative error value is returned.
  - [`zx_interrupt_wait()`]
  - [`zx_port_wait()`]
 
+[Interrupts]: /docs/reference/kernel_objects/interrupts.md
+[Interrupts#virtual-interrupts-and-the-untriggered-signal]: /docs/reference/kernel_objects/interrupts.md#virtual-interrupts-and-the-untriggered-signal
 [`zx_handle_close()`]: handle_close.md
 [`zx_interrupt_ack()`]: interrupt_ack.md
 [`zx_interrupt_bind()`]: interrupt_bind.md

@@ -25,14 +25,21 @@ zx_status_t zx_interrupt_wait(zx_handle_t handle, zx_time_t* out_timestamp);
 
 ## Description
 
-`zx_interrupt_wait()` is a blocking syscall that causes the caller to
-wait until an interrupt is triggered.  It can only be used on interrupt
-objects that have not been bound to a port with [`zx_interrupt_bind()`]
+`zx_interrupt_wait()` is a blocking syscall that causes the caller to wait until an
+interrupt is triggered.  It can only be used on interrupt objects that have not been bound
+to a port with [`zx_interrupt_bind()`].
 
-It also, before the waiting begins, will acknowledge the interrupt object,
-as if [`zx_interrupt_ack()`] were called on it.
+If a thread was notified of an interrupt becoming triggered by returning from a call to
+`zx_interrupt_wait()`, then the next call to `zx_interrupt_wait()` will also acknowledge
+the interrupt object, in addition to waiting for the next trigger event.  Please note that
+waiting on the interrupt object again is the _only_ way to acknowledge a non-port-bound
+interrupt object. [`zx_interrupt_ack()`] does not change the state of non-port bound
+interrupts.  Please see (here)[Interrupts#synchronous-waiting-and-acknowledgement]
+for details about how to properly wait for and acknowledge interrupts when using
+`zx_interrupt_wait()`.
 
-The wait may be aborted with [`zx_interrupt_destroy()`] or by closing the handle.
+The wait may be aborted with [`zx_interrupt_destroy()`] or by closing the final handle to
+the interrupt object.
 
 ## Rights
 
@@ -63,6 +70,7 @@ on it.
 
 ## See also
 
+ - [Interrupts]
  - [`zx_handle_close()`]
  - [`zx_interrupt_ack()`]
  - [`zx_interrupt_bind()`]
@@ -71,6 +79,8 @@ on it.
  - [`zx_interrupt_trigger()`]
  - [`zx_port_wait()`]
 
+[Interrupts]: /docs/reference/kernel_objects/interrupts.md
+[Interrupts#synchronous-waiting-and-acknowledgement]: /docs/reference/kernel_objects/interrupts.md#synchronous-waiting-and-acknowledgement
 [`zx_handle_close()`]: handle_close.md
 [`zx_interrupt_ack()`]: interrupt_ack.md
 [`zx_interrupt_bind()`]: interrupt_bind.md
