@@ -1788,7 +1788,7 @@ position represents the start of the second line.</p>
 ### TouchButton [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchButton data-text="TouchButton"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=211)*
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=214)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
@@ -1904,12 +1904,21 @@ Type: <code>uint32</code>
             <td><p>Optional wake lease for power baton passing.</p>
 </td>
         </tr>
+        <tr id="MediaButtonsEvent.trace_flow_id">
+<td><h3 id="MediaButtonsEvent.trace_flow_id" class="add-link hide-from-toc">9</h3></td>
+            <td><code>trace_flow_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Optional trace flow ID to connect the event flow.</p>
+</td>
+        </tr>
 </table>
 
 ### TouchButtonsEvent [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TouchButtonsEvent data-text="TouchButtonsEvent"}
 
 
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=239)*
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=242)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -1961,7 +1970,7 @@ Type: <code>uint32</code>
 ### TouchDeviceInfo  {#TouchDeviceInfo data-text="TouchDeviceInfo"}
 
 
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=204)*
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=207)*
 <p>Information about a device that issues touch event streams.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
@@ -2022,7 +2031,7 @@ Required.</p>
 </table>
 
 ### InputEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InputEvent data-text="InputEvent"}
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=193)*
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=196)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="InputEvent.pointer">
