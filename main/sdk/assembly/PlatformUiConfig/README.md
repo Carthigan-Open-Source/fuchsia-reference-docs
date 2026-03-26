@@ -88,6 +88,12 @@ Platform configuration options for the UI area.
             <td>Enables merging move only touch events in the input pipeline.</td>
             <td></td>
         </tr>
+        <tr id="enable_experimental_dso">
+            <td><code>enable_experimental_dso</code></td>
+            <td><code>bool</code></td>
+            <td>Enables experimental "clown car" configuration to cohost certain components in dso_runner (https://fxbug.dev/403545512)</td>
+            <td></td>
+        </tr>
         <tr id="enable_button_baton_passing">
             <td><code>enable_button_baton_passing</code></td>
             <td><code>bool</code></td>
