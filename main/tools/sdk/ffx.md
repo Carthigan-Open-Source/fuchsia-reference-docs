@@ -13776,7 +13776,7 @@ Generate a list of released versions between \[--from-success] and \[--to-failur
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product-bundle bisect --from-success <from-success> --to-failure <to-failure> [--slot <slot>] [--strategy <strategy>] [--out-dir <out-dir>] [--gen-dir <gen-dir>] [--script <script>] [--auth <auth>] name
+Usage:  ffx product-bundle bisect --from-success <from-success> --to-failure <to-failure> [--slot <slot>] [--strategy <strategy>] [--out-dir <out-dir>] [--gen-dir <gen-dir>] [--script <script>] [--v2] [--auth <auth>] name
 
 ```
 
@@ -13790,6 +13790,7 @@ __Options__ | &nbsp;
 | <nobr>--out-dir</nobr> | directory to write assembled images and other artifacts. Defaults to ~/<plan_directory>/out
 | <nobr>--gen-dir</nobr> | directory to write intermediate files. Defaults to ~/<plan_directory>/gen
 | <nobr>--script</nobr> | script to run for automated bisection.
+| <nobr>--v2</nobr> | opt-in flag to use the experimental v2 bisection engine.
 | <nobr>--auth</nobr> | authentication method to use.
 
 
@@ -13822,7 +13823,7 @@ done
 ffx target flash "$PB_PATH"
 if \[ $? -ne 0 ]; then
     echo "Failed to flash, skipping..."
-    exit 125 # Skip
+    exit 128 # Infrastructure failure
 fi
 
 # <this is where the test code goes>
@@ -13859,9 +13860,8 @@ __Notes__
 
   The script must exit with one of the following codes:
     0          : Pass (The bug is NOT present in this version)
-    1-124      : Fail (The bug IS present in this version)
-    125        : Skip (The PB was untestable, e.g. failed to flash)
-    128+       : Abort (A critical infrastructure failure occurred)
+    1-127      : Fail (The bug IS present in this version)
+    128+       : Infrastructure failure (A critical infrastructure failure occurred)
     </pre>
 
 
