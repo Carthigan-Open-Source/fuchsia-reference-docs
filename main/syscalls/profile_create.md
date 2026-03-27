@@ -40,6 +40,7 @@ fields of *profile* are shown below. *options* must be zero.
 #define ZX_PROFILE_INFO_FLAG_DEADLINE (1 << 2)
 #define ZX_PROFILE_INFO_FLAG_NO_INHERIT (1 << 3)
 #define ZX_PROFILE_INFO_FLAG_MEMORY_PRIORITY (1 << 4)
+#define ZX_PROFILE_INFO_FLAG_CRITICAL (1 << 5)
 
 typedef struct zx_profile_info {
   // A bitmask of ZX_PROFILE_INFO_FLAG_* values. Controls overall profile
@@ -77,6 +78,13 @@ additional fields are added in future.
 `scheduling discipline` for the profile, either "fair scheduling" (for
 `PRIORITY`) or "deadline scheduling" (for `DEADLINE`.  No more than one of these
 disciplines may be selected at the same time.
+
+`ZX_PROFILE_INFO_FLAG_CRITICAL` optionally modifies `ZX_PROFILE_INFO_FLAG_DEADLINE` to
+indicate the deadline represents a critical task that should be placed on a separate
+critical deadline run queue. Critical deadline profile waiters propagate the critical
+flag to the owner of the futex they block on.
+
+Valid only when `ZX_PROFILE_INFO_FLAG_DEADLINE` is present.
 
 `ZX_PROFILE_INFO_FLAG_MEMORY_PRIORITY` allows for creating a profile that can be applied to
 VMARs and is incompatible with any flags related scheduling. When selecting a memory
@@ -126,6 +134,7 @@ event of failure, a negative error value is returned.
   * *flags* specified the scheduling discipline as deadline, but the profile
             was also marked as "no inherit".
   * *flags* specified a scheduling discipline and a memory priority.
+  * *flags* specified the critical flag without specifying the deadline discipline.
   * *options* was not zero
   * *priority* was an invalid priority
 
