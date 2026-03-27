@@ -13776,7 +13776,7 @@ Generate a list of released versions between \[--from-success] and \[--to-failur
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product-bundle bisect --from-success <from-success> --to-failure <to-failure> [--slot <slot>] [--strategy <strategy>] [--out-dir <out-dir>] [--gen-dir <gen-dir>] [--script <script>] [--v2] [--auth <auth>] name
+Usage:  ffx product-bundle bisect --from-success <from-success> --to-failure <to-failure> [--slot <slot>] [--out-dir <out-dir>] [--gen-dir <gen-dir>] [--script <script>] [--auth <auth>] name
 
 ```
 
@@ -13786,11 +13786,9 @@ __Options__ | &nbsp;
 | <nobr>--from-success</nobr> | known-good version of the product bundle. The bisection search window begins here.
 | <nobr>--to-failure</nobr> | known-bad version of the product bundle. The bisection search window ends here.
 | <nobr>--slot</nobr> | slot to bisect over (a or r). Defaults to slot A.
-| <nobr>--strategy</nobr> | search strategy to use. Defaults to "AllDimensions", which bisects across all pb artifact types (platform, product, board...) simultaneously.
 | <nobr>--out-dir</nobr> | directory to write assembled images and other artifacts. Defaults to ~/<plan_directory>/out
 | <nobr>--gen-dir</nobr> | directory to write intermediate files. Defaults to ~/<plan_directory>/gen
 | <nobr>--script</nobr> | script to run for automated bisection.
-| <nobr>--v2</nobr> | opt-in flag to use the experimental v2 bisection engine.
 | <nobr>--auth</nobr> | authentication method to use.
 
 
