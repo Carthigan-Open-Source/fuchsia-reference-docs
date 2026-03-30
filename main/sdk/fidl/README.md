@@ -78,6 +78,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.bluetooth.test/index">fuchsia.bluetooth.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.boot.metadata/index">fuchsia.boot.metadata</a></td>
     <td></td>
 </tr>

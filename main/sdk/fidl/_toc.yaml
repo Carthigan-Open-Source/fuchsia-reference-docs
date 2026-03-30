@@ -59,6 +59,9 @@ toc:
   - title: fuchsia.bluetooth.sys
     path: /reference/fidl/fuchsia.bluetooth.sys
     version_added: "7"
+  - title: fuchsia.bluetooth.test
+    path: /reference/fidl/fuchsia.bluetooth.test
+    version_added: "HEAD"
   - title: fuchsia.boot.metadata
     path: /reference/fidl/fuchsia.boot.metadata
     version_added: "HEAD"
