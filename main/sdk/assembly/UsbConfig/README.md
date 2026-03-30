@@ -10,4 +10,10 @@ Platform configuration options for usb.
             <td>Set this if the platform has a USB peripheral device that needs to be configured.</td>
             <td></td>
         </tr>
+        <tr id="enable_policy">
+            <td><code>enable_policy</code></td>
+            <td><code>bool</code></td>
+            <td>Set this to `true` to enable the USB policy and health services.</td>
+            <td></td>
+        </tr>
 </table>
