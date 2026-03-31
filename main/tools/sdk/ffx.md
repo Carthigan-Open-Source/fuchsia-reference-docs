@@ -19365,7 +19365,7 @@ Trigger the system updater manually
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target update force-install [--reboot <reboot>] [--product-bundle] [--product-bundle-port <product-bundle-port>] [--product-bundle-path <product-bundle-path>] [--packageless] [update_url]
+Usage:  ffx target update force-install [--reboot <reboot>] [--product-bundle] [--product-bundle-port <product-bundle-port>] update_pkg_url [product_bundle_path]
 
 ```
 
@@ -19375,8 +19375,6 @@ __Options__ | &nbsp;
 | <nobr>--reboot</nobr> | automatically trigger a reboot into the new system
 | <nobr>--product-bundle</nobr> | use the product bundle to use as the source of the update.
 | <nobr>--product-bundle-port</nobr> | port to start the OTA repo server on when using --product_bundle. This is configured by `repository.ota_port` and defaults to 0, which indicates a random unassigned port.
-| <nobr>--product-bundle-path</nobr> | optionally specify the product bundle to use as the source of the update, implies `--product-bundle`. The default is to use the product bundle configured with `product.path`.
-| <nobr>--packageless</nobr> | use a default packageless update url if no update_url is provided
 
 
 
