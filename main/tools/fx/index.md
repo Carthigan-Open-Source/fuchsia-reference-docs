@@ -165,6 +165,7 @@ Command | Category | Description
 [fetch-cl-comments.py](cmd/fetch-cl-comments.py.md) | [Other](other/README.md) | 
 [fetch-cl-diff](cmd/fetch-cl-diff.md) | [Code review](code_review/README.md) | Fetches the git diff for a changelist.
 [fetch-cl-diff.py](cmd/fetch-cl-diff.py.md) | [Other](other/README.md) | 
+[fetch-cq-failures](cmd/fetch-cq-failures.md) | [Code review](code_review/README.md) | Fetches CQ/Tryjob failures for the current HEAD commit or a given CL URL.
 [ffx](cmd/ffx.md) | [Other](other/README.md) | execute ffx - developer tools for fuchsia devices.
 [fidlcat](cmd/fidlcat.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Deprecated, please use "ffx debug fidl"
 [fidldoc](cmd/fidldoc.md) | [Documentation](documentation/README.md) | generate documentation for FIDL

@@ -3,3 +3,5 @@ toc:
   path: /reference/tools/fx/cmd/fetch-cl-comments.md
 - title: "fetch-cl-diff"
   path: /reference/tools/fx/cmd/fetch-cl-diff.md
+- title: "fetch-cq-failures"
+  path: /reference/tools/fx/cmd/fetch-cq-failures.md
