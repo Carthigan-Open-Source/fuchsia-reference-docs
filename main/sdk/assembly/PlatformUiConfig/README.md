@@ -70,18 +70,6 @@ Platform configuration options for the UI area.
             <td>Whether UI should be enabled on the product.</td>
             <td></td>
         </tr>
-        <tr id="enable_touch_baton_passing">
-            <td><code>enable_touch_baton_passing</code></td>
-            <td><code>bool</code></td>
-            <td></td>
-            <td></td>
-        </tr>
-        <tr id="enable_mouse_baton_passing">
-            <td><code>enable_mouse_baton_passing</code></td>
-            <td><code>bool</code></td>
-            <td></td>
-            <td></td>
-        </tr>
         <tr id="enable_merge_touch_events">
             <td><code>enable_merge_touch_events</code></td>
             <td><code>bool</code></td>
@@ -92,12 +80,6 @@ Platform configuration options for the UI area.
             <td><code>enable_experimental_dso</code></td>
             <td><code>bool</code></td>
             <td>Enables experimental "clown car" configuration to cohost certain components in dso_runner (https://fxbug.dev/403545512)</td>
-            <td></td>
-        </tr>
-        <tr id="enable_button_baton_passing">
-            <td><code>enable_button_baton_passing</code></td>
-            <td><code>bool</code></td>
-            <td>Enables baton passing in different input drivers.</td>
             <td></td>
         </tr>
         <tr id="display_rotation">
