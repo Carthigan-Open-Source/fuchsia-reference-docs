@@ -6143,6 +6143,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [intentional-disconnect](#ffx_monitor_intentional-disconnect) | Notify monitor of an intentional disconnect
 | [start](#ffx_monitor_start) | Start the monitor server
 | [status](#ffx_monitor_status) | Check the statuses
 | [stop](#ffx_monitor_stop) | Stop the monitor server
@@ -6152,6 +6153,30 @@ __Examples__
 
 
 <pre>ffx monitor start</pre>
+
+
+
+
+
+
+
+### intentional-disconnect {#ffx_monitor_intentional-disconnect}
+
+Notify monitor of an intentional disconnect
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx monitor intentional-disconnect --nodename <nodename>
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--nodename</nobr> | specify the device nodename
+
+
+
 
 
 
