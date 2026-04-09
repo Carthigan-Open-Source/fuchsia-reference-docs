@@ -1265,6 +1265,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [get](#ffx_bluetooth_controller_local-name_get) | Get the active Bluetooth controller's local name.
 | [set](#ffx_bluetooth_controller_local-name_set) | Set the active Bluetooth controller's local name.
 
 
@@ -1272,6 +1273,34 @@ __Examples__
 
 
 <pre>ffx bluetooth controller local-name</pre>
+
+
+
+
+
+
+
+##### get {#ffx_bluetooth_controller_local-name_get}
+
+Get the active Bluetooth controller's local name.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth controller local-name get
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>ffx bluetooth controller local-name get <name></pre>
 
 
 
