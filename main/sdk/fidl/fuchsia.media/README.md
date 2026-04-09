@@ -4810,37 +4810,36 @@ playback rate.</p>
             <td>
                 <code>int64</code>
             </td>
-            <td><p>A value from the subject timeline that correlates to reference_time.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
-            <td>0</td>
+            <td>No default</td>
         </tr>
         <tr id="TimelineFunction.reference_time">
             <td><code>reference_time</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td><p>A value from the reference timeline that correlates to subject_time.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
-            <td>0</td>
+            <td>No default</td>
         </tr>
         <tr id="TimelineFunction.subject_delta">
             <td><code>subject_delta</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>The change in the subject timeline corresponding to reference_delta.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
-            <td>0</td>
+            <td>No default</td>
         </tr>
         <tr id="TimelineFunction.reference_delta">
             <td><code>reference_delta</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>The change in the reference timeline corresponding to subject_delta.
-Cannot be zero.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
-            <td>1</td>
+            <td>No default</td>
         </tr>
 </table>
 
