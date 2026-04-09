@@ -88,6 +88,12 @@ optional arguments:
 
   -q, --quiet              Tell Ninja and Bazel to be quiet.
 
+  --no-status              Suppress dynamic terminal output. Use this for
+                           non-interactive shells. Set automatically if an
+                           agentic runtime is detected by ANTIGRAVITY_AGENT,
+                           ANTIGRAVITY_EDITOR_APP_ROOT, or GEMINI_CLI.
+                           Currently only affects the Ninja build system.
+
   --skip-auth-check        Bypass pre-flight build service authentication
                            checks.
 
