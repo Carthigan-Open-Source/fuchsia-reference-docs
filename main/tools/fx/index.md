@@ -161,10 +161,6 @@ Command | Category | Description
 [extract-pprof](cmd/extract-pprof.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Extract pprof data from inspect.json
 [extract-zbi](cmd/extract-zbi.md) | [Other](other/README.md) | 
 [fastboot](cmd/fastboot.md) | [Device management](device_management/README.md) | interact directly with a device's bootloader via the fastboot protocol
-[fetch-cl-comments](cmd/fetch-cl-comments.md) | [Code review](code_review/README.md) | Fetches unresolved code review comments for the current HEAD commit.
-[fetch-cl-comments.py](cmd/fetch-cl-comments.py.md) | [Other](other/README.md) | 
-[fetch-cl-diff](cmd/fetch-cl-diff.md) | [Code review](code_review/README.md) | Fetches the git diff for a changelist.
-[fetch-cl-diff.py](cmd/fetch-cl-diff.py.md) | [Other](other/README.md) | 
 [fetch-cq-failures](cmd/fetch-cq-failures.md) | [Code review](code_review/README.md) | Fetches CQ/Tryjob failures for the current HEAD commit or a given CL URL.
 [ffx](cmd/ffx.md) | [Other](other/README.md) | execute ffx - developer tools for fuchsia devices.
 [fidlcat](cmd/fidlcat.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Deprecated, please use "ffx debug fidl"
