@@ -10,10 +10,12 @@
 
 ## Channel {#Channel}
 *Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=23)*
+<p>FDomain operations on Channels.</p>
 
 
 ### CreateChannel {#Channel.CreateChannel}
 
+<p>Create a new channel in this FDomain and return both its ends.</p>
 
 
 
@@ -44,6 +46,7 @@
 
 ### OnChannelStreamingData {#Channel.OnChannelStreamingData}
 
+<p>Data read asynchronously from a channel.</p>
 
 
 
@@ -68,6 +71,11 @@
 
 ### ReadChannel {#Channel.ReadChannel}
 
+<p>Read a message from a channel. This method will fail if the channel is currently being read
+using the streaming read functions.</p>
+<p>Note that this method is not like zx_channel_read in that it will not
+return <code>SHOULD_WAIT</code> but will instead delay returning until there is data
+to return.</p>
 
 
 
@@ -98,6 +106,9 @@
 
 ### ReadChannelStreamingStart {#Channel.ReadChannelStreamingStart}
 
+<p>Starts reading from the given channel. Data is returned via the <code>ChannelStreamingData</code> event.
+That event will occur repeatedly until <code>ReadChannelStreamingStop</code> is called for the same handle
+or the event indicates the handle is closed.</p>
 
 
 
@@ -128,6 +139,7 @@
 
 ### ReadChannelStreamingStop {#Channel.ReadChannelStreamingStop}
 
+<p>Stop asynchronous reading from the given channel.</p>
 
 
 
@@ -158,6 +170,7 @@
 
 ### WriteChannel {#Channel.WriteChannel}
 
+<p>Write to a channel. Handles are always consumed.</p>
 
 
 
@@ -200,10 +213,12 @@
 
 ## Event {#Event}
 *Defined in [fuchsia.fdomain/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/event.fidl;l=8)*
+<p>FDomain operations on Events.</p>
 
 
 ### CreateEvent {#Event.CreateEvent}
 
+<p>Create a new event in this FDomain and return it.</p>
 
 
 
@@ -234,10 +249,12 @@
 
 ## EventPair {#EventPair}
 *Defined in [fuchsia.fdomain/event_pair.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/event_pair.fidl;l=8)*
+<p>FDomain operations on EventPairs.</p>
 
 
 ### CreateEventPair {#EventPair.CreateEventPair}
 
+<p>Create a new event pair in this FDomain and return both its ends.</p>
 
 
 
@@ -268,10 +285,14 @@
 
 ## FDomain {#FDomain}
 *Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=129)*
+<p>The FDomain control protocol.</p>
+<p>This protocol is designed to be used over a network or other non-channel
+transport.</p>
 
 
 ### Close {#FDomain.Close}
 
+<p>Close one or more handles.</p>
 
 
 
@@ -302,6 +323,7 @@
 
 ### CreateChannel {#FDomain.CreateChannel}
 
+<p>Create a new channel in this FDomain and return both its ends.</p>
 
 
 
@@ -332,6 +354,7 @@
 
 ### CreateEvent {#FDomain.CreateEvent}
 
+<p>Create a new event in this FDomain and return it.</p>
 
 
 
@@ -362,6 +385,7 @@
 
 ### CreateEventPair {#FDomain.CreateEventPair}
 
+<p>Create a new event pair in this FDomain and return both its ends.</p>
 
 
 
@@ -392,6 +416,7 @@
 
 ### CreateSocket {#FDomain.CreateSocket}
 
+<p>Create a new socket in this FDomain and return both its ends.</p>
 
 
 
@@ -428,6 +453,7 @@
 
 ### Duplicate {#FDomain.Duplicate}
 
+<p>Duplicate a handle.</p>
 
 
 
@@ -470,6 +496,7 @@
 
 ### GetKoid {#FDomain.GetKoid}
 
+<p>Return the kernel object ID (koid) of the handle.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 
 
@@ -501,6 +528,8 @@
 
 ### GetNamespace {#FDomain.GetNamespace}
 
+<p>Adds a new channel handle to this namespace which points to a
+fuchsia.io.Directory. Can be used to &quot;bootstrap&quot; the FDomain.</p>
 
 
 
@@ -531,6 +560,7 @@
 
 ### OnChannelStreamingData {#FDomain.OnChannelStreamingData}
 
+<p>Data read asynchronously from a channel.</p>
 
 
 
@@ -555,6 +585,7 @@
 
 ### OnSocketStreamingData {#FDomain.OnSocketStreamingData}
 
+<p>Data read asynchronously from a socket.</p>
 
 
 
@@ -579,6 +610,11 @@
 
 ### ReadChannel {#FDomain.ReadChannel}
 
+<p>Read a message from a channel. This method will fail if the channel is currently being read
+using the streaming read functions.</p>
+<p>Note that this method is not like zx_channel_read in that it will not
+return <code>SHOULD_WAIT</code> but will instead delay returning until there is data
+to return.</p>
 
 
 
@@ -609,6 +645,9 @@
 
 ### ReadChannelStreamingStart {#FDomain.ReadChannelStreamingStart}
 
+<p>Starts reading from the given channel. Data is returned via the <code>ChannelStreamingData</code> event.
+That event will occur repeatedly until <code>ReadChannelStreamingStop</code> is called for the same handle
+or the event indicates the handle is closed.</p>
 
 
 
@@ -639,6 +678,7 @@
 
 ### ReadChannelStreamingStop {#FDomain.ReadChannelStreamingStop}
 
+<p>Stop asynchronous reading from the given channel.</p>
 
 
 
@@ -669,6 +709,8 @@
 
 ### ReadSocket {#FDomain.ReadSocket}
 
+<p>Read data from a socket. This method will fail if the socket is currently being read
+asynchronously.</p>
 
 
 
@@ -705,6 +747,9 @@
 
 ### ReadSocketStreamingStart {#FDomain.ReadSocketStreamingStart}
 
+<p>Starts reading from the given socket. Data is returned via the <code>SocketStreamingData</code> event. That
+event will occur repeatedly until <code>ReadSocketStreamingStop</code> is called for the same handle or the
+event indicates the handle is closed.</p>
 
 
 
@@ -735,6 +780,7 @@
 
 ### ReadSocketStreamingStop {#FDomain.ReadSocketStreamingStop}
 
+<p>Stop asynchronous reading from the given socket.</p>
 
 
 
@@ -765,6 +811,8 @@
 
 ### Replace {#FDomain.Replace}
 
+<p>Close a handle and replace it with a new one with possibly different
+rights.</p>
 
 
 
@@ -807,6 +855,7 @@
 
 ### SetSocketDisposition {#FDomain.SetSocketDisposition}
 
+<p>Set the disposition of a given socket.</p>
 
 
 
@@ -849,6 +898,7 @@
 
 ### Signal {#FDomain.Signal}
 
+<p>Set or clear signals on a handle.</p>
 
 
 
@@ -891,6 +941,7 @@
 
 ### SignalPeer {#FDomain.SignalPeer}
 
+<p>Set or clear signals on a handle's peer.</p>
 
 
 
@@ -933,6 +984,8 @@
 
 ### WaitForSignals {#FDomain.WaitForSignals}
 
+<p>Wait for signals from the given handle. Reply will be returned when one
+of the given signals is asserted.</p>
 
 
 
@@ -969,6 +1022,7 @@
 
 ### WriteChannel {#FDomain.WriteChannel}
 
+<p>Write to a channel. Handles are always consumed.</p>
 
 
 
@@ -1011,6 +1065,11 @@
 
 ### WriteSocket {#FDomain.WriteSocket}
 
+<p>Write to a socket. This will attempt to write all the data passed, and
+will block and retry whenever it is safe (e.g. it should never return
+SHOULD_WAIT). The <code>WriteSocketError</code> contains a <code>wrote</code> parameter to
+indicate if some bytes were written successfully before the failure
+occurred.</p>
 
 
 
@@ -1047,10 +1106,12 @@
 
 ## Socket {#Socket}
 *Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=33)*
+<p>FDomain operations on sockets</p>
 
 
 ### CreateSocket {#Socket.CreateSocket}
 
+<p>Create a new socket in this FDomain and return both its ends.</p>
 
 
 
@@ -1087,6 +1148,7 @@
 
 ### OnSocketStreamingData {#Socket.OnSocketStreamingData}
 
+<p>Data read asynchronously from a socket.</p>
 
 
 
@@ -1111,6 +1173,8 @@
 
 ### ReadSocket {#Socket.ReadSocket}
 
+<p>Read data from a socket. This method will fail if the socket is currently being read
+asynchronously.</p>
 
 
 
@@ -1147,6 +1211,9 @@
 
 ### ReadSocketStreamingStart {#Socket.ReadSocketStreamingStart}
 
+<p>Starts reading from the given socket. Data is returned via the <code>SocketStreamingData</code> event. That
+event will occur repeatedly until <code>ReadSocketStreamingStop</code> is called for the same handle or the
+event indicates the handle is closed.</p>
 
 
 
@@ -1177,6 +1244,7 @@
 
 ### ReadSocketStreamingStop {#Socket.ReadSocketStreamingStop}
 
+<p>Stop asynchronous reading from the given socket.</p>
 
 
 
@@ -1207,6 +1275,7 @@
 
 ### SetSocketDisposition {#Socket.SetSocketDisposition}
 
+<p>Set the disposition of a given socket.</p>
 
 
 
@@ -1249,6 +1318,11 @@
 
 ### WriteSocket {#Socket.WriteSocket}
 
+<p>Write to a socket. This will attempt to write all the data passed, and
+will block and retry whenever it is safe (e.g. it should never return
+SHOULD_WAIT). The <code>WriteSocketError</code> contains a <code>wrote</code> parameter to
+indicate if some bytes were written successfully before the failure
+occurred.</p>
 
 
 
@@ -1288,6 +1362,7 @@
 
 ### AioStopped  {#AioStopped data-text="AioStopped"}
 *Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=32)*
+<p>A return value indicating asynchronous IO has stopped, optionally with an error.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1318,6 +1393,7 @@
 
 ### ChannelMessage  {#ChannelMessage data-text="ChannelMessage"}
 *Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=16)*
+<p>Message received through a channel.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1436,6 +1512,8 @@
 
 ### HandleDisposition  {#HandleDisposition data-text="HandleDisposition"}
 *Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=119)*
+<p>A handle disposition. Contains a handle to be written to a channel, as well
+as an operation to perform before writing.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1459,6 +1537,8 @@
 
 ### HandleId  {#HandleId data-text="HandleId"}
 *Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=11)*
+<p>A handle ID. This is the same size as an actual Zircon handle, and refers to
+one conceptually, but internally it is not actually a Zircon handle number.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1474,6 +1554,9 @@
 
 ### HandleInfo  {#HandleInfo data-text="HandleInfo"}
 *Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=25)*
+<p>A handle, and the rights that handle is known to possess. This is meant to be
+a direct analogue to <code>zx_handle_info_t</code> as described in
+https://fuchsia.dev/reference/syscalls/channel_read_etc</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1505,6 +1588,9 @@
 
 ### NewHandleId  {#NewHandleId data-text="NewHandleId"}
 *Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=18)*
+<p>A new handle ID. The ID should be a handle ID that has not been used before
+in this session. The call this is passed to will presumably make a handle at
+this ID, and it can be used as a <code>HandleId</code> in subsequent calls.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1551,7 +1637,9 @@
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td><p>Indicates this <code>NewHandleId</code> did not collide before the method was called,
+but we passed the same <code>NewHandleId</code> to the method twice.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1593,6 +1681,7 @@
 
 ### SocketData  {#SocketData data-text="SocketData"}
 *Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=26)*
+<p>Data resulting from reading a socket.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1686,6 +1775,7 @@
 
 ### WriteSocketError  {#WriteSocketError data-text="WriteSocketError"}
 *Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=7)*
+<p>Result from a socket write operation.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1742,6 +1832,7 @@
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=13)*
+<p>Socket disposition.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1766,6 +1857,7 @@ Type: <code>uint32</code>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.fdomain/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/socket.fidl;l=20)*
+<p>Socket type.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1967,7 +2059,8 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
-            <td></td>
+            <td><p>An error produced by interacting with the handle itself.</p>
+</td>
         </tr>
         <tr id="Error.bad_handle_id">
 <td><h3 id="Error.bad_handle_id" class="add-link hide-from-toc">2</h3></td>
@@ -1975,7 +2068,8 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#BadHandleId'>BadHandleId</a></code>
             </td>
-            <td></td>
+            <td><p>An invalid handle ID was given.</p>
+</td>
         </tr>
         <tr id="Error.new_handle_id_out_of_range">
 <td><h3 id="Error.new_handle_id_out_of_range" class="add-link hide-from-toc">3</h3></td>
@@ -1983,7 +2077,9 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#NewHandleIdOutOfRange'>NewHandleIdOutOfRange</a></code>
             </td>
-            <td></td>
+            <td><p>We passed a <code>NewHandleId</code> that contained an ID with a 1 in the most
+significant bit.</p>
+</td>
         </tr>
         <tr id="Error.new_handle_id_reused">
 <td><h3 id="Error.new_handle_id_reused" class="add-link hide-from-toc">4</h3></td>
@@ -1991,7 +2087,8 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#NewHandleIdReused'>NewHandleIdReused</a></code>
             </td>
-            <td></td>
+            <td><p>We passed a <code>NewHandleId</code> that collides with an already-allocated handle.</p>
+</td>
         </tr>
         <tr id="Error.wrong_handle_type">
 <td><h3 id="Error.wrong_handle_type" class="add-link hide-from-toc">5</h3></td>
@@ -1999,7 +2096,8 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#WrongHandleType'>WrongHandleType</a></code>
             </td>
-            <td></td>
+            <td><p>The handle used is not of the right type for the operation requested.</p>
+</td>
         </tr>
         <tr id="Error.streaming_read_in_progress">
 <td><h3 id="Error.streaming_read_in_progress" class="add-link hide-from-toc">6</h3></td>
@@ -2007,7 +2105,10 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#StreamingReadInProgress'>StreamingReadInProgress</a></code>
             </td>
-            <td></td>
+            <td><p>Occurs when we try to start streaming reading twice on the same handle,
+or try to directly read from a handle which we are already
+streaming reading from.</p>
+</td>
         </tr>
         <tr id="Error.no_read_in_progress">
 <td><h3 id="Error.no_read_in_progress" class="add-link hide-from-toc">7</h3></td>
@@ -2015,7 +2116,9 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#NoReadInProgress'>NoReadInProgress</a></code>
             </td>
-            <td></td>
+            <td><p>We tried to stop streaming reading on a handle we weren't streaming reads
+from to begin with.</p>
+</td>
         </tr>
         <tr id="Error.wrote_to_self">
 <td><h3 id="Error.wrote_to_self" class="add-link hide-from-toc">8</h3></td>
@@ -2023,7 +2126,8 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#WroteToSelf'>WroteToSelf</a></code>
             </td>
-            <td></td>
+            <td><p>We tried to write a channel into itself.</p>
+</td>
         </tr>
         <tr id="Error.closed_during_read">
 <td><h3 id="Error.closed_during_read" class="add-link hide-from-toc">9</h3></td>
@@ -2031,7 +2135,9 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#ClosedDuringRead'>ClosedDuringRead</a></code>
             </td>
-            <td></td>
+            <td><p>We received a request to close or transfer a handle while we were waiting
+to read from it.</p>
+</td>
         </tr>
         <tr id="Error.signals_unknown">
 <td><h3 id="Error.signals_unknown" class="add-link hide-from-toc">10</h3></td>
@@ -2039,7 +2145,11 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#SignalsUnknown'>SignalsUnknown</a></code>
             </td>
-            <td></td>
+            <td><p>The flexible features of this protocol allowed the client to send us
+signals that we didn't actually understand, and we couldn't proceed
+safely without knowing what they were. The signals field should contain
+only the signals that weren't understood.</p>
+</td>
         </tr>
         <tr id="Error.rights_unknown">
 <td><h3 id="Error.rights_unknown" class="add-link hide-from-toc">11</h3></td>
@@ -2047,7 +2157,11 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#RightsUnknown'>RightsUnknown</a></code>
             </td>
-            <td></td>
+            <td><p>The flexible features of this protocol allowed the client to send us
+rights that we didn't actually understand, and we couldn't proceed safely
+without knowing what they were. The rights field should contain only the
+rights that weren't understood.</p>
+</td>
         </tr>
         <tr id="Error.socket_disposition_unknown">
 <td><h3 id="Error.socket_disposition_unknown" class="add-link hide-from-toc">12</h3></td>
@@ -2055,7 +2169,8 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#SocketDispositionUnknown'>SocketDispositionUnknown</a></code>
             </td>
-            <td></td>
+            <td><p>The client used a socket disposition that the FDomain did not recognize.</p>
+</td>
         </tr>
         <tr id="Error.socket_type_unknown">
 <td><h3 id="Error.socket_type_unknown" class="add-link hide-from-toc">13</h3></td>
@@ -2063,7 +2178,8 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#SocketTypeUnknown'>SocketTypeUnknown</a></code>
             </td>
-            <td></td>
+            <td><p>The client used a socket type that the FDomain did not recognize.</p>
+</td>
         </tr>
 </table>
 
@@ -2369,6 +2485,8 @@ Type: <code>uint32</code>
 
 ### HandleOp [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#HandleOp data-text="HandleOp"}
 *Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=112)*
+<p>A handle, paired with an operation to perform on that handle (move or
+duplicate).</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="HandleOp.move">
@@ -2615,6 +2733,7 @@ Type: <code>uint32</code>
 
 ### WriteChannelError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WriteChannelError data-text="WriteChannelError"}
 *Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=10)*
+<p>Result from a channel write operation.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="WriteChannelError.error">
