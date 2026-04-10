@@ -4,12 +4,6 @@ Platform configuration options for storage support.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="storage_host_enabled">
-            <td><code>storage_host_enabled</code></td>
-            <td><code>bool</code></td>
-            <td>Enables storage-host.  See RFC (https://fxrev.dev/1077832) for details.</td>
-            <td></td>
-        </tr>
         <tr id="starnix_volume">
             <td><code>starnix_volume</code></td>
             <td><code><a class='link' href="../StarnixVolumeConfig">StarnixVolumeConfig</code></td>
