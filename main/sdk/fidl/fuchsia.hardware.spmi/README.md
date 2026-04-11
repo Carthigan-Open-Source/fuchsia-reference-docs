@@ -121,86 +121,6 @@ is returned.</p>
         </tr>
 </table>
 
-### ExtendedRegisterReadLong {#Device.ExtendedRegisterReadLong}
-
-<p>Issue Extended Register Read Long SPMI commands to the SPMI device.
-Used to read from a 16 bit SPMI register space.
-When successful, it returns <code>size_bytes</code> in <code>data</code> read contiguously starting from
-<code>address</code> in the device.</p>
-
-
-
-#### Request {#Device.ExtendedRegisterReadLong_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>address</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>size_bytes</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Device.ExtendedRegisterReadLong_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#Device_ExtendedRegisterReadLong_Result'>Device_ExtendedRegisterReadLong_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### ExtendedRegisterWriteLong {#Device.ExtendedRegisterWriteLong}
-
-<p>Issue Extended Register Write Long SPMI commands to the SPMI device.
-Used to write to a 16 bit SPMI register space.
-When this command is successful, <code>data</code> will be written contiguously starting from
-<code>address</code> in the device.</p>
-
-
-
-#### Request {#Device.ExtendedRegisterWriteLong_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>address</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Device.ExtendedRegisterWriteLong_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#Device_ExtendedRegisterWriteLong_Result'>Device_ExtendedRegisterWriteLong_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### GetProperties {#Device.GetProperties}
 
 <p>Get the properties of the SPMI device.</p>
@@ -220,6 +140,86 @@ When this command is successful, <code>data</code> will be written contiguously 
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Device_GetProperties_Result'>Device_GetProperties_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### RegisterRead {#Device.RegisterRead}
+
+<p>Issue register read commands to the SPMI device.
+The implementation may choose which SPMI variation (e.g. extended, long) to use.
+When successful, it returns <code>size_bytes</code> in <code>data</code> read contiguously starting from
+<code>address</code> in the device.</p>
+
+
+
+#### Request {#Device.RegisterRead_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>address</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>size_bytes</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Device.RegisterRead_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_RegisterRead_Result'>Device_RegisterRead_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### RegisterWrite {#Device.RegisterWrite}
+
+<p>Issue register write commands to the SPMI device.
+The implementation may choose which SPMI variation (e.g. extended, long) to use.
+When this command is successful, <code>data</code> will be written contiguously starting from
+<code>address</code> in the device.</p>
+
+
+
+#### Request {#Device.RegisterWrite_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>address</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Device.RegisterWrite_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_RegisterWrite_Result'>Device_RegisterWrite_Result</a></code>
             </td>
         </tr>
 </table>
@@ -296,12 +296,12 @@ Framework before it drops <code>wake_lease</code> to prevent suspension.</p>
 
 &lt;EMPTY&gt;
 
-### Device_ExtendedRegisterReadLong_Response  {#Device_ExtendedRegisterReadLong_Response data-text="Device_ExtendedRegisterReadLong_Response"}
+### Device_RegisterRead_Response  {#Device_RegisterRead_Response data-text="Device_RegisterRead_Response"}
 *Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=59)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Device_ExtendedRegisterReadLong_Response.data">
+        <tr id="Device_RegisterRead_Response.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -311,7 +311,7 @@ Framework before it drops <code>wake_lease</code> to prevent suspension.</p>
         </tr>
 </table>
 
-### Device_ExtendedRegisterWriteLong_Response  {#Device_ExtendedRegisterWriteLong_Response data-text="Device_ExtendedRegisterWriteLong_Response"}
+### Device_RegisterWrite_Response  {#Device_RegisterWrite_Response data-text="Device_RegisterWrite_Response"}
 *Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=70)*
 
 &lt;EMPTY&gt;
@@ -649,66 +649,6 @@ If included, this string must be non-empty.</p>
         </tr>
 </table>
 
-### Device_ExtendedRegisterReadLong_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_ExtendedRegisterReadLong_Result data-text="Device_ExtendedRegisterReadLong_Result"}
-*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=59)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Device_ExtendedRegisterReadLong_Result.response">
-<td><h3 id="Device_ExtendedRegisterReadLong_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Device_ExtendedRegisterReadLong_Response'>Device_ExtendedRegisterReadLong_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Device_ExtendedRegisterReadLong_Result.err">
-<td><h3 id="Device_ExtendedRegisterReadLong_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#DriverError'>DriverError</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Device_ExtendedRegisterReadLong_Result.framework_err">
-<td><h3 id="Device_ExtendedRegisterReadLong_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>framework_err</code></td>
-            <td>
-                <code>internal</code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### Device_ExtendedRegisterWriteLong_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_ExtendedRegisterWriteLong_Result data-text="Device_ExtendedRegisterWriteLong_Result"}
-*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=70)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Device_ExtendedRegisterWriteLong_Result.response">
-<td><h3 id="Device_ExtendedRegisterWriteLong_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Device_ExtendedRegisterWriteLong_Response'>Device_ExtendedRegisterWriteLong_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Device_ExtendedRegisterWriteLong_Result.err">
-<td><h3 id="Device_ExtendedRegisterWriteLong_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#DriverError'>DriverError</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Device_ExtendedRegisterWriteLong_Result.framework_err">
-<td><h3 id="Device_ExtendedRegisterWriteLong_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>framework_err</code></td>
-            <td>
-                <code>internal</code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### Device_GetProperties_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetProperties_Result data-text="Device_GetProperties_Result"}
 *Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=73)*
 <table>
@@ -723,6 +663,66 @@ If included, this string must be non-empty.</p>
         </tr>
         <tr id="Device_GetProperties_Result.framework_err">
 <td><h3 id="Device_GetProperties_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Device_RegisterRead_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_RegisterRead_Result data-text="Device_RegisterRead_Result"}
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=59)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_RegisterRead_Result.response">
+<td><h3 id="Device_RegisterRead_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_RegisterRead_Response'>Device_RegisterRead_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_RegisterRead_Result.err">
+<td><h3 id="Device_RegisterRead_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DriverError'>DriverError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_RegisterRead_Result.framework_err">
+<td><h3 id="Device_RegisterRead_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Device_RegisterWrite_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_RegisterWrite_Result data-text="Device_RegisterWrite_Result"}
+*Defined in [fuchsia.hardware.spmi/spmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/spmi.fidl;l=70)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_RegisterWrite_Result.response">
+<td><h3 id="Device_RegisterWrite_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_RegisterWrite_Response'>Device_RegisterWrite_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_RegisterWrite_Result.err">
+<td><h3 id="Device_RegisterWrite_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DriverError'>DriverError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_RegisterWrite_Result.framework_err">
+<td><h3 id="Device_RegisterWrite_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
