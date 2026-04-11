@@ -170,34 +170,6 @@ device.</li>
         </tr>
 </table>
 
-## DeviceInstance {#DeviceInstance}
-*Defined in [fuchsia.hardware.network/instance.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/instance.fidl;l=16)*
-<p>An instance of a network device exposed on devfs.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-### GetDevice {#DeviceInstance.GetDevice}
-
-<p>Connects to the <a class='link' href='#Device'>Device</a> implementation.</p>
-<ul>
-<li>request <code>device</code> device handle.</li>
-</ul>
-
-
-
-#### Request {#DeviceInstance.GetDevice_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>device</code></td>
-            <td>
-                <code>server_end:<a class='link' href='#Device'>Device</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ## Diagnostics {#Diagnostics}
 *Defined in [fuchsia.hardware.network/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/diagnostics.fidl;l=10)*
 <p>Provides two way communications between device and upper layers to exchange
