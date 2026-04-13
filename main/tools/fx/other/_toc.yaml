@@ -11,6 +11,8 @@ toc:
   path: /reference/tools/fx/cmd/exec.md
 - title: "flash-remote"
   path: /reference/tools/fx/cmd/flash-remote.md
+- title: "ide-query"
+  path: /reference/tools/fx/cmd/ide-query.md
 - title: "jq"
   path: /reference/tools/fx/cmd/jq.md
 - title: "list-usb-disks"

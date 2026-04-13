@@ -58,6 +58,7 @@ Command | Category | Description
 [go](cmd/go.md) | [Build](build/README.md) | Manage Go source code
 [helpdoc](cmd/helpdoc.md) | [Documentation](documentation/README.md) | create markdown docs for fx subcommands
 [host-tool](cmd/host-tool.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | run a host tool produced by the build
+[ide-query](cmd/ide-query.md) | [Other](other/README.md) | query the fuchsia codebase to support IDE features
 [is-package-server-running](cmd/is-package-server-running.md) | [Software delivery](software_delivery/README.md) | check if the package server is running
 [jiri](cmd/jiri.md) | [Source tree](source_tree/README.md) | multi-purpose tool for multi-repo development.
 [jq](cmd/jq.md) | [Other](other/README.md) | jq is a utility for manipulating JSON on the command-line.

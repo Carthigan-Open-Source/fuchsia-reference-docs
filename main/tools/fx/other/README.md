@@ -8,6 +8,7 @@ Command | Description
 [create-pb-zip](../cmd/create-pb-zip.md) | Create pb.zip suitable for flashing based on product\_bundles.json file.
 [exec](../cmd/exec.md) | read the current build config, then exec
 [flash-remote](../cmd/flash-remote.md) | Remotely build, fetch and flash a Fuchsia image onto a device, see https://fuchsia.dev/fuchsia-src/development/sdk/ffx/flash-a-device
+[ide-query](../cmd/ide-query.md) | query the fuchsia codebase to support IDE features
 [jq](../cmd/jq.md) | jq is a utility for manipulating JSON on the command-line.
 [list-usb-disks](../cmd/list-usb-disks.md) | list attached usb disks
 [local-publish-platform](../cmd/local-publish-platform.md) | Release platform artifacts to local CIPD instances.
