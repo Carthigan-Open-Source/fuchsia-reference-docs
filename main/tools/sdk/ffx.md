@@ -1177,6 +1177,7 @@ __Subcommands__ | &nbsp;
 | [controller](#ffx_bluetooth_controller) | Interact with the Bluetooth controller(s) available to the system.
 | [discoverable](#ffx_bluetooth_discoverable) | Set this device to be discoverable or undiscoverable.
 | [discovery](#ffx_bluetooth_discovery) | Start or stop a general discovery procedure.
+| [pairable](#ffx_bluetooth_pairable) | Allow or disable pairing for this device.
 | [pandora](#ffx_bluetooth_pandora) | Start/stop a Pandora gRPC test interface server and bluetooth-rootcanal virtual controller.
 | [peer](#ffx_bluetooth_peer) | Show details for a known peer.
 
@@ -1533,6 +1534,73 @@ __Examples__
 
 
 <pre>ffx bluetooth discovery stop</pre>
+
+
+
+
+
+
+
+### pairable {#ffx_bluetooth_pairable}
+
+Allow or disable pairing for this device.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth pairable [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [once](#ffx_bluetooth_pairable_once) | Allow one incoming pairing request. Auto-accepts any valid pairing request and stops accepting additional pairing requests after a successful pairing. If a pairing delegate is already running (e.g. in normal operation of a production device), this operation will fail, unless it was started by a previous call to this command, in which case it will be overwritten.
+
+
+__Examples__
+
+
+<pre>ffx bluetooth pairable</pre>
+
+
+
+
+
+
+
+#### once {#ffx_bluetooth_pairable_once}
+
+Allow one incoming pairing request. Auto-accepts any valid pairing request and stops accepting additional pairing requests after a successful pairing. If a pairing delegate is already running (e.g. in normal operation of a production device), this operation will fail, unless it was started by a previous call to this command, in which case it will be overwritten.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth pairable once [-i <input-capability>] [-o <output-capability>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-i, --input-capability</nobr> | set this value based on this device's ability to respond to pairing requests. Allowed values are "none", "confirmation", and "keyboard". These values mean that this device cannot respond, can respond "yes" or "no", or can type a numerical code and send a signal, respectively. Default value is "none"
+| <nobr>-o, --output-capability</nobr> | set this value based on this device's ability to display info for pairing requests. Allowed values are "none" and "display". These values mean that this device has no display or has a display that can show a six-digit decimal number, respectively. Default value is "none"
+
+
+
+
+__Examples__
+
+
+<pre>Basic usage:
+
+    $ ffx bluetooth pairable once
+
+To specify this device's input capability, use `--input-capability` or `-i`. To specify this device's output capability, use `--output-capability` or `-o`.
+
+    $ ffx bluetooth pairable once -i none -o none</pre>
 
 
 
