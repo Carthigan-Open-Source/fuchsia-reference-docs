@@ -1559,6 +1559,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [once](#ffx_bluetooth_pairable_once) | Allow one incoming pairing request. Auto-accepts any valid pairing request and stops accepting additional pairing requests after a successful pairing. If a pairing delegate is already running (e.g. in normal operation of a production device), this operation will fail, unless it was started by a previous call to this command, in which case it will be overwritten.
+| [stop](#ffx_bluetooth_pairable_stop) | Disable pairing for this device to reject incoming pairing requests.
 
 
 __Examples__
@@ -1601,6 +1602,34 @@ __Examples__
 To specify this device's input capability, use `--input-capability` or `-i`. To specify this device's output capability, use `--output-capability` or `-o`.
 
     $ ffx bluetooth pairable once -i none -o none</pre>
+
+
+
+
+
+
+
+#### stop {#ffx_bluetooth_pairable_stop}
+
+Disable pairing for this device to reject incoming pairing requests.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth pairable stop
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>ffx bluetooth pairable stop</pre>
 
 
 
