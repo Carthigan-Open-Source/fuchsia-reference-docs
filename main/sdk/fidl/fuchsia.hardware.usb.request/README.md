@@ -145,6 +145,18 @@ All Requests up to the next defer_completion == false are responded to as one un
             <td><p>Extra information needed for Request.</p>
 </td>
         </tr>
+        <tr id="Request.short">
+<td><h3 id="Request.short" class="add-link hide-from-toc">4</h3></td>
+            <td><code>short</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>True if this is a short transfer sending less than what the receiver is
+expecting. Controllers ensure this transfer is terminated by a short
+packet.</p>
+<p>Interpreted as false if absent.</p>
+</td>
+        </tr>
 </table>
 
 
