@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Reset {#Reset}
-*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=18)*
+*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=9)*
 
 
 ### Assert {#Reset.Assert}
@@ -140,17 +140,17 @@ specify the timeout.</p>
 ## **STRUCTS**
 
 ### Reset_Assert_Response  {#Reset_Assert_Response data-text="Reset_Assert_Response"}
-*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=20)*
+*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=11)*
 
 &lt;EMPTY&gt;
 
 ### Reset_Deassert_Response  {#Reset_Deassert_Response data-text="Reset_Deassert_Response"}
-*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=23)*
+*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=14)*
 
 &lt;EMPTY&gt;
 
 ### Reset_Status_Response  {#Reset_Status_Response data-text="Reset_Status_Response"}
-*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=35)*
+*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=26)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -165,12 +165,12 @@ specify the timeout.</p>
 </table>
 
 ### Reset_ToggleWithTimeout_Response  {#Reset_ToggleWithTimeout_Response data-text="Reset_ToggleWithTimeout_Response"}
-*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=32)*
+*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=23)*
 
 &lt;EMPTY&gt;
 
 ### Reset_Toggle_Response  {#Reset_Toggle_Response data-text="Reset_Toggle_Response"}
-*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=29)*
+*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=20)*
 
 &lt;EMPTY&gt;
 
@@ -181,7 +181,7 @@ specify the timeout.</p>
 ### Metadata  {#Metadata data-text="Metadata"}
 
 
-*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=10)*
+*Defined in [fuchsia.hardware.reset/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/metadata.fidl;l=14)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -196,13 +196,42 @@ This controller_id is provided to the reset driver by its parent and should
 be used when creating child devices.</p>
 </td>
         </tr>
+        <tr id="Metadata.resets">
+<td><h3 id="Metadata.resets" class="add-link hide-from-toc">2</h3></td>
+            <td><code>resets</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ResetDescriptor'>ResetDescriptor</a>&gt;</code>
+            </td>
+            <td><p>List of resets that this controller manages.
+This is used to pass the list of valid reset IDs to the driver.</p>
+</td>
+        </tr>
+</table>
+
+### ResetDescriptor  {#ResetDescriptor data-text="ResetDescriptor"}
+
+
+*Defined in [fuchsia.hardware.reset/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/metadata.fidl;l=8)*
+<p>Describes a reset line managed by the controller.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ResetDescriptor.reset_id">
+<td><h3 id="ResetDescriptor.reset_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>reset_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The hardware-specific ID for this reset line.</p>
+</td>
+        </tr>
 </table>
 
 
 ## **UNIONS**
 
 ### Reset_Assert_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reset_Assert_Result data-text="Reset_Assert_Result"}
-*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=20)*
+*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=11)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Reset_Assert_Result.response">
@@ -232,7 +261,7 @@ be used when creating child devices.</p>
 </table>
 
 ### Reset_Deassert_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reset_Deassert_Result data-text="Reset_Deassert_Result"}
-*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=23)*
+*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=14)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Reset_Deassert_Result.response">
@@ -262,7 +291,7 @@ be used when creating child devices.</p>
 </table>
 
 ### Reset_Status_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reset_Status_Result data-text="Reset_Status_Result"}
-*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=35)*
+*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=26)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Reset_Status_Result.response">
@@ -292,7 +321,7 @@ be used when creating child devices.</p>
 </table>
 
 ### Reset_ToggleWithTimeout_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reset_ToggleWithTimeout_Result data-text="Reset_ToggleWithTimeout_Result"}
-*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=32)*
+*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=23)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Reset_ToggleWithTimeout_Result.response">
@@ -322,7 +351,7 @@ be used when creating child devices.</p>
 </table>
 
 ### Reset_Toggle_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reset_Toggle_Result data-text="Reset_Toggle_Result"}
-*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=29)*
+*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=20)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Reset_Toggle_Result.response">
@@ -358,11 +387,11 @@ be used when creating child devices.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=40)*
+*Defined in [fuchsia.hardware.reset/reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=31)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="reset">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=41">reset</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/reset.fidl;l=32">reset</a></td>
             <td>
                 <code>fuchsia.hardware.reset/Reset</code>
             </td>
