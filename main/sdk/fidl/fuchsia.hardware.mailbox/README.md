@@ -9,10 +9,45 @@
 ## **PROTOCOLS**
 
 ## Channel {#Channel}
-*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=12)*
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=28)*
 <p><code>Channel</code> represents a single mailbox channel that can be used to send messages to a
 destination core.</p>
 
+
+### RegisterListener {#Channel.RegisterListener}
+
+<p>Registers a listener for incoming messages on this channel. Multiple listeners may NOT be
+registered at a time. If a listener is already registered, this call will fail with
+<code>ZX_ERR_ALREADY_BOUND</code>.</p>
+<p>To unregister a listener, the server will close its end of the channel. Another listener
+may be registered after the previous listener has been unregistered.</p>
+
+
+
+#### Request {#Channel.RegisterListener_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>listener</code></td>
+            <td>
+                <code>client_end:<a class='link' href='#Listener'>Listener</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Channel.RegisterListener_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Channel_RegisterListener_Result'>Channel_RegisterListener_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ### SendMessage {#Channel.SendMessage}
 
@@ -47,11 +82,62 @@ waits for the destination core to ack the message.</p>
         </tr>
 </table>
 
+## Listener {#Listener}
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=12)*
+<p><code>Listener</code> is used to receive messages from a mailbox channel.</p>
+<p>The server end of this is held by the mailbox client.</p>
+
+
+### OnMessage {#Listener.OnMessage}
+
+<p>Called when a message is received on the mailbox channel.</p>
+<p>The mailbox driver will not call <code>OnMessage</code> concurrently. It will wait
+for the previous call to complete before sending another message.</p>
+<p>If the client fails to respond to <code>OnMessage</code> in a timely manner, the
+mailbox driver may run out of memory and drop subsequent messages.</p>
+
+
+
+#### Request {#Listener.OnMessage_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>message</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Listener.OnMessage_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Listener_OnMessage_Result'>Listener_OnMessage_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
+### Channel_RegisterListener_Response  {#Channel_RegisterListener_Response data-text="Channel_RegisterListener_Response"}
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=45)*
+
+&lt;EMPTY&gt;
+
 ### Channel_SendMessage_Response  {#Channel_SendMessage_Response data-text="Channel_SendMessage_Response"}
-*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=19)*
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=35)*
+
+&lt;EMPTY&gt;
+
+### Listener_OnMessage_Response  {#Listener_OnMessage_Response data-text="Listener_OnMessage_Response"}
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=22)*
 
 &lt;EMPTY&gt;
 
@@ -108,8 +194,38 @@ waits for the destination core to ack the message.</p>
 
 ## **UNIONS**
 
+### Channel_RegisterListener_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_RegisterListener_Result data-text="Channel_RegisterListener_Result"}
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=45)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Channel_RegisterListener_Result.response">
+<td><h3 id="Channel_RegisterListener_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Channel_RegisterListener_Response'>Channel_RegisterListener_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Channel_RegisterListener_Result.err">
+<td><h3 id="Channel_RegisterListener_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Channel_RegisterListener_Result.framework_err">
+<td><h3 id="Channel_RegisterListener_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Channel_SendMessage_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_SendMessage_Result data-text="Channel_SendMessage_Result"}
-*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=19)*
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=35)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Channel_SendMessage_Result.response">
@@ -130,6 +246,36 @@ waits for the destination core to ack the message.</p>
         </tr>
 </table>
 
+### Listener_OnMessage_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Listener_OnMessage_Result data-text="Listener_OnMessage_Result"}
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=22)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Listener_OnMessage_Result.response">
+<td><h3 id="Listener_OnMessage_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Listener_OnMessage_Response'>Listener_OnMessage_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Listener_OnMessage_Result.err">
+<td><h3 id="Listener_OnMessage_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Listener_OnMessage_Result.framework_err">
+<td><h3 id="Listener_OnMessage_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 
 
 
@@ -137,11 +283,11 @@ waits for the destination core to ack the message.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=22)*
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=48)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="channel">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=23">channel</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=49">channel</a></td>
             <td>
                 <code>fuchsia.hardware.mailbox/Channel</code>
             </td>
