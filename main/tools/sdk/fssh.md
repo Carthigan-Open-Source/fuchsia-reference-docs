@@ -10,6 +10,10 @@
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+Press Enter to acknowledge and continue...
+[Warning] fssh is being deprecated! See go/fssh-manual for its replacement manual steps.
+Questions? Reach out in go/smart-display-developers-chat.
+
 fssh [-device-name device-name -device-ip device-ip -private-key private-key -sshconfig sshconfig -data-path data-path -verbose -level log-level] [ssh_command]
 
 
@@ -53,6 +57,10 @@ tunnel           Creates a tunnel between a local Fuchsia device and a remote ho
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+Press Enter to acknowledge and continue...
+[Warning] fssh is being deprecated! See go/fssh-manual for its replacement manual steps.
+Questions? Reach out in go/smart-display-developers-chat.
+
 fssh sync-keys [-remote-host remote-host]
 Sync SSH key files associated with Fuchsia between a local and remote workstation. If no SSH key files associated with Fuchsia are found Fuchsia key files are generated locally and copied to the remote.
 Inspects the SSH private/public key pair and authorized keys file in $HOME/.ssh/fuchsia_*. These files are used by all Fuchsia development tools to access target devices.
@@ -74,6 +82,10 @@ __OPTIONS:__
 ## tunnel
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Press Enter to acknowledge and continue...
+[Warning] fssh is being deprecated! See go/fssh-manual for its replacement manual steps.
+Questions? Reach out in go/smart-display-developers-chat.
 
 fssh tunnel [-remote-host remote-host -device-ip device-ip -device-name -device-name -sshconfig path-to-ssh-config -tunnel-ports=NNNN,NNNN -s]:
 Creates tunnel between the specified remote host and local Fuchsia device. Either the device-ip or device-name flag must be set. If both are set the device-ip flag will take precedence.
