@@ -40,7 +40,7 @@ hardware driver implementations.</p>
 </table>
 
 ## PolicyProvider {#PolicyProvider}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=25)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=26)*
 <p>An interface to monitor dynamic changes to the USB device state.</p>
 
 
@@ -139,19 +139,3 @@ Returns a table containing the updated device state.</p>
 
 
 
-
-## **SERVICES**
-
-### Service {#Service data-text="Service"}
-
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=30)*
-<table>
-    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
-        <tr id="provider">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=32">provider</a></td>
-            <td>
-                <code>fuchsia.usb.policy/PolicyProvider</code>
-            </td>
-            <td>Channel</td>
-        </tr>
-</table>
