@@ -923,7 +923,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 <td><h3 id="Node.irq" class="add-link hide-from-toc">7</h3></td>
             <td><code>irq</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Irq'>Irq</a>&gt;:32</code>
+                <code>vector&lt;<a class='link' href='#Irq'>Irq</a>&gt;:64</code>
             </td>
             <td><p>Interrupts.</p>
 </td>
@@ -1312,7 +1312,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
         <tr id="MAX_IRQ">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=15">MAX_IRQ</a></td>
                 <td>
-                    <code>32</code>
+                    <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
