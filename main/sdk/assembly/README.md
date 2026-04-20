@@ -355,6 +355,14 @@ no description</td>
     <td>Options for ktrace behaviors.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/LeAdvertisingConfig">LeAdvertisingConfig</a></td>
+    <td>Platform configuration for Bluetooth Low Energy advertising.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/LeScanConfig">LeScanConfig</a></td>
+    <td>Platform configuration for Bluetooth Low Energy scanning.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/LocationConfig">LocationConfig</a></td>
     <td>Platform configuration options for the location services</td>
 </tr>
