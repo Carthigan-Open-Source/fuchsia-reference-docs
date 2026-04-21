@@ -871,7 +871,7 @@ status changed happened since the last call to <code>WatchStatus</code>.</p>
 &lt;EMPTY&gt;
 
 ### Fifos [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Fifos data-text="Fifos"}
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=132)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=114)*
 <p>Data-plane FIFOs.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1196,7 +1196,7 @@ place.</p>
 ### DelegatedRxLease [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DelegatedRxLease data-text="DelegatedRxLease"}
 
 
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=180)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=162)*
 <p>An acquired lease that is propagated up to applications.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1562,7 +1562,7 @@ and trailer bytes for whatever protocols this port supports.</p>
 ### SessionInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SessionInfo data-text="SessionInfo"}
 
 
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=147)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=129)*
 <p>Session configuration.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1639,7 +1639,7 @@ in the range [0, <code>descriptor_count</code>).</p>
 ## **UNIONS**
 
 ### DelegatedRxLeaseHandle [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DelegatedRxLeaseHandle data-text="DelegatedRxLeaseHandle"}
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=202)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=184)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DelegatedRxLeaseHandle.channel">
@@ -1955,35 +1955,9 @@ Type: <code>uint16</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="SessionFlags.PRIMARY">
-<td><h3 id="SessionFlags.PRIMARY" class="add-link hide-from-toc">PRIMARY</h3></td>
-            <td>1</td>
-            <td><p>Attach as primary session.</p>
-<p>Sessions marked with the <code>PRIMARY</code> bit get the following different
-treatment:</p>
-<ul>
-<li>If no PRIMARY sessions are attached, the device will <em>not</em> serve rx
-frames to non-PRIMARY sessions.</li>
-<li>If there's only one PRIMARY session active, it may get a zero-copy
-data path from the the backing hardware, if the underlying
-implementation supports it.</li>
-</ul>
-</td>
-        </tr>
-        <tr id="SessionFlags.LISTEN_TX">
-<td><h3 id="SessionFlags.LISTEN_TX" class="add-link hide-from-toc">LISTEN_TX</h3></td>
-            <td>2</td>
-            <td><p>Listen for outgoing frames.</p>
-<p><code>LISTEN_TX</code> sessions receive any outgoing frames (from all sessions) on
-its rx path. Can be used for snooping traffic. Sessions marked with
-<code>LISTEN_TX</code> may also send frames, but they should keep in mind that
-they'll ALWAYS receive those frames back on their rx path (no origin
-session filtering is performed).</p>
-</td>
-        </tr>
         <tr id="SessionFlags.REPORT_INVALID_RX">
 <td><h3 id="SessionFlags.REPORT_INVALID_RX" class="add-link hide-from-toc">REPORT_INVALID_RX</h3></td>
-            <td>4</td>
+            <td>1</td>
             <td><p>Receive invalid rx frames.</p>
 <p>Sessions marked with <code>REPORT_INVALID_RX</code> are interested in receiving
 frames that were rejected by internal device checks or payload
@@ -1997,7 +1971,7 @@ receive an rx frame with the <code>RX_VALIDATION_ERROR</code> flag set.</p>
         </tr>
         <tr id="SessionFlags.RECEIVE_RX_POWER_LEASES">
 <td><h3 id="SessionFlags.RECEIVE_RX_POWER_LEASES" class="add-link hide-from-toc">RECEIVE_RX_POWER_LEASES</h3></td>
-            <td>8</td>
+            <td>2</td>
             <td><p>Receive rx power leases.</p>
 <p>Sessions marked with <code>RECEIVE_RX_POWER_LEASES</code> receive
 <a class='link' href='#DelegatedRxLease'>DelegatedRxLease</a>s through <a class='link' href='#Session.WatchDelegatedRxLease'>Session.WatchDelegatedRxLease</a> calls.</p>
