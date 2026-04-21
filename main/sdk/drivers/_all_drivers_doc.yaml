@@ -2968,6 +2968,15 @@ drivers_documentation:
 - areas:
   - Display
   families: []
+  manufacturer: AMD
+  models: []
+  name: framebuffer-amd-display
+  path: //src/graphics/display/drivers/framebuffer-amd-display
+  short_description: PCI AMD framebuffer display driver
+  supported_system_configurations: []
+- areas:
+  - Display
+  families: []
   manufacturer: ''
   models: []
   name: framebuffer-bochs-display
