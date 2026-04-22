@@ -3576,15 +3576,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Input
-  families: []
-  manufacturer: ''
-  models: []
-  name: goldfish_sensor
-  path: //src/ui/input/drivers/goldfish_sensor
-  short_description: Goldfish emulator pipe sensor driver
-  supported_system_configurations: []
-- areas:
-  - Input
   families:
   - Gt92xx
   manufacturer: Goodix
