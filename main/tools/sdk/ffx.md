@@ -1205,6 +1205,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [device-class](#ffx_bluetooth_controller_device-class) | Interact with the active Bluetooth controller's device class.
 | [list](#ffx_bluetooth_controller_list) | List information about all Bluetooth controllers available to the system.
 | [local-name](#ffx_bluetooth_controller_local-name) | Interact with the active Bluetooth controller's local name.
 | [show](#ffx_bluetooth_controller_show) | Show details about the active Bluetooth controller.
@@ -1214,6 +1215,69 @@ __Examples__
 
 
 <pre>ffx bluetooth controller</pre>
+
+
+
+
+
+
+
+#### device-class {#ffx_bluetooth_controller_device-class}
+
+Interact with the active Bluetooth controller's device class.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth controller device-class [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [set](#ffx_bluetooth_controller_device-class_set) | Set the active Bluetooth controller's device class.
+
+
+__Examples__
+
+
+<pre>ffx bluetooth controller device-class</pre>
+
+
+
+
+
+
+
+##### set {#ffx_bluetooth_controller_device-class_set}
+
+Set the active Bluetooth controller's device class.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth controller device-class set [--major <major>] [--minor <minor>] [service_classes...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--major</nobr> | specify the device's major class. Allowed values are "miscellaneous", "computer", "phone", "lan", "audio-video", "peripheral", "imaging", "wearable", "toy", "health", and "uncategorized". Default value is "uncategorized"
+| <nobr>--minor</nobr> | specify the device's minor class (an integer between 0 and 63). The meaning of the minor class depends on the major class. Setting this option without specifying a major class will result in an error. Default value is 0. See the Bluetooth Assigned Numbers specification for more information: https://www.bluetooth.com/specifications/assigned-numbers/baseband
+
+
+
+
+__Examples__
+
+
+<pre>To set the device's major class, specify `--major`. To specify the device's minor class, specify `--minor`. To specify the device's service classes, pass any number of them as space-separated arguments. See the Bluetooth Assigned Numbers specification for more information on device class values: https://www.bluetooth.com/specifications/assigned-numbers/baseband.
+
+    $ ffx bluetooth controller device-class set --major computer --minor 1 networking audio</pre>
 
 
 
