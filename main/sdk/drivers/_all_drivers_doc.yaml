@@ -3638,18 +3638,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Input
-  - I2C
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: i2c-hid
-  path: //src/ui/input/drivers/i2c-hid
-  short_description: ACPI I2C HID driver
-  supported_system_configurations: []
-- areas:
-  - Input
   - USB
   families:
   - generic
