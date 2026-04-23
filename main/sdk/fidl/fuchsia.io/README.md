@@ -3184,7 +3184,7 @@ the intent to update the corresponding attribute.</li>
 ## Openable {#Openable}
 *Defined in [fuchsia.io/openable.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/openable.fidl;l=11)*
 <p>Openable defines a node which is capable of opening other objects.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 
 
 ### Open {#Openable.Open}

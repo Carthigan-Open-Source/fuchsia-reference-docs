@@ -158,7 +158,7 @@ received by the application.</p>
 <p>Schedules a button press and release of the requested button at a
 specific duration from now. &quot;Now&quot; is defined as the time when the request is processed by the
 device, so there is some latency.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 
 
 

@@ -1802,28 +1802,28 @@ Type: <code>uint32</code>
 <td><h3 id="TouchButton.SWIPE_UP" class="add-link hide-from-toc">SWIPE_UP</h3></td>
             <td><code>2</code></td>
             <td><p>Represents a swipe up gesture on the touchscreen.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
         <tr id="TouchButton.SWIPE_LEFT">
 <td><h3 id="TouchButton.SWIPE_LEFT" class="add-link hide-from-toc">SWIPE_LEFT</h3></td>
             <td><code>3</code></td>
             <td><p>Represents a swipe left gesture on the touchscreen.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
         <tr id="TouchButton.SWIPE_RIGHT">
 <td><h3 id="TouchButton.SWIPE_RIGHT" class="add-link hide-from-toc">SWIPE_RIGHT</h3></td>
             <td><code>4</code></td>
             <td><p>Represents a swipe right gesture on the touchscreen.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
         <tr id="TouchButton.SWIPE_DOWN">
 <td><h3 id="TouchButton.SWIPE_DOWN" class="add-link hide-from-toc">SWIPE_DOWN</h3></td>
             <td><code>5</code></td>
             <td><p>Represents a swipe down gesture on the touchscreen.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
 </table>

@@ -980,7 +980,7 @@ Optionally present, as determined by codec being used.</p>
 *Defined in [fuchsia.bluetooth/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/channel.fidl;l=124)*
 <p>Set of low-level L2CAP channel parameters needed to transfer control of
 a channel to an offload processor.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>

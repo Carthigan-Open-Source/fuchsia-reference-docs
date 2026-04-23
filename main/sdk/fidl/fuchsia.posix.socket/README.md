@@ -19027,7 +19027,7 @@ for errors on the zircon socket in the same call.</p>
             <td>
                 <code>fuchsia.net.tcp/CongestionControlState</code></td>
             <td><p>TCP congestion control state machine state.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
         <tr id="TcpInfo">
@@ -19035,7 +19035,7 @@ for errors on the zircon socket in the same call.</p>
             <td>
                 <code>fuchsia.net.tcp/Info</code></td>
             <td><p>TCP protocol state.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
         <tr id="TcpState">

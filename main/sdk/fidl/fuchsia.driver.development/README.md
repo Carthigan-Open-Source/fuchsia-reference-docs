@@ -846,7 +846,7 @@ Releasing this will reset the operation.</p>
                 <code>vector&lt;string?&gt;</code>
             </td>
             <td><p>The monikers of the parent nodes of this composite, ordered by index.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
         <tr id="CompositeNodeInfo.moniker">
@@ -856,7 +856,7 @@ Releasing this will reset the operation.</p>
                 <code>string:1024</code>
             </td>
             <td><p>The moniker of the created composite node. Empty if not created.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
 </table>
@@ -960,7 +960,7 @@ Releasing this will reset the operation.</p>
                 <code>string</code>
             </td>
             <td><p>Optional name of the driver host.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
 </table>
@@ -1114,7 +1114,7 @@ start, and the node is no longer running its driver instance.</p>
                 <code>string:1024</code>
             </td>
             <td><p>The topological path of the node in devfs.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
 </table>

@@ -229,7 +229,7 @@ as update attempts start.</li>
 update has been staged for the next system startup.</p>
 <p>Replaced by
 <code>fuchsia.power/CollaborativeRebootInitiator.PerformPendingReboot</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 27</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 31</span> <span class="fidl-attribute fidl-version">Deprecated: 27</span></div>
 
 
 

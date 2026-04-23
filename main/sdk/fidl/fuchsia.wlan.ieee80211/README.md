@@ -1268,7 +1268,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
 <td><h3 id="StatusCode.OWE_HANDSHAKE_FAILURE" class="add-link hide-from-toc">OWE_HANDSHAKE_FAILURE</h3></td>
             <td><code>260</code></td>
             <td><p>Failure initiating OWE handshake or receiving public key from peer</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
 </table>

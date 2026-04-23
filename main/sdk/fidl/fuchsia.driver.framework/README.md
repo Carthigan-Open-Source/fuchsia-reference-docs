@@ -610,13 +610,13 @@ Type: <code>uint32</code>
         <tr id="BusType.USB_PERIPHERAL">
 <td><h3 id="BusType.USB_PERIPHERAL" class="add-link hide-from-toc">USB_PERIPHERAL</h3></td>
             <td><code>12</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
         <tr id="BusType.VIRTIO">
 <td><h3 id="BusType.VIRTIO" class="add-link hide-from-toc">VIRTIO</h3></td>
             <td><code>13</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
 </table>

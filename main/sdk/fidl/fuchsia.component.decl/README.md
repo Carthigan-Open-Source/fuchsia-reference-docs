@@ -824,7 +824,7 @@ runtime.</p>
                 <code><a class='link' href='#DebugInfo'>DebugInfo</a></code>
             </td>
             <td><p>(Optional) Debug information about the component.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
 </table>
@@ -1030,7 +1030,7 @@ https://fuchsia.dev/fuchsia-src/docs/concepts/components/v2/capabilities/configu
 
 *Defined in [fuchsia.component.decl/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/component.fidl;l=67)*
 <p>Debug information about the component.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>

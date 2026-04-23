@@ -17,7 +17,7 @@
 
 <p>Notifies the client whenever there is a change in the set of active AudioCaptureUsages.
 It returns immediately the first time that it is called.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 31</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 
@@ -66,7 +66,7 @@ It returns immediately the first time that it is called.</p>
 
 <p>Notifies the client whenever there is a change in the set of active AudioRenderUsages.
 It returns immediately the first time that it is called.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 31</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 
@@ -3833,7 +3833,7 @@ Audio submitted to such a consumer is always rendered locally.</p>
 ## UsageAudioConsumerFactory {#UsageAudioConsumerFactory}
 *Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=26)*
 <p>Interface for creating audio consumers for local rendering.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 31</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 
 ### CreateAudioConsumer {#UsageAudioConsumerFactory.CreateAudioConsumer}
@@ -4810,7 +4810,7 @@ playback rate.</p>
             <td>
                 <code>int64</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
             <td>No default</td>
         </tr>
@@ -4819,7 +4819,7 @@ playback rate.</p>
             <td>
                 <code>int64</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
             <td>No default</td>
         </tr>
@@ -4828,7 +4828,7 @@ playback rate.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
             <td>No default</td>
         </tr>
@@ -4837,7 +4837,7 @@ playback rate.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
             <td>No default</td>
         </tr>

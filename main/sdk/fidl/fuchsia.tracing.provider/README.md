@@ -14,7 +14,7 @@
 with the <code>TraceRegistry</code> to participate in tracing.</p>
 <p>See //zircon/system/ulib/trace-provider/ for a C++ implementation of
 this interface which can easily be configured by an application.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 31</span></div>
 
 
 ### GetKnownCategories {#Provider.GetKnownCategories}
@@ -121,7 +121,7 @@ finished.</p>
 *Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=70)*
 <p>The provider interface which applications must implement and register
 with the <code>TraceRegistry</code> to participate in tracing.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 
 
 ### Flush {#ProviderV2.Flush}
@@ -359,7 +359,7 @@ To unregister, simply close the Provider pipe.
 provider. Both of these are used in logging and diagnostic messages.</p>
 <h1>Deprecation</h1>
 <p>Use &quot;RegisterV2&quot; instead to use the FIDL-based coordination protocol.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 31</span></div>
 
 
 
@@ -401,7 +401,7 @@ To unregister, simply close the Provider pipe.
 provider. Both of these are used in logging and diagnostic messages.</p>
 <h1>Deprecation</h1>
 <p>Use &quot;RegisterV2Synchronously&quot; instead to use the FIDL-based coordination protocol.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 31</span></div>
 
 
 
@@ -454,7 +454,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
 <p>Note: Registration is asynchronous, it's only at some point after this
 returns that the provider is actually registered.</p>
 <p>To unregister, close the <code>provider</code> connection.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 
 
 
@@ -490,7 +490,7 @@ returns that the provider is actually registered.</p>
 should use RegisterV2 unless they need to synchronize with they tracing
 system to ensure that specific events are captured.</p>
 <p>To unregister, close the <code>provider</code> connection.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 
 
 
@@ -537,7 +537,7 @@ system to ensure that specific events are captured.</p>
 ### ProviderConfig [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProviderConfig data-text="ProviderConfig"}
 *Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=236)*
 <p>Trace provider configuration.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 31</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -672,7 +672,7 @@ collected in the same buffer.</p>
 
 *Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=258)*
 <p>Trace provider configuration.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -839,7 +839,7 @@ collected in the same buffer.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum length of an alert name.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
 </table>

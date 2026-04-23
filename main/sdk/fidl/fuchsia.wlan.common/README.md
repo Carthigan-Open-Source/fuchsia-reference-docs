@@ -799,7 +799,7 @@ Type: <code>uint8</code>
 
 *Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=147)*
 <p>Android Packet Filter (APF) support.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1048,7 +1048,7 @@ This is a security feature, usable for fullmac or softmac.</p>
 <p>Opportunistic Wireless Encryption.
 See RFC 8110.
 This is a security feature, usable for fullmac or softmac.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1356,7 +1356,7 @@ See IEEE 802.11-2016 4.5.4 and 802.11-2016 12.</p>
             <td>
                 <code><a class='link' href='#OweFeature'>OweFeature</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
 </table>

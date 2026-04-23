@@ -556,7 +556,7 @@ reuse the PSM that was previously assigned for this instance.</p>
 
 ### Accept {#ChannelListener.Accept}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 31</span></div>
 
 
 
@@ -588,7 +588,7 @@ reuse the PSM that was previously assigned for this instance.</p>
 ### Connected {#ChannelListener.Connected}
 
 <p>Called for each successful incoming channel connection.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 
 
 
@@ -667,7 +667,7 @@ communicate the assigned PSM to any clients.</p>
 <p>Protocol extension for a <code>bt.Channel</code>. This is typically provided by or to
 privileged clients alongside a <code>bt.Channel</code>. This protocol can be closed
 before or after StartOffload has returned with no effect.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 
 
 ### StartOffload {#ChannelOffloadExt.StartOffload}
@@ -1431,7 +1431,7 @@ initiated. In this case the <code>handle</code> will be closed.</li>
 <p>Privileged version of the Central protocol, providing advanced features
 like socket offload. This protocol should only be routed to trusted and
 system components due to sensitive information and capabilities it composes.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 
 
 ### Connect {#PrivilegedCentral.Connect}
@@ -2698,7 +2698,7 @@ Type: <code>uint32</code>
             <td><p>Expected peers were provided at CIG creation, and one or more peers
 requested did not satisfy the parameters of the CIG decided by that
 set.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
 </table>
@@ -3489,7 +3489,7 @@ Required.</p>
 used to optimize parameters, but may limit the set of peers that can
 connect to the group.
 Optional.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
 </table>
@@ -3891,7 +3891,7 @@ cancel the transfer.</p>
 Only privileged clients are allowed to offload channels. This
 protocol will be closed for other clients. The client must
 additionally call <code>ChannelOffloadExt.StartOffload</code> to start offloading.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
 </table>
@@ -4596,7 +4596,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/uri-scheme-name-string
             <td><p>Identifies the peer as belonging to a Coordinated Set.
 Resolution and generation of this parameter is defined in the
 Coordinated Set Identification Service Specification.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
         <tr id="ScanData.broadcast_name">
@@ -4611,7 +4611,7 @@ device that displays information on the available broadcast sources.</p>
 same data, allowing devices to choose one.  At least 4 unicode characters
 long and no more than 32 characters.</p>
 <p>Defined in the Public Broadcast Profile specification.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
 </table>

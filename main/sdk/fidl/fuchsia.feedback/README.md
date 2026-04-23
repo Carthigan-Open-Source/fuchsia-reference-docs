@@ -540,7 +540,7 @@ of its critical processes crashed.</p>
 <td><h3 id="RebootReason.USER_HARD_RESET" class="add-link hide-from-toc">USER_HARD_RESET</h3></td>
             <td><code>28</code></td>
             <td><p>The device rebooted because the user intentionally held the power button to hard reset it.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
         <tr id="RebootReason.USER_REQUEST">
@@ -556,7 +556,7 @@ Use DEVELOPER_REQUEST below instead.</p>
             <td><code>26</code></td>
             <td><p>The device rebooted because the end user of the device initiated the reboot because the
 device was stuck.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
         <tr id="RebootReason.DEVELOPER_REQUEST">
@@ -644,7 +644,7 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
 <td><h3 id="RebootReason.BATTERY_DRAINED" class="add-link hide-from-toc">BATTERY_DRAINED</h3></td>
             <td><code>27</code></td>
             <td><p>The device battery is drained.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
         <tr id="RebootReason.SYSTEM_UPDATE">

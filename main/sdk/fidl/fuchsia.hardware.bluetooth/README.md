@@ -930,7 +930,7 @@ See <code>VendorCommand</code> for possible commands and parameters.</p>
 <p>Returns parameters used by bt-snoop to record and file Bluetooth controller crash reports.
 Core dump events will be redacted from snoop logs.
 Returns NOT_SUPPORTED if crash dumps are not supported by this vendor.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 
 
 
@@ -2443,7 +2443,7 @@ scannable advertising packets and scan response events.</p>
 
 *Defined in [fuchsia.hardware.bluetooth/vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=70)*
 <p>Parameters for filing controller crash reports.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3534,7 +3534,7 @@ Update when adding new commands that might require a larger buffer.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/vendor.fidl;l=66">VendorCrashEventPrefix</a></td>
             <td>
                 <code>vector</code>[<code>8</code>]</td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
 </table>

@@ -307,7 +307,7 @@ interpretation of <code>slew_rate</code> is controller dependent.</p>
             </td>
             <td><p>The name of the function to configure the pin for.
 Either <code>function</code> or <code>function_name</code> can be specified, but not both.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
 </table>
@@ -421,7 +421,7 @@ Either <code>function</code> or <code>function_name</code> can be specified, but
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum length of the function name.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
         <tr id="MAX_PIN_NAME_LEN">
