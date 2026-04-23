@@ -5478,7 +5478,7 @@ Show Fuchsia emulator details.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx emu show [--all] [--cmd] [--config] [--device] [--net] [name]
+Usage:  ffx emu show [--all] [--cmd] [--config] [--device] [--instance] [--net] [name]
 
 ```
 
@@ -5489,6 +5489,7 @@ __Options__ | &nbsp;
 | <nobr>--cmd</nobr> | show the command line used to launch the emulator.
 | <nobr>--config</nobr> | show the configuration in a format consistent with the 'start' command's --config flag.
 | <nobr>--device</nobr> | show the virtual device information used to launch this emulator, in a format consistent with the 'start' command's --device flag.
+| <nobr>--instance</nobr> | show the instance information.
 | <nobr>--net</nobr> | switch to show network details.
 
 
