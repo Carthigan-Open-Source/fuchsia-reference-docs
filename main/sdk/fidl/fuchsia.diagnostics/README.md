@@ -250,23 +250,13 @@ interest is updated with the new minimum interest in the set.</p>
 
 ## LogStream {#LogStream}
 *Defined in [fuchsia.diagnostics/log_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_stream.fidl;l=25)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 ### Connect {#LogStream.Connect}
 
 <p>Enables clients to stream all logs stored in the Archivist.
-Expects a datagram or stream socket handle that can be written to.
-If subscribe_to_manifest is used, a stream socket is required,
-otherwise either a stream or datagram socket can be used.</p>
-<p>Logs will be written in the original FXT format with two additional
-arguments appended at the end of the record depending on the options
-passed:</p>
-<pre><code> - `$__moniker`: the moniker of the component that emitted the log.
- - `$__url`: the URL of the component that emitted the log.
- - `$__rolled_out`: the number of logs that were rolled out from the
-   buffer before this one.
-</code></pre>
+Expects a stream socket handle that can be written to.</p>
 
 
 
@@ -802,7 +792,7 @@ Optional. Defaults to false.</p>
 
 
 *Defined in [fuchsia.diagnostics/log_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_stream.fidl;l=18)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1474,7 +1464,7 @@ propperties to match.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_stream.fidl;l=12">COMPONENT_URL_ARG_NAME</a></td>
                     <td><code>$__url</code></td>
                     <td><code>String</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
         <tr id="MAXIMUM_ENTRIES_PER_BATCH">
@@ -1545,14 +1535,14 @@ canonical selectors we've ecountered.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_stream.fidl;l=9">MONIKER_ARG_NAME</a></td>
                     <td><code>$__moniker</code></td>
                     <td><code>String</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
         <tr id="ROLLED_OUT_ARG_NAME">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_stream.fidl;l=15">ROLLED_OUT_ARG_NAME</a></td>
                     <td><code>$__rolled_out</code></td>
                     <td><code>String</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
