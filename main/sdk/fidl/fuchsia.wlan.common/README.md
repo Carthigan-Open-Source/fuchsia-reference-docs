@@ -9,6 +9,31 @@
 
 ## **STRUCTS**
 
+### BandRssiAdjustment  {#BandRssiAdjustment data-text="BandRssiAdjustment"}
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=365)*
+<p>An adjustment to be made to the observed RSSI values for BSSs in the specified band.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="BandRssiAdjustment.band">
+            <td><code>band</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#WlanBand'>WlanBand</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="BandRssiAdjustment.rssi_adjustment">
+            <td><code>rssi_adjustment</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### BssDescription  {#BssDescription data-text="BssDescription"}
 *Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=280)*
 <p>Type corresponding to a BSSDescription defined by IEEE Std 802.11-2020 6.3.3.3.2</p>
@@ -89,6 +114,34 @@ or Probe Response frame.</p>
                 <code>int8</code>
             </td>
             <td><p>The running average of snr in units of dB.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ScheduledScanPlan  {#ScheduledScanPlan data-text="ScheduledScanPlan"}
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=333)*
+<p>A scan plan defines the number of scan iterations and the interval between scans. Time of first
+scan (e.g. t=0, t=interval, etc.) is determined by the firmware.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="ScheduledScanPlan.interval">
+            <td><code>interval</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The interval between scans, in seconds.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="ScheduledScanPlan.iterations">
+            <td><code>iterations</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of iterations to scan for. If 0, the scan plan will run indefinitely.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -1121,6 +1174,153 @@ This is a discovery extension, expected to be used for softmac only.</p>
                 <code>bool</code>
             </td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
+</td>
+        </tr>
+</table>
+
+### ScheduledScanMatchSet  {#ScheduledScanMatchSet data-text="ScheduledScanMatchSet"}
+
+
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=347)*
+<p>A nested set of attributes to match during scheduled scans. A BSS must meet ALL of the present
+criteria in the match set to be considered a match.</p>
+<p>Since not all hardware supports matching all types of attributes, there is no guarantee that the
+reported BSSs are fully compliant with the match sets. A driver may return EINVAL if it cannot
+support a match set, or may ignore the match criteria.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ScheduledScanMatchSet.ssid">
+<td><h3 id="ScheduledScanMatchSet.ssid" class="add-link hide-from-toc">1</h3></td>
+            <td><code>ssid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
+            </td>
+            <td><p>Optional.</p>
+</td>
+        </tr>
+        <tr id="ScheduledScanMatchSet.bssid">
+<td><h3 id="ScheduledScanMatchSet.bssid" class="add-link hide-from-toc">2</h3></td>
+            <td><code>bssid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
+            </td>
+            <td><p>Optional.</p>
+</td>
+        </tr>
+        <tr id="ScheduledScanMatchSet.min_rssi_threshold">
+<td><h3 id="ScheduledScanMatchSet.min_rssi_threshold" class="add-link hide-from-toc">3</h3></td>
+            <td><code>min_rssi_threshold</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td><p>Optional. Minimum RSSI threshold to be applied to all BSSs.</p>
+</td>
+        </tr>
+        <tr id="ScheduledScanMatchSet.relative_rssi_threshold">
+<td><h3 id="ScheduledScanMatchSet.relative_rssi_threshold" class="add-link hide-from-toc">4</h3></td>
+            <td><code>relative_rssi_threshold</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td><p>Optional. RSSI value delta, relative to the current connected BSS's RSSI to satisfy the
+match set. May be negative (i.e. -5 dB would require an observed BSS's RSSI to be no less
+than the current RSSI - 5 dB). If not currently connected, this field is ignored.</p>
+</td>
+        </tr>
+        <tr id="ScheduledScanMatchSet.band_rssi_adjustments">
+<td><h3 id="ScheduledScanMatchSet.band_rssi_adjustments" class="add-link hide-from-toc">5</h3></td>
+            <td><code>band_rssi_adjustments</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#BandRssiAdjustment'>BandRssiAdjustment</a>&gt;</code>
+            </td>
+            <td><p>Optional. RSSI band adjustments to make to observed RSSI values before comparing to the
+minimum and relative RSSI thresholds.</p>
+</td>
+        </tr>
+</table>
+
+### ScheduledScanRequest  {#ScheduledScanRequest data-text="ScheduledScanRequest"}
+
+
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=301)*
+<p>Request for scheduled scanning.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ScheduledScanRequest.scan_plans">
+<td><h3 id="ScheduledScanRequest.scan_plans" class="add-link hide-from-toc">1</h3></td>
+            <td><code>scan_plans</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ScheduledScanPlan'>ScheduledScanPlan</a>&gt;</code>
+            </td>
+            <td><p>Required: one or more scan plans, to be run consecutively. In some firmware implementations,
+the last scan plan may run indefinitely, regardless of the iterations field value.</p>
+</td>
+        </tr>
+        <tr id="ScheduledScanRequest.ssids">
+<td><h3 id="ScheduledScanRequest.ssids" class="add-link hide-from-toc">2</h3></td>
+            <td><code>ssids</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a>&gt;</code>
+            </td>
+            <td><p>Optional. Zero or more SSIDs to scan for.</p>
+<p>If present, SSIDs should be included in probe requests.
+If an empty string is present, a broadcast SSID should be sent in probe requests.
+If the vector is empty or not present, only passive scanning should be performed.</p>
+</td>
+        </tr>
+        <tr id="ScheduledScanRequest.frequencies">
+<td><h3 id="ScheduledScanRequest.frequencies" class="add-link hide-from-toc">3</h3></td>
+            <td><code>frequencies</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;</code>
+            </td>
+            <td><p>Optional. Zero or more channel frequencies that should be scanned. If empty or not present,
+all channels for the regulatory domain will be scanned.</p>
+</td>
+        </tr>
+        <tr id="ScheduledScanRequest.min_rssi_threshold">
+<td><h3 id="ScheduledScanRequest.min_rssi_threshold" class="add-link hide-from-toc">4</h3></td>
+            <td><code>min_rssi_threshold</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td><p>Optional. Minimum RSSI threshold to be applied to all BSSs.</p>
+</td>
+        </tr>
+        <tr id="ScheduledScanRequest.relative_rssi_threshold">
+<td><h3 id="ScheduledScanRequest.relative_rssi_threshold" class="add-link hide-from-toc">5</h3></td>
+            <td><code>relative_rssi_threshold</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td><p>Optional. RSSI value delta, relative to the current connected BSS's RSSI to satisfy the
+match set. May be negative (i.e. -5 dB would require an observed BSS's RSSI to be no less
+than the current RSSI - 5 dB). If not currently connected, this field is ignored.</p>
+</td>
+        </tr>
+        <tr id="ScheduledScanRequest.band_rssi_adjustments">
+<td><h3 id="ScheduledScanRequest.band_rssi_adjustments" class="add-link hide-from-toc">6</h3></td>
+            <td><code>band_rssi_adjustments</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#BandRssiAdjustment'>BandRssiAdjustment</a>&gt;</code>
+            </td>
+            <td><p>Optional. RSSI band adjustments to make to observed RSSI values before comparing to the
+minimum and relative RSSI thresholds.</p>
+</td>
+        </tr>
+        <tr id="ScheduledScanRequest.match_sets">
+<td><h3 id="ScheduledScanRequest.match_sets" class="add-link hide-from-toc">7</h3></td>
+            <td><code>match_sets</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ScheduledScanMatchSet'>ScheduledScanMatchSet</a>&gt;</code>
+            </td>
+            <td><p>Zero or more sets of match criteria.</p>
+<p>If present, only BSSs that pass through the top-level RSSI threshold filters AND match any
+of the match sets will be reported.</p>
 </td>
         </tr>
 </table>
