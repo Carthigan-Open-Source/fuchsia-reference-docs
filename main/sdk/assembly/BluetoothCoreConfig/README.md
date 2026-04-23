@@ -46,6 +46,12 @@ Platform configuration for Bluetooth core features.
             <td>Enable BR/EDR legacy pairing.</td>
             <td></td>
         </tr>
+        <tr id="hci_command_timeout">
+            <td><code>hci_command_timeout</code></td>
+            <td><code>uint16</code></td>
+            <td>HCI command timeout in seconds.</td>
+            <td>10</td>
+        </tr>
         <tr id="fast_advertising">
             <td><code>fast_advertising</code></td>
             <td><code><a class='link' href="../LeAdvertisingConfig">LeAdvertisingConfig</code></td>
