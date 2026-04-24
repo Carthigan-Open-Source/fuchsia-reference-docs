@@ -647,6 +647,13 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
+        <tr id="RebootReason.SUSPENSION_FAILURE">
+<td><h3 id="RebootReason.SUSPENSION_FAILURE" class="add-link hide-from-toc">SUSPENSION_FAILURE</h3></td>
+            <td><code>29</code></td>
+            <td><p>The system failed to suspend or resume within the expected time.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
         <tr id="RebootReason.SYSTEM_UPDATE">
 <td><h3 id="RebootReason.SYSTEM_UPDATE" class="add-link hide-from-toc">SYSTEM_UPDATE</h3></td>
             <td><code>10</code></td>
@@ -665,7 +672,7 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
 ### ShutdownAction [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ShutdownAction data-text="ShutdownAction"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=178)*
+*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=182)*
 <p>How a device last shutdown.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 

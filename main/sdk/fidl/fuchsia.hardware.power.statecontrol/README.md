@@ -838,6 +838,13 @@ including within an automated test.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
+        <tr id="ShutdownReason.SUSPENSION_FAILURE">
+<td><h3 id="ShutdownReason.SUSPENSION_FAILURE" class="add-link hide-from-toc">SUSPENSION_FAILURE</h3></td>
+            <td><code>18</code></td>
+            <td><p>The system failed to suspend or resume within the expected time.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 
