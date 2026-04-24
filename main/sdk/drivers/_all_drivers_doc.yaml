@@ -854,18 +854,6 @@ drivers_documentation:
   short_description: Virtio emulation SCSI block driver
   supported_system_configurations: []
 - areas:
-  - Block
-  - Storage
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: zxcrypt
-  path: //src/devices/block/drivers/zxcrypt
-  short_description: Encrypter block device filter driver
-  supported_system_configurations: []
-- areas:
   - Board
   families: []
   manufacturer: ''
@@ -3507,17 +3495,6 @@ drivers_documentation:
   name: toy_driver
   path: //src/storage/block-relay/testing/toy-driver
   short_description: Toy driver for block-relay integration test
-  supported_system_configurations: []
-- areas:
-  - Storage
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: fvm
-  path: //src/storage/fvm/driver
-  short_description: Driver for the Fuchsia Volume Manager
   supported_system_configurations: []
 - areas:
   - DriverFramework
