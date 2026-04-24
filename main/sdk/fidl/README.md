@@ -1081,6 +1081,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.wlan.driver/index">fuchsia.wlan.driver</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.wlan.fullmac/index">fuchsia.wlan.fullmac</a></td>
     <td></td>
 </tr>

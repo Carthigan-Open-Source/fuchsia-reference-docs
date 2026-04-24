@@ -9,6 +9,91 @@
 
 ## **STRUCTS**
 
+### BssDescription  {#BssDescription data-text="BssDescription"}
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=154)*
+<p>Type corresponding to a BSSDescription defined by IEEE Std 802.11-2020 6.3.3.3.2</p>
+<p>This type only includes explicit fields for information frequently required
+from a BSSDescription. All other fields are left in a raw buffer of IEs as
+received in an advertisement from the AP, e.g., from a Beacon or Probe
+Response frame.</p>
+<p>The inclusion of a raw buffer of IEs ensures this type always includes all
+the information an AP advertises, no matter the version of Fuchsia the
+advertisement was received in.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="BssDescription.bssid">
+            <td><code>bssid</code></td>
+            <td>
+                <code><a class='link' href='#MacAddr'>MacAddr</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="BssDescription.bss_type">
+            <td><code>bss_type</code></td>
+            <td>
+                <code><a class='link' href='#BssType'>BssType</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="BssDescription.beacon_period">
+            <td><code>beacon_period</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="BssDescription.capability_info">
+            <td><code>capability_info</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityInfo'>CapabilityInfo</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="BssDescription.ies">
+            <td><code>ies</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td><p>Buffer of IEs as received in an advertisement. E.g., from a Beacon
+or Probe Response frame.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="BssDescription.channel">
+            <td><code>channel</code></td>
+            <td>
+                <code><a class='link' href='#WlanChannel'>WlanChannel</a></code>
+            </td>
+            <td><p>Channel information for this BSS.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="BssDescription.rssi_dbm">
+            <td><code>rssi_dbm</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td><p>The running average of received signal strength indicator in units of dBm.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="BssDescription.snr_db">
+            <td><code>snr_db</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td><p>The running average of snr in units of dB.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### CSsid  {#CSsid data-text="CSsid"}
 *Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=10)*
 
@@ -132,6 +217,41 @@ IEEE Std 802.11-2016, 9.4.2.159 - VHT Operation element</p>
 
 
 ## **ENUMS**
+
+### BssType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BssType data-text="BssType"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=123)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="BssType.UNKNOWN">
+<td><h3 id="BssType.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="BssType.INFRASTRUCTURE">
+<td><h3 id="BssType.INFRASTRUCTURE" class="add-link hide-from-toc">INFRASTRUCTURE</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="BssType.INDEPENDENT">
+<td><h3 id="BssType.INDEPENDENT" class="add-link hide-from-toc">INDEPENDENT</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="BssType.MESH">
+<td><h3 id="BssType.MESH" class="add-link hide-from-toc">MESH</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="BssType.PERSONAL">
+<td><h3 id="BssType.PERSONAL" class="add-link hide-from-toc">PERSONAL</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+</table>
 
 ### ChannelBandwidth [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ChannelBandwidth data-text="ChannelBandwidth"}
 Type: <code>uint32</code>
@@ -261,10 +381,32 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### GuardInterval [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GuardInterval data-text="GuardInterval"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=236)*
+<p>HT and VHT guard interval.
+See IEEE 802.11-2016 Table 19-1 and Table 21-1.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="GuardInterval.LONG_GI">
+<td><h3 id="GuardInterval.LONG_GI" class="add-link hide-from-toc">LONG_GI</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="GuardInterval.SHORT_GI">
+<td><h3 id="GuardInterval.SHORT_GI" class="add-link hide-from-toc">SHORT_GI</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+</table>
+
 ### KeyType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#KeyType data-text="KeyType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=82)*
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=83)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
@@ -1331,13 +1473,116 @@ and migrate the platform to use it.</p>
         </tr>
 </table>
 
+### WlanPhyType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanPhyType data-text="WlanPhyType"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=174)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="WlanPhyType.DSSS">
+<td><h3 id="WlanPhyType.DSSS" class="add-link hide-from-toc">DSSS</h3></td>
+            <td><code>1</code></td>
+            <td><p>IEEE 802.11-2016 Clause 15:
+Direct Sequence Spread Spectrum
+Supports 1, 2 Mbps.</p>
+</td>
+        </tr>
+        <tr id="WlanPhyType.HR">
+<td><h3 id="WlanPhyType.HR" class="add-link hide-from-toc">HR</h3></td>
+            <td><code>2</code></td>
+            <td><p>IEEE 802.11-2016 Clause 16:
+High Rate DSSS
+Supports 5.5, 11 Mbps.
+Also referred to as ERP-CCK</p>
+</td>
+        </tr>
+        <tr id="WlanPhyType.OFDM">
+<td><h3 id="WlanPhyType.OFDM" class="add-link hide-from-toc">OFDM</h3></td>
+            <td><code>3</code></td>
+            <td><p>IEEE 802.11a/g or IEEE 802.11-2016 Clause 17:
+Orthogonal Frequency Division Multiplexing
+Supports 6, 9, 12, 18, 24, 36, 48, and 54 Mbps.</p>
+</td>
+        </tr>
+        <tr id="WlanPhyType.ERP">
+<td><h3 id="WlanPhyType.ERP" class="add-link hide-from-toc">ERP</h3></td>
+            <td><code>4</code></td>
+            <td><p>IEEE 802.11g or IEEE 802.11-2016 Clause 18:
+Extended Rate PHY
+Supports 1, 2, 5.5, 11, 12, 24 Mbps + optionally 6, 54 Mbps.
+Encompasses DSSS/HR/OFDM rates and modulation.</p>
+</td>
+        </tr>
+        <tr id="WlanPhyType.HT">
+<td><h3 id="WlanPhyType.HT" class="add-link hide-from-toc">HT</h3></td>
+            <td><code>5</code></td>
+            <td><p>IEEE 802.11n or IEEE 802.11-2016 Clause 19:
+High Throughput PHY
+Supports rates up to 495 Mbps.</p>
+</td>
+        </tr>
+        <tr id="WlanPhyType.DMG">
+<td><h3 id="WlanPhyType.DMG" class="add-link hide-from-toc">DMG</h3></td>
+            <td><code>6</code></td>
+            <td><p>802.11ad or IEEE 802.11-2016 Clause 20:
+Directional Multi-Gigabit PHY</p>
+</td>
+        </tr>
+        <tr id="WlanPhyType.VHT">
+<td><h3 id="WlanPhyType.VHT" class="add-link hide-from-toc">VHT</h3></td>
+            <td><code>7</code></td>
+            <td><p>IEEE 802.11ac or IEEE 802.11-2016 Clause 21:
+Very High Throughput PHY
+Supports rates up to 6.9 Gbps.</p>
+</td>
+        </tr>
+        <tr id="WlanPhyType.TVHT">
+<td><h3 id="WlanPhyType.TVHT" class="add-link hide-from-toc">TVHT</h3></td>
+            <td><code>8</code></td>
+            <td><p>IEEE 802.11af or IEEE 802.11-2016 Clause 22:
+Television Very High Throughput PHY
+Supports rates of up to 568.9 Mbps in TV spectrum</p>
+</td>
+        </tr>
+        <tr id="WlanPhyType.S1G">
+<td><h3 id="WlanPhyType.S1G" class="add-link hide-from-toc">S1G</h3></td>
+            <td><code>9</code></td>
+            <td><p>IEEE 802.11ah or IEEE 802.11-2020 Clause 23:
+Sub 1-GHz PHY</p>
+</td>
+        </tr>
+        <tr id="WlanPhyType.CDMG">
+<td><h3 id="WlanPhyType.CDMG" class="add-link hide-from-toc">CDMG</h3></td>
+            <td><code>10</code></td>
+            <td><p>IEEE 802.11aj or IEEE 802.11-2020 Clause 24:
+China Directional Multi-Gigabit PHY</p>
+</td>
+        </tr>
+        <tr id="WlanPhyType.CMMG">
+<td><h3 id="WlanPhyType.CMMG" class="add-link hide-from-toc">CMMG</h3></td>
+            <td><code>11</code></td>
+            <td><p>IEEE 802.11aj or IEEE 802.11-2020 Clause 25:
+China Millimeter-wave Multi-Gigabit PHY</p>
+</td>
+        </tr>
+        <tr id="WlanPhyType.HE">
+<td><h3 id="WlanPhyType.HE" class="add-link hide-from-toc">HE</h3></td>
+            <td><code>12</code></td>
+            <td><p>IEEE 802.11ax: High Efficiency PHY
+Supports rates of up to 9.6 Gbps (whew!)</p>
+</td>
+        </tr>
+</table>
+
 
 ## **TABLES**
 
 ### SetKeyDescriptor  {#SetKeyDescriptor data-text="SetKeyDescriptor"}
 
 
-*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=91)*
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=93)*
 <p>IEEE Std 802.11-2020 6.3.19.1.2</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
@@ -1659,6 +1904,16 @@ Since the IE header is two octets, the whole IE max length is 257 octets.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="CapabilityInfo">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=141">CapabilityInfo</a></td>
+            <td>
+                <code>uint16</code></td>
+            <td><p>Corresponds to the Capability Information field defined by IEEE Std 802.11-2020, 9.4.1.4.
+This contains subfields that indicate support for requested or optional capabilities.</p>
+<p>TODO(https://fxbug.dev/367315525) Consider making this a bitfield.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
         <tr id="MacAddr">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=30">MacAddr</a></td>
             <td>
