@@ -81,8 +81,6 @@ toc:
   path: /reference/tools/fx/cmd/dis.md
 - title: "fetch-toolchain"
   path: /reference/tools/fx/cmd/fetch-toolchain.md
-- title: "g-build"
-  path: /reference/tools/fx/cmd/g-build.md
 - title: "get-main-pb-path"
   path: /reference/tools/fx/cmd/get-main-pb-path.md
 - title: "list-packages"
