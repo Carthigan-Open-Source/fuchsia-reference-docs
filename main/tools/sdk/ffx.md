@@ -19832,7 +19832,7 @@ Execute test suites on a target device
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx test run [--pilot <pilot>] [--test-file <test-file>] [-t <timeout>] [--test-filter <test-filter...>] [--realm <realm>] [--run-disabled] [--parallel <parallel>] [--max-severity-logs <max-severity-logs>] [--continue-on-timeout] [--stop-after-failures <stop-after-failures>] [--count <count>] [--experimental-parallel-execution <experimental-parallel-execution>] [--break-on-failure] [--filter-ansi] [--min-severity-logs <min-severity-logs...>] [--show-full-moniker-in-logs] [--output-directory <output-directory>] [--disable-output-directory] [--no-exception-channel] [--no-cases-equals-success] [test_args...]
+Usage:  ffx test run [--pilot <pilot>] [--test-file <test-file>] [-t <timeout>] [--test-filter <test-filter...>] [--realm <realm>] [--run-disabled] [--parallel <parallel>] [--max-severity-logs <max-severity-logs>] [--continue-on-timeout] [--stop-after-failures <stop-after-failures>] [--count <count>] [--experimental-parallel-execution <experimental-parallel-execution>] [--break-on-failure] [--filter-ansi] [--min-severity-logs <min-severity-logs...>] [--show-full-moniker-in-logs] [--output-directory <output-directory>] [--disable-output-directory] [--no-exception-channel] [--no-cases-equals-success] [--capture-syslog] [test_args...]
 
 ```
 
@@ -19859,6 +19859,7 @@ __Options__ | &nbsp;
 | <nobr>--disable-output-directory</nobr> | disable structured output to a directory. Note structured output is disabled by default, unless --output-directory is specified. This option supported an experiment which has been removed. It is now a no-op and will soon be removed.
 | <nobr>--no-exception-channel</nobr> | when set, prevents test_manager from creating exception channels that may confilict with those created by the test.
 | <nobr>--no-cases-equals-success</nobr> | when set, the test_filter selecting an empty set of cases to run is treated as success rather than failure.
+| <nobr>--capture-syslog</nobr> | indicates whether a syslog that covers the duration of the test run should be captured in the test output.
 
 
 
