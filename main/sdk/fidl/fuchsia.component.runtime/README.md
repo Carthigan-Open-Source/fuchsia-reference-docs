@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Capabilities {#Capabilities}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=234)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=288)*
 <p>An API for creating and manipulating references to runtime capabilities in
 the component framework. These capabilities are all reference counted by
 component manager, and when accessed with this protocol the references are
@@ -931,7 +931,7 @@ methods in this API. The creation may not be complete before then.</p>
 </table>
 
 ## ConnectorRouter {#ConnectorRouter}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=63)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=64)*
 <p>A factory for <code>Connector</code> capabilities.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -991,7 +991,7 @@ will be closed.</li>
 </table>
 
 ## DataRouter {#DataRouter}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=139)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=140)*
 <p>A factory for <code>Data</code> capabilities.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1051,7 +1051,7 @@ will be closed.</li>
 </table>
 
 ## DictionaryKeyIterator {#DictionaryKeyIterator}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=207)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=261)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -1080,7 +1080,7 @@ when there are no more keys to iterate.</p>
 </table>
 
 ## DictionaryRouter {#DictionaryRouter}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=114)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=115)*
 <p>A factory for <code>Dictionary</code> capabilities.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1140,7 +1140,7 @@ will be closed.</li>
 </table>
 
 ## DirConnectorRouter {#DirConnectorRouter}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=88)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=89)*
 <p>A factory for <code>DirConnector</code> capabilities.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1200,7 +1200,7 @@ will be closed.</li>
 </table>
 
 ## DirReceiver {#DirReceiver}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=51)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=52)*
 <p>A <code>DirReceiver</code> represents the receiving end of a <code>DirConnector</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1238,7 +1238,7 @@ been given to any <code>DirConnector</code> associated with this <code>DirReceiv
 
 
 ## Receiver {#Receiver}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=40)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=41)*
 <p>A <code>Receiver</code> represents the receiving end of a <code>Connector</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1267,27 +1267,27 @@ been given to any <code>Connector</code> associated with this <code>Receiver</co
 ## **STRUCTS**
 
 ### Capabilities_CapabilityAssociateHandle_Response  {#Capabilities_CapabilityAssociateHandle_Response data-text="Capabilities_CapabilityAssociateHandle_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=511)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=565)*
 
 &lt;EMPTY&gt;
 
 ### Capabilities_ConnectorCreate_Response  {#Capabilities_ConnectorCreate_Response data-text="Capabilities_ConnectorCreate_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=244)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=298)*
 
 &lt;EMPTY&gt;
 
 ### Capabilities_ConnectorOpen_Response  {#Capabilities_ConnectorOpen_Response data-text="Capabilities_ConnectorOpen_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=335)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=389)*
 
 &lt;EMPTY&gt;
 
 ### Capabilities_ConnectorRouterCreate_Response  {#Capabilities_ConnectorRouterCreate_Response data-text="Capabilities_ConnectorRouterCreate_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=282)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=336)*
 
 &lt;EMPTY&gt;
 
 ### Capabilities_ConnectorRouterRoute_Response  {#Capabilities_ConnectorRouterRoute_Response data-text="Capabilities_ConnectorRouterRoute_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=432)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=486)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1302,17 +1302,17 @@ been given to any <code>Connector</code> associated with this <code>Receiver</co
 </table>
 
 ### Capabilities_DataCreate_Response  {#Capabilities_DataCreate_Response data-text="Capabilities_DataCreate_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=272)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=326)*
 
 &lt;EMPTY&gt;
 
 ### Capabilities_DataRouterCreate_Response  {#Capabilities_DataRouterCreate_Response data-text="Capabilities_DataRouterCreate_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=312)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=366)*
 
 &lt;EMPTY&gt;
 
 ### Capabilities_DataRouterRoute_Response  {#Capabilities_DataRouterRoute_Response data-text="Capabilities_DataRouterRoute_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=497)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=551)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1327,12 +1327,12 @@ been given to any <code>Connector</code> associated with this <code>Receiver</co
 </table>
 
 ### Capabilities_DictionaryCreate_Response  {#Capabilities_DictionaryCreate_Response data-text="Capabilities_DictionaryCreate_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=263)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=317)*
 
 &lt;EMPTY&gt;
 
 ### Capabilities_DictionaryGet_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Capabilities_DictionaryGet_Response data-text="Capabilities_DictionaryGet_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=377)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=431)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1347,17 +1347,17 @@ been given to any <code>Connector</code> associated with this <code>Receiver</co
 </table>
 
 ### Capabilities_DictionaryInsert_Response  {#Capabilities_DictionaryInsert_Response data-text="Capabilities_DictionaryInsert_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=361)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=415)*
 
 &lt;EMPTY&gt;
 
 ### Capabilities_DictionaryIterateKeys_Response  {#Capabilities_DictionaryIterateKeys_Response data-text="Capabilities_DictionaryIterateKeys_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=406)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=460)*
 
 &lt;EMPTY&gt;
 
 ### Capabilities_DictionaryRemove_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Capabilities_DictionaryRemove_Response data-text="Capabilities_DictionaryRemove_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=397)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=451)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1372,12 +1372,12 @@ been given to any <code>Connector</code> associated with this <code>Receiver</co
 </table>
 
 ### Capabilities_DictionaryRouterCreate_Response  {#Capabilities_DictionaryRouterCreate_Response data-text="Capabilities_DictionaryRouterCreate_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=302)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=356)*
 
 &lt;EMPTY&gt;
 
 ### Capabilities_DictionaryRouterRoute_Response  {#Capabilities_DictionaryRouterRoute_Response data-text="Capabilities_DictionaryRouterRoute_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=476)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=530)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1392,22 +1392,22 @@ been given to any <code>Connector</code> associated with this <code>Receiver</co
 </table>
 
 ### Capabilities_DirConnectorCreate_Response  {#Capabilities_DirConnectorCreate_Response data-text="Capabilities_DirConnectorCreate_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=255)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=309)*
 
 &lt;EMPTY&gt;
 
 ### Capabilities_DirConnectorOpen_Response  {#Capabilities_DirConnectorOpen_Response data-text="Capabilities_DirConnectorOpen_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=353)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=407)*
 
 &lt;EMPTY&gt;
 
 ### Capabilities_DirConnectorRouterCreate_Response  {#Capabilities_DirConnectorRouterCreate_Response data-text="Capabilities_DirConnectorRouterCreate_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=292)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=346)*
 
 &lt;EMPTY&gt;
 
 ### Capabilities_DirConnectorRouterRoute_Response  {#Capabilities_DirConnectorRouterRoute_Response data-text="Capabilities_DirConnectorRouterRoute_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=454)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=508)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1422,12 +1422,12 @@ been given to any <code>Connector</code> associated with this <code>Receiver</co
 </table>
 
 ### Capabilities_InstanceTokenCreate_Response  {#Capabilities_InstanceTokenCreate_Response data-text="Capabilities_InstanceTokenCreate_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=322)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=376)*
 
 &lt;EMPTY&gt;
 
 ### ConnectorRouter_Route_Response  {#ConnectorRouter_Route_Response data-text="ConnectorRouter_Route_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=81)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=82)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1442,7 +1442,7 @@ been given to any <code>Connector</code> associated with this <code>Receiver</co
 </table>
 
 ### DataRouter_Route_Response  {#DataRouter_Route_Response data-text="DataRouter_Route_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=157)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=158)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1457,7 +1457,7 @@ been given to any <code>Connector</code> associated with this <code>Receiver</co
 </table>
 
 ### DictionaryRouter_Route_Response  {#DictionaryRouter_Route_Response data-text="DictionaryRouter_Route_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=132)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=133)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1472,7 +1472,7 @@ been given to any <code>Connector</code> associated with this <code>Receiver</co
 </table>
 
 ### DirConnectorRouter_Route_Response  {#DirConnectorRouter_Route_Response data-text="DirConnectorRouter_Route_Response"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=106)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=107)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1492,7 +1492,7 @@ been given to any <code>Connector</code> associated with this <code>Receiver</co
 ### CapabilitiesError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CapabilitiesError data-text="CapabilitiesError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=216)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=270)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -1547,7 +1547,7 @@ Type: <code>uint32</code>
 ### CapabilityType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CapabilityType data-text="CapabilityType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=12)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=13)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -1602,7 +1602,7 @@ Type: <code>uint32</code>
 ### RouterError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RouterError data-text="RouterError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=174)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=176)*
 <p>The error values returned when a route operation fails.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1643,7 +1643,7 @@ Type: <code>uint32</code>
 ### RouterResponse [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RouterResponse data-text="RouterResponse"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=164)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=166)*
 <p>The error values returned when a route operation succeeds.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1669,7 +1669,7 @@ Type: <code>uint32</code>
 ### CapabilitiesDictionaryRemoveRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CapabilitiesDictionaryRemoveRequest data-text="CapabilitiesDictionaryRemoveRequest"}
 
 
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=393)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=447)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1702,7 +1702,7 @@ Type: <code>uint32</code>
 ### CapabilitiesDirConnectorOpenRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CapabilitiesDirConnectorOpenRequest data-text="CapabilitiesDirConnectorOpenRequest"}
 
 
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=348)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=402)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1740,29 +1740,148 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### RouteRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RouteRequest data-text="RouteRequest"}
+### RouteRequest  {#RouteRequest data-text="RouteRequest"}
 
 
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=202)*
-<p>Contains metadata on how to route a capability, and a token representing the
-component that started the route.</p>
-<p><code>metadata</code> is a dictionary, which contains data capabilities used by
-component manager to track things like the type of the route (e.g. protocol,
-storage, runner, ...), the rights on a directory route, and the scope on an
-event stream route. Generally an empty dictionary is safe to pass to
-component manager.</p>
-<p>Either both fields must be set, or neither.</p>
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=197)*
+<p>Contains metadata about the requested capability, which can be used to
+modify the returned capability (such as reducing directory rights), or used
+to reject the route (i.e. return an error).</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="RouteRequest.metadata">
-<td><h3 id="RouteRequest.metadata" class="add-link hide-from-toc">1</h3></td>
-            <td><code>metadata</code></td>
+        <tr id="RouteRequest.build_type_name">
+<td><h3 id="RouteRequest.build_type_name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>build_type_name</code></td>
             <td>
-                <code>handle&lt;eventpair&gt;</code>
+                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#name'>name</a></code>
             </td>
-            <td></td>
+            <td><p>The build-time type of the capability that's being routed (e.g.
+protocol, storage, or resolver). Should always be set.</p>
+</td>
+        </tr>
+        <tr id="RouteRequest.availability">
+<td><h3 id="RouteRequest.availability" class="add-link hide-from-toc">2</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Availability'>Availability</a></code>
+            </td>
+            <td><p>The availability of the requested capability. Should always be set.</p>
+</td>
+        </tr>
+        <tr id="RouteRequest.directory_rights">
+<td><h3 id="RouteRequest.directory_rights" class="add-link hide-from-toc">3</h3></td>
+            <td><code>directory_rights</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Flags'>Flags</a></code>
+            </td>
+            <td><p>The rights the directory is being requested at. Should be set when
+routing a directory or storage capability.</p>
+</td>
+        </tr>
+        <tr id="RouteRequest.directory_intermediate_rights">
+<td><h3 id="RouteRequest.directory_intermediate_rights" class="add-link hide-from-toc">4</h3></td>
+            <td><code>directory_intermediate_rights</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Flags'>Flags</a></code>
+            </td>
+            <td><p>The rights associated with the previous declaration in a multi-step
+route. Should be set when routing a directory or storage capability.</p>
+</td>
+        </tr>
+        <tr id="RouteRequest.inherit_rights">
+<td><h3 id="RouteRequest.inherit_rights" class="add-link hide-from-toc">5</h3></td>
+            <td><code>inherit_rights</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether or not directory rights should be inherited from the capability
+declaration if they are not present in an expose or offer declaration.
+Must be set when routing a directory or storage capability.</p>
+</td>
+        </tr>
+        <tr id="RouteRequest.sub_directory_path">
+<td><h3 id="RouteRequest.sub_directory_path" class="add-link hide-from-toc">6</h3></td>
+            <td><code>sub_directory_path</code></td>
+            <td>
+                <code>string:1024</code>
+            </td>
+            <td><p>The sub-path at which a directory capability should be connected. May be
+set when routing a directory or storage capability.</p>
+</td>
+        </tr>
+        <tr id="RouteRequest.isolated_storage_path">
+<td><h3 id="RouteRequest.isolated_storage_path" class="add-link hide-from-toc">7</h3></td>
+            <td><code>isolated_storage_path</code></td>
+            <td>
+                <code>string:1024</code>
+            </td>
+            <td><p>The path within the backing directory that a used storage capability
+will be connected to.</p>
+</td>
+        </tr>
+        <tr id="RouteRequest.storage_sub_directory_path">
+<td><h3 id="RouteRequest.storage_sub_directory_path" class="add-link hide-from-toc">8</h3></td>
+            <td><code>storage_sub_directory_path</code></td>
+            <td>
+                <code>string:1024</code>
+            </td>
+            <td><p>The subdirectory inside of the storage backing directory's subdirectory
+to use, if any. The difference between this and sub_directory_path is
+that a) the sub_directory_path generically refers to the subdirectory of
+a directory capability, and b) the sub_directory_path is appended to the
+isolated_storage_path first (which is a path into a backing directory),
+and component_manager will create the storage_sub_directory_path if it
+doesn't exist but won't create sub_directory_path. Accordingly, the
+complete path to a storage capability within the backing directory is
+{isolated_storage_path}/{sub_directory_path}/{storage_sub_directory_path}.</p>
+<p>Should be set when routing a storage capability.</p>
+</td>
+        </tr>
+        <tr id="RouteRequest.storage_source_moniker">
+<td><h3 id="RouteRequest.storage_source_moniker" class="add-link hide-from-toc">9</h3></td>
+            <td><code>storage_source_moniker</code></td>
+            <td>
+                <code>string:4096</code>
+            </td>
+            <td><p>The moniker of a component that provides a storage build-time
+capability. Should be set when routing the backing directory of a
+storage capability.</p>
+</td>
+        </tr>
+        <tr id="RouteRequest.event_stream_scope_moniker">
+<td><h3 id="RouteRequest.event_stream_scope_moniker" class="add-link hide-from-toc">10</h3></td>
+            <td><code>event_stream_scope_moniker</code></td>
+            <td>
+                <code>string:4096</code>
+            </td>
+            <td><p>The moniker of the component that has set a scope on an event stream.
+May be set when routing an event stream.</p>
+</td>
+        </tr>
+        <tr id="RouteRequest.event_stream_scope">
+<td><h3 id="RouteRequest.event_stream_scope" class="add-link hide-from-toc">11</h3></td>
+            <td><code>event_stream_scope</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Ref'>Ref</a>&gt;</code>
+            </td>
+            <td><p>The scope(s) from which the consumer of this event stream will be able
+to observe events. Relative to the <code>scope_moniker</code>. May be set when
+routing an event stream.</p>
+</td>
+        </tr>
+        <tr id="RouteRequest.skip_policy_checks">
+<td><h3 id="RouteRequest.skip_policy_checks" class="add-link hide-from-toc">12</h3></td>
+            <td><code>skip_policy_checks</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Disables allowlist checking for the routed capability. This flag is
+ignored when not running on host, and is necessary for performing checks
+on intermediate routes in scrutiny (e.g. routing from an &quot;offer&quot; and not
+a &quot;use&quot;). May be set for any build-time capability type.</p>
+</td>
         </tr>
 </table>
 
@@ -1770,7 +1889,7 @@ component manager.</p>
 ## **UNIONS**
 
 ### Capabilities_CapabilityAssociateHandle_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_CapabilityAssociateHandle_Result data-text="Capabilities_CapabilityAssociateHandle_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=511)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=565)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_CapabilityAssociateHandle_Result.response">
@@ -1800,7 +1919,7 @@ component manager.</p>
 </table>
 
 ### Capabilities_ConnectorCreate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_ConnectorCreate_Result data-text="Capabilities_ConnectorCreate_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=244)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=298)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_ConnectorCreate_Result.response">
@@ -1830,7 +1949,7 @@ component manager.</p>
 </table>
 
 ### Capabilities_ConnectorOpen_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_ConnectorOpen_Result data-text="Capabilities_ConnectorOpen_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=335)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=389)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_ConnectorOpen_Result.response">
@@ -1860,7 +1979,7 @@ component manager.</p>
 </table>
 
 ### Capabilities_ConnectorRouterCreate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_ConnectorRouterCreate_Result data-text="Capabilities_ConnectorRouterCreate_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=282)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=336)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_ConnectorRouterCreate_Result.response">
@@ -1890,7 +2009,7 @@ component manager.</p>
 </table>
 
 ### Capabilities_ConnectorRouterRoute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_ConnectorRouterRoute_Result data-text="Capabilities_ConnectorRouterRoute_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=432)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=486)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_ConnectorRouterRoute_Result.response">
@@ -1920,7 +2039,7 @@ component manager.</p>
 </table>
 
 ### Capabilities_DataCreate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_DataCreate_Result data-text="Capabilities_DataCreate_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=272)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=326)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_DataCreate_Result.response">
@@ -1950,7 +2069,7 @@ component manager.</p>
 </table>
 
 ### Capabilities_DataGet_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_DataGet_Result data-text="Capabilities_DataGet_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=412)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=466)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_DataGet_Result.response">
@@ -1980,7 +2099,7 @@ component manager.</p>
 </table>
 
 ### Capabilities_DataRouterCreate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_DataRouterCreate_Result data-text="Capabilities_DataRouterCreate_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=312)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=366)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_DataRouterCreate_Result.response">
@@ -2010,7 +2129,7 @@ component manager.</p>
 </table>
 
 ### Capabilities_DataRouterRoute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_DataRouterRoute_Result data-text="Capabilities_DataRouterRoute_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=497)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=551)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_DataRouterRoute_Result.response">
@@ -2040,7 +2159,7 @@ component manager.</p>
 </table>
 
 ### Capabilities_DictionaryCreate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_DictionaryCreate_Result data-text="Capabilities_DictionaryCreate_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=263)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=317)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_DictionaryCreate_Result.response">
@@ -2070,7 +2189,7 @@ component manager.</p>
 </table>
 
 ### Capabilities_DictionaryGet_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Capabilities_DictionaryGet_Result data-text="Capabilities_DictionaryGet_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=377)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=431)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_DictionaryGet_Result.response">
@@ -2100,7 +2219,7 @@ component manager.</p>
 </table>
 
 ### Capabilities_DictionaryInsert_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_DictionaryInsert_Result data-text="Capabilities_DictionaryInsert_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=361)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=415)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_DictionaryInsert_Result.response">
@@ -2130,7 +2249,7 @@ component manager.</p>
 </table>
 
 ### Capabilities_DictionaryIterateKeys_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_DictionaryIterateKeys_Result data-text="Capabilities_DictionaryIterateKeys_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=406)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=460)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_DictionaryIterateKeys_Result.response">
@@ -2160,7 +2279,7 @@ component manager.</p>
 </table>
 
 ### Capabilities_DictionaryRemove_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Capabilities_DictionaryRemove_Result data-text="Capabilities_DictionaryRemove_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=397)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=451)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_DictionaryRemove_Result.response">
@@ -2190,7 +2309,7 @@ component manager.</p>
 </table>
 
 ### Capabilities_DictionaryRouterCreate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_DictionaryRouterCreate_Result data-text="Capabilities_DictionaryRouterCreate_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=302)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=356)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_DictionaryRouterCreate_Result.response">
@@ -2220,7 +2339,7 @@ component manager.</p>
 </table>
 
 ### Capabilities_DictionaryRouterRoute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_DictionaryRouterRoute_Result data-text="Capabilities_DictionaryRouterRoute_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=476)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=530)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_DictionaryRouterRoute_Result.response">
@@ -2250,7 +2369,7 @@ component manager.</p>
 </table>
 
 ### Capabilities_DirConnectorCreate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_DirConnectorCreate_Result data-text="Capabilities_DirConnectorCreate_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=255)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=309)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_DirConnectorCreate_Result.response">
@@ -2280,7 +2399,7 @@ component manager.</p>
 </table>
 
 ### Capabilities_DirConnectorOpen_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_DirConnectorOpen_Result data-text="Capabilities_DirConnectorOpen_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=353)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=407)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_DirConnectorOpen_Result.response">
@@ -2310,7 +2429,7 @@ component manager.</p>
 </table>
 
 ### Capabilities_DirConnectorRouterCreate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_DirConnectorRouterCreate_Result data-text="Capabilities_DirConnectorRouterCreate_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=292)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=346)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_DirConnectorRouterCreate_Result.response">
@@ -2340,7 +2459,7 @@ component manager.</p>
 </table>
 
 ### Capabilities_DirConnectorRouterRoute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_DirConnectorRouterRoute_Result data-text="Capabilities_DirConnectorRouterRoute_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=454)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=508)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_DirConnectorRouterRoute_Result.response">
@@ -2370,7 +2489,7 @@ component manager.</p>
 </table>
 
 ### Capabilities_InstanceTokenCreate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capabilities_InstanceTokenCreate_Result data-text="Capabilities_InstanceTokenCreate_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=322)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=376)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Capabilities_InstanceTokenCreate_Result.response">
@@ -2400,7 +2519,7 @@ component manager.</p>
 </table>
 
 ### ConnectorRouter_Route_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConnectorRouter_Route_Result data-text="ConnectorRouter_Route_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=81)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=82)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ConnectorRouter_Route_Result.response">
@@ -2430,7 +2549,7 @@ component manager.</p>
 </table>
 
 ### Data [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Data data-text="Data"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=30)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=31)*
 <p>Static data which may be put in a dictionary or returned by a router. This
 is useful for setting values in the metadata of a <code>RouteRequest</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -2471,7 +2590,7 @@ is useful for setting values in the metadata of a <code>RouteRequest</code>.</p>
 </table>
 
 ### DataRouter_Route_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DataRouter_Route_Result data-text="DataRouter_Route_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=157)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=158)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DataRouter_Route_Result.response">
@@ -2501,7 +2620,7 @@ is useful for setting values in the metadata of a <code>RouteRequest</code>.</p>
 </table>
 
 ### DictionaryRouter_Route_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DictionaryRouter_Route_Result data-text="DictionaryRouter_Route_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=132)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=133)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DictionaryRouter_Route_Result.response">
@@ -2531,7 +2650,7 @@ is useful for setting values in the metadata of a <code>RouteRequest</code>.</p>
 </table>
 
 ### DirConnectorRouter_Route_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DirConnectorRouter_Route_Result data-text="DirConnectorRouter_Route_Result"}
-*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=106)*
+*Defined in [fuchsia.component.runtime/capabilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=107)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DirConnectorRouter_Route_Result.response">
@@ -2567,7 +2686,7 @@ is useful for setting values in the metadata of a <code>RouteRequest</code>.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_DATA_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=25">MAX_DATA_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runtime/capabilities.fidl;l=26">MAX_DATA_LENGTH</a></td>
                 <td>
                     <code>8192</code>
                 </td>
