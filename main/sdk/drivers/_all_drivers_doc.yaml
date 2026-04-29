@@ -696,30 +696,6 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: gpt
-  path: //src/devices/block/drivers/gpt
-  short_description: GUID Partition Table driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: mbr
-  path: //src/devices/block/drivers/mbr
-  short_description: Master Boot Record partitions manager driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
   name: nvme
   path: //src/devices/block/drivers/nvme
   short_description: NVMe controller driver
