@@ -95,22 +95,10 @@ Configuration options for the Bluetooth HFP Audio Gateway component ('bt-hfp-aud
     <td>Configuration options for a blob filesystem.</td>
 </tr>
 <tr>
-    <td><a href="/reference/assembly/BlobfsCacheEvictionPolicy">BlobfsCacheEvictionPolicy</a></td>
-    <td>Failed to generate docs for complex BlobfsCacheEvictionPolicy enum: b/332348955 or b/436293725
-
-Eviction policies for blob cache management.</td>
-</tr>
-<tr>
     <td><a href="/reference/assembly/BlobfsLayout">BlobfsLayout</a></td>
     <td>Failed to generate docs for complex BlobfsLayout enum: b/332348955 or b/436293725
 
 The internal layout of blobfs.</td>
-</tr>
-<tr>
-    <td><a href="/reference/assembly/BlobfsWriteCompressionAlgorithm">BlobfsWriteCompressionAlgorithm</a></td>
-    <td>Failed to generate docs for complex BlobfsWriteCompressionAlgorithm enum: b/332348955 or b/436293725
-
-Compression algorithms</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/BluetoothConfig">BluetoothConfig</a></td>
