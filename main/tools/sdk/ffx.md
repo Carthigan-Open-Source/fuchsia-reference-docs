@@ -17917,6 +17917,7 @@ __Subcommands__ | &nbsp;
 | [status](#ffx_target_status) | Run status checks step by step to determine a device's state
 | [update](#ffx_target_update) | Update base system software on target
 | [wait](#ffx_target_wait) | Wait until able to establish a remote control connection to the target.
+| [wipe](#ffx_target_wipe) | Performs a factory data reset
 
 
 
@@ -19742,6 +19743,33 @@ __Options__ | &nbsp;
 __Errors__ | &nbsp;
 ----------- | ------
 | 1 | Timeout while getting ssh address
+
+
+### wipe {#ffx_target_wipe}
+
+Performs a factory data reset
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target wipe [--force]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--force</nobr> | reset without prompting for confirmation
+
+
+
+
+
+
+__Notes__
+
+* <pre>Performs a factory data reset. Uses the 'fuchsia.recovery.FactoryReset' FIDL API to send the reset command.</pre>
+
+
 
 
 ## test {#ffx_test}
