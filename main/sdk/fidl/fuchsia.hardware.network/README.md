@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=108)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=112)*
 <p>A Network Device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -594,7 +594,7 @@ occur, the oldest samples will be dropped to make room for new ones.</li>
 
 
 ## PortWatcher {#PortWatcher}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=171)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=175)*
 <p>Provides iteration over and updates for ports attached to a device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -767,6 +767,100 @@ the port.</li>
         </tr>
 </table>
 
+### RegisterForTx {#Session.RegisterForTx}
+
+<p>Asks the network device to register the VMO for Tx.</p>
+<p>The network device prepares the VMOs in order and stops at the first
+error if any. It returns how many VMOs have been prepared alongside with
+the first error encountered. Note that network-device itself does not
+try to release earlier VMOs for a later error. It is up to the client
+how to recover from an error.</p>
+<ul>
+<li>error <code>ZX_ERR_NOT_FOUND</code> if any of the VmoId is unknown.</li>
+<li>error other zx status that can be reported by the driver.</li>
+</ul>
+
+
+
+#### Request {#Session.RegisterForTx_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>vmos</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#VmoId'>VmoId</a>&gt;:32</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Session.RegisterForTx_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>successful</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+</table>
+
+### UnregisterForTx {#Session.UnregisterForTx}
+
+<p>Tells the device that the client will no longer use the VMO for Tx,
+if the VMO is also unused for Rx, the device is free to release it
+at the implementation driver.</p>
+<p>The network device processes the VMOs in order and stops at the first
+error if any. It returns how many VMOs have been marked as unused for Tx
+alongside with the first error encountered. Note that network-device
+itself does not try to re-register earlier VMOs for a later error. It is
+up to the client how to recover from an error.</p>
+<ul>
+<li>error <code>ZX_ERR_NOT_FOUND</code> if any of the VmoId is unknown.</li>
+<li>error other zx status that can be reported by the driver.</li>
+</ul>
+
+
+
+#### Request {#Session.UnregisterForTx_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>vmos</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#VmoId'>VmoId</a>&gt;:32</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Session.UnregisterForTx_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>successful</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+        </tr>
+</table>
+
 ### WatchDelegatedRxLease {#Session.WatchDelegatedRxLease}
 
 <p>Watchers for delegated receive wakeup leases.</p>
@@ -842,7 +936,7 @@ status changed happened since the last call to <code>WatchStatus</code>.</p>
 ## **STRUCTS**
 
 ### Device_OpenSession_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_OpenSession_Response data-text="Device_OpenSession_Response"}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=132)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=136)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -865,13 +959,13 @@ status changed happened since the last call to <code>WatchStatus</code>.</p>
 </table>
 
 ### Empty  {#Empty data-text="Empty"}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=193)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=197)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 &lt;EMPTY&gt;
 
 ### Fifos [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Fifos data-text="Fifos"}
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=114)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=148)*
 <p>Data-plane FIFOs.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1193,10 +1287,47 @@ place.</p>
 
 ## **TABLES**
 
+### DataVmo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DataVmo data-text="DataVmo"}
+
+
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=176)*
+<p>A VMO that can be used for data-plane operations.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DataVmo.id">
+<td><h3 id="DataVmo.id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#VmoId'>VmoId</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DataVmo.vmo">
+<td><h3 id="DataVmo.vmo" class="add-link hide-from-toc">2</h3></td>
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DataVmo.num_rx_buffers">
+<td><h3 id="DataVmo.num_rx_buffers" class="add-link hide-from-toc">3</h3></td>
+            <td><code>num_rx_buffers</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Netdevice needs this information to decide when to safely unregister and
+decommit.</p>
+</td>
+        </tr>
+</table>
+
 ### DelegatedRxLease [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DelegatedRxLease data-text="DelegatedRxLease"}
 
 
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=162)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=220)*
 <p>An acquired lease that is propagated up to applications.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1363,12 +1494,23 @@ semantic acceleration features described by <a class='link' href='#TxAcceleratio
 <p>Interpreted as empty if not provided.</p>
 </td>
         </tr>
+        <tr id="DeviceBaseInfo.min_rx_buffers">
+<td><h3 id="DeviceBaseInfo.min_rx_buffers" class="add-link hide-from-toc">12</h3></td>
+            <td><code>min_rx_buffers</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Minimum amount of Rx buffers the client needs to prepare for the
+network device. Client should use this information to select its
+VMO sizes if using multi-VMO support.</p>
+</td>
+        </tr>
 </table>
 
 ### DeviceInfo  {#DeviceInfo data-text="DeviceInfo"}
 
 
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=92)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=96)*
 <p>Network device information.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1562,7 +1704,7 @@ and trailer bytes for whatever protocols this port supports.</p>
 ### SessionInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SessionInfo data-text="SessionInfo"}
 
 
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=129)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=187)*
 <p>Session configuration.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1583,11 +1725,11 @@ and trailer bytes for whatever protocols this port supports.</p>
 <td><h3 id="SessionInfo.data" class="add-link hide-from-toc">2</h3></td>
             <td><code>data</code></td>
             <td>
-                <code>handle&lt;vmo&gt;</code>
+                <code>vector&lt;<a class='link' href='#DataVmo'>DataVmo</a>&gt;:32</code>
             </td>
-            <td><p>VMO containing frame data. Required.</p>
-<p>Descriptors contain byte-offsets that are used to index arbitrary
-regions in <code>data</code>.</p>
+            <td><p>VMOs containing frame data. Required</p>
+<p>Descriptors contain byte-offsets and vmo ids that are used to index regions
+in data VMOs.</p>
 </td>
         </tr>
         <tr id="SessionInfo.descriptor_version">
@@ -1639,7 +1781,7 @@ in the range [0, <code>descriptor_count</code>).</p>
 ## **UNIONS**
 
 ### DelegatedRxLeaseHandle [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DelegatedRxLeaseHandle data-text="DelegatedRxLeaseHandle"}
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=184)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=242)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DelegatedRxLeaseHandle.channel">
@@ -1665,7 +1807,7 @@ in the range [0, <code>descriptor_count</code>).</p>
 </table>
 
 ### DevicePortEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DevicePortEvent data-text="DevicePortEvent"}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=199)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=203)*
 <p>Port creation and destruction events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 <table>
@@ -1709,7 +1851,7 @@ in the range [0, <code>descriptor_count</code>).</p>
 </table>
 
 ### Device_OpenSession_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_OpenSession_Result data-text="Device_OpenSession_Result"}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=132)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=136)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_OpenSession_Result.response">
@@ -1949,7 +2091,7 @@ session.</p>
 ### SessionFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SessionFlags data-text="SessionFlags"}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=93)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=127)*
 <p>Additional session options.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -2166,6 +2308,16 @@ respective acceleration flags bitfield.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
+        <tr id="MAX_DATA_VMOS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=163">MAX_DATA_VMOS</a></td>
+                <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>The maximum number of Data VMOs that may exist.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
         <tr id="MAX_DESCRIPTOR_CHAIN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=66">MAX_DESCRIPTOR_CHAIN</a></td>
                 <td>
@@ -2232,24 +2384,35 @@ respective acceleration flags bitfield.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
+        <tr id="VmoId">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=172">VmoId</a></td>
+            <td>
+                <code>uint8</code></td>
+            <td><p>VMO identifier.</p>
+<p>VMO identifiers are always in the range [0, <a class='link' href='#MAX_DATA_VMOS'>MAX_DATA_VMOS</a>).</p>
+<p>VMO identifiers are reported to device implementations and used to locate
+buffers.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ## **SERVICES**
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=162)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=166)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=163">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=167">device</a></td>
             <td>
                 <code>fuchsia.hardware.network/Device</code>
             </td>
             <td>Channel</td>
         </tr>
         <tr id="device_topology">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=166">device_topology</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=170">device_topology</a></td>
             <td>
                 <code>fuchsia.device.fs/TopologicalPath</code>
             </td>
