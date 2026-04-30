@@ -7,7 +7,10 @@ Locally replicate the result of infra builds and tests
 This command attempts to replicate the result of an infra builder by reading
 build information and translating to corresponding local 'fx' commands.
 
-usage: fx repro [-h|--help] <BUILD_ID>|<BUILD_URL>|<FINT_PARAMS_FILE>
+usage: fx repro [-h|--help] [--minimal] <BUILD_ID>|<BUILD_URL>|<FINT_PARAMS_FILE>
+
+ --minimal: only set failed test targets instead of the full build configuration.
+            Requires a BUILD_ID or BUILD_URL.
 
  BUILD_ID: the id of a build, prefixed or not by "b". For example:
       b8860637037546448224 or 8860637037546448224
