@@ -1135,7 +1135,7 @@ intended and valid (e.g. a pointing touch)</p>
 ### DeviceDescriptor  {#DeviceDescriptor data-text="DeviceDescriptor"}
 
 
-*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=25)*
+*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=42)*
 <p><code>DeviceDescriptor</code> describes a physical input device. Some physical devices may
 send multiple types of reports (E.g: a physical touchscreen can send touch and
 stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).</p>
@@ -1204,7 +1204,7 @@ between physical devices.</p>
 ### DeviceInformation  {#DeviceInformation data-text="DeviceInformation"}
 
 
-*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=15)*
+*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=17)*
 <p>DeviceInformation provides more information about the device and lets a
 client distinguish between devices (e.g between two touchscreens that come
 from different vendors). If the device is a HID device, then the id
@@ -1245,6 +1245,39 @@ responsibility to assign sensible ids.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td></td>
+        </tr>
+        <tr id="DeviceInformation.manufacturer_name">
+<td><h3 id="DeviceInformation.manufacturer_name" class="add-link hide-from-toc">5</h3></td>
+            <td><code>manufacturer_name</code></td>
+            <td>
+                <code>string:256</code>
+            </td>
+            <td><p>Human-readable name of the manufacturer. Optional.
+Must be non-empty if present.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="DeviceInformation.product_name">
+<td><h3 id="DeviceInformation.product_name" class="add-link hide-from-toc">6</h3></td>
+            <td><code>product_name</code></td>
+            <td>
+                <code>string:256</code>
+            </td>
+            <td><p>Human-readable name of the product. Optional.
+Must be non-empty if present.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="DeviceInformation.serial_number">
+<td><h3 id="DeviceInformation.serial_number" class="add-link hide-from-toc">7</h3></td>
+            <td><code>serial_number</code></td>
+            <td>
+                <code>string:256</code>
+            </td>
+            <td><p>Serial number of the device. Optional.
+Must be non-empty if present.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
 </table>
 
@@ -1653,7 +1686,7 @@ The main use of position is from virtual mice like over VNC.</p>
 ### OutputDescriptor  {#OutputDescriptor data-text="OutputDescriptor"}
 
 
-*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=51)*
+*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=68)*
 <p>Describes the output reports that a physical input device will accept.
 Output information typically represents device output to the user
 (E.g: LEDs, tactile feedback, etc).</p>
@@ -2265,6 +2298,15 @@ if we ever see keyboards with more objects than can be represented.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
+        </tr>
+        <tr id="MAX_NAME_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=9">MAX_NAME_LENGTH</a></td>
+                <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
         <tr id="MAX_REPORT_COUNT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=8">MAX_REPORT_COUNT</a></td>
