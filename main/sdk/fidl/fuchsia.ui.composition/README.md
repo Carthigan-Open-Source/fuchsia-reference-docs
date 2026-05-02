@@ -1675,11 +1675,10 @@ as is the case for ffx tools.</p>
 </table>
 
 ## TrustedFlatland {#TrustedFlatland}
-*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=71)*
-<p>A privileged protocol for trusted Flatland instances that require special capabilities.</p>
-<p>This protocol is composed into <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland'>Flatland</a>. Methods in this protocol
-are only available if the <code>Flatland</code> instance was created through
-<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#TrustedFlatlandFactory'>TrustedFlatlandFactory</a>.</p>
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=74)*
+<p>A privileged protocol for trusted Flatland sessions that require special capabilities.</p>
+<p>This protocol is composed into the [Flatland] protocol. Methods in this protocol
+are only available if the Flatland session was created via [TrustedFlatlandFactory].</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -1703,8 +1702,8 @@ are only available if the <code>Flatland</code> instance was created through
 
 
 ## TrustedFlatlandFactory {#TrustedFlatlandFactory}
-*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=50)*
-<p>A privileged factory for creating Flatland instances with special configurations.</p>
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=54)*
+<p>A privileged factory for creating Flatland sessions with special configurations.</p>
 <p>This protocol is intended for trusted clients that require fine-grained control over
 Flatland's behavior for performance-critical applications. It is not intended for
 general use. Misuse of this API can negatively impact system performance and stability.</p>
@@ -1713,9 +1712,9 @@ general use. Misuse of this API can negatively impact system performance and sta
 
 ### CreateFlatland {#TrustedFlatlandFactory.CreateFlatland}
 
-<p>Creates a new Flatland instance with the specified configuration.</p>
+<p>Creates a new Flatland session with the specified configuration.</p>
 <h2>Error</h2>
-<p>Returns a <code>TrustedFlatlandFactoryError</code> error if the operation fails.</p>
+<p>Returns a [TrustedFlatlandFactoryError] error if the operation fails.</p>
 
 
 
@@ -1906,7 +1905,7 @@ To specify &quot;no interaction at all&quot;, remove this hit region from the ow
 </table>
 
 ### TrustedFlatlandFactory_CreateFlatland_Response  {#TrustedFlatlandFactory_CreateFlatland_Response data-text="TrustedFlatlandFactory_CreateFlatland_Response"}
-*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=62)*
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=66)*
 
 &lt;EMPTY&gt;
 
@@ -2279,8 +2278,8 @@ Type: <code>uint8</code>
 ### TrustedFlatlandFactoryError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TrustedFlatlandFactoryError data-text="TrustedFlatlandFactoryError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=37)*
-<p>An error that can occur when using the <code>TrustedFlatlandFactory</code>.</p>
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=41)*
+<p>An error that can occur when using the [TrustedFlatlandFactory.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -2289,7 +2288,7 @@ Type: <code>uint32</code>
 <td><h3 id="TrustedFlatlandFactoryError.BAD_OPERATION" class="add-link hide-from-toc">BAD_OPERATION</h3></td>
             <td><code>1</code></td>
             <td><p>A general error occurred during the method call. This may happen if the configuration
-is invalid or if the system is unable to create a new Flatland instance.</p>
+is invalid or if the system is unable to create a new Flatland session.</p>
 </td>
         </tr>
 </table>
@@ -2799,7 +2798,7 @@ client should copy the data to a private VMO.</p>
 *Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=10)*
 <p>All arguments are optional; default values will be provided if they are absent.
 By default, the resulting Flatland will behave identically to connecting
-to the <code>fuchsia.ui.composition.Flatland</code> service instead of connecting via the factory.</p>
+to the [Flatland] service instead of connecting via the factory.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -2810,12 +2809,12 @@ to the <code>fuchsia.ui.composition.Flatland</code> service instead of connectin
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If true and <code>requested_presentation_time</code> in <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a> is
+            <td><p>If true and the [PresentArgs.requested_presentation_time] passed to [Flatland.Present] is
 set to 0 or less than or equal to the nearest presentation time, a frame will be scheduled
 to be presented as soon as all acquire fences are signaled, instead of waiting for other
 clients to present within the same vsync. This allows the caller to decide when to wake up
 for preparing a frame.</p>
-<p>If <code>requested_presentation_time</code> is set to a value greater than the nearest presentation
+<p>If [requested_presentation_time] is set to a value greater than the nearest presentation
 time, this flag will have no effect and the wakeup time decision will be made by the
 scheduler.</p>
 <p>If absent, <code>schedule_asap</code> is false.</p>
@@ -2841,6 +2840,16 @@ waiting for them on CPU. This can improve performance by reducing CPU overhead.<
             <td><p>If true, the client will not utilize Flatland's built in frame-scheduling mechanism and
 will ignore present credits, instead relying on their own flow control system.</p>
 <p>If absent, <code>skips_present_credits</code> is false.</p>
+</td>
+        </tr>
+        <tr id="TrustedFlatlandConfig.skips_on_frame_presented">
+<td><h3 id="TrustedFlatlandConfig.skips_on_frame_presented" class="add-link hide-from-toc">4</h3></td>
+            <td><code>skips_on_frame_presented</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, the client will not receive [Flatland.OnFramePresented] events.</p>
+<p>If absent, <code>skips_on_frame_presented</code> is false.</p>
 </td>
         </tr>
 </table>
@@ -3024,7 +3033,7 @@ equal to 0.</p>
 </table>
 
 ### TrustedFlatlandFactory_CreateFlatland_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TrustedFlatlandFactory_CreateFlatland_Result data-text="TrustedFlatlandFactory_CreateFlatland_Result"}
-*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=62)*
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=66)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="TrustedFlatlandFactory_CreateFlatland_Result.response">
