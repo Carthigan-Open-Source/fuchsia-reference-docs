@@ -61,7 +61,7 @@ toc:
     version_added: "7"
   - title: fuchsia.bluetooth.test
     path: /reference/fidl/fuchsia.bluetooth.test
-    version_added: "HEAD"
+    version_added: "NEXT"
   - title: fuchsia.boot.metadata
     path: /reference/fidl/fuchsia.boot.metadata
     version_added: "HEAD"
