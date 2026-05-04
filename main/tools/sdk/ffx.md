@@ -5064,7 +5064,7 @@ __Examples__
 __Notes__
 
 * <pre>This command supports partial matches over the node moniker and driver URL.
-    If the query matches more than one node, the user will be prompted to be more specific.
+    If the query matches more than one node, all matching nodes will be shown.
     </pre>
 
 
