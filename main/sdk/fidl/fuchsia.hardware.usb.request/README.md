@@ -14,7 +14,7 @@
 ### BufferRegion [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferRegion data-text="BufferRegion"}
 
 
-*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=33)*
+*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=34)*
 <p>Buffer region containing data.</p>
 
 <table>
@@ -52,7 +52,7 @@ RegisterVmos if using vmo_id.</p>
 ### BulkRequestInfo  {#BulkRequestInfo data-text="BulkRequestInfo"}
 
 
-*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=50)*
+*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=51)*
 <p>Bulk Request Information</p>
 
 <table>
@@ -62,7 +62,7 @@ RegisterVmos if using vmo_id.</p>
 ### ControlRequestInfo  {#ControlRequestInfo data-text="ControlRequestInfo"}
 
 
-*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=44)*
+*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=45)*
 <p>Control Request Information</p>
 
 <table>
@@ -81,7 +81,7 @@ RegisterVmos if using vmo_id.</p>
 ### InterruptRequestInfo  {#InterruptRequestInfo data-text="InterruptRequestInfo"}
 
 
-*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=59)*
+*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=60)*
 <p>Interrupt Request Information</p>
 
 <table>
@@ -91,7 +91,7 @@ RegisterVmos if using vmo_id.</p>
 ### IsochronousRequestInfo  {#IsochronousRequestInfo data-text="IsochronousRequestInfo"}
 
 
-*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=53)*
+*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=54)*
 <p>Isochronous Request Information.</p>
 
 <table>
@@ -110,7 +110,7 @@ RegisterVmos if using vmo_id.</p>
 ### Request [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Request data-text="Request"}
 
 
-*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=75)*
+*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=76)*
 <p>Requests passed over fuchsia.hardware.usb.endpoint.Endpoint.
 See fuchsia.hardware.usb.endpoint.Endpoint::QueueRequests for more details.</p>
 
@@ -163,7 +163,7 @@ packet.</p>
 ## **UNIONS**
 
 ### Buffer [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Buffer data-text="Buffer"}
-*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=25)*
+*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=26)*
 <p>Data buffer. There are two supported ways data may be conveyed, corresponding to the two
 members of the Buffer union:</p>
 <ol>
@@ -192,7 +192,7 @@ should not be used often and not for large amounts of data.</li>
 <td><h3 id="Buffer.data" class="add-link hide-from-toc">2</h3></td>
             <td><code>data</code></td>
             <td>
-                <code>vector&lt;uint8&gt;:300</code>
+                <code>vector&lt;uint8&gt;:1024</code>
             </td>
             <td><p>Embedded data buffer to copy data to/from.</p>
 </td>
@@ -200,7 +200,7 @@ should not be used often and not for large amounts of data.</li>
 </table>
 
 ### RequestInfo [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RequestInfo data-text="RequestInfo"}
-*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=62)*
+*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=63)*
 <p>Extra information needed for different types of Requests.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -249,12 +249,13 @@ should not be used often and not for large amounts of data.</li>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_TRANSFER_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=12">MAX_TRANSFER_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=13">MAX_TRANSFER_SIZE</a></td>
                 <td>
-                    <code>300</code>
+                    <code>1024</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>Arbitrary limit on the max transfer size of Requests by embedding data (see Buffer::data).</p>
+            <td><p>Limit on the max transfer size of Requests by embedding data (see Buffer::data).
+Set to 1024 to accommodate typical SuperSpeed USB packet payloads.</p>
 </td>
         </tr>
 </table>
