@@ -302,14 +302,26 @@ toc:
   - title: fuchsia.hardware.power
     path: /reference/fidl/fuchsia.hardware.power
     version_added: "HEAD"
+  - title: fuchsia.hardware.power.battery
+    path: /reference/fidl/fuchsia.hardware.power.battery
+    version_added: "HEAD"
+  - title: fuchsia.hardware.power.charger
+    path: /reference/fidl/fuchsia.hardware.power.charger
+    version_added: "HEAD"
   - title: fuchsia.hardware.power.sensor
     path: /reference/fidl/fuchsia.hardware.power.sensor
     version_added: "11"
+  - title: fuchsia.hardware.power.source
+    path: /reference/fidl/fuchsia.hardware.power.source
+    version_added: "HEAD"
   - title: fuchsia.hardware.power.statecontrol
     path: /reference/fidl/fuchsia.hardware.power.statecontrol
     version_added: "7"
   - title: fuchsia.hardware.power.suspend
     path: /reference/fidl/fuchsia.hardware.power.suspend
+    version_added: "HEAD"
+  - title: fuchsia.hardware.power.usb
+    path: /reference/fidl/fuchsia.hardware.power.usb
     version_added: "HEAD"
   - title: fuchsia.hardware.powerdomain
     path: /reference/fidl/fuchsia.hardware.powerdomain

@@ -415,7 +415,19 @@
  power management system by the receivers of that configuration.</td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.power.battery/index">fuchsia.hardware.power.battery</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.power.charger/index">fuchsia.hardware.power.charger</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.power.sensor/index">fuchsia.hardware.power.sensor</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.power.source/index">fuchsia.hardware.power.source</a></td>
     <td></td>
 </tr>
 <tr>
@@ -424,6 +436,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.power.suspend/index">fuchsia.hardware.power.suspend</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.power.usb/index">fuchsia.hardware.power.usb</a></td>
     <td></td>
 </tr>
 <tr>
