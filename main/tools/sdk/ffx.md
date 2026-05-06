@@ -1208,6 +1208,7 @@ __Subcommands__ | &nbsp;
 | [device-class](#ffx_bluetooth_controller_device-class) | Interact with the active Bluetooth controller's device class.
 | [list](#ffx_bluetooth_controller_list) | List information about all Bluetooth controllers available to the system.
 | [local-name](#ffx_bluetooth_controller_local-name) | Interact with the active Bluetooth controller's local name.
+| [set](#ffx_bluetooth_controller_set) | Set the active Bluetooth controller.
 | [show](#ffx_bluetooth_controller_show) | Show details about the active Bluetooth controller.
 
 
@@ -1394,6 +1395,34 @@ __Examples__
 
 
 <pre>ffx bluetooth controller local-name set <name></pre>
+
+
+
+
+
+
+
+#### set {#ffx_bluetooth_controller_set}
+
+Set the active Bluetooth controller.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth controller set id
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>ffx bluetooth controller set <id></pre>
 
 
 
