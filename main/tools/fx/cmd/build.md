@@ -104,6 +104,8 @@ optional arguments:
                            to build. This does *not* enable Ninja --verbose flag,
                            use '-- --verbose' to do that.
 
+  --experimental-tui       Enable terminal UI for monitoring build.
+
   --host                   When building with Ninja, an alias for --toolchain=host.
                            When building with Bazel, an alias for --config=host
 
