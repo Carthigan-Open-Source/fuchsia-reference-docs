@@ -18264,7 +18264,7 @@ Discovers targets
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target discover [-l <loop>] [-q] [-t <time>] [--stop]
+Usage:  ffx target discover [-l <loop>] [-q] [-t <time>] [--stop] [subcommand...]
 
 ```
 
@@ -18277,6 +18277,9 @@ __Options__ | &nbsp;
 | <nobr>--stop</nobr> | stop the discover process (whether in foreground or background)
 
 
+__Subcommands__ | &nbsp;
+----------- | ------
+| [clear](#ffx_target_discover_clear) | clear the discovery cache
 
 
 
@@ -18284,6 +18287,29 @@ __Options__ | &nbsp;
 __Notes__
 
 * <pre>Discovers targets, storing them in the discovery cache. By default, runs as a background process.</pre>
+
+
+
+
+#### clear {#ffx_target_discover_clear}
+
+clear the discovery cache
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target discover clear
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
 
 
 
