@@ -5420,6 +5420,7 @@ __Subcommands__ | &nbsp;
 ----------- | ------
 | [console](#ffx_emu_console) | \[EXPERIMENTAL] Connect to a running Fuchsia emulator's console.
 | [list](#ffx_emu_list) | List running Fuchsia emulators.
+| [screenshot](#ffx_emu_screenshot) | Take a screenshot of the emulator's primary display.
 | [show](#ffx_emu_show) | Show Fuchsia emulator details.
 | [start](#ffx_emu_start) | Start the Fuchsia emulator.
 | [stop](#ffx_emu_stop) | Shut down a running Fuchsia emulator.
@@ -5497,6 +5498,58 @@ __Options__ | &nbsp;
 
 
 
+
+
+
+
+### screenshot {#ffx_emu_screenshot}
+
+Take a screenshot of the emulator's primary display.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu screenshot -o <output> [name]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-o, --output</nobr> | path to save the screenshot. Relative (to the current directory) or absolute paths are both supported. The output will always be in PNG format.
+
+
+
+
+__Examples__
+
+
+<pre>Capture a screenshot from the default emulator:
+  $ ffx emu screenshot --output capture.png
+
+Capture and save to a specific directory using the short flag:
+  $ ffx emu screenshot -o ./captures/debug.png
+
+Capture and save to an absolute path:
+  $ ffx emu screenshot --output /tmp/screenshot.png
+
+Capture from a specific emulator instance:
+  $ ffx emu screenshot --output result.png fuchsia-emulator</pre>
+
+
+
+__Notes__
+
+* <pre>The screenshot is captured as a PNG file in RGB color space.
+The resolution is the same as the emulator's primary display device.
+
+This command will fail if:
+- The emulator is not in the 'Running' state.
+- A virtual display is not enabled in the emulator configuration.
+- The output path already exists.
+- The parent directory is not writable.
+
+If the parent directory of the output path does not exist, ffx will
+attempt to create it automatically.</pre>
 
 
 
