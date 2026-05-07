@@ -18740,9 +18740,9 @@ __Options__ | &nbsp;
 | <nobr>--no-ipv6</nobr> | do not return IPv6 addresses (deprecated, use --allow-addrs/--deny-addrs)
 | <nobr>--allow-addrs</nobr> | list of address types to show in the output. Value is a comma-separated list of address types. Use 'ipv4', 'ip4', or '4' for IPv4 addresses, 'ipv6', 'ip6' or '6' for IPv6 addresses, 'usb' for USB addresses (e.g. "usb:cid:4"), and 'vsock' for VSOCK addresses (e.g. "vsock:cid:4"). You can also use "all" to accept any addresses, which is the default. --allow-addrs applies before --deny-addrs.
 | <nobr>--deny-addrs</nobr> | list of address types to show in the output. Value is a comma-separated list of address types. Use 'ipv4', 'ip4', or '4' for IPv4 addresses, 'ipv6', 'ip6' or '6' for IPv6 addresses, 'usb' for USB addresses (e.g. "usb:cid:4"), and 'vsock' for VSOCK addresses (e.g. "vsock:cid:4"). You can also use "none" to accept any addresses, which is the default. --allow-addrs applies before --deny-addrs.
-| <nobr>--no-probe</nobr> | do not connect to targets (local discovery only)
-| <nobr>--no-mdns</nobr> | do not do mDNS discovery (local discovery only)
-| <nobr>--no-usb</nobr> | do not do USB discovery (local discovery only)
+| <nobr>--no-probe</nobr> | do not connect to targets (direct mode only)
+| <nobr>--no-mdns</nobr> | do not do mDNS discovery (direct mode only)
+| <nobr>--no-usb</nobr> | do not do USB discovery (direct mode only)
 
 
 
@@ -18764,10 +18764,14 @@ To list targets with only their addresses:
 
 __Notes__
 
-* <pre>List all targets that the daemon currently has in memory. This includes
+* <pre>List all targets.
+
+In daemon mode (default), this lists targets that the daemon currently has in memory. This includes
 manually added targets. The daemon also proactively discovers targets as
 they come online. Use `ffx target list` to always get the latest list
 of targets. Targets are sorted by name.
+
+In direct mode, this lists targets discovered by searching the local network (mDNS) and USB connections.
 
 The default target is marked with a '*' next to the node name. The table
 has the following columns:
