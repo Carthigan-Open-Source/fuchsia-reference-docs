@@ -42,6 +42,12 @@ The fields above are whatever we need for either container generation or hybrid 
             <td>Path to fstab, will go in /odm which overrides the one in /vendor</td>
             <td></td>
         </tr>
+        <tr id="file_overrides">
+            <td><code>file_overrides</code></td>
+            <td><code>vector</code></td>
+            <td>File overrides to apply to the container.</td>
+            <td></td>
+        </tr>
         <tr id="base">
             <td><code>base</code></td>
             <td><code>string</code></td>

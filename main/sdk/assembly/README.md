@@ -657,6 +657,16 @@ no description</td>
     <td>no description</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/StarnixFileOperation">StarnixFileOperation</a></td>
+    <td>Failed to generate docs for complex StarnixFileOperation enum: b/332348955 or b/436293725
+
+no description</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/StarnixFileOverride">StarnixFileOverride</a></td>
+    <td>no description</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/StarnixImages">StarnixImages</a></td>
     <td>no description</td>
 </tr>
