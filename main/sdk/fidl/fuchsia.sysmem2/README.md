@@ -4390,7 +4390,7 @@ accounted for in <code>min_buffer_count_for_camping</code>.</p>
 tight range of <code>buffer_count</code>, or even a specific <code>buffer_count</code>. This
 field should remain 0 unless a participant really must set this field to
 constrain the overall <code>BufferCollectionInfo.buffer_count</code>. Any such
-participant should still fill out the min_buffer_count_for_* fields as
+participant should still fill out the min_buffer_count_for_&#42; fields as
 appropriate.</p>
 <p>If this field is un-set, the logical <code>min_buffer_count</code> is 0.</p>
 </td>
@@ -4405,7 +4405,7 @@ appropriate.</p>
 tight range of <code>buffer_count</code>, or even a specific <code>buffer_count</code>. This
 field should remain 0 unless a participant really must set this field to
 constrain the overall <code>BufferCollectionInfo.buffer_count</code>. Any such
-participant should still fill out the min_buffer_count_for_* fields.</p>
+participant should still fill out the min_buffer_count_for_&#42; fields.</p>
 <p>If this field is un-set, the logical <code>max_buffer_count</code> is 0xFFFFFFFF.</p>
 </td>
         </tr>
@@ -4932,22 +4932,22 @@ participant(s).</p>
                 <code>uint64</code>
             </td>
             <td><p>This is guaranteed to be equal to the VMO size obtained via
-<code>zx_vmo_get_size</code>. This field is here because <code>pad_*</code> constraints can
+<code>zx_vmo_get_size</code>. This field is here because <code>pad_&#42;</code> constraints can
 result in the VMO size being larger than implied by <code>size_bytes</code>, and
-for participants using <code>pad_*</code> constraints, it can be convenient to have
+for participants using <code>pad_&#42;</code> constraints, it can be convenient to have
 this field available rather than having to query for the VMO size.</p>
 <p>When checking with <code>ImageFormatImageSize</code> to see if an image will fit in
 a buffer, use <code>size_bytes</code> as the threshold, not <code>raw_vmo_size</code>.</p>
-<p>Producers using <code>pad_*</code> constraints must still only put images in the
+<p>Producers using <code>pad_&#42;</code> constraints must still only put images in the
 buffer which have <code>ImageFormatImageSize() &lt;= size_bytes</code>. Participants
-using <code>pad_*</code> constraints are allowed to access bytes beyond
-<code>size_bytes</code> consistent with what the participant set for the pad_*
+using <code>pad_&#42;</code> constraints are allowed to access bytes beyond
+<code>size_bytes</code> consistent with what the participant set for the pad_&#42;
 constriant(s), which will always fit within <code>raw_vmo_size</code> assuming
 correct operation of the participant and sysmem. This field can be
 useful for double-checking that accesses will be within the VMO.</p>
-<p>When setting up VMO mappings and VMO pins, a participant using <code>pad_*</code>
+<p>When setting up VMO mappings and VMO pins, a participant using <code>pad_&#42;</code>
 constraint(s) should use <code>raw_vmo_size</code> for the size of the mapping. In
-contrast, a participant not using any pad_* constraint can use
+contrast, a participant not using any pad_&#42; constraint can use
 <code>size_bytes</code> rounded up to a page size boundary or said participant can
 use raw_vmo_size, but for that participant, using <code>size_bytes</code> rounded
 up to the page size can avoid mapping a few pages.</p>
@@ -4985,7 +4985,7 @@ any VMOs (didn't just fail to fill out the table).</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>If set, holds CPU usage bits. See <code>CPU_USAGE_*</code> flags in usages.fidl.</p>
+            <td><p>If set, holds CPU usage bits. See <code>CPU_USAGE_&#42;</code> flags in usages.fidl.</p>
 </td>
         </tr>
         <tr id="BufferUsage.vulkan">
@@ -4994,8 +4994,8 @@ any VMOs (didn't just fail to fill out the table).</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>If set, holds vulkan usage bits. See <code>VULKAN_IMAGE_*</code> and
-<code>VULKAN_BUFFER_*</code> bits in usages.fidl. The <code>VULKAN_USAGE_*</code> bit
+            <td><p>If set, holds vulkan usage bits. See <code>VULKAN_IMAGE_&#42;</code> and
+<code>VULKAN_BUFFER_&#42;</code> bits in usages.fidl. The <code>VULKAN_USAGE_&#42;</code> bit
 definitions/names are deprecated.</p>
 </td>
         </tr>
@@ -5005,7 +5005,7 @@ definitions/names are deprecated.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>If set, holds display usage bits. See <code>DISPLAY_USAGE_*</code> bits in
+            <td><p>If set, holds display usage bits. See <code>DISPLAY_USAGE_&#42;</code> bits in
 usages.fidl.</p>
 </td>
         </tr>
@@ -5015,7 +5015,7 @@ usages.fidl.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>If set, holds video usage bits. See <code>VIDEO_USAGE_*</code> bits in usages.fidl.</p>
+            <td><p>If set, holds video usage bits. See <code>VIDEO_USAGE_&#42;</code> bits in usages.fidl.</p>
 </td>
         </tr>
 </table>
@@ -5916,14 +5916,14 @@ ffmpeg happy (needs 16 bytes fully after the image as a run-out zone),
 and (b) it can serve as a not-particularly-wastful way to avoid adding
 pad_beyond_last_pixel_bytes as well, because this padding always starts
 at or beyond where that padding would without wasting more than
-bytes_per_row - pixel_stride_in_bytes * width which is very unlikely to
+bytes_per_row - pixel_stride_in_bytes &#42; width which is very unlikely to
 result in wasting more than 1 page (and won't typically waste any
 pages).</p>
 <p>If the participant needs extra bytes beyond the image size to accomodate
 performance optimization(s), the number of extra bytes needed goes here.
 Do <em>not</em> store valid pixels or metadata in these bytes; some or all of
 these bytes may be the same bytes requested via other participant's
-pad_* constraints.</p>
+pad_&#42; constraints.</p>
 <p>Do not write to these bytes outside time intervals during which
 writing to pixel data is permitted.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>

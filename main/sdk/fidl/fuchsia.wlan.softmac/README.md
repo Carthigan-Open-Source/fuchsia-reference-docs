@@ -1778,11 +1778,11 @@ ZX_ERR_NOT_SUPPORTED: The device cannot switch to the requested channel.</p>
 
 ### SetEthernetStatus {#WlanSoftmacBridge.SetEthernetStatus}
 
-<p>Forwards a status containing <code>ETHERNET_STATUS_*</code> flags to the
+<p>Forwards a status containing <code>ETHERNET_STATUS_&#42;</code> flags to the
 <code>fuchsia.hardware.ethernet/EthernetImplIfc</code> proxy owned by
 the C++ portion of wlansoftmac.</p>
 <p>As documented, the value of <code>status</code> is set by bits defined in
-<code>ETHERNET_STATUS_*</code> flags. However, there is only one flag named
+<code>ETHERNET_STATUS_&#42;</code> flags. However, there is only one flag named
 <code>ETHERNET_STATUS_ONLINE</code> and no specification of for the meaning
 of specifying no flags. In practice, <code>0x1</code> means the status is up,
 and <code>0x0</code> means the status is down.</p>
@@ -1823,15 +1823,15 @@ frames.</p>
 <li><code>ifc_bridge</code>: The client end of a <code>WlanSoftmacIfcBridge</code> server which the
 <code>wlansoftmac</code> driver will use to forward <code>WlanSoftmacIfc</code> events to
 the bridged driver.</li>
-<li><code>ethernet_tx</code>: A <code>ethernet_tx_t*</code> casted to a <code>uint64</code>. The
+<li><code>ethernet_tx</code>: A <code>ethernet_tx_t&#42;</code> casted to a <code>uint64</code>. The
 <code>ethernet_tx_t</code> is defined in
 <code>//src/connectivity/wlan/drivers/wlansoftmac/rust_driver/c-binding/bindings.h</code>.</li>
-<li><code>wlan_rx</code>: A <code>wlan_rx_t*</code> casted to a <code>uint64</code>. The
+<li><code>wlan_rx</code>: A <code>wlan_rx_t&#42;</code> casted to a <code>uint64</code>. The
 <code>wlan_rx_t</code> is defined in
 <code>//src/connectivity/wlan/drivers/wlansoftmac/rust_driver/c-binding/bindings.h</code>.</li>
 </ul>
 <p>The server must copy the contents of <code>ethernet_tx_t</code> and <code>wlan_rx_t</code> before
-returning from this method. The lifetimes of <code>ethernet_tx_t*</code> and <code>wlan_rx_t*</code> are only as
+returning from this method. The lifetimes of <code>ethernet_tx_t&#42;</code> and <code>wlan_rx_t&#42;</code> are only as
 long as this method call, but the contents of <code>ethernet_tx_t</code> and <code>wlan_rx_t</code> will
 live until the server stops the MLME.</p>
 <p>The server returns a server end of a <code>fuchsia.wlan.mlme/MLME</code> protocol. The SME
@@ -2323,7 +2323,7 @@ the performance of processing data frames through the wlan-mlme library.</p>
                 <code><a class='link' href='#WlanRxInfoFlags'>WlanRxInfoFlags</a></code>
             </td>
             <td><p>Receive flags. These represent boolean flags as opposed to enums or value-based info which
-are represented below. Values should be taken from the WLAN_RX_INFO_FLAGS_* enum.</p>
+are represented below. Values should be taken from the WLAN_RX_INFO_FLAGS_&#42; enum.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -2570,7 +2570,7 @@ on the PHY format and channel width.</p>
                 <code>uint32</code>
             </td>
             <td><p>Transmit flags. These represent boolean options as opposed to enums or other value-based
-info which are represented below. Values should be taken from the WLAN_TX_INFO_FLAGS_* enum.</p>
+info which are represented below. Values should be taken from the WLAN_TX_INFO_FLAGS_&#42; enum.</p>
 </td>
             <td>No default</td>
         </tr>

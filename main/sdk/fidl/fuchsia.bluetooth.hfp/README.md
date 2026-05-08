@@ -795,7 +795,7 @@ Type: <code>uint8</code>
         <tr id="DtmfCode.ASTERISK">
 <td><h3 id="DtmfCode.ASTERISK" class="add-link hide-from-toc">ASTERISK</h3></td>
             <td><code>42</code></td>
-            <td><p>Represented by ASCII &quot;*&quot; in AT commands.</p>
+            <td><p>Represented by ASCII &quot;&#42;&quot; in AT commands.</p>
 </td>
         </tr>
         <tr id="DtmfCode.A">

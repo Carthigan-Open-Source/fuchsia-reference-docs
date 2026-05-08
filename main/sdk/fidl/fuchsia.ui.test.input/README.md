@@ -286,7 +286,7 @@ fixture).</p>
 
 ## Registry {#Registry}
 *Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=56)*
-<p>*** This protocol must not be used in production. ***</p>
+<p>&#42;&#42;&#42; This protocol must not be used in production. &#42;&#42;&#42;</p>
 <p>Enables clients to register fake input devices, which can be used to
 inject input events directly into Input Pipeline.</p>
 

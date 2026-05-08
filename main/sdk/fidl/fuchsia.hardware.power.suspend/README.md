@@ -77,7 +77,7 @@ suspend states.</p>
 ### Suspend {#Suspender.Suspend}
 
 <p>Instruct the system to suspend.
-This call may return a ZX_ERR_* if the system was unable to suspend.
+This call may return a ZX_ERR_&#42; if the system was unable to suspend.
 If the call succeeds, it will not return until the system has resumed.
 Being interrupted while suspending and resuming before fully suspending
 is not an error however <code>suspend_duration</code> must be None if the suspend

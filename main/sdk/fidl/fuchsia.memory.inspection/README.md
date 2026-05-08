@@ -53,7 +53,7 @@ it.</p>
 &quot;event_code&quot;: 29,
 &quot;name&quot;: &quot;BlobfsInactive&quot;,
 &quot;process&quot;: &quot;blobfs\.cm&quot;,
-&quot;vmo&quot;: &quot;inactive-blob-.*&quot;
+&quot;vmo&quot;: &quot;inactive-blob-.&#42;&quot;
 },
 ...
 ]

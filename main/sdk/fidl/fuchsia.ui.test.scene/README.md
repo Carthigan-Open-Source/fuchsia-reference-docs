@@ -16,7 +16,7 @@ and add View-related instrumentation.</p>
 
 ### AttachClientView {#Controller.AttachClientView}
 
-<p>*** NOTE: <code>ViewProvider</code> is no longer the preferred way for a parent
+<p>&#42;&#42;&#42; NOTE: <code>ViewProvider</code> is no longer the preferred way for a parent
 and child view to agree on a ViewportCreationToken / ViewCreationToken
 pair. Flatland-based clients are encouraged to use <code>PresentView</code> (below)
 instead of <code>AttachClientView</code>.</p>

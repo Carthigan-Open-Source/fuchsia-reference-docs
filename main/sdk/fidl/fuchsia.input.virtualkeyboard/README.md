@@ -346,7 +346,7 @@ flexibility in what can be input.</p>
 <td><h3 id="TextType.PHONE" class="add-link hide-from-toc">PHONE</h3></td>
             <td><code>2</code></td>
             <td><p>The text is likely to include both numeric characters,
-and punctuation used with phone numbers (e.g. '*', '#'}).</p>
+and punctuation used with phone numbers (e.g. '&#42;', '#'}).</p>
 </td>
         </tr>
 </table>

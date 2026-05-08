@@ -862,7 +862,7 @@ derived from the rest of the data.</p>
 <p>Unlike the event ID, crash reports sharing the same signature correspond to the same crash,
 but happening over multiple events, e.g., a null pointer exception in a server whenever
 asked the same request.</p>
-<p>Must match [a-z][a-z-]* i.e. only lowercase letters and hyphens or this will result in a
+<p>Must match [a-z][a-z-]&#42; i.e. only lowercase letters and hyphens or this will result in a
 ZX_ERR_INVALID_ARGS epitaph.</p>
 </td>
         </tr>

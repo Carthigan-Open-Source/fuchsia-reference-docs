@@ -589,7 +589,7 @@ To clear a field, set it to its type's &quot;zero&quot; value.</p>
 
 ### Watch {#Keyboard.Watch}
 
-<p>The Watch protocol is the same as in the other <code>fuchsia.settings.*</code> protocols.</p>
+<p>The Watch protocol is the same as in the other <code>fuchsia.settings.&#42;</code> protocols.</p>
 <p>Returns immediately on first call; on subsequent calls it blocks until the settings
 change, and then returns following the &quot;hanging get&quot; pattern.</p>
 
@@ -656,7 +656,7 @@ To clear a field, set it to its type's &quot;zero&quot; value.</p>
 
 ### Watch {#KeyboardWatch.Watch}
 
-<p>The Watch protocol is the same as in the other <code>fuchsia.settings.*</code> protocols.</p>
+<p>The Watch protocol is the same as in the other <code>fuchsia.settings.&#42;</code> protocols.</p>
 <p>Returns immediately on first call; on subsequent calls it blocks until the settings
 change, and then returns following the &quot;hanging get&quot; pattern.</p>
 

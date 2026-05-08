@@ -280,7 +280,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.ui.pointerinjector/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/event.fidl;l=14)*
 <p>The possible states of a pointer event stream's state machine.</p>
 <p>A typical pointer will move through this state machine:
-ADD - CHANGE* - REMOVE</p>
+ADD - CHANGE&#42; - REMOVE</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

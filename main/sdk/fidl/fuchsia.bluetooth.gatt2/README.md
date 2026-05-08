@@ -550,7 +550,7 @@ a single result.</li>
 <ul>
 <li>error Returns <code>INVALID_HANDLE</code> if <code>handle</code> is invalid.</li>
 <li>error Returns <code>INVALID_PARAMETERS</code> if <code>options</code> is invalid.</li>
-<li>error Returns <code>READ_NOT_PERMITTED</code> or <code>INSUFFICIENT_*</code> if the server
+<li>error Returns <code>READ_NOT_PERMITTED</code> or <code>INSUFFICIENT_&#42;</code> if the server
 rejects the read request.</li>
 <li>error Returns <code>FAILURE</code> if the server returns an error.</li>
 </ul>
@@ -602,7 +602,7 @@ returns it in the reply.</p>
 <ul>
 <li>error Returns <code>INVALID_HANDLE</code> if <code>handle</code> is invalid.</li>
 <li>error Returns <code>INVALID_PARAMETERS</code> if <code>options</code> is invalid.</li>
-<li>error Returns <code>READ_NOT_PERMITTED</code> or <code>INSUFFICIENT_*</code> if the server
+<li>error Returns <code>READ_NOT_PERMITTED</code> or <code>INSUFFICIENT_&#42;</code> if the server
 rejects the read request.</li>
 <li>error Returns <code>FAILURE</code> if the server returns an error.</li>
 </ul>
@@ -668,7 +668,7 @@ succeeds.</li>
 <li>error Returns a <code>FAILURE</code> if the characteristic does not support
 notifications or indications.</li>
 <li>error Returns a <code>INVALID_HANDLE</code> if <code>handle</code> is invalid.</li>
-<li>error Returns a <code>WRITE_NOT_PERMITTED</code>  or <code>INSUFFICIENT_*</code>for a
+<li>error Returns a <code>WRITE_NOT_PERMITTED</code>  or <code>INSUFFICIENT_&#42;</code>for a
 descriptor write error.</li>
 </ul>
 
@@ -724,7 +724,7 @@ received from the server (or immediately if
 <ul>
 <li>error Returns <code>INVALID_HANDLE</code> if <code>handle</code> is invalid.</li>
 <li>error Returns <code>INVALID_PARAMETERS</code> if <code>options</code> is invalid.</li>
-<li>error Returns <code>WRITE_NOT_PERMITTED</code> or <code>INSUFFICIENT_*</code>if the server
+<li>error Returns <code>WRITE_NOT_PERMITTED</code> or <code>INSUFFICIENT_&#42;</code>if the server
 rejects the write request with a reason.</li>
 <li>error Returns <code>FAILURE</code> if the server returns an error.</li>
 </ul>
@@ -788,7 +788,7 @@ received from the server (or immediately if
 internally reserved descriptor type (e.g. the Client
 Characteristic Configuration descriptor).</li>
 <li>error Returns <code>INVALID_PARAMETERS</code> if <code>options</code> is invalid.</li>
-<li>error Returns <code>WRITE_NOT_PERMITTED</code> or <code>INSUFFICIENT_*</code> if the server
+<li>error Returns <code>WRITE_NOT_PERMITTED</code> or <code>INSUFFICIENT_&#42;</code> if the server
 rejects the write with a reason.</li>
 <li>error Returns <code>FAILURE</code> if the server returns an error.</li>
 </ul>
@@ -1024,7 +1024,7 @@ are no options.</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=19)*
-<p>Errors that are returned by bluetooth.gatt2.* methods.</p>
+<p>Errors that are returned by bluetooth.gatt2.&#42; methods.</p>
 <p>The values correspond with those in Bluetooth 5.2 Vol. 3 Part G Table 3.4,
 and Supplement to the Bluetooth Core Specification v9 Part B Table 1.1,
 but this is for ease of reference only.  Clients should <em>not</em> rely on these

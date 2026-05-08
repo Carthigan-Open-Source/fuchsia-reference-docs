@@ -2739,7 +2739,7 @@ accounted for in min_buffer_count_for_camping.</p>
 tight range of buffer_count, or even a specific buffer_count.  This
 field should remain 0 unless a participant really must set this field to
 constrain the overall BufferCollectionInfo_2.buffer_count.  Any such
-participant should still fill out the min_buffer_count_for_* fields
+participant should still fill out the min_buffer_count_for_&#42; fields
 above.</p>
 </td>
             <td>No default</td>
@@ -3442,7 +3442,7 @@ than for a consumer to set these fields.</p>
 required_ fields aggregate by taking the union.</p>
 <p>If set, the required_max_coded_width and required_max_coded_height will
 cause the allocated buffers to be large enough to hold an image that is
-required_max_coded_width * required_max_coded_height.</p>
+required_max_coded_width &#42; required_max_coded_height.</p>
 <p>TODO(dustingreen): Make it easier to allocate buffers of minimal size
 that can (optionally) also handle 90 degree rotated version of the max
 dimensions / alternate required bounds for another main aspect ratio.

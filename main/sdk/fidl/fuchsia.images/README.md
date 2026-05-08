@@ -471,14 +471,14 @@ Blend function is: src.RGB</p>
 <td><h3 id="AlphaFormat.PREMULTIPLIED" class="add-link hide-from-toc">PREMULTIPLIED</h3></td>
             <td><code>1</code></td>
             <td><p>Color channels have been premultiplied by alpha.
-Blend function is: src.RGB + (dest.RGB * (1 - src.A))</p>
+Blend function is: src.RGB + (dest.RGB &#42; (1 - src.A))</p>
 </td>
         </tr>
         <tr id="AlphaFormat.NON_PREMULTIPLIED">
 <td><h3 id="AlphaFormat.NON_PREMULTIPLIED" class="add-link hide-from-toc">NON_PREMULTIPLIED</h3></td>
             <td><code>2</code></td>
             <td><p>Color channels have not been premultiplied by alpha.
-Blend function is: (src.RGB * src.A) + (dest.RGB * (1 - src.A))</p>
+Blend function is: (src.RGB &#42; src.A) + (dest.RGB &#42; (1 - src.A))</p>
 </td>
         </tr>
 </table>
@@ -559,7 +559,7 @@ Equivalent to YUV422</p>
 <p>4:2:0 (2x down-sampled UV in both directions)</p>
 <p>Offset 0:
 8 bit per pixel Y plane with bytes YYY.
-Offset height * stride:
+Offset height &#42; stride:
 8 bit UV data interleaved bytes as UVUVUV.</p>
 <p>Y plane has line stride &gt;= width.</p>
 <p>In this context, both width and height are required to be even.</p>
@@ -583,9 +583,9 @@ not presently conveyed.</p>
 <p>4:2:0 (2x down-sampled UV in both directions)</p>
 <p>Offset 0:
 8 bit per pixel Y plane with bytes YYY.
-Offset height * stride:
+Offset height &#42; stride:
 8 bit V data with uv_stride = stride / 2
-Offset height * stride + uv_stride * height / 2:
+Offset height &#42; stride + uv_stride &#42; height / 2:
 8 bit U data with uv_stride = stride / 2</p>
 <p>Y plane has line stride &gt;= width.</p>
 <p>Both width and height are required to be even.</p>

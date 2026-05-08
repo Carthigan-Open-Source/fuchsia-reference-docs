@@ -1013,7 +1013,7 @@ string in the canonical 8-4-4-4-12 format.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>The characteristic properties bitfield. See kProperty* above for possible
+            <td><p>The characteristic properties bitfield. See kProperty&#42; above for possible
 values.</p>
 </td>
             <td>No default</td>

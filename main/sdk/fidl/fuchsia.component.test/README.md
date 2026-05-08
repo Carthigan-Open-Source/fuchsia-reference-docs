@@ -104,7 +104,7 @@ times on this channel.</li>
 <li>a relative fragment-only URL (like, <code>#meta/other-component.cm</code>;
 see https://fuchsia.dev/fuchsia-src/reference/components/url#relative-fragment-only)
 indicating the path to a component manifest in the <code>pkg_dir</code> supplied
-to <code>RealmBuilderFactory::Create*()</code>.</li>
+to <code>RealmBuilderFactory::Create&#42;()</code>.</li>
 </ul>
 <p>The realm builder client typically passes a handle to its own <code>/pkg</code>
 directory, and bundles the <code>other-component</code> into the same package.</p>
@@ -794,7 +794,7 @@ the builder.</p>
 ### ReadOnlyDirectory {#Realm.ReadOnlyDirectory}
 
 <p>Offers a directory capability to a component in this realm. The
-directory will be read-only (i.e. have <code>r*</code> rights), and will have the
+directory will be read-only (i.e. have <code>r&#42;</code> rights), and will have the
 contents described in <code>directory_contents</code>.</p>
 <p>Errors:</p>
 <ul>

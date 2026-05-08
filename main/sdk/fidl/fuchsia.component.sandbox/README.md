@@ -1738,7 +1738,7 @@ https://fuchsia.dev/reference/cml#names.</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=99)*
-<p>Error returned from [CapabilityStore/Dictionary*] methods.</p>
+<p>Error returned from [CapabilityStore/Dictionary&#42;] methods.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -1954,7 +1954,7 @@ for compatibility.</p>
                 <code><a class='link' href='#InstanceToken'>InstanceToken</a></code>
             </td>
             <td><p>The component that is requesting the capability. May be omitted for a default request
-(see <code>*Router.Route</code>).</p>
+(see <code>&#42;Router.Route</code>).</p>
 </td>
         </tr>
 </table>

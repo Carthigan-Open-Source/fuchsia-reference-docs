@@ -489,7 +489,7 @@ consider using stronger techniques upstream to ensure that corruption can
 be detected with the needed probability very close to 1.</p>
 <p>This flag being true doesn't imply anything about whether the codec will
 discard damaged data vs. producing corresponding damaged output.  Only that
-the codec will set error_detected_* bools to true when appropriate.</p>
+the codec will set error_detected_&#42; bools to true when appropriate.</p>
 <p>Regardless of this setting, not all timestamp_ish values provided on input
 are guaranteed to show up on output.</p>
 <p>If not set, interpreted as false.</p>

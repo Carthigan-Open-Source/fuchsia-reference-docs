@@ -1453,9 +1453,9 @@ negative filters, are run.</li>
 <p>For example, given that a suite has the test cases <code>Foo.Test1</code>,
 <code>Foo.Test2</code>, <code>Bar.Test1</code>, and <code>Bar.Test2</code>:</p>
 <ul>
-<li>The filters <code>[&quot;Foo.*&quot;]</code> will execute <code>Foo.Test1</code> and <code>Foo.Test2</code>.</li>
-<li>The filters <code>[&quot;-Foo.*&quot;]</code> will execute <code>Bar.Test1</code> and <code>Bar.Test2</code>.</li>
-<li>The filters <code>[&quot;Foo.*&quot;, &quot;-*.Test1&quot;]</code> will execute <code>Foo.Test2</code>.</li>
+<li>The filters <code>[&quot;Foo.&#42;&quot;]</code> will execute <code>Foo.Test1</code> and <code>Foo.Test2</code>.</li>
+<li>The filters <code>[&quot;-Foo.&#42;&quot;]</code> will execute <code>Bar.Test1</code> and <code>Bar.Test2</code>.</li>
+<li>The filters <code>[&quot;Foo.&#42;&quot;, &quot;-&#42;.Test1&quot;]</code> will execute <code>Foo.Test2</code>.</li>
 </ul>
 </td>
         </tr>
@@ -1582,9 +1582,9 @@ Negative filters may be specified by prepending '-'. This value is an empty vect
 <p>For example, given that a suite has the test cases <code>Foo.Test1</code>, <code>Foo.Test2</code>, <code>Bar.Test1</code>,
 and <code>Bar.Test2</code>:</p>
 <ul>
-<li>The filters <code>[&quot;Foo.*&quot;]</code> will execute <code>Foo.Test1</code> and <code>Foo.Test2</code>.</li>
-<li>The filters <code>[&quot;-Foo.*&quot;]</code> will execute <code>Bar.Test1</code> and <code>Bar.Test2</code>.</li>
-<li>The filters <code>[&quot;Foo.*&quot;, &quot;-*.Test1&quot;]</code> will execute <code>Foo.Test2</code>.</li>
+<li>The filters <code>[&quot;Foo.&#42;&quot;]</code> will execute <code>Foo.Test1</code> and <code>Foo.Test2</code>.</li>
+<li>The filters <code>[&quot;-Foo.&#42;&quot;]</code> will execute <code>Bar.Test1</code> and <code>Bar.Test2</code>.</li>
+<li>The filters <code>[&quot;Foo.&#42;&quot;, &quot;-&#42;.Test1&quot;]</code> will execute <code>Foo.Test2</code>.</li>
 </ul>
 </td>
         </tr>

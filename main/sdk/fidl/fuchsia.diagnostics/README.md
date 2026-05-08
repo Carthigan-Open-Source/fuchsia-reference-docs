@@ -739,17 +739,17 @@ the stream, newly arrived data is buffered.</p>
 identify components being selected for.</p>
 <p>Component selectors support wildcarding, which will glob a single &quot;level&quot; of a
 component moniker. eg:
-core/*/echo
+core/&#42;/echo
 will match all echo instances running only in realms directly under core, but none
 nested further.</p>
 <p>Component selectors also support a recursive wildcard, which will glob multiple
 &quot;levels&quot; of a component moniker. eg:
-core/**
+core/&#42;&#42;
 will match all component instances running under core/ and all descendants of it.
 Note that the wildcard does not select core itself. Clients that wish to choose a
 subtree including the root should pass two selectors, eg:
 core
-core/**
+core/&#42;&#42;
 The recursive wildcard is only allowed as the final segment of the selector.</p>
 
 <table>
@@ -991,7 +991,7 @@ generally be well-sized for most selectors.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#DurationMono'>DurationMono</a></code>
             </td>
-            <td><p><code>seconds_since_start</code> is <code>ticks * interval_secs</code> for the current
+            <td><p><code>seconds_since_start</code> is <code>ticks &#42; interval_secs</code> for the current
 polling period.</p>
 <p>This can be used to check whether a value in the batch corresponds
 to a <code>SampleDatum</code>, assuming you have not registered the same selector
@@ -1433,19 +1433,19 @@ strings against.</p>
                 <code>string:1024</code>
             </td>
             <td><p>This is a provided string that defines a pattern to
-match against. The parser treats asterisks (*), colons (:) and backslashes
+match against. The parser treats asterisks (&#42;), colons (:) and backslashes
 () as special characters.</p>
-<p>If you wish to match against literal asterisks (*), they must be escaped.
+<p>If you wish to match against literal asterisks (&#42;), they must be escaped.
 If you wish to match against literal backslashes (), they must be escaped.
 If you wish to match against literal colons (:), they must be escaped.</p>
 <p>eg: abc will match any string with the exact name &quot;abc&quot;.
-eg: a* will match any string with the exact name &quot;a*&quot;.
-eg: a\* will match any that starts with exactly &quot;a&quot;.
-eg: a* will match any string that starts with &quot;a&quot;.
+eg: a&#42; will match any string with the exact name &quot;a&#42;&quot;.
+eg: a\&#42; will match any that starts with exactly &quot;a&quot;.
+eg: a&#42; will match any string that starts with &quot;a&quot;.
 eg: a<em>b will match any string that starts with a and ends with b.
-eg: a</em>b*c will match any string that starts with a and ends with c, with <code>b</code>
+eg: a</em>b&#42;c will match any string that starts with a and ends with c, with <code>b</code>
 in the middle.</p>
-<p>In addition, the &quot;**&quot; literal is treated as a special sequence that may match
+<p>In addition, the &quot;&#42;&#42;&quot; literal is treated as a special sequence that may match
 multiple levels in a component selector only. See |ComponentSelector| for
 details.</p>
 </td>

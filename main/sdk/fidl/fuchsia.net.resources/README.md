@@ -42,7 +42,7 @@ prove ownership of the interface (e.g. by converting the credential into a
 
 ### ProofOfInterfaceAuthorization [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProofOfInterfaceAuthorization data-text="ProofOfInterfaceAuthorization"}
 *Defined in [fuchsia.net.resources/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.resources/resources.fidl;l=28)*
-<p>A credential passed into the <code>fuchsia.net.*</code> family of APIs to authenticate
+<p>A credential passed into the <code>fuchsia.net.&#42;</code> family of APIs to authenticate
 access to a particular interface. The Netstack only needs the ability to
 inspect the token's basic info when proving that the client is authorized
 to access a resource.</p>

@@ -11,7 +11,7 @@ in the methods in this file. Metrics can also have one or more dimensions
 associated with them, which are then passed as a vector of event codes when
 logging the event.</p>
 <p>Usage: First use MetricEventLoggerFactory to get a MetricEventLogger for your
-project. Then you log Events as they occur, using the Log*() methods on it.</p>
+project. Then you log Events as they occur, using the Log&#42;() methods on it.</p>
 <p>The default implementation of this service in Fuchsia is Cobalt. For more
 details on how to use these interfaces with Cobalt, see README.md.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
@@ -123,7 +123,7 @@ based on these parameters.</p>
 
 ### LogMetricEvents {#MetricEventLogger.LogMetricEvents}
 
-<p>Bulk logging method, equivalent to making many of the above Log*() calls
+<p>Bulk logging method, equivalent to making many of the above Log&#42;() calls
 at once.</p>
 
 
@@ -791,7 +791,7 @@ event.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=98">EventVector</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_METRIC_DIMENSIONS'>MAX_METRIC_DIMENSIONS</a></code>]</td>
-            <td><p>A vector of event codes. When used in one of the Log*() calls below,
+            <td><p>A vector of event codes. When used in one of the Log&#42;() calls below,
 there must be one event code for each dimension of the metric whose
 metric_id is supplied, or else the call will return INVALID_ARGUMENTS.</p>
 </td>

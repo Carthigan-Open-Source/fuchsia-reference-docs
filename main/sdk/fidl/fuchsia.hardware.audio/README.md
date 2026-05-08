@@ -2325,8 +2325,8 @@ which have <code>valid_bits_per_sample</code> bits of most-significant (left-jus
             <td>
                 <code>uint8</code>
             </td>
-            <td><p>Number of valid bits in a sample, must be less than or equal to <code>bytes_per_sample * 8</code>.
-If less than <code>bytes_per_sample * 8</code>, the valid bits (those containing audio)
+            <td><p>Number of valid bits in a sample, must be less than or equal to <code>bytes_per_sample &#42; 8</code>.
+If less than <code>bytes_per_sample &#42; 8</code>, the valid bits (those containing audio)
 are left justified, and any additional bits must be ignored by the
 receiver.</p>
 </td>

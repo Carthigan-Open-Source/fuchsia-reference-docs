@@ -354,7 +354,7 @@ is used outside test code, please consider adding it as a defined value in
 <code>PixelFormatModifier</code>. All such values must conform to the upper 8 bits
 vendor code (don't define/use values outside the/an appropriate vendor
 code).</p>
-<p>The separately-defined <code>FORMAT_MODIFIER_*</code> uint64 values are vendor-specific
+<p>The separately-defined <code>FORMAT_MODIFIER_&#42;</code> uint64 values are vendor-specific
 bit field values, not complete valid values on their own. These uint64
 values can be used to help create or interpret a <code>PixelFormatModifier</code> value
 in terms of vendor-specific bitfields.</p>

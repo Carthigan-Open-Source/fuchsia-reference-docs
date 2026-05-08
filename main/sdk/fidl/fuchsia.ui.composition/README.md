@@ -1932,7 +1932,7 @@ the source pixels are treated as opaque, regardless of what alpha values are set
 <td><h3 id="BlendMode.SRC_OVER" class="add-link hide-from-toc">SRC_OVER</h3></td>
             <td><code>2</code></td>
             <td><p>The source pixels are drawn over the destination pixels. The final pixel color
-that is displayed is calculated as: C_src + (1.0 - alpha_src) * C_dst).</p>
+that is displayed is calculated as: C_src + (1.0 - alpha_src) &#42; C_dst).</p>
 </td>
         </tr>
 </table>
@@ -1958,14 +1958,14 @@ the source pixels are treated as opaque, regardless of what alpha values are set
 <td><h3 id="BlendMode2.PREMULTIPLIED_ALPHA" class="add-link hide-from-toc">PREMULTIPLIED_ALPHA</h3></td>
             <td><code>2</code></td>
             <td><p>The source pixels are drawn over the destination pixels. The final pixel color
-that is displayed is calculated as: C_src + (1.0 - alpha_src) * C_dst.</p>
+that is displayed is calculated as: C_src + (1.0 - alpha_src) &#42; C_dst.</p>
 </td>
         </tr>
         <tr id="BlendMode2.STRAIGHT_ALPHA">
 <td><h3 id="BlendMode2.STRAIGHT_ALPHA" class="add-link hide-from-toc">STRAIGHT_ALPHA</h3></td>
             <td><code>3</code></td>
             <td><p>The source pixels are drawn over the destination pixels. The final pixel color that is
-displayed is calculated as: alpha_src * C_src + (1.0 - alpha_src) * C_dst.</p>
+displayed is calculated as: alpha_src &#42; C_src + (1.0 - alpha_src) &#42; C_dst.</p>
 </td>
         </tr>
 </table>
@@ -2393,7 +2393,7 @@ when this value changes.</p>
 View is displayed on-screen by one or more physical pixels, as determined by this scale.
 Clients should not necessarily re-layout their content when this value changes, but
 accommodate by reallocating their Image buffers to avoid sampling artifacts. The HiDPI-aware
-client should allocate buffers that are sized (<code>logical_size</code>*<code>device_pixel_ratio</code>).</p>
+client should allocate buffers that are sized (<code>logical_size</code>&#42;<code>device_pixel_ratio</code>).</p>
 </td>
         </tr>
         <tr id="LayoutInfo.inset">

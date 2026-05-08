@@ -358,7 +358,7 @@ using the same <code>id</code> will be replaced.</p>
 <p>The order in which multiple bindings are executed is the same as the order in which the
 bindings were added. If a script is added which clobbers an existing script of the same
 <code>id</code>, the previous script's precedence in the injection order will be preserved.</p>
-<p>At least one <code>origins</code> entry must be specified. If a wildcard <code>&quot;*&quot;</code> is specified in
+<p>At least one <code>origins</code> entry must be specified. If a wildcard <code>&quot;&#42;&quot;</code> is specified in
 <code>origins</code>, then the script will be evaluated unconditionally.</p>
 <p>If an error occurred, the <a class='link' href='#FrameError'>FrameError</a> will be set to one of these values:</p>
 <ul>
@@ -585,7 +585,7 @@ May only be used on a Context created with <a class='link' href='#ContextFeature
 
 <p>Executes a UTF-8 encoded <code>script</code> in the <a class='link' href='#Frame'>Frame</a> if the <a class='link' href='#Frame'>Frame</a>'s URL has an origin
 which matches entries in <code>origins</code>.</p>
-<p>At least one <code>origins</code> entry must be specified. If a wildcard <code>&quot;*&quot;</code> is specified in
+<p>At least one <code>origins</code> entry must be specified. If a wildcard <code>&quot;&#42;&quot;</code> is specified in
 <code>origins</code>, then the script will be evaluated unconditionally.</p>
 <p>Returns the result of executing <code>script</code>, as a JSON-encoded string.</p>
 <p>Note that scripts share the same execution context as the document,
@@ -765,7 +765,7 @@ document. The returned size might not reflect the memory usage of embedded ifram
 
 <p>Posts a message to the frame's onMessage handler.</p>
 <p><code>target_origin</code> restricts message delivery to the specified origin. If <code>target_origin</code> is
-<code>&quot;*&quot;</code>, then the message will be sent to the document regardless of its origin.
+<code>&quot;&#42;&quot;</code>, then the message will be sent to the document regardless of its origin.
 See the
 <a href="https://html.spec.whatwg.org/multipage/web-messaging.html#posting-messages">HTML spec</a>
 section 9.4.3 for more details on how the target origin policy is applied.</p>
@@ -2021,7 +2021,7 @@ that at least 4096 bytes are supported.</p>
                 <code>string:255</code>
             </td>
             <td><p>The RFC1034 &quot;subdomain&quot; to which this cookie is scoped.
-e.g. &quot;example.com&quot; allows access from all *.example.com sub-domains.</p>
+e.g. &quot;example.com&quot; allows access from all &#42;.example.com sub-domains.</p>
 </td>
         </tr>
         <tr id="CookieId.path">
@@ -2313,8 +2313,8 @@ that the page doesn't have a favicon.</p>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
             <td><p>The image content encoded as an RGBA bitmap with premultiplied alpha channel. The data is
-densely packed, so the stride is always <code>4 * width</code> and the total size is
-<code>4 * width * height</code>.</p>
+densely packed, so the stride is always <code>4 &#42; width</code> and the total size is
+<code>4 &#42; width &#42; height</code>.</p>
 </td>
         </tr>
         <tr id="Favicon.width">

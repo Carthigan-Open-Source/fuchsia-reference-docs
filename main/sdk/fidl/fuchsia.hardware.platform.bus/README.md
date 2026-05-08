@@ -578,7 +578,7 @@ Type: <code>uint32</code>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=21)*
-<p>Mode for creating zircon interrupts. In sync with ZX_INTERRUPT_MODE_* values
+<p>Mode for creating zircon interrupts. In sync with ZX_INTERRUPT_MODE_&#42; values
 from //zircon/system/public/zircon/types.h.</p>
 
 <table>

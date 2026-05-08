@@ -2476,7 +2476,7 @@ Required.</p>
                 <code>string:128</code>
             </td>
             <td><p>The signature to use in the crash report.
-Must match [a-z][a-z-]* i.e. only lowercase letters and hyphens.
+Must match [a-z][a-z-]&#42; i.e. only lowercase letters and hyphens.
 Required.</p>
 </td>
         </tr>

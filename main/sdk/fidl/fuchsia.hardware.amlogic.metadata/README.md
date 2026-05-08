@@ -119,7 +119,7 @@ will manage the cs GPIO for this chip (or that cs isn't needed).</p>
             <td><p>The clock divider register value (NOT the actual clock divider) to use for SCLK.
 If <code>use_enhanced_clock_mode</code> is true:
 - <code>clock_divider_register_value</code> is written to ENHANCE_CNTL, and must be in [0, 255].
-- The bus clock frequency is: core clock / (2 * (<code>clock_divider_register_value</code> + 1))
+- The bus clock frequency is: core clock / (2 &#42; (<code>clock_divider_register_value</code> + 1))
 If <code>use_enhanced_clock_mode</code> is false:
 - <code>clock_divider_register_value</code> is written to CONREG, and must be in [0, 7].
 - The bus clock frequency is: core clock / (2 ^ (<code>clock_divider_register_value</code> + 2))</p>

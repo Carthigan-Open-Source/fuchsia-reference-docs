@@ -1211,7 +1211,7 @@ Type: <code>uint8</code>
 
 *Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=83)*
 <p>Available rx acceleration features.</p>
-<p>Features are mapped to the <code>RX_ACCEL_*</code> bits in descriptors by the available
+<p>Features are mapped to the <code>RX_ACCEL_&#42;</code> bits in descriptors by the available
 values reported in <a class='link' href='#Info.rx_accel'>Info.rx_accel</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1248,7 +1248,7 @@ Type: <code>uint8</code>
 
 *Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=99)*
 <p>Available tx acceleration features.</p>
-<p>Features are mapped to the <code>TX_ACCEL_*</code> bits in descriptors by the available
+<p>Features are mapped to the <code>TX_ACCEL_&#42;</code> bits in descriptors by the available
 values reported in <a class='link' href='#Info.tx_accel'>Info.tx_accel</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1475,7 +1475,7 @@ buffer. Required.</p>
                 <code>vector&lt;<a class='link' href='#RxAcceleration'>RxAcceleration</a>&gt;:16</code>
             </td>
             <td><p>Available rx acceleration flags for this device.</p>
-<p><code>rx_accel</code> maps the <code>RX_ACCEL_*</code> flags in the frame descriptors with
+<p><code>rx_accel</code> maps the <code>RX_ACCEL_&#42;</code> flags in the frame descriptors with
 semantic acceleration features described by <a class='link' href='#RxAcceleration'>RxAcceleration</a>. Position
 <code>n</code> of <code>rx_accel</code> conveys the meaning of the <code>RX_ACCEL_n</code> flag.</p>
 <p>Interpreted as empty if not provided.</p>
@@ -1488,7 +1488,7 @@ semantic acceleration features described by <a class='link' href='#RxAcceleratio
                 <code>vector&lt;<a class='link' href='#TxAcceleration'>TxAcceleration</a>&gt;:16</code>
             </td>
             <td><p>Available tx acceleration flags for this device.</p>
-<p><code>tx_accel</code> maps the <code>TX_ACCEL_*</code> flags in the frame descriptors with
+<p><code>tx_accel</code> maps the <code>TX_ACCEL_&#42;</code> flags in the frame descriptors with
 semantic acceleration features described by <a class='link' href='#TxAcceleration'>TxAcceleration</a>. Position
 <code>n</code> of <code>tx_accel</code> conveys the meaning of the <code>TX_ACCEL_n</code> flag.</p>
 <p>Interpreted as empty if not provided.</p>
@@ -1718,7 +1718,7 @@ and trailer bytes for whatever protocols this port supports.</p>
             </td>
             <td><p>VMO containing the descriptors. Required.</p>
 <p>16-bit indices transmitted over the FIFOs index a descriptor in this VMO
-(byte offset = descriptor_length * 8 * index).</p>
+(byte offset = descriptor_length &#42; 8 &#42; index).</p>
 </td>
         </tr>
         <tr id="SessionInfo.data">

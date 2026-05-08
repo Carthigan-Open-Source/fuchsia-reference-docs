@@ -46,8 +46,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.bluetooth.bredr/index">fuchsia.bluetooth.bredr</a></td>
-    <td> Libraries for advertising, searching for, and connecting to BR/EDR Bluetooth profiles.
-</td>
+    <td>Libraries for advertising, searching for, and connecting to BR/EDR Bluetooth profiles.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.bluetooth.fastpair/index">fuchsia.bluetooth.fastpair</a></td>
@@ -127,9 +126,8 @@
 </tr>
 <tr>
     <td><a href="fuchsia.castsetup/index">fuchsia.castsetup</a></td>
-    <td> For internal Google use only.
- This API is not to be used within the Fuchsia tree.
-</td>
+    <td>For internal Google use only.
+This API is not to be used within the Fuchsia tree.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.castsysteminfo/index">fuchsia.castsysteminfo</a></td>
@@ -273,12 +271,11 @@
 </tr>
 <tr>
     <td><a href="fuchsia.gpu.agis/index">fuchsia.gpu.agis</a></td>
-    <td> AGIS - Android GPU Inspector Service
-</td>
+    <td>AGIS - Android GPU Inspector Service</td>
 </tr>
 <tr>
     <td><a href="fuchsia.gpu.magma/index">fuchsia.gpu.magma</a></td>
-    <td> Magma is the driver model for GPUs/NPUs on Fuchsia.</td>
+    <td>Magma is the driver model for GPUs/NPUs on Fuchsia.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.adc/index">fuchsia.hardware.adc</a></td>
@@ -294,9 +291,8 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.audio/index">fuchsia.hardware.audio</a></td>
-    <td> This file defines the PacketStream protocols, which are used for streaming
- packet-based (e.g. encoded) audio, for both playback and capture.
-</td>
+    <td>This file defines the PacketStream protocols, which are used for streaming
+packet-based (e.g. encoded) audio, for both playback and capture.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.audio.signalprocessing/index">fuchsia.hardware.audio.signalprocessing</a></td>
@@ -308,8 +304,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.bluetooth/index">fuchsia.hardware.bluetooth</a></td>
-    <td> APIs for interacting with Bluetooth vendor and transport drivers.
-</td>
+    <td>APIs for interacting with Bluetooth vendor and transport drivers.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.clock/index">fuchsia.hardware.clock</a></td>
@@ -325,15 +320,14 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.gnss/index">fuchsia.hardware.gnss</a></td>
-    <td> Protocols and types related to GNSS locations.
-</td>
+    <td>Protocols and types related to GNSS locations.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.google.nanohub/index">fuchsia.hardware.google.nanohub</a></td>
-    <td> The `fuchsia.hardware.google.nanohub` library defines the display protocol for
- interacting with a display driver connected to a microcontroller unit (MCU).
- This interface targets a specific piece of hardware, and may be revised in the future,
- and aims to be an exact translation of an existing API.</td>
+    <td>The <code>fuchsia.hardware.google.nanohub</code> library defines the display protocol for
+interacting with a display driver connected to a microcontroller unit (MCU).
+This interface targets a specific piece of hardware, and may be revised in the future,
+and aims to be an exact translation of an existing API.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.gpio/index">fuchsia.hardware.gpio</a></td>
@@ -381,7 +375,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.network.driver/index">fuchsia.hardware.network.driver</a></td>
-    <td> Generic Network Device interface.</td>
+    <td>Generic Network Device interface.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.nfc/index">fuchsia.hardware.nfc</a></td>
@@ -409,10 +403,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.power/index">fuchsia.hardware.power</a></td>
-    <td> `PowerElementConfiguration` and types contained in that struct define
- the configuration that drivers can expect from board drivers. This
- configuration information is intended to be reflected into the
- power management system by the receivers of that configuration.</td>
+    <td><code>PowerElementConfiguration</code> and types contained in that struct define
+the configuration that drivers can expect from board drivers. This
+configuration information is intended to be reflected into the
+power management system by the receivers of that configuration.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.power.battery/index">fuchsia.hardware.power.battery</a></td>
@@ -448,10 +442,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.pty/index">fuchsia.hardware.pty</a></td>
-    <td> A PTY (pseudoterminal) emulates terminal devices, with a "server" side
- (which represents the keyboard+monitor side of the terminal and is obtained
- by opening /dev/misc/ptmx) and a number of "client" sides which are obtained
- by calling `OpenClient`.</td>
+    <td>A PTY (pseudoterminal) emulates terminal devices, with a &quot;server&quot; side
+(which represents the keyboard+monitor side of the terminal and is obtained
+by opening /dev/misc/ptmx) and a number of &quot;client&quot; sides which are obtained
+by calling <code>OpenClient</code>.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.qualcomm.fastrpc/index">fuchsia.hardware.qualcomm.fastrpc</a></td>
@@ -459,7 +453,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.qualcomm.router/index">fuchsia.hardware.qualcomm.router</a></td>
-    <td> QRTR related APIs for QRTR clients and servers.</td>
+    <td>QRTR related APIs for QRTR clients and servers.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.radar/index">fuchsia.hardware.radar</a></td>
@@ -547,9 +541,9 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.usb.policy/index">fuchsia.hardware.usb.policy</a></td>
-    <td> Communication between USB driver components and the USB policy manager
- In this context, the USB policy manager is the client and the
- USB driver components - such as the dwc3 driver - are the servers.</td>
+    <td>Communication between USB driver components and the USB policy manager
+In this context, the USB policy manager is the client and the
+USB driver components - such as the dwc3 driver - are the servers.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.usb.request/index">fuchsia.hardware.usb.request</a></td>
@@ -557,8 +551,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.uwb/index">fuchsia.hardware.uwb</a></td>
-    <td> APIs for interacting with Ultra-Wideband vendor drivers.
-</td>
+    <td>APIs for interacting with Ultra-Wideband vendor drivers.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.vreg/index">fuchsia.hardware.vreg</a></td>
@@ -618,29 +611,25 @@
 </tr>
 <tr>
     <td><a href="fuchsia.location/index">fuchsia.location</a></td>
-    <td> Types which are useful across multiple location libraries.
-</td>
+    <td>Types which are useful across multiple location libraries.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.location.gnss.types/index">fuchsia.location.gnss.types</a></td>
-    <td> Types related to GNSS locations.</td>
+    <td>Types related to GNSS locations.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.location.namedplace/index">fuchsia.location.namedplace</a></td>
-    <td> Protocols and types related to named places. Named places include cities,
- countries, regions, etc. This specifically excludes protocols and types
- related to latitude and longitude.
-</td>
+    <td>Protocols and types related to named places. Named places include cities,
+countries, regions, etc. This specifically excludes protocols and types
+related to latitude and longitude.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.location.position/index">fuchsia.location.position</a></td>
-    <td> Protocols and types related to positions.
-</td>
+    <td>Protocols and types related to positions.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.location.sensor/index">fuchsia.location.sensor</a></td>
-    <td> Protocols and types related to sensors.
-</td>
+    <td>Protocols and types related to sensors.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.logger/index">fuchsia.logger</a></td>
@@ -692,7 +681,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.media.target/index">fuchsia.media.target</a></td>
-    <td> A library of protocols for routing media between devices.</td>
+    <td>A library of protocols for routing media between devices.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.mediacodec/index">fuchsia.mediacodec</a></td>
@@ -728,13 +717,13 @@
 </tr>
 <tr>
     <td><a href="fuchsia.metrics/index">fuchsia.metrics</a></td>
-    <td> This file contains interfaces that allow clients to log events that are
- associated with metrics. These events are collected and later analyzed.
- Metrics are organized under a Project, which are associated with a Customer.
- Each of these objects has an integer ID and those IDs are used as parameters
- in the methods in this file. Metrics can also have one or more dimensions
- associated with them, which are then passed as a vector of event codes when
- logging the event.</td>
+    <td>This file contains interfaces that allow clients to log events that are
+associated with metrics. These events are collected and later analyzed.
+Metrics are organized under a Project, which are associated with a Customer.
+Each of these objects has an integer ID and those IDs are used as parameters
+in the methods in this file. Metrics can also have one or more dimensions
+associated with them, which are then passed as a vector of event codes when
+logging the event.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.migration/index">fuchsia.migration</a></td>
@@ -754,8 +743,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.net.matchers/index">fuchsia.net.matchers</a></td>
-    <td> A collection of fundamental matchers for network objects.
-</td>
+    <td>A collection of fundamental matchers for network objects.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.net.mdns/index">fuchsia.net.mdns</a></td>
@@ -771,10 +759,9 @@
 </tr>
 <tr>
     <td><a href="fuchsia.net.resources/index">fuchsia.net.resources</a></td>
-    <td> A library for common types used across netstack FIDL APIs, similar to
- fuchsia.net, but specifically meant to house *resource* types, i.e. types
- that contain handles to Zircon objects.
-</td>
+    <td>A library for common types used across netstack FIDL APIs, similar to
+fuchsia.net, but specifically meant to house <em>resource</em> types, i.e. types
+that contain handles to Zircon objects.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.net.routes/index">fuchsia.net.routes</a></td>
@@ -782,12 +769,11 @@
 </tr>
 <tr>
     <td><a href="fuchsia.net.stackmigrationdeprecated/index">fuchsia.net.stackmigrationdeprecated</a></td>
-    <td> Provides facilities for migrating from Netstack2 to Netstack3.</td>
+    <td>Provides facilities for migrating from Netstack2 to Netstack3.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.net.tcp/index">fuchsia.net.tcp</a></td>
-    <td> TCP types used across multiple FIDL endpoints.
-</td>
+    <td>TCP types used across multiple FIDL endpoints.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.overnet.protocol/index">fuchsia.overnet.protocol</a></td>
@@ -831,18 +817,19 @@
 </tr>
 <tr>
     <td><a href="fuchsia.power.metrics/index">fuchsia.power.metrics</a></td>
-    <td> This library defines a protocol for test clients to communicate with the metrics recorder,
- specifying:
- - Metrics type: e.g., temperature, CPU, GPU, network, power.
- - Test duration.
- - Sampling rate.
- - Record processed statistics: minimum, maximum, and average values.
- - Statistic processing interval (if applicable).
-</td>
+    <td><p>This library defines a protocol for test clients to communicate with the metrics recorder,
+specifying:</p>
+<ul>
+<li>Metrics type: e.g., temperature, CPU, GPU, network, power.</li>
+<li>Test duration.</li>
+<li>Sampling rate.</li>
+<li>Record processed statistics: minimum, maximum, and average values.</li>
+<li>Statistic processing interval (if applicable).</li>
+</ul></td>
 </tr>
 <tr>
     <td><a href="fuchsia.power.observability/index">fuchsia.power.observability</a></td>
-    <td> Cross-language shared constants for tracking observability in inspect.</td>
+    <td>Cross-language shared constants for tracking observability in inspect.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.power.profile/index">fuchsia.power.profile</a></td>
@@ -850,10 +837,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.power.system/index">fuchsia.power.system</a></td>
-    <td> The system activity governor (SAG) is a subsystem of the power framework
- that manages the execution and suspend state of the hardware platform. It
- also allows observers to watch for suspend/resume transitions of the
- platform.</td>
+    <td>The system activity governor (SAG) is a subsystem of the power framework
+that manages the execution and suspend state of the hardware platform. It
+also allows observers to watch for suspend/resume transitions of the
+platform.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.power.systemmode/index">fuchsia.power.systemmode</a></td>
@@ -873,8 +860,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.recovery.ui/index">fuchsia.recovery.ui</a></td>
-    <td> This library defines the interfaces for communicating with Recovery UI components
-</td>
+    <td>This library defines the interfaces for communicating with Recovery UI components</td>
 </tr>
 <tr>
     <td><a href="fuchsia.scenic.scheduling/index">fuchsia.scenic.scheduling</a></td>
@@ -902,8 +888,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.storage.blobfs/index">fuchsia.storage.blobfs</a></td>
-    <td> Provides control of the blobfs overwrite preference to the product.
-</td>
+    <td>Provides control of the blobfs overwrite preference to the product.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.storage.block/index">fuchsia.storage.block</a></td>
@@ -911,9 +896,8 @@
 </tr>
 <tr>
     <td><a href="fuchsia.storage.ftl/index">fuchsia.storage.ftl</a></td>
-    <td> Provides control of the FTL outside of the normal block operations
- (read/write/trim/etc) or filesystem operations (mount/unmount/format/etc).
-</td>
+    <td>Provides control of the FTL outside of the normal block operations
+(read/write/trim/etc) or filesystem operations (mount/unmount/format/etc).</td>
 </tr>
 <tr>
     <td><a href="fuchsia.sys2/index">fuchsia.sys2</a></td>
@@ -949,7 +933,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.time.alarms/index">fuchsia.time.alarms</a></td>
-    <td> APIs for scheduling tasks that are robust to suspend.</td>
+    <td>APIs for scheduling tasks that are robust to suspend.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.tracing/index">fuchsia.tracing</a></td>
@@ -961,9 +945,8 @@
 </tr>
 <tr>
     <td><a href="fuchsia.tracing.perfetto/index">fuchsia.tracing.perfetto</a></td>
-    <td> Library providing methods for connecting Perfetto clients to a system
- tracing service.
-</td>
+    <td>Library providing methods for connecting Perfetto clients to a system
+tracing service.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.tracing.provider/index">fuchsia.tracing.provider</a></td>
@@ -1003,7 +986,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.ui.input3/index">fuchsia.ui.input3</a></td>
-    <td> # Physical keyboard events</td>
+    <td><h1>Physical keyboard events</h1></td>
 </tr>
 <tr>
     <td><a href="fuchsia.ui.observation.geometry/index">fuchsia.ui.observation.geometry</a></td>
@@ -1071,10 +1054,9 @@
 </tr>
 <tr>
     <td><a href="fuchsia.usb.policy/index">fuchsia.usb.policy</a></td>
-    <td> The fuchsia.usb.policy interfaces provide mechanisms for clients to query and monitor
- the overall state of USB devices and the USB subsystem, independent of the underlying
- hardware driver implementations.
-</td>
+    <td>The fuchsia.usb.policy interfaces provide mechanisms for clients to query and monitor
+the overall state of USB devices and the USB subsystem, independent of the underlying
+hardware driver implementations.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.version/index">fuchsia.version</a></td>
@@ -1110,13 +1092,12 @@
 </tr>
 <tr>
     <td><a href="fuchsia.wlan.phyimpl/index">fuchsia.wlan.phyimpl</a></td>
-    <td> Acronyms \
- Iface:  Interface \
- Phy:    Physical \
- Mac:    Medium Access Control \
- Sta:    Station \
- Addr:   Address
-</td>
+    <td>Acronyms <br />
+Iface:  Interface <br />
+Phy:    Physical <br />
+Mac:    Medium Access Control <br />
+Sta:    Station <br />
+Addr:   Address</td>
 </tr>
 <tr>
     <td><a href="fuchsia.wlan.policy/index">fuchsia.wlan.policy</a></td>

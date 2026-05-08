@@ -1922,12 +1922,12 @@ calling <code>SetPtsUnits(pts_per_sec_numerator, pts_per_sec_denominator)</code>
 given the 'ref_start' and 'media_start' values from <code>Play</code>, then for
 any 'ref_time':</p>
 <p>media_time = ( (ref_time - ref_start) / 1e9
-* (pts_per_sec_numerator / pts_per_sec_denominator) )
+&#42; (pts_per_sec_numerator / pts_per_sec_denominator) )
 + media_start</p>
 <p>Conversely, for any presentation timestamp 'media_time':</p>
 <p>ref_time = ( (media_time - media_start)
-* (pts_per_sec_denominator / pts_per_sec_numerator)
-* 1e9 )
+&#42; (pts_per_sec_denominator / pts_per_sec_numerator)
+&#42; 1e9 )
 + ref_start</p>
 <p>Users, depending on their use case, may optionally choose not to specify
 one or both of these timestamps. A timestamp may be omitted by supplying
@@ -2202,7 +2202,7 @@ a CT of 0.</p>
 <p>Note: explicitly specifying high-frequency PTS units reduces the default
 continuity threshold accordingly. Internally, this threshold is stored as an
 integer of 1/8192 subframes. The default threshold is computed as follows:
-RoundUp((AudioFPS/PTSTicksPerSec) * 4096) / (AudioFPS * 8192)
+RoundUp((AudioFPS/PTSTicksPerSec) &#42; 4096) / (AudioFPS &#42; 8192)
 For this reason, specifying PTS units with a frequency greater than 8192x
 the frame rate (or NOT calling SetPtsUnits, which accepts the default PTS
 unit of 1 nanosec) will result in a default continuity threshold of zero.</p>
@@ -2756,7 +2756,7 @@ possibly working through all input packets repeatedly before...</li>
 </ol>
 <ul>
 <li>OnOutputConstraints()</li>
-<li>This is not sent until after at least one QueueInput* message is sent by
+<li>This is not sent until after at least one QueueInput&#42; message is sent by
 the client, even if the underlying processor behind the StreamProcessor
 doesn't fundamentally need any input data to determine its output
 constraints.  This server behavior prevents clients taking an incorrect
@@ -3415,7 +3415,7 @@ StreamProcessor creation, this message is unnecessary and does not need
 to be sent.</p>
 <p>If the stream doesn't exist yet, this message creates the stream.</p>
 <p>The server won't send OnOutputConstraints() until after the client has
-sent at least one QueueInput* message.</p>
+sent at least one QueueInput&#42; message.</p>
 <p>All servers must permit QueueInputFormatDetails() at the start of a
 stream without failing, as long as the new format is supported by the
 StreamProcessor instance.  Technically this allows for a server to only
@@ -3458,7 +3458,7 @@ StreamProcessor channel might close as described above.</p>
 <p>This message queues input data to the stream processor for processing.</p>
 <p>If the stream doesn't exist yet, this message creates the new stream.</p>
 <p>The server won't send OnOutputConstraints() until after the client has
-sent at least one QueueInput* message.</p>
+sent at least one QueueInput&#42; message.</p>
 <p>The client must continue to deliver input data via this message even if
 the stream processor has not yet generated the first OnOutputConstraints(),
 and even if the StreamProcessor is generating OnFreeInputPacket() for
@@ -4556,7 +4556,7 @@ defining as many stream-specific parameter semantics as we can.</p>
 <p>Settings for an SBC Encoder.</p>
 <p>SBC Encoders take signed little endian 16 bit linear PCM samples and
 return encoded SBC frames. SBC encoder PCM data in batches of
-<code>sub_bands * block_count</code> PCM frames. This encoder will accept PCM data on
+<code>sub_bands &#42; block_count</code> PCM frames. This encoder will accept PCM data on
 arbitrary frame boundaries, but the output flushed when EOS is queued may be
 zero-padded to make a full batch for encoding.</p>
 
@@ -4790,10 +4790,10 @@ e.g. 0/1 for paused and 1/1 for normal playback.</p>
 <h2>Formulas</h2>
 <p>With a function we can determine the subject timeline value <code>s</code> in terms of
 reference timeline value <code>r</code> with this formula (where <code>reference_delta</code> &gt; 0):</p>
-<p>s = (r - reference_time) * (subject_delta / reference_delta) + subject_time</p>
+<p>s = (r - reference_time) &#42; (subject_delta / reference_delta) + subject_time</p>
 <p>And similarly we can find the reference timeline value <code>r</code> in terms of
 subject timeline value <code>s</code> with this formula (where <code>subject_delta</code> &gt; 0):</p>
-<p>r = (s - subject_time) * (reference_delta / subject_delta) + referenc_time</p>
+<p>r = (s - subject_time) &#42; (reference_delta / subject_delta) + referenc_time</p>
 <h2>Choosing time values</h2>
 <p>Time values can be arbitrary and our linear relation will of course be the
 same, but we can use them to represent the bounds of pieces in a piecewise

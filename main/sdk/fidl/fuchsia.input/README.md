@@ -232,7 +232,7 @@ Actual behavior varies by layout.</p>
         <tr id="Key.KEY_8">
 <td><h3 id="Key.KEY_8" class="add-link hide-from-toc">KEY_8</h3></td>
             <td><code>458789</code></td>
-            <td><p>Keyboard 8 and *</p>
+            <td><p>Keyboard 8 and &#42;</p>
 </td>
         </tr>
         <tr id="Key.KEY_9">
@@ -520,7 +520,7 @@ Actual behavior varies by layout.</p>
         <tr id="Key.KEYPAD_ASTERISK">
 <td><h3 id="Key.KEYPAD_ASTERISK" class="add-link hide-from-toc">KEYPAD_ASTERISK</h3></td>
             <td><code>458837</code></td>
-            <td><p>Keypad *</p>
+            <td><p>Keypad &#42;</p>
 </td>
         </tr>
         <tr id="Key.KEYPAD_MINUS">

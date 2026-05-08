@@ -1972,7 +1972,7 @@ float32 z;</p>
 byte[4] reserved;
 }</p>
 <p>The buffer can be thought of as a packed array of <code>num_entries</code> Pose structs
-and is required to be at least num_entries * sizeof(Pose) bytes.</p>
+and is required to be at least num_entries &#42; sizeof(Pose) bytes.</p>
 <p>The quaternions and positions are specified in the space of the camera's
 parent node.</p>
 <p><code>base_time</code> is a base time point expressed in nanoseconds in the
@@ -2285,7 +2285,7 @@ purposes of hit-testing.</p>
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=1014)*
 <p>Set the color conversion applied to the compositor's display.
 The conversion is applied to to each pixel according to the formula:</p>
-<p>(matrix * (pixel + preoffsets)) + postoffsets</p>
+<p>(matrix &#42; (pixel + preoffsets)) + postoffsets</p>
 <p>where pixel is a column vector consisting of the pixel's 3 components.</p>
 <p><code>matrix</code> is passed in row-major order. Clients will be responsible
 for passing default values, when needed.
@@ -2416,7 +2416,7 @@ reported.</p>
 <p>Constraints:</p>
 <ul>
 <li><code>resource_id</code> is a valid resource id</li>
-<li><code>event_mask</code> is zero or a combination of <code>k*EventMask</code> bits OR'ed together.</li>
+<li><code>event_mask</code> is zero or a combination of <code>k&#42;EventMask</code> bits OR'ed together.</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -3902,7 +3902,7 @@ appear within the MeshVertexFormat struct.  For example, if the values are
 kVector3, kNone and kVector2, then:</p>
 <ul>
 <li>each vertex has a position and UV-coordinates, but no surface normal.</li>
-<li>the 3D position occupies bytes 0-11 (3 dimensions * 4 bytes per float32).</li>
+<li>the 3D position occupies bytes 0-11 (3 dimensions &#42; 4 bytes per float32).</li>
 <li>the UV coords occupy bytes 12-19, since no surface normal is provided.</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: HEAD</span></div>

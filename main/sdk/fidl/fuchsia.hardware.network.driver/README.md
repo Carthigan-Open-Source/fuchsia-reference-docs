@@ -1022,7 +1022,7 @@ always be returned as an <a class='link' href='#RxBufferPart'>RxBufferPart</a> w
                 <code>float64</code>
             </td>
             <td><p>This is used to calculate the arrival rate:
-<code>Rate_n = alpha * Sample_n + (1 - alpha) * Rate_(n-1)</code>
+<code>Rate_n = alpha &#42; Sample_n + (1 - alpha) &#42; Rate_(n-1)</code>
 The bigger this value, the more sensitive it is to the latest sample.
 Must be in the range [0, 1].</p>
 </td>
@@ -1044,7 +1044,7 @@ just be that or slightly larger to account for the processing time.</li>
 <li>If your driver does not use moderation, this value can be tuned:
 a starting point would be to use (bit rate, MTU, Rx depth) to derive
 a W under maximum pressure. As a reference (1Gbps, 1500, 256) leads to
-a W of 3.0 ms (256 / (10**9 / 8 / 1500) seconds). It will make little
+a W of 3.0 ms (256 / (10&#42;&#42;9 / 8 / 1500) seconds). It will make little
 sense to go any bigger than that and you can decrease it and monitor
 for packet drops. You can compare the value against common interrupt
 coalescing configurations for reference.</li>
@@ -1309,7 +1309,7 @@ Required.</p>
             </td>
             <td><p>Available Rx acceleration flags for this device, as defined in
 <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#RxAcceleration'>RxAcceleration</a>.</p>
-<p><code>rx_accel</code> maps the <code>RX_ACCEL_*</code> flags in the frame descriptors with
+<p><code>rx_accel</code> maps the <code>RX_ACCEL_&#42;</code> flags in the frame descriptors with
 semantic acceleration features described by <code>RxAcceleration</code>. Position
 <code>n</code> of <code>rx_accel</code> conveys the meaning of the <code>RX_ACCEL_n</code> flag.
 Required.</p>
@@ -1323,7 +1323,7 @@ Required.</p>
             </td>
             <td><p>Available tx acceleration flags for this device, as defined in
 <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#TxAcceleration'>TxAcceleration</a>.</p>
-<p><code>tx_accel</code> maps the <code>TX_ACCEL_*</code> flags in the frame descriptors with
+<p><code>tx_accel</code> maps the <code>TX_ACCEL_&#42;</code> flags in the frame descriptors with
 semantic acceleration features described by <code>TxAcceleration</code>. Position
 <code>n</code> of <code>tx_accel</code> conveys the meaning of the <code>TX_ACCEL_n</code> flag.
 Required.</p>
@@ -1431,7 +1431,7 @@ Optional, interpreted as zero if absent.</p>
                 <code><a class='link' href='#Simple'>Simple</a></code>
             </td>
             <td><p>Use Little's Law: Queue size is the product of packet arrival rate and
-the average time each packet spend in the queue (L = lambda * W).</p>
+the average time each packet spend in the queue (L = lambda &#42; W).</p>
 </td>
         </tr>
 </table>
@@ -1517,7 +1517,7 @@ FIDL wire format, the size of an <code>RxBuffer</code> is 80 bytes, and the fixe
 overhead of the <code>CompleteRx</code> request is 32 bytes (16 for the FIDL message
 header + 16 for the vector), so we selected the maximum N where 32</p>
 <ul>
-<li>N * 80 &lt;= 65 KiB.</li>
+<li>N &#42; 80 &lt;= 65 KiB.</li>
 </ul>
 </td>
         </tr>
@@ -1534,7 +1534,7 @@ bindings.</p>
 FIDL wire format, the maximum size of an <code>RxSpaceBuffer</code> is 32 bytes, and
 the fixed overhead of the <code>QueueRxSpace</code> request is 32 bytes (16 for the
 FIDL message header + 16 for the vector), so we selected the maximum N where
-32 + N * 32 &lt;= 65 KiB.</p>
+32 + N &#42; 32 &lt;= 65 KiB.</p>
 </td>
         </tr>
         <tr id="MAX_TX_BUFFERS">
@@ -1550,7 +1550,7 @@ bindings.</p>
 FIDL wire format, the size of a <code>TxBuffer</code> is 136 bytes, and the
 fixed overhead of the <code>QueueTx</code> request is 32 bytes (16 for the FIDL message
 header + 16 for the vector), so we selected the maximum N where
-32 + N * 136 &lt;= 65 KiB.</p>
+32 + N &#42; 136 &lt;= 65 KiB.</p>
 </td>
         </tr>
         <tr id="MAX_TX_RESULTS">
@@ -1566,7 +1566,7 @@ bindings.</p>
 FIDL wire format, the size of each <code>TxResult</code> is 8 bytes, and the fixed
 overhead of the <code>CompleteTx</code> request is 32 bytes (16 for the FIDL message
 header + 16 for the vector), so we selected the maximum N where
-32 + N * 8 &lt;= 65 KiB.</p>
+32 + N &#42; 8 &lt;= 65 KiB.</p>
 </td>
         </tr>
 </table>

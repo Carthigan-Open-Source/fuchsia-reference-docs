@@ -521,9 +521,9 @@ not require any rights.</p>
 <p>Note that the final set of flags that apply to the connection may differ from those
 specified with the <code>fuchsia.io/Directory.Open</code> request used to create it:</p>
 <ul>
-<li><code>Flags.PERM_INHERIT_*</code>: Only applies when determining connection rights.</li>
-<li><code>Flags.PROTOCOL_*</code>: Only the protocol of the connection will be present.</li>
-<li><code>Flags.FLAG_*</code>: Only applies when opening the resource, not part of the connection.</li>
+<li><code>Flags.PERM_INHERIT_&#42;</code>: Only applies when determining connection rights.</li>
+<li><code>Flags.PROTOCOL_&#42;</code>: Only the protocol of the connection will be present.</li>
+<li><code>Flags.FLAG_&#42;</code>: Only applies when opening the resource, not part of the connection.</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
@@ -1801,9 +1801,9 @@ not require any rights.</p>
 <p>Note that the final set of flags that apply to the connection may differ from those
 specified with the <code>fuchsia.io/Directory.Open</code> request used to create it:</p>
 <ul>
-<li><code>Flags.PERM_INHERIT_*</code>: Only applies when determining connection rights.</li>
-<li><code>Flags.PROTOCOL_*</code>: Only the protocol of the connection will be present.</li>
-<li><code>Flags.FLAG_*</code>: Only applies when opening the resource, not part of the connection.</li>
+<li><code>Flags.PERM_INHERIT_&#42;</code>: Only applies when determining connection rights.</li>
+<li><code>Flags.PROTOCOL_&#42;</code>: Only the protocol of the connection will be present.</li>
+<li><code>Flags.FLAG_&#42;</code>: Only applies when opening the resource, not part of the connection.</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
@@ -2841,9 +2841,9 @@ not require any rights.</p>
 <p>Note that the final set of flags that apply to the connection may differ from those
 specified with the <code>fuchsia.io/Directory.Open</code> request used to create it:</p>
 <ul>
-<li><code>Flags.PERM_INHERIT_*</code>: Only applies when determining connection rights.</li>
-<li><code>Flags.PROTOCOL_*</code>: Only the protocol of the connection will be present.</li>
-<li><code>Flags.FLAG_*</code>: Only applies when opening the resource, not part of the connection.</li>
+<li><code>Flags.PERM_INHERIT_&#42;</code>: Only applies when determining connection rights.</li>
+<li><code>Flags.PROTOCOL_&#42;</code>: Only the protocol of the connection will be present.</li>
+<li><code>Flags.FLAG_&#42;</code>: Only applies when opening the resource, not part of the connection.</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
@@ -3600,9 +3600,9 @@ not require any rights.</p>
 <p>Note that the final set of flags that apply to the connection may differ from those
 specified with the <code>fuchsia.io/Directory.Open</code> request used to create it:</p>
 <ul>
-<li><code>Flags.PERM_INHERIT_*</code>: Only applies when determining connection rights.</li>
-<li><code>Flags.PROTOCOL_*</code>: Only the protocol of the connection will be present.</li>
-<li><code>Flags.FLAG_*</code>: Only applies when opening the resource, not part of the connection.</li>
+<li><code>Flags.PERM_INHERIT_&#42;</code>: Only applies when determining connection rights.</li>
+<li><code>Flags.PROTOCOL_&#42;</code>: Only the protocol of the connection will be present.</li>
+<li><code>Flags.FLAG_&#42;</code>: Only applies when opening the resource, not part of the connection.</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
@@ -6080,8 +6080,8 @@ Type: <code>uint64</code>
 <p>Flags used to specify how a node should be opened. Note that ranges of bits are reserved
 for specific use cases:</p>
 <ul>
-<li>Bits  1-16: Permission flags <code>PERM_*</code> (e.g. <a class='link' href='#Flags.PERM_READ_BYTES'>Flags.PERM_READ_BYTES</a>).</li>
-<li>Bits 17-32: POSIX compatibile <code>O_*</code> flags (e.g. <a class='link' href='#Flags.FILE_TRUNCATE'>Flags.FILE_TRUNCATE</a> or <code>O_TRUNC</code>).</li>
+<li>Bits  1-16: Permission flags <code>PERM_&#42;</code> (e.g. <a class='link' href='#Flags.PERM_READ_BYTES'>Flags.PERM_READ_BYTES</a>).</li>
+<li>Bits 17-32: POSIX compatibile <code>O_&#42;</code> flags (e.g. <a class='link' href='#Flags.FILE_TRUNCATE'>Flags.FILE_TRUNCATE</a> or <code>O_TRUNC</code>).</li>
 <li>Bits 33-64: Fuchsia-specific flags.</li>
 </ul>
 
@@ -6170,9 +6170,9 @@ other flags with the request will fail with <code>ZX_ERR_INVALID_ARGS</code>.</p
         <tr id="Flags.PROTOCOL_NODE">
 <td><h3 id="Flags.PROTOCOL_NODE" class="add-link hide-from-toc">PROTOCOL_NODE</h3></td>
             <td>4194304</td>
-            <td><p>Connect to the underlying node. Takes precedence over other protocols. If other <code>PROTOCOL_*</code>
+            <td><p>Connect to the underlying node. Takes precedence over other protocols. If other <code>PROTOCOL_&#42;</code>
 are specified, they will be used to validate the target node type. Requests will fail with
-<code>ZX_ERR_INVALID_ARGS</code> if flags other than <code>PROTOCOL_*</code> and <a class='link' href='#FLAG_SEND_REPRESENTATION'>FLAG_SEND_REPRESENTATION</a> are
+<code>ZX_ERR_INVALID_ARGS</code> if flags other than <code>PROTOCOL_&#42;</code> and <a class='link' href='#FLAG_SEND_REPRESENTATION'>FLAG_SEND_REPRESENTATION</a> are
 specified. Equivalent to POSIX <code>O_PATH</code>.</p>
 </td>
         </tr>
@@ -6204,7 +6204,7 @@ specified. Equivalent to POSIX <code>O_PATH</code>.</p>
 <td><h3 id="Flags.FLAG_MAYBE_CREATE" class="add-link hide-from-toc">FLAG_MAYBE_CREATE</h3></td>
             <td>65536</td>
             <td><p>Create a new object if one doesn't exist, otherwise open an existing object. If set, a
-single <code>PROTOCOL_*</code> flag must be set indicating the type of object to create. Equivalent
+single <code>PROTOCOL_&#42;</code> flag must be set indicating the type of object to create. Equivalent
 to POSIX <code>O_CREAT</code>.</p>
 </td>
         </tr>
@@ -6212,7 +6212,7 @@ to POSIX <code>O_CREAT</code>.</p>
 <td><h3 id="Flags.FLAG_MUST_CREATE" class="add-link hide-from-toc">FLAG_MUST_CREATE</h3></td>
             <td>131072</td>
             <td><p>Create a new object if one doesn't exist, otherwise fail the request with
-<code>ZX_ERR_ALREADY_EXISTS</code>. If set, a single <code>PROTOCOL_*</code> flag must be set indicating the type
+<code>ZX_ERR_ALREADY_EXISTS</code>. If set, a single <code>PROTOCOL_&#42;</code> flag must be set indicating the type
 of object to create. Takes precedence over <a class='link' href='#FLAG_MAYBE_CREATE'>FLAG_MAYBE_CREATE</a>. Equivalent to POSIX
 <code>O_EXCL</code>.</p>
 </td>
@@ -6226,7 +6226,7 @@ not linkable. If this flag is set:</p>
 <ul>
 <li><code>path</code> specified in <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory.Open'>Directory.Open</a> refers to the path of the directory
 which the new object will be created in,</li>
-<li>A <code>PROTOCOL_*</code> flag is set to indicate the type of object to be created. Currently, this
+<li>A <code>PROTOCOL_&#42;</code> flag is set to indicate the type of object to be created. Currently, this
 is only supported when specified with <code>PROTOCOL_FILE</code>, in which case, it is equivalent
 to Linux <code>O_TMPFILE</code>.</li>
 <li><code>FLAG_MAYBE_CREATE</code> will be ignored.</li>
@@ -6633,7 +6633,7 @@ Return an error if the target object is a directory.</p>
             <td>67108864</td>
             <td><p>When used during clone, the new connection inherits the rights on the source connection,
 regardless if it is a file or directory. Otherwise, clone attempts to use the requested rights.
-It is invalid to pass any of the <code>RIGHT_*</code> flags together with <code>OpenFlags.CLONE_SAME_RIGHTS</code>.</p>
+It is invalid to pass any of the <code>RIGHT_&#42;</code> flags together with <code>OpenFlags.CLONE_SAME_RIGHTS</code>.</p>
 </td>
         </tr>
         <tr id="OpenFlags.BLOCK_DEVICE">
@@ -7037,17 +7037,17 @@ byte vectors.</p>
         </tr>
         <tr id="RW_STAR_DIR">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=47">RW_STAR_DIR</a></td>
-            <td><p>Alias for directory permission alias rw*</p>
+            <td><p>Alias for directory permission alias rw&#42;</p>
 </td>
         </tr>
         <tr id="RX_STAR_DIR">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=51">RX_STAR_DIR</a></td>
-            <td><p>Alias for directory permission alias rx*</p>
+            <td><p>Alias for directory permission alias rx&#42;</p>
 </td>
         </tr>
         <tr id="R_STAR_DIR">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=43">R_STAR_DIR</a></td>
-            <td><p>Alias for directory permission alias r*</p>
+            <td><p>Alias for directory permission alias r&#42;</p>
 </td>
         </tr>
         <tr id="SELINUX_CONTEXT_NAME">
@@ -7067,12 +7067,12 @@ byte vectors.</p>
         </tr>
         <tr id="W_STAR_DIR">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=55">W_STAR_DIR</a></td>
-            <td><p>Alias for directory permission alias w*</p>
+            <td><p>Alias for directory permission alias w&#42;</p>
 </td>
         </tr>
         <tr id="X_STAR_DIR">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=59">X_STAR_DIR</a></td>
-            <td><p>Alias for directory permission alias x*</p>
+            <td><p>Alias for directory permission alias x&#42;</p>
 </td>
         </tr>
 </table>

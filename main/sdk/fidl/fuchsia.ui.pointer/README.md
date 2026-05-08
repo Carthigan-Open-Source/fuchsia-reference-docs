@@ -426,7 +426,7 @@ Type: <code>uint32</code>
 follow a state machine that starts with the <code>ADD</code> phase, followed by zero or
 more <code>CHANGE</code> phases, and finally terminates with <code>REMOVE</code> or <code>CANCEL</code>
 phase.</p>
-<pre><code>ADD ---&gt; CHANGE* -+-&gt; REMOVE
+<pre><code>ADD ---&gt; CHANGE&#42; -+-&gt; REMOVE
                   |
                   +-&gt; CANCEL
 </code></pre>
