@@ -28,6 +28,12 @@ no description
             <td>Hysteresis interval (in seconds) between memory pressure state transitions.</td>
             <td></td>
         </tr>
+        <tr id="experimental_expand_memory_stall">
+            <td><code>experimental_expand_memory_stall</code></td>
+            <td><code>bool</code></td>
+            <td>(Experimental) If true, enable expanded memory stall metrics.</td>
+            <td></td>
+        </tr>
         <tr id="eviction_delta_at_oom_mb">
             <td><code>eviction_delta_at_oom_mb</code></td>
             <td><code>uint32</code></td>
