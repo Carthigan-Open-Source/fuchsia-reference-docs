@@ -530,7 +530,7 @@ Corresponds to USB HID page 0x0008 usage 0x0005</p>
 ### SensorReportingState [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SensorReportingState data-text="SensorReportingState"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=64)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=69)*
 <p><code>SensorReportingState</code> determines when a sensor will send reports.</p>
 
 <table>
@@ -648,7 +648,7 @@ value is measuring in the world.</p>
 ### TouchButton [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchButton data-text="TouchButton"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=120)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=158)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
@@ -692,7 +692,7 @@ Type: <code>uint8</code>
 ### TouchConfigurationInputMode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchConfigurationInputMode data-text="TouchConfigurationInputMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=59)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=77)*
 <p>Input mode indicating which top-level collection should be used for input reporting.
 These values must correspond to the input modes defined in 16.7 of the HID Usage Tables
 for Universal Serial Bus (USB) Spec (https://usb.org/sites/default/files/hut1_22.pdf).</p>
@@ -1010,6 +1010,7 @@ ConsumerControl device to the host.</p>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
             <td><p>Describes the reporting of the x-axis.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="ContactInputDescriptor.position_y">
@@ -1019,6 +1020,7 @@ ConsumerControl device to the host.</p>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
             <td><p>Describes the reporting of the y-axis.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="ContactInputDescriptor.pressure">
@@ -1028,6 +1030,7 @@ ConsumerControl device to the host.</p>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
             <td><p>Pressure of the contact.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="ContactInputDescriptor.contact_width">
@@ -1037,6 +1040,7 @@ ConsumerControl device to the host.</p>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
             <td><p>Width of the area of contact.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="ContactInputDescriptor.contact_height">
@@ -1046,6 +1050,7 @@ ConsumerControl device to the host.</p>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
             <td><p>Height of the area of contact.</p>
+<p>Optional.</p>
 </td>
         </tr>
 </table>
@@ -1053,7 +1058,7 @@ ConsumerControl device to the host.</p>
 ### ContactInputReport  {#ContactInputReport data-text="ContactInputReport"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=87)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=111)*
 <p><code>ContactInputReport</code> describes one touch on a touch device.</p>
 
 <table>
@@ -1065,6 +1070,7 @@ ConsumerControl device to the host.</p>
                 <code>uint32</code>
             </td>
             <td><p>Identifier for this contact.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="ContactInputReport.position_x">
@@ -1074,6 +1080,7 @@ ConsumerControl device to the host.</p>
                 <code>int64</code>
             </td>
             <td><p>A contact's position on the x axis.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="ContactInputReport.position_y">
@@ -1083,6 +1090,7 @@ ConsumerControl device to the host.</p>
                 <code>int64</code>
             </td>
             <td><p>A contact's position on the y axis.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="ContactInputReport.pressure">
@@ -1092,6 +1100,7 @@ ConsumerControl device to the host.</p>
                 <code>int64</code>
             </td>
             <td><p>Pressure of the contact.</p>
+<p>Required iff <code>pressure</code> is present in the descriptor.</p>
 </td>
         </tr>
         <tr id="ContactInputReport.contact_width">
@@ -1104,6 +1113,7 @@ ConsumerControl device to the host.</p>
 <code>contact_height</code>, this describes the area of the touch contact.
 <code>contact_width</code> and <code>contact_height</code> should both have units of distance,
 and they should be in the same units as <code>position_x</code> and <code>position_y</code>.</p>
+<p>Required iff <code>contact_width</code> is present in the descriptor.</p>
 </td>
         </tr>
         <tr id="ContactInputReport.contact_height">
@@ -1116,6 +1126,7 @@ and they should be in the same units as <code>position_x</code> and <code>positi
 <code>contact_width</code>, this describes the area of the touch contact.
 <code>contact_width</code> and <code>contact_height</code> should both have units of distance,
 and they should be in the same units as <code>position_x</code> and <code>position_y</code>.</p>
+<p>Required iff <code>contact_height</code> is present in the descriptor.</p>
 </td>
         </tr>
         <tr id="ContactInputReport.confidence">
@@ -1127,7 +1138,8 @@ and they should be in the same units as <code>position_x</code> and <code>positi
             <td><p>Also known as touch valid. Indicates the device’s confidence that the touch
 contact was an intended, valid contact. The device should report 0 if the
 contact is not a valid touch. The device should report 1 if the contact is
-intended and valid (e.g. a pointing touch)</p>
+intended and valid (e.g. a pointing touch).</p>
+<p>Optional.</p>
 </td>
         </tr>
 </table>
@@ -1135,7 +1147,7 @@ intended and valid (e.g. a pointing touch)</p>
 ### DeviceDescriptor  {#DeviceDescriptor data-text="DeviceDescriptor"}
 
 
-*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=42)*
+*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=51)*
 <p><code>DeviceDescriptor</code> describes a physical input device. Some physical devices may
 send multiple types of reports (E.g: a physical touchscreen can send touch and
 stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).</p>
@@ -1148,7 +1160,8 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
             <td>
                 <code><a class='link' href='#MouseDescriptor'>MouseDescriptor</a></code>
             </td>
-            <td><p>When <code>mouse</code> is present the device has a mouse.</p>
+            <td><p>Describes the mouse part of the device.</p>
+<p>Optional. Present iff the device is/has a mouse.</p>
 </td>
         </tr>
         <tr id="DeviceDescriptor.sensor">
@@ -1157,7 +1170,8 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
             <td>
                 <code><a class='link' href='#SensorDescriptor'>SensorDescriptor</a></code>
             </td>
-            <td><p>When <code>sensor</code> is present the device has a sensor.</p>
+            <td><p>Describes the sensor part of the device.</p>
+<p>Optional. Present iff the device is/has a sensor.</p>
 </td>
         </tr>
         <tr id="DeviceDescriptor.touch">
@@ -1166,8 +1180,9 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
             <td>
                 <code><a class='link' href='#TouchDescriptor'>TouchDescriptor</a></code>
             </td>
-            <td><p>When <code>touch</code> is present the device has a touch device.
-(E.g: Touchscreen, touchpad).</p>
+            <td><p>Describes the touch part (such as a touchscreen or touchpad) of the
+device.</p>
+<p>Optional. Present iff the device is/has a touch device.</p>
 </td>
         </tr>
         <tr id="DeviceDescriptor.keyboard">
@@ -1176,7 +1191,8 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
             <td>
                 <code><a class='link' href='#KeyboardDescriptor'>KeyboardDescriptor</a></code>
             </td>
-            <td><p>When <code>keyboard</code> is present the device has a keyboard.</p>
+            <td><p>Describes the keyboard part of the device.</p>
+<p>Optional. Present iff the device is/has a keyboard.</p>
 </td>
         </tr>
         <tr id="DeviceDescriptor.consumer_control">
@@ -1185,8 +1201,8 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
             <td>
                 <code><a class='link' href='#ConsumerControlDescriptor'>ConsumerControlDescriptor</a></code>
             </td>
-            <td><p>When <code>consumer_control</code> is present the device has a ConsumerControl
-device.</p>
+            <td><p>Describes the consumer control part of the device.</p>
+<p>Optional. Present iff the device is/has a consumer control device.</p>
 </td>
         </tr>
         <tr id="DeviceDescriptor.device_information">
@@ -1195,8 +1211,8 @@ device.</p>
             <td>
                 <code><a class='link' href='#DeviceInformation'>DeviceInformation</a></code>
             </td>
-            <td><p><code>device_information</code> should always be present to help distinguish
-between physical devices.</p>
+            <td><p>Identifies the physical device.</p>
+<p>Required.</p>
 </td>
         </tr>
 </table>
@@ -1220,7 +1236,8 @@ responsibility to assign sensible ids.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>Required.</p>
+</td>
         </tr>
         <tr id="DeviceInformation.product_id">
 <td><h3 id="DeviceInformation.product_id" class="add-link hide-from-toc">2</h3></td>
@@ -1228,7 +1245,8 @@ responsibility to assign sensible ids.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>Required.</p>
+</td>
         </tr>
         <tr id="DeviceInformation.version">
 <td><h3 id="DeviceInformation.version" class="add-link hide-from-toc">3</h3></td>
@@ -1236,7 +1254,8 @@ responsibility to assign sensible ids.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>Optional.</p>
+</td>
         </tr>
         <tr id="DeviceInformation.polling_rate">
 <td><h3 id="DeviceInformation.polling_rate" class="add-link hide-from-toc">4</h3></td>
@@ -1244,7 +1263,9 @@ responsibility to assign sensible ids.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
-            <td></td>
+            <td><p>The time interval between each poll of the device.</p>
+<p>Optional.</p>
+</td>
         </tr>
         <tr id="DeviceInformation.manufacturer_name">
 <td><h3 id="DeviceInformation.manufacturer_name" class="add-link hide-from-toc">5</h3></td>
@@ -1284,7 +1305,7 @@ Must be non-empty if present.</p>
 ### FeatureReport  {#FeatureReport data-text="FeatureReport"}
 
 
-*Defined in [fuchsia.input.report/report.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/report.fidl;l=49)*
+*Defined in [fuchsia.input.report/report.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/report.fidl;l=63)*
 <p>A single report containing the feature information for an input device.
 Feature reports obtained from the device show the current state of the
 device. Sending a feature report to the device sets the device in that
@@ -1298,7 +1319,8 @@ state.</p>
             <td>
                 <code><a class='link' href='#SensorFeatureReport'>SensorFeatureReport</a></code>
             </td>
-            <td></td>
+            <td><p>Optional. Present iff the device is/has a sensor.</p>
+</td>
         </tr>
         <tr id="FeatureReport.touch">
 <td><h3 id="FeatureReport.touch" class="add-link hide-from-toc">2</h3></td>
@@ -1306,7 +1328,8 @@ state.</p>
             <td>
                 <code><a class='link' href='#TouchFeatureReport'>TouchFeatureReport</a></code>
             </td>
-            <td></td>
+            <td><p>Optional. Present iff the device is/has a touch device.</p>
+</td>
         </tr>
 </table>
 
@@ -1327,7 +1350,8 @@ nanoseconds when the report was generated.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
             </td>
-            <td><p><code>event_time</code> is in nanoseconds when the event was recorded.</p>
+            <td><p>The monotonic time when the event was generated.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="InputReport.mouse">
@@ -1336,7 +1360,7 @@ nanoseconds when the report was generated.</p>
             <td>
                 <code><a class='link' href='#MouseInputReport'>MouseInputReport</a></code>
             </td>
-            <td><p><code>mouse</code> is the report generated if the device contains a mouse.</p>
+            <td><p>Optional. Present iff the device reports mouse input.</p>
 </td>
         </tr>
         <tr id="InputReport.trace_id">
@@ -1346,6 +1370,7 @@ nanoseconds when the report was generated.</p>
                 <code>uint64</code>
             </td>
             <td><p>Unique ID to connect trace async begin/end events.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="InputReport.sensor">
@@ -1354,7 +1379,7 @@ nanoseconds when the report was generated.</p>
             <td>
                 <code><a class='link' href='#SensorInputReport'>SensorInputReport</a></code>
             </td>
-            <td><p><code>sensor</code> is the report generated if the device contains a sensor.</p>
+            <td><p>Optional. Present iff the device reports sensor input.</p>
 </td>
         </tr>
         <tr id="InputReport.touch">
@@ -1363,7 +1388,7 @@ nanoseconds when the report was generated.</p>
             <td>
                 <code><a class='link' href='#TouchInputReport'>TouchInputReport</a></code>
             </td>
-            <td><p><code>touch</code> is the report generated if the device contains a touch device.</p>
+            <td><p>Optional. Present iff the device reports touch input.</p>
 </td>
         </tr>
         <tr id="InputReport.keyboard">
@@ -1372,7 +1397,7 @@ nanoseconds when the report was generated.</p>
             <td>
                 <code><a class='link' href='#KeyboardInputReport'>KeyboardInputReport</a></code>
             </td>
-            <td><p><code>keyboard</code> is the report generated if the device contains a keyboard.</p>
+            <td><p>Optional. Present iff the device reports keyboard input.</p>
 </td>
         </tr>
         <tr id="InputReport.consumer_control">
@@ -1381,8 +1406,7 @@ nanoseconds when the report was generated.</p>
             <td>
                 <code><a class='link' href='#ConsumerControlInputReport'>ConsumerControlInputReport</a></code>
             </td>
-            <td><p><code>consumer_controls</code> is the report generated if the device contains a
-ConsumerControl device.</p>
+            <td><p>Optional. Present iff the device reports consumer control input.</p>
 </td>
         </tr>
         <tr id="InputReport.report_id">
@@ -1391,8 +1415,10 @@ ConsumerControl device.</p>
             <td>
                 <code>uint8</code>
             </td>
-            <td><p>The Descriptor that describes this InputReport will have a matching
-ReportID. If this doesn't exist, report_id is 0.</p>
+            <td><p>A device may have multiple input descriptors of the same type. This
+field specifies which descriptor this InputReport corresponds to.
+Omitted if the device has no more than one descriptor for each type.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="InputReport.wake_lease">
@@ -1410,7 +1436,7 @@ ReportID. If this doesn't exist, report_id is 0.</p>
 ### KeyboardDescriptor  {#KeyboardDescriptor data-text="KeyboardDescriptor"}
 
 
-*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=28)*
+*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=34)*
 <p>The capabilities of a keyboard device.</p>
 
 <table>
@@ -1421,7 +1447,8 @@ ReportID. If this doesn't exist, report_id is 0.</p>
             <td>
                 <code><a class='link' href='#KeyboardInputDescriptor'>KeyboardInputDescriptor</a></code>
             </td>
-            <td></td>
+            <td><p>Required.</p>
+</td>
         </tr>
         <tr id="KeyboardDescriptor.output">
 <td><h3 id="KeyboardDescriptor.output" class="add-link hide-from-toc">2</h3></td>
@@ -1429,7 +1456,8 @@ ReportID. If this doesn't exist, report_id is 0.</p>
             <td>
                 <code><a class='link' href='#KeyboardOutputDescriptor'>KeyboardOutputDescriptor</a></code>
             </td>
-            <td></td>
+            <td><p>Optional. Present iff the keyboard supports output.</p>
+</td>
         </tr>
 </table>
 
@@ -1448,7 +1476,8 @@ to the device.</p>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a>&gt;:256</code>
             </td>
-            <td><p>The list of keys that this keyboard contains.</p>
+            <td><p>The list of keys that this keyboard contains. Must be non-empty.</p>
+<p>Required.</p>
 </td>
         </tr>
 </table>
@@ -1456,7 +1485,7 @@ to the device.</p>
 ### KeyboardInputReport  {#KeyboardInputReport data-text="KeyboardInputReport"}
 
 
-*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=34)*
+*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=43)*
 <p>A single report created by a keyboard device.</p>
 
 <table>
@@ -1468,6 +1497,7 @@ to the device.</p>
                 <code>vector&lt;<a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a>&gt;:256</code>
             </td>
             <td><p>The list of keys that are currently pressed down.</p>
+<p>Required. Empty iff no keys are pressed.</p>
 </td>
         </tr>
 </table>
@@ -1475,8 +1505,9 @@ to the device.</p>
 ### KeyboardOutputDescriptor  {#KeyboardOutputDescriptor data-text="KeyboardOutputDescriptor"}
 
 
-*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=22)*
-<p>Describes the format of the output report that can be sent to the keyboard..</p>
+*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=26)*
+<p>Describes the format of the output report that can be sent to the keyboard.</p>
+<p>At least one of the fields below must be present.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1487,6 +1518,7 @@ to the device.</p>
                 <code>vector&lt;<a class='link' href='#LedType'>LedType</a>&gt;:256</code>
             </td>
             <td><p>The list of keyboard LEDs that can be toggled.</p>
+<p>Optional. Present iff the device has LEDs.</p>
 </td>
         </tr>
 </table>
@@ -1494,8 +1526,9 @@ to the device.</p>
 ### KeyboardOutputReport  {#KeyboardOutputReport data-text="KeyboardOutputReport"}
 
 
-*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=40)*
+*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=53)*
 <p>A single report containing output information for a keyboard.</p>
+<p>At least one of the fields below must be present.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1505,8 +1538,8 @@ to the device.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#LedType'>LedType</a>&gt;:256</code>
             </td>
-            <td><p>Each LED in this list will be turned on. Any LED not in this list will be
-turned off.</p>
+            <td><p>The device's LEDs will be on iff contained in this list.</p>
+<p>Optional. Present iff <code>leds</code> is present in <code>KeyboardOutputDescriptor</code>.</p>
 </td>
         </tr>
 </table>
@@ -1514,7 +1547,7 @@ turned off.</p>
 ### MouseDescriptor  {#MouseDescriptor data-text="MouseDescriptor"}
 
 
-*Defined in [fuchsia.input.report/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=38)*
+*Defined in [fuchsia.input.report/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=55)*
 <p>The capabilities of a mouse device.</p>
 
 <table>
@@ -1525,16 +1558,19 @@ turned off.</p>
             <td>
                 <code><a class='link' href='#MouseInputDescriptor'>MouseInputDescriptor</a></code>
             </td>
-            <td></td>
+            <td><p>Describes the input capabilities of the device.</p>
+<p>Required.</p>
+</td>
         </tr>
 </table>
 
 ### MouseInputDescriptor  {#MouseInputDescriptor data-text="MouseInputDescriptor"}
 
 
-*Defined in [fuchsia.input.report/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=12)*
+*Defined in [fuchsia.input.report/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=14)*
 <p>Describes the format of the input report that will be sent from the mouse
 to the device.</p>
+<p>At least one of the fields below must be present.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1545,6 +1581,7 @@ to the device.</p>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
             <td><p>The range of relative X movement.</p>
+<p>Optional. Present iff the mouse reports relative X movement.</p>
 </td>
         </tr>
         <tr id="MouseInputDescriptor.movement_y">
@@ -1554,6 +1591,7 @@ to the device.</p>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
             <td><p>The range of relative Y movement.</p>
+<p>Optional. Present iff the mouse reports relative Y movement.</p>
 </td>
         </tr>
         <tr id="MouseInputDescriptor.scroll_v">
@@ -1563,6 +1601,7 @@ to the device.</p>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
             <td><p>The range of relative vertical scroll.</p>
+<p>Optional. Present iff the mouse reports relative vertical scroll.</p>
 </td>
         </tr>
         <tr id="MouseInputDescriptor.scroll_h">
@@ -1572,6 +1611,7 @@ to the device.</p>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
             <td><p>The range of relative horizontal scroll.</p>
+<p>Optional. Present iff the mouse reports relative horizontal scroll.</p>
 </td>
         </tr>
         <tr id="MouseInputDescriptor.buttons">
@@ -1580,7 +1620,9 @@ to the device.</p>
             <td>
                 <code>vector&lt;uint8&gt;:32</code>
             </td>
-            <td><p>This is a vector of ids for the mouse buttons.</p>
+            <td><p>IDs of the mouse buttons.</p>
+<p>Optional. Present iff the mouse reports button state. Must be non-empty
+if present.</p>
 </td>
         </tr>
         <tr id="MouseInputDescriptor.position_x">
@@ -1591,6 +1633,7 @@ to the device.</p>
             </td>
             <td><p>The range of the position of X.
 The main use of position is from virtual mice like over VNC.</p>
+<p>Optional. Present iff the mouse reports absolute X position.</p>
 </td>
         </tr>
         <tr id="MouseInputDescriptor.position_y">
@@ -1601,6 +1644,7 @@ The main use of position is from virtual mice like over VNC.</p>
             </td>
             <td><p>The range of the position of Y.
 The main use of position is from virtual mice like over VNC.</p>
+<p>Optional. Present iff the mouse reports absolute Y position.</p>
 </td>
         </tr>
 </table>
@@ -1608,11 +1652,12 @@ The main use of position is from virtual mice like over VNC.</p>
 ### MouseInputReport  {#MouseInputReport data-text="MouseInputReport"}
 
 
-*Defined in [fuchsia.input.report/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=46)*
+*Defined in [fuchsia.input.report/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=68)*
 <p><code>MouseReport</code> gives the relative movement of the mouse and currently
 pressed buttons. Relative means the movement seen between the previous
 report and this report. The client is responsible for tracking this and
 converting it to absolute movement.</p>
+<p>At least one of the fields below must be present.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1623,6 +1668,8 @@ converting it to absolute movement.</p>
                 <code>int64</code>
             </td>
             <td><p>Relative X positional displacement.</p>
+<p>Optional. Present iff the mouse reports relative X movement.
+Must not co-exist with <code>position_x</code> and <code>position_y</code>.</p>
 </td>
         </tr>
         <tr id="MouseInputReport.movement_y">
@@ -1632,6 +1679,8 @@ converting it to absolute movement.</p>
                 <code>int64</code>
             </td>
             <td><p>Relative Y positional displacement.</p>
+<p>Optional. Present iff the mouse reports relative Y movement.
+Must not co-exist with <code>position_x</code> and <code>position_y</code>.</p>
 </td>
         </tr>
         <tr id="MouseInputReport.scroll_v">
@@ -1641,6 +1690,7 @@ converting it to absolute movement.</p>
                 <code>int64</code>
             </td>
             <td><p>Relative vertical scrolling displacement.</p>
+<p>Optional. Present iff the mouse reports relative vertical scroll.</p>
 </td>
         </tr>
         <tr id="MouseInputReport.scroll_h">
@@ -1650,6 +1700,7 @@ converting it to absolute movement.</p>
                 <code>int64</code>
             </td>
             <td><p>Relative horizontal scrolling displacement.</p>
+<p>Optional. Present iff the mouse reports relative horizontal scroll.</p>
 </td>
         </tr>
         <tr id="MouseInputReport.pressed_buttons">
@@ -1659,6 +1710,8 @@ converting it to absolute movement.</p>
                 <code>vector&lt;uint8&gt;:32</code>
             </td>
             <td><p>A list of currently pressed buttons.</p>
+<p>Optional. Empty iff no button is pressed. Present iff the mouse reports
+button state.</p>
 </td>
         </tr>
         <tr id="MouseInputReport.position_x">
@@ -1669,6 +1722,8 @@ converting it to absolute movement.</p>
             </td>
             <td><p>The position of X.
 The main use of position is from virtual mice like over VNC.</p>
+<p>Optional. Present iff the mouse reports absolute X position.
+Must not co-exist with <code>movement_x</code> and <code>movement_y</code>.</p>
 </td>
         </tr>
         <tr id="MouseInputReport.position_y">
@@ -1679,6 +1734,8 @@ The main use of position is from virtual mice like over VNC.</p>
             </td>
             <td><p>The position of Y.
 The main use of position is from virtual mice like over VNC.</p>
+<p>Optional. Present iff the mouse reports absolute Y position.
+Must not co-exist with <code>movement_x</code> and <code>movement_y</code>.</p>
 </td>
         </tr>
 </table>
@@ -1686,7 +1743,7 @@ The main use of position is from virtual mice like over VNC.</p>
 ### OutputDescriptor  {#OutputDescriptor data-text="OutputDescriptor"}
 
 
-*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=68)*
+*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=87)*
 <p>Describes the output reports that a physical input device will accept.
 Output information typically represents device output to the user
 (E.g: LEDs, tactile feedback, etc).</p>
@@ -1699,14 +1756,16 @@ Output information typically represents device output to the user
             <td>
                 <code><a class='link' href='#KeyboardOutputDescriptor'>KeyboardOutputDescriptor</a></code>
             </td>
-            <td></td>
+            <td><p>Describes the keyboard output part of the device.</p>
+<p>Optional. Present iff the device is/has a keyboard.</p>
+</td>
         </tr>
 </table>
 
 ### OutputReport  {#OutputReport data-text="OutputReport"}
 
 
-*Defined in [fuchsia.input.report/report.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/report.fidl;l=41)*
+*Defined in [fuchsia.input.report/report.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/report.fidl;l=54)*
 <p>A single report containing output information for an input device.
 Output information typically represents device output to the user
 (E.g: LEDs, tactile feedback, etc).</p>
@@ -1719,14 +1778,15 @@ Output information typically represents device output to the user
             <td>
                 <code><a class='link' href='#KeyboardOutputReport'>KeyboardOutputReport</a></code>
             </td>
-            <td></td>
+            <td><p>Optional. Present iff the device is/has a keyboard.</p>
+</td>
         </tr>
 </table>
 
 ### SelectiveReportingFeatureReport  {#SelectiveReportingFeatureReport data-text="SelectiveReportingFeatureReport"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=154)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=197)*
 <p>Selective Reporting Feature Report indicating which types of input are reported.</p>
 
 <table>
@@ -1754,7 +1814,7 @@ Output information typically represents device output to the user
 ### SensorDescriptor  {#SensorDescriptor data-text="SensorDescriptor"}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=97)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=128)*
 <p>The capabilities of a sensor device.</p>
 
 <table>
@@ -1765,7 +1825,9 @@ Output information typically represents device output to the user
             <td>
                 <code>vector&lt;<a class='link' href='#SensorInputDescriptor'>SensorInputDescriptor</a>&gt;:255</code>
             </td>
-            <td></td>
+            <td><p>Input descriptors.</p>
+<p>Must not be empty.</p>
+</td>
         </tr>
         <tr id="SensorDescriptor.feature">
 <td><h3 id="SensorDescriptor.feature" class="add-link hide-from-toc">2</h3></td>
@@ -1773,16 +1835,20 @@ Output information typically represents device output to the user
             <td>
                 <code>vector&lt;<a class='link' href='#SensorFeatureDescriptor'>SensorFeatureDescriptor</a>&gt;:255</code>
             </td>
-            <td></td>
+            <td><p>Feature descriptors.</p>
+<p>Optional. Present iff sensor supports getting/setting features of the
+sensor.</p>
+</td>
         </tr>
 </table>
 
 ### SensorFeatureDescriptor  {#SensorFeatureDescriptor data-text="SensorFeatureDescriptor"}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=76)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=83)*
 <p>Describes the format of the sensor's feature report. Feature reports can be
 requested from the sensor, or sent to the sensor.</p>
+<p>At least one of the fields below must be present.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1792,8 +1858,9 @@ requested from the sensor, or sent to the sensor.</p>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
-            <td><p>Describes the minimum and maximum reporting interval this sensor
-supports.</p>
+            <td><p>Valid range of the reporting interval for the given <code>SensorType</code>.</p>
+<p>Optional. Present iff sensor supports getting/setting the reporting
+interval.</p>
 </td>
         </tr>
         <tr id="SensorFeatureDescriptor.sensitivity">
@@ -1802,7 +1869,8 @@ supports.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;:100</code>
             </td>
-            <td><p>Sets the sensitivity for the given <code>SensorType</code>.</p>
+            <td><p>Valid range of the sensitivity for the given <code>SensorType</code>.</p>
+<p>Optional. Present iff sensor supports getting/setting the sensitivity.</p>
 </td>
         </tr>
         <tr id="SensorFeatureDescriptor.supports_reporting_state">
@@ -1811,8 +1879,10 @@ supports.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If this is true then SensorFeatureReport supports setting a
-SensorReportingState.</p>
+            <td><p>True iff <code>SensorFeatureReport</code> supports setting/getting the
+<code>SensorReportingState</code>.</p>
+<p>Optional. Present iff sensor supports getting/setting the reporting
+state.</p>
 </td>
         </tr>
         <tr id="SensorFeatureDescriptor.threshold_high">
@@ -1821,7 +1891,9 @@ SensorReportingState.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;:100</code>
             </td>
-            <td><p>Sets the high threshold values for the given <code>SensorType</code>.</p>
+            <td><p>Valid range of the high threshold values for the given <code>SensorType</code>.</p>
+<p>Optional. Present iff sensor supports getting/setting the high
+threshold values.</p>
 </td>
         </tr>
         <tr id="SensorFeatureDescriptor.threshold_low">
@@ -1830,7 +1902,9 @@ SensorReportingState.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;:100</code>
             </td>
-            <td><p>Sets the low threshold values for the given <code>SensorType</code>.</p>
+            <td><p>Valid range of the low threshold values for the given <code>SensorType</code>.</p>
+<p>Optional. Present iff sensor supports getting/setting the low
+threshold values.</p>
 </td>
         </tr>
         <tr id="SensorFeatureDescriptor.sampling_rate">
@@ -1839,7 +1913,9 @@ SensorReportingState.</p>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
-            <td><p>Describes the minimum and maximum sampling rate this sensor supports.</p>
+            <td><p>Valid range of sampling rates this sensor supports.</p>
+<p>Optional. Present iff sensor supports getting/setting the sampling
+rate.</p>
 </td>
         </tr>
         <tr id="SensorFeatureDescriptor.report_id">
@@ -1848,8 +1924,9 @@ SensorReportingState.</p>
             <td>
                 <code>uint8</code>
             </td>
-            <td><p>ReportID of current descriptor. Report with same report ID should be
-associated with this descriptor.</p>
+            <td><p>A sensor may have multiple feature descriptors of the same type.
+Reports with the same report ID are associated with this descriptor.</p>
+<p>Required iff the sensor has more than one feature descriptors.</p>
 </td>
         </tr>
 </table>
@@ -1857,11 +1934,12 @@ associated with this descriptor.</p>
 ### SensorFeatureReport  {#SensorFeatureReport data-text="SensorFeatureReport"}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=113)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=156)*
 <p>A SensorFeatureReport describes the features of a given sensor. If a
 FeatureReport is sent to the Input Device it sets the configuration of the device.
 If a FeatureReport is requested from the Input Device it shows the device's
 current configuration.</p>
+<p>At least one of the fields below must be present.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1871,7 +1949,9 @@ current configuration.</p>
             <td>
                 <code>int64</code>
             </td>
-            <td><p>The time between reports sent by the sensor.</p>
+            <td><p>The time between reports sent by the sensor, in microseconds.</p>
+<p>Must fall within the range specified in the descriptor's <code>report_interval</code>.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="SensorFeatureReport.sensitivity">
@@ -1880,8 +1960,10 @@ current configuration.</p>
             <td>
                 <code>vector&lt;int64&gt;:100</code>
             </td>
-            <td><p>The sensitivity for various <code>SensorType</code>. This vector must be given in
-the order of the descriptor's <code>sensitivity</code> vector.</p>
+            <td><p>The sensitivity for various <code>SensorType</code>. The order of the values
+must match the sensor axes in <code>SensorDescriptor</code>.</p>
+<p>Must fall within the range specified in the descriptor's <code>sensitivity</code>.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="SensorFeatureReport.reporting_state">
@@ -1890,7 +1972,8 @@ the order of the descriptor's <code>sensitivity</code> vector.</p>
             <td>
                 <code><a class='link' href='#SensorReportingState'>SensorReportingState</a></code>
             </td>
-            <td><p>This determines when the sensor will send reports.</p>
+            <td><p>Determines when the sensor will send reports.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="SensorFeatureReport.threshold_high">
@@ -1899,8 +1982,10 @@ the order of the descriptor's <code>sensitivity</code> vector.</p>
             <td>
                 <code>vector&lt;int64&gt;:100</code>
             </td>
-            <td><p>The high thresholds for various <code>SensorType</code>. This vector must be given in
-the order of the descriptor's <code>threshold_high</code> vector.</p>
+            <td><p>The high thresholds for various <code>SensorType</code>. The order must match the
+sensor axes in <code>SensorDescriptor</code>.</p>
+<p>Must fall within the range specified in the descriptor's <code>threshold_high</code>.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="SensorFeatureReport.threshold_low">
@@ -1909,8 +1994,9 @@ the order of the descriptor's <code>threshold_high</code> vector.</p>
             <td>
                 <code>vector&lt;int64&gt;:100</code>
             </td>
-            <td><p>The low thresholds for various <code>SensorType</code>. This vector must be given in
-the order of the descriptor's <code>threshold_low</code> vector.</p>
+            <td><p>The low thresholds for various <code>SensorType</code>. The order must match the
+sensor axes in <code>SensorDescriptor</code>.</p>
+<p>Optional.</p>
 </td>
         </tr>
         <tr id="SensorFeatureReport.sampling_rate">
@@ -1920,6 +2006,7 @@ the order of the descriptor's <code>threshold_low</code> vector.</p>
                 <code>int64</code>
             </td>
             <td><p>The rate at which the sensor is sampled.</p>
+<p>Optional.</p>
 </td>
         </tr>
 </table>
@@ -1939,8 +2026,9 @@ to the device.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;:100</code>
             </td>
-            <td><p>Each <code>SensorAxis</code> in <code>values</code> describes what a sensor is measuring and its range.
-These will directly correspond to the values in <code>SensorReport</code>.</p>
+            <td><p>Describes the ranges of the values that the sensor device reports.
+Must not be empty.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="SensorInputDescriptor.report_id">
@@ -1949,8 +2037,9 @@ These will directly correspond to the values in <code>SensorReport</code>.</p>
             <td>
                 <code>uint8</code>
             </td>
-            <td><p>ReportID of current descriptor. Report with same report ID should be
-associated with this descriptor.</p>
+            <td><p>A sensor may have multiple input descriptors of the same type.
+Reports with the same report ID are associated with this descriptor.</p>
+<p>Required iff the sensor has more than one input descriptors.</p>
 </td>
         </tr>
 </table>
@@ -1958,7 +2047,7 @@ associated with this descriptor.</p>
 ### SensorInputReport  {#SensorInputReport data-text="SensorInputReport"}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=103)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=142)*
 <p><code>SensorReport</code> gives the values measured by a sensor at a given point in time.</p>
 
 <table>
@@ -1969,8 +2058,9 @@ associated with this descriptor.</p>
             <td>
                 <code>vector&lt;int64&gt;:100</code>
             </td>
-            <td><p>The ordering of <code>values</code> will always directly correspond to the ordering of
-the values in <code>SensorDescriptor</code>.</p>
+            <td><p>The size and ordering of <code>values</code> must match the sensor axes in
+<code>SensorDescriptor</code>.</p>
+<p>Required.</p>
 </td>
         </tr>
 </table>
@@ -1978,7 +2068,7 @@ the values in <code>SensorDescriptor</code>.</p>
 ### TouchDescriptor  {#TouchDescriptor data-text="TouchDescriptor"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=80)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=98)*
 <p>The capabilities of a touch device.</p>
 
 <table>
@@ -1989,7 +2079,9 @@ the values in <code>SensorDescriptor</code>.</p>
             <td>
                 <code><a class='link' href='#TouchInputDescriptor'>TouchInputDescriptor</a></code>
             </td>
-            <td></td>
+            <td><p>Input descriptors.</p>
+<p>Required.</p>
+</td>
         </tr>
         <tr id="TouchDescriptor.feature">
 <td><h3 id="TouchDescriptor.feature" class="add-link hide-from-toc">2</h3></td>
@@ -1997,14 +2089,16 @@ the values in <code>SensorDescriptor</code>.</p>
             <td>
                 <code><a class='link' href='#TouchFeatureDescriptor'>TouchFeatureDescriptor</a></code>
             </td>
-            <td></td>
+            <td><p>Feature descriptors.</p>
+<p>Optional. Present iff the touch device has getable/setable features.</p>
+</td>
         </tr>
 </table>
 
 ### TouchFeatureDescriptor  {#TouchFeatureDescriptor data-text="TouchFeatureDescriptor"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=71)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=89)*
 <p>Describes the format of the touchpad configuration's feature report. Feature reports
 can be requested from the touchpad, or sent to the touchpad.</p>
 
@@ -2033,7 +2127,7 @@ can be requested from the touchpad, or sent to the touchpad.</p>
 ### TouchFeatureReport  {#TouchFeatureReport data-text="TouchFeatureReport"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=166)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=209)*
 <p>A TouchFeatureReport describes the features of a given touch device. If a
 FeatureReport is sent to the Input Device it sets the configuration of the device.
 If a FeatureReport is requested from the Input Device it shows the device's
@@ -2064,7 +2158,7 @@ current configuration.</p>
 ### TouchInputDescriptor  {#TouchInputDescriptor data-text="TouchInputDescriptor"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=39)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=49)*
 <p>Describes the format of the input report that will be sent from the keyboard
 to the device.</p>
 
@@ -2077,6 +2171,7 @@ to the device.</p>
                 <code>vector&lt;<a class='link' href='#ContactInputDescriptor'>ContactInputDescriptor</a>&gt;:10</code>
             </td>
             <td><p>The contact descriptors associated with this touch descriptor.</p>
+<p>Required. Must not be empty.</p>
 </td>
         </tr>
         <tr id="TouchInputDescriptor.max_contacts">
@@ -2086,6 +2181,7 @@ to the device.</p>
                 <code>uint32</code>
             </td>
             <td><p>The max number of contacts that this touch device can report at once.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="TouchInputDescriptor.touch_type">
@@ -2095,6 +2191,7 @@ to the device.</p>
                 <code><a class='link' href='#TouchType'>TouchType</a></code>
             </td>
             <td><p>The type of touch device being used.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="TouchInputDescriptor.buttons">
@@ -2111,7 +2208,7 @@ to the device.</p>
 ### TouchInputReport  {#TouchInputReport data-text="TouchInputReport"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=142)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=180)*
 <p><code>TouchInputReport</code> describes the current contacts recorded by the touchscreen.</p>
 
 <table>
@@ -2123,6 +2220,7 @@ to the device.</p>
                 <code>vector&lt;<a class='link' href='#ContactInputReport'>ContactInputReport</a>&gt;:10</code>
             </td>
             <td><p>The contacts currently being reported by the device.</p>
+<p>Required. Empty iff there is no active contact.</p>
 </td>
         </tr>
         <tr id="TouchInputReport.pressed_buttons">
