@@ -82,6 +82,41 @@ waits for the destination core to ack the message.</p>
         </tr>
 </table>
 
+### SendRequest {#Channel.SendRequest}
+
+<p>Writes the request to the mailbox, interrupts the destination core, and
+waits for the destination core to send a response.</p>
+<p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>request</code> is larger than what the hardware can support.
+Returns <code>ZX_ERR_NOT_SUPPORTED</code> if the destination core does not support correlating
+requests to responses.</p>
+
+
+
+#### Request {#Channel.SendRequest_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>request</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Channel.SendRequest_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Channel_SendRequest_Result'>Channel_SendRequest_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Listener {#Listener}
 *Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=12)*
 <p><code>Listener</code> is used to receive messages from a mailbox channel.</p>
@@ -127,7 +162,7 @@ mailbox driver may run out of memory and drop subsequent messages.</p>
 ## **STRUCTS**
 
 ### Channel_RegisterListener_Response  {#Channel_RegisterListener_Response data-text="Channel_RegisterListener_Response"}
-*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=45)*
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=57)*
 
 &lt;EMPTY&gt;
 
@@ -135,6 +170,21 @@ mailbox driver may run out of memory and drop subsequent messages.</p>
 *Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=35)*
 
 &lt;EMPTY&gt;
+
+### Channel_SendRequest_Response  {#Channel_SendRequest_Response data-text="Channel_SendRequest_Response"}
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=45)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Channel_SendRequest_Response.response">
+            <td><code>response</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Listener_OnMessage_Response  {#Listener_OnMessage_Response data-text="Listener_OnMessage_Response"}
 *Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=22)*
@@ -161,12 +211,21 @@ mailbox driver may run out of memory and drop subsequent messages.</p>
             <td><p>Channel number, unique for this controller. Required.</p>
 </td>
         </tr>
+        <tr id="ChannelInfo.client">
+<td><h3 id="ChannelInfo.client" class="add-link hide-from-toc">2</h3></td>
+            <td><code>client</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Client service ID, unique for this channel. Optional.</p>
+</td>
+        </tr>
 </table>
 
 ### ControllerInfo  {#ControllerInfo data-text="ControllerInfo"}
 
 
-*Defined in [fuchsia.hardware.mailbox/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/metadata.fidl;l=14)*
+*Defined in [fuchsia.hardware.mailbox/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/metadata.fidl;l=16)*
 <p><code>ControllerInfo</code> is passed to mailbox controller drivers via metadata.</p>
 
 <table>
@@ -195,7 +254,7 @@ mailbox driver may run out of memory and drop subsequent messages.</p>
 ## **UNIONS**
 
 ### Channel_RegisterListener_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_RegisterListener_Result data-text="Channel_RegisterListener_Result"}
-*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=45)*
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=57)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Channel_RegisterListener_Result.response">
@@ -246,6 +305,36 @@ mailbox driver may run out of memory and drop subsequent messages.</p>
         </tr>
 </table>
 
+### Channel_SendRequest_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_SendRequest_Result data-text="Channel_SendRequest_Result"}
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=45)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Channel_SendRequest_Result.response">
+<td><h3 id="Channel_SendRequest_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Channel_SendRequest_Response'>Channel_SendRequest_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Channel_SendRequest_Result.err">
+<td><h3 id="Channel_SendRequest_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Channel_SendRequest_Result.framework_err">
+<td><h3 id="Channel_SendRequest_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Listener_OnMessage_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Listener_OnMessage_Result data-text="Listener_OnMessage_Result"}
 *Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=22)*
 <table>
@@ -283,11 +372,11 @@ mailbox driver may run out of memory and drop subsequent messages.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=48)*
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=60)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="channel">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=49">channel</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=61">channel</a></td>
             <td>
                 <code>fuchsia.hardware.mailbox/Channel</code>
             </td>
