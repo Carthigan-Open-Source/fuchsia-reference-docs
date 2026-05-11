@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## UfsPhy {#UfsPhy}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=22)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=33)*
 
 
 ### Init {#UfsPhy.Init}
@@ -49,6 +49,46 @@
 allowing the PHY driver to send UIC commands (like DME_SET) or access
 MAC-level registers required for PHY initialization.</p>
 
+
+### DmeGet {#Ufshci.DmeGet}
+
+<p>Send a UIC DME_GET command to the UFS controller.
+If the MIB attribute's value has not been set via the DME_SET command, a hardware reset
+default value is returned by the device.
+For invalid mib_attribute or gen_selector_index values, a ZX_ERR_INTERNAL error is returned.</p>
+
+
+
+#### Request {#Ufshci.DmeGet_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>mib_attribute</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>gen_selector_index</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Ufshci.DmeGet_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Ufshci_DmeGet_Result'>Ufshci_DmeGet_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ### DmeSet {#Ufshci.DmeSet}
 
@@ -97,9 +137,24 @@ MAC-level registers required for PHY initialization.</p>
 ## **STRUCTS**
 
 ### UfsPhy_Init_Response  {#UfsPhy_Init_Response data-text="UfsPhy_Init_Response"}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=26)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=37)*
 
 &lt;EMPTY&gt;
+
+### Ufshci_DmeGet_Response  {#Ufshci_DmeGet_Response data-text="Ufshci_DmeGet_Response"}
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=27)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Ufshci_DmeGet_Response.value">
+            <td><code>value</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Ufshci_DmeSet_Response  {#Ufshci_DmeSet_Response data-text="Ufshci_DmeSet_Response"}
 *Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=18)*
@@ -112,7 +167,7 @@ MAC-level registers required for PHY initialization.</p>
 ## **UNIONS**
 
 ### UfsPhy_Init_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UfsPhy_Init_Result data-text="UfsPhy_Init_Result"}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=26)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=37)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UfsPhy_Init_Result.response">
@@ -133,6 +188,36 @@ MAC-level registers required for PHY initialization.</p>
         </tr>
         <tr id="UfsPhy_Init_Result.framework_err">
 <td><h3 id="UfsPhy_Init_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Ufshci_DmeGet_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Ufshci_DmeGet_Result data-text="Ufshci_DmeGet_Result"}
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=27)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Ufshci_DmeGet_Result.response">
+<td><h3 id="Ufshci_DmeGet_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Ufshci_DmeGet_Response'>Ufshci_DmeGet_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Ufshci_DmeGet_Result.err">
+<td><h3 id="Ufshci_DmeGet_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Ufshci_DmeGet_Result.framework_err">
+<td><h3 id="Ufshci_DmeGet_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
@@ -178,11 +263,11 @@ MAC-level registers required for PHY initialization.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=29)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=40)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="phy">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=30">phy</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=41">phy</a></td>
             <td>
                 <code>fuchsia.hardware.ufs.phy/UfsPhy</code>
             </td>
