@@ -115,7 +115,10 @@ EventPairs will observe the <code>ZX_EVENTPAIR_PEER_CLOSED</code> signal.</li>
 
 <p>Subscribe for a notification when the software update checker has
 completed its post-boot check (with or without error) and is not trying
-to reboot.</p>
+to reboot.
+If the update checker will never perform an update check, then it will close the connection
+with epitaph <code>ZX_ERR_NOT_SUPPORTED</code> and close the <code>notifier</code> connection without calling
+<a class='link' href='../fuchsia.update/'>fuchsia.update</a>/<a class='link' href='../fuchsia.update/#Notifier.Notify'>Notifier.Notify</a>.</p>
 
 
 
@@ -300,7 +303,7 @@ the <code>OnState()</code> requests in a timely manner.</p>
 &lt;EMPTY&gt;
 
 ## Notifier {#Notifier}
-*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=343)*
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=346)*
 <p>Notifier for <a class='link' href='#Listener'>Listener</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -607,7 +610,7 @@ an update:</p>
 ### ListenerNotifyOnFirstUpdateCheckRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ListenerNotifyOnFirstUpdateCheckRequest data-text="ListenerNotifyOnFirstUpdateCheckRequest"}
 
 
-*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=334)*
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=337)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
