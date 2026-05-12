@@ -381,8 +381,6 @@ toc:
     path: /reference/syscalls/vmar_unmap_handle_close_thread_exit.md
 - title: "System"
   section:
-  - title: "zx_system_barrier"
-    path: /reference/syscalls/system_barrier.md
   - title: "zx_system_get_performance_info"
     path: /reference/syscalls/system_get_performance_info.md
   - title: "zx_system_mexec"
@@ -439,6 +437,12 @@ toc:
     path: /reference/syscalls/ktrace_read.md
   - title: "zx_mtrace_control"
     path: /reference/syscalls/mtrace_control.md
+- title: "Memory Barriers"
+  section:
+  - title: "zx_membarrier_sync_process_data"
+    path: /reference/syscalls/membarrier_sync_process_data.md
+  - title: "zx_membarrier_sync_process_insn"
+    path: /reference/syscalls/membarrier_sync_process_insn.md
 - title: "Restricted Mode (Work in progress)"
   section:
   - title: "zx_restricted_bind_state"
