@@ -190,7 +190,7 @@ Arguments for performing a high-level product assembly operation.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx assembly product --product <product> --board-config <board-config> --outdir <outdir> --gendir <gendir> --input-bundles-dir <input-bundles-dir> [--package-validation <package-validation>] [--custom-kernel-aib <custom-kernel-aib>] [--custom-boot-shim-aib <custom-boot-shim-aib>] [--suppress-overrides-warning] [--developer-overrides <developer-overrides>] [--include-example-aib-for-tests <include-example-aib-for-tests>] [--mode <mode>] [--board-input-bundle-sets <board-input-bundle-sets...>] [--product-input-bundles <product-input-bundles...>]
+Usage:  ffx assembly product --product <product> --board-config <board-config> --outdir <outdir> --gendir <gendir> [--input-bundles-dir <input-bundles-dir>] [--platform-artifacts <platform-artifacts>] [--package-validation <package-validation>] [--custom-kernel-aib <custom-kernel-aib>] [--custom-boot-shim-aib <custom-boot-shim-aib>] [--suppress-overrides-warning] [--developer-overrides <developer-overrides>] [--include-example-aib-for-tests <include-example-aib-for-tests>] [--mode <mode>] [--board-input-bundle-sets <board-input-bundle-sets...>] [--product-input-bundles <product-input-bundles...>]
 
 ```
 
@@ -201,7 +201,8 @@ __Options__ | &nbsp;
 | <nobr>--board-config</nobr> | the board configuration directory.
 | <nobr>--outdir</nobr> | the directory to write assembled outputs to.
 | <nobr>--gendir</nobr> | the directory to write generated intermediate files to.
-| <nobr>--input-bundles-dir</nobr> | the directory in which to find the platform assembly input bundles
+| <nobr>--input-bundles-dir</nobr> | \[DEPRECATED] the directory in which to find the platform artifacts
+| <nobr>--platform-artifacts</nobr> | the directory in which to find the platform artifacts
 | <nobr>--package-validation</nobr> | disable validation of the assembly's packages
 | <nobr>--custom-kernel-aib</nobr> | path to an AIB containing a customized kernel zbi to use instead of the one in the platform AIBs.
 | <nobr>--custom-boot-shim-aib</nobr> | path to an AIB containing a customized qemu_kernel boot shim to use instead of the in the platform AIBs.
