@@ -2300,6 +2300,26 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: devicetree-config
+  path: //src/devices/tests/v2/devicetree-config
+  short_description: Devicetree Config Test Board Driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: child_driver
+  path: //src/devices/tests/v2/devicetree-config
+  short_description: Devicetree Config Test Child Driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: child
   path: //src/devices/tests/v2/dictionary-offers
   short_description: Driver Framework dictionary integration test child driver
