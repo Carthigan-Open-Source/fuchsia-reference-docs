@@ -2803,16 +2803,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - USB
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: usb-peripheral-test
-  path: //src/devices/usb/drivers/usb-peripheral-test
-  short_description: USB peripheral test driver
-  supported_system_configurations: []
-- areas:
-  - USB
   families:
   - generic
   manufacturer: ''
