@@ -242,6 +242,10 @@ This API is not to be used within the Fuchsia tree.</td>
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.driver.token/index">fuchsia.driver.token</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.element/index">fuchsia.element</a></td>
     <td></td>
 </tr>
