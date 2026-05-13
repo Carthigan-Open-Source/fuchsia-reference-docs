@@ -39,6 +39,35 @@ server does not have metadata to provide.</p>
 
 ## **STRUCTS**
 
+### DictionaryEntry  {#DictionaryEntry data-text="DictionaryEntry"}
+*Defined in [fuchsia.driver.metadata/dictionary.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/dictionary.fidl;l=18)*
+<p>A key/value pair in a <code>Dictionary</code>.</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="DictionaryEntry.key">
+            <td><code>key</code></td>
+            <td>
+                <code>string:1024</code>
+            </td>
+            <td><p>The key for a dictionary entry.
+Nested dictionaries are represented by flattening the keys using '.' as a separator.
+For example, a key &quot;a.b&quot; with value 42 represents a dictionary &quot;a&quot; containing
+a key &quot;b&quot; with value 42.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="DictionaryEntry.value">
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#DictionaryValue'>DictionaryValue</a></code>
+            </td>
+            <td><p>The value associated with the <code>key</code>.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Metadata_GetPersistedMetadata_Response  {#Metadata_GetPersistedMetadata_Response data-text="Metadata_GetPersistedMetadata_Response"}
 *Defined in [fuchsia.driver.metadata/fuchsia.driver.metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/fuchsia.driver.metadata.fidl;l=12)*
 
@@ -58,8 +87,52 @@ FIDL object is decided outside of this function.</p>
 
 
 
+## **TABLES**
+
+### Dictionary  {#Dictionary data-text="Dictionary"}
+
+
+*Defined in [fuchsia.driver.metadata/dictionary.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/dictionary.fidl;l=12)*
+<p>A dictionary-like structure for generic metadata.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Dictionary.entries">
+<td><h3 id="Dictionary.entries" class="add-link hide-from-toc">1</h3></td>
+            <td><code>entries</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DictionaryEntry'>DictionaryEntry</a>&gt;:1024</code>
+            </td>
+            <td><p>A list of dictionary entries, where each entry is a (key, value) pair.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **UNIONS**
+
+### DictionaryValue [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DictionaryValue data-text="DictionaryValue"}
+*Defined in [fuchsia.driver.metadata/dictionary.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/dictionary.fidl;l=30)*
+<p>A dictionary's value is an integer or a list of integers.</p>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="DictionaryValue.int64">
+<td><h3 id="DictionaryValue.int64" class="add-link hide-from-toc">1</h3></td>
+            <td><code>int64</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DictionaryValue.int64_vec">
+<td><h3 id="DictionaryValue.int64_vec" class="add-link hide-from-toc">2</h3></td>
+            <td><code>int64_vec</code></td>
+            <td>
+                <code>vector&lt;int64&gt;:1024</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### Metadata_GetPersistedMetadata_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Metadata_GetPersistedMetadata_Result data-text="Metadata_GetPersistedMetadata_Result"}
 *Defined in [fuchsia.driver.metadata/fuchsia.driver.metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/fuchsia.driver.metadata.fidl;l=12)*
@@ -85,6 +158,43 @@ FIDL object is decided outside of this function.</p>
 
 
 
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_KEY_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/dictionary.fidl;l=8">MAX_KEY_LENGTH</a></td>
+                <td>
+                    <code>1024</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+        <tr id="MAX_NUM_ENTRIES">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/dictionary.fidl;l=7">MAX_NUM_ENTRIES</a></td>
+                <td>
+                    <code>1024</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+        <tr id="MAX_NUM_VALUE_ITEMS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/dictionary.fidl;l=6">MAX_NUM_VALUE_ITEMS</a></td>
+                <td>
+                    <code>1024</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+        <tr id="MAX_VALUE_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.metadata/dictionary.fidl;l=9">MAX_VALUE_LENGTH</a></td>
+                <td>
+                    <code>32768</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+</table>
 
 ## **SERVICES**
 
