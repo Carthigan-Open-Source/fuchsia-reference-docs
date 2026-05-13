@@ -147,6 +147,12 @@ toc:
       path: /reference/bazel_sdk/fuchsia_size_report_aggregator.md
     - title: fuchsia_starnix_container
       path: /reference/bazel_sdk/fuchsia_starnix_container.md
+    - title: fuchsia_starnix_file_create
+      path: /reference/bazel_sdk/fuchsia_starnix_file_create.md
+    - title: fuchsia_starnix_file_delete
+      path: /reference/bazel_sdk/fuchsia_starnix_file_delete.md
+    - title: fuchsia_starnix_file_override
+      path: /reference/bazel_sdk/fuchsia_starnix_file_override.md
     - title: fuchsia_structured_config_cpp_elf_lib
       path: /reference/bazel_sdk/fuchsia_structured_config_cpp_elf_lib.md
     - title: fuchsia_structured_config_values

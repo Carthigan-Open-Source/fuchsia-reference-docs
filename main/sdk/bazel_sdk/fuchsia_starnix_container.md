@@ -17,6 +17,7 @@ Declare a starnix container configuration.
 | system | Path to system image | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | vendor | Path to vendor image | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | ramdisk | Paths to ramdisk images | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
+| system_file_overrides | List of file overrides | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 | fstab | Path to fstab | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | init | List of paths to extra init scripts | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 
